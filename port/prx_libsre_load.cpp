@@ -37,6 +37,76 @@ static const prx_export kLibsreExports[] = {
     { 0x73E06F91u, 0x30031864u - kLibsreBase },  /* cellSpursLFQueueDetachLv2EventQueue */
 };
 
+/* libsre's internal _cellSpursSendSignal (code 0x300125D8). The real one
+ * signals through the SPURS kernel's own structures, which the HLE SPURS does
+ * not run, so the SPU task woken by an LFQueue push never saw the signal.
+ * Route it to the runtime's task signal instead. tools/gen_libsre.py renames
+ * the lifted body to libsre_func_300125D8_lifted. */
+#include "ppu_context.h"
+extern "C" int32_t _cellSpursSendSignal(void* taskset, uint32_t taskId);
+
+/* C++ linkage, matching the lifter's declaration in libsre_recomp.h. */
+void libsre_func_300125D8(ppu_context* ctx)
+{
+    const uint32_t taskset = (uint32_t)ctx->gpr[3];
+    const uint32_t task_id = (uint32_t)ctx->gpr[4];
+    const int32_t rc = _cellSpursSendSignal((void*)(uintptr_t)taskset, task_id);
+    ctx->gpr[3] = (uint64_t)(int64_t)rc;
+}
+
+/* libsre's internal _spurs::attach_lv2_eq(spurs, queue, port*, isDynamic,
+ * spursCreated) at 0x3000AF2C. The real one connects the queue to the SPURS
+ * kernel's SPU thread group (sys_spu_thread_group_connect_event_all_threads),
+ * which does not exist under the HLE SPURS -> ESRCH, and the LFQueue attach and
+ * every push after it failed. The HLE attach records the queue and hands out a
+ * port the lifted SPU code can send on. */
+struct CellSpurs;
+extern "C" int32_t cellSpursAttachLv2EventQueue(CellSpurs* spurs, uint32_t queue, uint8_t* port,
+                                                int32_t isDynamic);
+
+void libsre_func_3000AF2C(ppu_context* ctx)
+{
+    const uint32_t spurs = (uint32_t)ctx->gpr[3];
+    const uint32_t queue = (uint32_t)ctx->gpr[4];
+    const uint32_t port_ea = (uint32_t)ctx->gpr[5];
+    const int32_t is_dynamic = (int32_t)ctx->gpr[6];
+    const int32_t rc = cellSpursAttachLv2EventQueue((CellSpurs*)(uintptr_t)spurs, queue,
+                                                    (uint8_t*)(uintptr_t)port_ea, is_dynamic);
+    fprintf(stderr, "[diva] libsre attach_lv2_eq(spurs=0x%08X queue=%u dyn=%d) -> HLE 0x%08X\n",
+            spurs, queue, is_dynamic, (uint32_t)rc);
+    ctx->gpr[3] = (uint64_t)(int64_t)rc;
+}
+
+/* libsre's LFQueue waiter signal at 0x300127CC (the fpSendSignal the LFQueue
+ * push hands to its waiter loop). r3 = queue m_eaSignal, r4 = waiter entry.
+ *   (r3 & 0xF) == 1: r3 is a SPURS instance; entry = wid << 8 | taskId, and the
+ *                    real code finds the taskset through the instance's workload
+ *                    table -- which the HLE SPURS does not fill for tasksets, so it
+ *                    returned CELL_SPURS_TASK_ERROR_SRCH and the inflate task never
+ *                    woke. The HLE puts every taskset at wid 0; Diva has one.
+ *   otherwise:       r3 is the taskset; signal task (entry & 0xFF). */
+extern "C" uint32_t g_ydkj_real_taskset_ea;   /* last taskset the HLE SPURS created */
+
+void libsre_func_300127CC(ppu_context* ctx)
+{
+    const uint32_t ea_signal = (uint32_t)ctx->gpr[3];
+    const uint32_t entry = (uint32_t)ctx->gpr[4];
+    const uint32_t task_id = entry & 0xFFu;
+    uint32_t taskset = ea_signal & ~0xFu;
+    if ((ea_signal & 0xFu) == 1u) {
+        const uint32_t wid = (entry >> 8) & 0xFFFFFFu;
+        taskset = (wid == 0) ? g_ydkj_real_taskset_ea : 0;
+    }
+    int32_t rc = (int32_t)0x80410905;   /* CELL_SPURS_TASK_ERROR_SRCH */
+    if (taskset)
+        rc = _cellSpursSendSignal((void*)(uintptr_t)taskset, task_id);
+    static int n = 0;
+    if (n++ < 16)
+        fprintf(stderr, "[diva] LFQueue signal(eaSignal=0x%08X entry=0x%X) -> taskset 0x%08X task %u rc=0x%08X\n",
+                ea_signal, entry, taskset, task_id, (uint32_t)rc);
+    ctx->gpr[3] = (uint64_t)(int64_t)rc;
+}
+
 static void register_fn(uint32_t addr, void (*host)(void*))
 {
     ppu_register_function(addr, reinterpret_cast<void (*)(ppu_context*)>(host));

@@ -37,8 +37,15 @@ extern "C" void diva_load_libsre(void);
  * 17568104, 0x0). Registered from a port-extension start hook, i.e. after
  * ppu_hle_init, so they win over any default.
  * -----------------------------------------------------------------------*/
-#include "ppu_memory.h"
 #include "port_extension.h"
+
+/* Big-endian guest accessors (ppu_memory.h is C11-atomics only, not C++). */
+extern "C" uint8_t* vm_base;
+static inline uint8_t  vm_read8(uint32_t a)  { return vm_base[a]; }
+static inline uint16_t vm_read16(uint32_t a) { return (uint16_t)(vm_base[a] << 8 | vm_base[a + 1]); }
+static inline uint32_t vm_read32(uint32_t a) { return (uint32_t)vm_read16(a) << 16 | vm_read16(a + 2); }
+static inline void vm_write16(uint32_t a, uint16_t v) { vm_base[a] = (uint8_t)(v >> 8); vm_base[a + 1] = (uint8_t)v; }
+static inline void vm_write32(uint32_t a, uint32_t v) { vm_write16(a, (uint16_t)(v >> 16)); vm_write16(a + 2, (uint16_t)v); }
 
 extern "C" void ps3_hle_register(unsigned int nid, const char* name, void* handler);
 

@@ -15,4 +15,7 @@ cmake -S "%ROOT%port" -B "%ROOT%port\build" -G Ninja ^
   "-DPORT_SPU_INPUTS=" || exit /b 1
 rem SPU lifting is off for now: both embedded SPU images hold data words in their
 rem text range and fail the strict lift; they run in the SPU interpreter instead.
-cmake --build "%ROOT%port\build" || exit /b 1
+rem The lifted PPU sources are ~40 MB each; compiling them all at once exhausts
+rem RAM. BUILD_JOBS defaults to 2 (set it higher on a machine with more memory).
+if "%BUILD_JOBS%"=="" set BUILD_JOBS=2
+cmake --build "%ROOT%port\build" -j %BUILD_JOBS% || exit /b 1
