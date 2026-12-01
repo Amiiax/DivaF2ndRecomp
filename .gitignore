@@ -1,0 +1,19 @@
+﻿# Game data and dumps (never commit)
+*.iso
+*.dkey
+game/
+# External tools / downloads
+ext/rpcs3/
+ext/*.7z
+ext/*.sha256
+# Build outputs
+build/
+out/
+*.obj
+*.pdb
+.venv/
+ext/ps3recomp/
+ext/PS3Dec/
+port/recompiled/
+ext/rpcs3-src/
+analysis/
