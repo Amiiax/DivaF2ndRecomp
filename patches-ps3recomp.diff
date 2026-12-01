@@ -1,0 +1,379 @@
+diff --git a/libs/video/cellGcmSys.c b/libs/video/cellGcmSys.c
+index 4929d89c..ec9dce58 100644
+--- a/libs/video/cellGcmSys.c
++++ b/libs/video/cellGcmSys.c
+@@ -1039,6 +1039,18 @@ void ppu_gcm_pump(void)
+         g_ps3_guest_caller(s_vblank_handler_opd, (uint64_t)s_vblank_count,
+                            0, 0, 0, 0, 0, 0, 0);
+     }
++    { extern u32 cellResc_vblank_opd(void);
++      const u32 resc_vb = cellResc_vblank_opd();
++      if ((p & 1) && resc_vb && g_ps3_guest_caller)
++          g_ps3_guest_caller(resc_vb, 1, 0, 0, 0, 0, 0, 0, 0); }
++    if (p & 2) {
++        extern u32 cellResc_flip_opd(void);
++        extern void cellResc_flip_done(void);
++        cellResc_flip_done();
++        const u32 resc_fl = cellResc_flip_opd();
++        if (resc_fl && g_ps3_guest_caller)
++            g_ps3_guest_caller(resc_fl, 1, 0, 0, 0, 0, 0, 0, 0);
++    }
+     if (p & 2) {
+         /* Delivery waits for a guest thread to reach an HLE call or a timer
+          * sleep, so a newer flip may have been requested (status WAITING
+@@ -3803,6 +3815,29 @@ s32 cellGcmGetOffsetTable(CellGcmOffsetTable* table)
+ /* NID: 0xDB769B32 */
+ static u32 gcm_io_alloc(u32 size);   /* defined below */
+ 
++/* Host-side EA -> RSX offset for other HLE modules (cellResc registers the
++ * display buffers a title hands it). Returns 1 and writes *out on success. */
++int cellGcm_ea_to_offset_host(u32 address, u32* out)
++{
++    if (address >= s_config.localAddress &&
++        address < s_config.localAddress + s_config.localSize) {
++        *out = address - s_config.localAddress;
++        return 1;
++    }
++    u32 page = address >> 20;
++    if (page < 65536 && s_io_address_table[page] != 0xFFFF) {
++        *out = ((u32)s_io_address_table[page] << 20) | (address & 0xFFFFF);
++        return 1;
++    }
++    return 0;
++}
++
++/* cellResc's guest handlers, relayed from the gcm vblank/flip pump the way
++ * libresc's own gcm handlers forward them (libs/video/cellResc.c). */
++extern u32 cellResc_vblank_opd(void);
++extern u32 cellResc_flip_opd(void);
++extern void cellResc_flip_done(void);
++
+ s32 cellGcmAddressToOffset(u32 address, u32* offset)
+ {
+     /* `offset` is a GUEST address; write big-endian via vm_write32. */
+diff --git a/libs/video/cellResc.c b/libs/video/cellResc.c
+index 14e50eae..ffb4ffd3 100644
+--- a/libs/video/cellResc.c
++++ b/libs/video/cellResc.c
+@@ -175,11 +175,53 @@ s32 cellRescSetDsts(u32 displayMode, const CellRescDsts* dsts)
+     return CELL_OK;
+ }
+ 
+-s32 cellRescSetConvertAndFlip(s32 index)
++/* Relay hooks for cellGcmSys's vblank/flip pump: libresc installs its own gcm
++ * vblank/flip handlers and forwards them to the ones the title registers with
++ * cellRescSetVBlankHandler/SetFlipHandler. A title that moved its handlers to
++ * RESC (Project DIVA F 2nd clears its gcm vblank handler right after) otherwise
++ * never sees a vblank, and its frame loop waits for one forever. */
++u32 cellResc_vblank_opd(void) { return s_initialized ? s_vblank_handler_opd : 0; }
++u32 cellResc_flip_opd(void)   { return s_initialized ? s_flip_handler_opd : 0; }
++void cellResc_flip_done(void) { s_flip_status = 0; s_last_flip_time++; }
++
++/* Present RESC source `index` through cellGcm. The convert pass (scale src into
++ * the title's RESC display buffers) is not emulated, so the display buffer
++ * registered for the flip is the SOURCE surface itself; the backend scales it
++ * to the window. Each source index gets its own display buffer id. */
++static int resc_present_src(s32 index)
+ {
++    extern s32 cellGcmSetDisplayBuffer(u32 bufferId, u32 offset, u32 pitch, u32 width, u32 height);
++    extern s32 cellGcmSetFlipCommand(u32 bufferId);
++    static u32 reg_offset[8], reg_pitch[8];
++    if (index < 0 || index >= 8 || !s_src[index].pitch || !s_src[index].width) return 0;
++    const CellRescSrc* s = &s_src[index];
++    if (reg_offset[index] != s->offset || reg_pitch[index] != s->pitch) {
++        cellGcmSetDisplayBuffer((u32)index, s->offset, s->pitch, s->width, s->height);
++        reg_offset[index] = s->offset;
++        reg_pitch[index] = s->pitch;
++        printf("[cellResc] display buffer %d <- src offset=0x%X pitch=%u %ux%u\n",
++               index, s->offset, s->pitch, s->width, s->height);
++    }
++    s_flip_status = 1;   /* completed by the gcm flip pump (cellResc_flip_done) */
++    cellGcmSetFlipCommand((u32)index);
++    return 1;
++}
++
++/* SDK ABI: cellRescSetConvertAndFlip(CellGcmContextData* con, s32 idx). The
++ * first argument is the title's gcm context; the source index is the second. */
++s32 cellRescSetConvertAndFlip(u32 gcmContext, s32 index)
++{
++    (void)gcmContext;
+     if (!s_initialized)
+         return (s32)CELL_RESC_ERROR_NOT_INITIALIZED;
+ 
++    if (resc_present_src(index)) {
++        static int n = 0;
++        if (PS3_LOG_FIRST(n, 4))
++            printf("[cellResc] SetConvertAndFlip(con=0x%08X src=%d) -> gcm flip\n", gcmContext, index);
++        return CELL_OK;
++    }
++
+     /* This is a real flip, not bookkeeping. A title that presents through RESC
+      * -- Virtua Fighter 5 does -- renders into an off-screen surface and asks
+      * RESC to scale it into a display buffer and show it. Tracking a counter
+diff --git a/libs/video/cellResc.h b/libs/video/cellResc.h
+index 1fcd485d..fb4bd895 100644
+--- a/libs/video/cellResc.h
++++ b/libs/video/cellResc.h
+@@ -99,7 +99,11 @@ s32 cellRescSetBufferAddress(void* colorBuf, void* vertexBuf, void* fragmentBuf)
+ 
+ s32 cellRescSetSrc(s32 index, const CellRescSrc* src);
+ s32 cellRescSetDsts(u32 displayMode, const CellRescDsts* dsts);
+-s32 cellRescSetConvertAndFlip(s32 index);
++s32 cellRescSetConvertAndFlip(u32 gcmContext, s32 index);
++/* Relay hooks for cellGcmSys's vblank/flip pump. */
++u32 cellResc_vblank_opd(void);
++u32 cellResc_flip_opd(void);
++void cellResc_flip_done(void);
+ 
+ s32 cellRescSetFlipHandler(void (*handler)(u32));
+ s32 cellRescSetVBlankHandler(void (*handler)(u32));
+diff --git a/runtime/ppu/ppu_sysprx.cpp b/runtime/ppu/ppu_sysprx.cpp
+index 01ff75c8..34712d97 100644
+--- a/runtime/ppu/ppu_sysprx.cpp
++++ b/runtime/ppu/ppu_sysprx.cpp
+@@ -466,10 +466,68 @@ static void sys_lwcond_create(ppu_context* ctx)
+     vm_write32(lwcond + 0x04, ++s_lwcond_id);
+     ctx->gpr[3] = 0;
+ }
++/* PS3_LWCOND_BLOCKING=1: a real condition variable instead of the 1 ms poll
++ * below. lv2 has no spurious wakeups, and titles rely on it: Project DIVA F
++ * 2nd's PvOsageManager workers wait on an lwcond and run one physics pass per
++ * wake WITHOUT re-checking a predicate, so the poll woke them every
++ * millisecond into a character slot that was never assigned (null deref, then
++ * "invalid vector<T> subscript" -> abort). Waiters register before the guest
++ * lwmutex is released, so a signal issued under that lwmutex is never lost;
++ * a signal with nobody waiting is dropped, as on lv2. */
++#include <condition_variable>
++#include <mutex>
++#include <unordered_map>
++
++static int lwcond_blocking(void)
++{
++    static int on = -1;
++    if (on < 0) on = getenv("PS3_LWCOND_BLOCKING") ? 1 : 0;
++    return on;
++}
++
++struct LwcState {
++    std::mutex m;
++    std::condition_variable cv;
++    int waiters = 0;   /* threads inside wait */
++    int tokens  = 0;   /* signals granted to current waiters, not yet consumed */
++};
++
++static LwcState* lwc_state(uint32_t ea)
++{
++    static std::mutex map_m;
++    static std::unordered_map<uint32_t, LwcState*> map;
++    std::lock_guard<std::mutex> g(map_m);
++    LwcState*& s = map[ea];
++    if (!s) s = new LwcState();   /* lives for the process, like the guest object */
++    return s;
++}
++
++static void lwcond_signal_n(uint32_t lwcond, int all)
++{
++    LwcState* s = lwc_state(lwcond);
++    std::lock_guard<std::mutex> g(s->m);
++    if (all) s->tokens = s->waiters;
++    else if (s->tokens < s->waiters) s->tokens++;
++    if (all) s->cv.notify_all(); else s->cv.notify_one();
++}
++
+ static void sys_lwcond_destroy(ppu_context* ctx)    { ctx->gpr[3] = 0; }
+-static void sys_lwcond_signal(ppu_context* ctx)     { ctx->gpr[3] = 0; }
+-static void sys_lwcond_signal_all(ppu_context* ctx) { ctx->gpr[3] = 0; }
+-static void sys_lwcond_signal_to(ppu_context* ctx)  { ctx->gpr[3] = 0; }
++static void sys_lwcond_signal(ppu_context* ctx)
++{
++    if (lwcond_blocking()) lwcond_signal_n((uint32_t)ctx->gpr[3], 0);
++    ctx->gpr[3] = 0;
++}
++static void sys_lwcond_signal_all(ppu_context* ctx)
++{
++    if (lwcond_blocking()) lwcond_signal_n((uint32_t)ctx->gpr[3], 1);
++    ctx->gpr[3] = 0;
++}
++/* signal_to names a thread; waking one waiter is the close approximation. */
++static void sys_lwcond_signal_to(ppu_context* ctx)
++{
++    if (lwcond_blocking()) lwcond_signal_n((uint32_t)ctx->gpr[3], 0);
++    ctx->gpr[3] = 0;
++}
+ /* Now that the lwmutex is REAL, a no-op wait that keeps holding it deadlocks the
+  * signaler. Release the paired lwmutex, wait briefly, reacquire (poll-style: the
+  * guest's while(!predicate) loop re-checks; signalers stay no-ops). Handles the
+@@ -479,6 +537,32 @@ static void sys_lwcond_wait(ppu_context* ctx)
+     uint32_t lwcond  = (uint32_t)ctx->gpr[3];
+     uint32_t lwmutex = vm_read32(lwcond + 0x00);
+     struct LwmSlot* sl = lwm_slot(lwmutex);
++    if (sl && lwcond_blocking()) {
++        const uint64_t timeout_us = ctx->gpr[4];
++        LwcState* s = lwc_state(lwcond);
++        { std::lock_guard<std::mutex> g(s->m); s->waiters++; }   /* before the release */
++        uint32_t own = vm_read32(lwmutex + LWM_OWNER);
++        uint32_t rc  = vm_read32(lwmutex + LWM_RECUR);
++        vm_write32(lwmutex + LWM_RECUR, 0);
++        vm_write32(lwmutex + LWM_OWNER, 0);
++        ppu_thread_note_block(ctx->thread_id);
++        lwm_release(sl);
++        bool woken;
++        {
++            std::unique_lock<std::mutex> lk(s->m);
++            auto pred = [s] { return s->tokens > 0; };
++            if (timeout_us == 0) { s->cv.wait(lk, pred); woken = true; }
++            else woken = s->cv.wait_for(lk, std::chrono::microseconds(timeout_us), pred);
++            if (woken) s->tokens--;
++            s->waiters--;
++            if (s->tokens > s->waiters) s->tokens = s->waiters;
++        }
++        lwm_acquire(sl, 0);
++        vm_write32(lwmutex + LWM_OWNER, own);
++        vm_write32(lwmutex + LWM_RECUR, rc ? rc : 1);
++        ctx->gpr[3] = woken ? 0 : (uint64_t)(int64_t)(int32_t)0x8001000Bu;   /* CELL_ETIMEDOUT */
++        return;
++    }
+     if (sl) {
+         uint32_t own = vm_read32(lwmutex + LWM_OWNER);
+         uint32_t rc  = vm_read32(lwmutex + LWM_RECUR);
+diff --git a/runtime/syscalls/sys_ppu_thread.c b/runtime/syscalls/sys_ppu_thread.c
+index 51fd2f82..9915d6f5 100644
+--- a/runtime/syscalls/sys_ppu_thread.c
++++ b/runtime/syscalls/sys_ppu_thread.c
+@@ -140,6 +140,46 @@ void ppu_thread_note_block(uint64_t tid)
+     /* Load first: the wait syscalls call this on every wait, and most threads blocked long ago. */
+     if (!__atomic_load_n(blocked, __ATOMIC_RELAXED))
+         __atomic_store_n(blocked, 1, __ATOMIC_RELEASE);
++    __atomic_add_fetch(&g_ppu_threads[tid - 1].block_gen, 1, __ATOMIC_RELEASE);
++}
++
++/* ---------------------------------------------------------------------------
++ * Lower-priority start gate (PS3_PRIO_GATE_LOWER=1, off by default)
++ *
++ * On lv2 a thread created with a LOWER priority (higher number) than its
++ * creator does not run until the creator blocks. Titles initialise the object
++ * they hand to such a thread after sys_ppu_thread_create returns (Project DIVA
++ * F 2nd: PvOsageManager reads its character slot before the main thread fills
++ * it). With the gate on, such a thread waits at start until its creator has
++ * blocked at least once after the create, for at most PRIO_GATE_TIMEOUT_MS.
++ * -----------------------------------------------------------------------*/
++#define PRIO_GATE_TIMEOUT_MS 500
++
++static int prio_gate_lower_enabled(void)
++{
++    static int on = -1;
++    if (on < 0) on = getenv("PS3_PRIO_GATE_LOWER") ? 1 : 0;
++    return on;
++}
++
++static void wait_creator_block(const ppu_thread_info* self)
++{
++    const uint64_t creator = self->gate_creator;
++    if (!creator || creator > PPU_THREAD_MAX) return;
++    const ppu_thread_info* c = &g_ppu_threads[creator - 1];
++    const ULONGLONG start = GetTickCount64();
++    for (;;) {
++        if (__atomic_load_n(&c->block_gen, __ATOMIC_ACQUIRE) != self->gate_gen) return;
++        const int state = __atomic_load_n(&c->state, __ATOMIC_ACQUIRE);
++        if (state == PPU_THREAD_STATE_FINISHED || state == PPU_THREAD_STATE_FREE) return;
++        const ULONGLONG waited = GetTickCount64() - start;
++        if (waited >= PRIO_GATE_TIMEOUT_MS) break;
++        if (waited < PRIO_START_SPIN_MS) SwitchToThread();
++        else                             Sleep(1);
++    }
++    fprintf(stderr, "[SYS] PS3_PRIO_GATE_LOWER: tid=%llu \"%s\" (prio %d) starts: creator tid=%llu did not block within %d ms\n",
++            (unsigned long long)self->ctx.thread_id, self->name, self->priority,
++            (unsigned long long)creator, PRIO_GATE_TIMEOUT_MS);
+ }
+ 
+ /* Priority the creator runs at. Must be called under the table lock. Main
+@@ -203,6 +243,8 @@ static void* ppu_host_thread_proc(void* param)
+             (unsigned long long)info->ctx.thread_id,
+             (unsigned long long)info->entry_addr, (unsigned long)GetCurrentThreadId());
+ 
++    wait_creator_block(info);   /* PS3_PRIO_GATE_LOWER */
++
+     /* Invoke the recompiled entry point */
+     if (g_ppu_thread_entry_trampoline) {
+         s_exit_armed = 1;
+@@ -495,6 +537,14 @@ int64_t sys_ppu_thread_create(ppu_context* ctx)
+ 
+     t->state      = PPU_THREAD_STATE_RUNNING;
+     t->priority   = priority;
++    t->block_gen  = 0;
++    t->gate_creator = 0;
++    t->gate_gen   = 0;
++    if (prio_gate_lower_enabled() && priority > creator_priority(ctx->thread_id)
++        && ctx->thread_id >= 1 && ctx->thread_id <= PPU_THREAD_MAX) {
++        t->gate_creator = ctx->thread_id;
++        t->gate_gen = __atomic_load_n(&g_ppu_threads[ctx->thread_id - 1].block_gen, __ATOMIC_ACQUIRE);
++    }
+     /* SYS_PPU_THREAD_CREATE_JOINABLE is bit 0 of the flags. If every thread were joinable, a thread created without
+      * the flag (nobody will ever join it) would stay FINISHED after its exit and keep its slot, and a title that
+      * starts a short-lived worker per task would see CELL_EAGAIN once 63 of them had run. */
+diff --git a/runtime/syscalls/sys_ppu_thread.h b/runtime/syscalls/sys_ppu_thread.h
+index eb8f328f..ff9b1fe3 100644
+--- a/runtime/syscalls/sys_ppu_thread.h
++++ b/runtime/syscalls/sys_ppu_thread.h
+@@ -54,6 +54,9 @@ typedef struct ppu_thread_info {
+     uint64_t     tls_addr;
+     uint32_t     prof_pc;      /* last syscall/HLE callsite (sampling profiler) */
+     int          blocked;      /* reached a blocking call (ppu_thread_note_block); atomic access only */
++    long         block_gen;    /* count of blocking calls (PS3_PRIO_GATE_LOWER); atomic access only */
++    uint64_t     gate_creator; /* PS3_PRIO_GATE_LOWER: creator to wait on before running (0 = none) */
++    long         gate_gen;     /* the creator's block_gen when this thread was created */
+ 
+ #ifdef _WIN32
+     HANDLE       host_thread;
+diff --git a/tools/spu_program_pipeline.py b/tools/spu_program_pipeline.py
+index 69fc7594..a24c7da8 100644
+--- a/tools/spu_program_pipeline.py
++++ b/tools/spu_program_pipeline.py
+@@ -5,6 +5,7 @@ output directory; manifests and logs remain available after failed generation.
+ """
+ import hashlib
+ import json
++import os
+ from pathlib import Path
+ import re
+ import shutil
+@@ -207,21 +208,36 @@ def build_programs(args, registry_writer):
+                     raise ValueError('lifter failed; see ' + name + '/lift.log')
+                 diagnostics = json.loads((outdir / 'lift.json').read_text())
+                 program['diagnostics'] = diagnostics
+-                if diagnostics['unsupported']:
++                unsupported = dict(diagnostics['unsupported'])
++                # Data words inside the text range are not instructions; a port can
++                # accept them (they trap if ever executed) with SPU_ALLOW_DATA_WORDS=1.
++                if os.environ.get('SPU_ALLOW_DATA_WORDS') == '1':
++                    unsupported.pop('.word', None)
++                if unsupported:
+                     raise ValueError('unsupported instructions emitted by lifter')
+                 starts = {s for s, _ in diagnostics['functions']}
+                 if info['entry'] not in starts:
+                     raise ValueError('lifter did not generate the ELF entry')
+                 if any(not any(a <= s < e <= b for a, b in ranges) for s, e in diagnostics['functions']):
+                     raise ValueError('generated function extends beyond executable ranges')
+-                if (set(diagnostics['call_targets']) | set(diagnostics['branch_targets'])) - starts:
++                allow_data = os.environ.get('SPU_ALLOW_DATA_WORDS') == '1'
++                # With data words in the text range, "branches" decoded from those words
++                # point anywhere; only real in-range targets must have entries.
++                missing = (set(diagnostics['call_targets']) | set(diagnostics['branch_targets'])) - starts
++                if allow_data:
++                    missing = {t for t in missing if any(a <= t < b for a, b in ranges)
++                               and not any(s <= t < e for s, e in diagnostics['functions'])}
++                if missing:
+                     raise ValueError('direct branch/call targets lack generated function entries')
+                 for filename in ['spu_recomp.c', 'spu_recomp.h']:
+                     if not (outdir / filename).is_file():
+                         raise ValueError('lifter output missing ' + filename)
+                     debase_includes(str(outdir / filename))
+                 expected = f"{prefix}spu_func_{info['entry']:08X}("
+-                if '/* TODO spu:' in (outdir / 'spu_recomp.c').read_text():
++                todo = re.findall(r'/\* TODO spu: (\S+)', (outdir / 'spu_recomp.c').read_text())
++                if allow_data:
++                    todo = [t for t in todo if t != '.word']
++                if todo:
+                     raise ValueError('unresolved instruction or branch emitted by lifter')
+                 if expected not in (outdir / 'spu_recomp.h').read_text():
+                     raise ValueError('generated header is missing entry symbol')
