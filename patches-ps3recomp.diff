@@ -127,6 +127,84 @@ index 1fcd485d..fb4bd895 100644
  
  s32 cellRescSetFlipHandler(void (*handler)(u32));
  s32 cellRescSetVBlankHandler(void (*handler)(u32));
+diff --git a/libs/video/rsx_commands.c b/libs/video/rsx_commands.c
+index 5c337584..0760e926 100644
+--- a/libs/video/rsx_commands.c
++++ b/libs/video/rsx_commands.c
+@@ -618,6 +618,10 @@ int rsx_process_method(rsx_state* state, u32 method, u32 data)
+         state->viewport_scale[(method - 0x0A30) >> 2] = v;
+         return 0;
+     }
++    if (method == 0x1D88) {   /* NV4097_SET_SHADER_WINDOW */
++        state->shader_window = data;
++        return 0;
++    }
+ 
+     if (method == NV4097_SET_VIEWPORT_HORIZONTAL) {
+         state->viewport_x = data & 0xFFFF;
+diff --git a/libs/video/rsx_commands.h b/libs/video/rsx_commands.h
+index 246ca166..7a2f3d33 100644
+--- a/libs/video/rsx_commands.h
++++ b/libs/video/rsx_commands.h
+@@ -356,6 +356,9 @@ typedef struct rsx_state {
+      * 4 floats each): window = ndc * scale + offset (pixels; z [0,1]). */
+     float viewport_offset[4];
+     float viewport_scale[4];
++    /* NV4097_SET_SHADER_WINDOW (0x1D88): height [11:0], origin [15:12]
++     * (0 = top, 1 = bottom), pixel centers [19:16]. */
++    u32 shader_window;
+     u32 shader_program;       /* fragment program address (offset | location in bits [0:1]) */
+     u32 shader_control;       /* SET_SHADER_CONTROL (0x40 = 32-bit colour exports) */
+     u32 fragment_program_addr;
+diff --git a/libs/video/rsx_d3d12_backend.c b/libs/video/rsx_d3d12_backend.c
+index 90238150..7254e5b8 100644
+--- a/libs/video/rsx_d3d12_backend.c
++++ b/libs/video/rsx_d3d12_backend.c
+@@ -2084,12 +2084,36 @@ static u8 gl_blend_op_d3d(u32 e)
+  * RSX/GL enums: CULL_FACE FRONT=0x0404 BACK=0x0405 FRONT_AND_BACK=0x0408;
+  * FRONT_FACE CW=0x0900 CCW=0x0901. rsx_commands seeds cull_face/front_face with
+  * plain 1/0 before any register arrives, so treat those defaults as BACK/CW. */
++/* Vertical orientation. The guest maps clip y to window y with
++ * viewport_scale.y, and the window origin (SET_SHADER_WINDOW bit 12) says
++ * whether window y runs down (top) or up (bottom). D3D12's clip y runs up and
++ * its rows run down, so the image comes out right without a flip only when
++ * scale.y < 0 with a top origin, or scale.y > 0 with a bottom origin; any other
++ * combination needs y negated -- which also reverses the winding, so the front
++ * face flips with it. RSX_FLIP_Y=0/1 forces the decision. */
++static int rsx_flip_y(const rsx_state* st)
++{
++    static int force = -2;
++    if (force == -2) { const char* e = getenv("RSX_FLIP_Y"); force = e ? atoi(e) : -1; }
++    if (force >= 0) return force;
++    if (!st) return 0;
++    const int origin_bottom = ((st->shader_window >> 12) & 0xFu) == 1u;
++    const int scale_pos = st->viewport_scale[1] > 0.0f;
++    const int flip = scale_pos != origin_bottom;
++    { static int n = 0; static int last = -1;
++      if (flip != last && n < 8) { n++; last = flip;
++          fprintf(stderr, "[RSX] flip_y=%d (viewport_scale.y=%g shader_window=0x%08X)\n",
++                  flip, st->viewport_scale[1], st->shader_window); } }
++    return flip;
++}
++
+ static u32 rsx_cull_key(const rsx_state* st)
+ {
+     if (!st) return 0;
+     /* The front face counts with culling off too: two-sided stencil picks its
+      * front and back state by it (shadow volumes are drawn unculled). */
+     u32 k = st->front_face == 0x0901u ? 4u : 0u;                        /* CCW */
++    if (rsx_flip_y(st)) k ^= 4u;   /* a y flip reverses the winding */
+     if (!st->cull_face_enable) return k;
+     k |= 1u;
+     if (st->cull_face == 0x0404u || st->cull_face == 0x0408u) k |= 2u;  /* FRONT */
+@@ -3611,6 +3635,7 @@ static void vp_record_cb(u32 slot, int vs_idx, const D3D12DrawRecord* dr)
+     const float* vo_ = st->viewport_offset;
+     vpx[0] = vpx[1] = vpx[3] = 1.0f;
+     vpx[4] = vpx[5] = vpx[7] = 0.0f;
++    if (rsx_flip_y(st)) vpx[1] = -1.0f;
+     if (vs_[2] != 0.0f) { vpx[2] = vs_[2]; vpx[6] = vo_[2]; }
+     else                { vpx[2] = 1.0f;   vpx[6] = 0.0f;   }
+     /* DBG_ZOOM=<k> with DBG_CENTER="cx,cy": a debug camera applied in CLIP space,
 diff --git a/runtime/ppu/ppu_sysprx.cpp b/runtime/ppu/ppu_sysprx.cpp
 index 01ff75c8..34712d97 100644
 --- a/runtime/ppu/ppu_sysprx.cpp
@@ -236,6 +314,126 @@ index 01ff75c8..34712d97 100644
      if (sl) {
          uint32_t own = vm_read32(lwmutex + LWM_OWNER);
          uint32_t rc  = vm_read32(lwmutex + LWM_RECUR);
+diff --git a/runtime/spu/spu_channels.c b/runtime/spu/spu_channels.c
+index 623f285b..656d7d9f 100644
+--- a/runtime/spu/spu_channels.c
++++ b/runtime/spu/spu_channels.c
+@@ -233,6 +233,13 @@ void spu_stop(spu_context* ctx)
+      * A/B experiments (it makes the kernel terminate, which the game restarts). */
+     static int s_halt = -1;
+     if (s_halt < 0) s_halt = getenv("YDKJ_STOP_HALT") ? 1 : 0;
++    /* stop 0x110: sys_spu_thread_receive_event on a queue bound with
++     * sys_spu_thread_bind_queue. Serviced here, the SPU resumes past the stop
++     * with the reply waiting in its inbound mailbox. */
++    if (ctx->stop_code == 0x110u) {
++        extern int spu_service_receive_event(spu_context* sctx);
++        if (spu_service_receive_event(ctx)) { ctx->status = SPU_STATUS_RUNNING; return; }
++    }
+     ctx->status = SPU_STATUS_STOPPED_BY_STOP;
+     if (s_halt) spu_halt(ctx);
+ }
+diff --git a/runtime/syscalls/lv2_register.c b/runtime/syscalls/lv2_register.c
+index 6879b0ea..c3f84815 100644
+--- a/runtime/syscalls/lv2_register.c
++++ b/runtime/syscalls/lv2_register.c
+@@ -339,6 +339,10 @@ typedef struct {
+      * waiting on the command queue never woke. */
+     struct { uint32_t spup; uint32_t queue; } evt_bind[8];
+     int                 evt_bind_n;
++    /* sys_spu_thread_bind_queue(id, eq, spuq_num): PPU event queues the SPU
++     * itself receives from with sys_spu_thread_receive_event (stop 0x110). */
++    struct { uint32_t spuq; uint32_t queue; } q_bind[8];
++    int                 q_bind_n;
+ } spu_thread_t;
+ 
+ typedef struct {
+@@ -1773,6 +1777,77 @@ static int64_t sys_spu_thread_group_disconnect_event_handler(ppu_context* ctx)
+     return 0;
+ }
+ 
++/* sys_spu_thread_bind_queue(thread_id, eq_id, spuq_num) -- was a stub, so an
++ * SPU that receives its commands from a PPU event queue (Project DIVA F 2nd's
++ * audio SPU: the mixer sends on a port connected to that queue, then waits for
++ * the SPU's "SPU\x01" reply holding its mutex) never got one and the mixer
++ * deadlocked the main thread. */
++static int64_t sys_spu_thread_bind_queue_handler(ppu_context* ctx)
++{
++    const uint32_t tid  = (uint32_t)ctx->gpr[3];
++    const uint32_t eq   = (uint32_t)ctx->gpr[4];
++    const uint32_t spuq = (uint32_t)ctx->gpr[5];
++    spu_thread_t* t = spu_find_thread(tid);
++    int64_t rc = CELL_OK;
++    if (!t) rc = (int64_t)(int32_t)CELL_ESRCH;
++    else {
++        int slot = -1;
++        for (int i = 0; i < t->q_bind_n; i++)
++            if (t->q_bind[i].spuq == spuq) { slot = i; break; }
++        if (slot < 0 && t->q_bind_n < 8) slot = t->q_bind_n++;
++        if (slot < 0) rc = (int64_t)(int32_t)CELL_EAGAIN;
++        else { t->q_bind[slot].spuq = spuq; t->q_bind[slot].queue = eq; }
++    }
++    fprintf(stderr, "[SPU] thread_bind_queue tid=0x%X queue=%u spuq=0x%X -> 0x%X\n",
++            tid, eq, spuq, (uint32_t)rc);
++    ctx->gpr[3] = (uint64_t)rc;
++    return rc;
++}
++
++/* stop 0x110 (sys_spu_thread_receive_event) for a lifted SPU thread. The SPU
++ * wrote its spuq number to the outbound mailbox and stopped; block on the PPU
++ * event queue bound to that number and queue the four-word reply
++ * {CELL_OK, data1, data2, data3} for its following in-mailbox reads. Returns 1
++ * when serviced (the SPU resumes), 0 when there is no binding. */
++int spu_service_receive_event(spu_context* sctx)
++{
++    spu_thread_t* t = NULL;
++    for (int i = 0; i < MAX_SPU_THREADS; i++)
++        if (s_spu_threads[i].in_use &&
++            (s_spu_threads[i].sctx == sctx || s_spu_threads[i].live_ctx == (void*)sctx)) {
++            t = &s_spu_threads[i]; break;
++        }
++    if (!t || !t->q_bind_n || !sctx->ch_out_mbox.count) return 0;
++    const uint32_t spuq = spu_channel_read(&sctx->ch_out_mbox);
++    uint32_t queue = 0;
++    for (int i = 0; i < t->q_bind_n; i++)
++        if (t->q_bind[i].spuq == spuq) { queue = t->q_bind[i].queue; break; }
++    if (!queue) {
++        sctx->rcv_evt[0] = (uint32_t)CELL_EINVAL;
++        sctx->rcv_evt[1] = sctx->rcv_evt[2] = sctx->rcv_evt[3] = 0;
++        sctx->rcv_evt_n = 4; sctx->rcv_evt_i = 0;
++        return 1;
++    }
++    ppu_context pc;
++    memset(&pc, 0, sizeof pc);
++    pc.gpr[3] = queue;   /* event queue */
++    pc.gpr[4] = 0;       /* no event struct: the event comes back in r4..r7 */
++    pc.gpr[5] = 0;       /* no timeout */
++    /* The syscall's result is its return value (the dispatcher stores it in
++     * r3); r3 itself still holds the queue id here. */
++    const int64_t rc = sys_event_queue_receive(&pc);
++    sctx->rcv_evt[0] = (uint32_t)rc;
++    sctx->rcv_evt[1] = (uint32_t)pc.gpr[5];
++    sctx->rcv_evt[2] = (uint32_t)pc.gpr[6];
++    sctx->rcv_evt[3] = (uint32_t)pc.gpr[7];
++    sctx->rcv_evt_n = 4; sctx->rcv_evt_i = 0;
++    { static int n = 0;
++      if (n++ < 8) fprintf(stderr, "[SPU] receive_event tid=0x%X spuq=0x%X q=%u -> rc=0x%X d=%08X/%08X/%08X\n",
++                           t->tid, spuq, queue, sctx->rcv_evt[0], sctx->rcv_evt[1],
++                           sctx->rcv_evt[2], sctx->rcv_evt[3]); }
++    return 1;
++}
++
+ /* sys_spu_thread_connect_event(thread_id, eq_id, et) — bind an SPU thread's
+  * interrupt events to a PPU event queue. Previously a no-op stub, so the SPU's
+  * outbound interrupt mailbox had nowhere to deliver and PPU waiters on q=1/q=4
+@@ -2648,7 +2723,7 @@ void lv2_register_all_syscalls(lv2_syscall_table* tbl)
+     lv2_syscall_register(tbl, SYS_SPU_THREAD_SET_SPU_CFG,    sys_spu_thread_set_spu_cfg_handler);
+     lv2_syscall_register(tbl, SYS_SPU_THREAD_GET_SPU_CFG,    sys_spu_thread_get_spu_cfg_handler);
+     lv2_syscall_register(tbl, SYS_SPU_THREAD_WRITE_SPU_MB,  sys_spu_thread_write_spu_mb_handler);
+-    lv2_syscall_register(tbl, SYS_SPU_THREAD_BIND_QUEUE,      sys_spu_thread_stub);
++    lv2_syscall_register(tbl, SYS_SPU_THREAD_BIND_QUEUE,      sys_spu_thread_bind_queue_handler);
+     lv2_syscall_register(tbl, SYS_SPU_THREAD_UNBIND_QUEUE,    sys_spu_thread_stub);
+     lv2_syscall_register(tbl, SYS_SPU_THREAD_GROUP_CONNECT_EVENT_ALL_THREADS, sys_spu_thread_group_connect_event_all_threads_handler);
+ }
 diff --git a/runtime/syscalls/sys_ppu_thread.c b/runtime/syscalls/sys_ppu_thread.c
 index 51fd2f82..9915d6f5 100644
 --- a/runtime/syscalls/sys_ppu_thread.c

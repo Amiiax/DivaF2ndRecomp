@@ -15,6 +15,7 @@
 
 extern "C" {
 #include "sys_ppu_thread.h"
+#include "sys_mutex.h"
 void ppu_dump_guest_stack(ppu_context* ctx, const char* tag);
 extern ppu_context* volatile g_ppu_main_ctx;
 }
@@ -43,6 +44,12 @@ static DWORD WINAPI thread_dump_proc(LPVOID arg)
             char tag[96];
             snprintf(tag, sizeof tag, "dump tid=%d %s", i + 1, t->name);
             ppu_dump_guest_stack(&t->ctx, tag);
+        }
+        for (int i = 0; i < SYS_MUTEX_MAX; i++) {
+            const sys_mutex_info* m = &g_sys_mutexes[i];
+            if (m->active && (m->lock_count > 0 || m->waiters > 0))
+                fprintf(stderr, "[diva] mutex id=%d owner=tid %llu count=%d waiters=%d recursive=%d\n",
+                        i + 1, (unsigned long long)m->owner_tid, m->lock_count, m->waiters, m->recursive);
         }
         fflush(stderr);
     }
