@@ -1,3 +1,38 @@
+diff --git a/libs/audio/cellAudio.c b/libs/audio/cellAudio.c
+index a21adb80..b2044ffa 100644
+--- a/libs/audio/cellAudio.c
++++ b/libs/audio/cellAudio.c
+@@ -632,7 +632,29 @@ static unsigned __stdcall audio_mix_thread_func(void* arg)
+         if (room >= 0 && blocks > 64 &&
+             (UINT32)room + CELL_AUDIO_BLOCK_SAMPLES / 2 >= s_wasapi_buf_frames) g_audio_underruns++;
+ #endif
+-        if (room < 0) {
++        /* PS3_AUDIO_EVEN_PACE=1: also pace on the clock with a device, one
++         * block per 5.33 ms, instead of mixing every block the device has room
++         * for at once. WASAPI wakes this thread once per device period (~10 ms)
++         * and the old loop then mixed two blocks back to back, so the read
++         * index the guest polls jumped by two between its notifications. A
++         * mixer that writes "the next block" from that index on each event --
++         * Project DIVA F 2nd's -- then filled every other block, and half the
++         * output was silence (sound/silence alternating per block). */
++        static int s_even = -1;
++        if (s_even < 0) s_even = getenv("PS3_AUDIO_EVEN_PACE") ? 1 : 0;
++        /* ...but keep the device a few blocks ahead: paced just in time, its
++         * queue ran dry between blocks and it played silence (underruns). Below
++         * the lead, mix now; the clock takes over once the queue is topped up. */
++        int below_lead = 0;
++#if AUDIO_BACKEND_WASAPI
++        if (s_even && room >= 0 &&
++            s_wasapi_buf_frames - (UINT32)room < 3u * CELL_AUDIO_BLOCK_SAMPLES) below_lead = 1;
++#endif
++        if (below_lead) {
++            LARGE_INTEGER now; QueryPerformanceCounter(&now);
++            q0.QuadPart = now.QuadPart -
++                (long long)(blocks * CELL_AUDIO_BLOCK_SAMPLES * qf.QuadPart / CELL_AUDIO_SAMPLE_RATE);
++        } else if (room < 0 || s_even) {
+             LARGE_INTEGER now; QueryPerformanceCounter(&now);
+             const long long due = q0.QuadPart +
+                 (long long)(blocks * CELL_AUDIO_BLOCK_SAMPLES * qf.QuadPart / CELL_AUDIO_SAMPLE_RATE);
 diff --git a/libs/video/cellGcmSys.c b/libs/video/cellGcmSys.c
 index 4929d89c..ec9dce58 100644
 --- a/libs/video/cellGcmSys.c
@@ -52,10 +87,10 @@ index 4929d89c..ec9dce58 100644
  {
      /* `offset` is a GUEST address; write big-endian via vm_write32. */
 diff --git a/libs/video/cellResc.c b/libs/video/cellResc.c
-index 14e50eae..99da9eff 100644
+index 14e50eae..85e2589d 100644
 --- a/libs/video/cellResc.c
 +++ b/libs/video/cellResc.c
-@@ -175,10 +175,55 @@ s32 cellRescSetDsts(u32 displayMode, const CellRescDsts* dsts)
+@@ -175,10 +175,59 @@ s32 cellRescSetDsts(u32 displayMode, const CellRescDsts* dsts)
      return CELL_OK;
  }
  
@@ -73,10 +108,10 @@ index 14e50eae..99da9eff 100644
 + * the title's RESC display buffers) is not emulated, so the display buffer
 + * registered for the flip is the SOURCE surface itself; the backend scales it
 + * to the window. Each source index gets its own display buffer id. */
-+static int resc_present_src(s32 index)
++static int resc_present_src(u32 gcmContext, s32 index)
  {
 +    extern s32 cellGcmSetDisplayBuffer(u32 bufferId, u32 offset, u32 pitch, u32 width, u32 height);
-+    extern s32 cellGcmSetFlipCommand(u32 bufferId);
++    extern s32 _cellGcmSetFlipCommand(void* ctx, u32 bufferId);
 +    static u32 reg_offset[8], reg_pitch[8];
 +    if (index < 0 || index >= 8 || !s_src[index].pitch || !s_src[index].width) return 0;
 +    const CellRescSrc* s = &s_src[index];
@@ -88,7 +123,11 @@ index 14e50eae..99da9eff 100644
 +               index, s->offset, s->pitch, s->width, s->height);
 +    }
 +    s_flip_status = 1;   /* completed by the gcm flip pump (cellResc_flip_done) */
-+    cellGcmSetFlipCommand((u32)index);
++    /* Like libresc, queue the flip IN the title's command buffer: the RSX
++     * flips once it has run the frame's draws. Flipping at call time split
++     * frames between two presents (the 3D pass in one, the UI in the next),
++     * which flickered. Falls back to an immediate flip when ctx is unusable. */
++    _cellGcmSetFlipCommand((void*)(uintptr_t)gcmContext, (u32)index);
 +    return 1;
 +}
 +
@@ -103,7 +142,7 @@ index 14e50eae..99da9eff 100644
          return (s32)CELL_RESC_ERROR_NOT_INITIALIZED;
 +    g_resc_flip_count++;
 +
-+    if (resc_present_src(index)) {
++    if (resc_present_src(gcmContext, index)) {
 +        static int n = 0;
 +        if (PS3_LOG_FIRST(n, 4))
 +            printf("[cellResc] SetConvertAndFlip(con=0x%08X src=%d) -> gcm flip\n", gcmContext, index);
@@ -335,7 +374,7 @@ index 623f285b..656d7d9f 100644
      if (s_halt) spu_halt(ctx);
  }
 diff --git a/runtime/syscalls/lv2_register.c b/runtime/syscalls/lv2_register.c
-index 6879b0ea..c3f84815 100644
+index 6879b0ea..1d9bfe22 100644
 --- a/runtime/syscalls/lv2_register.c
 +++ b/runtime/syscalls/lv2_register.c
 @@ -339,6 +339,10 @@ typedef struct {
@@ -349,7 +388,7 @@ index 6879b0ea..c3f84815 100644
  } spu_thread_t;
  
  typedef struct {
-@@ -1773,6 +1777,77 @@ static int64_t sys_spu_thread_group_disconnect_event_handler(ppu_context* ctx)
+@@ -1773,6 +1777,95 @@ static int64_t sys_spu_thread_group_disconnect_event_handler(ppu_context* ctx)
      return 0;
  }
  
@@ -404,6 +443,13 @@ index 6879b0ea..c3f84815 100644
 +        sctx->rcv_evt_n = 4; sctx->rcv_evt_i = 0;
 +        return 1;
 +    }
++    /* SPU_RECV_STATS=1: per 2 s, how long the SPU computed between requests
++     * (from the last reply to this receive) and how long it waited for one. */
++    static int s_st = -1; static LARGE_INTEGER s_qf, s_last_ret, s_win;
++    static double s_busy, s_wait; static unsigned s_n;
++    if (s_st < 0) { s_st = getenv("SPU_RECV_STATS") ? 1 : 0; QueryPerformanceFrequency(&s_qf); }
++    LARGE_INTEGER t_in; QueryPerformanceCounter(&t_in);
++    if (s_st && s_last_ret.QuadPart) s_busy += (double)(t_in.QuadPart - s_last_ret.QuadPart) / s_qf.QuadPart;
 +    ppu_context pc;
 +    memset(&pc, 0, sizeof pc);
 +    pc.gpr[3] = queue;   /* event queue */
@@ -417,6 +463,17 @@ index 6879b0ea..c3f84815 100644
 +    sctx->rcv_evt[2] = (uint32_t)pc.gpr[6];
 +    sctx->rcv_evt[3] = (uint32_t)pc.gpr[7];
 +    sctx->rcv_evt_n = 4; sctx->rcv_evt_i = 0;
++    if (s_st) {
++        LARGE_INTEGER t_out; QueryPerformanceCounter(&t_out);
++        s_wait += (double)(t_out.QuadPart - t_in.QuadPart) / s_qf.QuadPart;
++        s_last_ret = t_out; s_n++;
++        if (!s_win.QuadPart) s_win = t_out;
++        if ((double)(t_out.QuadPart - s_win.QuadPart) / s_qf.QuadPart >= 2.0) {
++            fprintf(stderr, "[SPU-RECV] %u req/2s, avg compute %.3f ms, avg wait %.3f ms\n",
++                    s_n, s_n ? s_busy * 1000.0 / s_n : 0.0, s_n ? s_wait * 1000.0 / s_n : 0.0);
++            s_n = 0; s_busy = s_wait = 0; s_win = t_out;
++        }
++    }
 +    { static int n = 0;
 +      if (n++ < 8) fprintf(stderr, "[SPU] receive_event tid=0x%X spuq=0x%X q=%u -> rc=0x%X d=%08X/%08X/%08X\n",
 +                           t->tid, spuq, queue, sctx->rcv_evt[0], sctx->rcv_evt[1],
@@ -427,7 +484,7 @@ index 6879b0ea..c3f84815 100644
  /* sys_spu_thread_connect_event(thread_id, eq_id, et) — bind an SPU thread's
   * interrupt events to a PPU event queue. Previously a no-op stub, so the SPU's
   * outbound interrupt mailbox had nowhere to deliver and PPU waiters on q=1/q=4
-@@ -2648,7 +2723,7 @@ void lv2_register_all_syscalls(lv2_syscall_table* tbl)
+@@ -2648,7 +2741,7 @@ void lv2_register_all_syscalls(lv2_syscall_table* tbl)
      lv2_syscall_register(tbl, SYS_SPU_THREAD_SET_SPU_CFG,    sys_spu_thread_set_spu_cfg_handler);
      lv2_syscall_register(tbl, SYS_SPU_THREAD_GET_SPU_CFG,    sys_spu_thread_get_spu_cfg_handler);
      lv2_syscall_register(tbl, SYS_SPU_THREAD_WRITE_SPU_MB,  sys_spu_thread_write_spu_mb_handler);
