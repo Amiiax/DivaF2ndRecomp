@@ -1,0 +1,62 @@
+/*
+ * Port diagnostics (opt-in, environment driven).
+ *
+ *   DIVA_THREADDUMP=<s>[,<s>...]  after each delay (seconds from start), print
+ *                                 every live guest thread's call chain.
+ */
+#include <windows.h>
+
+#include <cstdio>
+#include <cstdlib>
+#include <cstring>
+
+#include "port_extension.h"
+#include "ppu_context.h"
+
+extern "C" {
+#include "sys_ppu_thread.h"
+void ppu_dump_guest_stack(ppu_context* ctx, const char* tag);
+extern ppu_context* volatile g_ppu_main_ctx;
+}
+
+static DWORD WINAPI thread_dump_proc(LPVOID arg)
+{
+    char spec[256];
+    strncpy(spec, (const char*)arg, sizeof spec - 1);
+    spec[sizeof spec - 1] = 0;
+    double elapsed = 0;
+    for (char* tok = strtok(spec, ","); tok; tok = strtok(nullptr, ",")) {
+        const double at = atof(tok);
+        if (at > elapsed) Sleep((DWORD)((at - elapsed) * 1000));
+        elapsed = at;
+        fprintf(stderr, "[diva] ===== thread dump at %.0fs =====\n", at);
+        if (g_ppu_main_ctx) {
+            ppu_context* m = g_ppu_main_ctx;
+            fprintf(stderr, "[diva] main: lr=0x%08llX r3=0x%llX r4=0x%llX r31=0x%llX\n",
+                    (unsigned long long)m->lr, (unsigned long long)m->gpr[3],
+                    (unsigned long long)m->gpr[4], (unsigned long long)m->gpr[31]);
+            ppu_dump_guest_stack(m, "dump main(ctx)");
+        }
+        for (int i = 1; i < PPU_THREAD_MAX; i++) {
+            ppu_thread_info* t = &g_ppu_threads[i];
+            if (t->state != PPU_THREAD_STATE_RUNNING) continue;
+            char tag[96];
+            snprintf(tag, sizeof tag, "dump tid=%d %s", i + 1, t->name);
+            ppu_dump_guest_stack(&t->ctx, tag);
+        }
+        fflush(stderr);
+    }
+    return 0;
+}
+
+static void diag_start(const char*)
+{
+    if (const char* d = getenv("DIVA_THREADDUMP"))
+        CreateThread(nullptr, 0, thread_dump_proc, (LPVOID)d, 0, nullptr);
+}
+
+static int s_diag_registered = [] {
+    PortExtensionCallbacks c{};
+    c.start = diag_start;
+    return port_extension_register(&c);
+}();
