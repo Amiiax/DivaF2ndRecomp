@@ -33,6 +33,33 @@ index a21adb80..b2044ffa 100644
              LARGE_INTEGER now; QueryPerformanceCounter(&now);
              const long long due = q0.QuadPart +
                  (long long)(blocks * CELL_AUDIO_BLOCK_SAMPLES * qf.QuadPart / CELL_AUDIO_SAMPLE_RATE);
+diff --git a/libs/codec/cellVdec.c b/libs/codec/cellVdec.c
+index 7e222c92..a6b507eb 100644
+--- a/libs/codec/cellVdec.c
++++ b/libs/codec/cellVdec.c
+@@ -103,6 +103,11 @@ static void vdec_notify(u32 slot, u32 msg_type, s32 msg_data)
+ {
+     if (slot >= MAX_VDEC || !s_vdec[slot].in_use) return;
+     const VdecSlot* v = &s_vdec[slot];
++    { static int s_t = -1; static unsigned s_n = 0;
++      if (s_t < 0) s_t = getenv("VDEC_TRACE") ? 1 : 0;
++      if (s_t && s_n++ < 120)
++          printf("[cellVdec] notify msg=%u data=0x%X cb=0x%08X arg=0x%X\n",
++                 msg_type, (u32)msg_data, v->cbFunc, v->cbArg); }
+     if (!v->cbFunc || !g_ps3_guest_caller) return;
+     g_ps3_guest_caller(v->cbFunc, (u64)VDEC_HANDLE_OF(slot), (u64)msg_type,
+                        (u64)(s64)msg_data, (u64)v->cbArg, 0, 0, 0, 0);
+@@ -556,6 +561,10 @@ s32 cellVdecGetPicItem(CellVdecHandle handle, const CellVdecPicItem** picItem)
+     if (handle >= MAX_VDEC || !s_vdec[handle].in_use || !out)
+         return (s32)CELL_VDEC_ERROR_ARG;
+     const VdecSlot* v = &s_vdec[handle];
++    { static int s_t = -1; static unsigned s_n = 0;
++      if (s_t < 0) s_t = getenv("VDEC_TRACE") ? 1 : 0;
++      if (s_t && s_n++ < 60) printf("[cellVdec] GetPicItem(handle=%u) queued=%u\n",
++                                    (u32)VDEC_HANDLE_OF(handle), v->qCount); }
+     if (v->ff) {
+         VDEC_LOCK();
+         if (!v->qCount) {
 diff --git a/libs/video/cellGcmSys.c b/libs/video/cellGcmSys.c
 index 4929d89c..ec9dce58 100644
 --- a/libs/video/cellGcmSys.c
@@ -198,7 +225,7 @@ index 246ca166..7a2f3d33 100644
      u32 shader_control;       /* SET_SHADER_CONTROL (0x40 = 32-bit colour exports) */
      u32 fragment_program_addr;
 diff --git a/libs/video/rsx_d3d12_backend.c b/libs/video/rsx_d3d12_backend.c
-index 90238150..7254e5b8 100644
+index 90238150..63043fcc 100644
 --- a/libs/video/rsx_d3d12_backend.c
 +++ b/libs/video/rsx_d3d12_backend.c
 @@ -2084,12 +2084,36 @@ static u8 gl_blend_op_d3d(u32 e)
@@ -246,6 +273,52 @@ index 90238150..7254e5b8 100644
      if (vs_[2] != 0.0f) { vpx[2] = vs_[2]; vpx[6] = vo_[2]; }
      else                { vpx[2] = 1.0f;   vpx[6] = 0.0f;   }
      /* DBG_ZOOM=<k> with DBG_CENTER="cx,cy": a debug camera applied in CLIP space,
+@@ -6099,6 +6124,29 @@ static int blink_dbg(void)
+     return v;
+ }
+ 
++static void diva_batch_dump(u32 buffer_id)
++{
++    /* DIVA_BATCH_AT=<flip>: for 3 flips from that one, print the batch as a
++     * run-length list of (op target) -- C = clear, D = draw, @0 = display. */
++    { static long at = -2; static unsigned long seen = 0; static int left = 3;
++      if (at == -2) { const char* e = getenv("DIVA_BATCH_AT"); at = e ? atol(e) : -1; }
++      seen++;
++      if (at >= 0 && (long)seen >= at && left > 0) { left--;
++          char line[1600]; int n = snprintf(line, sizeof line, "[BATCH] flip#%lu buf=%u n=%u:", seen, buffer_id, s_d3d.draw_count);
++          u32 i = 0;
++          while (i < s_d3d.draw_count && i < MAX_DRAWS && n < (int)sizeof line - 40) {
++              u32 j = i;
++              while (j < s_d3d.draw_count && j < MAX_DRAWS &&
++                     s_d3d.draws[j].is_clear == s_d3d.draws[i].is_clear &&
++                     s_d3d.draws[j].rt_off == s_d3d.draws[i].rt_off) j++;
++              n += snprintf(line + n, sizeof line - n, " %c%ux@%X", s_d3d.draws[i].is_clear ? 'C' : 'D',
++                            j - i, s_d3d.draws[i].rt_off);
++              i = j;
++          }
++          fprintf(stderr, "%s\n", line); } }
++
++}
++
+ static void d3d12_present(void* ud, u32 buffer_id)
+ {
+     (void)ud;
+@@ -6114,6 +6162,7 @@ static void d3d12_present(void* ud, u32 buffer_id)
+      * it would strobe the bare backbuffer clear. Keep accumulating -- the
+      * composite draw that targets the display presents the whole chain, in
+      * order, in one command list. Empty batches still present (boot/idle). */
++    diva_batch_dump(buffer_id);
+     int flip_has_display = (s_d3d.draw_count == 0);
+     for (u32 _i = 0; _i < s_d3d.draw_count && _i < MAX_DRAWS; _i++)
+         if (!s_d3d.draws[_i].is_clear && s_d3d.draws[_i].rt_off == 0) {
+@@ -8063,6 +8112,7 @@ int rsx_d3d12_backend_pump_messages(void)
+ 
+ void rsx_d3d12_backend_present(void)
+ {
++    diva_batch_dump(cellGcmGetCurrentDisplayBufferId());
+     if (blink_dbg())
+         printf("[PRESENT] draws=%u clears_since_last=%u clear_presents=%u\n",
+                s_d3d.draw_count, s_dbg_clears_since_present, s_clear_presents);
 diff --git a/runtime/ppu/ppu_sysprx.cpp b/runtime/ppu/ppu_sysprx.cpp
 index 01ff75c8..34712d97 100644
 --- a/runtime/ppu/ppu_sysprx.cpp

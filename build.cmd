@@ -12,6 +12,8 @@ cmake -S "%ROOT%port" -B "%ROOT%port\build" -G Ninja ^
   -DCMAKE_C_COMPILER=clang-cl -DCMAKE_CXX_COMPILER=clang-cl ^
   -DPS3RECOMP_DIR="%ROOT%ext\ps3recomp" ^
   -DRECOMP_DIR="%ROOT%port\recompiled" ^
+  -DPS3RECOMP_FFMPEG_RUNTIME=ON ^
+  "-DPS3RECOMP_FFMPEG_INCLUDE_DIR=%ROOT%ext\ffmpeg\include" ^
   "-DPORT_SPU_INPUTS=" || exit /b 1
 rem SPU lifting is off for now: both embedded SPU images hold data words in their
 rem text range and fail the strict lift; they run in the SPU interpreter instead.
@@ -19,3 +21,6 @@ rem The lifted PPU sources are ~40 MB each; compiling them all at once exhausts
 rem RAM. BUILD_JOBS defaults to 2 (set it higher on a machine with more memory).
 if "%BUILD_JOBS%"=="" set BUILD_JOBS=2
 cmake --build "%ROOT%port\build" -j %BUILD_JOBS% || exit /b 1
+rem FFmpeg (LGPL shared build in ext\ffmpeg) is loaded at run time for the
+rem game's H.264 movies; its DLLs must sit next to the executable.
+if exist "%ROOT%ext\ffmpeg\bin\avcodec-*.dll" copy /y "%ROOT%ext\ffmpeg\bin\*.dll" "%ROOT%port\build\" >nul
