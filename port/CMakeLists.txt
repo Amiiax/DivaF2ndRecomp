@@ -192,6 +192,7 @@ add_executable(${PROJECT_NAME}
     main.cpp
     stubs.cpp
     port_extension.cpp
+    game_hooks.cpp
     ${PS3RECOMP_SCAFFOLD}
     ${HLE_NID_TABLE}
     ${RECOMP_SOURCES}
