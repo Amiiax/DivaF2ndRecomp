@@ -26,8 +26,87 @@
  * answers those modules instead.
  * -----------------------------------------------------------------------*/
 
+#ifdef DIVA_LIBSRE
+extern "C" void diva_load_libsre(void);
+#endif
+
+/* ---------------------------------------------------------------------------
+ * cellResc helpers the runtime does not implement. The game calls both during
+ * display setup; with them faked as CELL_OK their output structs stayed
+ * unwritten and cellRescSetSrc then received a garbage source (pitch
+ * 17568104, 0x0). Registered from a port-extension start hook, i.e. after
+ * ppu_hle_init, so they win over any default.
+ * -----------------------------------------------------------------------*/
+#include "ppu_memory.h"
+#include "port_extension.h"
+
+extern "C" void ps3_hle_register(unsigned int nid, const char* name, void* handler);
+
+static constexpr uint32_t kRescErrorBadArgument = 0x80210303u;  /* CELL_RESC_ERROR_BAD_ARGUMENT */
+
+/* cellRescVideoOutResolutionId2RescBufferMode(u32 resolutionId, u32* bufferMode) */
+static uint64_t diva_cellRescVideoOutResolutionId2RescBufferMode(uint64_t res_id, uint64_t out_ea,
+                                                                 uint64_t, uint64_t, uint64_t,
+                                                                 uint64_t, uint64_t, uint64_t)
+{
+    uint32_t mode;
+    switch ((uint32_t)res_id) {
+    case 1: mode = 0x8; break;  /* 1080 -> CELL_RESC_1920x1080 */
+    case 2: mode = 0x4; break;  /* 720  -> CELL_RESC_1280x720  */
+    case 4: mode = 0x1; break;  /* 480  -> CELL_RESC_720x480   */
+    case 5: mode = 0x2; break;  /* 576  -> CELL_RESC_720x576   */
+    default: return kRescErrorBadArgument;
+    }
+    if (!(uint32_t)out_ea) return kRescErrorBadArgument;
+    vm_write32((uint32_t)out_ea, mode);
+    return CELL_OK;
+}
+
+/* cellRescGcmSurface2RescSrc(const CellGcmSurface*, CellRescSrc*)
+ *   CellGcmSurface: +0x02 colorFormat u8, +0x08 colorOffset[0], +0x18 colorPitch[0],
+ *                   +0x34 width u16, +0x36 height u16
+ *   CellRescSrc:    +0x0 format u32, +0x4 pitch u32, +0x8 width u16,
+ *                   +0xA height u16, +0xC offset u32 */
+static uint64_t diva_cellRescGcmSurface2RescSrc(uint64_t surf_ea, uint64_t src_ea,
+                                                uint64_t, uint64_t, uint64_t,
+                                                uint64_t, uint64_t, uint64_t)
+{
+    const uint32_t s = (uint32_t)surf_ea, d = (uint32_t)src_ea;
+    if (!s || !d) return kRescErrorBadArgument;
+    const uint32_t format = vm_read8(s + 0x02);
+    const uint32_t offset = vm_read32(s + 0x08);
+    const uint32_t pitch  = vm_read32(s + 0x18);
+    const uint16_t width  = vm_read16(s + 0x34);
+    const uint16_t height = vm_read16(s + 0x36);
+    vm_write32(d + 0x0, format);
+    vm_write32(d + 0x4, pitch);
+    vm_write16(d + 0x8, width);
+    vm_write16(d + 0xA, height);
+    vm_write32(d + 0xC, offset);
+    printf("[diva] cellRescGcmSurface2RescSrc: fmt=%u %ux%u pitch=%u offset=0x%X\n",
+           format, width, height, pitch, offset);
+    return CELL_OK;
+}
+
+static void diva_register_hle(const char*)
+{
+    ps3_hle_register(0xD1CA0503u, "cellRescVideoOutResolutionId2RescBufferMode",
+                     (void*)diva_cellRescVideoOutResolutionId2RescBufferMode);
+    ps3_hle_register(0x01220224u, "cellRescGcmSurface2RescSrc",
+                     (void*)diva_cellRescGcmSurface2RescSrc);
+}
+
+static int s_diva_hle_registered = [] {
+    PortExtensionCallbacks c{};
+    c.start = diva_register_hle;
+    return port_extension_register(&c);
+}();
+
 extern "C" void ps3_load_prx_modules(void)
 {
+#ifdef DIVA_LIBSRE
+    diva_load_libsre();
+#endif
 }
 
 /* ---------------------------------------------------------------------------

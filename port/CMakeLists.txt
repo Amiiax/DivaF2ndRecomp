@@ -172,6 +172,22 @@ elseif(PORT_ENABLE_SPU)
     endif()
 endif()
 
+# Lifted libsre (generated locally from the user's firmware by tools/, never
+# committed). When present, the SPURS LFQueue NIDs run on the real libsre.
+set(DIVA_LIBSRE_DIR "${CMAKE_CURRENT_SOURCE_DIR}/prx_libsre")
+set(DIVA_LIBSRE_SOURCES "")
+if(EXISTS "${DIVA_LIBSRE_DIR}/libsre_recomp.h" AND EXISTS "${DIVA_LIBSRE_DIR}/libsre_image.c")
+    file(GLOB DIVA_LIBSRE_LIFTED CONFIGURE_DEPENDS "${DIVA_LIBSRE_DIR}/libsre_recomp_*.cpp")
+    set(DIVA_LIBSRE_SOURCES
+        prx_libsre_load.cpp
+        "${DIVA_LIBSRE_DIR}/libsre_image.c"
+        "${PS3RECOMP_DIR}/runtime/prx/prx_loader.c"
+        ${DIVA_LIBSRE_LIFTED})
+    message(STATUS "Lifted libsre:   ${DIVA_LIBSRE_DIR}")
+else()
+    message(STATUS "Lifted libsre:   none (SPURS LFQueue stays HLE)")
+endif()
+
 add_executable(${PROJECT_NAME}
     main.cpp
     stubs.cpp
@@ -180,7 +196,11 @@ add_executable(${PROJECT_NAME}
     ${HLE_NID_TABLE}
     ${RECOMP_SOURCES}
     ${SPU_SOURCES}
+    ${DIVA_LIBSRE_SOURCES}
 )
+if(DIVA_LIBSRE_SOURCES)
+    target_compile_definitions(${PROJECT_NAME} PRIVATE DIVA_LIBSRE=1)
+endif()
 
 # The lifted SPU sources use bare #include "spu_context.h". Scope that include
 # directory (and their flags) to those TUs alone: adding it to the whole target

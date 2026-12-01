@@ -17,3 +17,8 @@ ext/PS3Dec/
 port/recompiled/
 ext/rpcs3-src/
 analysis/
+port/prx_libsre/
+port/spu/
+ext/
+*.log
+run.err
