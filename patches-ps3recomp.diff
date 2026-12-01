@@ -52,10 +52,10 @@ index 4929d89c..ec9dce58 100644
  {
      /* `offset` is a GUEST address; write big-endian via vm_write32. */
 diff --git a/libs/video/cellResc.c b/libs/video/cellResc.c
-index 14e50eae..ffb4ffd3 100644
+index 14e50eae..99da9eff 100644
 --- a/libs/video/cellResc.c
 +++ b/libs/video/cellResc.c
-@@ -175,11 +175,53 @@ s32 cellRescSetDsts(u32 displayMode, const CellRescDsts* dsts)
+@@ -175,10 +175,55 @@ s32 cellRescSetDsts(u32 displayMode, const CellRescDsts* dsts)
      return CELL_OK;
  }
  
@@ -94,22 +94,24 @@ index 14e50eae..ffb4ffd3 100644
 +
 +/* SDK ABI: cellRescSetConvertAndFlip(CellGcmContextData* con, s32 idx). The
 + * first argument is the title's gcm context; the source index is the second. */
++volatile u32 g_resc_flip_count = 0;   /* frames presented through RESC (diagnostics) */
++
 +s32 cellRescSetConvertAndFlip(u32 gcmContext, s32 index)
 +{
 +    (void)gcmContext;
      if (!s_initialized)
          return (s32)CELL_RESC_ERROR_NOT_INITIALIZED;
- 
++    g_resc_flip_count++;
++
 +    if (resc_present_src(index)) {
 +        static int n = 0;
 +        if (PS3_LOG_FIRST(n, 4))
 +            printf("[cellResc] SetConvertAndFlip(con=0x%08X src=%d) -> gcm flip\n", gcmContext, index);
 +        return CELL_OK;
 +    }
-+
+ 
      /* This is a real flip, not bookkeeping. A title that presents through RESC
       * -- Virtua Fighter 5 does -- renders into an off-screen surface and asks
-      * RESC to scale it into a display buffer and show it. Tracking a counter
 diff --git a/libs/video/cellResc.h b/libs/video/cellResc.h
 index 1fcd485d..fb4bd895 100644
 --- a/libs/video/cellResc.h

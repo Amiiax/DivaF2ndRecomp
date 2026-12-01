@@ -56,10 +56,26 @@ static DWORD WINAPI thread_dump_proc(LPVOID arg)
     return 0;
 }
 
+/* DIVA_FPS=1: frames presented per second (RESC flips), every 5 seconds. */
+extern "C" volatile uint32_t g_resc_flip_count;
+static DWORD WINAPI fps_proc(LPVOID)
+{
+    uint32_t last = g_resc_flip_count;
+    for (int t = 5;; t += 5) {
+        Sleep(5000);
+        const uint32_t now = g_resc_flip_count;
+        fprintf(stderr, "[diva] t=%ds fps=%.1f (flips=%u)\n", t, (now - last) / 5.0, now);
+        fflush(stderr);
+        last = now;
+    }
+}
+
 static void diag_start(const char*)
 {
     if (const char* d = getenv("DIVA_THREADDUMP"))
         CreateThread(nullptr, 0, thread_dump_proc, (LPVOID)d, 0, nullptr);
+    if (getenv("DIVA_FPS"))
+        CreateThread(nullptr, 0, fps_proc, nullptr, 0, nullptr);
 }
 
 static int s_diag_registered = [] {
