@@ -25,3 +25,5 @@ run.err
 pad.txt
 game.pid
 gamedata/
+batch.txt
+cap.txt
