@@ -1,5 +1,7 @@
 <div align="center">
 
+<img src="assets/icon.png" width="140" alt="DivaF2ndRecomp icon">
+
 # DivaF2ndRecomp
 
 ### Hatsune Miku: Project DIVA F 2nd, running natively on Windows

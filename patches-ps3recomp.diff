@@ -502,7 +502,7 @@ index 246ca166..ed0a3134 100644
      u32 shader_control;       /* SET_SHADER_CONTROL (0x40 = 32-bit colour exports) */
      u32 fragment_program_addr;
 diff --git a/libs/video/rsx_d3d12_backend.c b/libs/video/rsx_d3d12_backend.c
-index 90238150..ab86a4b5 100644
+index 90238150..52eff97e 100644
 --- a/libs/video/rsx_d3d12_backend.c
 +++ b/libs/video/rsx_d3d12_backend.c
 @@ -37,7 +37,7 @@
@@ -1205,7 +1205,7 @@ index 90238150..ab86a4b5 100644
          static int s_skipped_nontri = 0;
          if (s_skipped_nontri < 3) {
              printf("[D3D12] draw_arrays: skipping prim=%u (needs index conversion)\n",
-@@ -7549,6 +7899,142 @@ static void d3d12_draw_indexed(void* ud, u32 primitive, u32 first, u32 count)
+@@ -7549,6 +7899,170 @@ static void d3d12_draw_indexed(void* ud, u32 primitive, u32 first, u32 count)
            if (((++n) % 20000) == 0)
                printf("[backend] indexed callbacks=%lld (prim=%u count=%u)\n", n, primitive, count), fflush(stdout); } }
      (void)ud;
@@ -1294,26 +1294,40 @@ index 90238150..ab86a4b5 100644
 +     * sign of (object-space face normal . vertex normal a2), and the winding
 +     * after CPU skinning (rows c[40+i..42+i]) and projection (c[332..335]).
 +     * Prints counts and the object-space y range of each class. */
-+    { static long wr = -2; static u32 wn = 0; static int left = 3; static unsigned seen = 0;
++    { static long wr = -2; static u32 wn = 0, wfp = 0; static int left = 3; static unsigned seen = 0;
 +      if (wr == -2) { const char* e = getenv("DIVA_WIND"); wr = -1;
-+          if (e) { char* q; wr = (long)strtoul(e, &q, 16); if (*q == ':') wn = (u32)strtoul(q + 1, NULL, 10); } }
++          if (e) { char* q; wr = (long)strtoul(e, &q, 16);
++                   if (*q == ':') { wn = (u32)strtoul(q + 1, &q, 10);
++                                    if (*q == ':') wfp = (u32)strtoul(q + 1, NULL, 16); } } }
 +      const rsx_state* st = s_d3d.current_rsx_state;
-+      if (wr > 0 && st && first == 0 && (long)st->textures[0].image_rect == wr && left > 0 && (seen++ % 100) == 0) {
++      /* Optional third field: only draws using that fragment program. */
++      if (wr > 0 && st && first == 0 && (long)st->textures[0].image_rect == wr && left > 0 &&
++          (!wfp || st->shader_program == wfp) && (seen++ % 100) == 0) {
 +          left--;
 +          int pos = 0, neg = 0, spos = 0, sneg = 0; float ny0 = 1e9f, ny1 = -1e9f, py0 = 1e9f, py1 = -1e9f;
 +          float sy0[2] = {1e9f, 1e9f}, sy1[2] = {-1e9f, -1e9f};
 +          int cross[2][2] = {{0,0},{0,0}};
++          static int bh[2][512];            /* dominant bone of vertex 0, by screen winding */
++          memset(bh, 0, sizeof bh);
 +          for (u32 t = 0; t + 2 < wn; t += 3) {
++              int domb = -1, facev = 0;
 +              float P[3][4], N[3][4], S[3][4];
 +              for (int k = 0; k < 3; k++) { u32 ix = read_guest_index(st, t + k); float b[4], w[4];
 +                  rsx_fetch_attrib(st, 0, ix, P[k]); rsx_fetch_attrib(st, 2, ix, N[k]);
 +                  rsx_fetch_attrib(st, 15, ix, b); rsx_fetch_attrib(st, 1, ix, w);
-+                  float o[3] = {0,0,0};
++                  if (k == 0) { int bj = 0; for (int j = 1; j < 4; j++) if (w[j] > w[bj]) bj = j;
++                                domb = (int)b[bj]; }
++                  float o[3] = {0,0,0}, on[3] = {0,0,0};
 +                  for (int j = 0; j < 4; j++) { if (w[j] == 0.0f) continue; int i = (int)b[j];
 +                      for (int r = 0; r < 3; r++) { const float* c = st->vertex_constants[(40 + i + r) & 511];
-+                          o[r] += w[j] * (c[0]*P[k][0] + c[1]*P[k][1] + c[2]*P[k][2] + c[3]); } }
++                          o[r] += w[j] * (c[0]*P[k][0] + c[1]*P[k][1] + c[2]*P[k][2] + c[3]);
++                          on[r] += w[j] * (c[0]*N[k][0] + c[1]*N[k][1] + c[2]*N[k][2]); } }
 +                  for (int r = 0; r < 4; r++) { const float* c = st->vertex_constants[332 + r];
-+                      S[k][r] = c[0]*o[0] + c[1]*o[1] + c[2]*o[2] + c[3]; } }
++                      S[k][r] = c[0]*o[0] + c[1]*o[1] + c[2]*o[2] + c[3]; }
++                  /* Facing: does the skinned normal point toward the camera (view depth w shrinks)? */
++                  { const float* c = st->vertex_constants[335]; const float e = 0.01f;
++                    float w1 = c[0]*(o[0]+e*on[0]) + c[1]*(o[1]+e*on[1]) + c[2]*(o[2]+e*on[2]) + c[3];
++                    facev += (w1 < S[k][3]) ? 1 : -1; } }
 +              float e1[3] = {P[1][0]-P[0][0], P[1][1]-P[0][1], P[1][2]-P[0][2]};
 +              float e2[3] = {P[2][0]-P[0][0], P[2][1]-P[0][1], P[2][2]-P[0][2]};
 +              float fn[3] = {e1[1]*e2[2]-e1[2]*e2[1], e1[2]*e2[0]-e1[0]*e2[2], e1[0]*e2[1]-e1[1]*e2[0]};
@@ -1330,6 +1344,20 @@ index 90238150..ab86a4b5 100644
 +              float syc = (sy[0] + sy[1] + sy[2]) / 3.0f;
 +              if (syc < sy0[sp]) sy0[sp] = syc; if (syc > sy1[sp]) sy1[sp] = syc;
 +              cross[op][sp]++;
++              { static int fx[2][2]; static float fy0[2][2], fy1[2][2];
++                if (t == 0) { memset(fx, 0, sizeof fx); for (int q = 0; q < 4; q++) { fy0[q>>1][q&1] = 1e9f; fy1[q>>1][q&1] = -1e9f; } }
++                const int fc = facev > 0; fx[fc][sp]++;
++                if (syc < fy0[fc][sp]) fy0[fc][sp] = syc; if (syc > fy1[fc][sp]) fy1[fc][sp] = syc;
++                if (t + 5 >= wn) fprintf(stderr, "[WIND] facing-camera: scr-=%d (y %g..%g) scr+=%d (y %g..%g) | facing-away: scr-=%d (y %g..%g) scr+=%d (y %g..%g)%c",
++                                         fx[1][0], fy0[1][0], fy1[1][0], fx[1][1], fy0[1][1], fy1[1][1],
++                                         fx[0][0], fy0[0][0], fy1[0][0], fx[0][1], fy0[0][1], fy1[0][1], 10); }
++              if (domb >= 0 && domb < 512) bh[sp][domb]++;
++          }
++          for (int bi = 0; bi < 512; bi++) if (bh[0][bi] || bh[1][bi]) {
++              const float* r0 = st->vertex_constants[(40 + bi) & 511]; const float* r1 = st->vertex_constants[(41 + bi) & 511];
++              const float* r2 = st->vertex_constants[(42 + bi) & 511];
++              float det = r0[0]*(r1[1]*r2[2]-r1[2]*r2[1]) - r0[1]*(r1[0]*r2[2]-r1[2]*r2[0]) + r0[2]*(r1[0]*r2[1]-r1[1]*r2[0]);
++              fprintf(stderr, "[WIND]   dom bone %3d: screen cw=%d ccw=%d det=%g%c", bi, bh[0][bi], bh[1][bi], det, 10);
 +          }
 +          /* Bone matrices (3x3 part) with a negative determinant: a mirror. */
 +          for (int i = 0; i < 426; i += 3) {
@@ -1348,7 +1376,7 @@ index 90238150..ab86a4b5 100644
      static int log_count = 0;
      if (log_count < 8) {
          printf("[D3D12] draw_indexed(prim=%u, first=%u, count=%u)\n",
-@@ -7568,14 +8054,50 @@ static void d3d12_draw_indexed(void* ud, u32 primitive, u32 first, u32 count)
+@@ -7568,14 +8082,50 @@ static void d3d12_draw_indexed(void* ud, u32 primitive, u32 first, u32 count)
      const long long vs_t0 = vs_begin_indexed(s_d3d.current_rsx_state, primitive, first, count);
      int ix_used = 0, ix_cont = 0;
      const u32 ib0 = s_d3d.vp_ib_offset;
@@ -1401,7 +1429,7 @@ index 90238150..ab86a4b5 100644
      else if (primitive == RSX_PRIMITIVE_TRIANGLE_STRIP) emitted = upload_strip_vp_indexed(s_d3d.current_rsx_state, first, count, 0);
      else if (primitive == RSX_PRIMITIVE_TRIANGLE_FAN ||
               primitive == RSX_PRIMITIVE_POLYGON)        emitted = upload_strip_vp_indexed(s_d3d.current_rsx_state, first, count, 1);
-@@ -7770,6 +8292,14 @@ static void d3d12_bind_texture(void* ud, u32 unit, const rsx_texture_state* tex)
+@@ -7770,6 +8320,14 @@ static void d3d12_bind_texture(void* ud, u32 unit, const rsx_texture_state* tex)
      /* VP path: record the latest bound texture (any supported format) so draws
       * can carry it per-draw. Location bits (format[1:0]): 1 = LOCAL, 2 = MAIN. */
      extern u32 cellGcmResolveLocated(int local, u32 offset);
@@ -1416,7 +1444,7 @@ index 90238150..ab86a4b5 100644
      if (unit < 16 &&
          (base_fmt == 0x81 /* B8 */ || base_fmt == 0x85 /* A8R8G8B8 */ ||
           base_fmt == 0x8B /* G8B8: LBP's font atlas */ ||
-@@ -7821,7 +8351,8 @@ static void d3d12_bind_texture(void* ud, u32 unit, const rsx_texture_state* tex)
+@@ -7821,7 +8379,8 @@ static void d3d12_bind_texture(void* ud, u32 unit, const rsx_texture_state* tex)
                  }
              } }
            s_d3d.cur_texs[unit].off = _r; }
@@ -1426,7 +1454,7 @@ index 90238150..ab86a4b5 100644
          s_d3d.cur_texs[unit].w = width; s_d3d.cur_texs[unit].h = height;
          s_d3d.cur_texs[unit].fmt = format;   /* full byte: LN(0x20)/UN(0x40) kept */
          s_d3d.cur_texs[unit].ctrl1 = tex->control1;
-@@ -8017,6 +8548,7 @@ void rsx_d3d12_backend_shutdown(void)
+@@ -8017,6 +8576,7 @@ void rsx_d3d12_backend_shutdown(void)
      if (!s_d3d.initialized) return;
  
      wait_for_gpu();
@@ -1434,7 +1462,7 @@ index 90238150..ab86a4b5 100644
  
      /* Release D3D12 resources */
      if (s_d3d.vertex_buffer) {
-@@ -8063,6 +8595,7 @@ int rsx_d3d12_backend_pump_messages(void)
+@@ -8063,6 +8623,7 @@ int rsx_d3d12_backend_pump_messages(void)
  
  void rsx_d3d12_backend_present(void)
  {
@@ -1442,7 +1470,7 @@ index 90238150..ab86a4b5 100644
      if (blink_dbg())
          printf("[PRESENT] draws=%u clears_since_last=%u clear_presents=%u\n",
                 s_d3d.draw_count, s_dbg_clears_since_present, s_clear_presents);
-@@ -8178,7 +8711,7 @@ void rsx_d3d12_backend_present(void)
+@@ -8178,7 +8739,7 @@ void rsx_d3d12_backend_present(void)
  #include <ps3emu/ps3types.h>   /* u32 (header includes above are inside the _WIN32 guard) */
  #include <stdio.h>
  
