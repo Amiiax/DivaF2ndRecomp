@@ -22,3 +22,5 @@ port/spu/
 ext/
 *.log
 run.err
+pad.txt
+game.pid
