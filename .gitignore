@@ -38,3 +38,24 @@ __pycache__/
 build.log
 run.log
 /DivaF2nd.exe
+# Local working files (kept on disk, not published)
+todo.txt
+assets/cover.png
+docs/reference/
+port/config.toml
+port/README.md
+port/tests/
+tools/__pycache__/
+tools/Capture-Burst.ps1
+tools/Capture-Window.ps1
+tools/Hide-Probe.ps1
+tools/List-Ps3Imports.ps1
+tools/Pad-Step.ps1
+tools/Launch.ps1
+tools/argb2png.py
+tools/dxt2png.py
+tools/ppcdis.py
+tools/resolve_nids.py
+duck_fp.hlsl
+dbg.txt
+hide.txt

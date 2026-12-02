@@ -59,8 +59,6 @@ set SPU_ALLOW_DATA_WORDS=1
 .venv\Scripts\python %T%\build_spu_workloads.py --input %ELF% --lifted port\spu --out port\spu\spu_workloads.c --constructor
 ```
 
-`tools/resolve_nids.py` names the imports ps3recomp's NID database does not know.
-
 ## 5. libsre from your firmware
 
 The game's file system (FIOS) feeds an SPU task through SPURS lock-free queues
@@ -94,9 +92,9 @@ All are environment variables read by the port or the runtime:
 | Variable | Effect |
 | --- | --- |
 | `DIVA_FPS=1` | Print the frame rate every 5 s |
-| `PAD_FILE=<path>` | Press the button mask written to that file (`tools/Pad-Step.ps1`) |
+| `PAD_FILE=<path>` | Press the button mask written to that file |
 | `DIVA_BATCH_FILE=<path>` | Print the next frame's draw list when the file appears |
 | `DIVA_HIDE_FILE=<path>` | Skip draws: indices, `tHEX` (texture) or `fHEX` (fragment program) |
-| `DIVA_MEMDUMP_FILE=<path>` | Dump RSX memory ranges listed in the file (`tools/dxt2png.py` decodes textures) |
+| `DIVA_MEMDUMP_FILE=<path>` | Dump RSX memory ranges listed in the file |
 | `FP_SHOW=<expr>` + `FP_TEX_FP=<hex>` | Replace a fragment program's colour with an HLSL expression |
 | `CULL_OFF=1` | Draw everything double-sided (on by default in `run.cmd`) |

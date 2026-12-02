@@ -44,7 +44,6 @@ and compiled into a native Windows program, with the PS3 system libraries reimpl
 | Opening movie | Plays |
 | Home menu cubes | Icons missing |
 
-The full list is in [todo.txt](todo.txt).
 
 <br>
 
