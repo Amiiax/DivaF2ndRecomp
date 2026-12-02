@@ -19,6 +19,7 @@ HOOKS = [
     "func_0037A46C",  # movie player: pick the picture to show at a time (trace)
     "func_003772E0",  # movie clock: add a timeline entry (trace)
     "func_003776E0",  # movie clock: update from "now" (trace)
+    "func_00376E44",  # movie renderer: gates for picking a picture (trace)
 ]
 
 

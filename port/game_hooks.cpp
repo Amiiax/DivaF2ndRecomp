@@ -97,3 +97,27 @@ void func_00682F30(ppu_context* ctx)
     fflush(stderr);
     func_00682F30_lifted(ctx);
 }
+
+/* Movie renderer (0x376E44, task ctrl 0x377A70 on obj = 0xEC7E70). Picks a
+ * picture only when the player state (obj+0x3C, from player vtable[2]) is 1 or
+ * 2 and at least 16.67 ms (in ns) separate obj+0x58 (now) and obj+0x60 (prev).
+ * The opening's pictures all carry frame tag 0 (opening.avc has no SEI frame
+ * numbers) and the clock value obj+0x6C stays 0, so they match -- if the movie
+ * stays black, one of these gates is closed. DIVA_MOVIE_TRACE=1. */
+void func_00376E44_lifted(ppu_context* ctx);
+void func_00376E44(ppu_context* ctx)
+{
+    static unsigned n = 0;
+    const uint32_t obj = (uint32_t)ctx->gpr[3];
+    func_00376E44_lifted(ctx);
+    if (movie_trace_on() && (n < 40 || n % 300 == 0)) {
+        auto rd = [](uint32_t a) { return (uint32_t)vm_base[a] << 24 | (uint32_t)vm_base[a + 1] << 16 |
+                                          (uint32_t)vm_base[a + 2] << 8 | vm_base[a + 3]; };
+        auto rd64 = [&](uint32_t a) { return (unsigned long long)rd(a) << 32 | rd(a + 4); };
+        fprintf(stderr, "[movie] render #%u (obj=0x%08X) player=0x%X state=%d now=%llu prev=%llu"
+                        " 6c=%u picked=%u shown=%u\n",
+                n, obj, rd(obj + 0x40), (int)rd(obj + 0x3c), rd64(obj + 0x58), rd64(obj + 0x60),
+                rd(obj + 0x6c), vm_base[obj + 0x85], vm_base[obj + 0x84]);
+    }
+    n++;
+}
