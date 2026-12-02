@@ -5,6 +5,7 @@
  */
 #include <cstdint>
 #include <cstdio>
+#include <cstdlib>
 
 #include "ppu_recomp.h"
 
@@ -17,6 +18,67 @@ static void guest_cstr(uint32_t ea, char* out, size_t cap)
     if (ea && vm_base)
         for (; i + 1 < cap && vm_base[ea + i]; i++) out[i] = (char)vm_base[ea + i];
     out[i] = 0;
+}
+
+/* Movie player (0x37A46C): choose the picture to display for time r5
+ * (obj r3). DIVA_MOVIE_TRACE=1 logs callers, time and result. */
+void func_0037A46C_lifted(ppu_context* ctx);
+void func_0037A46C(ppu_context* ctx)
+{
+    static int on = -1;
+    if (on < 0) on = getenv("DIVA_MOVIE_TRACE") ? 1 : 0;
+    static unsigned n = 0;
+    const unsigned long long lr = ctx->lr, r4 = ctx->gpr[4], r5 = ctx->gpr[5];
+    const uint32_t obj = (uint32_t)ctx->gpr[3];
+    func_0037A46C_lifted(ctx);
+    if (on && (n < 40 || n % 300 == 0)) {
+        auto rd = [](uint32_t a) { return (uint32_t)vm_base[a] << 24 | (uint32_t)vm_base[a + 1] << 16 |
+                                          (uint32_t)vm_base[a + 2] << 8 | vm_base[a + 3]; };
+        fprintf(stderr, "[movie] #%u pick(obj=0x%08X r4=0x%llX time=0x%llX) lr=0x%llX -> r3=0x%llX"
+                        " | 264=%u 260=%u 25c=%u 284=%u 278=%u 28c=%u 1a0=0x%X 16c=%u 168=%u 17c=%u\n",
+                n, obj, r4, r5, lr, (unsigned long long)ctx->gpr[3],
+                rd(obj + 0x264), rd(obj + 0x260), rd(obj + 0x25c), rd(obj + 0x284), rd(obj + 0x278),
+                rd(obj + 0x28c), rd(obj + 0x1a0), rd(obj + 0x16c), rd(obj + 0x168), rd(obj + 0x17c));
+    }
+    n++;
+}
+
+/* Movie clock (DIVA_MOVIE_TRACE=1). 0x3772E0 adds a timeline entry
+ * {value, type, time}; 0x3776E0(obj, now) sets obj+0x6C from the entries
+ * whose time has passed. */
+static int movie_trace_on(void)
+{
+    static int on = -1;
+    if (on < 0) on = getenv("DIVA_MOVIE_TRACE") ? 1 : 0;
+    return on;
+}
+
+void func_003772E0_lifted(ppu_context* ctx);
+void func_003772E0(ppu_context* ctx)
+{
+    static unsigned n = 0;
+    if (movie_trace_on() && n++ < 60)
+        fprintf(stderr, "[movie] add-entry(obj=0x%08llX r4=0x%llX r5=0x%llX r6=0x%llX) lr=0x%llX\n",
+                (unsigned long long)ctx->gpr[3], (unsigned long long)ctx->gpr[4],
+                (unsigned long long)ctx->gpr[5], (unsigned long long)ctx->gpr[6],
+                (unsigned long long)ctx->lr);
+    func_003772E0_lifted(ctx);
+}
+
+void func_003776E0_lifted(ppu_context* ctx);
+void func_003776E0(ppu_context* ctx)
+{
+    static unsigned n = 0;
+    const uint32_t obj = (uint32_t)ctx->gpr[3];
+    const unsigned long long now = ctx->gpr[4], lr = ctx->lr;
+    func_003776E0_lifted(ctx);
+    if (movie_trace_on() && (n < 20 || n % 300 == 0)) {
+        auto rd = [](uint32_t a) { return (uint32_t)vm_base[a] << 24 | (uint32_t)vm_base[a + 1] << 16 |
+                                          (uint32_t)vm_base[a + 2] << 8 | vm_base[a + 3]; };
+        fprintf(stderr, "[movie] clock #%u (obj=0x%08X now=%llu) lr=0x%llX -> 6c=%u 70=%u table=[0x%X,0x%X)\n",
+                n, obj, now, lr, rd(obj + 0x6c), rd(obj + 0x70), rd(obj + 0x78), rd(obj + 0x7c));
+    }
+    n++;
 }
 
 /* Game fatal error (0x682F30): fputs(r3), fputs(r4 if non-null), fputs(suffix),

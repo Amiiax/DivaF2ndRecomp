@@ -16,6 +16,9 @@ RECOMP = ROOT / "port" / "recompiled"
 # Keep in sync with port/game_hooks.cpp.
 HOOKS = [
     "func_00682F30",  # game fatal error: fputs(msg1), fputs(msg2), abort()
+    "func_0037A46C",  # movie player: pick the picture to show at a time (trace)
+    "func_003772E0",  # movie clock: add a timeline entry (trace)
+    "func_003776E0",  # movie clock: update from "now" (trace)
 ]
 
 

@@ -34,10 +34,29 @@ index a21adb80..b2044ffa 100644
              const long long due = q0.QuadPart +
                  (long long)(blocks * CELL_AUDIO_BLOCK_SAMPLES * qf.QuadPart / CELL_AUDIO_SAMPLE_RATE);
 diff --git a/libs/codec/cellVdec.c b/libs/codec/cellVdec.c
-index 7e222c92..87c7e91e 100644
+index 7e222c92..45cc08e1 100644
 --- a/libs/codec/cellVdec.c
 +++ b/libs/codec/cellVdec.c
-@@ -103,6 +103,11 @@ static void vdec_notify(u32 slot, u32 msg_type, s32 msg_data)
+@@ -80,9 +80,18 @@ typedef struct {
+     u32 picsDecoded;    /* pictures the decoder has given back, this sequence */
+     u64 lastAuMs;       /* when the last AU arrived (idle drain) */
+     int idleDrained;    /* the idle drain already ran since that AU */
++    /* AUs accepted while the picture queue was full. lv2's decoder never
++     * refuses an AU: it queues it and sends AUDONE once it has decoded it,
++     * which waits for the title to take pictures. Answering BUSY instead
++     * left Project DIVA F 2nd's feeder -- which ignores the return value and
++     * waits for AUDONE -- blocked for good on its 19th AU. The bytes are
++     * copied because the title may reuse its AU buffer once AUDONE arrives. */
++    struct { CellVdecAuInfo au; u8* data; } pend[VDEC_AU_RING];
++    u32 pendHead, pendCount;
+ } VdecSlot;
+ 
+ static VdecSlot s_vdec[MAX_VDEC];
++static void vdec_service_pending(u32 slot);
+ 
+ /* The handle the guest sees is the slot index plus one, never 0: some
+  * titles treat a 0 handle as "no decoder open".
+@@ -103,6 +112,11 @@ static void vdec_notify(u32 slot, u32 msg_type, s32 msg_data)
  {
      if (slot >= MAX_VDEC || !s_vdec[slot].in_use) return;
      const VdecSlot* v = &s_vdec[slot];
@@ -49,7 +68,70 @@ index 7e222c92..87c7e91e 100644
      if (!v->cbFunc || !g_ps3_guest_caller) return;
      g_ps3_guest_caller(v->cbFunc, (u64)VDEC_HANDLE_OF(slot), (u64)msg_type,
                         (u64)(s64)msg_data, (u64)v->cbArg, 0, 0, 0, 0);
-@@ -522,9 +527,42 @@ static void vdec_write_pic_type(CellVdecHandle handle, const VdecPic* q)
+@@ -117,6 +131,12 @@ static void vdec_queue_clear(VdecSlot* v)
+     for (u32 i = 0; i < v->qCount; i++)
+         free(v->queue[(v->qHead + i) % VDEC_QUEUE].yuv);
+     v->qHead = v->qCount = 0;
++    for (u32 i = 0; i < v->pendCount; i++) {
++        const u32 k = (v->pendHead + i) % VDEC_AU_RING;
++        free(v->pend[k].data);
++        v->pend[k].data = NULL;
++    }
++    v->pendHead = v->pendCount = 0;
+ }
+ 
+ /* vdec_ff_emit_fn: queue a decoded picture under the item of the AU it was
+@@ -372,6 +392,8 @@ s32 cellVdecEndSeq(CellVdecHandle handle)
+     if (handle >= MAX_VDEC || !s_vdec[handle].in_use)
+         return (s32)CELL_VDEC_ERROR_ARG;
+ 
++    /* AUs still waiting for queue room go into the decoder first. */
++    vdec_service_pending(handle);
+     /* Pictures the decoder still holds for reordering come out now, each
+      * with its PICOUT, before SEQDONE. */
+     VDEC_LOCK();
+@@ -417,16 +439,34 @@ s32 cellVdecDecodeAu(CellVdecHandle handle, s32 mode, const CellVdecAuInfo* auIn
+      * VDEC_TRACE, or PS3_VERBOSE. */
+     { static int s_log = -1;
+       if (s_log < 0) s_log = (getenv("VDEC_TRACE") || ps3_log_verbose()) ? 1 : 0;
+-      if (s_log)
+-          printf("[cellVdec] DecodeAu(handle=%u, addr=0x%X, size=%u, pts=%llu)\n",
+-                 (u32)VDEC_HANDLE_OF(handle), au.startAddr, au.size,
+-                 (unsigned long long)au.pts); }
++      if (s_log) {
++          printf("[cellVdec] DecodeAu(handle=%u, mode=%d, addr=0x%X, size=%u, pts=%llu, userData=0x%llX) raw:",
++                 (u32)VDEC_HANDLE_OF(handle), mode, au.startAddr, au.size,
++                 (unsigned long long)au.pts, (unsigned long long)au.userData);
++          for (u32 o = 0; o < 0x28; o += 4) printf(" %08X", vm_read32(au_ea + o));
++          printf("\n");
++      } }
+ 
+     if (v->ff) {
+         VDEC_LOCK();
+-        if (v->qCount >= VDEC_BUSY_AT) {
++        if (v->qCount >= VDEC_BUSY_AT || v->pendCount) {
++            /* Queue it; AUDONE goes out when it is decoded (vdec_service_pending). */
++            if (v->pendCount >= VDEC_AU_RING) {
++                VDEC_UNLOCK();
++                return (s32)CELL_VDEC_ERROR_BUSY;
++            }
++            const u32 slot_i = (v->pendHead + v->pendCount) % VDEC_AU_RING;
++            v->pend[slot_i].au = au;
++            v->pend[slot_i].data = NULL;
++            if (au.size) {
++                v->pend[slot_i].data = (u8*)malloc(au.size);
++                if (v->pend[slot_i].data) memcpy(v->pend[slot_i].data, vm_ptr8(au.startAddr), au.size);
++            }
++            v->pendCount++;
++            v->lastAuMs = vdec_now_ms();
++            v->idleDrained = 0;
+             VDEC_UNLOCK();
+-            return (s32)CELL_VDEC_ERROR_BUSY;  /* title must take pictures */
++            return CELL_OK;
+         }
+         v->auCount++;
+         v->aus[v->auCount % VDEC_AU_RING] = au;
+@@ -522,9 +562,42 @@ static void vdec_write_pic_type(CellVdecHandle handle, const VdecPic* q)
      u32 info = VDEC_INFO_EA(handle);
      int t = q->pictType;
      if (s_vdec[handle].codecType == CELL_VDEC_CODEC_TYPE_AVC) {
@@ -92,7 +174,7 @@ index 7e222c92..87c7e91e 100644
      } else if (s_vdec[handle].codecType == CELL_VDEC_CODEC_TYPE_MPEG2) {
          /* CellVdecMpeg2Info: +4 aspect_ratio_information, +5 frame_rate_code,
           * +6 progressive_sequence. GoW:A's player paces pictures by
-@@ -556,6 +594,10 @@ s32 cellVdecGetPicItem(CellVdecHandle handle, const CellVdecPicItem** picItem)
+@@ -556,6 +629,10 @@ s32 cellVdecGetPicItem(CellVdecHandle handle, const CellVdecPicItem** picItem)
      if (handle >= MAX_VDEC || !s_vdec[handle].in_use || !out)
          return (s32)CELL_VDEC_ERROR_ARG;
      const VdecSlot* v = &s_vdec[handle];
@@ -103,6 +185,64 @@ index 7e222c92..87c7e91e 100644
      if (v->ff) {
          VDEC_LOCK();
          if (!v->qCount) {
+@@ -596,8 +673,10 @@ static s32 vdec_take_picture(VdecSlot* v, u32 dst, u32 type, u32 matrix, u8 alph
+       if (s_pl < 0) s_pl = getenv("VDEC_PICLOG") ? 1 : 0;
+       s_n++;
+       if (s_pl && (s_n <= 16 || s_n % 1000 == 0 || v->auCount < s_n + 4))
+-          printf("[cellVdec] GetPicture #%u (AUs %u) %ux%u type=%u matrix=%u alpha=%u -> 0x%08X\n",
+-                 s_n, v->auCount, q->item.width, q->item.height, type, matrix, alpha, dst); }
++          printf("[cellVdec] GetPicture #%u (AUs %u) %ux%u type=%u matrix=%u alpha=%u -> 0x%08X auNum=%u pts=%llu userData=0x%llX\n",
++                 s_n, v->auCount, q->item.width, q->item.height, type, matrix, alpha, dst,
++                 q->item.auNum, (unsigned long long)q->item.pts,
++                 (unsigned long long)q->item.userData); }
+     if (dst)                                           /* NULL: a skip */
+         vdec_store_picture(dst, q->yuv, q->item.width, q->item.height,
+                            type, matrix, alpha);
+@@ -606,6 +685,36 @@ static s32 vdec_take_picture(VdecSlot* v, u32 dst, u32 type, u32 matrix, u8 alph
+     return CELL_OK;
+ }
+ 
++/* Decode AUs that were accepted while the picture queue was full, as far as
++ * the queue now has room, and send their AUDONE / PICOUT. Called after the
++ * title takes a picture. */
++static void vdec_service_pending(u32 slot)
++{
++    VdecSlot* v = &s_vdec[slot];
++    for (;;) {
++        VDEC_LOCK();
++        if (!v->in_use || !v->ff || !v->pendCount || v->qCount >= VDEC_BUSY_AT) {
++            VDEC_UNLOCK();
++            return;
++        }
++        const u32 i = v->pendHead;
++        v->pendHead = (v->pendHead + 1) % VDEC_AU_RING;
++        v->pendCount--;
++        CellVdecAuInfo au = v->pend[i].au;
++        u8* data = v->pend[i].data;
++        v->pend[i].data = NULL;
++        v->auCount++;
++        v->aus[v->auCount % VDEC_AU_RING] = au;
++        v->newPics = 0;
++        if (au.size && data)
++            vdec_ff_decode(v->ff, data, au.size, v->auCount, vdec_on_picture, v);
++        VDEC_UNLOCK();
++        free(data);
++        vdec_notify(slot, CELL_VDEC_MSG_TYPE_AUDONE, CELL_OK);
++        vdec_notify_new_pics(slot);
++    }
++}
++
+ s32 cellVdecGetPicture(CellVdecHandle handle, const void* format, void* outBuff)
+ {
+     handle = VDEC_SLOT_OF(handle);
+@@ -618,6 +727,7 @@ s32 cellVdecGetPicture(CellVdecHandle handle, const void* format, void* outBuff)
+         s32 rc = vdec_take_picture(v, dst, vm_read32(fmt_ea + 0),
+                                    vm_read32(fmt_ea + 4), vm_read8(fmt_ea + 8));
+         VDEC_UNLOCK();
++        if (rc == CELL_OK) vdec_service_pending(handle);
+         return rc;
+     }
+     if (!v->hasPic)
 diff --git a/libs/video/cellGcmSys.c b/libs/video/cellGcmSys.c
 index 4929d89c..ec9dce58 100644
 --- a/libs/video/cellGcmSys.c
@@ -268,7 +408,7 @@ index 246ca166..7a2f3d33 100644
      u32 shader_control;       /* SET_SHADER_CONTROL (0x40 = 32-bit colour exports) */
      u32 fragment_program_addr;
 diff --git a/libs/video/rsx_d3d12_backend.c b/libs/video/rsx_d3d12_backend.c
-index 90238150..63043fcc 100644
+index 90238150..9d87f7e4 100644
 --- a/libs/video/rsx_d3d12_backend.c
 +++ b/libs/video/rsx_d3d12_backend.c
 @@ -2084,12 +2084,36 @@ static u8 gl_blend_op_d3d(u32 e)
@@ -354,7 +494,22 @@ index 90238150..63043fcc 100644
      int flip_has_display = (s_d3d.draw_count == 0);
      for (u32 _i = 0; _i < s_d3d.draw_count && _i < MAX_DRAWS; _i++)
          if (!s_d3d.draws[_i].is_clear && s_d3d.draws[_i].rt_off == 0) {
-@@ -8063,6 +8112,7 @@ int rsx_d3d12_backend_pump_messages(void)
+@@ -7770,6 +7819,14 @@ static void d3d12_bind_texture(void* ud, u32 unit, const rsx_texture_state* tex)
+     /* VP path: record the latest bound texture (any supported format) so draws
+      * can carry it per-draw. Location bits (format[1:0]): 1 = LOCAL, 2 = MAIN. */
+     extern u32 cellGcmResolveLocated(int local, u32 offset);
++    /* TEX_UNSUPPORTED=1: name each texture format this path drops (it draws
++     * untextured), once per format, with where it lives. */
++    { static int on = -1; static u32 seen[16]; static int ns = 0;
++      if (on < 0) on = getenv("TEX_UNSUPPORTED") ? 1 : 0;
++      if (on) { int k = 0; for (; k < ns; k++) if (seen[k] == base_fmt) break;
++          if (k == ns && ns < 16) { seen[ns++] = base_fmt;
++              fprintf(stderr, "[TEX] format 0x%02X (raw 0x%08X) unit=%u off=0x%X loc=%u %ux%u\n",
++                      base_fmt, format, unit, offset, tex->format & 3, width, height); } } }
+     if (unit < 16 &&
+         (base_fmt == 0x81 /* B8 */ || base_fmt == 0x85 /* A8R8G8B8 */ ||
+          base_fmt == 0x8B /* G8B8: LBP's font atlas */ ||
+@@ -8063,6 +8120,7 @@ int rsx_d3d12_backend_pump_messages(void)
  
  void rsx_d3d12_backend_present(void)
  {

@@ -43,6 +43,9 @@ static DWORD WINAPI thread_dump_proc(LPVOID arg)
             if (t->state != PPU_THREAD_STATE_RUNNING) continue;
             char tag[96];
             snprintf(tag, sizeof tag, "dump tid=%d %s", i + 1, t->name);
+            fprintf(stderr, "[diva] tid=%d %s lr=0x%08llX r3=0x%llX r4=0x%llX r5=0x%llX\n", i + 1, t->name,
+                    (unsigned long long)t->ctx.lr, (unsigned long long)t->ctx.gpr[3],
+                    (unsigned long long)t->ctx.gpr[4], (unsigned long long)t->ctx.gpr[5]);
             ppu_dump_guest_stack(&t->ctx, tag);
         }
         for (int i = 0; i < SYS_MUTEX_MAX; i++) {
