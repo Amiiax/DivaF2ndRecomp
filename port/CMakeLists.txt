@@ -347,3 +347,16 @@ if(APPLE)
         "-framework AppKit" "-framework Metal" "-framework QuartzCore" "-framework IOSurface")
     install(TARGETS ${PROJECT_NAME}_window RUNTIME DESTINATION bin)
 endif()
+
+# ---------------------------------------------------------------------------
+# DivaF2nd.exe: double-click launcher (run.cmd's settings, no console window).
+# build.cmd copies it to the repository root, where it looks for the game.
+# ---------------------------------------------------------------------------
+if(WIN32)
+    add_executable(DivaF2nd WIN32 launcher/launcher.c app.rc)
+    target_compile_definitions(DivaF2nd PRIVATE UNICODE _UNICODE)
+    target_link_libraries(DivaF2nd PRIVATE user32)
+    if(MSVC)
+        target_link_options(DivaF2nd PRIVATE /ENTRY:wWinMainCRTStartup)
+    endif()
+endif()

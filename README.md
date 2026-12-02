@@ -57,8 +57,14 @@ In PowerShell, from the repository root:
 ```bat
 powershell -ExecutionPolicy Bypass -File tools\Setup.ps1 -Iso <your BLUS-31431 dump> -InstallTools
 build.cmd
-run.cmd
 ```
+
+<img src="assets/icon.png" width="48" align="left" alt="DivaF2nd.exe icon">
+
+Then double-click **`DivaF2nd.exe`** at the repository root to play. `build.cmd` puts it there; it
+starts the game with the right settings and no console window, and writes the game's output to
+`run.log` / `run.err`. `run.cmd` does the same from a terminal, with the output on screen.
+<br clear="left">
 
 `tools\Setup.ps1` installs the missing tools with winget and extracts your disc. It downloads
 RPCS3 (used as a decryption tool only) and Sony's official PS3 system update, then generates
@@ -124,7 +130,7 @@ No. The game's code is compiled to native x64 ahead of time. The PS3 operating s
 <summary><b>My PC shut down while the game was running.</b></summary>
 <br>
 
-`run.cmd` runs the game inside a job object limited to 50 % of the CPU (`PS3_CPU_CAP`) and 6 GB of memory (`PS3_MEM_CAP_MB`), at below-normal priority. This was added after a laptop powered off twice during development. Keep those limits unless you know your machine handles the load.
+`DivaF2nd.exe` and `run.cmd` run the game inside a job object limited to 50 % of the CPU (`PS3_CPU_CAP`) and 6 GB of memory (`PS3_MEM_CAP_MB`), at below-normal priority. This was added after a laptop powered off twice during development. Keep those limits unless you know your machine handles the load.
 </details>
 
 <details>
