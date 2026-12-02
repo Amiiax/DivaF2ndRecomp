@@ -1,8 +1,13 @@
 # Building DivaF2ndRecomp
 
-These are the steps used during development. A single setup script that runs them
-end to end is still to be written (see `todo.txt`). Paths are relative to the
-repository root.
+`tools\Setup.ps1` runs steps 1 to 6 end to end and skips what is already done:
+
+```bat
+powershell -ExecutionPolicy Bypass -File tools\Setup.ps1 -Iso <BLUS31431.iso> [-InstallTools] [-NoFfmpeg] [-Force]
+```
+
+The sections below describe what it does, for a manual setup or when a step fails.
+Paths are relative to the repository root.
 
 ## 1. Tools
 
@@ -37,12 +42,21 @@ git -C ext\ps3recomp apply ..\..\patches-ps3recomp.diff
 
 ## 4. Lift the game
 
-Follow ps3recomp's `docs/GETTING_STARTED.md` to load and lift `EBOOT.elf` into
-`port/recompiled/` (function discovery, imports, then `ppu_lifter.py`). Then apply
-the port's overrides:
+```bat
+set T=ext\ps3recomp\tools
+set ELF=game\PS3_GAME\USRDIR\EBOOT.elf
+.venv\Scripts\python %T%\ppu_loader.py %ELF% -o analysis
+.venv\Scripts\python %T%\find_functions.py %ELF% --seed-json analysis\EBOOT.functions.json --output analysis\functions.json
+.venv\Scripts\python %T%\ppu_lifter.py %ELF% --functions analysis\functions.json --hle-stubs analysis\EBOOT.imports.json --output port\recompiled
+.venv\Scripts\python tools\patch_lift.py
+```
+
+`patch_lift.py` renames the functions the port overrides (`port/game_hooks.cpp`).
+Then lift the two SPU programs embedded in the executable into `port/spu/`:
 
 ```bat
-.venv\Scripts\python tools\patch_lift.py
+set SPU_ALLOW_DATA_WORDS=1
+.venv\Scripts\python %T%\build_spu_workloads.py --input %ELF% --lifted port\spu --out port\spu\spu_workloads.c --constructor
 ```
 
 `tools/resolve_nids.py` names the imports ps3recomp's NID database does not know.

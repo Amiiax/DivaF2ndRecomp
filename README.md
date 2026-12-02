@@ -50,11 +50,18 @@ The full list is in [todo.txt](todo.txt).
 
 The build turns **your** copy of the game into source code on your machine, then compiles it.
 
-> [!WARNING]
-> The one-step setup script is not written yet. The steps below are the ones used during development;
-> they need RPCS3 (as a decryption tool only) and a Sony firmware update file that you download yourself.
+In PowerShell, from the repository root:
 
-See [docs/BUILDING.md](docs/BUILDING.md) for the full sequence.
+```bat
+powershell -ExecutionPolicy Bypass -File tools\Setup.ps1 -Iso <your BLUS-31431 dump> -InstallTools
+build.cmd
+run.cmd
+```
+
+`tools\Setup.ps1` installs the missing tools with winget and extracts your disc. It downloads
+RPCS3 (used as a decryption tool only) and Sony's official PS3 system update, then generates
+the port's sources from your game and firmware. Each finished step is skipped, so you can
+rerun it after a failure. [docs/BUILDING.md](docs/BUILDING.md) explains each step.
 
 ### Requirements
 
