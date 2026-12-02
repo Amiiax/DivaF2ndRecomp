@@ -27,3 +27,13 @@ game.pid
 gamedata/
 batch.txt
 cap.txt
+# Debug scratch files
+hide.txt
+memdump.txt
+duck_fp.hlsl
+fp_dump.hlsl
+vp2_dump.hlsl
+dbg.txt
+__pycache__/
+build.log
+run.log
