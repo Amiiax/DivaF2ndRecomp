@@ -74,6 +74,7 @@ void     ppu_hle_init(void);                  /* firmware import NID -> HLE hand
 void     ppu_sysprx_register(void);           /* boot-critical CRT (sys_initialize_tls, ...) */
 void     ppu_fs_register(void);               /* cellFs over the real game directory */
 void     lv2_init_syscalls(void);             /* the lv2 syscall table */
+void     cellGame_init_from_paramsfo(const char* sfo_path);  /* libs/system/cellGame.c */
 int      ppu_run(uint32_t entry_opd, uint32_t stack_top);
 
 /* This project's own: load whatever real system PRX modules the title needs
@@ -502,6 +503,14 @@ int main(int argc, char** argv)
 
     derive_vfs_root(argv[1]);
     printf("[boot] VFS root: %s\n", ppu_vfs_root);
+    {   /* Title id, category and version from PARAM.SFO. Without it cellGame
+         * reported the placeholder BLES00000, so the game looked for its
+         * install data under BLES00000_CACHE and showed "Installed game data
+         * has been corrupted" on every boot. */
+        char sfo[1100];
+        snprintf(sfo, sizeof sfo, "%s/PS3_GAME/PARAM.SFO", ppu_vfs_root);
+        cellGame_init_from_paramsfo(sfo);
+    }
 
     ppu_recomp_register();   /* lifted function table -> address map */
     ps3_load_prx_modules();  /* this game's lifted system PRX, if it has any */
