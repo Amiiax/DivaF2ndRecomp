@@ -12,6 +12,10 @@ rem Root of the guest filesystem for BOTH file layers (cellFs and sys_fs). Unset
 rem sys_fs resolved /dev_bdvd/... against the current directory, so the save
 rem icon was not found and creating the system data failed.
 set PS3_VFS_ROOT=%ROOT%game
+rem Draw every triangle double-sided. Some character meshes (the upper half of
+rem every face) reach the rasterizer wound the other way, and honouring the
+rem guest back-face culling removed them; root cause still open.
+if "%CULL_OFF%"=="" set CULL_OFF=1
 rem Safety caps (port/main.cpp): the process runs in a job object limited to
 rem PS3_CPU_CAP percent of the machine (default 50) and PS3_MEM_CAP_MB of
 rem memory (default 6144), at below-normal priority. Unlimited runs powered

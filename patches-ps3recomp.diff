@@ -446,10 +446,18 @@ index 1fcd485d..fb4bd895 100644
  s32 cellRescSetFlipHandler(void (*handler)(u32));
  s32 cellRescSetVBlankHandler(void (*handler)(u32));
 diff --git a/libs/video/rsx_commands.c b/libs/video/rsx_commands.c
-index 5c337584..0760e926 100644
+index 5c337584..16426259 100644
 --- a/libs/video/rsx_commands.c
 +++ b/libs/video/rsx_commands.c
-@@ -618,6 +618,10 @@ int rsx_process_method(rsx_state* state, u32 method, u32 data)
+@@ -117,6 +117,7 @@ void rsx_state_init(rsx_state* state)
+     /* Default alpha test */
+     state->alpha_func = 0x0207; /* ALWAYS */
+     state->alpha_ref = 0;
++    state->restart_index = 0xFFFFFFFFu;
+ 
+     /* Default shader control: 32-bit colour exports (r0..) -- matches every
+      * title that never programs the register. */
+@@ -618,6 +619,10 @@ int rsx_process_method(rsx_state* state, u32 method, u32 data)
          state->viewport_scale[(method - 0x0A30) >> 2] = v;
          return 0;
      }
@@ -460,11 +468,30 @@ index 5c337584..0760e926 100644
  
      if (method == NV4097_SET_VIEWPORT_HORIZONTAL) {
          state->viewport_x = data & 0xFFFF;
+@@ -951,6 +956,8 @@ int rsx_process_method(rsx_state* state, u32 method, u32 data)
+         state->index_array_offset = data;
+         return 0;
+     }
++    if (method == 0x1DAC) { state->restart_index_enable = data ? 1u : 0u; return 0; }  /* SET_RESTART_INDEX_ENABLE */
++    if (method == 0x1DB0) { state->restart_index = data; return 0; }                   /* SET_RESTART_INDEX */
+     if (method == NV4097_SET_INDEX_ARRAY_DMA) {
+         state->index_array_dma = data;
+         return 0;
 diff --git a/libs/video/rsx_commands.h b/libs/video/rsx_commands.h
-index 246ca166..7a2f3d33 100644
+index 246ca166..ed0a3134 100644
 --- a/libs/video/rsx_commands.h
 +++ b/libs/video/rsx_commands.h
-@@ -356,6 +356,9 @@ typedef struct rsx_state {
+@@ -350,12 +350,19 @@ typedef struct rsx_state {
+     u32 begin_epoch;
+     u32 index_array_offset;
+     u32 index_array_dma;
++    /* SET_RESTART_INDEX_ENABLE (0x1DAC) / SET_RESTART_INDEX (0x1DB0): an index
++     * equal to restart_index ends the current strip/fan (primitive restart). */
++    u32 restart_index_enable;
++    u32 restart_index;
+ 
+     /* Shader state */
+     /* RSX viewport transform (SET_VIEWPORT_OFFSET 0x0A20 / _SCALE 0x0A30,
       * 4 floats each): window = ndc * scale + offset (pixels; z [0,1]). */
      float viewport_offset[4];
      float viewport_scale[4];
@@ -475,9 +502,18 @@ index 246ca166..7a2f3d33 100644
      u32 shader_control;       /* SET_SHADER_CONTROL (0x40 = 32-bit colour exports) */
      u32 fragment_program_addr;
 diff --git a/libs/video/rsx_d3d12_backend.c b/libs/video/rsx_d3d12_backend.c
-index 90238150..f7ef7045 100644
+index 90238150..47edb027 100644
 --- a/libs/video/rsx_d3d12_backend.c
 +++ b/libs/video/rsx_d3d12_backend.c
+@@ -37,7 +37,7 @@
+ #endif
+ #include <windows.h>
+ 
+-/* We need these GUIDs — define them here to avoid uuid.lib dependency.
++/* We need these GUIDs â€” define them here to avoid uuid.lib dependency.
+  * initguid.h only turns DEFINE_GUID into a definition for headers included
+  * after it, so it has to come first. */
+ #include <initguid.h>
 @@ -170,6 +170,12 @@ typedef struct {
      u32                   dxgi;        /* DXGI_FORMAT of the resource */
      D3D12_RESOURCE_STATES st;          /* tracked resource state */
@@ -491,6 +527,62 @@ index 90238150..f7ef7045 100644
  } OffRT;
  #define MAX_OFF_RTS  128 /* titles with bloom pyramids and cubemap RTT passes allocate 20+ surfaces */
  
+@@ -306,7 +312,7 @@ typedef struct {
+ 
+     /* Pipeline */
+     ID3D12RootSignature*  root_signature;
+-    ID3D12PipelineState*  pipeline_state;         /* triangle class — default */
++    ID3D12PipelineState*  pipeline_state;         /* triangle class â€” default */
+     ID3D12PipelineState*  pipeline_state_lines;   /* line class */
+     ID3D12PipelineState*  pipeline_state_points;  /* point class */
+ 
+@@ -857,7 +863,7 @@ static int init_d3d12(u32 width, u32 height)
+     /* ---------------------------------------------------------------
+      * Depth/stencil buffer
+      * 24-bit depth + 8-bit stencil (DXGI_FORMAT_D24_UNORM_S8_UINT).
+-     * One shared depth texture across both frames — RSX games on PS3
++     * One shared depth texture across both frames â€” RSX games on PS3
+      * typically use a single zeta surface.
+      * ---------------------------------------------------------------*/
+     {
+@@ -945,7 +951,7 @@ static int init_d3d12(u32 width, u32 height)
+ 
+     /* ---------------------------------------------------------------
+      * Create root signature with 16 root constants (one mat4 MVP at b0).
+-     * Visible only to the vertex shader — pixel shader doesn't need it.
++     * Visible only to the vertex shader â€” pixel shader doesn't need it.
+      * ---------------------------------------------------------------*/
+     {
+         /* param 0: mat4 MVP as 16 root constants at b0 (vertex shader).
+@@ -1018,7 +1024,7 @@ static int init_d3d12(u32 width, u32 height)
+         /* Basic vertex-colored shader.
+          * The MVP matrix arrives via root constants as 4 vec4 columns
+          * (PS3/OpenGL column-major convention). We multiply explicitly so
+-         * we don't depend on HLSL's matrix packing — matches PS3 semantics
++         * we don't depend on HLSL's matrix packing â€” matches PS3 semantics
+          * `gl_Position = MVP * vec4(pos, 1.0)`. */
+         static const char vs_hlsl[] =
+             "cbuffer cb0 : register(b0) {\n"
+@@ -1088,8 +1094,8 @@ static int init_d3d12(u32 width, u32 height)
+             pso_desc.RTVFormats[0] = DXGI_FORMAT_R8G8B8A8_UNORM;
+             pso_desc.DSVFormat = DXGI_FORMAT_D24_UNORM_S8_UINT;
+             /* Depth test enabled, write enabled, LESS func.
+-             * Games with depth_test_enable=0 in RSX state can still render —
+-             * LESS just means new-z must be less than existing — but future
++             * Games with depth_test_enable=0 in RSX state can still render â€”
++             * LESS just means new-z must be less than existing â€” but future
+              * work should mirror RSX depth state into a PSO cache. */
+             pso_desc.DepthStencilState.DepthEnable    = TRUE;
+             pso_desc.DepthStencilState.DepthWriteMask = D3D12_DEPTH_WRITE_MASK_ALL;
+@@ -1107,7 +1113,7 @@ static int init_d3d12(u32 width, u32 height)
+                 printf("[D3D12] PSO TRIANGLE creation failed (0x%08lX)\n", hr);
+             }
+ 
+-            /* Line-class PSO — same shader, LINE topology type. */
++            /* Line-class PSO â€” same shader, LINE topology type. */
+             pso_desc.PrimitiveTopologyType = D3D12_PRIMITIVE_TOPOLOGY_TYPE_LINE;
+             hr = s_d3d.device->lpVtbl->CreateGraphicsPipelineState(
+                 s_d3d.device, &pso_desc,
 @@ -1434,6 +1440,36 @@ static int fence_wait_alive(const char* what, u64 want)
      return rsx_gpu_wait_alive(&ops, &w);
  }
@@ -757,7 +849,7 @@ index 90238150..f7ef7045 100644
  
          D3D12_HEAP_PROPERTIES hp_def = {0}; hp_def.Type = D3D12_HEAP_TYPE_DEFAULT;
          D3D12_RESOURCE_DESC td = {0};
-@@ -5291,9 +5414,28 @@ static void render_frame(void)
+@@ -5291,9 +5414,40 @@ static void render_frame(void)
              D3D12_CPU_DESCRIPTOR_HANDLE cur_dsv = dsv_handle;
              double _rec0 = perf_on() ? perf_now() : 0.0;
              int seen_small_vp = 0, captured = 0;
@@ -768,25 +860,37 @@ index 90238150..f7ef7045 100644
 +            if (s_hide_on < 0) { const char* e = getenv("DIVA_HIDE_FILE");
 +                s_hide_on = e ? 1 : 0;
 +                if (e) { strncpy(s_hide_path, e, sizeof s_hide_path - 1); s_hide_path[sizeof s_hide_path - 1] = 0; } }
++            /* Tokens: N or N-M (record indices), tHEX (records whose tex0 raw
++             * offset is HEX), fHEX (records using fragment program HEX). Draw
++             * order changes between frames, so t/f are the stable keys. */
++            static u32 s_hide_key[64]; static char s_hide_kind[64]; static int s_hide_nk = 0;
 +            if (s_hide_on && (s_hide_tick++ % 30) == 0) {
-+                memset(s_hide, 0, sizeof s_hide);
++                memset(s_hide, 0, sizeof s_hide); s_hide_nk = 0;
 +                FILE* hf = fopen(s_hide_path, "r");
-+                if (hf) { unsigned a, b; char sep;
-+                    while (fscanf(hf, " %u", &a) == 1) {
-+                        b = a;
-+                        if (fscanf(hf, "%c", &sep) == 1 && sep == '-') { if (fscanf(hf, "%u", &b) != 1) b = a; }
-+                        for (unsigned k = a; k <= b && k < MAX_DRAWS; k++) s_hide[k] = 1;
-+                        int c; while ((c = fgetc(hf)) == ',' || c == ' ') {} if (c != EOF) ungetc(c, hf);
++                if (hf) { char tok[64];
++                    while (fscanf(hf, " %63[^, \t\r\n]", tok) == 1) {
++                        if ((tok[0] == 't' || tok[0] == 'f') && s_hide_nk < 64) {
++                            s_hide_kind[s_hide_nk] = tok[0];
++                            s_hide_key[s_hide_nk++] = (u32)strtoul(tok + 1, NULL, 16);
++                        } else { char* q; unsigned a = (unsigned)strtoul(tok, &q, 10), b = a;
++                            if (*q == '-') b = (unsigned)strtoul(q + 1, NULL, 10);
++                            for (unsigned k = a; k <= b && k < MAX_DRAWS; k++) s_hide[k] = 1; }
++                        int c; while ((c = fgetc(hf)) == ',' || c == ' ' || c == '\r' || c == '\n') {} if (c != EOF) ungetc(c, hf);
 +                    }
 +                    fclose(hf); } }
              for (u32 d = 0; d < s_d3d.draw_count && d < MAX_DRAWS; d++) {
                  const D3D12DrawRecord* dr = &s_d3d.draws[d];
                  if (!dr->is_vp) continue;
 +                if (s_hide_on && s_hide[d]) continue;
++                if (s_hide_on && s_hide_nk) { int hit = 0;
++                    for (int k = 0; k < s_hide_nk; k++)
++                        if ((s_hide_kind[k] == 't' && dr->tex[0].raw == s_hide_key[k]) ||
++                            (s_hide_kind[k] == 'f' && dr->fp_addr == s_hide_key[k])) hit = 1;
++                    if (hit) continue; }
                  for (int _u = 0; _u < 16; _u++) {
                      const int ds = dr->tex_ds[_u];
                      if (ds < 0 || ds == cur_z || s_d3d.off_ds[ds].conv_gen == s_d3d.off_ds[ds].gen)
-@@ -5517,6 +5659,14 @@ static void render_frame(void)
+@@ -5517,6 +5671,14 @@ static void render_frame(void)
                      if (rt >= 0 && rt != cur_rt &&
                          rt != cur_m[0] && rt != cur_m[1] && rt != cur_m[2])
                          off_rt_transition(rt, D3D12_RESOURCE_STATE_PIXEL_SHADER_RESOURCE);
@@ -801,7 +905,7 @@ index 90238150..f7ef7045 100644
                  }
                  D3D12_GPU_DESCRIPTOR_HANDLE gh = gh_base;
                  gh.ptr += (u64)(DRAW_SRV_BASE + d * DRAW_SRV_STRIDE) * s_d3d.srv_inc;
-@@ -5997,6 +6147,15 @@ skip_dump_consider: ;
+@@ -5997,6 +6159,15 @@ skip_dump_consider: ;
       * manifest) at RSX_CAP=start[:count[:stride]] frame_counts. Runs before the
       * present transition would matter -- the backbuffer is in PRESENT here and
       * is restored to PRESENT after each readback. */
@@ -817,7 +921,7 @@ index 90238150..f7ef7045 100644
      { const char* cap = env_str("RSX_CAP", &s_env_rsx_cap);
        if (cap) {
          static int s_cap_parsed = 0;
-@@ -6099,6 +6258,54 @@ static int blink_dbg(void)
+@@ -6099,6 +6270,54 @@ static int blink_dbg(void)
      return v;
  }
  
@@ -840,11 +944,11 @@ index 90238150..f7ef7045 100644
 +                  continue;
 +              }
 +              fprintf(stderr, "[BATCHD] %3u DRAW fp=0x%X rt=0x%X %ux%u fmt=%u zeta=0x%X nocol=%d vp=%u,%u %ux%u ix=%d n=%u "
-+                              "vs=%d blend=%d cmask=0x%X tex0=0x%X(fmt=0x%X %ux%u rt=%d) tex1=0x%X\n",
++                              "vs=%d blend=%d cmask=0x%X tex0=0x%X(fmt=0x%X %ux%u rt=%d) tex1=0x%X cull=%u\n",
 +                      i, r->fp_addr, r->rt_off, r->rt_w, r->rt_h, r->rt_fmt, r->zeta_off, r->no_color,
 +                      r->vp_x, r->vp_y, r->vp_w, r->vp_h, r->indexed, r->index_count,
 +                      r->vs_idx, r->blend, r->cmask,
-+                      r->tex[0].raw, r->tex[0].fmt, r->tex[0].w, r->tex[0].h, r->tex_rt[0], r->tex[1].raw);
++                      r->tex[0].raw, r->tex[0].fmt, r->tex[0].w, r->tex[0].h, r->tex_rt[0], r->tex[1].raw, r->cull);
 +          }
 +          fflush(stderr);
 +      } }
@@ -872,7 +976,7 @@ index 90238150..f7ef7045 100644
  static void d3d12_present(void* ud, u32 buffer_id)
  {
      (void)ud;
-@@ -6114,6 +6321,7 @@ static void d3d12_present(void* ud, u32 buffer_id)
+@@ -6114,6 +6333,7 @@ static void d3d12_present(void* ud, u32 buffer_id)
       * it would strobe the bare backbuffer clear. Keep accumulating -- the
       * composite draw that targets the display presents the whole chain, in
       * order, in one command list. Empty batches still present (boot/idle). */
@@ -880,7 +984,84 @@ index 90238150..f7ef7045 100644
      int flip_has_display = (s_d3d.draw_count == 0);
      for (u32 _i = 0; _i < s_d3d.draw_count && _i < MAX_DRAWS; _i++)
          if (!s_d3d.draws[_i].is_clear && s_d3d.draws[_i].rt_off == 0) {
-@@ -7549,6 +7757,18 @@ static void d3d12_draw_indexed(void* ud, u32 primitive, u32 first, u32 count)
+@@ -7216,27 +7436,57 @@ static u32 upload_tris_vp_indexed(const rsx_state* state, u32 first, u32 count)
+  * two vertices, as in upload_strip_vp: guest culling is honoured now, and
+  * without the swap every second triangle comes out back-facing (God of War
+  * HD's fullscreen 4-index quads lost their lower-right half). */
++/* Indexed strips and fans, expanded to a triangle list. Two RSX rules the
++ * naive "count - 2 triangles from first" expansion broke:
++ *  - Primitive restart (SET_RESTART_INDEX_ENABLE): the restart index ends the
++ *    current strip and the next one starts with even parity. Ignoring it
++ *    stitched garbage triangles across the gap and, after every odd-length
++ *    strip, wound the rest of the draw backwards -- back-face culling then
++ *    removed whole regions of a mesh (Project DIVA: the upper half of every
++ *    character's face, leaving the inside of the hair visible).
++ *  - A BEGIN/END is fed as DRAW_INDEX_ARRAY batches of at most 256 indices,
++ *    and the primitive runs on across them; restarting at each batch dropped
++ *    the two triangles straddling every boundary. The strip origin is carried
++ *    to the next batch of the same BEGIN/END. */
++static u32 s_strip_epoch = ~0u, s_strip_end = 0, s_strip_seg = 0;
+ static u32 upload_strip_vp_indexed(const rsx_state* state, u32 first, u32 count, int fan)
+ {
+     extern uint8_t* vm_base;
+     if (!state || !vm_base || !s_d3d.vp_vb_mapped) return 0;
+     if (!state->vertex_attribs[0].enabled) return 0;
+-    if (count < 3) return 0;
+-    u32 tris = count - 2;
++    if (!count) return 0;
++    const int idx16 = ((state->index_array_dma >> 4) & 0xF) == 1;
++    const int rst = state->restart_index_enable && !(idx16 && state->restart_index > 0xFFFFu);
++    const u32 ri = state->restart_index;
++    u32 seg = first;
++    if (state->begin_epoch == s_strip_epoch && first == s_strip_end) seg = s_strip_seg;
++    const u32 end = first + count;
+     u32 maxv = (MAX_VERTICES * VP_VERT_STRIDE - s_d3d.vp_vb_offset) / VP_VERT_STRIDE;
+-    if (tris * 3 > maxv) tris = maxv / 3;
+     VPSlot* out = (VPSlot*)((u8*)s_d3d.vp_vb_mapped
+         + (u64)s_d3d.vp_parity * MAX_VERTICES * VP_VERT_STRIDE + s_d3d.vp_vb_offset);
+     u32 o = 0;
+     vc_begin_draw();
+-    for (u32 t = 0; t < tris; t++) {
+-        u32 i0 = fan ? 0 : t;
+-        u32 i1 = t + 1, i2 = t + 2;
+-        if (!fan && (t & 1)) { u32 tmp = i1; i1 = i2; i2 = tmp; }
+-        read_vp_vertex_cached(state, read_guest_index(state, first + i0), &out[o*16]); o++;
+-        read_vp_vertex_cached(state, read_guest_index(state, first + i1), &out[o*16]); o++;
+-        read_vp_vertex_cached(state, read_guest_index(state, first + i2), &out[o*16]); o++;
++    u32 prev2 = 0, prev1 = 0, fan0 = 0;
++    /* Indices of the strip that lie before this batch. */
++    if (seg + 2 <= first) { prev2 = read_guest_index(state, first - 2); prev1 = read_guest_index(state, first - 1); }
++    else if (seg + 1 == first) prev1 = read_guest_index(state, first - 1);
++    if (fan && seg < first) fan0 = read_guest_index(state, seg);
++    for (u32 p = first; p < end; p++) {
++        const u32 ip = read_guest_index(state, p);
++        if (rst && ip == ri) { seg = p + 1; continue; }
++        if (fan && p == seg) fan0 = ip;
++        if (p >= seg + 2 && o + 3 <= maxv) {
++            u32 a, b, c;
++            if (fan) { a = fan0; b = prev1; c = ip; }
++            else if (((p - seg) & 1u) == 0) { a = prev2; b = prev1; c = ip; }  /* t = p-seg-2 even */
++            else { a = prev2; b = ip; c = prev1; }                              /* odd: swap */
++            read_vp_vertex_cached(state, a, &out[o*16]); o++;
++            read_vp_vertex_cached(state, b, &out[o*16]); o++;
++            read_vp_vertex_cached(state, c, &out[o*16]); o++;
++        }
++        prev2 = prev1; prev1 = ip;
+     }
++    s_strip_epoch = state->begin_epoch; s_strip_end = end; s_strip_seg = seg;
+     s_d3d.vp_vb_offset += o * VP_VERT_STRIDE;
+     return o;
+ }
+@@ -7513,7 +7763,7 @@ static void d3d12_draw_arrays(void* ud, u32 primitive, u32 first, u32 count)
+     u32 topo = (u32)rsx_primitive_topology(primitive);
+     if (topo == RSX_TOPOLOGY_UNSUPPORTED) {
+         /* Other primitives still needing index-buffer conversion
+-         * (line loops, triangle fans) — skip rather than draw wrong. */
++         * (line loops, triangle fans) â€” skip rather than draw wrong. */
+         static int s_skipped_nontri = 0;
+         if (s_skipped_nontri < 3) {
+             printf("[D3D12] draw_arrays: skipping prim=%u (needs index conversion)\n",
+@@ -7549,6 +7799,142 @@ static void d3d12_draw_indexed(void* ud, u32 primitive, u32 first, u32 count)
            if (((++n) % 20000) == 0)
                printf("[backend] indexed callbacks=%lld (prim=%u count=%u)\n", n, primitive, count), fflush(stdout); } }
      (void)ud;
@@ -896,10 +1077,187 @@ index 90238150..f7ef7045 100644
 +          for (int a = 0; a < 16; a++) { const rsx_vertex_attrib* va = &st->vertex_attribs[a];
 +              if (va->enabled) fprintf(stderr, "[ATTR]   a%d fmt=0x%X type=%u size=%u stride=%u off=0x%X%c",
 +                                       a, va->format, va->type, va->size, va->stride, va->offset, 10); } } }
++    /* DIVA_ATTR_N=<index count>: for indexed draws of exactly that many
++     * indices, print the attribute layout and scan the first vertices'
++     * positions (zero / NaN / bbox) -- every 300th matching draw, 4 times. */
++    { static long wantn = -2; static long wl[4]; static int nwl = 0; static unsigned seen = 0; static int left = 6;
++      if (wantn == -2) { const char* e = getenv("DIVA_ATTR_N"); wantn = e ? 1 : -1;
++          while (e && *e && nwl < 4) { char* q; wl[nwl++] = (long)strtoul(e, &q, 16); if (*q != ',') break; e = q + 1; } }
++      const rsx_state* st = s_d3d.current_rsx_state;
++      int match = 0; for (int k = 0; st && k < nwl; k++) if ((long)st->textures[0].image_rect == wl[k]) match = 1;
++      if (wantn > 0 && match && first == 0 && left > 0 && (seen++ % 200) == 0) {
++          left--;
++          fprintf(stderr, "[ATTRN] count=%u prim=%u first=%u tex0=0x%X%c", count, primitive, first, st->textures[0].offset, 10);
++          for (int a = 0; a < 16; a++) { const rsx_vertex_attrib* va = &st->vertex_attribs[a];
++              if (va->enabled) fprintf(stderr, "[ATTRN]   a%d fmt=0x%X type=%u size=%u stride=%u off=0x%X%c",
++                                       a, va->format, va->type, va->size, va->stride, va->offset, 10); }
++          float mn[3] = {1e30f,1e30f,1e30f}, mx[3] = {-1e30f,-1e30f,-1e30f}; int nz = 0, nn = 0, shown = 0;
++          const u32 nv = 2048;
++          for (u32 vi = 0; vi < nv; vi++) { float p[4], b[4], w[4];
++              rsx_fetch_attrib(st, 0, vi, p);
++              int z = (p[0] == 0.0f && p[1] == 0.0f && p[2] == 0.0f);
++              if (p[0] != p[0] || p[1] != p[1] || p[2] != p[2]) nn++;
++              else if (z) nz++;
++              else for (int k = 0; k < 3; k++) { if (p[k] < mn[k]) mn[k] = p[k]; if (p[k] > mx[k]) mx[k] = p[k]; }
++              if ((z && shown < 6)) { if (z) shown++;
++                  rsx_fetch_attrib(st, 15, vi, b); rsx_fetch_attrib(st, 1, vi, w);
++                  fprintf(stderr, "[ATTRN]   v%u pos=(%g,%g,%g) idx=(%g,%g,%g,%g) w=(%g,%g,%g,%g)%c", vi, p[0], p[1], p[2],
++                          b[0], b[1], b[2], b[3], w[0], w[1], w[2], w[3], 10); } }
++          /* CPU skinning as vs13 does it: x/y/z rows at c[40+i], c[41+i], c[42+i]. */
++          { int maxi = 0, bad = 0, bshown = 0; static int boneuse[512];
++            memset(boneuse, 0, sizeof boneuse);
++            for (u32 vi = 0; vi < nv; vi++) { float p[4], b[4], w[4], o[3] = {0,0,0};
++                rsx_fetch_attrib(st, 0, vi, p); rsx_fetch_attrib(st, 15, vi, b); rsx_fetch_attrib(st, 1, vi, w);
++                if (p[0] != p[0] || fabsf(p[0]) > 100.0f) continue;
++                for (int k = 0; k < 4; k++) { int i = (int)b[k]; if (i > maxi) maxi = i;
++                    if (w[k] == 0.0f) continue;
++                    for (int r = 0; r < 3; r++) { const float* c = st->vertex_constants[(40 + i + r) & 511];
++                        o[r] += w[k] * (c[0]*p[0] + c[1]*p[1] + c[2]*p[2] + c[3]); } }
++                float d = fabsf(o[0]) + fabsf(o[1]) + fabsf(o[2]);
++                int isbad = (d < 1e-4f) || (d > 50.0f) || (o[0] != o[0]);
++                if (isbad) { bad++; for (int k = 0; k < 4; k++) if (w[k] != 0.0f) boneuse[(int)b[k] & 511]++; }
++                if (isbad && bshown < 8) { bshown++;
++                    fprintf(stderr, "[ATTRN]   BAD v%u pos=(%g,%g,%g) idx=(%g,%g,%g,%g) w=(%g,%g,%g,%g) -> (%g,%g,%g)%c", vi, p[0], p[1], p[2],
++                            b[0], b[1], b[2], b[3], w[0], w[1], w[2], w[3], o[0], o[1], o[2], 10); } }
++            fprintf(stderr, "[ATTRN]   skin: maxidx=%d bad=%d c467=(%g,%g,%g,%g)%c", maxi, bad,
++                    st->vertex_constants[467][0], st->vertex_constants[467][1], st->vertex_constants[467][2], st->vertex_constants[467][3], 10);
++            for (int i = 0; i < 512; i++) if (boneuse[i]) {
++                const float* c0 = st->vertex_constants[(40+i)&511]; const float* c1 = st->vertex_constants[(41+i)&511]; const float* c2 = st->vertex_constants[(42+i)&511];
++                fprintf(stderr, "[ATTRN]   badbone %d (%d uses): [%g %g %g %g][%g %g %g %g][%g %g %g %g]%c", i, boneuse[i],
++                        c0[0],c0[1],c0[2],c0[3], c1[0],c1[1],c1[2],c1[3], c2[0],c2[1],c2[2],c2[3], 10); } }
++          fprintf(stderr, "[ATTRN]   scanned %u: zero=%d nan=%d bbox=(%g,%g,%g)-(%g,%g,%g)%c", nv, nz, nn,
++                  mn[0], mn[1], mn[2], mx[0], mx[1], mx[2], 10);
++      } }
++    /* DIVA_MIRROR=1: for skinned draws (c[467].x == 32), report bone matrices
++     * (rows c[40+i..42+i]) whose 3x3 part has a negative determinant. */
++    { static int on = -1, logs = 0; if (on < 0) on = getenv("DIVA_MIRROR") ? 1 : 0;
++      const rsx_state* st = s_d3d.current_rsx_state;
++      static unsigned long long t0 = 0; if (on && !t0) t0 = GetTickCount64();
++      if (on && st && logs < 60 && GetTickCount64() - t0 > 70000 && st->vertex_constants[467][0] == 32.0f) {
++          int nneg = 0, npos = 0; char list[400]; int ln = 0; list[0] = 0;
++          for (int i = 0; i < 426; i += 3) {
++              const float* r0 = st->vertex_constants[40 + i]; const float* r1 = st->vertex_constants[41 + i]; const float* r2 = st->vertex_constants[42 + i];
++              float det = r0[0]*(r1[1]*r2[2]-r1[2]*r2[1]) - r0[1]*(r1[0]*r2[2]-r1[2]*r2[0]) + r0[2]*(r1[0]*r2[1]-r1[1]*r2[0]);
++              if (det < -1e-3f && i != 258) { nneg++; if (ln < 360) ln += snprintf(list + ln, sizeof list - ln, " %d(%.2f)", i, det); }
++              else if (det > 1e-3f) npos++;
++          }
++          if (nneg || logs < 30) { logs++;
++              fprintf(stderr, "[MIRROR] fp=0x%X tex0 rect=0x%X off=0x%X: %d mirrored / %d bones:%s%c",
++                      st->shader_program, st->textures[0].image_rect, st->textures[0].offset, nneg, npos + nneg, list, 10); }
++      } }
++    /* DIVA_WIND=<hex image_rect>:<total indices>: for the first batch of a draw
++     * binding a tex0 of that size, check every triangle of the whole draw: the
++     * sign of (object-space face normal . vertex normal a2), and the winding
++     * after CPU skinning (rows c[40+i..42+i]) and projection (c[332..335]).
++     * Prints counts and the object-space y range of each class. */
++    { static long wr = -2; static u32 wn = 0; static int left = 3; static unsigned seen = 0;
++      if (wr == -2) { const char* e = getenv("DIVA_WIND"); wr = -1;
++          if (e) { char* q; wr = (long)strtoul(e, &q, 16); if (*q == ':') wn = (u32)strtoul(q + 1, NULL, 10); } }
++      const rsx_state* st = s_d3d.current_rsx_state;
++      if (wr > 0 && st && first == 0 && (long)st->textures[0].image_rect == wr && left > 0 && (seen++ % 100) == 0) {
++          left--;
++          int pos = 0, neg = 0, spos = 0, sneg = 0; float ny0 = 1e9f, ny1 = -1e9f, py0 = 1e9f, py1 = -1e9f;
++          float sy0[2] = {1e9f, 1e9f}, sy1[2] = {-1e9f, -1e9f};
++          int cross[2][2] = {{0,0},{0,0}};
++          for (u32 t = 0; t + 2 < wn; t += 3) {
++              float P[3][4], N[3][4], S[3][4];
++              for (int k = 0; k < 3; k++) { u32 ix = read_guest_index(st, t + k); float b[4], w[4];
++                  rsx_fetch_attrib(st, 0, ix, P[k]); rsx_fetch_attrib(st, 2, ix, N[k]);
++                  rsx_fetch_attrib(st, 15, ix, b); rsx_fetch_attrib(st, 1, ix, w);
++                  float o[3] = {0,0,0};
++                  for (int j = 0; j < 4; j++) { if (w[j] == 0.0f) continue; int i = (int)b[j];
++                      for (int r = 0; r < 3; r++) { const float* c = st->vertex_constants[(40 + i + r) & 511];
++                          o[r] += w[j] * (c[0]*P[k][0] + c[1]*P[k][1] + c[2]*P[k][2] + c[3]); } }
++                  for (int r = 0; r < 4; r++) { const float* c = st->vertex_constants[332 + r];
++                      S[k][r] = c[0]*o[0] + c[1]*o[1] + c[2]*o[2] + c[3]; } }
++              float e1[3] = {P[1][0]-P[0][0], P[1][1]-P[0][1], P[1][2]-P[0][2]};
++              float e2[3] = {P[2][0]-P[0][0], P[2][1]-P[0][1], P[2][2]-P[0][2]};
++              float fn[3] = {e1[1]*e2[2]-e1[2]*e2[1], e1[2]*e2[0]-e1[0]*e2[2], e1[0]*e2[1]-e1[1]*e2[0]};
++              float vn[3] = {N[0][0]+N[1][0]+N[2][0], N[0][1]+N[1][1]+N[2][1], N[0][2]+N[1][2]+N[2][2]};
++              float d = fn[0]*vn[0] + fn[1]*vn[1] + fn[2]*vn[2];
++              float yc = (P[0][1] + P[1][1] + P[2][1]) / 3.0f;
++              int op = d >= 0.0f;
++              if (op) { pos++; if (yc < py0) py0 = yc; if (yc > py1) py1 = yc; }
++              else    { neg++; if (yc < ny0) ny0 = yc; if (yc > ny1) ny1 = yc; }
++              float sx[3], sy[3];
++              for (int k = 0; k < 3; k++) { float w = S[k][3] != 0.0f ? S[k][3] : 1e-6f; sx[k] = S[k][0] / w; sy[k] = S[k][1] / w; }
++              float area = (sx[1]-sx[0])*(sy[2]-sy[0]) - (sx[2]-sx[0])*(sy[1]-sy[0]);
++              int sp = area >= 0.0f; if (sp) spos++; else sneg++;
++              float syc = (sy[0] + sy[1] + sy[2]) / 3.0f;
++              if (syc < sy0[sp]) sy0[sp] = syc; if (syc > sy1[sp]) sy1[sp] = syc;
++              cross[op][sp]++;
++          }
++          /* Bone matrices (3x3 part) with a negative determinant: a mirror. */
++          for (int i = 0; i < 426; i += 3) {
++              const float* r0 = st->vertex_constants[40 + i]; const float* r1 = st->vertex_constants[41 + i]; const float* r2 = st->vertex_constants[42 + i];
++              float det = r0[0]*(r1[1]*r2[2]-r1[2]*r2[1]) - r0[1]*(r1[0]*r2[2]-r1[2]*r2[0]) + r0[2]*(r1[0]*r2[1]-r1[1]*r2[0]);
++              if (det < 0.0f || (left == 2 && i < 3*40))
++                  fprintf(stderr, "[WIND]   bone %d det=%g [%g %g %g %g][%g %g %g %g][%g %g %g %g]%c", i, det,
++                          r0[0],r0[1],r0[2],r0[3], r1[0],r1[1],r1[2],r1[3], r2[0],r2[1],r2[2],r2[3], 10);
++          }
++          fprintf(stderr, "[WIND] rect=0x%lX n=%u obj: agree=%d (y %g..%g) disagree=%d (y %g..%g); screen ccw=%d (ndc y %g..%g) cw=%d (ndc y %g..%g); "
++                          "[obj-,scr-]=%d [obj-,scr+]=%d [obj+,scr-]=%d [obj+,scr+]=%d cull=0x%X front=0x%X en=%d%c",
++                  wr, wn, pos, py0, py1, neg, ny0, ny1, spos, sy0[1], sy1[1], sneg, sy0[0], sy1[0],
++                  cross[0][0], cross[0][1], cross[1][0], cross[1][1],
++                  st->cull_face, st->front_face, st->cull_face_enable, 10);
++      } }
      static int log_count = 0;
      if (log_count < 8) {
          printf("[D3D12] draw_indexed(prim=%u, first=%u, count=%u)\n",
-@@ -7770,6 +7990,14 @@ static void d3d12_bind_texture(void* ud, u32 unit, const rsx_texture_state* tex)
+@@ -7568,14 +7954,50 @@ static void d3d12_draw_indexed(void* ud, u32 primitive, u32 first, u32 count)
+     const long long vs_t0 = vs_begin_indexed(s_d3d.current_rsx_state, primitive, first, count);
+     int ix_used = 0, ix_cont = 0;
+     const u32 ib0 = s_d3d.vp_ib_offset;
++    /* Triangle phase across batches. A BEGIN/END arrives as batches of at most
++     * 256 indices -- not a multiple of 3 -- and the list runs on across them.
++     * When a batch cannot extend the previous record (the indexed run was
++     * abandoned, buffers did not line up), a record starting at the batch's
++     * own first index assembles every triangle out of phase. On meshes stored
++     * in strip order, phase 1 rebuilds the real triangles with the opposite
++     * winding, which back-face culling then removes (Project DIVA: the upper
++     * half of the faces vanished). Start such a record at the last triangle
++     * boundary instead: the previous batch's leftover indices are re-read. */
++    static u32 s_tri_epoch = ~0u, s_tri_first = 0, s_tri_end = 0;
++    u32 tri_rem = 0;
++    if (primitive == RSX_PRIMITIVE_TRIANGLES && s_d3d.current_rsx_state) {
++        const u32 ep = s_d3d.current_rsx_state->begin_epoch;
++        if (ep == s_tri_epoch && first == s_tri_end) tri_rem = (first - s_tri_first) % 3u;
++        else { s_tri_epoch = ep; s_tri_first = first; }
++        s_tri_end = first + count;
++    }
+     if (primitive == RSX_PRIMITIVE_TRIANGLES && ix_on()) {
+         ix_cont = ix_can_continue(first);
+-        emitted = upload_tris_vp_ix(s_d3d.current_rsx_state, first, count, ix_cont);
++        if (!ix_cont && tri_rem)
++            emitted = upload_tris_vp_ix(s_d3d.current_rsx_state, first - tri_rem, count + tri_rem, 0);
++        else
++            emitted = upload_tris_vp_ix(s_d3d.current_rsx_state, first, count, ix_cont);
+         ix_used = emitted != 0;
+     }
++    /* The list path's own merge (below) keeps the phase; re-base only a
++     * batch that will start a record of its own. */
++    int list_merge = 0;
++    if (!ix_used && tri_rem && primitive == RSX_PRIMITIVE_TRIANGLES && s_d3d.merge_prev_draw &&
++        s_d3d.draw_count > 0 && s_d3d.merge_first_end == first) {
++        const D3D12DrawRecord* pv = &s_d3d.draws[s_d3d.draw_count - 1];
++        list_merge = !pv->indexed && pv->is_vp && pv->topology == RSX_TOPOLOGY_TRIANGLES &&
++                     pv->fp_addr == s_d3d.current_rsx_state->shader_program &&
++                     pv->begin_epoch == s_d3d.current_rsx_state->begin_epoch &&
++                     pv->vb_byte_offset + pv->vertex_count * VP_VERT_STRIDE == rec;
++    }
++    { static int _n = 0; if (tri_rem && !ix_cont && !list_merge && PS3_LOG_FIRST(_n, 8))
++        fprintf(stderr, "[TRIPHASE] fp=0x%X batch first=%u count=%u re-based by %u (ix=%d)%c",
++                s_d3d.current_rsx_state->shader_program, first, count, tri_rem, ix_used, 10); }
+     if (ix_used) { /* the indexed run took it */ }
+     else if (primitive == RSX_PRIMITIVE_QUADS)        emitted = upload_quads_vp_indexed(s_d3d.current_rsx_state, first, count);
+-    else if (primitive == RSX_PRIMITIVE_TRIANGLES)    emitted = upload_tris_vp_indexed(s_d3d.current_rsx_state, first, count);
++    else if (primitive == RSX_PRIMITIVE_TRIANGLES)    emitted = (tri_rem && !list_merge)
++        ? upload_tris_vp_indexed(s_d3d.current_rsx_state, first - tri_rem, count + tri_rem)
++        : upload_tris_vp_indexed(s_d3d.current_rsx_state, first, count);
+     else if (primitive == RSX_PRIMITIVE_TRIANGLE_STRIP) emitted = upload_strip_vp_indexed(s_d3d.current_rsx_state, first, count, 0);
+     else if (primitive == RSX_PRIMITIVE_TRIANGLE_FAN ||
+              primitive == RSX_PRIMITIVE_POLYGON)        emitted = upload_strip_vp_indexed(s_d3d.current_rsx_state, first, count, 1);
+@@ -7770,6 +8192,14 @@ static void d3d12_bind_texture(void* ud, u32 unit, const rsx_texture_state* tex)
      /* VP path: record the latest bound texture (any supported format) so draws
       * can carry it per-draw. Location bits (format[1:0]): 1 = LOCAL, 2 = MAIN. */
      extern u32 cellGcmResolveLocated(int local, u32 offset);
@@ -914,7 +1272,7 @@ index 90238150..f7ef7045 100644
      if (unit < 16 &&
          (base_fmt == 0x81 /* B8 */ || base_fmt == 0x85 /* A8R8G8B8 */ ||
           base_fmt == 0x8B /* G8B8: LBP's font atlas */ ||
-@@ -7821,7 +8049,8 @@ static void d3d12_bind_texture(void* ud, u32 unit, const rsx_texture_state* tex)
+@@ -7821,7 +8251,8 @@ static void d3d12_bind_texture(void* ud, u32 unit, const rsx_texture_state* tex)
                  }
              } }
            s_d3d.cur_texs[unit].off = _r; }
@@ -924,7 +1282,7 @@ index 90238150..f7ef7045 100644
          s_d3d.cur_texs[unit].w = width; s_d3d.cur_texs[unit].h = height;
          s_d3d.cur_texs[unit].fmt = format;   /* full byte: LN(0x20)/UN(0x40) kept */
          s_d3d.cur_texs[unit].ctrl1 = tex->control1;
-@@ -8017,6 +8246,7 @@ void rsx_d3d12_backend_shutdown(void)
+@@ -8017,6 +8448,7 @@ void rsx_d3d12_backend_shutdown(void)
      if (!s_d3d.initialized) return;
  
      wait_for_gpu();
@@ -932,7 +1290,7 @@ index 90238150..f7ef7045 100644
  
      /* Release D3D12 resources */
      if (s_d3d.vertex_buffer) {
-@@ -8063,6 +8293,7 @@ int rsx_d3d12_backend_pump_messages(void)
+@@ -8063,6 +8495,7 @@ int rsx_d3d12_backend_pump_messages(void)
  
  void rsx_d3d12_backend_present(void)
  {
@@ -940,6 +1298,15 @@ index 90238150..f7ef7045 100644
      if (blink_dbg())
          printf("[PRESENT] draws=%u clears_since_last=%u clear_presents=%u\n",
                 s_d3d.draw_count, s_dbg_clears_since_present, s_clear_presents);
+@@ -8178,7 +8611,7 @@ void rsx_d3d12_backend_present(void)
+ #include <ps3emu/ps3types.h>   /* u32 (header includes above are inside the _WIN32 guard) */
+ #include <stdio.h>
+ 
+-/* Stub for non-Windows — D3D12 is Windows-only */
++/* Stub for non-Windows â€” D3D12 is Windows-only */
+ int rsx_d3d12_backend_init(u32 w, u32 h, const char* t)
+ {
+     (void)w; (void)h; (void)t;
 diff --git a/runtime/ppu/ppu_sysprx.cpp b/runtime/ppu/ppu_sysprx.cpp
 index 01ff75c8..34712d97 100644
 --- a/runtime/ppu/ppu_sysprx.cpp
