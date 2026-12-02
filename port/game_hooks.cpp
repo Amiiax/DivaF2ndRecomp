@@ -12,6 +12,28 @@
 extern "C" uint8_t* vm_base;
 extern "C" void ppu_dump_guest_stack(ppu_context* ctx, const char* tag);
 
+/* 60 fps: RPCS3 patch "60 FPS" by Brolijah (BLUS31431). The frame limiter in
+ * func_006AF174 waits for last vblank + g_diva_frame_step (tools/patch_lift.py
+ * puts the variable in place of the game's constant 2), and the float at
+ * 0x423C8 (0.5, the per-frame time scale) becomes 1.0. RPCS3's note: some
+ * effects run 2x fast and a few break; playability is not affected.
+ * DIVA_60FPS=1 turns it on (run.cmd and DivaF2nd.exe do). */
+int g_diva_frame_step = 2;
+
+extern "C" void diva_apply_60fps(void)
+{
+    const char* v = getenv("DIVA_60FPS");
+    if (!v || v[0] == '0') return;
+    g_diva_frame_step = 1;
+    uint8_t* p = vm_base + 0x423C8;
+    if (p[0] != 0x3F || p[1] || p[2] || p[3]) {   /* 0.5f, big-endian */
+        printf("[diva] 60 fps: unexpected bytes at 0x423C8, constant left alone\n");
+    } else {
+        p[0] = 0x3F; p[1] = 0x80;                   /* 1.0f */
+    }
+    printf("[diva] 60 fps patch on\n");
+}
+
 static void guest_cstr(uint32_t ea, char* out, size_t cap)
 {
     size_t i = 0;

@@ -43,5 +43,34 @@ def main():
             raise SystemExit(f"hook {name}: definition not found in {RECOMP}")
 
 
+# 60 fps (RPCS3 patch "60 FPS" by Brolijah, BLUS31431). The frame limiter in
+# func_006AF174 waits until the vblank count reaches last + 2 (4 x addic rX,rX,2
+# at 0x6AF44C/0x6AF46C/0x6AF490/0x6AF4B4 after ld rX,-0x6B90(r30)). The step
+# becomes g_diva_frame_step (port/game_hooks.cpp: 1 with DIVA_60FPS=1, else 2).
+FPS_FUNC = "void func_006AF174(ppu_context* ctx) {"
+FPS_DECL = "extern int g_diva_frame_step;  /* tools/patch_lift.py: 60 fps */\n"
+FPS_LOAD = re.compile(r"(ctx->gpr\[(\d+)\] = vm_read64\(ctx->gpr\[30\] \+ -0x6B90\);\n"
+                      r"\s*\{ uint64_t _a = ctx->gpr\[\2\]; uint64_t _r = _a \+ \(uint64_t\)\(int64_t\)\()2(\);)")
+
+
+def patch_frame_step():
+    for src in sorted(RECOMP.glob("ppu_recomp_*.cpp")):
+        text = src.read_text()
+        start = text.find(FPS_FUNC)
+        if start < 0:
+            continue
+        if FPS_DECL in text:
+            return
+        end = text.find("\nvoid func_", start + 1)
+        body, n = FPS_LOAD.subn(r"\1g_diva_frame_step\3", text[start:end])
+        if n != 4:
+            raise SystemExit(f"60 fps: expected 4 frame-limiter sites, found {n}")
+        src.write_text(text[:start] + FPS_DECL + body + text[end:])
+        print(f"{src.name}: func_006AF174 frame step -> g_diva_frame_step")
+        return
+    raise SystemExit("60 fps: func_006AF174 not found")
+
+
 if __name__ == "__main__":
     main()
+    patch_frame_step()

@@ -16,6 +16,8 @@ rem Draw every triangle double-sided. Some character meshes (the upper half of
 rem every face) reach the rasterizer wound the other way, and honouring the
 rem guest back-face culling removed them; root cause still open.
 if "%CULL_OFF%"=="" set CULL_OFF=1
+rem 60 fps (RPCS3 patch, game_hooks.cpp). Set DIVA_60FPS=0 for the native 30.
+if "%DIVA_60FPS%"=="" set DIVA_60FPS=1
 rem Keyboard layout (button = key lines).
 if "%PAD_KEYMAP_FILE%"=="" set PAD_KEYMAP_FILE=%ROOT%keys.ini
 rem Safety caps (port/main.cpp): the process runs in a job object limited to
