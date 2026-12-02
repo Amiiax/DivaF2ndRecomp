@@ -16,6 +16,8 @@ rem Draw every triangle double-sided. Some character meshes (the upper half of
 rem every face) reach the rasterizer wound the other way, and honouring the
 rem guest back-face culling removed them; root cause still open.
 if "%CULL_OFF%"=="" set CULL_OFF=1
+rem Keyboard layout (button = key lines).
+if "%PAD_KEYMAP_FILE%"=="" set PAD_KEYMAP_FILE=%ROOT%keys.ini
 rem Safety caps (port/main.cpp): the process runs in a job object limited to
 rem PS3_CPU_CAP percent of the machine (default 50) and PS3_MEM_CAP_MB of
 rem memory (default 6144), at below-normal priority. Unlimited runs powered

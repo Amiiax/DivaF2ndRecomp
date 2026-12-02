@@ -55,6 +55,8 @@ int WINAPI wWinMain(HINSTANCE inst, HINSTANCE prev, PWSTR args, int show)
     set_default(L"PS3_AUDIO_EVEN_PACE", L"1");
     set_default(L"PS3_VFS_ROOT", vfs);
     set_default(L"CULL_OFF", L"1");
+    swprintf(cmd, MAX_PATH, L"%ls\\keys.ini", root);
+    set_default(L"PAD_KEYMAP_FILE", cmd);
     set_default(L"PS3_CPU_CAP", L"50");           /* safety caps, never lifted here */
     set_default(L"PS3_MEM_CAP_MB", L"6144");
 

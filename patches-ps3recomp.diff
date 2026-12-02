@@ -243,6 +243,115 @@ index 7e222c92..45cc08e1 100644
          return rc;
      }
      if (!v->hasPic)
+diff --git a/libs/input/cellPad.c b/libs/input/cellPad.c
+index ab241cfa..01db1528 100644
+--- a/libs/input/cellPad.c
++++ b/libs/input/cellPad.c
+@@ -237,6 +237,74 @@ static int pad_key_down(int key) { return (GetAsyncKeyState(key) & 0x8000) != 0;
+ #define PADKEY_2 '2'
+ #define PADKEY_RETURN VK_RETURN
+ #define PADKEY_TAB VK_TAB
++
++/* PAD_KEYMAP_FILE: optional key remapping, one "button = key" per line, '#'
++ * starts a comment. Buttons: up down left right cross circle square triangle
++ * l1 r1 l2 r2 start select. Keys: a letter or digit, F1..F24, or one of the
++ * names below. Unlisted buttons keep their default key. */
++static int pad_key_from_name(const char* s)
++{
++    static const struct { const char* name; int vk; } names[] = {
++        { "up", VK_UP }, { "down", VK_DOWN }, { "left", VK_LEFT }, { "right", VK_RIGHT },
++        { "enter", VK_RETURN }, { "tab", VK_TAB }, { "space", VK_SPACE },
++        { "escape", VK_ESCAPE }, { "backspace", VK_BACK }, { "shift", VK_SHIFT },
++        { "ctrl", VK_CONTROL }, { "alt", VK_MENU }, { "lshift", VK_LSHIFT },
++        { "rshift", VK_RSHIFT }, { "lctrl", VK_LCONTROL }, { "rctrl", VK_RCONTROL },
++        { "insert", VK_INSERT }, { "delete", VK_DELETE }, { "home", VK_HOME },
++        { "end", VK_END }, { "pageup", VK_PRIOR }, { "pagedown", VK_NEXT },
++        { "comma", VK_OEM_COMMA }, { "period", VK_OEM_PERIOD }, { "minus", VK_OEM_MINUS },
++        { "numpad0", VK_NUMPAD0 }, { "numpad1", VK_NUMPAD1 }, { "numpad2", VK_NUMPAD2 },
++        { "numpad3", VK_NUMPAD3 }, { "numpad4", VK_NUMPAD4 }, { "numpad5", VK_NUMPAD5 },
++        { "numpad6", VK_NUMPAD6 }, { "numpad7", VK_NUMPAD7 }, { "numpad8", VK_NUMPAD8 },
++        { "numpad9", VK_NUMPAD9 },
++    };
++    if (s[0] && !s[1]) {
++        char c = s[0];
++        if (c >= 'a' && c <= 'z') return c - 'a' + 'A';
++        if ((c >= 'A' && c <= 'Z') || (c >= '0' && c <= '9')) return c;
++        return 0;
++    }
++    if ((s[0] == 'f' || s[0] == 'F') && s[1] >= '1' && s[1] <= '9') {
++        int n = atoi(s + 1);
++        if (n >= 1 && n <= 24) return VK_F1 + n - 1;
++    }
++    for (unsigned i = 0; i < sizeof names / sizeof names[0]; i++)
++        if (_stricmp(s, names[i].name) == 0) return names[i].vk;
++    return 0;
++}
++
++/* Key for one button from PAD_KEYMAP_FILE, 0 to keep the default. */
++static int pad_keymap_lookup(u16 btn)
++{
++    static const struct { const char* name; u16 btn; } buttons[] = {
++        { "up", CELL_PAD_CTRL_UP }, { "down", CELL_PAD_CTRL_DOWN },
++        { "left", CELL_PAD_CTRL_LEFT }, { "right", CELL_PAD_CTRL_RIGHT },
++        { "cross", CELL_PAD_CTRL_CROSS }, { "circle", CELL_PAD_CTRL_CIRCLE },
++        { "square", CELL_PAD_CTRL_SQUARE }, { "triangle", CELL_PAD_CTRL_TRIANGLE },
++        { "l1", CELL_PAD_CTRL_L1 }, { "r1", CELL_PAD_CTRL_R1 },
++        { "l2", CELL_PAD_CTRL_L2 }, { "r2", CELL_PAD_CTRL_R2 },
++        { "start", CELL_PAD_CTRL_START }, { "select", CELL_PAD_CTRL_SELECT },
++    };
++    const char* path = getenv("PAD_KEYMAP_FILE");
++    FILE* f = path ? fopen(path, "r") : NULL;
++    if (!f) return 0;
++    int vk = 0;
++    char line[256];
++    while (fgets(line, sizeof line, f)) {
++        char* hash = strchr(line, '#');
++        if (hash) *hash = 0;
++        char btn_name[64], key_name[64];
++        if (sscanf(line, " %63[^= \t] = %63s", btn_name, key_name) != 2) continue;
++        for (unsigned i = 0; i < sizeof buttons / sizeof buttons[0]; i++) {
++            if (buttons[i].btn != btn || _stricmp(btn_name, buttons[i].name) != 0) continue;
++            int k = pad_key_from_name(key_name);
++            if (k) vk = k;
++            else printf("[cellPad] %s: unknown key '%s' for %s\n", path, key_name, btn_name);
++        }
++    }
++    fclose(f);
++    return vk;
++}
+ #elif defined(__APPLE__) && !defined(PS3RECOMP_PAD_KEYBOARD_SDL)
+ /* macOS: virtual key codes (Carbon HIToolbox/Events.h kVK_*), polled with CGEventSourceKeyState,
+  * which needs no event tap and no window. "Focused" is NSApplication.isActive of this process,
+@@ -318,7 +386,7 @@ static void pad_poll_keyboard(void)
+         return;
+     }
+ 
+-    static const struct { int vk; u16 btn; } map[] = {
++    static struct { int vk; u16 btn; } map[] = {
+         { PADKEY_UP,     CELL_PAD_CTRL_UP },      { PADKEY_DOWN,  CELL_PAD_CTRL_DOWN },
+         { PADKEY_LEFT,   CELL_PAD_CTRL_LEFT },    { PADKEY_RIGHT, CELL_PAD_CTRL_RIGHT },
+         { PADKEY_Z,      CELL_PAD_CTRL_CROSS },   { PADKEY_X,     CELL_PAD_CTRL_CIRCLE },
+@@ -328,6 +396,20 @@ static void pad_poll_keyboard(void)
+         { PADKEY_RETURN, CELL_PAD_CTRL_START },   { PADKEY_TAB,   CELL_PAD_CTRL_SELECT },
+     };
+ 
++#if PAD_BACKEND_XINPUT
++    static int keymap_loaded = 0;
++    if (!keymap_loaded) {
++        keymap_loaded = 1;
++        for (unsigned i = 0; i < sizeof map / sizeof map[0]; i++) {
++            int vk = pad_keymap_lookup(map[i].btn);
++            if (vk && vk != map[i].vk) {
++                printf("[cellPad] keymap: button 0x%04X -> key 0x%02X\n", map[i].btn, vk);
++                map[i].vk = vk;
++            }
++        }
++    }
++#endif
++
+     u16 btns = 0;
+     for (unsigned i = 0; i < sizeof map / sizeof map[0]; i++)
+         if (pad_key_down(map[i].vk)) btns |= map[i].btn;
 diff --git a/libs/system/cellGame.c b/libs/system/cellGame.c
 index 538c61df..0d28adde 100644
 --- a/libs/system/cellGame.c

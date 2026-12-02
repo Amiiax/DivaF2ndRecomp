@@ -101,6 +101,8 @@ A controller is used when one is connected. The keyboard works when the game win
 
 The US release confirms with **Cross** and cancels with **Circle**.
 
+To change the keyboard layout, edit [`keys.ini`](keys.ini) at the repository root (one `button = key` per line).
+
 <br>
 
 ## FAQ
