@@ -12,10 +12,6 @@ rem Root of the guest filesystem for BOTH file layers (cellFs and sys_fs). Unset
 rem sys_fs resolved /dev_bdvd/... against the current directory, so the save
 rem icon was not found and creating the system data failed.
 set PS3_VFS_ROOT=%ROOT%game
-rem Draw every triangle double-sided. Some character meshes (the upper half of
-rem every face) reach the rasterizer wound the other way, and honouring the
-rem guest back-face culling removed them; root cause still open.
-if "%CULL_OFF%"=="" set CULL_OFF=1
 rem 60 fps (RPCS3 patch, game_hooks.cpp): OFF, it breaks the menus (blown-out
 rem glow, black song select). Set DIVA_60FPS=1 to try it.
 rem Keyboard layout (button = key lines).

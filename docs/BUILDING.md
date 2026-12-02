@@ -98,4 +98,4 @@ All are environment variables read by the port or the runtime:
 | `DIVA_MEMDUMP_FILE=<path>` | Dump RSX memory ranges listed in the file |
 | `FP_SHOW=<expr>` + `FP_TEX_FP=<hex>` | Replace a fragment program's colour with an HLSL expression |
 | `DIVA_60FPS=1` | Experimental 60 fps patch (breaks menu effects and the song select) |
-| `CULL_OFF=1` | Draw everything double-sided (on by default in `run.cmd`) |
+| `CULL_OFF=1` | Draw everything double-sided (ignore the guest's face culling) |
