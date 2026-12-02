@@ -39,9 +39,8 @@ and compiled into a native Windows program, with the PS3 system libraries reimpl
 | Boot, menus, saves | Works |
 | Rhythm game | Works, about 30 fps |
 | 3D characters | Work (drawn double-sided as a workaround) |
-| Opening movie | Black screen |
+| Opening movie | Plays |
 | Home menu cubes | Icons missing |
-| "NOW LOADING" | One letter drawn as a white square |
 
 The full list is in [todo.txt](todo.txt).
 
