@@ -320,6 +320,47 @@ static LONG WINAPI vm_commit_veh(EXCEPTION_POINTERS* ep)
 }
 #endif
 
+#ifdef _WIN32
+/* Safety limits. Running the port took the user's laptop down twice (hard
+ * power-off, Kernel-Power 41 with no bugcheck -- thermal/power, not a crash
+ * the OS could report). Put the process in a job object so a runaway port
+ * dies alone instead of taking the machine with it:
+ *   PS3_CPU_CAP=<percent of the whole machine>  default 50, 0 = no cap
+ *   PS3_MEM_CAP_MB=<committed MB>               default 6144, 0 = no cap
+ * and run below normal priority so the desktop stays responsive. */
+static int env_int(const char* name, int def)
+{
+    const char* e = getenv(name);
+    return (e && *e) ? atoi(e) : def;
+}
+
+static void apply_safety_limits(void)
+{
+    SetPriorityClass(GetCurrentProcess(), BELOW_NORMAL_PRIORITY_CLASS);
+    const int cpu = env_int("PS3_CPU_CAP", 50);
+    const int mem = env_int("PS3_MEM_CAP_MB", 6144);
+    if (cpu <= 0 && mem <= 0) return;
+    HANDLE job = CreateJobObjectA(NULL, NULL);
+    if (!job) return;
+    if (mem > 0) {
+        JOBOBJECT_EXTENDED_LIMIT_INFORMATION li = {};
+        li.BasicLimitInformation.LimitFlags = JOB_OBJECT_LIMIT_PROCESS_MEMORY;
+        li.ProcessMemoryLimit = (SIZE_T)mem << 20;
+        SetInformationJobObject(job, JobObjectExtendedLimitInformation, &li, sizeof li);
+    }
+    if (cpu > 0 && cpu < 100) {
+        JOBOBJECT_CPU_RATE_CONTROL_INFORMATION cr = {};
+        cr.ControlFlags = JOB_OBJECT_CPU_RATE_CONTROL_ENABLE | JOB_OBJECT_CPU_RATE_CONTROL_HARD_CAP;
+        cr.CpuRate = (DWORD)cpu * 100;   /* in 1/100 of a percent */
+        SetInformationJobObject(job, JobObjectCpuRateControlInformation, &cr, sizeof cr);
+    }
+    if (AssignProcessToJobObject(job, GetCurrentProcess()))
+        printf("[safety] job limits: cpu=%d%% mem=%dMB (PS3_CPU_CAP / PS3_MEM_CAP_MB)\n", cpu, mem);
+    else
+        printf("[safety] could not apply job limits (err %lu)\n", GetLastError());
+}
+#endif
+
 static bool alloc_guest_vm(void)
 {
 #ifdef _WIN32
@@ -440,6 +481,7 @@ int main(int argc, char** argv)
      * thing. POSIX timers are already fine-grained. */
     timeBeginPeriod(1);
     setvbuf(stdout, NULL, _IONBF, 0);   /* unbuffered: do not lose prints on a kill */
+    apply_safety_limits();
 #endif
 
     printf("=== ps3recomp game runner ===\n");

@@ -12,4 +12,10 @@ rem Root of the guest filesystem for BOTH file layers (cellFs and sys_fs). Unset
 rem sys_fs resolved /dev_bdvd/... against the current directory, so the save
 rem icon was not found and creating the system data failed.
 set PS3_VFS_ROOT=%ROOT%game
+rem Safety caps (port/main.cpp): the process runs in a job object limited to
+rem PS3_CPU_CAP percent of the machine (default 50) and PS3_MEM_CAP_MB of
+rem memory (default 6144), at below-normal priority. Unlimited runs powered
+rem the laptop off twice. Set either to 0 to lift it.
+if "%PS3_CPU_CAP%"=="" set PS3_CPU_CAP=50
+if "%PS3_MEM_CAP_MB%"=="" set PS3_MEM_CAP_MB=6144
 "%ROOT%port\build\MyGameRecomp.exe" "%ROOT%game\PS3_GAME\USRDIR\EBOOT.elf" %*
