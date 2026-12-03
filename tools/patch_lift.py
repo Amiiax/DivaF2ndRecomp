@@ -21,6 +21,7 @@ HOOKS = [
     "func_003776E0",  # movie clock: update from "now" (trace)
     "func_00376E44",  # movie renderer: gates for picking a picture (trace)
     "func_006AF174",  # frame limiter: 60 fps keeps the RSX at most a frame behind
+    "func_0046DAC0",  # motion speed: 60 fps halves the 30 fps default (2.0)
 ]
 
 
