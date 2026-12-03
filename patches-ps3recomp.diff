@@ -244,7 +244,7 @@ index 7e222c92..45cc08e1 100644
      }
      if (!v->hasPic)
 diff --git a/libs/input/cellPad.c b/libs/input/cellPad.c
-index ab241cfa..01db1528 100644
+index ab241cfa..64f63e98 100644
 --- a/libs/input/cellPad.c
 +++ b/libs/input/cellPad.c
 @@ -237,6 +237,74 @@ static int pad_key_down(int key) { return (GetAsyncKeyState(key) & 0x8000) != 0;
@@ -352,6 +352,175 @@ index ab241cfa..01db1528 100644
      u16 btns = 0;
      for (unsigned i = 0; i < sizeof map / sizeof map[0]; i++)
          if (pad_key_down(map[i].vk)) btns |= map[i].btn;
+@@ -489,6 +571,160 @@ static void pad_poll_xinput(void)
+     }
+ }
+ 
++/* PlayStation (DualShock 4, DualSense) and other non-XInput pads, through
++ * SDL2's game-controller layer, loaded at run time: SDL2.dll next to the
++ * executable (and only there). No DLL = XInput and keyboard only, as before.
++ * SDL pads take the ports XInput leaves empty; Xbox pads are left to XInput
++ * so one pad never shows up twice. PAD_SDL=0 turns this off. */
++typedef struct pad_sdlrt_gc pad_sdlrt_gc;   /* SDL_GameController, opaque */
++static struct {
++    int  (*Init)(unsigned);
++    int  (*SetHint)(const char*, const char*);
++    void (*PumpEvents)(void);
++    int  (*NumJoysticks)(void);
++    int  (*IsGameController)(int);
++    int  (*GetDeviceInstanceID)(int);
++    pad_sdlrt_gc* (*Open)(int);
++    void (*Close)(pad_sdlrt_gc*);
++    int  (*GetAttached)(pad_sdlrt_gc*);
++    unsigned char (*GetButton)(pad_sdlrt_gc*, int);
++    short (*GetAxis)(pad_sdlrt_gc*, int);
++    int  (*GetType)(pad_sdlrt_gc*);
++    const char* (*Name)(pad_sdlrt_gc*);
++    void (*Update)(void);
++} s_sdlrt;
++static int s_sdlrt_ok = -1;                         /* -1 untried, 0 none, 1 loaded */
++static pad_sdlrt_gc* s_sdlrt_gc[PAD_MAX_HOST_PORTS];
++static int s_sdlrt_id[PAD_MAX_HOST_PORTS] = { -1, -1, -1, -1 };
++static unsigned long long s_sdlrt_scan_ms;
++
++static int pad_sdlrt_load(void)
++{
++    if (s_sdlrt_ok >= 0) return s_sdlrt_ok;
++    s_sdlrt_ok = 0;
++    { const char* e = getenv("PAD_SDL"); if (e && e[0] == '0') return 0; }
++    wchar_t path[MAX_PATH];
++    DWORD n = GetModuleFileNameW(NULL, path, MAX_PATH);
++    if (!n || n >= MAX_PATH) return 0;
++    wchar_t* slash = wcsrchr(path, L'\\');
++    if (!slash || (size_t)(slash + 1 - path) + 10 >= MAX_PATH) return 0;
++    wcscpy(slash + 1, L"SDL2.dll");
++    HMODULE m = LoadLibraryExW(path, NULL, LOAD_WITH_ALTERED_SEARCH_PATH);
++    if (!m) { printf("[cellPad] no SDL2.dll next to the exe: XInput pads only\n"); return 0; }
++#define PAD_SDLRT_SYM(field, name) \
++    if (!(*(FARPROC*)&s_sdlrt.field = GetProcAddress(m, name))) { \
++        printf("[cellPad] SDL2.dll lacks %s: not used\n", name); FreeLibrary(m); return 0; }
++    PAD_SDLRT_SYM(Init, "SDL_Init")
++    PAD_SDLRT_SYM(SetHint, "SDL_SetHint")
++    PAD_SDLRT_SYM(PumpEvents, "SDL_PumpEvents")
++    PAD_SDLRT_SYM(NumJoysticks, "SDL_NumJoysticks")
++    PAD_SDLRT_SYM(IsGameController, "SDL_IsGameController")
++    PAD_SDLRT_SYM(GetDeviceInstanceID, "SDL_JoystickGetDeviceInstanceID")
++    PAD_SDLRT_SYM(Open, "SDL_GameControllerOpen")
++    PAD_SDLRT_SYM(Close, "SDL_GameControllerClose")
++    PAD_SDLRT_SYM(GetAttached, "SDL_GameControllerGetAttached")
++    PAD_SDLRT_SYM(GetButton, "SDL_GameControllerGetButton")
++    PAD_SDLRT_SYM(GetAxis, "SDL_GameControllerGetAxis")
++    PAD_SDLRT_SYM(GetType, "SDL_GameControllerGetType")
++    PAD_SDLRT_SYM(Name, "SDL_GameControllerName")
++    PAD_SDLRT_SYM(Update, "SDL_GameControllerUpdate")
++#undef PAD_SDLRT_SYM
++    /* No SDL window here: read pads whatever window has the focus (the
++     * keyboard path has its own focus test), and map face buttons by
++     * position (A = bottom = Cross). */
++    s_sdlrt.SetHint("SDL_JOYSTICK_ALLOW_BACKGROUND_EVENTS", "1");
++    s_sdlrt.SetHint("SDL_GAMECONTROLLER_USE_BUTTON_LABELS", "0");
++    s_sdlrt.SetHint("SDL_JOYSTICK_HIDAPI_PS4_RUMBLE", "1");   /* full DS4 reports over Bluetooth */
++    s_sdlrt.SetHint("SDL_JOYSTICK_HIDAPI_PS5_RUMBLE", "1");
++    if (s_sdlrt.Init(0x00002000u /* SDL_INIT_GAMECONTROLLER */ | 0x00004000u /* EVENTS */) != 0) {
++        printf("[cellPad] SDL_Init failed: SDL pads not used\n"); return 0; }
++    printf("[cellPad] SDL2 loaded: PlayStation and other non-XInput pads enabled\n");
++    s_sdlrt_ok = 1;
++    return 1;
++}
++
++static u8 pad_sdlrt_axis(short raw)
++{
++    return pad_xinput_stick_to_u8(raw < -32767 ? (short)-32767 : raw, PAD_STICK_DEADZONE);
++}
++
++static void pad_poll_sdlrt(void)
++{
++    if (pad_sdlrt_load() != 1) return;
++    const unsigned long long now = pad_now_ms();
++    s_sdlrt.PumpEvents();
++    s_sdlrt.Update();
++    /* Drop unplugged pads; look for new ones twice a second. */
++    for (int i = 0; i < PAD_MAX_HOST_PORTS; i++)
++        if (s_sdlrt_gc[i] && !s_sdlrt.GetAttached(s_sdlrt_gc[i])) {
++            printf("[cellPad] SDL pad on port %d unplugged\n", i);
++            s_sdlrt.Close(s_sdlrt_gc[i]); s_sdlrt_gc[i] = NULL; s_sdlrt_id[i] = -1;
++            pad_host_release(&s_host_state[i]);
++        }
++    if (now - s_sdlrt_scan_ms >= 500) {
++        s_sdlrt_scan_ms = now;
++        const int nj = s_sdlrt.NumJoysticks();
++        for (int j = 0; j < nj; j++) {
++            if (!s_sdlrt.IsGameController(j)) continue;
++            const int id = s_sdlrt.GetDeviceInstanceID(j);
++            int have = 0;
++            for (int i = 0; i < PAD_MAX_HOST_PORTS; i++) have |= s_sdlrt_id[i] == id;
++            if (have) continue;
++            int port = -1;
++            for (int i = 0; i < PAD_MAX_HOST_PORTS && port < 0; i++)
++                if (!s_sdlrt_gc[i] && !s_host_state[i].connected) port = i;
++            if (port < 0) break;
++            pad_sdlrt_gc* gc = s_sdlrt.Open(j);
++            if (!gc) continue;
++            const int type = s_sdlrt.GetType(gc);
++            if (type == 1 || type == 2) { s_sdlrt.Close(gc); continue; }   /* Xbox 360 / One: XInput's */
++            const char* nm = s_sdlrt.Name(gc);
++            printf("[cellPad] SDL pad \"%s\" (type %d) on port %d\n", nm ? nm : "?", type, port);
++            s_sdlrt_gc[port] = gc; s_sdlrt_id[port] = id;
++        }
++    }
++    for (int i = 0; i < PAD_MAX_HOST_PORTS; i++) {
++        pad_sdlrt_gc* gc = s_sdlrt_gc[i];
++        if (!gc || s_host_state[i].connected) continue;   /* XInput got this port first */
++        PadHostState* hs = &s_host_state[i];
++        hs->connected = 1;
++        u16 b = 0;
++        static const struct { int sdl; u16 ps3; } map[] = {
++            { 4, CELL_PAD_CTRL_SELECT }, { 6, CELL_PAD_CTRL_START },
++            { 7, CELL_PAD_CTRL_L3 }, { 8, CELL_PAD_CTRL_R3 },
++            { 9, CELL_PAD_CTRL_L1 }, { 10, CELL_PAD_CTRL_R1 },
++            { 11, CELL_PAD_CTRL_UP }, { 12, CELL_PAD_CTRL_DOWN },
++            { 13, CELL_PAD_CTRL_LEFT }, { 14, CELL_PAD_CTRL_RIGHT },
++            { 0, CELL_PAD_CTRL_CROSS }, { 1, CELL_PAD_CTRL_CIRCLE },
++            { 2, CELL_PAD_CTRL_SQUARE }, { 3, CELL_PAD_CTRL_TRIANGLE },
++            { 20, CELL_PAD_CTRL_SELECT },   /* touchpad click */
++        };
++        for (size_t k = 0; k < sizeof map / sizeof map[0]; k++)
++            if (s_sdlrt.GetButton(gc, map[k].sdl)) b |= map[k].ps3;
++        const short lt = s_sdlrt.GetAxis(gc, 4), rt = s_sdlrt.GetAxis(gc, 5);
++        if (lt > 3000) b |= CELL_PAD_CTRL_L2;
++        if (rt > 3000) b |= CELL_PAD_CTRL_R2;
++        hs->buttons = b;
++        /* SDL's Y axes already grow downwards, like the PS3's. */
++        hs->analog_lx = pad_sdlrt_axis(s_sdlrt.GetAxis(gc, 0));
++        hs->analog_ly = pad_sdlrt_axis(s_sdlrt.GetAxis(gc, 1));
++        hs->analog_rx = pad_sdlrt_axis(s_sdlrt.GetAxis(gc, 2));
++        hs->analog_ry = pad_sdlrt_axis(s_sdlrt.GetAxis(gc, 3));
++        hs->trigger_l2 = (u8)(lt > 0 ? lt / 128 : 0);
++        hs->trigger_r2 = (u8)(rt > 0 ? rt / 128 : 0);
++        hs->press_up       = (b & CELL_PAD_CTRL_UP)       ? 255 : 0;
++        hs->press_down     = (b & CELL_PAD_CTRL_DOWN)     ? 255 : 0;
++        hs->press_left     = (b & CELL_PAD_CTRL_LEFT)     ? 255 : 0;
++        hs->press_right    = (b & CELL_PAD_CTRL_RIGHT)    ? 255 : 0;
++        hs->press_triangle = (b & CELL_PAD_CTRL_TRIANGLE) ? 255 : 0;
++        hs->press_circle   = (b & CELL_PAD_CTRL_CIRCLE)   ? 255 : 0;
++        hs->press_cross    = (b & CELL_PAD_CTRL_CROSS)    ? 255 : 0;
++        hs->press_square   = (b & CELL_PAD_CTRL_SQUARE)   ? 255 : 0;
++        hs->press_l1       = (b & CELL_PAD_CTRL_L1)       ? 255 : 0;
++        hs->press_r1       = (b & CELL_PAD_CTRL_R1)       ? 255 : 0;
++    }
++}
++
+ static void pad_init_backend(void)
+ {
+     /* XInput needs no explicit init, only the run-time load of the DLL */
+@@ -803,6 +1039,7 @@ static void pad_poll_backend(void)
+ 
+ #if PAD_BACKEND_XINPUT
+     pad_poll_xinput();
++    pad_poll_sdlrt();
+ #elif PAD_BACKEND_SDL2
+     pad_poll_sdl2();
+ #endif
 diff --git a/libs/system/cellGame.c b/libs/system/cellGame.c
 index 538c61df..0d28adde 100644
 --- a/libs/system/cellGame.c

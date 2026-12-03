@@ -24,5 +24,8 @@ cmake --build "%ROOT%port\build" -j %BUILD_JOBS% || exit /b 1
 rem FFmpeg (LGPL shared build in ext\ffmpeg) is loaded at run time for the
 rem game's H.264 movies; its DLLs must sit next to the executable.
 if exist "%ROOT%ext\ffmpeg\bin\avcodec-*.dll" copy /y "%ROOT%ext\ffmpeg\bin\*.dll" "%ROOT%port\build\" >nul
+rem SDL2 (zlib licence, ext\sdl2) is loaded at run time for PlayStation and
+rem other non-XInput pads; it must sit next to the executable.
+if exist "%ROOT%ext\sdl2\SDL2.dll" copy /y "%ROOT%ext\sdl2\SDL2.dll" "%ROOT%port\build\" >nul
 rem DivaF2nd.exe, the double-click launcher, works from the repository root.
 if exist "%ROOT%port\build\DivaF2nd.exe" copy /y "%ROOT%port\build\DivaF2nd.exe" "%ROOT%DivaF2nd.exe" >nul

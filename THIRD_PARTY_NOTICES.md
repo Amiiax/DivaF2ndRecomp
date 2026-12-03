@@ -26,6 +26,12 @@ Movies are decoded by FFmpeg (https://ffmpeg.org), licensed under the GNU LGPL 2
 later. It is not part of this repository: the user supplies a shared build, which the
 program loads at run time.
 
+## SDL2
+
+PlayStation and other non-XInput controllers are read through SDL2
+(https://libsdl.org), licensed under the zlib license. It is not part of this repository:
+tools/Setup.ps1 downloads the official release, which the program loads at run time.
+
 ## RPCS3
 
 RPCS3 (https://github.com/RPCS3/rpcs3, GPL-2.0) is used as an external tool to decrypt

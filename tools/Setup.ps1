@@ -28,6 +28,8 @@ $Ps3recompCommit = 'e85647a33ce5f9391788f0e3f52ab395a7fe6a89'
 $Rpcs3Url        = 'https://github.com/RPCS3/rpcs3-binaries-win/releases/download/build-26c0f450b42c28a9fe745fdfe8ff4246543a36c5/rpcs3-v0.0.44-20683-26c0f450_win64_msvc.7z'
 $Rpcs3Sha256     = '063b656739e9997bb2b7f6aaa61c2eaead9106d2542b09dfaaa091506872a14c'
 $FfmpegUrl       = 'https://github.com/FFmpeg-Builds/FFmpeg-Builds/releases/download/autobuild-2026-10-31-12-59/ffmpeg-n9.0.2-39-g7adfbe40dc-win64-lgpl-shared-9.0.zip'
+$Sdl2Url         = 'https://github.com/libsdl-org/SDL/releases/download/release-2.32.10/SDL2-2.32.10-win32-x64.zip'
+$Sdl2Sha256      = '6cf9706eefd0a4a06dc764007934d428afaf029fabdd408a9e646048c91e18fb'
 $FwListUrl       = 'http://fus01.ps3.update.playstation.net/update/ps3/list/us/ps3-updatelist.txt'
 
 $SevenZip = 'C:\Program Files\7-Zip\7z.exe'
@@ -255,5 +257,15 @@ if ($NoFfmpeg) {
     Remove-Item -Recurse -Force $tmp
     Remove-Item $zip
 } else { Skip 'ext\ffmpeg' }
+
+# SDL2: PlayStation (DualShock 4, DualSense) and other non-XInput pads.
+if (-not (Test-Path "$Root\ext\sdl2\SDL2.dll")) {
+    $zip = "$Root\ext\sdl2.zip"
+    Get-Download $Sdl2Url $zip
+    $got = (Get-FileHash $zip -Algorithm SHA256).Hash
+    if ($got -ine $Sdl2Sha256) { Remove-Item $zip; Fail "SDL2 zip SHA-256 mismatch ($got)" }
+    Expand-Archive $zip -DestinationPath "$Root\ext\sdl2" -Force
+    Remove-Item $zip
+} else { Skip 'ext\sdl2' }
 
 Write-Host "`nSetup complete. Next: build.cmd, then run.cmd" -ForegroundColor Green
