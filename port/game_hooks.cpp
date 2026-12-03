@@ -218,6 +218,19 @@ void func_006AF174(ppu_context* ctx)
             }
             std::this_thread::sleep_for(std::chrono::microseconds(200));
         }
+        /* PERF=1: how long the guest waited here, per 120 frames. */
+        static int perf = -1;
+        if (perf < 0) perf = getenv("PERF") ? 1 : 0;
+        if (perf) {
+            static double tot = 0, mx = 0; static unsigned n = 0, waits = 0;
+            const double ms = std::chrono::duration<double, std::milli>(std::chrono::steady_clock::now() - t0).count();
+            tot += ms; if (ms > mx) mx = ms; if (ms > 1.0) waits++;
+            if (++n == 120) {
+                fprintf(stderr, "[diva] 60 fps sync: %u/120 frames waited >1 ms, %.1f ms total, max %.1f ms\n",
+                        waits, tot, mx);
+                tot = mx = 0; n = waits = 0;
+            }
+        }
     }
     diva_f8_tick();
     diva_ramdiff_tick();
