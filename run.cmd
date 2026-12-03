@@ -17,6 +17,8 @@ rem (instead of waiting for it).
 if "%RSX_OVERLAP%"=="" set RSX_OVERLAP=1
 rem 60 fps (RPCS3 patch, game_hooks.cpp): OFF. Menus and gameplay hold ~60 fps,
 rem but some animations run 2x fast (RPCS3's note). Set DIVA_60FPS=1 to try it.
+rem F8 in the game window marks an animation that looks wrong: time, 4 frames
+rem and a memory diff of 2x counters go to f8\ (port/game_hooks.cpp).
 rem Keyboard layout (button = key lines).
 if "%PAD_KEYMAP_FILE%"=="" set PAD_KEYMAP_FILE=%ROOT%keys.ini
 rem Safety caps (port/main.cpp): the process runs in a job object limited to

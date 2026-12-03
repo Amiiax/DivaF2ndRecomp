@@ -9,6 +9,8 @@
 #include <cstdlib>
 #include <cmath>
 #include <cstring>
+#include <ctime>
+#include <windows.h>
 #include <thread>
 
 #include "ppu_recomp.h"
@@ -45,52 +47,112 @@ extern "C" void diva_apply_60fps(void)
  * frames. With DIVA_60FPS, wait here until the emulated RSX is at most one
  * flip behind, as on hardware. Bounded so a stalled drain cannot hang the
  * game. DIVA_60FPS_SYNC=0 turns the wait off. */
-/* DIVA_RAMDIFF=<file>: when that file exists (checked once a frame in the
- * frame limiter), snapshot main memory on three consecutive frames and print
- * every big-endian float that moved by exactly +-STEP on both frames
- * (DIVA_RAMDIFF_STEP, default 2.0), then delete the file. At 60 fps a counter
- * still advancing by the 30 fps step (2 frames of 1/60 s) shows up here --
- * that is how the animations that run 2x fast are found. Debug only. */
+/* Memory diff: snapshot main memory on three consecutive frames and report
+ * every big-endian value that moved by exactly +-2 on both frames -- floats,
+ * and 32-bit integers below 1e6. At 60 fps a counter still advancing by the
+ * 30 fps step (two 1/60 s frames per game frame) shows up here: that is how
+ * the animations that run 2x fast are found. Debug only.
+ *   DIVA_RAMDIFF=<file>: run while that file exists (then deleted), to stderr.
+ *   DIVA_RAMDIFF_STEP: float step to look for (default 2).
+ *   F8 in the game window (see diva_f8_tick): same, into f8/marks.txt. */
+static FILE* s_rd_out = nullptr;        /* where the running scan reports */
+static int   s_rd_force = 0;            /* F8: start a scan now */
 static void diva_ramdiff_tick(void)
 {
     static int init = 0; static char path[512]; static float step = 2.0f;
-    static uint8_t* snap = nullptr; static int phase = 0;
+    static uint8_t* snap = nullptr; static int phase = 0; static int from_file = 0;
     static uint32_t* cand = nullptr; static size_t ncand = 0;
     const uint32_t lo = 0x00010000u, hi = 0x10010000u;
     if (!init) { init = 1; const char* e = getenv("DIVA_RAMDIFF");
                  if (e) snprintf(path, sizeof path, "%s", e);
                  const char* st = getenv("DIVA_RAMDIFF_STEP"); if (st) step = (float)atof(st); }
-    if (!path[0]) return;
-    auto rd = [](const uint8_t* b) { uint32_t v = (uint32_t)b[0] << 24 | (uint32_t)b[1] << 16 |
-                                     (uint32_t)b[2] << 8 | b[3]; float f; memcpy(&f, &v, 4); return f; };
+    auto be = [](const uint8_t* b) { return (uint32_t)b[0] << 24 | (uint32_t)b[1] << 16 |
+                                            (uint32_t)b[2] << 8 | b[3]; };
+    auto fl = [&](const uint8_t* b) { uint32_t v = be(b); float f; memcpy(&f, &v, 4); return f; };
+    /* kind of move from o to n: 1 = float, 2 = int, 0 = none */
+    auto moved = [&](const uint8_t* o, const uint8_t* n) {
+        const float fo = fl(o), fn = fl(n);
+        if (fo == fo && fn == fn && fabsf(fo) < 1e6f && (fn - fo == step || fo - fn == step)) return 1;
+        const int32_t io = (int32_t)be(o), in = (int32_t)be(n);
+        if (io > -1000000 && io < 1000000 && (in - io == 2 || io - in == 2) && (io || in)) return 2;
+        return 0;
+    };
     if (phase == 0) {
-        FILE* t = fopen(path, "r"); if (!t) return; fclose(t);
+        if (s_rd_force) { s_rd_force = 0; from_file = 0; }
+        else {
+            if (!path[0]) return;
+            FILE* t = fopen(path, "r"); if (!t) return; fclose(t);
+            from_file = 1; s_rd_out = stderr;
+        }
         snap = (uint8_t*)malloc(hi - lo); if (!snap) return;
         memcpy(snap, vm_base + lo, hi - lo); phase = 1; return;
     }
     if (phase == 1) {
         size_t cap = 1 << 20; cand = (uint32_t*)malloc(cap * 4); ncand = 0;
-        for (uint32_t a = lo; a < hi; a += 4) {
-            const float o = rd(snap + (a - lo)), n = rd(vm_base + a);
-            if (o == o && n == n && fabsf(o) < 1e6f && (n - o == step || o - n == step) && ncand < cap)
-                cand[ncand++] = a;
-        }
+        for (uint32_t a = lo; a < hi && ncand < cap; a += 4)
+            if (moved(snap + (a - lo), vm_base + a)) cand[ncand++] = a;
         for (size_t i = 0; i < ncand; i++) memcpy(snap + (cand[i] - lo), vm_base + cand[i], 4);
         phase = 2; return;
     }
+    FILE* o = s_rd_out ? s_rd_out : stderr;
     int out = 0;
     for (size_t i = 0; i < ncand; i++) {
         const uint32_t a = cand[i];
-        const float o = rd(snap + (a - lo)), n = rd(vm_base + a);
-        if (n - o == step || o - n == step) {
-            if (out++ < 400) fprintf(stderr, "[RAMDIFF] 0x%08X %g -> %g%c", a, o, n, 10);
+        const int k = moved(snap + (a - lo), vm_base + a);
+        if (!k) continue;
+        if (out++ < 400) {
+            if (k == 1) fprintf(o, "[RAMDIFF] 0x%08X float %g -> %g\n", a, fl(snap + (a - lo)), fl(vm_base + a));
+            else        fprintf(o, "[RAMDIFF] 0x%08X int %d -> %d\n", a, (int32_t)be(snap + (a - lo)),
+                                (int32_t)be(vm_base + a));
         }
     }
-    fprintf(stderr, "[RAMDIFF] %d floats moved by %g twice (%zu after one frame) t=%llu%c", out, step, ncand,
+    fprintf(o, "[RAMDIFF] %d values moved by %g twice (%zu after one frame) t=%llu\n", out, step, ncand,
             (unsigned long long)std::chrono::duration_cast<std::chrono::milliseconds>(
-                std::chrono::system_clock::now().time_since_epoch()).count(), 10);
+                std::chrono::system_clock::now().time_since_epoch()).count());
+    fflush(o);
     free(snap); snap = nullptr; free(cand); cand = nullptr; phase = 0;
-    remove(path);
+    if (from_file) remove(path);
+}
+
+/* F8 in the game window: mark "this animation looks wrong" for later study.
+ * Appends the time and frame to f8/marks.txt (next to the game folder, i.e.
+ * the working directory), saves the next 4 presented frames as
+ * f8/markNN_iii.bmp and runs the memory diff above into marks.txt. */
+extern "C" void rsx_d3d12_request_dump(const char* dir, const char* prefix, int n);
+static void diva_f8_tick(void)
+{
+    static int was_down = 0, n = 0;
+    static unsigned long long frames = 0;
+    frames++;
+    HWND fg = GetForegroundWindow();
+    DWORD pid = 0;
+    if (fg) GetWindowThreadProcessId(fg, &pid);
+    const int down = pid == GetCurrentProcessId() && (GetAsyncKeyState(VK_F8) & 0x8000);
+    static long long auto_at = -2;   /* DIVA_F8_AT=<frame>: a scripted press (tests) */
+    if (auto_at == -2) { const char* e = getenv("DIVA_F8_AT"); auto_at = e ? atoll(e) : -1; }
+    const int pressed = (down && !was_down) || (long long)frames == auto_at;
+    was_down = down;
+    if (!pressed) return;
+    CreateDirectoryA("f8", nullptr);
+    if (!s_rd_out || s_rd_out == stderr) {
+        s_rd_out = fopen("f8/marks.txt", "a");
+        if (!s_rd_out) s_rd_out = stderr;
+        else {
+            time_t now = time(nullptr); char ts[64];
+            strftime(ts, sizeof ts, "%Y-%m-%d %H:%M:%S", localtime(&now));
+            fprintf(s_rd_out, "==== session %s (60 fps patch %s)\n", ts,
+                    g_diva_frame_step == 1 ? "ON" : "off");
+        }
+    }
+    n++;
+    time_t now = time(nullptr); char ts[64];
+    strftime(ts, sizeof ts, "%H:%M:%S", localtime(&now));
+    char prefix[32]; snprintf(prefix, sizeof prefix, "mark%02d", n);
+    fprintf(s_rd_out, "[F8] mark %d at %s, game frame %llu -> f8/%s_*.bmp\n", n, ts, frames, prefix);
+    fflush(s_rd_out);
+    fprintf(stderr, "[F8] mark %d at %s\n", n, ts);
+    rsx_d3d12_request_dump("f8", prefix, 4);
+    s_rd_force = 1;
 }
 
 extern "C" uint32_t cellGcm_fifo_flips_behind(void);
@@ -111,6 +173,7 @@ void func_006AF174(ppu_context* ctx)
             std::this_thread::sleep_for(std::chrono::microseconds(200));
         }
     }
+    diva_f8_tick();
     diva_ramdiff_tick();
     func_006AF174_lifted(ctx);
 }
