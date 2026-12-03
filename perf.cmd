@@ -5,8 +5,7 @@ setlocal
 set ROOT=%~dp0
 set PERF=1
 set DIVA_FPS=1
-set DIVA_60FPS=1
-if "%~1"=="0" set DIVA_60FPS=
+if "%~1"=="0" set DIVA_60FPS=0
 rem "perf.cmd gpu": also time every shader on the GPU ([GPUPROF] lines).
 if /i "%~1"=="gpu" set PERF_GPU=1
 (echo DIVA_60FPS=%DIVA_60FPS% & powercfg /getactivescheme & date /t & time /t) > "%ROOT%perf.log"

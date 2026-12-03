@@ -39,8 +39,8 @@ and compiled into a native Windows program, with the PS3 system libraries reimpl
 | Area | State |
 | --- | --- |
 | Boot, menus, saves | Works |
-| Rhythm game | Works, 30 fps (native rate) |
-| 60 fps | Experimental, off by default (`DIVA_60FPS=1`): menus and songs hold ~60 fps, but 2D animations (dialogs, menus, transitions) still run 2x fast |
+| Rhythm game | Works |
+| 60 fps | On by default (`DIVA_60FPS=0` for the native 30 fps). Songs with one character hold 60 fps; with three, a laptop GPU may dip to ~53 fps |
 | 3D characters | Work (drawn double-sided as a workaround) |
 | Opening movie | Plays |
 | Home menu, effects | Works (cube icons and glitter particles) |
@@ -143,7 +143,7 @@ No. The game's code is compiled to native x64 ahead of time. The PS3 operating s
 
 A screenshot, the screen you were on, and `run.log` / `run.err` from the repository root.
 
-For an animation that looks wrong (for example too fast with `DIVA_60FPS=1`), press <kbd>F8</kbd> while it plays:
+For an animation that looks wrong (for example too fast at 60 fps), press <kbd>F8</kbd> while it plays:
 the time, the next 4 frames and a memory diff go to the `f8` folder. Send `f8/marks.txt` and the images.
 </details>
 

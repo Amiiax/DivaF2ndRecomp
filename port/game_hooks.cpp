@@ -27,13 +27,13 @@ extern "C" void ppu_dump_guest_stack(ppu_context* ctx, const char* tag);
  * effects run 2x fast and a few break; playability is not affected. The
  * 2D animation frame time (below) and the motion speed (func_0046DAC0) are
  * our own additions.
- * DIVA_60FPS=1 turns it on (off by default in run.cmd and DivaF2nd.exe). */
+ * On by default; DIVA_60FPS=0 keeps the game's native 30 fps. */
 int g_diva_frame_step = 2;
 
 extern "C" void diva_apply_60fps(void)
 {
     const char* v = getenv("DIVA_60FPS");
-    if (!v || v[0] == '0') return;
+    if (v && v[0] == '0') { printf("[diva] 60 fps patch off (DIVA_60FPS=0)\n"); return; }
     g_diva_frame_step = 1;
     uint8_t* p = vm_base + 0x423C8;
     if (p[0] != 0x3F || p[1] || p[2] || p[3]) {   /* 0.5f, big-endian */
