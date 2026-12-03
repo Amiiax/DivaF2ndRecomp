@@ -12,6 +12,8 @@
 #include <ctime>
 #include <windows.h>
 #include <thread>
+#include <utility>
+#include <vector>
 
 #include "ppu_recomp.h"
 
@@ -57,24 +59,60 @@ extern "C" void diva_apply_60fps(void)
  *   F8 in the game window (see diva_f8_tick): same, into f8/marks.txt. */
 static FILE* s_rd_out = nullptr;        /* where the running scan reports */
 static int   s_rd_force = 0;            /* F8: start a scan now */
+/* Committed guest memory to scan: main memory, the HLE heap, sys_vm, stacks
+ * -- every readable committed range of the 4 GB window except RSX (VRAM). */
+struct RdRegion { uint32_t lo, hi; size_t off; };
+static std::vector<RdRegion> rd_regions(void)
+{
+    std::vector<RdRegion> r; size_t off = 0;
+    uint64_t a = 0x10000;
+    while (a < 0xFFFF0000ull) {
+        MEMORY_BASIC_INFORMATION mi;
+        if (!VirtualQuery(vm_base + a, &mi, sizeof mi)) break;
+        const uint64_t base = (uint64_t)((uint8_t*)mi.BaseAddress - vm_base);
+        uint64_t end = base + mi.RegionSize; if (end > 0xFFFF0000ull) end = 0xFFFF0000ull;
+        const DWORD prot = mi.Protect & 0xFF;
+        if (mi.State == MEM_COMMIT && (prot == PAGE_READWRITE || prot == PAGE_READONLY ||
+                                       prot == PAGE_EXECUTE_READWRITE || prot == PAGE_WRITECOPY)) {
+            uint64_t lo = base < a ? a : base, hi = end;
+            if (lo < 0x20000000ull && hi > 0x10000000ull) {        /* cut out RSX */
+                if (lo < 0x10000000ull) { r.push_back({(uint32_t)lo, 0x10000000u, off}); off += 0x10000000ull - lo; }
+                lo = hi > 0x20000000ull ? 0x20000000ull : hi;
+            }
+            if (hi > lo) { r.push_back({(uint32_t)lo, (uint32_t)hi, off}); off += hi - lo; }
+        }
+        a = end;
+    }
+    return r;
+}
+
 static void diva_ramdiff_tick(void)
 {
     static int init = 0; static char path[512]; static float step = 2.0f;
     static uint8_t* snap = nullptr; static int phase = 0; static int from_file = 0;
-    static uint32_t* cand = nullptr; static size_t ncand = 0;
-    const uint32_t lo = 0x00010000u, hi = 0x10010000u;
+    static std::vector<RdRegion> regs; static std::vector<std::pair<uint32_t, size_t>> cand;
     if (!init) { init = 1; const char* e = getenv("DIVA_RAMDIFF");
                  if (e) snprintf(path, sizeof path, "%s", e);
                  const char* st = getenv("DIVA_RAMDIFF_STEP"); if (st) step = (float)atof(st); }
     auto be = [](const uint8_t* b) { return (uint32_t)b[0] << 24 | (uint32_t)b[1] << 16 |
                                             (uint32_t)b[2] << 8 | b[3]; };
     auto fl = [&](const uint8_t* b) { uint32_t v = be(b); float f; memcpy(&f, &v, 4); return f; };
-    /* kind of move from o to n: 1 = float, 2 = int, 0 = none */
-    auto moved = [&](const uint8_t* o, const uint8_t* n) {
+    auto db = [&](const uint8_t* b) { uint64_t v = (uint64_t)be(b) << 32 | be(b + 4); double d;
+                                      memcpy(&d, &v, 8); return d; };
+    /* kind of move from o to n: 1 = float, 2 = int, 3 = double (8-aligned), 0 = none */
+    auto moved = [&](const uint8_t* o, const uint8_t* n, uint32_t a) {
+        if (!(a & 7)) {
+            const double dO = db(o), dN = db(n), dt = step >= 1.0f ? 0.0 : step * 2e-3;
+            if (dO == dO && dN == dN && fabs(dO) < 1e9 && (dO != 0 || dN != 0) &&
+                (fabs((dN - dO) - step) <= dt || fabs((dO - dN) - step) <= dt)) return 3;
+        }
         const float fo = fl(o), fn = fl(n);
-        if (fo == fo && fn == fn && fabsf(fo) < 1e6f && (fn - fo == step || fo - fn == step)) return 1;
+        const float tol = step >= 1.0f ? 0.0f : step * 2e-3f;   /* fractional steps: rounding */
+        if (fo == fo && fn == fn && fabsf(fo) < 1e6f &&
+            (fabsf((fn - fo) - step) <= tol || fabsf((fo - fn) - step) <= tol)) return 1;
         const int32_t io = (int32_t)be(o), in = (int32_t)be(n);
-        if (io > -1000000 && io < 1000000 && (in - io == 2 || io - in == 2) && (io || in)) return 2;
+        if (step >= 1.0f && io > -1000000 && io < 1000000 &&
+            (in - io == (int32_t)step || io - in == (int32_t)step) && (io || in)) return 2;
         return 0;
     };
     if (phase == 0) {
@@ -84,33 +122,41 @@ static void diva_ramdiff_tick(void)
             FILE* t = fopen(path, "r"); if (!t) return; fclose(t);
             from_file = 1; s_rd_out = stderr;
         }
-        snap = (uint8_t*)malloc(hi - lo); if (!snap) return;
-        memcpy(snap, vm_base + lo, hi - lo); phase = 1; return;
+        regs = rd_regions();
+        size_t total = regs.empty() ? 0 : regs.back().off + (regs.back().hi - regs.back().lo);
+        snap = (uint8_t*)malloc(total ? total : 1); if (!snap) return;
+        for (const RdRegion& g : regs) memcpy(snap + g.off, vm_base + g.lo, g.hi - g.lo);
+        phase = 1; return;
     }
     if (phase == 1) {
-        size_t cap = 1 << 20; cand = (uint32_t*)malloc(cap * 4); ncand = 0;
-        for (uint32_t a = lo; a < hi && ncand < cap; a += 4)
-            if (moved(snap + (a - lo), vm_base + a)) cand[ncand++] = a;
-        for (size_t i = 0; i < ncand; i++) memcpy(snap + (cand[i] - lo), vm_base + cand[i], 4);
+        cand.clear();
+        for (const RdRegion& g : regs)
+            for (uint32_t a = g.lo; a + 4 <= g.hi && cand.size() < (1u << 20); a += 4) {
+                const size_t so = g.off + (a - g.lo);
+                if (moved(snap + so, vm_base + a, a)) cand.push_back({a, so});
+            }
+        for (auto& c : cand) memcpy(snap + c.second, vm_base + c.first, 8);
         phase = 2; return;
     }
     FILE* o = s_rd_out ? s_rd_out : stderr;
     int out = 0;
-    for (size_t i = 0; i < ncand; i++) {
-        const uint32_t a = cand[i];
-        const int k = moved(snap + (a - lo), vm_base + a);
+    for (auto& c : cand) {
+        const uint8_t* ov = snap + c.second; const uint8_t* nv = vm_base + c.first;
+        const int k = moved(ov, nv, c.first);
         if (!k) continue;
         if (out++ < 400) {
-            if (k == 1) fprintf(o, "[RAMDIFF] 0x%08X float %g -> %g\n", a, fl(snap + (a - lo)), fl(vm_base + a));
-            else        fprintf(o, "[RAMDIFF] 0x%08X int %d -> %d\n", a, (int32_t)be(snap + (a - lo)),
-                                (int32_t)be(vm_base + a));
+            if (k == 3) fprintf(o, "[RAMDIFF] 0x%08X double %g -> %g\n", c.first, db(ov), db(nv));
+            else if (k == 1) fprintf(o, "[RAMDIFF] 0x%08X float %g -> %g\n", c.first, fl(ov), fl(nv));
+            else        fprintf(o, "[RAMDIFF] 0x%08X int %d -> %d\n", c.first, (int32_t)be(ov), (int32_t)be(nv));
         }
     }
-    fprintf(o, "[RAMDIFF] %d values moved by %g twice (%zu after one frame) t=%llu\n", out, step, ncand,
+    size_t total = 0; for (const RdRegion& g : regs) total += g.hi - g.lo;
+    fprintf(o, "[RAMDIFF] %d values moved by %g twice (%zu after one frame; %zu regions, %zu MB) t=%llu\n",
+            out, step, cand.size(), regs.size(), total >> 20,
             (unsigned long long)std::chrono::duration_cast<std::chrono::milliseconds>(
                 std::chrono::system_clock::now().time_since_epoch()).count());
     fflush(o);
-    free(snap); snap = nullptr; free(cand); cand = nullptr; phase = 0;
+    free(snap); snap = nullptr; cand.clear(); regs.clear(); phase = 0;
     if (from_file) remove(path);
 }
 
