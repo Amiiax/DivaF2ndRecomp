@@ -20,6 +20,7 @@ HOOKS = [
     "func_003772E0",  # movie clock: add a timeline entry (trace)
     "func_003776E0",  # movie clock: update from "now" (trace)
     "func_00376E44",  # movie renderer: gates for picking a picture (trace)
+    "func_006AF174",  # frame limiter: 60 fps keeps the RSX at most a frame behind
 ]
 
 
@@ -47,7 +48,7 @@ def main():
 # func_006AF174 waits until the vblank count reaches last + 2 (4 x addic rX,rX,2
 # at 0x6AF44C/0x6AF46C/0x6AF490/0x6AF4B4 after ld rX,-0x6B90(r30)). The step
 # becomes g_diva_frame_step (port/game_hooks.cpp: 1 with DIVA_60FPS=1, else 2).
-FPS_FUNC = "void func_006AF174(ppu_context* ctx) {"
+FPS_FUNC = "void func_006AF174_lifted(ppu_context* ctx) {"   # renamed by main()
 FPS_DECL = "extern int g_diva_frame_step;  /* tools/patch_lift.py: 60 fps */\n"
 FPS_LOAD = re.compile(r"(ctx->gpr\[(\d+)\] = vm_read64\(ctx->gpr\[30\] \+ -0x6B90\);\n"
                       r"\s*\{ uint64_t _a = ctx->gpr\[\2\]; uint64_t _r = _a \+ \(uint64_t\)\(int64_t\)\()2(\);)")

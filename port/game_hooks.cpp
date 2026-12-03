@@ -3,9 +3,11 @@
  * hooked definition in port/recompiled/ to <name>_lifted; the functions here
  * take the original names, so direct calls and the function table reach them.
  */
+#include <chrono>
 #include <cstdint>
 #include <cstdio>
 #include <cstdlib>
+#include <thread>
 
 #include "ppu_recomp.h"
 
@@ -17,7 +19,7 @@ extern "C" void ppu_dump_guest_stack(ppu_context* ctx, const char* tag);
  * puts the variable in place of the game's constant 2), and the float at
  * 0x423C8 (0.5, the per-frame time scale) becomes 1.0. RPCS3's note: some
  * effects run 2x fast and a few break; playability is not affected.
- * DIVA_60FPS=1 turns it on (run.cmd and DivaF2nd.exe do). */
+ * DIVA_60FPS=1 turns it on (off by default in run.cmd and DivaF2nd.exe). */
 int g_diva_frame_step = 2;
 
 extern "C" void diva_apply_60fps(void)
@@ -32,6 +34,34 @@ extern "C" void diva_apply_60fps(void)
         p[0] = 0x3F; p[1] = 0x80;                   /* 1.0f */
     }
     printf("[diva] 60 fps patch on\n");
+}
+
+/* Frame limiter (0x6AF174). It waits for vblanks only; the PS3 never lets it
+ * get far ahead because the RSX keeps up. Our drain can lag, and at 60 fps
+ * (step 1) the game then ran two frames ahead and rewrote vertex data (the
+ * final full-screen quad) before the drain had copied it: black or garbled
+ * frames. With DIVA_60FPS, wait here until the emulated RSX is at most one
+ * flip behind, as on hardware. Bounded so a stalled drain cannot hang the
+ * game. DIVA_60FPS_SYNC=0 turns the wait off. */
+extern "C" uint32_t cellGcm_fifo_flips_behind(void);
+void func_006AF174_lifted(ppu_context* ctx);
+void func_006AF174(ppu_context* ctx)
+{
+    static int sync = -1;
+    if (sync < 0) { const char* e = getenv("DIVA_60FPS_SYNC"); sync = !(e && e[0] == '0'); }
+    if (sync && g_diva_frame_step == 1) {
+        auto t0 = std::chrono::steady_clock::now();
+        while (cellGcm_fifo_flips_behind() > 1) {
+            if (std::chrono::steady_clock::now() - t0 > std::chrono::milliseconds(250)) {
+                static unsigned n = 0;
+                if (n++ < 8) fprintf(stderr, "[diva] 60 fps: RSX still %u flips behind after 250 ms\n",
+                                     cellGcm_fifo_flips_behind());
+                break;
+            }
+            std::this_thread::sleep_for(std::chrono::microseconds(200));
+        }
+    }
+    func_006AF174_lifted(ctx);
 }
 
 static void guest_cstr(uint32_t ea, char* out, size_t cap)

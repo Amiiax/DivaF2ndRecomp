@@ -97,5 +97,5 @@ All are environment variables read by the port or the runtime:
 | `DIVA_HIDE_FILE=<path>` | Skip draws: indices, `tHEX` (texture) or `fHEX` (fragment program) |
 | `DIVA_MEMDUMP_FILE=<path>` | Dump RSX memory ranges listed in the file |
 | `FP_SHOW=<expr>` + `FP_TEX_FP=<hex>` | Replace a fragment program's colour with an HLSL expression |
-| `DIVA_60FPS=1` | Experimental 60 fps patch (breaks menu effects and the song select) |
+| `DIVA_60FPS=1` | Experimental 60 fps patch (gameplay ~60 fps; menus slow, some animations 2x fast) |
 | `CULL_OFF=1` | Draw everything double-sided (ignore the guest's face culling) |

@@ -39,7 +39,7 @@ and compiled into a native Windows program, with the PS3 system libraries reimpl
 | Area | State |
 | --- | --- |
 | Boot, menus, saves | Works |
-| Rhythm game | Works, 30 fps (native rate; the experimental 60 fps patch, `DIVA_60FPS=1`, breaks the menus) |
+| Rhythm game | Works, 30 fps (native rate; the experimental 60 fps patch, `DIVA_60FPS=1`, runs gameplay at ~60 fps but the menus slow down and some animations run 2x fast) |
 | 3D characters | Work (drawn double-sided as a workaround) |
 | Opening movie | Plays |
 | Home menu, effects | Works (cube icons and glitter particles) |
