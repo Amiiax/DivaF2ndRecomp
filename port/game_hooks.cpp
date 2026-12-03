@@ -49,6 +49,20 @@ extern "C" void diva_apply_60fps(void)
     p = vm_base + 0x29C35C;
     if (memcmp(p, k30, 4)) printf("[diva] 60 fps: unexpected bytes at 0x29C35C, 2D animations left at 30 fps\n");
     else memcpy(p, k60, 4);
+    /* Character motions: speed = motion frames (authored at 60/s) per game
+     * frame, 2.0 at 30 fps. Besides the reset default (func_0046DAC0 below),
+     * two constant 2.0s are applied straight to the motion player through
+     * func_0047A9A0: the default-speed getter func_00149268 (2.0 at 0x149264
+     * x a global 1.0; used by the 0x78xxxx-0x79xxxx screens, e.g. the
+     * end-of-song GREAT poses) and the call at 0x58418 (2.0 at 0x58204). Each float
+     * is read at that one place only. */
+    static const uint32_t k2[] = {0x149264, 0x58204};
+    for (uint32_t ea : k2) {
+        p = vm_base + ea;
+        if (p[0] != 0x40 || p[1] || p[2] || p[3])    /* 2.0f */
+            printf("[diva] 60 fps: unexpected bytes at 0x%X, motion speed left alone\n", ea);
+        else { p[0] = 0x3F; p[1] = 0x80; }          /* 1.0f */
+    }
     printf("[diva] 60 fps patch on\n");
 }
 
@@ -445,4 +459,32 @@ void func_0029BC24(ppu_context* ctx)
         else { uint32_t p = rd(node + 4); while (p != head && node == rd(p + 8)) { node = p; p = rd(p + 4); } node = p; }
     }
     fprintf(stderr, "\n");
+}
+
+/* Motion speed set-and-apply (0x47A9A0, r3 = motion object, f1 = speed).
+ * DIVA_MOTION_TRACE=1: log the speed and the caller. */
+void func_0047A9A0_lifted(ppu_context* ctx);
+void func_0047A9A0(ppu_context* ctx)
+{
+    static int on = -1;
+    if (on < 0) on = getenv("DIVA_MOTION_TRACE") ? 1 : 0;
+    static unsigned n = 0;
+    if (on && n++ < 200)
+        fprintf(stderr, "[motion] set speed %g obj=0x%08llX lr=0x%llX\n", ctx->fpr[1],
+                (unsigned long long)ctx->gpr[3], (unsigned long long)ctx->lr);
+    func_0047A9A0_lifted(ctx);
+}
+
+/* Requested motion speed (0x47A980, r3 = motion object, f1 = speed; applied
+ * by func_0046DAC0 next frame). DIVA_MOTION_TRACE=1: log speed and caller. */
+void func_0047A980_lifted(ppu_context* ctx);
+void func_0047A980(ppu_context* ctx)
+{
+    static int on = -1;
+    if (on < 0) on = getenv("DIVA_MOTION_TRACE") ? 1 : 0;
+    static unsigned n = 0;
+    if (on && n++ < 300)
+        fprintf(stderr, "[motion] request speed %g obj=0x%08llX lr=0x%llX\n", ctx->fpr[1],
+                (unsigned long long)ctx->gpr[3], (unsigned long long)ctx->lr);
+    func_0047A980_lifted(ctx);
 }
