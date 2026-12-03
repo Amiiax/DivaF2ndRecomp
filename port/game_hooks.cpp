@@ -24,7 +24,9 @@ extern "C" void ppu_dump_guest_stack(ppu_context* ctx, const char* tag);
  * func_006AF174 waits for last vblank + g_diva_frame_step (tools/patch_lift.py
  * puts the variable in place of the game's constant 2), and the float at
  * 0x423C8 (0.5, the per-frame time scale) becomes 1.0. RPCS3's note: some
- * effects run 2x fast and a few break; playability is not affected.
+ * effects run 2x fast and a few break; playability is not affected. The
+ * 2D animation frame time (below) and the motion speed (func_0046DAC0) are
+ * our own additions.
  * DIVA_60FPS=1 turns it on (off by default in run.cmd and DivaF2nd.exe). */
 int g_diva_frame_step = 2;
 
@@ -39,6 +41,14 @@ extern "C" void diva_apply_60fps(void)
     } else {
         p[0] = 0x3F; p[1] = 0x80;                   /* 1.0f */
     }
+    /* 2D (AET) animations: func_0029C368 advances each object's time by
+     * speed * scene fps * (1/30 s, the float at 0x29C35C, read nowhere else)
+     * every game frame, so at 60 fps menus, dialogs, texts and the menu
+     * backgrounds ran 2x fast. A game frame is 1/60 s now. */
+    static const uint8_t k30[4] = {0x3D, 0x08, 0x88, 0x89}, k60[4] = {0x3C, 0x88, 0x88, 0x89};
+    p = vm_base + 0x29C35C;
+    if (memcmp(p, k30, 4)) printf("[diva] 60 fps: unexpected bytes at 0x29C35C, 2D animations left at 30 fps\n");
+    else memcpy(p, k60, 4);
     printf("[diva] 60 fps patch on\n");
 }
 
@@ -357,11 +367,45 @@ void func_00682F30(ppu_context* ctx)
  * numbers) and the clock value obj+0x6C stays 0, so they match -- if the movie
  * stays black, one of these gates is closed. DIVA_MOVIE_TRACE=1. */
 void func_00376E44_lifted(ppu_context* ctx);
+/* 60 fps: the gate is "16.67 ms since the previous game frame" (obj+0x58 now,
+ * obj+0x60 prev, set by the clock update 0x3776E0), so the player takes a new
+ * picture every game frame (or skips one when vblank jitter makes a frame
+ * 16.4 ms). A movie without a timeline (the opening: ~30 pictures a second,
+ * 2787 for 91 s of music) then ran up to 2x fast. For those, drive the gate
+ * from our own 29.97 Hz clock: open it (prev = now - 20 ms) when a picture is
+ * due, give a 8 ms margin for jitter, close it (prev = now) otherwise. The
+ * texture keeps the last picture and the post step (0x377D24) only releases
+ * what was picked. PV movies are paced by their timeline (obj+0x78..0x7C)
+ * and are left alone. */
+static uint64_t be64_at(uint32_t ea)
+{
+    uint64_t v = 0;
+    for (int i = 0; i < 8; i++) v = v << 8 | vm_base[ea + i];
+    return v;
+}
+static void be64_put(uint32_t ea, uint64_t v)
+{
+    for (int i = 7; i >= 0; i--) { vm_base[ea + i] = (uint8_t)v; v >>= 8; }
+}
+
 void func_00376E44(ppu_context* ctx)
 {
     static unsigned n = 0;
     const uint32_t obj = (uint32_t)ctx->gpr[3];
-    func_00376E44_lifted(ctx);
+    const bool paced = g_diva_frame_step == 1 && be64_at(obj + 0x78) >> 32 == (be64_at(obj + 0x78) & 0xFFFFFFFFu);
+    if (paced) {
+        const uint64_t ms = 1000000, period = 33366667;   /* ns; 1001/30000 s */
+        static uint64_t due = 0;
+        const uint64_t now = be64_at(obj + 0x58), prev = be64_at(obj + 0x60);
+        if (!due || now + 200 * ms < due || now > due + 200 * ms) due = now;   /* (re)start */
+        const bool open = now + 8 * ms >= due && now >= 20 * ms;
+        be64_put(obj + 0x60, open ? now - 20 * ms : now);
+        func_00376E44_lifted(ctx);
+        if (be64_at(obj + 0x58) == now) be64_put(obj + 0x60, prev);
+        if (open && vm_base[obj + 0x85]) due += period;
+    } else {
+        func_00376E44_lifted(ctx);
+    }
     if (movie_trace_on() && (n < 40 || n % 300 == 0)) {
         auto rd = [](uint32_t a) { return (uint32_t)vm_base[a] << 24 | (uint32_t)vm_base[a + 1] << 16 |
                                           (uint32_t)vm_base[a + 2] << 8 | vm_base[a + 3]; };
@@ -372,4 +416,33 @@ void func_00376E44(ppu_context* ctx)
                 rd(obj + 0x6c), vm_base[obj + 0x85], vm_base[obj + 0x84]);
     }
     n++;
+}
+
+/* 2D (AET) manager update (0x29BC24, r3 = manager). Its std::map at +0x60
+ * (node: left +0, parent +4, right +8, nil flag +0x1F1) holds the AET
+ * objects at node+0xC; each is drawn at its time node+0x84 (obj+0x78).
+ * DIVA_AET_TRACE=1: log the first objects' time every 30 calls. */
+void func_0029BC24_lifted(ppu_context* ctx);
+void func_0029BC24(ppu_context* ctx)
+{
+    static int on = -1;
+    if (on < 0) on = getenv("DIVA_AET_TRACE") ? 1 : 0;
+    const uint32_t mgr = (uint32_t)ctx->gpr[3];
+    func_0029BC24_lifted(ctx);
+    if (!on) return;
+    static unsigned n = 0;
+    if (n++ % 30) return;
+    auto rd = [](uint32_t a) { return (uint32_t)vm_base[a] << 24 | (uint32_t)vm_base[a + 1] << 16 |
+                                      (uint32_t)vm_base[a + 2] << 8 | vm_base[a + 3]; };
+    auto rf = [&](uint32_t a) { uint32_t v = rd(a); float f; memcpy(&f, &v, 4); return f; };
+    const uint32_t head = rd(mgr + 0x60);
+    uint32_t node = rd(head);
+    fprintf(stderr, "[aetmgr] #%u mgr=0x%08X:", n, mgr);
+    for (int i = 0; i < 6 && node && node != head && !vm_base[node + 0x1F1]; i++) {
+        fprintf(stderr, " [0x%08X t=%g]", node, rf(node + 0x84));
+        uint32_t r = rd(node + 8);                       /* in-order successor */
+        if (!vm_base[r + 0x1F1]) { while (!vm_base[rd(r) + 0x1F1]) r = rd(r); node = r; }
+        else { uint32_t p = rd(node + 4); while (p != head && node == rd(p + 8)) { node = p; p = rd(p + 4); } node = p; }
+    }
+    fprintf(stderr, "\n");
 }

@@ -22,6 +22,7 @@ HOOKS = [
     "func_00376E44",  # movie renderer: gates for picking a picture (trace)
     "func_006AF174",  # frame limiter: 60 fps keeps the RSX at most a frame behind
     "func_0046DAC0",  # motion speed: 60 fps halves the 30 fps default (2.0)
+    "func_0029BC24",  # 2D (AET) manager update (trace, DIVA_AET_TRACE)
 ]
 
 
