@@ -53,6 +53,7 @@ int WINAPI wWinMain(HINSTANCE inst, HINSTANCE prev, PWSTR args, int show)
     /* Same switches as run.cmd; see the comments there. */
     set_default(L"PS3_LWCOND_BLOCKING", L"1");
     set_default(L"PS3_AUDIO_EVEN_PACE", L"1");
+    set_default(L"RSX_OVERLAP", L"1");
     set_default(L"PS3_VFS_ROOT", vfs);
     swprintf(cmd, MAX_PATH, L"%ls\\keys.ini", root);
     set_default(L"PAD_KEYMAP_FILE", cmd);

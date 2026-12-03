@@ -12,8 +12,11 @@ rem Root of the guest filesystem for BOTH file layers (cellFs and sys_fs). Unset
 rem sys_fs resolved /dev_bdvd/... against the current directory, so the save
 rem icon was not found and creating the system data failed.
 set PS3_VFS_ROOT=%ROOT%game
+rem The emulated GPU records frame N while the host GPU still draws frame N-1
+rem (instead of waiting for it): ~45 fps instead of ~25 in the menus at 60 fps.
+if "%RSX_OVERLAP%"=="" set RSX_OVERLAP=1
 rem 60 fps (RPCS3 patch, game_hooks.cpp): OFF. Gameplay holds ~60 fps, but the
-rem menus render at ~25 fps here and then run in slow motion, and some
+rem menus render at ~45 fps here and then run in slow motion, and some
 rem animations run 2x fast (RPCS3's note). Set DIVA_60FPS=1 to try it.
 rem Keyboard layout (button = key lines).
 if "%PAD_KEYMAP_FILE%"=="" set PAD_KEYMAP_FILE=%ROOT%keys.ini
