@@ -97,5 +97,9 @@ All are environment variables read by the port or the runtime:
 | `DIVA_HIDE_FILE=<path>` | Skip draws: indices, `tHEX` (texture) or `fHEX` (fragment program) |
 | `DIVA_MEMDUMP_FILE=<path>` | Dump RSX memory ranges listed in the file |
 | `FP_SHOW=<expr>` + `FP_TEX_FP=<hex>` | Replace a fragment program's colour with an HLSL expression |
-| `DIVA_60FPS=1` | Experimental 60 fps patch (gameplay ~60 fps; menus slow, some animations 2x fast) |
+| `DIVA_60FPS=1` | Experimental 60 fps patch (~60 fps everywhere; 2D animations still 2x fast) |
+| `DIVA_RAMDIFF=<path>` | While the file exists, print the values that move by `DIVA_RAMDIFF_STEP` (default 2) each frame |
+| `DIVA_F8_AT=<frame>` | Press F8 (mark an animation: frames and memory diff in `f8\`) at that frame |
+| `PAD_SDL=0` | Do not load SDL2 (PlayStation controllers) |
+| `RSX_OVERLAP=0` | Wait for the GPU at the start of each frame (on by default in `run.cmd`) |
 | `CULL_OFF=1` | Draw everything double-sided (ignore the guest's face culling) |

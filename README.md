@@ -34,12 +34,13 @@ and compiled into a native Windows program, with the PS3 system libraries reimpl
 - **Playable**: title screen, save creation, Home menu, song select, rhythm game with notes and HUD, result screen.
 - **Audio**: music and sound effects through WASAPI.
 - **Movies**: H.264 decoding through FFmpeg (LGPL, loaded at run time).
-- **Input**: XInput controllers and keyboard.
+- **Input**: Xbox (XInput) and PlayStation controllers (DualShock 4, DualSense, through SDL2), keyboard.
 
 | Area | State |
 | --- | --- |
 | Boot, menus, saves | Works |
-| Rhythm game | Works, 30 fps (native rate; the experimental 60 fps patch, `DIVA_60FPS=1`, runs gameplay at ~60 fps but the menus slow down and some animations run 2x fast) |
+| Rhythm game | Works, 30 fps (native rate) |
+| 60 fps | Experimental, off by default (`DIVA_60FPS=1`): menus and songs hold ~60 fps, but 2D animations (dialogs, menus, transitions) still run 2x fast |
 | 3D characters | Work (drawn double-sided as a workaround) |
 | Opening movie | Plays |
 | Home menu, effects | Works (cube icons and glitter particles) |
@@ -83,7 +84,9 @@ rerun it after a failure. [docs/BUILDING.md](docs/BUILDING.md) explains each ste
 
 ## Controls
 
-A controller is used when one is connected. The keyboard works when the game window has focus.
+A controller is used when one is connected: Xbox pads through XInput, PlayStation pads (DualShock 4, DualSense,
+USB or Bluetooth) and other controllers through SDL2. On a PlayStation pad, Options is Start and Share or the
+touchpad click is Select. `PAD_SDL=0` turns SDL2 off. The keyboard works when the game window has focus.
 
 <table>
 <tr><th>PS3 button</th><th>Keyboard</th></tr>
@@ -138,7 +141,10 @@ No. The game's code is compiled to native x64 ahead of time. The PS3 operating s
 <summary><b>The game looks wrong. What do I send?</b></summary>
 <br>
 
-A screenshot, the screen you were on, and `run.log` / `run.err` from the game folder.
+A screenshot, the screen you were on, and `run.log` / `run.err` from the repository root.
+
+For an animation that looks wrong (for example too fast with `DIVA_60FPS=1`), press <kbd>F8</kbd> while it plays:
+the time, the next 4 frames and a memory diff go to the `f8` folder. Send `f8/marks.txt` and the images.
 </details>
 
 <br>
@@ -148,6 +154,7 @@ A screenshot, the screen you were on, and `run.log` / `run.err` from the game fo
 - Built on **[ps3recomp](https://github.com/sp00nznet/ps3recomp)** by Ned Heller (sp00nznet) and its contributors: the PPU/SPU lifters and the PS3 runtime. This project carries its local changes as [patches-ps3recomp.diff](patches-ps3recomp.diff).
 - **[RPCS3](https://github.com/RPCS3/rpcs3)** is used to decrypt the game executable and the firmware, and its source was the reference for many system library behaviours.
 - **[FFmpeg](https://ffmpeg.org)** decodes the game's movies (LGPL build, loaded at run time).
+- **[SDL2](https://libsdl.org)** reads PlayStation and other non-XInput controllers (zlib license, loaded at run time).
 
 See [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md).
 
