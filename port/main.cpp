@@ -213,18 +213,35 @@ static DWORD WINAPI frame_clock(LPVOID)
             rsx_ok ? "OK -- window open" : "FAILED");
 
     unsigned  last_flip = 0;
-    ULONGLONG next_tick = GetTickCount64();
+    /* The tick clock is QueryPerformanceCounter, in milliseconds. It used to
+     * be GetTickCount64, which timeBeginPeriod does not refine: it moves in
+     * ~15.6 ms steps, so the 16 ms ticks came late, then two at once, and a
+     * 30 fps title waiting for two vblanks showed frames of 16, 33 and 47 ms
+     * (the user saw drops "to 20 fps" while the average stayed at 31). The
+     * period is the PS3's 59.94 Hz, not 16 ms (62.5 Hz). PS3_VBLANK_HZ
+     * overrides it. */
+    LARGE_INTEGER qpf; QueryPerformanceFrequency(&qpf);
+    auto now_ms = [&]() { LARGE_INTEGER c; QueryPerformanceCounter(&c);
+                          return (double)c.QuadPart * 1000.0 / (double)qpf.QuadPart; };
+    double period = 1000.0 / 59.94;
+    if (const char* hz = getenv("PS3_VBLANK_HZ")) { double h = atof(hz); if (h > 1.0) period = 1000.0 / h; }
+    double next_tick = now_ms();
 
     for (;;) {
         /* Wait on the FIFO kick event, not a flat Sleep(4): the runtime
          * signals it when the guest needs the walker now (a dry fence queue,
          * a ring recycle, and, opted in, an SPU write of put). Nothing kicks:
          * the same 4 ms. GCM_FIFO_KICK=0 restores the plain sleep. */
-        cellGcm_fifo_kick_wait(4);
-        ULONGLONG now = GetTickCount64();
+        {   /* wake for the next tick, not up to 4 ms after it */
+            double left = next_tick - now_ms();
+            unsigned ms = left <= 0.0 ? 0u : left >= 4.0 ? 4u : (unsigned)left;
+            if (ms) cellGcm_fifo_kick_wait(ms);
+            while (now_ms() < next_tick && next_tick - now_ms() < 1.0) YieldProcessor();
+        }
+        double now = now_ms();
 
         int fired = 0;
-        while ((long long)(now - next_tick) >= 0 && fired < 240) {
+        while (now >= next_tick && fired < 240) {
             cellGcmTickVBlank();
             cellGcmTickFlip();
             /* Present a pending flip BEFORE draining any further. The flip
@@ -240,7 +257,7 @@ static DWORD WINAPI frame_clock(LPVOID)
              * labels the game's per-frame logic blocks on, so it has to keep
              * advancing at 60 Hz even while present() throttles. */
             if (rsx_ok) cellGcm_rsx_process_fifo();
-            next_tick += 16;             /* ~60 Hz */
+            next_tick += period;         /* 59.94 Hz */
             fired++;
         }
         if (fired >= 240) next_tick = now;   /* fell too far behind -- resync */
