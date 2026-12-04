@@ -70,9 +70,9 @@ extern "C" void diva_apply_60fps(void)
  * get far ahead because the RSX keeps up. Our drain can lag, and at 60 fps
  * (step 1) the game then ran two frames ahead and rewrote vertex data (the
  * final full-screen quad) before the drain had copied it: black or garbled
- * frames. With DIVA_60FPS, wait here until the emulated RSX is at most one
- * flip behind, as on hardware. Bounded so a stalled drain cannot hang the
- * game. DIVA_60FPS_SYNC=0 turns the wait off. */
+ * frames. With DIVA_60FPS, wait here until the emulated RSX is at most
+ * DIVA_60FPS_SYNC flips behind (default 2). Bounded so a stalled drain cannot
+ * hang the game. DIVA_60FPS_SYNC=0 turns the wait off. */
 /* Memory diff: snapshot main memory on three consecutive frames and report
  * every big-endian value that moved by exactly +-2 on both frames -- floats,
  * and 32-bit integers below 1e6. At 60 fps a counter still advancing by the
@@ -230,10 +230,14 @@ void func_006AF174_lifted(ppu_context* ctx);
 void func_006AF174(ppu_context* ctx)
 {
     static int sync = -1;
-    if (sync < 0) { const char* e = getenv("DIVA_60FPS_SYNC"); sync = !(e && e[0] == '0'); }
-    if (sync && g_diva_frame_step == 1) {
+    /* DIVA_60FPS_SYNC=<n>: flips the RSX may lag behind (default 2, 0 = off).
+     * 1 made heavy scenes (Knife with note effects) drop to 30-40 fps while
+     * the drain caught up; 2 leaves that slack, and no black or garbled frame
+     * showed up even with no wait at all (RSX_LUMA_LOG over ~12k frames). */
+    if (sync < 0) { const char* e = getenv("DIVA_60FPS_SYNC"); sync = e ? atoi(e) : 2; }
+    if (sync > 0 && g_diva_frame_step == 1) {
         auto t0 = std::chrono::steady_clock::now();
-        while (cellGcm_fifo_flips_behind() > 1) {
+        while (cellGcm_fifo_flips_behind() > (uint32_t)sync) {
             if (std::chrono::steady_clock::now() - t0 > std::chrono::milliseconds(250)) {
                 static unsigned n = 0;
                 if (n++ < 8) fprintf(stderr, "[diva] 60 fps: RSX still %u flips behind after 250 ms\n",
