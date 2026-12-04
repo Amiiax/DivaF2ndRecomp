@@ -244,7 +244,7 @@ index 7e222c92..45cc08e1 100644
      }
      if (!v->hasPic)
 diff --git a/libs/input/cellPad.c b/libs/input/cellPad.c
-index ab241cfa..8a9aed6b 100644
+index ab241cfa..dbd16eae 100644
 --- a/libs/input/cellPad.c
 +++ b/libs/input/cellPad.c
 @@ -237,6 +237,74 @@ static int pad_key_down(int key) { return (GetAsyncKeyState(key) & 0x8000) != 0;
@@ -543,6 +543,25 @@ index ab241cfa..8a9aed6b 100644
  #elif PAD_BACKEND_SDL2
      pad_poll_sdl2();
  #endif
+@@ -1065,6 +1316,7 @@ skip_inject: ;
+      *
+      *   echo 0x0008 > pad.txt    # START
+      *   echo 0x4000 > pad.txt    # CROSS
++     *   echo 0x10000 2 > pad.txt # left stick flicked left for 2 reports
+      *   echo 0x0040 4 > pad.txt  # DOWN for 4 reports (menus auto-repeat a
+      *                            # long hold; the default is 40)
+      */
+@@ -1092,7 +1344,9 @@ skip_inject: ;
+           if (held_n > 0) {
+               if (data->len > 0) held_n--;
+               data->button[CELL_PAD_BTN_OFFSET_DIGITAL1] |= (u16)(held_mask & 0xFF);
+-              data->button[CELL_PAD_BTN_OFFSET_DIGITAL2] |= (u16)((held_mask >> 8) & 0xFF); }
++              data->button[CELL_PAD_BTN_OFFSET_DIGITAL2] |= (u16)((held_mask >> 8) & 0xFF);
++              /* bit 16: left stick pushed fully left for the hold (a flick). */
++              if (held_mask & 0x10000u) { hs->analog_lx = 0; hs->analog_ly = 128; hs->connected = 1; } }
+       } }
+ 
+     /* Analog sticks */
 diff --git a/libs/system/cellGame.c b/libs/system/cellGame.c
 index 538c61df..0d28adde 100644
 --- a/libs/system/cellGame.c
@@ -594,7 +613,7 @@ index 538c61df..0d28adde 100644
      char path[CELL_GAME_PATH_MAX];
      snprintf(path, sizeof(path), "%s/%s", content_root(), create_dir);
 diff --git a/libs/video/cellGcmSys.c b/libs/video/cellGcmSys.c
-index 4929d89c..8570aa0b 100644
+index 4929d89c..7b70a990 100644
 --- a/libs/video/cellGcmSys.c
 +++ b/libs/video/cellGcmSys.c
 @@ -127,6 +127,12 @@ static volatile int s_flip_pending = 0;
@@ -659,7 +678,17 @@ index 4929d89c..8570aa0b 100644
              if (gcm_rect_tiled(local, at, 4, 1)) {
                  const u8 word[4] = { (u8)(data >> 24), (u8)(data >> 16), (u8)(data >> 8), (u8)data };
                  rsx_tiled_write(&s_gcm_mem, RSX_LOCATION_MAIN, at, word, 4);
-@@ -3803,6 +3835,29 @@ s32 cellGcmGetOffsetTable(CellGcmOffsetTable* table)
+@@ -2102,6 +2134,9 @@ static void gcm_walker_wake(void)
+     void (*wake)(void) = __atomic_load_n(&s_gcm_walker_wake_fn, __ATOMIC_ACQUIRE);
+     if (wake) wake();
+ }
++/* For a title-side wait on the walker (a frame limiter waiting for a flip
++ * to be reached): run the walker now, not at its next idle wake. */
++void cellGcm_fifo_kick(void) { gcm_walker_wake(); }
+ 
+ /* PS3RECOMP_GCM_PPU_PUT_KICK=1 (default off; read once): a PPU store to the
+  * control register's put word wakes the FIFO walker. libgcm's flush is inlined
+@@ -3803,6 +3838,29 @@ s32 cellGcmGetOffsetTable(CellGcmOffsetTable* table)
  /* NID: 0xDB769B32 */
  static u32 gcm_io_alloc(u32 size);   /* defined below */
  

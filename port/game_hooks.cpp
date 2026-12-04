@@ -226,6 +226,7 @@ static void diva_f8_tick(void)
 }
 
 extern "C" uint32_t cellGcm_fifo_flips_behind(void);
+extern "C" void cellGcm_fifo_kick(void);
 void func_006AF174_lifted(ppu_context* ctx);
 void func_006AF174(ppu_context* ctx)
 {
@@ -233,6 +234,9 @@ void func_006AF174(ppu_context* ctx)
     if (sync < 0) { const char* e = getenv("DIVA_60FPS_SYNC"); sync = !(e && e[0] == '0'); }
     if (sync && g_diva_frame_step == 1) {
         auto t0 = std::chrono::steady_clock::now();
+        /* Wake the walker first: it otherwise idles up to 4 ms before it
+         * reaches the flip this wait is for, every frame. */
+        if (cellGcm_fifo_flips_behind() > 1) cellGcm_fifo_kick();
         while (cellGcm_fifo_flips_behind() > 1) {
             if (std::chrono::steady_clock::now() - t0 > std::chrono::milliseconds(250)) {
                 static unsigned n = 0;
@@ -240,6 +244,7 @@ void func_006AF174(ppu_context* ctx)
                                      cellGcm_fifo_flips_behind());
                 break;
             }
+            cellGcm_fifo_kick();   /* it may have gone back to idle since */
             std::this_thread::sleep_for(std::chrono::microseconds(200));
         }
         /* PERF=1: how long the guest waited here, per 120 frames. */
