@@ -1,8 +1,90 @@
 diff --git a/libs/audio/cellAudio.c b/libs/audio/cellAudio.c
-index a21adb80..b2044ffa 100644
+index a21adb80..85f9b847 100644
 --- a/libs/audio/cellAudio.c
 +++ b/libs/audio/cellAudio.c
-@@ -632,7 +632,29 @@ static unsigned __stdcall audio_mix_thread_func(void* arg)
+@@ -439,6 +439,49 @@ static inline float ld_be_f32(const float* p)
+ }
+ 
+ /* Mix one block from all active ports into s_mix_buffer (stereo float) */
++/* Late guest blocks. Project DIVA's mixer writes each block after the event
++ * for the previous one; under load it sometimes finishes a little after this
++ * thread's 5.33 ms deadline, and the empty block was played as a 5 ms hole
++ * (a click -- heard as crackly / "saturated" music, 1-5 per 5 s in Knife).
++ * When a running port's next block is empty right after one with sound, give
++ * the guest up to PS3_AUDIO_LATE_MS (default 4; 0 = off) to fill it. The
++ * device keeps 3 blocks (16 ms) queued ahead (EVEN_PACE lead), so waiting
++ * does not starve it. */
++static u8 s_port_prev_nz[CELL_AUDIO_PORT_MAX];
++static unsigned g_audio_late_saved, g_audio_late_missed;
++
++static int audio_port_block_empty(const AudioPortSlot* port)
++{
++    const u32 nch = (u32)port->param.nChannel, nblock = (u32)port->param.nBlock;
++    if (!nch || !nblock) return 0;
++    const u32* w = (const u32*)(port->buffer + (u32)(port->read_index % nblock) * CELL_AUDIO_BLOCK_SAMPLES * nch);
++    for (u32 i = 0; i < CELL_AUDIO_BLOCK_SAMPLES * nch; i++) if (w[i]) return 0;
++    return 1;
++}
++
++static void audio_wait_late_blocks(void)
++{
++    static int late_ms = -1;
++    if (late_ms < 0) { const char* e = getenv("PS3_AUDIO_LATE_MS"); late_ms = e ? atoi(e) : 4; }
++    if (late_ms <= 0) return;
++    for (int p = 0; p < CELL_AUDIO_PORT_MAX; p++) {
++        AudioPortSlot* port = &s_ports[p];
++        if (!port->in_use || !port->running || !port->buffer || !s_port_prev_nz[p]) continue;
++        if (!audio_port_block_empty(port)) continue;
++#ifdef _WIN32
++        LARGE_INTEGER qf, t0, now; QueryPerformanceFrequency(&qf); QueryPerformanceCounter(&t0);
++        int filled = 0;
++        for (;;) {
++            YieldProcessor(); Sleep(0);
++            if (!audio_port_block_empty(port)) { filled = 1; break; }
++            QueryPerformanceCounter(&now);
++            if ((now.QuadPart - t0.QuadPart) * 1000 >= (long long)late_ms * qf.QuadPart) break;
++        }
++        if (filled) g_audio_late_saved++; else g_audio_late_missed++;
++#endif
++    }
++}
++
+ static void audio_mix_one_block(void)
+ {
+     memset(s_mix_buffer, 0, sizeof(s_mix_buffer));
+@@ -534,9 +577,31 @@ static void audio_mix_one_block(void)
+             s_mix_buffer[s * 2 + 1] += right;
+         }
+ 
++        /* AUDIO_CLIP=1: per-channel peak of the guest port and how many mixed
++         * samples go past 1.0 (hard clipped = saturated sound), every ~5 s. */
++        { static int s_cl = -1; if (s_cl < 0) s_cl = getenv("AUDIO_CLIP") ? 1 : 0;
++          if (s_cl) { static float pk[8]; static unsigned blocks;
++            for (u32 s2 = 0; s2 < CELL_AUDIO_BLOCK_SAMPLES; s2++)
++                for (u32 c = 0; c < nch && c < 8; c++) {
++                    float v = ld_be_f32(&src[s2 * nch + c]); if (v < 0) v = -v;
++                    if (v > pk[c]) pk[c] = v; }
++            unsigned over = 0;
++            for (u32 i = 0; i < CELL_AUDIO_BLOCK_SAMPLES * 2; i++)
++                if (s_mix_buffer[i] > 1.0f || s_mix_buffer[i] < -1.0f) over++;
++            static unsigned long long tot_over;
++            tot_over += over;
++            if (++blocks % 940 == 0) {
++                fprintf(stderr, "[audio-clip] port %d nch=%u level=%.2f peak L%.2f R%.2f C%.2f LFE%.2f %.2f %.2f %.2f %.2f clipped=%llu\n",
++                        p, nch, level, pk[0], pk[1], pk[2], pk[3], pk[4], pk[5], pk[6], pk[7], tot_over);
++                memset(pk, 0, sizeof pk); tot_over = 0;
++            } } }
++
+         /* Firmware clears a ring-buffer block after consuming it. Besides
+          * preventing stale PCM from replaying when a producer stalls, the
+          * cleared block is an observable consumption signal for producers. */
++        { const u32* w = (const u32*)src; u8 nz = 0;
++          for (u32 i = 0; i < CELL_AUDIO_BLOCK_SAMPLES * nch; i++) if (w[i]) { nz = 1; break; }
++          s_port_prev_nz[p] = nz; }
+         memset(src, 0, CELL_AUDIO_BLOCK_SAMPLES * nch * sizeof(float));
+ 
+         /* Keep the monotonic counter for tags/timestamps, but publish the
+@@ -632,7 +697,29 @@ static unsigned __stdcall audio_mix_thread_func(void* arg)
          if (room >= 0 && blocks > 64 &&
              (UINT32)room + CELL_AUDIO_BLOCK_SAMPLES / 2 >= s_wasapi_buf_frames) g_audio_underruns++;
  #endif
@@ -33,6 +115,34 @@ index a21adb80..b2044ffa 100644
              LARGE_INTEGER now; QueryPerformanceCounter(&now);
              const long long due = q0.QuadPart +
                  (long long)(blocks * CELL_AUDIO_BLOCK_SAMPLES * qf.QuadPart / CELL_AUDIO_SAMPLE_RATE);
+@@ -644,6 +731,7 @@ static unsigned __stdcall audio_mix_thread_func(void* arg)
+                     (long long)(blocks * CELL_AUDIO_BLOCK_SAMPLES * qf.QuadPart / CELL_AUDIO_SAMPLE_RATE);
+         }
+         blocks++;
++        audio_wait_late_blocks();
+         /* Mix and submit one block */
+         audio_mix_one_block();
+         /* AUDIO_PEAK=1: report the mixed block's peak amplitude periodically so
+@@ -661,15 +749,15 @@ static unsigned __stdcall audio_mix_thread_func(void* arg)
+             { int nz = 0; for (u32 i = 0; i < CELL_AUDIO_BLOCK_SAMPLES * 2; i++) if (s_mix_buffer[i] != 0.0f) { nz = 1; break; }
+               if (!nz) z++; }
+             if (now - t0 >= 5000) {
+-                fprintf(stderr, "[audio-rate] %.1f blocks/s (real time 187.5), silent %.1f%%, dropped %.0f frames/s, underruns %llu, device buf %u, holes %u+%u%c",
++                fprintf(stderr, "[audio-rate] %.1f blocks/s (real time 187.5), silent %.1f%%, dropped %.0f frames/s, underruns %llu, device buf %u, holes %u+%u late saved %u missed %u%c",
+                         n * 1000.0 / (now - t0), n ? 100.0 * z / n : 0.0, (g_audio_dropped - d0) * 1000.0 / (now - t0),
+                         g_audio_underruns - u0,
+                 #if AUDIO_BACKEND_WASAPI
+-                        (unsigned)s_wasapi_buf_frames, g_audio_holes[0], g_audio_holes[1], 10);
++                        (unsigned)s_wasapi_buf_frames, g_audio_holes[0], g_audio_holes[1], g_audio_late_saved, g_audio_late_missed, 10);
+ #else
+-                        0u, g_audio_holes[0], g_audio_holes[1], 10);
++                        0u, g_audio_holes[0], g_audio_holes[1], g_audio_late_saved, g_audio_late_missed, 10);
+ #endif
+-                g_audio_holes[0] = g_audio_holes[1] = 0;
++                g_audio_holes[0] = g_audio_holes[1] = 0; g_audio_late_saved = g_audio_late_missed = 0;
+                 n = z = 0; d0 = g_audio_dropped; u0 = g_audio_underruns; t0 = now; } } }
+ 
+         /* Notify event queues */
 diff --git a/libs/codec/cellVdec.c b/libs/codec/cellVdec.c
 index 7e222c92..45cc08e1 100644
 --- a/libs/codec/cellVdec.c
