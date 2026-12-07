@@ -206,6 +206,20 @@ static void diva_f8_tick(void)
     if (auto_at == -2) { const char* e = getenv("DIVA_F8_AT"); auto_at = e ? atoll(e) : -1; }
     const int pressed = (down && !was_down) || (long long)frames == auto_at;
     was_down = down;
+    /* DIVA_DUMP_FILE=<file>: when the file appears, save the next N presented
+     * frames (N = its first number, default 30) as f8/dumpNN_*.bmp, then
+     * delete it. For flicker hunts: PrintWindow is too slow at 60 fps. */
+    { static const char* df = (const char*)1; static int nd = 0;
+      if (df == (const char*)1) df = getenv("DIVA_DUMP_FILE");
+      if (df && (frames & 15) == 0) {
+          if (FILE* f = fopen(df, "rb")) {
+              int cnt = 0; if (fscanf(f, "%d", &cnt) != 1 || cnt <= 0) cnt = 30;
+              fclose(f); remove(df);
+              CreateDirectoryA("f8", nullptr);
+              char pf[32]; snprintf(pf, sizeof pf, "dump%02d", ++nd);
+              fprintf(stderr, "[DUMP] %s: %d frames from game frame %llu\n", pf, cnt, frames);
+              rsx_d3d12_request_dump("f8", pf, cnt);
+          } } }
     if (!pressed) return;
     CreateDirectoryA("f8", nullptr);
     if (!s_rd_out || s_rd_out == stderr) {
@@ -454,20 +468,54 @@ void func_0029BC24(ppu_context* ctx)
     func_0029BC24_lifted(ctx);
     if (!on) return;
     static unsigned n = 0;
-    if (n++ % 30) return;
+    /* DIVA_AET_TRACE=2: every call, every object, with the time-step fields
+     * (obj = node+0xC: +0x14 loop start, +0x18 end, +0x1C flags, +0x74 t). */
+    static int all = -1;
+    if (all < 0) { const char* e = getenv("DIVA_AET_TRACE"); all = e && atoi(e) == 2; }
+    if (!all && n++ % 30) return;
+    if (all) n++;
     auto rd = [](uint32_t a) { return (uint32_t)vm_base[a] << 24 | (uint32_t)vm_base[a + 1] << 16 |
                                       (uint32_t)vm_base[a + 2] << 8 | vm_base[a + 3]; };
     auto rf = [&](uint32_t a) { uint32_t v = rd(a); float f; memcpy(&f, &v, 4); return f; };
     const uint32_t head = rd(mgr + 0x60);
     uint32_t node = rd(head);
     fprintf(stderr, "[aetmgr] #%u mgr=0x%08X:", n, mgr);
-    for (int i = 0; i < 6 && node && node != head && !vm_base[node + 0x1F1]; i++) {
-        fprintf(stderr, " [0x%08X t=%g]", node, rf(node + 0x84));
+    for (int i = 0; i < (all ? 200 : 6) && node && node != head && !vm_base[node + 0x1F1]; i++) {
+        if (all) fprintf(stderr, " [%X t=%g/%g s=%g e=%g f=%X]", node, rf(node + 0x80), rf(node + 0x84),
+                         rf(node + 0x20), rf(node + 0x24), rd(node + 0x28));
+        else fprintf(stderr, " [0x%08X t=%g]", node, rf(node + 0x84));
         uint32_t r = rd(node + 8);                       /* in-order successor */
         if (!vm_base[r + 0x1F1]) { while (!vm_base[rd(r) + 0x1F1]) r = rd(r); node = r; }
         else { uint32_t p = rd(node + 4); while (p != head && node == rd(p + 8)) { node = p; p = rd(p + 4); } node = p; }
     }
     fprintf(stderr, "\n");
+}
+
+/* 2D (AET) object time step (0x29C368, r3 = object: +0x14 loop start, +0x18
+ * end, +0x1C flags, +0x74 time). AET data runs at 60 frames/s: at 30 fps the
+ * time steps by 2 from the loop start and wraps once it passes the end, so
+ * with an odd (end - start) the end frame itself is never shown. At 60 fps
+ * (step 1) it is, and for some loops that frame is empty: the in-game
+ * difficulty label (loop 65..80) vanished one frame in 16. At 60 fps a loop
+ * that lands exactly on a frame the 30 fps game never reaches wraps there. */
+void func_0029C368_lifted(ppu_context* ctx);
+void func_0029C368(ppu_context* ctx)
+{
+    const uint32_t obj = (uint32_t)ctx->gpr[3];
+    func_0029C368_lifted(ctx);
+    if (g_diva_frame_step != 1) return;
+    auto rd = [](uint32_t a) { return (uint32_t)vm_base[a] << 24 | (uint32_t)vm_base[a + 1] << 16 |
+                                      (uint32_t)vm_base[a + 2] << 8 | vm_base[a + 3]; };
+    auto rf = [&](uint32_t a) { uint32_t v = rd(a); float f; memcpy(&f, &v, 4); return f; };
+    const uint32_t flags = rd(obj + 0x1C);
+    if (!(flags & 0x10000u) || (flags & 0x4u)) return;          /* not looping / paused */
+    const float s = rf(obj + 0x14), e = rf(obj + 0x18), t = rf(obj + 0x74);
+    if (std::fmod(e - s, 2.0f) != 1.0f) return;                 /* end reachable at 30 fps */
+    const bool reverse = (flags & 0x2u) != 0;
+    if (t != (reverse ? s : e)) return;
+    float w = reverse ? e : s; uint32_t v; memcpy(&v, &w, 4);
+    vm_base[obj + 0x74] = (uint8_t)(v >> 24); vm_base[obj + 0x75] = (uint8_t)(v >> 16);
+    vm_base[obj + 0x76] = (uint8_t)(v >> 8);  vm_base[obj + 0x77] = (uint8_t)v;
 }
 
 /* Motion speed set-and-apply (0x47A9A0, r3 = motion object, f1 = speed).
