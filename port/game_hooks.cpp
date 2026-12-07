@@ -55,8 +55,12 @@ extern "C" void diva_apply_60fps(void)
      * func_0047A9A0: the default-speed getter func_00149268 (2.0 at 0x149264
      * x a global 1.0; used by the 0x78xxxx-0x79xxxx screens, e.g. the
      * end-of-song GREAT poses) and the call at 0x58418 (2.0 at 0x58204). Each float
-     * is read at that one place only. */
-    static const uint32_t k2[] = {0x149264, 0x58204};
+     * is read at that one place only.
+     * Animation clocks (0xE6FD10..0xE6FD58, {vtable, scale}, set up by
+     * 0x2906A0): the default one steps by time scale x 60/fps, but the one at
+     * 0xE6FD38 (getter 0x290638, step 0x7FC220; DIVA Room events, the book...)
+     * multiplies by a literal 2.0 at 0x7FC218 instead -- 2x fast at 60 fps. */
+    static const uint32_t k2[] = {0x149264, 0x58204, 0x7FC218};
     for (uint32_t ea : k2) {
         p = vm_base + ea;
         if (p[0] != 0x40 || p[1] || p[2] || p[3])    /* 2.0f */
