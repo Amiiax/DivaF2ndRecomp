@@ -346,7 +346,7 @@ static LONG WINAPI vm_commit_veh(EXCEPTION_POINTERS* ep)
  * dies alone instead of taking the machine with it:
  *   PS3_CPU_CAP=<percent of the whole machine>  default 50, 0 = no cap
  *   PS3_MEM_CAP_MB=<committed MB>               default 6144, 0 = no cap
- * and run below normal priority so the desktop stays responsive. */
+ * The process runs at normal priority (see below). */
 static int env_int(const char* name, int def)
 {
     const char* e = getenv(name);
@@ -355,7 +355,13 @@ static int env_int(const char* name, int def)
 
 static void apply_safety_limits(void)
 {
-    SetPriorityClass(GetCurrentProcess(), BELOW_NORMAL_PRIORITY_CLASS);
+    /* Normal priority by default: below normal let any window the user opened
+     * preempt the guest's audio mixer threads, which then fell behind and the
+     * sound broke up. The hard CPU cap below is what keeps the machine safe.
+     * PS3_PRIORITY=below restores the old class. */
+    { const char* pr = getenv("PS3_PRIORITY");
+      SetPriorityClass(GetCurrentProcess(), (pr && !strcmp(pr, "below"))
+                       ? BELOW_NORMAL_PRIORITY_CLASS : NORMAL_PRIORITY_CLASS); }
     const int cpu = env_int("PS3_CPU_CAP", 50);
     const int mem = env_int("PS3_MEM_CAP_MB", 6144);
     if (cpu <= 0 && mem <= 0) return;
