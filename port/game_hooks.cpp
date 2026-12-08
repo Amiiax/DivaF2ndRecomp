@@ -281,7 +281,25 @@ void func_006AF174(ppu_context* ctx)
     }
     diva_f8_tick();
     diva_ramdiff_tick();
+    /* PERF=1: per 120 frames, the game's own work between two limiter calls
+     * vs the time the limiter itself (vblank pacing) holds the frame. */
+    static int perf2 = -1;
+    if (perf2 < 0) perf2 = getenv("PERF") ? 1 : 0;
+    if (!perf2) { func_006AF174_lifted(ctx); return; }
+    using clk = std::chrono::steady_clock;
+    static clk::time_point prev_exit; static bool have = false;
+    static double work = 0, lim = 0, wmax = 0; static unsigned n = 0, over = 0;
+    const clk::time_point t1 = clk::now();
+    if (have) { const double w = std::chrono::duration<double, std::milli>(t1 - prev_exit).count();
+                work += w; if (w > wmax) wmax = w; if (w > 16.0) over++; }
     func_006AF174_lifted(ctx);
+    prev_exit = clk::now(); have = true;
+    lim += std::chrono::duration<double, std::milli>(prev_exit - t1).count();
+    if (++n == 120) {
+        fprintf(stderr, "[diva] frame split: work %.1f ms avg (max %.1f, %u/120 > 16 ms) | limiter %.1f ms avg\n",
+                work / 120, wmax, over, lim / 120);
+        work = lim = wmax = 0; n = over = 0;
+    }
 }
 
 /* 60 fps: motion playback speed. Each motion object (character animation)
