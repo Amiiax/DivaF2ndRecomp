@@ -355,13 +355,13 @@ static int env_int(const char* name, int def)
 
 static void apply_safety_limits(void)
 {
-    /* Normal priority by default: below normal let any window the user opened
-     * preempt the guest's audio mixer threads, which then fell behind and the
-     * sound broke up. The hard CPU cap below is what keeps the machine safe.
-     * PS3_PRIORITY=below restores the old class. */
+    /* Below normal priority. Normal (PS3_PRIORITY=normal) made the sound
+     * crackle everywhere on the user's laptop: the guest threads then ran
+     * into the hard CPU cap below, and the cap stalls the whole process,
+     * audio thread included. */
     { const char* pr = getenv("PS3_PRIORITY");
-      SetPriorityClass(GetCurrentProcess(), (pr && !strcmp(pr, "below"))
-                       ? BELOW_NORMAL_PRIORITY_CLASS : NORMAL_PRIORITY_CLASS); }
+      SetPriorityClass(GetCurrentProcess(), (pr && !strcmp(pr, "normal"))
+                       ? NORMAL_PRIORITY_CLASS : BELOW_NORMAL_PRIORITY_CLASS); }
     const int cpu = env_int("PS3_CPU_CAP", 50);
     const int mem = env_int("PS3_MEM_CAP_MB", 6144);
     if (cpu <= 0 && mem <= 0) return;
