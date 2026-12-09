@@ -11,7 +11,8 @@ and compiled into a native Windows program, with the PS3 system libraries reimpl
 
 [![Platform](https://img.shields.io/badge/platform-Windows%20x64-blue?style=for-the-badge)](#requirements)
 [![License](https://img.shields.io/badge/license-MIT-brown?style=for-the-badge)](LICENSE)
-[![Status](https://img.shields.io/badge/status-playable-green?style=for-the-badge)](#status)
+[![Release](https://img.shields.io/github/v/release/Amiiax/DivaF2ndRecomp?include_prereleases&style=for-the-badge&label=release)](https://github.com/Amiiax/DivaF2ndRecomp/releases)
+[![Downloads](https://img.shields.io/github/downloads/Amiiax/DivaF2ndRecomp/total?style=for-the-badge&color=39c5bb)](https://github.com/Amiiax/DivaF2ndRecomp/releases)
 
 **[Status](#status) · [Building](#building) · [Playing](#playing) · [Options menu](#options-menu-f1) · [Controls](#controls) · [FAQ](#faq) · [Legal](#legal)**
 
