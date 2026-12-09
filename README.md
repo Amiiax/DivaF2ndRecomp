@@ -11,9 +11,9 @@ and compiled into a native Windows program, with the PS3 system libraries reimpl
 
 [![Platform](https://img.shields.io/badge/platform-Windows%20x64-blue?style=for-the-badge)](#requirements)
 [![License](https://img.shields.io/badge/license-MIT-brown?style=for-the-badge)](LICENSE)
-[![Status](https://img.shields.io/badge/status-early%20work-orange?style=for-the-badge)](#status)
+[![Status](https://img.shields.io/badge/status-playable-green?style=for-the-badge)](#status)
 
-**[Status](#status) · [Building](#building) · [Controls](#controls) · [FAQ](#faq) · [Legal](#legal)**
+**[Status](#status) · [Building](#building) · [Playing](#playing) · [Options menu](#options-menu-f1) · [Controls](#controls) · [FAQ](#faq) · [Legal](#legal)**
 
 </div>
 
@@ -22,7 +22,7 @@ and compiled into a native Windows program, with the PS3 system libraries reimpl
 > The repository holds the port's own code and patches only: nothing generated from the game or from Sony's firmware.
 
 > [!NOTE]
-> **Early work.** The game boots, plays songs from start to finish and saves, but there are visual bugs and no release build yet.
+> **Playable, still in progress.** The game boots, plays songs from start to finish at 60 fps and saves.
 > There is no download: you build it yourself from your own copy of the game.
 
 <br>
@@ -30,21 +30,29 @@ and compiled into a native Windows program, with the PS3 system libraries reimpl
 ## Status
 
 - **Native code**: about 20,600 PPU functions recompiled to C. The game's two small SPU programs still run in ps3recomp's SPU interpreter.
-- **Direct3D 12 renderer**: RSX command stream, vertex and fragment programs translated to HLSL at run time.
+- **Direct3D 12 renderer**: RSX command stream, vertex and fragment programs translated to HLSL at run time, with a disk cache of compiled shaders (`shadercache/`).
 - **Playable**: title screen, save creation, Home menu, song select, rhythm game with notes and HUD, result screen.
 - **Audio**: music and sound effects through WASAPI.
 - **Movies**: H.264 decoding through FFmpeg (LGPL, loaded at run time).
 - **Input**: Xbox (XInput) and PlayStation controllers (DualShock 4, DualSense, through SDL2), keyboard.
+- **Display**: windowed (several sizes) or borderless fullscreen, VSync, FPS counter, all from the in-game [options menu](#options-menu-f1).
 
 | Area | State |
 | --- | --- |
 | Boot, menus, saves | Works |
 | Rhythm game | Works |
-| 60 fps | On by default (`DIVA_60FPS=0` for the native 30 fps). Songs with one character hold 60 fps; with three, a laptop GPU may dip to ~53 fps |
+| 60 fps | On by default, holds 60 fps on the tested songs. 30 fps (the original rate) in the options menu |
+| Lighting, stages, PV backgrounds | Work |
 | 3D characters | Work (drawn double-sided as a workaround) |
-| Opening movie | Plays |
-| Home menu, effects | Works (cube icons and glitter particles) |
+| Opening movie, PV movies | Play |
+| Home menu, effects | Work (cube icons, rings, glitter particles) |
+| Options menu (F1) | Works: controller, keyboard and mouse, pauses the game |
 
+### Known limitations
+
+- The image is rendered at the game's 1280x720 and scaled to the window. Rendering at 1920x1080 is planned as an option.
+- Online features (PSN, sharing edits) are not available: the services are gone.
+- The end credits may scroll faster than on the console.
 
 <br>
 
@@ -58,19 +66,6 @@ In PowerShell, from the repository root:
 powershell -ExecutionPolicy Bypass -File tools\Setup.ps1 -Iso <your BLUS-31431 dump> -InstallTools
 build.cmd
 ```
-
-<img src="assets/icon.png" width="48" align="left" alt="DivaF2nd.exe icon">
-
-Then double-click **`DivaF2nd.exe`** at the repository root to play. `build.cmd` puts it there; it
-starts the game with the right settings and no console window, and writes the game's output to
-`run.log` / `run.err`. `run.cmd` does the same from a terminal, with the output on screen.
-In the game, <kbd>F1</kbd> opens the options menu over the game and pauses it. It works with a controller
-(d-pad, Cross, Circle, L1/R1), the keyboard or the mouse. It covers display (mode, window size,
-VSync, FPS counter), game (frame rate, pause in background), audio (volume,
-mute in background) and the keyboard keys (`keys.ini`). Choices are saved in `settings.ini`;
-the frame rate applies at the next start.
-<kbd>F11</kbd> or <kbd>Alt</kbd>+<kbd>Enter</kbd> switches between windowed and fullscreen.
-<br clear="left">
 
 `tools\Setup.ps1` installs the missing tools with winget and extracts your disc. It downloads
 RPCS3 (used as a decryption tool only) and Sony's official PS3 system update, then generates
@@ -88,6 +83,36 @@ rerun it after a failure. [docs/BUILDING.md](docs/BUILDING.md) explains each ste
 
 <br>
 
+## Playing
+
+<img src="assets/icon.png" width="48" align="left" alt="DivaF2nd.exe icon">
+
+Double-click **`DivaF2nd.exe`** at the repository root (`build.cmd` puts it there). It starts the
+game straight away with the right settings and no console window, and writes the game's output to
+`run.log` / `run.err`. `run.cmd` does the same from a terminal, with the output on screen.
+<br clear="left">
+
+The settings are kept in `settings.ini` and the keyboard layout in `keys.ini`, both at the repository root.
+Change them from the options menu rather than by hand.
+
+<br>
+
+## Options menu (F1)
+
+Press <kbd>F1</kbd> in the game: the menu slides in from the right, in the style of the song selection,
+and the game pauses until it is closed. It works with a controller (d-pad or left stick, **Cross** to
+change, **Circle** to close, **L1 / R1** for the tabs), the keyboard (arrows, <kbd>Enter</kbd>,
+<kbd>Esc</kbd>, <kbd>PgUp</kbd> / <kbd>PgDn</kbd>) or the mouse. Changes apply at once and are saved.
+
+| Tab | Settings |
+| --- | --- |
+| △ Display | Display mode (windowed / fullscreen), window size (1280x720 to 2560x1440), VSync, FPS counter |
+| ○ Game | Frame rate (60 fps / 30 fps, applies at the next start), pause when the window is in the background |
+| × Audio | Master volume, mute when the window is in the background |
+| □ Controls | Keyboard key of each PS3 button (press Cross, then the new key), reset to defaults |
+
+<br>
+
 ## Controls
 
 A controller is used when one is connected: Xbox pads through XInput, PlayStation pads (DualShock 4, DualSense,
@@ -95,7 +120,7 @@ USB or Bluetooth) and other controllers through SDL2. On a PlayStation pad, Opti
 touchpad click is Select. `PAD_SDL=0` turns SDL2 off. The keyboard works when the game window has focus.
 
 <table>
-<tr><th>PS3 button</th><th>Keyboard</th></tr>
+<tr><th>PS3 button</th><th>Keyboard (default)</th></tr>
 <tr><td>D-pad (and left stick)</td><td><kbd>↑</kbd> <kbd>↓</kbd> <kbd>←</kbd> <kbd>→</kbd></td></tr>
 <tr><td>Cross</td><td><kbd>Z</kbd></td></tr>
 <tr><td>Circle</td><td><kbd>X</kbd></td></tr>
@@ -107,9 +132,16 @@ touchpad click is Select. `PAD_SDL=0` turns SDL2 off. The keyboard works when th
 <tr><td>Select</td><td><kbd>Tab</kbd></td></tr>
 </table>
 
-The US release confirms with **Cross** and cancels with **Circle**.
+The US release confirms with **Cross** and cancels with **Circle**. The keys can be changed in the
+options menu (Controls tab).
 
-To change the keyboard layout, edit [`keys.ini`](keys.ini) at the repository root (one `button = key` per line).
+<table>
+<tr><th>Key</th><th>Action</th></tr>
+<tr><td><kbd>F1</kbd></td><td>Options menu</td></tr>
+<tr><td><kbd>F11</kbd> or <kbd>Alt</kbd>+<kbd>Enter</kbd></td><td>Windowed / fullscreen</td></tr>
+<tr><td><kbd>F8</kbd></td><td>Mark an animation that looks wrong (see the FAQ)</td></tr>
+<tr><td><kbd>Esc</kbd></td><td>Quit the game (closes the options menu when it is open)</td></tr>
+</table>
 
 <br>
 
@@ -137,6 +169,20 @@ No. The game's code is compiled to native x64 ahead of time. The PS3 operating s
 </details>
 
 <details>
+<summary><b>Fullscreen or 1920x1080 does not look sharper.</b></summary>
+<br>
+
+The game draws its image at 1280x720, as on the PS3, and the port scales it to the window. Rendering at a higher resolution is planned.
+</details>
+
+<details>
+<summary><b>How do I go back to the default settings?</b></summary>
+<br>
+
+Delete `settings.ini` at the repository root (and `keys.ini` for the keyboard layout, or use "Reset to defaults" in the Controls tab).
+</details>
+
+<details>
 <summary><b>My PC shut down while the game was running.</b></summary>
 <br>
 
@@ -158,7 +204,7 @@ the time, the next 4 frames and a memory diff go to the `f8` folder. Send `f8/ma
 ## Credits
 
 - Built on **[ps3recomp](https://github.com/sp00nznet/ps3recomp)** by Ned Heller (sp00nznet) and its contributors: the PPU/SPU lifters and the PS3 runtime. This project carries its local changes as [patches-ps3recomp.diff](patches-ps3recomp.diff).
-- **[RPCS3](https://github.com/RPCS3/rpcs3)** is used to decrypt the game executable and the firmware, and its source was the reference for many system library behaviours.
+- **[RPCS3](https://github.com/RPCS3/rpcs3)** is used to decrypt the game executable and the firmware, and its source was the reference for many system library behaviours. The 60 fps patch follows the RPCS3 patch by Brolijah.
 - **[FFmpeg](https://ffmpeg.org)** decodes the game's movies (LGPL build, loaded at run time).
 - **[SDL2](https://libsdl.org)** reads PlayStation and other non-XInput controllers (zlib license, loaded at run time).
 

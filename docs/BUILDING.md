@@ -69,10 +69,12 @@ that only Sony's `libsre` implements. It is lifted from your own firmware:
 3. `rpcs3.exe --decrypt <rpcs3>\dev_flash\sys\external\libsre.sprx` gives `libsre.prx`.
 4. `.venv\Scripts\python tools\gen_libsre.py libsre.prx` writes `port/prx_libsre/`.
 
-## 6. Movies (optional)
+## 6. Movies and PlayStation controllers (optional)
 
-Put an LGPL shared build of FFmpeg in `ext\ffmpeg` (`bin`, `include`, `lib`).
-`build.cmd` copies its DLLs next to the executable.
+Put an LGPL shared build of FFmpeg in `ext\ffmpeg` (`bin`, `include`, `lib`), and
+`SDL2.dll` (zlib license) in `ext\sdl2`. `build.cmd` copies both next to the
+executable. Without FFmpeg the movies stay black; without SDL2 only XInput
+controllers and the keyboard work.
 
 ## 7. Build and run
 
@@ -82,8 +84,11 @@ run.cmd
 ```
 
 `build.cmd` builds `port\build\MyGameRecomp.exe` (RelWithDebInfo, two jobs; set
-`BUILD_JOBS` for more if you have the memory). `run.cmd` sets the runtime
-switches the game needs and the safety limits described in the README.
+`BUILD_JOBS` for more if you have the memory) and copies `DivaF2nd.exe`, the
+double-click launcher, to the repository root. `run.cmd` and the launcher set
+the runtime switches the game needs and the safety limits described in the
+README. Player settings are read from `settings.ini` (the F1 options menu writes
+it); an environment variable already set wins over it.
 
 ## Debug switches
 
@@ -103,3 +108,11 @@ All are environment variables read by the port or the runtime:
 | `PAD_SDL=0` | Do not load SDL2 (PlayStation controllers) |
 | `RSX_OVERLAP=0` | Wait for the GPU at the start of each frame (on by default in `run.cmd`) |
 | `CULL_OFF=1` | Draw everything double-sided (ignore the guest's face culling) |
+| `PS3_FULLSCREEN=1` | Start in borderless fullscreen |
+| `PS3_WINDOW_SIZE=<W>x<H>` | Client size of the window (the image is scaled to it) |
+| `D3D12_VSYNC=0` | Present without waiting for the vblank |
+| `PS3_TITLE_STATS=1` | Frame rate, draw count and size in the title bar |
+| `PS3_MUTE=1` | Silence at the audio device (unattended runs) |
+| `PS3_WINDOW_BACKGROUND=1` | Open the window behind the others, without focus |
+| `DIVA_SETTINGS=<path>` | Settings file (default: `settings.ini` at the repository root) |
+| `DIVA_NO_MENU=1` | No F1 options menu |
