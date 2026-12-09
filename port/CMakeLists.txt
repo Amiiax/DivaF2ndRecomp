@@ -227,6 +227,11 @@ endif()
 if(WIN32 AND EXISTS "${CMAKE_CURRENT_SOURCE_DIR}/app.rc")
     target_sources(${PROJECT_NAME} PRIVATE "${CMAKE_CURRENT_SOURCE_DIR}/app.rc")
 endif()
+# F1 options menu in the game window (the launcher's options window).
+if(WIN32)
+    target_sources(${PROJECT_NAME} PRIVATE options_menu.c launcher/options.c)
+    target_link_libraries(${PROJECT_NAME} PRIVATE comctl32)
+endif()
 
 target_include_directories(${PROJECT_NAME} PRIVATE
     "${RECOMP_DIR}"                            # the generated ppu_recomp.h
@@ -353,7 +358,7 @@ endif()
 # build.cmd copies it to the repository root, where it looks for the game.
 # ---------------------------------------------------------------------------
 if(WIN32)
-    add_executable(DivaF2nd WIN32 launcher/launcher.c app.rc)
+    add_executable(DivaF2nd WIN32 launcher/launcher.c launcher/options.c app.rc)
     target_compile_definitions(DivaF2nd PRIVATE UNICODE _UNICODE)
     target_link_libraries(DivaF2nd PRIVATE user32 gdi32 comctl32)
     if(MSVC)

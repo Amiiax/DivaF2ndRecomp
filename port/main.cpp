@@ -135,6 +135,7 @@ extern "C" int  rsx_d3d12_backend_pump_messages(void);
 #  define rsx_backend_present rsx_d3d12_backend_present
 #  define rsx_backend_pump    rsx_d3d12_backend_pump_messages
 #  define RSX_BACKEND_NAME    "D3D12"
+extern "C" void diva_options_menu_init(void);   /* options_menu.c: F1 */
 #elif defined(__APPLE__)
 extern "C" int  rsx_metal_backend_init(uint32_t w, uint32_t h, const char* title);
 extern "C" void rsx_metal_backend_present(void);
@@ -576,6 +577,7 @@ int main(int argc, char** argv)
     timeBeginPeriod(1);
     setvbuf(stdout, NULL, _IONBF, 0);   /* unbuffered: do not lose prints on a kill */
     apply_safety_limits();
+    diva_options_menu_init();
 #endif
 
     printf("=== ps3recomp game runner ===\n");
