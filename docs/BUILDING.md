@@ -90,6 +90,22 @@ the runtime switches the game needs and the safety limits described in the
 README. Player settings are read from `settings.ini` (the F1 options menu writes
 it); an environment variable already set wins over it.
 
+## RecompLauncher and releases
+
+`recomplauncher.json` describes the game for [RecompLauncher](https://recomplauncher.com).
+Its setup step is `DivaF2nd.exe --prepare --game=<iso or folder> [--install-tools]`, which
+runs `tools\Prepare.ps1` without a window: `Setup.ps1`, then `build.cmd`, with `progress`
+lines. It writes `port\build\prepare.done` (a hash of the port's sources) when the build
+is finished, and exits at once with "Already built" when that hash still matches.
+
+When RecompLauncher starts the game it sets `RECOMPLAUNCHER_DATA`; `DivaF2nd.exe` then keeps
+`settings.ini`, `keys.ini`, the saves (`PS3_GAMEDATA_ROOT`), the shader cache
+(`RSX_SHADER_CACHE`) and `logs\run.log` in that folder, and waits for the game to exit.
+
+`tools\Package-Release.ps1 -Version <version>` makes the release zip
+(`DivaF2ndRecomp-<version>-Windows-x64.zip`): the committed sources, `recomplauncher.json`
+and a fresh `DivaF2nd.exe` at the top. Attach it to the GitHub release.
+
 ## Debug switches
 
 All are environment variables read by the port or the runtime:
