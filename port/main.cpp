@@ -116,6 +116,7 @@ void     cellGcmTickFlip(void);
 int      cellGcm_take_flip_pending(void);
 void     cellGcm_rsx_process_fifo(void);      /* drain get -> put */
 void     cellGcm_fifo_kick_wait(unsigned ms); /* idle wait, woken by a kick */
+void     cellGcm_fifo_kick(void);             /* wake that wait now */
 unsigned cellGcm_flip_request_count(void);
 }
 
@@ -203,6 +204,53 @@ static void present_guest_frame(void)
     InterlockedIncrement(&g_frames_presented);
 }
 
+/* The vblank clock on a thread of its own. frame_clock below also drains the
+ * FIFO and presents, and a long drain held the ticks back: on
+ * Paradichlorobenzene's final zoom-out (~11 ms of drain a frame, up to 36)
+ * vblanks fired 6-10 ms late on average and up to 60 ms, and the game's
+ * vblank-paced 60 fps limiter missed slots (48-55 fps). The two ticks only
+ * bump counters under their own locks and mark the guest callbacks pending;
+ * frame_clock keeps the presents and the drain, woken by the kick.
+ * PS3_VBLANK_THREAD=0 puts the ticks back in frame_clock. */
+static double g_vblank_period_ms = 1000.0 / 59.94;
+static int vblank_thread_on(void)
+{
+    static int v = -1;
+    if (v < 0) { const char* e = getenv("PS3_VBLANK_THREAD"); v = !(e && e[0] == '0'); }
+    return v;
+}
+static DWORD WINAPI vblank_clock(LPVOID)
+{
+    SetThreadPriority(GetCurrentThread(), THREAD_PRIORITY_HIGHEST);
+    LARGE_INTEGER qpf; QueryPerformanceFrequency(&qpf);
+    auto now_ms = [&]() { LARGE_INTEGER c; QueryPerformanceCounter(&c);
+                          return (double)c.QuadPart * 1000.0 / (double)qpf.QuadPart; };
+    double next_tick = now_ms() + g_vblank_period_ms;
+    for (;;) {
+        double left = next_tick - now_ms();
+        if (left > 1.5) Sleep((DWORD)(left - 1.0));
+        while (now_ms() < next_tick) YieldProcessor();
+        static int perf = -1;
+        if (perf < 0) perf = getenv("PERF") ? 1 : 0;
+        if (perf) {
+            static double mx = 0, tot = 0; static unsigned n = 0, late2 = 0;
+            const double l = now_ms() - next_tick;
+            tot += l; if (l > mx) mx = l; if (l > 2.0) late2++;
+            if (++n == 120) {
+                fprintf(stderr, "[vblank] tick late avg %.2f ms max %.1f ms, %u/120 > 2 ms (own thread)\n", tot / 120, mx, late2);
+                mx = tot = 0; n = late2 = 0;
+            }
+        }
+        cellGcmTickVBlank();
+        cellGcmTickFlip();
+        cellGcm_fifo_kick();     /* frame_clock: present / drain now */
+        next_tick += g_vblank_period_ms;
+        const double now = now_ms();
+        if (now - next_tick > 100.0) next_tick = now + g_vblank_period_ms;   /* suspended: resync */
+    }
+    return 0;
+}
+
 static DWORD WINAPI frame_clock(LPVOID)
 {
     const char* title = getenv("PS3_TITLE");
@@ -226,6 +274,12 @@ static DWORD WINAPI frame_clock(LPVOID)
     double period = 1000.0 / 59.94;
     if (const char* hz = getenv("PS3_VBLANK_HZ")) { double h = atof(hz); if (h > 1.0) period = 1000.0 / h; }
     double next_tick = now_ms();
+    const int own_vblank = vblank_thread_on();
+    if (own_vblank) {
+        g_vblank_period_ms = period;
+        CreateThread(nullptr, 0, vblank_clock, nullptr, 0, nullptr);
+        fprintf(stderr, "[rsx] vblank clock on its own thread\n");
+    }
 
     for (;;) {
         /* Wait on the FIFO kick event, not a flat Sleep(4): the runtime
@@ -240,10 +294,25 @@ static DWORD WINAPI frame_clock(LPVOID)
         }
         double now = now_ms();
 
+        /* PERF=1: how late the vblank ticks fire (this thread also drains
+         * the FIFO and presents, so a long drain delays them), per 120 ticks. */
+        static int perf = -1;
+        if (perf < 0) perf = getenv("PERF") ? 1 : 0;
+        if (perf && !own_vblank && now >= next_tick) {
+            static double mx = 0, tot = 0; static unsigned n = 0, late2 = 0;
+            const double l = now - next_tick;
+            tot += l; if (l > mx) mx = l; if (l > 2.0) late2++;
+            if (++n == 120) {
+                fprintf(stderr, "[vblank] tick late avg %.2f ms max %.1f ms, %u/120 > 2 ms\n", tot / 120, mx, late2);
+                mx = tot = 0; n = late2 = 0;
+            }
+        }
         int fired = 0;
         while (now >= next_tick && fired < 240) {
-            cellGcmTickVBlank();
-            cellGcmTickFlip();
+            if (!own_vblank) {
+                cellGcmTickVBlank();
+                cellGcmTickFlip();
+            }
             /* Present a pending flip BEFORE draining any further. The flip
              * fires at a get==put frame boundary on the guest thread, so the
              * batch held right now is exactly the completed frame; presenting
