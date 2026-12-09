@@ -213,6 +213,7 @@ static void present_guest_frame(void)
  * bump counters under their own locks and mark the guest callbacks pending;
  * frame_clock keeps the presents and the drain, woken by the kick.
  * PS3_VBLANK_THREAD=0 puts the ticks back in frame_clock. */
+extern "C" volatile int g_ps3_paused;   /* cellAudio.c; set by options_menu */
 static double g_vblank_period_ms = 1000.0 / 59.94;
 static int vblank_thread_on(void)
 {
@@ -228,6 +229,9 @@ static DWORD WINAPI vblank_clock(LPVOID)
                           return (double)c.QuadPart * 1000.0 / (double)qpf.QuadPart; };
     double next_tick = now_ms() + g_vblank_period_ms;
     for (;;) {
+        /* Paused (options menu, window in the background): no vblank, so the
+         * game's vblank-paced main loop waits; cellAudio stops with it. */
+        if (g_ps3_paused) { Sleep(5); next_tick = now_ms() + g_vblank_period_ms; continue; }
         double left = next_tick - now_ms();
         if (left > 1.5) Sleep((DWORD)(left - 1.0));
         while (now_ms() < next_tick) YieldProcessor();

@@ -229,8 +229,8 @@ if(WIN32 AND EXISTS "${CMAKE_CURRENT_SOURCE_DIR}/app.rc")
 endif()
 # F1 options menu in the game window (the launcher's options window).
 if(WIN32)
-    target_sources(${PROJECT_NAME} PRIVATE options_menu.c launcher/options.c)
-    target_link_libraries(${PROJECT_NAME} PRIVATE comctl32)
+    target_sources(${PROJECT_NAME} PRIVATE options_menu.cpp launcher/options.c)
+    target_link_libraries(${PROJECT_NAME} PRIVATE comctl32 gdiplus)
 endif()
 
 target_include_directories(${PROJECT_NAME} PRIVATE

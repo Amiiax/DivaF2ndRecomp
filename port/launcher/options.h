@@ -15,6 +15,11 @@ typedef struct DivaOptions {
     int fullscreen;     /* 1: borderless fullscreen */
     int size;           /* index in diva_window_sizes */
     int skip;           /* launcher: start without showing the options */
+    int vsync;          /* 1: present on the vblank */
+    int show_fps;       /* FPS counter over the game */
+    int pause_bg;       /* pause while another window has the focus */
+    int volume;         /* master volume, 0..100 */
+    int mute_bg;        /* silence while another window has the focus */
 } DivaOptions;
 
 extern const wchar_t *const diva_window_sizes[];
