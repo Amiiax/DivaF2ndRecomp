@@ -357,7 +357,28 @@ void func_0037A46C(ppu_context* ctx)
     static unsigned n = 0;
     const unsigned long long lr = ctx->lr, r4 = ctx->gpr[4], r5 = ctx->gpr[5];
     const uint32_t obj = (uint32_t)ctx->gpr[3];
+    auto rdq = [](uint32_t a) { return (uint32_t)vm_base[a] << 24 | (uint32_t)vm_base[a + 1] << 16 |
+                                       (uint32_t)vm_base[a + 2] << 8 | vm_base[a + 3]; };
+    const uint32_t q_before = on ? rdq(obj + 0x264) : 0;
     func_0037A46C_lifted(ctx);
+    /* DIVA_MOVIE_TRACE=2: one line a second -- pick calls, pictures shown,
+     * pictures dropped late (queue shrank without a pick), queue depth and the
+     * time asked for. */
+    if (on && getenv("DIVA_MOVIE_TRACE")[0] == '2') {
+        static unsigned long long t0 = 0; static unsigned calls = 0, shown = 0, dropped = 0, qmax = 0, empty = 0;
+        const uint32_t q_after = rdq(obj + 0x264);
+        calls++; if (ctx->gpr[3] == 1 && rdq(obj + 0x268)) shown++;
+        if (q_before > q_after) dropped += q_before - q_after - ((ctx->gpr[3] == 1 && rdq(obj + 0x268)) ? 1 : 0);
+        if (q_before > qmax) qmax = q_before;
+        if (!q_before) empty++;
+        const unsigned long long t = GetTickCount64();
+        if (!t0) t0 = t;
+        if (t - t0 >= 1000) {
+            fprintf(stderr, "[movie2] t=%llu calls=%u shown=%u dropped=%u qmax=%u empty=%u time=%llu\n",
+                    t, calls, shown, dropped, qmax, empty, r5);
+            t0 = t; calls = shown = dropped = qmax = empty = 0;
+        }
+    }
     if (on && (n < 40 || n % 300 == 0)) {
         auto rd = [](uint32_t a) { return (uint32_t)vm_base[a] << 24 | (uint32_t)vm_base[a + 1] << 16 |
                                           (uint32_t)vm_base[a + 2] << 8 | vm_base[a + 3]; };
@@ -440,8 +461,17 @@ void func_00376E44_lifted(ppu_context* ctx);
  * from our own 29.97 Hz clock: open it (prev = now - 20 ms) when a picture is
  * due, give a 8 ms margin for jitter, close it (prev = now) otherwise. The
  * texture keeps the last picture and the post step (0x377D24) only releases
- * what was picked. PV movies are paced by their timeline (obj+0x78..0x7C)
- * and are left alone. */
+ * what was picked.
+ * PV movies (Decorator's pv_739.avc is the whole stage background) need it
+ * too. Their "now" is the song's audio position, which moves in 5.33 ms audio
+ * blocks: 16.0 ms (3 blocks) on most 60 fps frames, 21.3 ms on the others, so
+ * the 16.67 ms gate opened only ~10 times a second. Three picture buffers at
+ * 10 picks a second fell behind the 29.97 Hz movie from the first second;
+ * every picture then arrived with a frame tag older than the timeline and was
+ * dropped, and the background stayed on the last picture shown (the opening
+ * sky) for the rest of the song. The timeline tags (obj+0x6C, one per ~2 s
+ * segment) still decide which pictures match; this only restores the 30 picks
+ * a second the game makes at 30 fps. DIVA_MOVIE_PACE_PV=0: old behaviour. */
 static uint64_t be64_at(uint32_t ea)
 {
     uint64_t v = 0;
@@ -457,7 +487,10 @@ void func_00376E44(ppu_context* ctx)
 {
     static unsigned n = 0;
     const uint32_t obj = (uint32_t)ctx->gpr[3];
-    const bool paced = g_diva_frame_step == 1 && be64_at(obj + 0x78) >> 32 == (be64_at(obj + 0x78) & 0xFFFFFFFFu);
+    static int pace_pv = -1;
+    if (pace_pv < 0) { const char* e = getenv("DIVA_MOVIE_PACE_PV"); pace_pv = !(e && e[0] == '0'); }
+    const bool paced = g_diva_frame_step == 1 &&
+        (pace_pv || be64_at(obj + 0x78) >> 32 == (be64_at(obj + 0x78) & 0xFFFFFFFFu));
     if (paced) {
         const uint64_t ms = 1000000, period = 33366667;   /* ns; 1001/30000 s */
         static uint64_t due = 0;
@@ -476,9 +509,10 @@ void func_00376E44(ppu_context* ctx)
                                           (uint32_t)vm_base[a + 2] << 8 | vm_base[a + 3]; };
         auto rd64 = [&](uint32_t a) { return (unsigned long long)rd(a) << 32 | rd(a + 4); };
         fprintf(stderr, "[movie] render #%u (obj=0x%08X) player=0x%X state=%d now=%llu prev=%llu"
-                        " 6c=%u picked=%u shown=%u\n",
+                        " 6c=%u picked=%u shown=%u paced=%d table=[0x%X,0x%X)\n",
                 n, obj, rd(obj + 0x40), (int)rd(obj + 0x3c), rd64(obj + 0x58), rd64(obj + 0x60),
-                rd(obj + 0x6c), vm_base[obj + 0x85], vm_base[obj + 0x84]);
+                rd(obj + 0x6c), vm_base[obj + 0x85], vm_base[obj + 0x84], (int)paced,
+                rd(obj + 0x78), rd(obj + 0x7c));
     }
     n++;
 }

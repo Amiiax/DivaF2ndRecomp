@@ -146,7 +146,7 @@ index a21adb80..7048df05 100644
  
          /* Notify event queues */
 diff --git a/libs/codec/cellVdec.c b/libs/codec/cellVdec.c
-index 7e222c92..45cc08e1 100644
+index 7e222c92..e4c6f4d5 100644
 --- a/libs/codec/cellVdec.c
 +++ b/libs/codec/cellVdec.c
 @@ -80,9 +80,18 @@ typedef struct {
@@ -297,12 +297,23 @@ index 7e222c92..45cc08e1 100644
      if (v->ff) {
          VDEC_LOCK();
          if (!v->qCount) {
-@@ -596,8 +673,10 @@ static s32 vdec_take_picture(VdecSlot* v, u32 dst, u32 type, u32 matrix, u8 alph
-       if (s_pl < 0) s_pl = getenv("VDEC_PICLOG") ? 1 : 0;
+@@ -593,11 +670,19 @@ static s32 vdec_take_picture(VdecSlot* v, u32 dst, u32 type, u32 matrix, u8 alph
+     /* VDEC_PICLOG=1: the first pictures handed out, with where they went, then
+      * every 1000th and the last few before the AU count. */
+     { static int s_pl = -1; static unsigned s_n = 0;
+-      if (s_pl < 0) s_pl = getenv("VDEC_PICLOG") ? 1 : 0;
        s_n++;
-       if (s_pl && (s_n <= 16 || s_n % 1000 == 0 || v->auCount < s_n + 4))
+-      if (s_pl && (s_n <= 16 || s_n % 1000 == 0 || v->auCount < s_n + 4))
 -          printf("[cellVdec] GetPicture #%u (AUs %u) %ux%u type=%u matrix=%u alpha=%u -> 0x%08X\n",
 -                 s_n, v->auCount, q->item.width, q->item.height, type, matrix, alpha, dst); }
++      /* VDEC_PICLOG=2: every picture, to stderr with the time (ms), for
++       * lining pictures up against a player's clock. */
++      if (s_pl < 0) { const char* e = getenv("VDEC_PICLOG"); s_pl = e ? (e[0] == '2' ? 2 : 1) : 0; }
++      if (s_pl == 2)
++          fprintf(stderr, "[vdecpic] t=%llu #%u userData=0x%llX pts=%llu queued=%u\n",
++                  (unsigned long long)vdec_now_ms(), s_n, (unsigned long long)q->item.userData,
++                  (unsigned long long)q->item.pts, (unsigned)v->qCount);
++      else if (s_pl && (s_n <= 16 || s_n % 1000 == 0 || v->auCount < s_n + 4))
 +          printf("[cellVdec] GetPicture #%u (AUs %u) %ux%u type=%u matrix=%u alpha=%u -> 0x%08X auNum=%u pts=%llu userData=0x%llX\n",
 +                 s_n, v->auCount, q->item.width, q->item.height, type, matrix, alpha, dst,
 +                 q->item.auNum, (unsigned long long)q->item.pts,
@@ -310,7 +321,7 @@ index 7e222c92..45cc08e1 100644
      if (dst)                                           /* NULL: a skip */
          vdec_store_picture(dst, q->yuv, q->item.width, q->item.height,
                             type, matrix, alpha);
-@@ -606,6 +685,36 @@ static s32 vdec_take_picture(VdecSlot* v, u32 dst, u32 type, u32 matrix, u8 alph
+@@ -606,6 +691,36 @@ static s32 vdec_take_picture(VdecSlot* v, u32 dst, u32 type, u32 matrix, u8 alph
      return CELL_OK;
  }
  
@@ -347,7 +358,7 @@ index 7e222c92..45cc08e1 100644
  s32 cellVdecGetPicture(CellVdecHandle handle, const void* format, void* outBuff)
  {
      handle = VDEC_SLOT_OF(handle);
-@@ -618,6 +727,7 @@ s32 cellVdecGetPicture(CellVdecHandle handle, const void* format, void* outBuff)
+@@ -618,6 +733,7 @@ s32 cellVdecGetPicture(CellVdecHandle handle, const void* format, void* outBuff)
          s32 rc = vdec_take_picture(v, dst, vm_read32(fmt_ea + 0),
                                     vm_read32(fmt_ea + 4), vm_read8(fmt_ea + 8));
          VDEC_UNLOCK();
@@ -4311,15 +4322,44 @@ index 113553a8..b7ea58ae 100644
                  }
                  handled = 0;
 diff --git a/runtime/ppu/ppu_fs.cpp b/runtime/ppu/ppu_fs.cpp
-index 76fc1973..f07a16d6 100644
+index 76fc1973..77e4152e 100644
 --- a/runtime/ppu/ppu_fs.cpp
 +++ b/runtime/ppu/ppu_fs.cpp
+@@ -535,7 +535,7 @@ static void cellFsRead(ppu_context* ctx)
+     FILE* f = fd_file(fd);
+     if (!f) { ctx->gpr[3] = (uint64_t)(int64_t)CELL_FS_EBADF; return; }
+     uint64_t raw_nbytes = ctx->gpr[5];
+-    long fpos_before = ftell(f);
++    long long fpos_before = (long long)FS_TELL64(f);
+     if (ppu_vm_size && (uint64_t)buf + nbytes > ppu_vm_size) nbytes = ppu_vm_size - buf;
+     fs_prefault(buf, nbytes);
+     fs_set_dir(fd, f, 1);
+@@ -556,16 +556,16 @@ static void cellFsRead(ppu_context* ctx)
+           if (!once++) fprintf(stderr, "[fs] PS3_FSLOG_EOF: fd=%d truncated at %ld bytes\n", fd, elim);
+           n = 0;
+       } }
+-    if (g_fd_usm[fd] && ps3_env_once("PS3_FSLOG_READS")) fprintf(stderr, "[USMRD] READ usm fd=%d nbytes=%llu -> %zu magic=%02X%02X%02X%02X pos=%ld lr=0x%08X\n", fd, (unsigned long long)nbytes, n, vm_base[buf], vm_base[buf+1], vm_base[buf+2], vm_base[buf+3], fpos_before, (uint32_t)ctx->lr);
++    if (g_fd_usm[fd] && ps3_env_once("PS3_FSLOG_READS")) fprintf(stderr, "[USMRD] READ usm fd=%d nbytes=%llu -> %zu magic=%02X%02X%02X%02X pos=%lld lr=0x%08X\n", fd, (unsigned long long)nbytes, n, vm_base[buf], vm_base[buf+1], vm_base[buf+2], vm_base[buf+3], fpos_before, (uint32_t)ctx->lr);
+     /* PS3_FSLOG_READS=<fd>: log every read on one descriptor. PS3_FSLOG caps at 20
+      * lines and they are all spent before a movie ever opens, so it cannot
+      * answer "is the streamer reading the .avi". */
+     { static int wfd = -2;
+       if (wfd == -2) { const char* e = ps3_env_once("PS3_FSLOG_READS"); wfd = e ? atoi(e) : -1; }
+       if (wfd >= 0 && fd == wfd)
+-          fprintf(stderr, "[fsread] fd=%d want=%llu got=%zu pos=%ld\n",
++          fprintf(stderr, "[fsread] fd=%d want=%llu got=%zu pos=%lld\n",
+                   fd, (unsigned long long)nbytes, n, fpos_before); }
+-    if (ps3_env_once("PS3_FSLOG")) { static int _fd=0; if(PS3_LOG_FIRST(_fd, 20)) fprintf(stderr,"[FSDBG] fd=%d raw_nbytes=0x%llX clamped=0x%llX buf=0x%08X fpos_before=%ld n=%zu eof=%d err=%d\n", fd,(unsigned long long)raw_nbytes,(unsigned long long)nbytes,buf,fpos_before,n,feof(f),ferror(f)); }
++    if (ps3_env_once("PS3_FSLOG")) { static int _fd=0; if(PS3_LOG_FIRST(_fd, 20)) fprintf(stderr,"[FSDBG] fd=%d raw_nbytes=0x%llX clamped=0x%llX buf=0x%08X fpos_before=%lld n=%zu eof=%d err=%d\n", fd,(unsigned long long)raw_nbytes,(unsigned long long)nbytes,buf,fpos_before,n,feof(f),ferror(f)); }
+ #ifdef _WIN32
+     if (ps3_env_once("PS3_FSLOG") && buf==0 && raw_nbytes>0x10000) { static int _b=0; if(_b++<2){ void* fr[30]; unsigned short nn=RtlCaptureStackBackTrace(0,30,fr,0); uintptr_t mb=(uintptr_t)GetModuleHandleA(0); fprintf(stderr,"[FSBT] null-buf read caller rvas:"); for(unsigned short i=0;i<nn&&i<16;i++) fprintf(stderr," %llX",(unsigned long long)((uintptr_t)fr[i]-mb)); fprintf(stderr,"\n"); } }
+ #endif
 @@ -580,9 +580,9 @@ static void cellFsRead(ppu_context* ctx)
        if (fd>=0 && fd<64) { per_fd[fd]+=n; cnt_fd[fd]++; }
        int first_for_fd = (fd>=0 && fd<64 && cnt_fd[fd]==1);
        if(PS3_LOG_FIRST(_n, 50) || first_for_fd || ps3_env_once("FS_READ_ALL"))
 -        fprintf(stderr,"[fs] read fd=%d nbytes=%llu -> %zu (magic=%02X%02X%02X%02X, total=%llu)%s\n",
-+        fprintf(stderr,"[fs] read fd=%d nbytes=%llu -> %zu (magic=%02X%02X%02X%02X, total=%llu) t=%llu pos=%ld lr=0x%08X%s\n",
++        fprintf(stderr,"[fs] read fd=%d nbytes=%llu -> %zu (magic=%02X%02X%02X%02X, total=%llu) t=%llu pos=%lld lr=0x%08X%s\n",
                  fd,(unsigned long long)nbytes,n,vm_base[buf],vm_base[buf+1],vm_base[buf+2],vm_base[buf+3],
 -                (unsigned long long)tot, first_for_fd?"  <= FIRST READ ON THIS FD":"");
 +                (unsigned long long)tot, (unsigned long long)GetTickCount64(), fpos_before, (uint32_t)ctx->lr, first_for_fd?"  <= FIRST READ ON THIS FD":"");
