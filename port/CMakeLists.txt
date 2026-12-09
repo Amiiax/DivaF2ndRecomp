@@ -227,10 +227,10 @@ endif()
 if(WIN32 AND EXISTS "${CMAKE_CURRENT_SOURCE_DIR}/app.rc")
     target_sources(${PROJECT_NAME} PRIVATE "${CMAKE_CURRENT_SOURCE_DIR}/app.rc")
 endif()
-# F1 options menu in the game window (the launcher's options window).
+# F1 options menu drawn over the game window (options_menu.cpp).
 if(WIN32)
     target_sources(${PROJECT_NAME} PRIVATE options_menu.cpp launcher/options.c)
-    target_link_libraries(${PROJECT_NAME} PRIVATE comctl32 gdiplus)
+    target_link_libraries(${PROJECT_NAME} PRIVATE gdiplus)
 endif()
 
 target_include_directories(${PROJECT_NAME} PRIVATE
@@ -360,7 +360,7 @@ endif()
 if(WIN32)
     add_executable(DivaF2nd WIN32 launcher/launcher.c launcher/options.c app.rc)
     target_compile_definitions(DivaF2nd PRIVATE UNICODE _UNICODE)
-    target_link_libraries(DivaF2nd PRIVATE user32 gdi32 comctl32)
+    target_link_libraries(DivaF2nd PRIVATE user32)
     if(MSVC)
         target_link_options(DivaF2nd PRIVATE /ENTRY:wWinMainCRTStartup)
     endif()

@@ -6,10 +6,8 @@
  * goes to run.log / run.err next to the launcher. Variables already set in the
  * environment win, so run.cmd-style overrides still work.
  *
- * Before that it shows an options window (frame rate, windowed or fullscreen,
- * window size), saved to settings.ini next to the launcher. "Skip this window"
- * starts the game straight away next time; holding Shift brings it back.
- * F1 in the game opens the same options (port/options_menu.c). */
+ * The options (settings.ini next to the launcher) are changed in the game,
+ * with F1 (port/options_menu.cpp). */
 #define WIN32_LEAN_AND_MEAN
 #include <windows.h>
 #include <wchar.h>
@@ -61,11 +59,6 @@ int WINAPI wWinMain(HINSTANCE inst, HINSTANCE prev, PWSTR args, int show)
 
     swprintf(s_ini, MAX_PATH, L"%ls\\settings.ini", root);
     diva_options_load(s_ini, &s_opt);
-    if (!s_opt.skip || (GetKeyState(VK_SHIFT) & 0x8000)) {
-        SetProcessDPIAware();
-        if (!diva_options_dialog(NULL, &s_opt, 0)) return 0;
-        diva_options_save(s_ini, &s_opt);
-    }
     /* The options; variables already set in the environment still win. */
     set_default(L"DIVA_60FPS", s_opt.fps60 ? L"1" : L"0");
     set_default(L"PS3_FULLSCREEN", s_opt.fullscreen ? L"1" : L"0");

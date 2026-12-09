@@ -64,12 +64,11 @@ build.cmd
 Then double-click **`DivaF2nd.exe`** at the repository root to play. `build.cmd` puts it there; it
 starts the game with the right settings and no console window, and writes the game's output to
 `run.log` / `run.err`. `run.cmd` does the same from a terminal, with the output on screen.
-It first opens an options window: frame rate (60 or the original 30 fps), windowed or
-fullscreen, and window size. The choices are saved in `settings.ini`. In the game,
-<kbd>F1</kbd> opens the options menu over the game and pauses it. It works with a controller
+In the game, <kbd>F1</kbd> opens the options menu over the game and pauses it. It works with a controller
 (d-pad, Cross, Circle, L1/R1), the keyboard or the mouse. It covers display (mode, window size,
-VSync, FPS counter), game (frame rate, pause in background, launcher window), audio (volume,
-mute in background) and the keyboard keys (`keys.ini`). The frame rate applies at the next start.
+VSync, FPS counter), game (frame rate, pause in background), audio (volume,
+mute in background) and the keyboard keys (`keys.ini`). Choices are saved in `settings.ini`;
+the frame rate applies at the next start.
 <kbd>F11</kbd> or <kbd>Alt</kbd>+<kbd>Enter</kbd> switches between windowed and fullscreen.
 <br clear="left">
 

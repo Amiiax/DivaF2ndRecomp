@@ -196,11 +196,10 @@ struct Row {
     bool disabled;
     int id;
 };
-enum { ID_NONE, ID_MODE, ID_SIZE, ID_VSYNC, ID_FPSC, ID_RATE, ID_PAUSE, ID_LAUNCH, ID_VOL, ID_MUTE, ID_RESETKEYS };
+enum { ID_NONE, ID_MODE, ID_SIZE, ID_VSYNC, ID_FPSC, ID_RATE, ID_PAUSE, ID_VOL, ID_MUTE, ID_RESETKEYS };
 
 struct Tab { const wchar_t* name; int glyph; std::vector<Row> rows; };
 static std::vector<Tab> s_tabs;
-static int s_show_launcher;     /* !s_opt.skip, as a choice */
 static int s_res_dummy;
 
 static void build_model(void)
@@ -218,7 +217,6 @@ static void build_model(void)
     s_tabs.push_back({ L"Game", 1, {
         { L"Frame rate", R_CHOICE, &s_opt.fps60, { L"30 fps (original)", L"60 fps" }, 0, 0, L"Applies the next time the game starts", false, ID_RATE },
         { L"Pause in background", R_CHOICE, &s_opt.pause_bg, { L"Off", L"On" }, 0, 0, L"Pause while another window has the focus", false, ID_PAUSE },
-        { L"Options at launch", R_CHOICE, &s_show_launcher, { L"Skip", L"Show" }, 0, 0, L"The launcher's options window before the game starts", false, ID_LAUNCH },
     }});
     s_tabs.push_back({ L"Audio", 2, {
         { L"Master volume", R_CHOICE, &s_opt.volume, {}, 5, 0, nullptr, false, ID_VOL },
@@ -266,7 +264,6 @@ static double now_ms(void)
 
 static void save_all(void)
 {
-    s_opt.skip = !s_show_launcher;
     diva_options_save(s_ini, &s_opt);
 }
 
@@ -574,7 +571,6 @@ static void open_menu(void)
     if (s_open && !s_closing) return;
     keys_load();
     diva_options_load(s_ini, &s_opt);
-    s_show_launcher = !s_opt.skip;
     s_opt.fullscreen = (GetWindowLongPtrW(s_game, GWL_STYLE) & WS_POPUP) != 0;
     s_open = true; s_closing = false; s_capture = false;
     s_anim_t0 = now_ms(); s_tab_t0 = -1e9;
@@ -775,7 +771,6 @@ extern "C" void diva_options_menu_init(void)
     }
 
     diva_options_load(s_ini, &s_opt);
-    s_show_launcher = !s_opt.skip;
     /* Started without the launcher (run.cmd): take the display and frame
      * rate from settings.ini too. Variables already set still win. */
     if (!getenv("PS3_FULLSCREEN"))
