@@ -32,6 +32,15 @@ if (-not (Test-Path "$stage\recomplauncher.json")) { throw 'recomplauncher.json 
 
 $zip = "$Root\$name.zip"
 if (Test-Path $zip) { Remove-Item $zip }
-Compress-Archive -Path "$stage\*" -DestinationPath $zip
+# Not Compress-Archive: Windows PowerShell 5.1 writes '\' in the entry names,
+# which other unzippers read as part of the file name.
+Add-Type -AssemblyName System.IO.Compression, System.IO.Compression.FileSystem
+$archive = [IO.Compression.ZipFile]::Open($zip, 'Create')
+try {
+    foreach ($f in Get-ChildItem $stage -Recurse -File -Force) {
+        $entry = $f.FullName.Substring($stage.Length + 1).Replace('\', '/')
+        [IO.Compression.ZipFileExtensions]::CreateEntryFromFile($archive, $f.FullName, $entry, 'Optimal') | Out-Null
+    }
+} finally { $archive.Dispose() }
 Remove-Item -Recurse -Force $stage
 Write-Host "Wrote $zip"
