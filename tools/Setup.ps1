@@ -1,11 +1,13 @@
 # Set up everything build.cmd needs, from your own game disc and Sony's firmware.
 #
 # Usage (from the repository root, in PowerShell):
-#   powershell -ExecutionPolicy Bypass -File tools\Setup.ps1 -Iso <BLUS31431.iso> [-InstallTools] [-NoFfmpeg] [-Force]
+#   powershell -ExecutionPolicy Bypass -File tools\Setup.ps1 -Iso <BLUS31431.iso> [-Key <disc.dkey>] [-InstallTools] [-NoFfmpeg] [-Force]
 #
-#   -Iso           decrypted dump of the BLUS-31431 disc, or its extracted folder (the
-#                  one holding PS3_GAME); not needed once game\ exists. An encrypted
-#                  dump must go through tools\Decrypt-PS3Iso.ps1 first.
+#   -Iso           dump of the BLUS-31431 disc (.iso), or its extracted folder (the
+#                  one holding PS3_GAME); not needed once game\ exists.
+#   -Key           the disc key (.dkey, 32 hex characters) of an encrypted dump, such as
+#                  a Redump ISO; the ISO is then decrypted on the way (tools\Decrypt-PS3Iso.ps1).
+#                  Ignored when the ISO is already decrypted.
 #   -InstallTools  install the missing build tools with winget
 #   -NoFfmpeg      skip FFmpeg (the game runs, its movies stay black)
 #   -Force         redo the lift steps even if their output already exists
@@ -14,6 +16,7 @@
 # rerun after a failure. Nothing it downloads or generates is committed.
 param(
     [string] $Iso = '',
+    [string] $Key = '',
     [switch] $InstallTools,
     [switch] $NoFfmpeg,
     [switch] $Force
@@ -164,6 +167,11 @@ Step '4/10 Game files (game\)'
 # Marks a copy in progress, so one that was cut short is done again.
 $copying = "$Root\game.incomplete"
 if ((Test-Path $copying) -and (Test-Path "$Root\game")) { Remove-Item -Recurse -Force "$Root\game" }
+# An encrypted copy left by an earlier run without its key: extract it again.
+if ($Key -and $Iso -and (Test-Path "$Usrdir\EBOOT.BIN") -and
+    [Text.Encoding]::ASCII.GetString([IO.File]::ReadAllBytes("$Usrdir\EBOOT.BIN")[0..2]) -ne 'SCE') {
+    Remove-Item -Recurse -Force "$Root\game"
+}
 if (-not (Test-Path "$Usrdir\EBOOT.BIN")) {
     if (-not $Iso) { Fail 'game\ is empty: pass -Iso <your BLUS-31431 dump>' }
     if (-not (Test-Path $Iso)) { Fail "ISO not found: $Iso" }
@@ -178,6 +186,20 @@ if (-not (Test-Path "$Usrdir\EBOOT.BIN")) {
     } else {
         # 7-Zip reports a harmless "Headers Error" on PS3 discs (exit code 2).
         & $SevenZip x $Iso "-o$Root\game" -y | Out-Null
+        # An encrypted dump (Redump): decrypt it with its disc key, then extract that.
+        $eboot = "$Usrdir\EBOOT.BIN"
+        if ($Key -and (Test-Path $eboot) -and
+            [Text.Encoding]::ASCII.GetString([IO.File]::ReadAllBytes($eboot)[0..2]) -ne 'SCE') {
+            if (-not (Test-Path $Key -PathType Leaf)) { Fail "disc key not found: $Key" }
+            Write-Host '   the ISO is encrypted: decrypting it with its disc key'
+            Remove-Item -Recurse -Force "$Root\game"
+            $dec = "$Root\game.dec.iso"
+            try {
+                & "$PSScriptRoot\Decrypt-PS3Iso.ps1" -Iso $Iso -Key $Key -Out $dec | ForEach-Object { Write-Host "   $_" }
+            } catch { Remove-Item $dec -ErrorAction SilentlyContinue; Fail "decrypting the ISO failed: $($_.Exception.Message)" }
+            & $SevenZip x $dec "-o$Root\game" -y | Out-Null
+            Remove-Item $dec
+        }
     }
     Remove-Item $copying
     if (-not (Test-Path "$Usrdir\EBOOT.BIN")) { Fail 'no PS3_GAME\USRDIR\EBOOT.BIN in the ISO' }
@@ -185,7 +207,10 @@ if (-not (Test-Path "$Usrdir\EBOOT.BIN")) {
     if ($sfo -notmatch 'BLUS31431') { Write-Host '   warning: this is not BLUS-31431; the port only supports that release' -ForegroundColor Yellow }
 } else { Skip 'game\' }
 $magic = [Text.Encoding]::ASCII.GetString([IO.File]::ReadAllBytes("$Usrdir\EBOOT.BIN")[0..2])
-if ($magic -ne 'SCE') { Fail 'EBOOT.BIN is still disc-encrypted: decrypt the ISO with tools\Decrypt-PS3Iso.ps1, delete game\ and rerun' }
+if ($magic -ne 'SCE') {
+    if ($Key) { Remove-Item -Recurse -Force "$Root\game"; Fail 'EBOOT.BIN is still disc-encrypted: the disc key does not match this ISO' }
+    Fail 'EBOOT.BIN is still disc-encrypted: rerun with -Key <the disc''s .dkey>'
+}
 
 # ---------------------------------------------------------------------------
 Step '5/10 RPCS3 (used as a tool only: decrypts EBOOT.BIN and libsre)'

@@ -82,14 +82,15 @@ rerun it after a failure. [docs/BUILDING.md](docs/BUILDING.md) explains each ste
 - **Memory**: 16 GB. The recompiled sources are large; the build runs two compile jobs at a time by default (`BUILD_JOBS`).
 - **Tools**: Visual Studio 2022 Build Tools, LLVM (clang-cl), CMake, Ninja, Python 3.12, 7-Zip.
 - **Disk space**: about 5 GB for the extracted game, 1.3 GB for the build.
-- **Game**: a decrypted dump of BLUS-31431 (`.iso`), or its extracted folder (the one holding `PS3_GAME`).
+- **Game**: a dump of BLUS-31431 (`.iso`), or its extracted folder (the one holding `PS3_GAME`).
+  An encrypted `.iso` (a Redump dump, for one) also needs its disc key: add `-Key <the .dkey file>`.
 
 <br>
 
 ## RecompLauncher
 
 The release zip carries a `recomplauncher.json`, so [RecompLauncher](https://recomplauncher.com) can set the
-game up: pick your BLUS-31431 copy, tick the build tools, and its setup step (`DivaF2nd.exe --prepare`,
+game up: pick your BLUS-31431 copy (and its `.dkey` if the image is encrypted), tick the build tools, and its setup step (`DivaF2nd.exe --prepare`,
 which runs `tools\Prepare.ps1`) does the same as `tools\Setup.ps1` and `build.cmd`, then Play starts the game.
 The settings of the options menu and the keyboard layout are on the game's page.
 

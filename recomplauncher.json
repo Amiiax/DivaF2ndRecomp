@@ -6,19 +6,27 @@
   "inputs": [
     {
       "id": "game",
-      "label": "Your decrypted disc image (.iso) of the USA release, BLUS-31431, or its extracted folder (with PS3_GAME).",
-      "help": "A dump that still needs its .dkey won't work: decrypt it first with tools\\Decrypt-PS3Iso.ps1.",
+      "label": "Your disc image (.iso) of the USA release, BLUS-31431, or its extracted folder (with PS3_GAME).",
+      "help": "An encrypted image, such as a Redump dump, also needs its disc key (.dkey), asked for below.",
       "formats": [
-        { "type": "file", "extensions": ["iso"] },
+        { "type": "file", "extensions": ["iso"], "requires": ["dkey"] },
         { "type": "folder" }
       ],
       "check": { "ids": ["BLUS31431"] }
+    },
+    {
+      "id": "dkey",
+      "label": "Disc key (.dkey) of your disc image",
+      "help": "Only for an encrypted image, such as a Redump dump: the .dkey file that comes with it. Skip it if your image is already decrypted.",
+      "role": "other",
+      "optional": true,
+      "formats": [{ "type": "file", "extensions": ["dkey", "txt"] }]
     }
   ],
   "start": { "program": ["DivaF2nd.exe"] },
   "prepare": {
     "program": ["DivaF2nd.exe"],
-    "args": ["--prepare", "--game={input:game}"],
+    "args": ["--prepare", "--game={input:game}", "--dkey={input:dkey}"],
     "label": "Builds the game from your disc on this PC: about 8 GB, and an hour or more",
     "done": ["{install}/port/build/prepare.done"],
     "keeps_copy": true,

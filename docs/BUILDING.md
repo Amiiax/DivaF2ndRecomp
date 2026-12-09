@@ -21,8 +21,9 @@ py -3.12 -m venv .venv
 
 ## 2. Game files
 
-1. Dump your **BLUS-31431** disc to an ISO (a decrypted dump; `tools/Decrypt-PS3Iso.ps1`
-   decrypts one that still needs its disc key).
+1. Dump your **BLUS-31431** disc to an ISO. An encrypted one (a Redump dump) is decrypted first with
+   its disc key: `tools/Decrypt-PS3Iso.ps1 -Iso <iso> -Key <.dkey> -Out <decrypted iso>`
+   (`tools/Setup.ps1 -Key <.dkey>` does it for you).
 2. Extract it into `game/` with 7-Zip. The "Headers Error" 7-Zip reports is harmless.
 3. Decrypt the executable with RPCS3 (used here as a tool only):
 
@@ -93,7 +94,7 @@ it); an environment variable already set wins over it.
 ## RecompLauncher and releases
 
 `recomplauncher.json` describes the game for [RecompLauncher](https://recomplauncher.com).
-Its setup step is `DivaF2nd.exe --prepare --game=<iso or folder> [--install-tools]`, which
+Its setup step is `DivaF2nd.exe --prepare --game=<iso or folder> [--dkey=<disc key>] [--install-tools]`, which
 runs `tools\Prepare.ps1` without a window: `Setup.ps1`, then `build.cmd`, with `progress`
 lines. It writes `port\build\prepare.done` (a hash of the port's sources) when the build
 is finished, and exits at once with "Already built" when that hash still matches.

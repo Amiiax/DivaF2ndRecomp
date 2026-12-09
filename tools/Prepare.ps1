@@ -1,6 +1,6 @@
 # RecompLauncher's setup step: DivaF2nd.exe --prepare runs this without a window.
 #
-#   DivaF2nd.exe --prepare --game=<BLUS-31431 iso or folder> [--install-tools]
+#   DivaF2nd.exe --prepare --game=<BLUS-31431 iso or folder> [--dkey=<disc key>] [--install-tools]
 #
 # Runs tools\Setup.ps1, then build.cmd, and prints "progress <0-1> <text>" lines
 # for the launcher. A wrong copy ends with "wrong-input game <reason>". When the
@@ -14,9 +14,11 @@ Set-Location $Root
 try { [Console]::OutputEncoding = [Text.Encoding]::UTF8 } catch { }
 
 $Game = ''
+$Dkey = ''
 $InstallTools = $false
 foreach ($a in $args) {
     if ($a -like '--game=*') { $Game = $a.Substring(7) }
+    elseif ($a -like '--dkey=*') { $Dkey = $a.Substring(7) }
     elseif ($a -eq '--install-tools') { $InstallTools = $true }
 }
 
@@ -72,6 +74,7 @@ if (-not $Game -and -not (Test-Path "$Root\game\PS3_GAME\USRDIR\EBOOT.BIN")) {
 # 1. Setup.ps1: tools, game files, lifting (0 to 0.5).
 $setupArgs = @('-NoProfile', '-NonInteractive', '-ExecutionPolicy', 'Bypass', '-File', "$Root\tools\Setup.ps1")
 if ($Game) { $setupArgs += @('-Iso', $Game) }
+if ($Dkey) { $setupArgs += @('-Key', $Dkey) }
 if ($InstallTools) { $setupArgs += '-InstallTools' }
 
 $errorLine = ''
@@ -92,9 +95,15 @@ $setupCode = $LASTEXITCODE
 $ErrorActionPreference = 'Stop'
 if ($setupCode -ne 0) {
     # The player's copy: say so on its row, and forget what came from it.
-    if ($errorLine -match 'disc-encrypted') {
+    if ($errorLine -match 'disc-encrypted|disc key|decrypting the ISO') {
         if (Test-Path "$Root\game") { Remove-Item -Recurse -Force "$Root\game" }
-        Say 'wrong-input game This dump is still encrypted. Decrypt it first (tools\Decrypt-PS3Iso.ps1 with its .dkey), then pick the decrypted .iso.'
+        if ($errorLine -match 'does not match') {
+            Say 'wrong-input dkey This disc key does not match your disc image. Pick the .dkey that came with this dump.'
+        } elseif ($errorLine -match 'disc key|decrypting the ISO') {
+            Say "wrong-input dkey $errorLine. Pick the disc's .dkey (a file of 32 hex characters)."
+        } else {
+            Say 'wrong-input dkey This disc image is encrypted. Pick its disc key (.dkey) too.'
+        }
         exit 1
     }
     if ($errorLine -match '^(ISO not found|no PS3_GAME|game\\ is empty)') {
