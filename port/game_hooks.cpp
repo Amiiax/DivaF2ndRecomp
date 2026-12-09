@@ -130,12 +130,12 @@ static void diva_ramdiff_tick(void)
     /* kind of move from o to n: 1 = float, 2 = int, 3 = double (8-aligned), 0 = none */
     auto moved = [&](const uint8_t* o, const uint8_t* n, uint32_t a) {
         if (!(a & 7)) {
-            const double dO = db(o), dN = db(n), dt = step >= 1.0f ? 0.0 : step * 2e-3;
+            const double dO = db(o), dN = db(n), dt = (step >= 1.0f && step == floorf(step)) ? 0.0 : step * 2e-3;
             if (dO == dO && dN == dN && fabs(dO) < 1e9 && (dO != 0 || dN != 0) &&
                 (fabs((dN - dO) - step) <= dt || fabs((dO - dN) - step) <= dt)) return 3;
         }
         const float fo = fl(o), fn = fl(n);
-        const float tol = step >= 1.0f ? 0.0f : step * 2e-3f;   /* fractional steps: rounding */
+        const float tol = (step >= 1.0f && step == floorf(step)) ? 0.0f : step * 2e-3f;   /* fractional steps: rounding */
         if (fo == fo && fn == fn && fabsf(fo) < 1e6f &&
             (fabsf((fn - fo) - step) <= tol || fabsf((fo - fn) - step) <= tol)) return 1;
         const int32_t io = (int32_t)be(o), in = (int32_t)be(n);
