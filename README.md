@@ -14,7 +14,9 @@ and compiled into a native Windows program, with the PS3 system libraries reimpl
 [![Platform](https://img.shields.io/badge/platform-Windows%20x64-blue?style=for-the-badge)](#requirements)
 [![License](https://img.shields.io/badge/license-MIT-brown?style=for-the-badge)](LICENSE)
 
-**[Status](#status) · [Building](#building) · [Playing](#playing) · [Options menu](#options-menu-f1) · [Controls](#controls) · [FAQ](#faq) · [Legal](#legal)**
+<a href="https://recomplauncher.com"><picture><source media="(prefers-color-scheme: dark)" srcset="https://recomplauncher.com/assets/press/launcher/badge-light.svg"><img alt="Get it on RecompLauncher" src="https://recomplauncher.com/assets/press/launcher/badge-dark.svg" height="48"></picture></a>
+
+**[Status](#status) · [Building](#building) · [RecompLauncher](#recomplauncher) · [Playing](#playing) · [Options menu](#options-menu-f1) · [Controls](#controls) · [FAQ](#faq) · [Legal](#legal)**
 
 </div>
 
@@ -24,7 +26,7 @@ and compiled into a native Windows program, with the PS3 system libraries reimpl
 
 > [!NOTE]
 > **Playable, still in progress.** The game boots, plays songs from start to finish at 60 fps and saves.
-> There is no download: you build it yourself from your own copy of the game.
+> There is no ready-made build: it is built on your PC from your own copy of the game, by hand or by [RecompLauncher](#recomplauncher).
 
 <br>
 
@@ -80,7 +82,22 @@ rerun it after a failure. [docs/BUILDING.md](docs/BUILDING.md) explains each ste
 - **Memory**: 16 GB. The recompiled sources are large; the build runs two compile jobs at a time by default (`BUILD_JOBS`).
 - **Tools**: Visual Studio 2022 Build Tools, LLVM (clang-cl), CMake, Ninja, Python 3.12, 7-Zip.
 - **Disk space**: about 5 GB for the extracted game, 1.3 GB for the build.
-- **Game**: a decrypted dump of BLUS-31431.
+- **Game**: a decrypted dump of BLUS-31431 (`.iso`), or its extracted folder (the one holding `PS3_GAME`).
+
+<br>
+
+## RecompLauncher
+
+The release zip carries a `recomplauncher.json`, so [RecompLauncher](https://recomplauncher.com) can set the
+game up: pick your BLUS-31431 copy, tick the build tools, and its setup step (`DivaF2nd.exe --prepare`,
+which runs `tools\Prepare.ps1`) does the same as `tools\Setup.ps1` and `build.cmd`, then Play starts the game.
+The settings of the options menu and the keyboard layout are on the game's page.
+
+- **Windows only.** The setup step installs Windows build tools with winget; it was not tried through Proton.
+- Under RecompLauncher, settings, keys, saves, the shader cache and `logs\run.log` go in the launcher's
+  data folder (`recompdata`) instead of the repository root. Run by hand, nothing changes.
+- The first setup takes an hour or more and about 8 GB. A new release builds again, reusing the game files
+  and the lifted code, so your copy is not asked for again.
 
 <br>
 
