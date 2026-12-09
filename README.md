@@ -64,6 +64,9 @@ build.cmd
 Then double-click **`DivaF2nd.exe`** at the repository root to play. `build.cmd` puts it there; it
 starts the game with the right settings and no console window, and writes the game's output to
 `run.log` / `run.err`. `run.cmd` does the same from a terminal, with the output on screen.
+It first opens an options window: frame rate (60 or the original 30 fps), windowed or
+fullscreen, and window size. The choices are saved in `settings.ini`. In the game,
+<kbd>F11</kbd> or <kbd>Alt</kbd>+<kbd>Enter</kbd> switches between windowed and fullscreen.
 <br clear="left">
 
 `tools\Setup.ps1` installs the missing tools with winget and extracts your disc. It downloads
