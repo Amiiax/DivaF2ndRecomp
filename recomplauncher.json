@@ -1,0 +1,167 @@
+{
+  "$schema": "https://recomplauncher.com/schema/recomplauncher.json",
+  "format": 1,
+  "name": "Project DIVA F 2nd Recomp",
+  "repo": "Amiiax/DivaF2ndRecomp",
+  "inputs": [
+    {
+      "id": "game",
+      "label": "Your decrypted disc image (.iso) of the USA release, BLUS-31431, or its extracted folder (with PS3_GAME).",
+      "help": "A dump that still needs its .dkey won't work: decrypt it first with tools\\Decrypt-PS3Iso.ps1.",
+      "formats": [
+        { "type": "file", "extensions": ["iso"] },
+        { "type": "folder" }
+      ],
+      "check": { "ids": ["BLUS31431"] }
+    }
+  ],
+  "start": { "program": ["DivaF2nd.exe"] },
+  "prepare": {
+    "program": ["DivaF2nd.exe"],
+    "args": ["--prepare", "--game={input:game}"],
+    "label": "Builds the game from your disc on this PC: about 8 GB, and an hour or more",
+    "done": ["{install}/port/build/prepare.done"],
+    "keeps_copy": true,
+    "options": [
+      {
+        "id": "build_tools",
+        "label": "Build tools (Visual Studio 2022 Build Tools, LLVM, CMake, Ninja, Python 3.12, Git, 7-Zip)",
+        "note": "Installed with winget if this PC doesn't have them. The build also downloads RPCS3 (as a decryption tool), Sony's PS3 system update, FFmpeg and SDL2.",
+        "os": ["windows"],
+        "required": true,
+        "args": ["--install-tools"],
+        "license": { "name": "Microsoft Visual Studio license terms", "url": "https://visualstudio.microsoft.com/license-terms/" }
+      }
+    ]
+  },
+  "config": [
+    { "id": "main", "format": "ini", "file": [{ "path": "{data}/settings.ini" }] },
+    { "id": "keys", "format": "ini", "file": [{ "path": "{data}/keys.ini" }] }
+  ],
+  "groups": [{ "id": "Display" }, { "id": "Audio" }, { "id": "Controls" }],
+  "settings": [
+    {
+      "id": "display_mode", "label": "Display mode", "group": "Display",
+      "help": "Fullscreen is borderless and fills your screen.",
+      "choices": [
+        { "label": "Windowed", "set": { "Options/Fullscreen": "0" } },
+        { "label": "Fullscreen", "set": { "Options/Fullscreen": "1" } }
+      ],
+      "defaults": { "Options/Fullscreen": "0" }
+    },
+    {
+      "id": "window_size", "label": "Window size", "group": "Display",
+      "help": "The game draws at 1280x720 and is scaled to the window.",
+      "choices": [
+        { "label": "1280 x 720", "set": { "Options/WindowSize": "1280x720" } },
+        { "label": "1600 x 900", "set": { "Options/WindowSize": "1600x900" } },
+        { "label": "1920 x 1080", "set": { "Options/WindowSize": "1920x1080" } },
+        { "label": "2560 x 1440", "set": { "Options/WindowSize": "2560x1440" } }
+      ],
+      "defaults": { "Options/WindowSize": "1280x720", "Options/Fullscreen": "0" },
+      "when": { "Options/Fullscreen": "0" }
+    },
+    {
+      "id": "frame_rate", "label": "Frame rate", "group": "Display",
+      "help": "60 fps is a patch of the game. 30 fps is the console's own rate.",
+      "choices": [
+        { "label": "60 fps", "set": { "Options/Fps": "60" } },
+        { "label": "30 fps", "set": { "Options/Fps": "30" } }
+      ],
+      "defaults": { "Options/Fps": "60" }
+    },
+    {
+      "id": "vsync", "label": "VSync", "group": "Display",
+      "help": "Waits for your screen's refresh, so the picture doesn't tear.",
+      "choices": [
+        { "label": "On", "set": { "Options/VSync": "1" } },
+        { "label": "Off", "set": { "Options/VSync": "0" } }
+      ],
+      "defaults": { "Options/VSync": "1" }
+    },
+    {
+      "id": "show_fps", "label": "Show FPS", "group": "Display",
+      "help": "The frame rate over the game.",
+      "choices": [
+        { "label": "Off", "set": { "Options/ShowFps": "0" } },
+        { "label": "On", "set": { "Options/ShowFps": "1" } }
+      ],
+      "defaults": { "Options/ShowFps": "0" }
+    },
+    {
+      "id": "volume", "label": "Volume", "group": "Audio",
+      "slider": { "key": "Options/Volume", "min": 0, "max": 100, "step": 5, "format": "%d" },
+      "defaults": { "Options/Volume": "100" }
+    },
+    {
+      "id": "mute_bg", "label": "Mute in background", "group": "Audio",
+      "help": "Silence while another window is in front.",
+      "choices": [
+        { "label": "Off", "set": { "Options/MuteInBackground": "0" } },
+        { "label": "On", "set": { "Options/MuteInBackground": "1" } }
+      ],
+      "defaults": { "Options/MuteInBackground": "0" }
+    },
+    {
+      "id": "pause_bg", "label": "Pause in background", "group": "Controls",
+      "help": "Pauses the game while another window is in front.",
+      "choices": [
+        { "label": "Off", "set": { "Options/PauseInBackground": "0" } },
+        { "label": "On", "set": { "Options/PauseInBackground": "1" } }
+      ],
+      "defaults": { "Options/PauseInBackground": "0" }
+    },
+    {
+      "id": "keys", "label": "Keyboard", "group": "Controls",
+      "help": "One key per button. The US release confirms with Cross and cancels with Circle. F1 opens the options menu.",
+      "in": "keys",
+      "bindings": {
+        "max": 1,
+        "names": { "Return": "enter" },
+        "actions": [
+          { "label": "Up", "key": "up" },
+          { "label": "Down", "key": "down" },
+          { "label": "Left", "key": "left" },
+          { "label": "Right", "key": "right" },
+          { "label": "Cross", "key": "cross" },
+          { "label": "Circle", "key": "circle" },
+          { "label": "Square", "key": "square" },
+          { "label": "Triangle", "key": "triangle" },
+          { "label": "L1", "key": "l1" },
+          { "label": "R1", "key": "r1" },
+          { "label": "L2", "key": "l2" },
+          { "label": "R2", "key": "r2" },
+          { "label": "Start", "key": "start" },
+          { "label": "Select", "key": "select" }
+        ]
+      },
+      "defaults": {
+        "up": "up", "down": "down", "left": "left", "right": "right",
+        "cross": "Z", "circle": "X", "square": "A", "triangle": "S",
+        "l1": "Q", "r1": "W", "l2": "1", "r2": "2",
+        "start": "enter", "select": "tab"
+      }
+    }
+  ],
+  "saves": [
+    "{data}/gamedata/dev_hdd0/home/00000001/savedata",
+    "{data}/gamedata/trophies"
+  ],
+  "folders": {
+    "game": [{ "path": "{install}/game" }],
+    "logs": [{ "path": "{data}/logs" }],
+    "cache": [{ "path": "{data}/cache" }]
+  },
+  "actions": [
+    { "id": "logs", "label": "Open Logs Folder", "open": "logs" },
+    { "id": "shaders", "label": "Clear Shader Cache", "help": "Shaders the game has compiled, so songs don't stutter. Clear it only if the picture looks wrong after an update.", "clear": "cache/shadercache" }
+  ],
+  "exit_codes": {
+    "2": "The game isn't built yet. Press Set Up Again on the game's page.",
+    "3": "The game files from your disc are missing. Press Set Up Again on the game's page and pick your BLUS-31431 copy.",
+    "4": "The game couldn't be started. Press Set Up Again on the game's page."
+  },
+  "system": {
+    "windows": { "version": "10", "graphics": { "d3d12": "12_0" } }
+  }
+}
