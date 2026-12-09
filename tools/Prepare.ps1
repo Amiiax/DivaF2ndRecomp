@@ -1,0 +1,139 @@
+# RecompLauncher's setup step: DivaF2nd.exe --prepare runs this without a window.
+#
+#   DivaF2nd.exe --prepare --game=<BLUS-31431 iso or folder> [--install-tools]
+#
+# Runs tools\Setup.ps1, then build.cmd, and prints "progress <0-1> <text>" lines
+# for the launcher. A wrong copy ends with "wrong-input game <reason>". When the
+# build already matches this release's sources it prints "progress 1 Already
+# built". Without --game it rebuilds from game\ (the copy kept by an earlier
+# run). Everything stays in the release folder, as with a manual build.
+$ErrorActionPreference = 'Stop'
+$Root = Split-Path $PSScriptRoot -Parent
+Set-Location $Root
+# The launcher reads what the step prints as UTF-8.
+try { [Console]::OutputEncoding = [Text.Encoding]::UTF8 } catch { }
+
+$Game = ''
+$InstallTools = $false
+foreach ($a in $args) {
+    if ($a -like '--game=*') { $Game = $a.Substring(7) }
+    elseif ($a -eq '--install-tools') { $InstallTools = $true }
+}
+
+$Exe   = "$Root\port\build\MyGameRecomp.exe"
+$Elf   = "$Root\game\PS3_GAME\USRDIR\EBOOT.elf"
+$Stamp = "$Root\port\build\prepare.done"
+
+function Progress([double] $f, [string] $text) {
+    [Console]::Out.WriteLine(('progress {0} {1}' -f $f.ToString('0.###', [Globalization.CultureInfo]::InvariantCulture), $text))
+    [Console]::Out.Flush()
+}
+function Say([string] $text) { [Console]::Out.WriteLine($text); [Console]::Out.Flush() }
+
+# What the build is made from: this release's own files. A new release with
+# other sources builds again; the same one does not.
+function Get-SourceHash {
+    $files = @('build.cmd', 'patches-ps3recomp.diff') |
+             ForEach-Object { Get-Item "$Root\$_" }
+    $files += Get-ChildItem "$Root\tools", "$Root\port", "$Root\port\launcher", "$Root\port\cmake" -File
+    $sha = [Security.Cryptography.SHA256]::Create()
+    foreach ($f in ($files | Sort-Object FullName)) {
+        $name = [Text.Encoding]::UTF8.GetBytes($f.FullName.Substring($Root.Length))
+        $sha.TransformBlock($name, 0, $name.Length, $null, 0) | Out-Null
+        $bytes = [IO.File]::ReadAllBytes($f.FullName)
+        $sha.TransformBlock($bytes, 0, $bytes.Length, $null, 0) | Out-Null
+    }
+    $sha.TransformFinalBlock([byte[]]::new(0), 0, 0) | Out-Null
+    return ([BitConverter]::ToString($sha.Hash) -replace '-', '')
+}
+
+Progress 0 'Checking the build'
+$hash = Get-SourceHash
+if ((Test-Path $Stamp) -and (Test-Path $Exe) -and (Test-Path $Elf) -and
+    ((Get-Content $Stamp -Raw).Trim() -eq $hash)) {
+    Progress 1 'Already built'
+    exit 0
+}
+# From here the build is not finished until the stamp is written again.
+if (Test-Path $Stamp) { Remove-Item $Stamp }
+
+# A run that was cancelled leaves its helpers behind: RPCS3 (run hidden by
+# Setup.ps1) and half-downloaded files.
+Get-Process rpcs3 -ErrorAction SilentlyContinue |
+    Where-Object { $_.Path -like "$Root\*" } | Stop-Process -Force -ErrorAction SilentlyContinue
+Get-ChildItem "$Root\ext" -Filter *.part -File -ErrorAction SilentlyContinue | Remove-Item -Force
+
+if (-not $Game -and -not (Test-Path "$Root\game\PS3_GAME\USRDIR\EBOOT.BIN")) {
+    Say 'wrong-input game Pick your BLUS-31431 disc image (.iso) or its extracted folder.'
+    exit 1
+}
+
+# ---------------------------------------------------------------------------
+# 1. Setup.ps1: tools, game files, lifting (0 to 0.5).
+$setupArgs = @('-NoProfile', '-NonInteractive', '-ExecutionPolicy', 'Bypass', '-File', "$Root\tools\Setup.ps1")
+if ($Game) { $setupArgs += @('-Iso', $Game) }
+if ($InstallTools) { $setupArgs += '-InstallTools' }
+
+$errorLine = ''
+$tail = New-Object System.Collections.Generic.List[string]
+$ErrorActionPreference = 'Continue'
+& powershell.exe @setupArgs 2>&1 | ForEach-Object {
+    $line = "$_"
+    $tail.Add($line); if ($tail.Count -gt 8) { $tail.RemoveAt(0) }
+    if ($line -match '^== (\d+)/(\d+) (.*)$') {
+        Progress (0.5 * ([int]$Matches[1] - 1) / [int]$Matches[2]) $Matches[3]
+    } elseif ($line -match '^ERROR: (.*)$') {
+        $errorLine = $Matches[1]
+    } elseif ($line.Trim()) {
+        Say $line.Trim()
+    }
+}
+$setupCode = $LASTEXITCODE
+$ErrorActionPreference = 'Stop'
+if ($setupCode -ne 0) {
+    # The player's copy: say so on its row, and forget what came from it.
+    if ($errorLine -match 'disc-encrypted') {
+        if (Test-Path "$Root\game") { Remove-Item -Recurse -Force "$Root\game" }
+        Say 'wrong-input game This dump is still encrypted. Decrypt it first (tools\Decrypt-PS3Iso.ps1 with its .dkey), then pick the decrypted .iso.'
+        exit 1
+    }
+    if ($errorLine -match '^(ISO not found|no PS3_GAME|game\\ is empty)') {
+        Say "wrong-input game $errorLine. Pick your BLUS-31431 disc image (.iso) or its extracted folder."
+        exit 1
+    }
+    if ($errorLine -match '^install the tools above') {
+        Say 'Build tools are missing. Tick "Build tools" on the setup screen and set up again.'
+        exit 1
+    }
+    if ($errorLine) { Say "Setup failed: $errorLine" } else { Say "Setup failed (exit code $setupCode)." }
+    exit 1
+}
+
+# ---------------------------------------------------------------------------
+# 2. build.cmd: compile the port (0.5 to 1).
+Progress 0.5 'Compiling the game'
+$last = -1.0
+$env:DIVA_KEEP_LAUNCHER = '1'    # build.cmd: leave the running DivaF2nd.exe alone
+$ErrorActionPreference = 'Continue'
+& cmd.exe /c "chcp 65001 >nul & `"$Root\build.cmd`" RelWithDebInfo" 2>&1 | ForEach-Object {
+    $line = "$_"
+    $tail.Add($line); if ($tail.Count -gt 8) { $tail.RemoveAt(0) }
+    if ($line -match '^\[(\d+)/(\d+)\]') {
+        $f = [int]$Matches[1] / [double][int]$Matches[2]
+        if ($f - $last -ge 0.01) {
+            $last = $f
+            Progress (0.5 + 0.49 * $f) ("Compiling the game ({0} of {1} files)" -f $Matches[1], $Matches[2])
+        }
+    }
+}
+$buildCode = $LASTEXITCODE
+$ErrorActionPreference = 'Stop'
+if ($buildCode -ne 0 -or -not (Test-Path $Exe)) {
+    foreach ($l in $tail) { if ($l.Trim()) { Say $l.Trim() } }
+    Say "The build failed (exit code $buildCode). The lines above say why."
+    exit 1
+}
+
+Set-Content -Path $Stamp -Value $hash -Encoding ASCII
+Progress 1 'Ready to play'
+exit 0

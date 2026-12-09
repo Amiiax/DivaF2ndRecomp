@@ -28,4 +28,6 @@ rem SDL2 (zlib licence, ext\sdl2) is loaded at run time for PlayStation and
 rem other non-XInput pads; it must sit next to the executable.
 if exist "%ROOT%ext\sdl2\SDL2.dll" copy /y "%ROOT%ext\sdl2\SDL2.dll" "%ROOT%port\build\" >nul
 rem DivaF2nd.exe, the double-click launcher, works from the repository root.
-if exist "%ROOT%port\build\DivaF2nd.exe" copy /y "%ROOT%port\build\DivaF2nd.exe" "%ROOT%DivaF2nd.exe" >nul
+rem DIVA_KEEP_LAUNCHER=1 (tools\Prepare.ps1): the release's own DivaF2nd.exe is
+rem the one running the build, so it stays as shipped.
+if "%DIVA_KEEP_LAUNCHER%"=="" if exist "%ROOT%port\build\DivaF2nd.exe" copy /y "%ROOT%port\build\DivaF2nd.exe" "%ROOT%DivaF2nd.exe" >nul

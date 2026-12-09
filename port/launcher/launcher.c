@@ -7,7 +7,15 @@
  * environment win, so run.cmd-style overrides still work.
  *
  * The options (settings.ini next to the launcher) are changed in the game,
- * with F1 (port/options_menu.cpp). */
+ * with F1 (port/options_menu.cpp).
+ *
+ * RecompLauncher (recomplauncher.json):
+ *   DivaF2nd.exe --prepare --game=<iso or folder> [--install-tools]
+ *     runs tools\Prepare.ps1 without a window (Setup.ps1, then build.cmd) and
+ *     passes its progress lines and exit code on.
+ *   With RECOMPLAUNCHER_DATA set, the settings, keys, saves, shader cache and
+ *     log go under that folder, and the launcher waits for the game so its
+ *     exit code reaches RecompLauncher. Without it nothing changes. */
 #define WIN32_LEAN_AND_MEAN
 #include <windows.h>
 #include <wchar.h>
@@ -22,12 +30,19 @@ static void set_default(const wchar_t *name, const wchar_t *value)
         SetEnvironmentVariableW(name, value);
 }
 
-static int fail(const wchar_t *what, const wchar_t *path)
+/* Exit codes, explained to the player by recomplauncher.json. */
+enum { EXIT_NOT_BUILT = 2, EXIT_NO_GAME = 3, EXIT_NO_START = 4 };
+
+static int s_under_launcher;    /* RECOMPLAUNCHER=1: no message boxes */
+
+static int fail(int code, const wchar_t *what, const wchar_t *path)
 {
-    wchar_t msg[1024];
-    swprintf(msg, 1024, L"%ls\n\n%ls", what, path);
-    MessageBoxW(NULL, msg, L"Project DIVA F 2nd", MB_ICONERROR);
-    return 1;
+    if (!s_under_launcher) {
+        wchar_t msg[1024];
+        swprintf(msg, 1024, L"%ls\n\n%ls", what, path);
+        MessageBoxW(NULL, msg, L"Project DIVA F 2nd", MB_ICONERROR);
+    }
+    return code;
 }
 
 static HANDLE open_log(const wchar_t *path)
@@ -37,27 +52,69 @@ static HANDLE open_log(const wchar_t *path)
                        FILE_ATTRIBUTE_NORMAL, NULL);
 }
 
+/* --prepare: RecompLauncher's setup step. tools\Prepare.ps1 gets the whole
+ * command line (it skips --prepare) and our stdout/stderr, so its progress
+ * lines reach the launcher; its exit code is ours. */
+static int prepare(const wchar_t *root, const wchar_t *args)
+{
+    static wchar_t cmd[32768];
+    swprintf(cmd, 32768,
+             L"powershell.exe -NoProfile -NonInteractive -ExecutionPolicy Bypass -File \"%ls\\tools\\Prepare.ps1\" %ls",
+             root, args);
+    STARTUPINFOW si = { sizeof si };
+    PROCESS_INFORMATION pi;
+    si.dwFlags = STARTF_USESTDHANDLES;
+    si.hStdInput = GetStdHandle(STD_INPUT_HANDLE);
+    si.hStdOutput = GetStdHandle(STD_OUTPUT_HANDLE);
+    si.hStdError = GetStdHandle(STD_ERROR_HANDLE);
+    if (!CreateProcessW(NULL, cmd, NULL, NULL, TRUE, CREATE_NO_WINDOW, NULL, root, &si, &pi))
+        return EXIT_NO_START;
+    WaitForSingleObject(pi.hProcess, INFINITE);
+    DWORD code = 1;
+    GetExitCodeProcess(pi.hProcess, &code);
+    CloseHandle(pi.hThread);
+    CloseHandle(pi.hProcess);
+    return (int)code;
+}
+
 int WINAPI wWinMain(HINSTANCE inst, HINSTANCE prev, PWSTR args, int show)
 {
     (void)inst; (void)prev; (void)show;
     wchar_t root[MAX_PATH], exe[MAX_PATH], elf[MAX_PATH], vfs[MAX_PATH],
-            out[MAX_PATH], err[MAX_PATH], cmd[2 * MAX_PATH + 1024];
+            out[MAX_PATH], err[MAX_PATH], data[MAX_PATH], cmd[2 * MAX_PATH + 1024];
 
     GetModuleFileNameW(NULL, root, MAX_PATH);
     *wcsrchr(root, L'\\') = 0;                    /* directory of the launcher */
 
+    if (args && !wcsncmp(args, L"--prepare", 9) && (!args[9] || args[9] == L' '))
+        return prepare(root, args);
+
+    wchar_t flag[8];
+    s_under_launcher = GetEnvironmentVariableW(L"RECOMPLAUNCHER", flag, 8) == 1 && flag[0] == L'1';
+    /* RecompLauncher's data folder ({data}): everything the game writes. */
+    DWORD dn = GetEnvironmentVariableW(L"RECOMPLAUNCHER_DATA", data, MAX_PATH);
+    const int in_data = dn > 0 && dn < MAX_PATH - 64;
+
     swprintf(exe, MAX_PATH, L"%ls\\port\\build\\MyGameRecomp.exe", root);
     swprintf(elf, MAX_PATH, L"%ls\\game\\PS3_GAME\\USRDIR\\EBOOT.elf", root);
     swprintf(vfs, MAX_PATH, L"%ls\\game", root);
-    swprintf(out, MAX_PATH, L"%ls\\run.log", root);
-    swprintf(err, MAX_PATH, L"%ls\\run.err", root);
+    if (in_data) {
+        /* One log, stdout and stderr together, where RecompLauncher looks. */
+        swprintf(out, MAX_PATH, L"%ls\\logs", data);
+        CreateDirectoryW(out, NULL);
+        swprintf(out, MAX_PATH, L"%ls\\logs\\run.log", data);
+        err[0] = 0;
+    } else {
+        swprintf(out, MAX_PATH, L"%ls\\run.log", root);
+        swprintf(err, MAX_PATH, L"%ls\\run.err", root);
+    }
 
     if (GetFileAttributesW(exe) == INVALID_FILE_ATTRIBUTES)
-        return fail(L"The port is not built (run build.cmd):", exe);
+        return fail(EXIT_NOT_BUILT, L"The port is not built (run build.cmd):", exe);
     if (GetFileAttributesW(elf) == INVALID_FILE_ATTRIBUTES)
-        return fail(L"Game files not found (run tools\\Setup.ps1):", elf);
+        return fail(EXIT_NO_GAME, L"Game files not found (run tools\\Setup.ps1):", elf);
 
-    swprintf(s_ini, MAX_PATH, L"%ls\\settings.ini", root);
+    swprintf(s_ini, MAX_PATH, L"%ls\\settings.ini", in_data ? data : root);
     diva_options_load(s_ini, &s_opt);
     /* The options; variables already set in the environment still win. */
     set_default(L"DIVA_60FPS", s_opt.fps60 ? L"1" : L"0");
@@ -70,8 +127,16 @@ int WINAPI wWinMain(HINSTANCE inst, HINSTANCE prev, PWSTR args, int show)
     set_default(L"PS3_AUDIO_EVEN_PACE", L"1");
     set_default(L"RSX_OVERLAP", L"1");
     set_default(L"PS3_VFS_ROOT", vfs);
-    swprintf(cmd, MAX_PATH, L"%ls\\keys.ini", root);
-    set_default(L"PAD_KEYMAP_FILE", cmd);
+    swprintf(cmd, MAX_PATH, L"%ls\\keys.ini", in_data ? data : root);
+    set_default(L"PAD_KEYMAP_FILE", cmd);       /* missing: the default keys */
+    if (in_data) {
+        swprintf(cmd, MAX_PATH, L"%ls\\gamedata", data);     /* saves, trophies */
+        set_default(L"PS3_GAMEDATA_ROOT", cmd);
+        swprintf(cmd, MAX_PATH, L"%ls\\cache", data);
+        CreateDirectoryW(cmd, NULL);
+        swprintf(cmd, MAX_PATH, L"%ls\\cache\\shadercache", data);
+        set_default(L"RSX_SHADER_CACHE", cmd);
+    }
     set_default(L"PS3_CPU_CAP", L"50");           /* safety caps, never lifted here */
     set_default(L"PS3_MEM_CAP_MB", L"6144");
 
@@ -82,15 +147,23 @@ int WINAPI wWinMain(HINSTANCE inst, HINSTANCE prev, PWSTR args, int show)
     si.dwFlags = STARTF_USESTDHANDLES;
     si.hStdInput = NULL;
     si.hStdOutput = open_log(out);
-    si.hStdError = open_log(err);
+    si.hStdError = err[0] ? open_log(err) : si.hStdOutput;
 
     BOOL ok = CreateProcessW(exe, cmd, NULL, NULL, TRUE, CREATE_NO_WINDOW,
                              NULL, root, &si, &pi);
     if (si.hStdOutput != INVALID_HANDLE_VALUE) CloseHandle(si.hStdOutput);
-    if (si.hStdError != INVALID_HANDLE_VALUE) CloseHandle(si.hStdError);
+    if (si.hStdError != si.hStdOutput && si.hStdError != INVALID_HANDLE_VALUE)
+        CloseHandle(si.hStdError);
     if (!ok)
-        return fail(L"Could not start the game:", exe);
+        return fail(EXIT_NO_START, L"Could not start the game:", exe);
+    DWORD code = 0;
+    if (s_under_launcher) {
+        /* RecompLauncher counts play time and backs the saves up when the
+         * program it started exits: stay until the game does. */
+        WaitForSingleObject(pi.hProcess, INFINITE);
+        GetExitCodeProcess(pi.hProcess, &code);
+    }
     CloseHandle(pi.hThread);
     CloseHandle(pi.hProcess);
-    return 0;
+    return (int)code;
 }

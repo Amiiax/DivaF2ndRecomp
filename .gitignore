@@ -62,3 +62,10 @@ hide.txt
 f8/
 shadercache/
 settings.ini
+# A copy or lift cut short (tools/Setup.ps1 redoes it)
+*.incomplete
+# RecompLauncher: the player's data and the setup step's temp folder
+recompdata/
+.recomplauncher-tmp/
+# Release zips (tools/Package-Release.ps1)
+DivaF2ndRecomp-*.zip
