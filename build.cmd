@@ -6,6 +6,8 @@ set CONFIG=%1
 if "%CONFIG%"=="" set CONFIG=RelWithDebInfo
 set ROOT=%~dp0
 call "C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\VC\Auxiliary\Build\vcvars64.bat" >nul || exit /b 1
+rem Python's UTF-8 mode for the generators CMake runs (see tools\Setup.ps1).
+set PYTHONUTF8=1
 set PATH=C:\Program Files\LLVM\bin;C:\Program Files\CMake\bin;%LOCALAPPDATA%\Microsoft\WinGet\Links;%ROOT%ext\python;%PATH%
 cmake -S "%ROOT%port" -B "%ROOT%port\build" -G Ninja ^
   -DCMAKE_BUILD_TYPE=%CONFIG% ^

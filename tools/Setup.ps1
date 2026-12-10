@@ -23,6 +23,11 @@ param(
 )
 $ErrorActionPreference = 'Stop'
 $ProgressPreference = 'SilentlyContinue'
+# Python's UTF-8 mode: the tools open their files without an encoding, so on
+# a Japanese, Chinese or Russian Windows they wrote with the system code page
+# (cp932...) and the lift died on the first '—' in a comment. Inherited by
+# every Python the tools start themselves.
+$env:PYTHONUTF8 = '1'
 $Root = Split-Path $PSScriptRoot -Parent
 Set-Location $Root
 
