@@ -32,13 +32,26 @@ $Ps3recompCommit = 'e85647a33ce5f9391788f0e3f52ab395a7fe6a89'
 $Rpcs3Url        = 'https://github.com/RPCS3/rpcs3-binaries-win/releases/download/build-26c0f450b42c28a9fe745fdfe8ff4246543a36c5/rpcs3-v0.0.44-20683-26c0f450_win64_msvc.7z'
 $Rpcs3Sha256     = '063b656739e9997bb2b7f6aaa61c2eaead9106d2542b09dfaaa091506872a14c'
 $FfmpegUrl       = 'https://github.com/FFmpeg-Builds/FFmpeg-Builds/releases/download/autobuild-2026-10-31-12-59/ffmpeg-n9.0.2-39-g7adfbe40dc-win64-lgpl-shared-9.0.zip'
+$FfmpegSha256    = 'e907b01fa4783913151237e37df2a10fa97d99a1598a021bf59d4ae62ffed4c0'
+# A private Python (the official embeddable build) and the wheels ps3recomp's
+# tools need, in ext\python: whatever Python the PC has, or none, does not matter.
+$PyEmbedUrl      = 'https://www.python.org/ftp/python/3.12.10/python-3.12.10-embed-amd64.zip'
+$PyEmbedSha256   = '4acbed6dd1c744b0376e3b1cf57ce906f9dc9e95e68824584c8099a63025a3c3'
+$Wheels = @(
+    @('https://files.pythonhosted.org/packages/8c/b1/f4b32febb3a88f73744deb4b5c8187e5e5ed5a24fd4ee54d965ccbc569cf/pycryptodome-3.24.1-cp37-abi3-win_amd64.whl', 'c00aa444033bac0379413728e92223c7e2f2b5b85fb3e9284fee19239b6ad8a4'),
+    @('https://files.pythonhosted.org/packages/50/e6/6f06fdb6a9ed32b2f7cd9c036b92d5324112c3ef7080f2c71efc367d40dd/capstone-5.0.9-py3-none-win_amd64.whl', '732cedbbb56d42e723f14d7af6387f1454194a820b4b96b56d1e53f865ef85d0'),
+    @('https://files.pythonhosted.org/packages/b2/fb/08b3f4bf05da99aba8ffea52a558758def16e8516bc75ca94ff73587e7d3/construct-2.10.70-py3-none-any.whl', 'c80be81ef595a1a821ec69dc16099550ed22197615f4320b57cc9ce2a672cb30'),
+    @('https://files.pythonhosted.org/packages/99/55/db07de81b5c630da5cbf5c7df646580ca26dfaefa593667fc6f2fe016d2e/tabulate-0.10.0-py3-none-any.whl', 'f0b0622e567335c8fabaaa659f1b33bcb6ddfe2e496071b743aa113f8774f2d3'),
+    @('https://files.pythonhosted.org/packages/a7/03/921a3d3c75785aca9ebfbfcabfbc3a1be12e2ab5265deb026d55a5a3f83e/tqdm-4.70.1-py3-none-any.whl', 'c293e525e6fef9c20e8728fd4612df02a0aa31bb5fe91ecd93e123b1b7bffa73'),
+    @('https://files.pythonhosted.org/packages/d1/d6/3965ed04c63042e047cb6a3e6ed1a63a35087b6a609aa3a15ed8ac56c221/colorama-0.4.6-py2.py3-none-any.whl', '4f1d9991f5acc0ca119f9d443620b77f9d6b33703e51011c16baf57afb285fc6')
+)
 $Sdl2Url         = 'https://github.com/libsdl-org/SDL/releases/download/release-2.32.10/SDL2-2.32.10-win32-x64.zip'
 $Sdl2Sha256      = '6cf9706eefd0a4a06dc764007934d428afaf029fabdd408a9e646048c91e18fb'
 $FwListUrl       = 'http://fus01.ps3.update.playstation.net/update/ps3/list/us/ps3-updatelist.txt'
 
 $SevenZip = 'C:\Program Files\7-Zip\7z.exe'
 $Vcvars   = 'C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\VC\Auxiliary\Build\vcvars64.bat'
-$Py       = "$Root\.venv\Scripts\python.exe"
+$Py       = "$Root\ext\python\python.exe"
 $Tools    = "$Root\ext\ps3recomp\tools"
 $Usrdir   = "$Root\game\PS3_GAME\USRDIR"
 $Elf      = "$Usrdir\EBOOT.elf"
@@ -71,7 +84,8 @@ function Test-LogLine {
 # it), so with -DoneLine we watch its log for that line and close it ourselves.
 function Invoke-Rpcs3 {
     param([string] $Switch, [string] $Path, [string] $DoneLine = '')
-    Get-Process rpcs3 -ErrorAction SilentlyContinue | Stop-Process -Force
+    # Only our own hidden copy: a player's RPCS3 elsewhere is left alone.
+    Get-Process rpcs3 -ErrorAction SilentlyContinue | Where-Object { $_.Path -eq $Rpcs3 } | Stop-Process -Force
     $log = "$Root\ext\rpcs3\log\RPCS3.log"
     Remove-Item $log -ErrorAction SilentlyContinue
     $p = Start-Process -FilePath $Rpcs3 -ArgumentList $Switch, "`"$Path`"" -PassThru -WindowStyle Hidden
@@ -94,18 +108,29 @@ function Invoke-Rpcs3 {
 }
 
 function Get-Download {
-    param([string] $Url, [string] $Out)
-    if (Test-Path $Out) { return }
-    Write-Host "   downloading $Url"
-    Invoke-WebRequest -UseBasicParsing $Url -OutFile "$Out.part"
-    Move-Item "$Out.part" $Out
+    param([string] $Url, [string] $Out, [string] $Sha256 = '')
+    if (-not (Test-Path $Out)) {
+        Write-Host "   downloading $Url"
+        Invoke-WebRequest -UseBasicParsing $Url -OutFile "$Out.part"
+        Move-Item "$Out.part" $Out
+    }
+    if ($Sha256) {
+        $got = (Get-FileHash $Out -Algorithm SHA256).Hash
+        if ($got -ine $Sha256) { Remove-Item $Out; Fail "$(Split-Path $Out -Leaf): SHA-256 mismatch ($got), download it again" }
+    }
+}
+
+# The first bytes of a file, without reading the whole of it (EBOOT.BIN is tens of MB).
+function Get-Magic {
+    param([string] $Path)
+    $fs = [IO.File]::OpenRead($Path)
+    try { $b = New-Object byte[] 3; [void]$fs.Read($b, 0, 3); return [Text.Encoding]::ASCII.GetString($b) } finally { $fs.Dispose() }
 }
 
 # ---------------------------------------------------------------------------
 Step '1/10 Build tools'
 $winget = @(
     @{ Id = 'Git.Git';            Test = { Get-Command git -ErrorAction SilentlyContinue } },
-    @{ Id = 'Python.Python.3.12'; Test = { (Get-Command py -ErrorAction SilentlyContinue) -or (Test-Path "$env:LOCALAPPDATA\Programs\Python\Python312\python.exe") } },
     @{ Id = 'Kitware.CMake';      Test = { (Test-Path 'C:\Program Files\CMake\bin\cmake.exe') -or (Get-Command cmake -ErrorAction SilentlyContinue) } },
     @{ Id = 'Ninja-build.Ninja';  Test = { (Get-Command ninja -ErrorAction SilentlyContinue) -or (Test-Path "$env:LOCALAPPDATA\Microsoft\WinGet\Links\ninja.exe") } },
     @{ Id = 'LLVM.LLVM';          Test = { Test-Path 'C:\Program Files\LLVM\bin\clang-cl.exe' } },
@@ -154,13 +179,29 @@ if ($LASTEXITCODE -eq 0) {
 }
 
 # ---------------------------------------------------------------------------
-Step '3/10 Python environment'
-if (-not (Test-Path $Py)) {
-    $base = "$env:LOCALAPPDATA\Programs\Python\Python312\python.exe"
-    if (Test-Path $base) { Invoke-Native $base @('-m', 'venv', "$Root\.venv") }
-    else { Invoke-Native py @('-3.12', '-m', 'venv', "$Root\.venv") }
-    Invoke-Py @('-m', 'pip', 'install', '-q', '-r', "$sdk\requirements.txt")
-} else { Skip '.venv' }
+Step '3/10 Python (private copy in ext\python)'
+$pyDir = "$Root\ext\python"
+$pyDone = "$pyDir\ready.txt"
+if (-not (Test-Path $pyDone) -or (Get-Content $pyDone -Raw).Trim() -ne $PyEmbedSha256) {
+    if (Test-Path $pyDir) { Remove-Item -Recurse -Force $pyDir }
+    New-Item -ItemType Directory -Force "$Root\ext\dl" | Out-Null
+    Add-Type -AssemblyName System.IO.Compression.FileSystem
+    $zip = "$Root\ext\dl\python-embed.zip"
+    Get-Download $PyEmbedUrl $zip $PyEmbedSha256
+    [IO.Compression.ZipFile]::ExtractToDirectory($zip, $pyDir)
+    # The embeddable build only sees what its ._pth lists; site-packages is
+    # where the wheels go. The tools add their own folder to sys.path.
+    Set-Content "$pyDir\python312._pth" "python312.zip`r`n.`r`nLib\site-packages`r`nimport site" -Encoding ASCII
+    # A wheel is a zip: unpacking it into site-packages is installing it.
+    foreach ($w in $Wheels) {
+        $whl = "$Root\ext\dl\$(Split-Path $w[0] -Leaf)"
+        Get-Download $w[0] $whl $w[1]
+        [IO.Compression.ZipFile]::ExtractToDirectory($whl, "$pyDir\Lib\site-packages")
+    }
+    Invoke-Py @('-c', 'import Crypto.Cipher.AES, capstone, construct, tabulate, tqdm')
+    Set-Content $pyDone $PyEmbedSha256 -Encoding ASCII
+    Remove-Item -Recurse -Force "$Root\ext\dl"
+} else { Skip 'ext\python' }
 
 # ---------------------------------------------------------------------------
 Step '4/10 Game files (game\)'
@@ -168,8 +209,7 @@ Step '4/10 Game files (game\)'
 $copying = "$Root\game.incomplete"
 if ((Test-Path $copying) -and (Test-Path "$Root\game")) { Remove-Item -Recurse -Force "$Root\game" }
 # An encrypted copy left by an earlier run without its key: extract it again.
-if ($Key -and $Iso -and (Test-Path "$Usrdir\EBOOT.BIN") -and
-    [Text.Encoding]::ASCII.GetString([IO.File]::ReadAllBytes("$Usrdir\EBOOT.BIN")[0..2]) -ne 'SCE') {
+if ($Key -and $Iso -and (Test-Path "$Usrdir\EBOOT.BIN") -and (Get-Magic "$Usrdir\EBOOT.BIN") -ne 'SCE') {
     Remove-Item -Recurse -Force "$Root\game"
 }
 if (-not (Test-Path "$Usrdir\EBOOT.BIN")) {
@@ -184,29 +224,37 @@ if (-not (Test-Path "$Usrdir\EBOOT.BIN")) {
         robocopy $src "$Root\game" /E /NFL /NDL /NJH /NJS /NP | Out-Null
         if ($LASTEXITCODE -ge 8) { Fail "copying $src failed (robocopy exit code $LASTEXITCODE)" }
     } else {
-        # 7-Zip reports a harmless "Headers Error" on PS3 discs (exit code 2).
-        & $SevenZip x $Iso "-o$Root\game" -y | Out-Null
-        # An encrypted dump (Redump): decrypt it with its disc key, then extract that.
-        $eboot = "$Usrdir\EBOOT.BIN"
-        if ($Key -and (Test-Path $eboot) -and
-            [Text.Encoding]::ASCII.GetString([IO.File]::ReadAllBytes($eboot)[0..2]) -ne 'SCE') {
-            if (-not (Test-Path $Key -PathType Leaf)) { Fail "disc key not found: $Key" }
-            Write-Host '   the ISO is encrypted: decrypting it with its disc key'
-            Remove-Item -Recurse -Force "$Root\game"
-            $dec = "$Root\game.dec.iso"
-            try {
-                & "$PSScriptRoot\Decrypt-PS3Iso.ps1" -Iso $Iso -Key $Key -Out $dec | ForEach-Object { Write-Host "   $_" }
-            } catch { Remove-Item $dec -ErrorAction SilentlyContinue; Fail "decrypting the ISO failed: $($_.Exception.Message)" }
-            & $SevenZip x $dec "-o$Root\game" -y | Out-Null
-            Remove-Item $dec
+        # An encrypted dump (Redump) is decrypted with its disc key first. Only
+        # EBOOT.BIN is extracted to find out, not the whole 5 GB disc twice.
+        $src = $Iso
+        $dec = "$Root\game.dec.iso"
+        if ($Key) {
+            if (-not (Test-Path $Key -PathType Leaf)) { Remove-Item $copying; Fail "disc key not found: $Key" }
+            $probe = "$Root\game.probe"
+            if (Test-Path $probe) { Remove-Item -Recurse -Force $probe }
+            & $SevenZip x $Iso "-o$probe" 'PS3_GAME\USRDIR\EBOOT.BIN' -y | Out-Null
+            $probeEboot = "$probe\PS3_GAME\USRDIR\EBOOT.BIN"
+            $encrypted = (Test-Path $probeEboot) -and (Get-Magic $probeEboot) -ne 'SCE'
+            Remove-Item -Recurse -Force $probe -ErrorAction SilentlyContinue
+            if ($encrypted) {
+                Write-Host '   the ISO is encrypted: decrypting it with its disc key'
+                try {
+                    & "$PSScriptRoot\Decrypt-PS3Iso.ps1" -Iso $Iso -Key $Key -Out $dec | ForEach-Object { Write-Host "   $_" }
+                } catch { Remove-Item $dec -ErrorAction SilentlyContinue; Fail "decrypting the ISO failed: $($_.Exception.Message)" }
+                $src = $dec
+            }
         }
+        # 7-Zip reports a harmless "Headers Error" on PS3 discs (exit code 2);
+        # a real failure shows as a missing EBOOT.BIN just below.
+        & $SevenZip x $src "-o$Root\game" -y | Out-Null
+        if ($src -eq $dec) { Remove-Item $dec }
     }
     Remove-Item $copying
     if (-not (Test-Path "$Usrdir\EBOOT.BIN")) { Fail 'no PS3_GAME\USRDIR\EBOOT.BIN in the ISO' }
     $sfo = [Text.Encoding]::ASCII.GetString([IO.File]::ReadAllBytes("$Root\game\PS3_GAME\PARAM.SFO"))
     if ($sfo -notmatch 'BLUS31431') { Write-Host '   warning: this is not BLUS-31431; the port only supports that release' -ForegroundColor Yellow }
 } else { Skip 'game\' }
-$magic = [Text.Encoding]::ASCII.GetString([IO.File]::ReadAllBytes("$Usrdir\EBOOT.BIN")[0..2])
+$magic = Get-Magic "$Usrdir\EBOOT.BIN"
 if ($magic -ne 'SCE') {
     if ($Key) { Remove-Item -Recurse -Force "$Root\game"; Fail 'EBOOT.BIN is still disc-encrypted: the disc key does not match this ISO' }
     Fail 'EBOOT.BIN is still disc-encrypted: rerun with -Key <the disc''s .dkey>'
@@ -259,7 +307,10 @@ if ($Force -or -not (Test-Path "$recomp\ppu_recomp.h") -or (Test-Path "$recomp.i
                 '--output', "$Root\analysis\functions.json")
     if (Test-Path $recomp) { Remove-Item -Recurse -Force $recomp }
     Invoke-Py @("$Tools\ppu_lifter.py", $Elf, '--functions', "$Root\analysis\functions.json",
-                '--hle-stubs', "$Root\analysis\EBOOT.imports.json", '--output', $recomp)
+                '--hle-stubs', "$Root\analysis\EBOOT.imports.json", '--output', $recomp,
+                # 150k-line chunks instead of the lifter's 600k: each compile job
+                # peaks at about a quarter of the memory, so 8 GB machines can build.
+                '--chunk-lines', '150000')
     Remove-Item "$recomp.incomplete"
 } else { Skip 'port\recompiled' }
 # Idempotent: renames the functions port\game_hooks.cpp overrides.
@@ -294,7 +345,7 @@ if ($NoFfmpeg) {
     Write-Host '   FFmpeg skipped (-NoFfmpeg): movies will stay black'
 } elseif (-not (Test-Path "$Root\ext\ffmpeg\include\libavcodec")) {
     $zip = "$Root\ext\ffmpeg.zip"
-    Get-Download $FfmpegUrl $zip
+    Get-Download $FfmpegUrl $zip $FfmpegSha256
     $tmp = "$Root\ext\ffmpeg.tmp"
     if (Test-Path $tmp) { Remove-Item -Recurse -Force $tmp }
     Invoke-Native $SevenZip @('x', $zip, "-o$tmp", '-y')

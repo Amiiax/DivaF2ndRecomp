@@ -312,8 +312,14 @@ endif()
 #   - /bigobj on MSVC. A single lifted file routinely passes the 65,536-section
 #     limit of the default object format.
 if(MSVC)
+    # clang-cl: line tables only. Full debug info on the lifted TUs was most of
+    # the build's memory; function names and lines (crash stacks) are kept.
+    set(RECOMP_DEBUG_OPT "")
+    if(CMAKE_C_COMPILER_ID MATCHES "Clang")
+        set(RECOMP_DEBUG_OPT ";-gline-tables-only")
+    endif()
     set_source_files_properties(${RECOMP_SOURCES} PROPERTIES
-        COMPILE_OPTIONS "/w;/bigobj")
+        COMPILE_OPTIONS "/w;/bigobj${RECOMP_DEBUG_OPT}")
 else()
     set_source_files_properties(${RECOMP_SOURCES} PROPERTIES
         COMPILE_OPTIONS "-w;-ffp-contract=off")

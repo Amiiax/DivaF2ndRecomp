@@ -33,8 +33,8 @@
     "options": [
       {
         "id": "build_tools",
-        "label": "Build tools (Visual Studio 2022 Build Tools, LLVM, CMake, Ninja, Python 3.12, Git, 7-Zip)",
-        "note": "Installed with winget if this PC doesn't have them. The build also downloads RPCS3 (as a decryption tool), Sony's PS3 system update, FFmpeg and SDL2.",
+        "label": "Build tools (Visual Studio 2022 Build Tools, LLVM, CMake, Ninja, Git, 7-Zip)",
+        "note": "Installed with winget if this PC doesn't have them. The build also downloads its own Python, RPCS3 (as a decryption tool), Sony's PS3 system update, FFmpeg and SDL2.",
         "os": ["windows"],
         "required": true,
         "args": ["--install-tools"],

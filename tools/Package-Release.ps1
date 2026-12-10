@@ -28,6 +28,9 @@ if ($LASTEXITCODE -ne 0) { throw 'git archive failed' }
 Expand-Archive "$stage.src.zip" -DestinationPath $stage
 Remove-Item "$stage.src.zip"
 Copy-Item "$Root\port\build\DivaF2nd.exe" "$stage\DivaF2nd.exe"
+# The setup window, built with the C# compiler that ships with Windows.
+& "$env:WINDIR\Microsoft.NET\Framework64\v4.0.30319\csc.exe" /nologo /target:winexe "/win32icon:$Root\port\app.ico" /r:System.IO.Compression.dll /r:System.IO.Compression.FileSystem.dll "/out:$stage\DivaF2nd Setup.exe" "$Root\tools\setup\Setup.cs"
+if ($LASTEXITCODE -ne 0) { throw 'building DivaF2nd Setup.exe failed' }
 if (-not (Test-Path "$stage\recomplauncher.json")) { throw 'recomplauncher.json is not committed' }
 
 $zip = "$Root\$name.zip"

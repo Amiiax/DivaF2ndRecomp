@@ -38,6 +38,7 @@ __pycache__/
 build.log
 run.log
 /DivaF2nd.exe
+/DivaF2nd Setup.exe
 # Local working files (kept on disk, not published)
 todo.txt
 assets/cover.png
@@ -69,3 +70,4 @@ recompdata/
 .recomplauncher-tmp/
 # Release zips (tools/Package-Release.ps1)
 DivaF2ndRecomp-*.zip
+/setup.ini

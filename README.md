@@ -46,7 +46,7 @@ and compiled into a native Windows program, with the PS3 system libraries reimpl
 | Rhythm game | Works |
 | 60 fps | On by default, holds 60 fps on the tested songs. 30 fps (the original rate) in the options menu |
 | Lighting, stages, PV backgrounds | Work |
-| 3D characters | Work (drawn double-sided as a workaround) |
+| 3D characters | Work |
 | Opening movie, PV movies | Play |
 | Home menu, effects | Work (cube icons, rings, glitter particles) |
 | Options menu (F1) | Works: controller, keyboard and mouse, pauses the game |
@@ -62,6 +62,23 @@ and compiled into a native Windows program, with the PS3 system libraries reimpl
 ## Building
 
 The build turns **your** copy of the game into source code on your machine, then compiles it.
+
+### With the setup (easiest)
+
+1. Download the latest release zip from [Releases](https://github.com/Amiiax/DivaF2ndRecomp/releases) and extract it
+   to a short path, such as `C:\DivaF2ndRecomp`.
+2. Start **`DivaF2nd Setup.exe`**.
+3. Pick your BLUS-31431 disc image (or its extracted folder), and its `.dkey` if the image is encrypted. Each file
+   is checked as you pick it.
+4. Press **Install**. The setup installs the free build tools it needs, prepares the game and compiles it; the
+   steps and a progress bar show where it is. When it is done, press **Play** (a desktop shortcut is made too).
+
+If it stops, press **Install** again: it picks up where it stopped. **Report a problem...** makes a zip with the
+logs to attach to an issue.
+
+> **Windows says it "protected your PC"?** The setup is not signed: click *More info*, then *Run anyway*.
+
+### In a terminal
 
 In PowerShell, from the repository root:
 
@@ -79,8 +96,10 @@ rerun it after a failure. [docs/BUILDING.md](docs/BUILDING.md) explains each ste
 
 - **System**: Windows 10 or 11, 64-bit.
 - **Graphics**: a Direct3D 12 GPU.
-- **Memory**: 16 GB. The recompiled sources are large; the build runs two compile jobs at a time by default (`BUILD_JOBS`).
-- **Tools**: Visual Studio 2022 Build Tools, LLVM (clang-cl), CMake, Ninja, Python 3.12, 7-Zip.
+- **Memory**: 8 GB minimum, 16 GB recommended. The build runs as many compile jobs as the memory allows
+  (one on 8 GB, so it is slower there); `BUILD_JOBS` overrides it. Playing needs less than building.
+- **Tools**: Visual Studio 2022 Build Tools, LLVM (clang-cl), CMake, Ninja, 7-Zip, Git. The setup installs them;
+  it brings its own Python, so the one on your PC (if any) does not matter.
 - **Disk space**: about 5 GB for the extracted game, 1.3 GB for the build.
 - **Game**: a dump of BLUS-31431 (`.iso`), or its extracted folder (the one holding `PS3_GAME`).
   An encrypted `.iso` (a Redump dump, for one) also needs its disc key: add `-Key <the .dkey file>`.
@@ -205,7 +224,7 @@ Delete `settings.ini` at the repository root (and `keys.ini` for the keyboard la
 <summary><b>My PC shut down while the game was running.</b></summary>
 <br>
 
-`DivaF2nd.exe` and `run.cmd` run the game inside a job object limited to 50 % of the CPU (`PS3_CPU_CAP`) and 6 GB of memory (`PS3_MEM_CAP_MB`), at below-normal priority. This was added after a laptop powered off twice during development. Keep those limits unless you know your machine handles the load.
+`DivaF2nd.exe` and `run.cmd` run the game inside a job object limited to 50 % of the CPU (`PS3_CPU_CAP`; at least 4 threads, so no limit on a PC with 4 or fewer) and 6 GB of memory (`PS3_MEM_CAP_MB`), at below-normal priority. This was added after a laptop powered off twice during development. Keep those limits unless you know your machine handles the load.
 </details>
 
 <details>

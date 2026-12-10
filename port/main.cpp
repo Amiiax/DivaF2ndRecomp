@@ -418,7 +418,8 @@ static LONG WINAPI vm_commit_veh(EXCEPTION_POINTERS* ep)
  * power-off, Kernel-Power 41 with no bugcheck -- thermal/power, not a crash
  * the OS could report). Put the process in a job object so a runaway port
  * dies alone instead of taking the machine with it:
- *   PS3_CPU_CAP=<percent of the whole machine>  default 50, 0 = no cap
+ *   PS3_CPU_CAP=<percent of the whole machine>  default: 50, raised so the game
+ *                                               keeps 4 logical CPUs (no cap on 4 or fewer); 0 = no cap
  *   PS3_MEM_CAP_MB=<committed MB>               default 6144, 0 = no cap
  * The process runs at normal priority (see below). */
 static int env_int(const char* name, int def)
@@ -436,7 +437,17 @@ static void apply_safety_limits(void)
     { const char* pr = getenv("PS3_PRIORITY");
       SetPriorityClass(GetCurrentProcess(), (pr && !strcmp(pr, "normal"))
                        ? NORMAL_PRIORITY_CLASS : BELOW_NORMAL_PRIORITY_CLASS); }
-    const int cpu = env_int("PS3_CPU_CAP", 50);
+    /* 50 % of an 8-thread PC is 4 threads, of a 4-thread PC only 2: the hard
+     * cap then stalls the whole process (audio included) on the PCs that can
+     * least afford it. So the default keeps at least 4 logical CPUs.
+     * shortcut: 4 is an estimate of what the game's busy threads need; measure
+     * on a 4-thread PC and adjust. */
+    SYSTEM_INFO si;
+    GetSystemInfo(&si);
+    const int ncpu = si.dwNumberOfProcessors > 0 ? (int)si.dwNumberOfProcessors : 1;
+    int def_cpu = (400 + ncpu - 1) / ncpu;
+    if (def_cpu < 50) def_cpu = 50;
+    const int cpu = env_int("PS3_CPU_CAP", def_cpu);
     const int mem = env_int("PS3_MEM_CAP_MB", 6144);
     if (cpu <= 0 && mem <= 0) return;
     HANDLE job = CreateJobObjectA(NULL, NULL);

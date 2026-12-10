@@ -137,7 +137,8 @@ int WINAPI wWinMain(HINSTANCE inst, HINSTANCE prev, PWSTR args, int show)
         swprintf(cmd, MAX_PATH, L"%ls\\cache\\shadercache", data);
         set_default(L"RSX_SHADER_CACHE", cmd);
     }
-    set_default(L"PS3_CPU_CAP", L"50");           /* safety caps, never lifted here */
+    /* Safety caps, never lifted here. PS3_CPU_CAP is left to the game
+     * (port/main.cpp), which sizes it to this PC's processor count. */
     set_default(L"PS3_MEM_CAP_MB", L"6144");
 
     swprintf(cmd, sizeof cmd / sizeof *cmd, L"\"%ls\" \"%ls\" %ls", exe, elf, args ? args : L"");
