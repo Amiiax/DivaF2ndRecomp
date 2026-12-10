@@ -41,6 +41,7 @@
 #include "port_extension.h"   /* optional build extensions (PORT_EXTENSIONS) */
 
 #include <atomic>
+#include <cstdlib>   /* std::atexit: libc++ declares it here only */
 #include <stdint.h>
 #include <stdio.h>
 #include <stdlib.h>
@@ -577,8 +578,13 @@ static void port_extension_stop_once(void)
     if (auto stop = port_extension()->stop) stop();
 }
 
+extern "C" int rsx_d3d12_prepare_shaders(const char* dir, int once);
+
 int main(int argc, char** argv)
 {
+    /* tools/Prepare.ps1: compile the shaders tools/extract_shaders.py wrote into the cache. */
+    if (argc == 3 && !strcmp(argv[1], "--prepare-shaders"))
+        return rsx_d3d12_prepare_shaders(argv[2], 0) < 0 ? 1 : 0;
     if (argc < 2) {
         printf("usage: %s <PPU ELF>\n", argv[0]);
         return 2;
@@ -592,6 +598,11 @@ int main(int argc, char** argv)
     timeBeginPeriod(1);
     setvbuf(stdout, NULL, _IONBF, 0);   /* unbuffered: do not lose prints on a kill */
     apply_safety_limits();
+    /* Shaders not prepared yet in this cache (RecompLauncher's own folder, a
+     * cleared cache, a new build): compile them now, once, so no song freezes. */
+    { char d[MAX_PATH]; DWORD n = GetModuleFileNameA(NULL, d, MAX_PATH);
+      if (n && n < MAX_PATH - 20) { *strrchr(d, '\\') = 0; strcat(d, "\\..\\..\\shaders");
+                                    rsx_d3d12_prepare_shaders(d, 1); } }
     diva_options_menu_init();
 #endif
 

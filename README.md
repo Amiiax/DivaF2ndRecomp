@@ -33,7 +33,7 @@ and compiled into a native Windows program, with the PS3 system libraries reimpl
 ## Status
 
 - **Native code**: about 20,600 PPU functions recompiled to C. The game's two small SPU programs still run in ps3recomp's SPU interpreter.
-- **Direct3D 12 renderer**: RSX command stream, vertex and fragment programs translated to HLSL at run time, with a disk cache of compiled shaders (`shadercache/`).
+- **Direct3D 12 renderer**: RSX command stream, vertex and fragment programs translated to HLSL at run time, with a disk cache of compiled shaders (`shadercache/`). Every shader of the game is compiled into it at setup (or on the first start), so songs do not freeze the first time they meet one.
 - **Playable**: title screen, save creation, Home menu, song select, rhythm game with notes and HUD, result screen.
 - **Audio**: music and sound effects through WASAPI.
 - **Movies**: H.264 decoding through FFmpeg (LGPL, loaded at run time).
@@ -70,7 +70,8 @@ The build turns **your** copy of the game into source code on your machine, then
 2. Start **`DivaF2nd Setup.exe`**.
 3. Pick your BLUS-31431 disc image (or its extracted folder), and its `.dkey` if the image is encrypted. Each file
    is checked as you pick it.
-4. Press **Install**. The setup installs the free build tools it needs, prepares the game and compiles it; the
+4. Press **Install**. The setup downloads its own build tools into the folder (nothing is installed on
+   Windows, no admin prompt), prepares the game and compiles it; the
    steps and a progress bar show where it is. When it is done, press **Play** (a desktop shortcut is made too).
 
 If it stops, press **Install** again: it picks up where it stopped. **Report a problem...** makes a zip with the
@@ -83,11 +84,11 @@ logs to attach to an issue.
 In PowerShell, from the repository root:
 
 ```bat
-powershell -ExecutionPolicy Bypass -File tools\Setup.ps1 -Iso <your BLUS-31431 dump> -InstallTools
+powershell -ExecutionPolicy Bypass -File tools\Setup.ps1 -Iso <your BLUS-31431 dump>
 build.cmd
 ```
 
-`tools\Setup.ps1` installs the missing tools with winget and extracts your disc. It downloads
+`tools\Setup.ps1` downloads its build tools into `toolchain\` and extracts your disc. It downloads
 RPCS3 (used as a decryption tool only) and Sony's official PS3 system update, then generates
 the port's sources from your game and firmware. Each finished step is skipped, so you can
 rerun it after a failure. [docs/BUILDING.md](docs/BUILDING.md) explains each step.
@@ -96,10 +97,10 @@ rerun it after a failure. [docs/BUILDING.md](docs/BUILDING.md) explains each ste
 
 - **System**: Windows 10 or 11, 64-bit.
 - **Graphics**: a Direct3D 12 GPU.
-- **Memory**: 8 GB minimum, 16 GB recommended. The build runs as many compile jobs as the memory allows
-  (one on 8 GB, so it is slower there); `BUILD_JOBS` overrides it. Playing needs less than building.
-- **Tools**: Visual Studio 2022 Build Tools, LLVM (clang-cl), CMake, Ninja, 7-Zip, Git. The setup installs them;
-  it brings its own Python, so the one on your PC (if any) does not matter.
+- **Memory**: 8 GB is enough. The build runs as many compile jobs as the memory and the CPU allow (about 3 minutes
+  and 3.3 GB on a 16-thread CPU); `BUILD_JOBS` overrides it.
+- **Tools**: none to install. The setup downloads its own (LLVM-MinGW clang, CMake, Ninja, Git, 7-Zip, Python)
+  into the folder, about 300 MB; no Visual Studio, no admin rights. Delete `toolchain\` to remove them.
 - **Disk space**: about 5 GB for the extracted game, 1.3 GB for the build.
 - **Game**: a dump of BLUS-31431 (`.iso`), or its extracted folder (the one holding `PS3_GAME`).
   An encrypted `.iso` (a Redump dump, for one) also needs its disc key: add `-Key <the .dkey file>`.
@@ -113,10 +114,10 @@ game up: pick your BLUS-31431 copy (and its `.dkey` if the image is encrypted), 
 which runs `tools\Prepare.ps1`) does the same as `tools\Setup.ps1` and `build.cmd`, then Play starts the game.
 The settings of the options menu and the keyboard layout are on the game's page.
 
-- **Windows only.** The setup step installs Windows build tools with winget; it was not tried through Proton.
+- **Windows only.** The setup step uses Windows build tools; it was not tried through Proton.
 - Under RecompLauncher, settings, keys, saves, the shader cache and `logs\run.log` go in the launcher's
   data folder (`recompdata`) instead of the repository root. Run by hand, nothing changes.
-- The first setup takes an hour or more and about 8 GB. A new release builds again, reusing the game files
+- The first setup takes about 10 minutes (downloads, then a 3-minute build on a recent CPU) and about 8 GB of disk. A new release builds again, reusing the game files
   and the lifted code, so your copy is not asked for again.
 
 <br>

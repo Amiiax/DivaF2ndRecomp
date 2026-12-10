@@ -4,6 +4,8 @@
 
 const wchar_t *const diva_window_sizes[] = { L"1280x720", L"1600x900", L"1920x1080", L"2560x1440" };
 const int diva_window_size_count = (int)(sizeof diva_window_sizes / sizeof *diva_window_sizes);
+const wchar_t *const diva_render_heights[] = { L"720", L"1080", L"1440", L"2160" };
+const int diva_render_height_count = 4;
 
 void diva_options_load(const wchar_t *ini, DivaOptions *o)
 {
@@ -21,6 +23,20 @@ void diva_options_load(const wchar_t *ini, DivaOptions *o)
     if (o->volume < 0) o->volume = 0;
     if (o->volume > 100) o->volume = 100;
     o->mute_bg = GetPrivateProfileIntW(L"Options", L"MuteInBackground", 0, ini) != 0;
+    o->res = (int)GetPrivateProfileIntW(L"Options", L"RenderResolution", 1, ini);
+    if (o->res < 0 || o->res >= diva_render_height_count) o->res = 1;
+    o->hd_textures = GetPrivateProfileIntW(L"Options", L"HdTextures", 1, ini) != 0;
+    o->aniso = (int)GetPrivateProfileIntW(L"Options", L"Anisotropy", 4, ini);
+    if (o->aniso < 0 || o->aniso > 4) o->aniso = 4;
+    o->stretch = GetPrivateProfileIntW(L"Options", L"Stretch", 0, ini) != 0;
+    o->skip_logos = GetPrivateProfileIntW(L"Options", L"SkipLogos", 0, ini) != 0;
+    o->vibration = (int)GetPrivateProfileIntW(L"Options", L"Vibration", 100, ini);
+    if (o->vibration < 0) o->vibration = 0;
+    if (o->vibration > 100) o->vibration = 100;
+    o->bday_month = (int)GetPrivateProfileIntW(L"Options", L"BirthdayMonth", 0, ini);
+    if (o->bday_month < 0 || o->bday_month > 12) o->bday_month = 0;
+    o->bday_day = (int)GetPrivateProfileIntW(L"Options", L"BirthdayDay", 1, ini) - 1;
+    if (o->bday_day < 0 || o->bday_day > 30) o->bday_day = 0;
 }
 
 static void put_int(const wchar_t *ini, const wchar_t *key, int v)
@@ -40,4 +56,12 @@ void diva_options_save(const wchar_t *ini, const DivaOptions *o)
     put_int(ini, L"PauseInBackground", o->pause_bg);
     put_int(ini, L"Volume", o->volume);
     put_int(ini, L"MuteInBackground", o->mute_bg);
+    put_int(ini, L"RenderResolution", o->res);
+    put_int(ini, L"HdTextures", o->hd_textures);
+    put_int(ini, L"Anisotropy", o->aniso);
+    put_int(ini, L"Stretch", o->stretch);
+    put_int(ini, L"SkipLogos", o->skip_logos);
+    put_int(ini, L"Vibration", o->vibration);
+    put_int(ini, L"BirthdayMonth", o->bday_month);
+    put_int(ini, L"BirthdayDay", o->bday_day + 1);
 }

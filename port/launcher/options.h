@@ -17,10 +17,20 @@ typedef struct DivaOptions {
     int pause_bg;       /* pause while another window has the focus */
     int volume;         /* master volume, 0..100 */
     int mute_bg;        /* silence while another window has the focus */
+    int res;            /* render resolution: index in diva_render_heights (0 = 720p native) */
+    int hd_textures;    /* use hd_textures\ (tools/hd_textures.py) when it exists */
+    int aniso;          /* texture filtering: 0 as the game asks, 1..4 = 2x/4x/8x/16x anisotropic */
+    int stretch;        /* 0: keep 16:9 (black bars), 1: stretch to the window */
+    int skip_logos;     /* skip the SEGA / Crypton logos at start-up */
+    int vibration;      /* controller vibration strength, 0..100 */
+    int bday_month;     /* player's birthday: 0 = left to the game, else 1..12 */
+    int bday_day;       /* 0..30 (day - 1; settings.ini keeps the day) */
 } DivaOptions;
 
 extern const wchar_t *const diva_window_sizes[];
 extern const int diva_window_size_count;
+extern const wchar_t *const diva_render_heights[];   /* L"720", L"1080", ... */
+extern const int diva_render_height_count;
 
 void diva_options_load(const wchar_t *ini, DivaOptions *o);
 void diva_options_save(const wchar_t *ini, const DivaOptions *o);

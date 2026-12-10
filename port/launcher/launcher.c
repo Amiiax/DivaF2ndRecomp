@@ -120,6 +120,7 @@ int WINAPI wWinMain(HINSTANCE inst, HINSTANCE prev, PWSTR args, int show)
     set_default(L"DIVA_60FPS", s_opt.fps60 ? L"1" : L"0");
     set_default(L"PS3_FULLSCREEN", s_opt.fullscreen ? L"1" : L"0");
     set_default(L"PS3_WINDOW_SIZE", diva_window_sizes[s_opt.size]);
+    set_default(L"PS3_RENDER_HEIGHT", diva_render_heights[s_opt.res]);
     SetEnvironmentVariableW(L"DIVA_SETTINGS", s_ini);   /* the F1 menu in the game */
 
     /* Same switches as run.cmd; see the comments there. */

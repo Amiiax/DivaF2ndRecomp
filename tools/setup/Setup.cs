@@ -41,7 +41,7 @@ class SetupForm : Form
     readonly TableLayoutPanel page = new TableLayoutPanel();
     readonly TextBox game = new TextBox(), dkey = new TextBox(), log = new TextBox();
     readonly Label gameCheck = new Label(), keyCheck = new Label(), toolsCheck = new Label(), status = new Label();
-    readonly CheckBox tools = new CheckBox(), shortcut = new CheckBox();
+    readonly CheckBox shortcut = new CheckBox();
     readonly ProgressBar bar = new ProgressBar();
     readonly TableLayoutPanel steps = new TableLayoutPanel();
     readonly Label[] stepMarks = new Label[StepNames.Length];
@@ -99,10 +99,7 @@ class SetupForm : Form
         Add(keyCheck, 3, new Padding(2, 3, 0, 8));
 
         // Options.
-        tools.Text = "Install the missing build tools (free, from Microsoft and winget)";
-        tools.AutoSize = true; tools.Checked = true; tools.CheckedChanged += delegate { Refresh_(); };
-        Add(tools, 3, new Padding(0, 4, 0, 0));
-        Add(toolsCheck, 3, new Padding(20, 0, 0, 4));
+        Add(toolsCheck, 3, new Padding(2, 4, 0, 4));
         shortcut.Text = "Create a desktop shortcut"; shortcut.AutoSize = true; shortcut.Checked = true;
         Add(shortcut, 3, new Padding(0, 2, 0, 8));
 
@@ -229,19 +226,8 @@ class SetupForm : Form
         return ok;
     }
 
-    int MissingTools()
-    {
-        string pf = Environment.GetFolderPath(Environment.SpecialFolder.ProgramFiles);
-        string pf86 = Environment.GetFolderPath(Environment.SpecialFolder.ProgramFilesX86);
-        string local = Environment.GetFolderPath(Environment.SpecialFolder.LocalApplicationData);
-        string[] paths = {
-            pf + @"\Git\cmd\git.exe", pf + @"\CMake\bin\cmake.exe",
-            local + @"\Microsoft\WinGet\Links\ninja.exe", pf + @"\LLVM\bin\clang-cl.exe", pf + @"\7-Zip\7z.exe",
-            pf86 + @"\Microsoft Visual Studio\2022\BuildTools\VC\Auxiliary\Build\vcvars64.bat" };
-        int n = 0;
-        foreach (var p in paths) if (!File.Exists(p)) n++;
-        return n;
-    }
+    // Setup.ps1 writes toolchain\path.txt once every private build tool is unpacked.
+    bool ToolsReady() { return File.Exists(Path.Combine(root, @"toolchain\path.txt")); }
 
     void Refresh_()
     {
@@ -251,12 +237,12 @@ class SetupForm : Form
         Mark(gameCheck, GamePath().Length == 0 && !HaveCopy() ? (bool?)null : g, text);
         bool? k = KeyOk(out text);
         Mark(keyCheck, k, text);
-        int missing = MissingTools();
-        Mark(toolsCheck, missing == 0 ? true : tools.Checked ? (bool?)null : false,
-             missing == 0 ? "all the build tools are installed"
-             : string.Format("{0} missing, about 4 GB: {1}", missing, tools.Checked ? "the setup installs them (Windows may ask for permission)" : "install them first, or tick the box"));
+        bool ready = ToolsReady();
+        Mark(toolsCheck, ready ? true : (bool?)null,
+             ready ? "build tools ready (toolchain folder)"
+             : "build tools: downloaded into the toolchain folder (about 300 MB), nothing is installed on Windows");
         go.Text = built ? "Play" : "Install";
-        go.Enabled = built || (g && k != false && (missing == 0 || tools.Checked));
+        go.Enabled = built || (g && k != false);
     }
 
     // ---------------------------------------------------------------- the run
@@ -292,7 +278,6 @@ class SetupForm : Form
         args.Append(Quote(Path.Combine(root, @"tools\Prepare.ps1")));
         if (GamePath().Length > 0) args.Append(' ').Append(Quote("--game=" + GamePath()));
         if (KeyPath().Length > 0) args.Append(' ').Append(Quote("--dkey=" + KeyPath()));
-        if (tools.Checked) args.Append(" --install-tools");
 
         proc = new Process
         {
@@ -493,7 +478,7 @@ class SetupForm : Form
         });
         Line(sb, "Free disk", () => { var d = new DriveInfo(Path.GetPathRoot(root)); return (d.AvailableFreeSpace >> 30) + " GB on " + d.Name; });
         Line(sb, "Folder", () => root);
-        Line(sb, "Missing build tools", () => MissingTools().ToString());
+        Line(sb, "Build tools ready", () => ToolsReady().ToString());
         return sb.ToString();
     }
 

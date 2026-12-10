@@ -607,3 +607,61 @@ void func_0047A980(ppu_context* ctx)
                 (unsigned long long)ctx->gpr[3], (unsigned long long)ctx->lr);
     func_0047A980_lifted(ctx);
 }
+
+/* ------------------------------------------------------------------------
+ * Start-up logos ("Presented by SEGA", Crypton). func_005CDF98 steps the
+ * logo screen, state at +0x60: 0-1 load, 2-9 the two logos (timers at +0x58,
+ * the AET at +0x2C), 10 last logo done -> func_0060AF44 starts what follows,
+ * 11-13 wait and fade, 14 done. With the option on, a logo state jumps to
+ * the end of 10 (the logos are not shown, the rest runs as usual).
+ * DIVA_LOGO_TRACE=1 prints each state change.
+ * ---------------------------------------------------------------------- */
+static uint32_t be32(uint32_t ea)
+{
+    const uint8_t* p = vm_base + ea;
+    return (uint32_t)p[0] << 24 | (uint32_t)p[1] << 16 | (uint32_t)p[2] << 8 | p[3];
+}
+static void be32_put(uint32_t ea, uint32_t v)
+{
+    uint8_t* p = vm_base + ea;
+    p[0] = (uint8_t)(v >> 24); p[1] = (uint8_t)(v >> 16); p[2] = (uint8_t)(v >> 8); p[3] = (uint8_t)v;
+}
+
+extern "C" volatile int g_diva_skip_logos = 0;
+void func_0060AF44(ppu_context* ctx);
+void func_005CDF98_lifted(ppu_context* ctx);
+void func_005CDF98(ppu_context* ctx)
+{
+    static int trace = -1;
+    if (trace < 0) trace = getenv("DIVA_LOGO_TRACE") ? 1 : 0;
+    const uint32_t obj = (uint32_t)ctx->gpr[3];
+    const uint32_t st = be32(obj + 0x60);
+    if (g_diva_skip_logos && st >= 2 && st <= 9) {
+        if (trace) fprintf(stderr, "[logo] skip from state %u\n", st);
+        const uint64_t lr = ctx->lr;
+        func_001556BC(ctx);
+        ctx->gpr[3] = be32(0x9BE0D0);
+        ctx->lr = lr; func_0060AF44(ctx);
+        be32_put(obj + 0x60, 11);
+        ctx->lr = lr;
+        return;
+    }
+    func_005CDF98_lifted(ctx);
+    const uint32_t st2 = be32(obj + 0x60);
+    if (trace && st2 != st) fprintf(stderr, "[logo] state %u -> %u\n", st, st2);
+}
+
+/* ------------------------------------------------------------------------
+ * Player's birthday. func_000D03D4 (DIVA Room entry) compares today's MMDD
+ * with the characters' birthdays and the player's (u32 at 0xFFCB18 in the
+ * profile; the game leaves it at 101 = Jan 1 and has no screen to set it).
+ * g_diva_birthday (options menu, MMDD, 0 = leave it) is written there first.
+ * ---------------------------------------------------------------------- */
+extern "C" volatile int g_diva_birthday = 0;
+void func_000D03D4_lifted(ppu_context* ctx);
+void func_000D03D4(ppu_context* ctx)
+{
+    const int b = g_diva_birthday;
+    if (b >= 101 && b <= 1231) be32_put(0xFFCB18, (uint32_t)b);
+    func_000D03D4_lifted(ctx);
+}

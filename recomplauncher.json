@@ -27,20 +27,9 @@
   "prepare": {
     "program": ["DivaF2nd.exe"],
     "args": ["--prepare", "--game={input:game}", "--dkey={input:dkey}"],
-    "label": "Builds the game from your disc on this PC: about 8 GB, and an hour or more",
+    "label": "Builds the game from your disc on this PC: about 8 GB, and about 10 minutes",
     "done": ["{install}/port/build/prepare.done"],
-    "keeps_copy": true,
-    "options": [
-      {
-        "id": "build_tools",
-        "label": "Build tools (Visual Studio 2022 Build Tools, LLVM, CMake, Ninja, Git, 7-Zip)",
-        "note": "Installed with winget if this PC doesn't have them. The build also downloads its own Python, RPCS3 (as a decryption tool), Sony's PS3 system update, FFmpeg and SDL2.",
-        "os": ["windows"],
-        "required": true,
-        "args": ["--install-tools"],
-        "license": { "name": "Microsoft Visual Studio license terms", "url": "https://visualstudio.microsoft.com/license-terms/" }
-      }
-    ]
+    "keeps_copy": true
   },
   "config": [
     { "id": "main", "format": "ini", "file": [{ "path": "{data}/settings.ini" }] },
@@ -162,7 +151,7 @@
   },
   "actions": [
     { "id": "logs", "label": "Open Logs Folder", "open": "logs" },
-    { "id": "shaders", "label": "Clear Shader Cache", "help": "Shaders the game has compiled, so songs don't stutter. Clear it only if the picture looks wrong after an update.", "clear": "cache/shadercache" }
+    { "id": "shaders", "label": "Clear Shader Cache", "help": "Shaders the game has compiled, so songs don't stutter. Clear it only if the picture looks wrong after an update: the next start then takes about half a minute to compile them again.", "clear": "cache/shadercache" }
   ],
   "exit_codes": {
     "2": "The game isn't built yet. Press Set Up Again on the game's page.",

@@ -13,10 +13,12 @@ $Root = Split-Path $PSScriptRoot -Parent
 if ($Clean -and (Test-Path "$Root\port\build")) { Remove-Item -Recurse -Force "$Root\port\build" }
 if ($Jobs -gt 0) { $env:BUILD_JOBS = "$Jobs" }
 
-$build = Start-Process cmd.exe -ArgumentList '/c', "`"$Root\build.cmd`" > `"$Root\build.log`" 2>&1" -PassThru -WindowStyle Hidden
+# cmd /c strips the outer pair of quotes when the line holds several: one extra pair around it all.
+$build = Start-Process cmd.exe -ArgumentList '/c', "`"`"$Root\build.cmd`" > `"$Root\build.log`" 2>&1`"" -PassThru -WindowStyle Hidden
 $peak = 0; $peakAt = ''; $start = Get-Date
 while (-not $build.HasExited) {
-    $procs = @(Get-Process clang-cl, clang, lld-link, link -ErrorAction SilentlyContinue)
+    # LLVM-MinGW's clang.exe is a small wrapper: the compiler is its child (clang-NN, ld.lld...).
+    $procs = @(Get-Process | Where-Object { $_.Name -match '^(clang|lld|ld\.lld|link)' })
     $sum = ($procs | Measure-Object WorkingSet64 -Sum).Sum
     if ($sum -gt $peak) { $peak = $sum; $peakAt = '{0:mm\:ss}, {1} process(es)' -f ((Get-Date) - $start), $procs.Count }
     $free = (Get-CimInstance Win32_OperatingSystem).FreePhysicalMemory * 1KB

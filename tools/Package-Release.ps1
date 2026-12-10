@@ -15,8 +15,8 @@ Set-Location $Root
 if (git status --porcelain --untracked-files=no) { throw 'commit your changes first: the zip is made from HEAD' }
 
 # The launcher is the port's own code; the game is built on the player's PC.
-$vcvars = 'C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\VC\Auxiliary\Build\vcvars64.bat'
-cmd /c "`"$vcvars`" >nul && set `"PATH=C:\Program Files\LLVM\bin;C:\Program Files\CMake\bin;%PATH%`" && cmake --build port\build --target DivaF2nd"
+$env:Path = (Get-Content "$Root\toolchain\path.txt" -Raw).Trim() + ";$env:Path"
+cmake --build port\build --target DivaF2nd
 if ($LASTEXITCODE -ne 0) { throw 'building DivaF2nd.exe failed' }
 
 $name = "DivaF2ndRecomp-$Version-Windows-x64"
