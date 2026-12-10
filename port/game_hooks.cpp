@@ -30,25 +30,38 @@ extern "C" void ppu_dump_guest_stack(ppu_context* ctx, const char* tag);
  * On by default; DIVA_60FPS=0 keeps the game's native 30 fps. */
 int g_diva_frame_step = 2;
 
+/* The patched floats, so diva_set_60fps() can put the game back to 30 fps
+ * for a while (the credits) and to 60 fps after. */
+struct FpsSite { uint32_t ea; uint32_t v30, v60; };
+static FpsSite s_fps_sites[8]; static int s_fps_nsites = 0;
+static bool s_fps_patched = false;   /* DIVA_60FPS on and the patch in place */
+static void fps_site(uint32_t ea, uint32_t v30, uint32_t v60, const char* what)
+{
+    const uint8_t* p = vm_base + ea;
+    const uint32_t v = (uint32_t)p[0] << 24 | p[1] << 16 | p[2] << 8 | p[3];
+    if (v != v30) { printf("[diva] 60 fps: unexpected bytes at 0x%X, %s left alone\n", ea, what); return; }
+    s_fps_sites[s_fps_nsites++] = {ea, v30, v60};
+}
+static void diva_set_60fps(bool on)
+{
+    for (int i = 0; i < s_fps_nsites; i++) {
+        const uint32_t v = on ? s_fps_sites[i].v60 : s_fps_sites[i].v30;
+        uint8_t* p = vm_base + s_fps_sites[i].ea;
+        p[0] = (uint8_t)(v >> 24); p[1] = (uint8_t)(v >> 16); p[2] = (uint8_t)(v >> 8); p[3] = (uint8_t)v;
+    }
+    g_diva_frame_step = on ? 1 : 2;
+}
+
 extern "C" void diva_apply_60fps(void)
 {
     const char* v = getenv("DIVA_60FPS");
     if (v && v[0] == '0') { printf("[diva] 60 fps patch off (DIVA_60FPS=0)\n"); return; }
-    g_diva_frame_step = 1;
-    uint8_t* p = vm_base + 0x423C8;
-    if (p[0] != 0x3F || p[1] || p[2] || p[3]) {   /* 0.5f, big-endian */
-        printf("[diva] 60 fps: unexpected bytes at 0x423C8, constant left alone\n");
-    } else {
-        p[0] = 0x3F; p[1] = 0x80;                   /* 1.0f */
-    }
+    fps_site(0x423C8, 0x3F000000, 0x3F800000, "the time scale");   /* 0.5f -> 1.0f */
     /* 2D (AET) animations: func_0029C368 advances each object's time by
      * speed * scene fps * (1/30 s, the float at 0x29C35C, read nowhere else)
      * every game frame, so at 60 fps menus, dialogs, texts and the menu
      * backgrounds ran 2x fast. A game frame is 1/60 s now. */
-    static const uint8_t k30[4] = {0x3D, 0x08, 0x88, 0x89}, k60[4] = {0x3C, 0x88, 0x88, 0x89};
-    p = vm_base + 0x29C35C;
-    if (memcmp(p, k30, 4)) printf("[diva] 60 fps: unexpected bytes at 0x29C35C, 2D animations left at 30 fps\n");
-    else memcpy(p, k60, 4);
+    fps_site(0x29C35C, 0x3D088889, 0x3C888889, "2D animations");   /* 1/30 -> 1/60 */
     /* Character motions: speed = motion frames (authored at 60/s) per game
      * frame, 2.0 at 30 fps. Besides the reset default (func_0046DAC0 below),
      * two constant 2.0s are applied straight to the motion player through
@@ -61,12 +74,9 @@ extern "C" void diva_apply_60fps(void)
      * 0xE6FD38 (getter 0x290638, step 0x7FC220; DIVA Room events, the book...)
      * multiplies by a literal 2.0 at 0x7FC218 instead -- 2x fast at 60 fps. */
     static const uint32_t k2[] = {0x149264, 0x58204, 0x7FC218};
-    for (uint32_t ea : k2) {
-        p = vm_base + ea;
-        if (p[0] != 0x40 || p[1] || p[2] || p[3])    /* 2.0f */
-            printf("[diva] 60 fps: unexpected bytes at 0x%X, motion speed left alone\n", ea);
-        else { p[0] = 0x3F; p[1] = 0x80; }          /* 1.0f */
-    }
+    for (uint32_t ea : k2) fps_site(ea, 0x40000000, 0x3F800000, "motion speed");   /* 2.0f -> 1.0f */
+    s_fps_patched = true;
+    diva_set_60fps(true);
     printf("[diva] 60 fps patch on\n");
 }
 
@@ -243,6 +253,61 @@ static void diva_f8_tick(void)
     s_rd_force = 1;
 }
 
+/* Credits ("CREDIT TITLES", task object 0xDDF934, vtable 0x9F4A10): the game
+ * starts them only at the end of the story (func_000CF844, func_00370F48),
+ * through func_00090D38. DIVA_TEST_CREDITS=<seconds>: start them that long
+ * after the first game frame, over whatever screen is up, to compare their
+ * pace at 30 and 60 fps. Debug only. */
+void func_00090D38(ppu_context* ctx);
+
+/* Credits task Ctrl (vtable 0x9F4A10 slot 3, r3 = the task object). Every
+ * clock of the credits counts game frames: the staff names (timed on the
+ * task's frame count, obj+0x40F64), the 3D scene and the character the
+ * player moves (frames x 1/30 s, position trails and particles stepped once
+ * a frame -- 700+ values). At 60 fps all of it ran twice as fast as the
+ * staff roll music, and running Ctrl every other frame made the character
+ * judder against the rest. So while the credits run, the whole game goes
+ * back to its native 30 fps (diva_frame_rate_tick), and to 60 fps after.
+ * DIVA_CREDITS_30FPS=0: stay at 60 fps (to compare). */
+static unsigned long long s_frames = 0, s_credits_seen = 0;
+void func_000964A0_lifted(ppu_context* ctx);
+void func_000964A0(ppu_context* ctx)
+{
+    s_credits_seen = s_frames;
+    func_000964A0_lifted(ctx);
+}
+
+/* Once a game frame, in the frame limiter, before it waits. */
+static void diva_frame_rate_tick(void)
+{
+    s_frames++;
+    if (!s_fps_patched) return;
+    static int on = -1;
+    if (on < 0) { const char* e = getenv("DIVA_CREDITS_30FPS"); on = !(e && e[0] == '0'); }
+    if (!on) return;
+    const bool credits = s_credits_seen && s_frames - s_credits_seen < 4;
+    if (credits && g_diva_frame_step == 1) {
+        diva_set_60fps(false);
+        printf("[diva] credits: 30 fps\n");
+    } else if (!credits && g_diva_frame_step == 2) {
+        diva_set_60fps(true);
+        printf("[diva] credits over: 60 fps\n");
+    }
+}
+
+static void diva_test_credits_tick(ppu_context* ctx)
+{
+    static long long at = -2, t0 = 0;
+    if (at == -2) { const char* e = getenv("DIVA_TEST_CREDITS"); at = e ? atoll(e) * 1000 : -1; t0 = (long long)GetTickCount64(); }
+    if (at < 0 || (long long)GetTickCount64() - t0 < at) return;
+    at = -1;
+    fprintf(stderr, "[diva] DIVA_TEST_CREDITS: starting the credits\n");
+    ppu_context saved = *ctx;
+    ctx->lr = 0;
+    func_00090D38(ctx);
+    *ctx = saved;
+}
+
 extern "C" uint32_t cellGcm_fifo_flips_behind(void);
 extern "C" void cellGcm_fifo_kick(void);
 void func_006AF174_lifted(ppu_context* ctx);
@@ -281,6 +346,8 @@ void func_006AF174(ppu_context* ctx)
     }
     diva_f8_tick();
     diva_ramdiff_tick();
+    diva_test_credits_tick(ctx);
+    diva_frame_rate_tick();
     /* PERF=1: per 120 frames, the game's own work between two limiter calls
      * vs the time the limiter itself (vblank pacing) holds the frame. */
     static int perf2 = -1;

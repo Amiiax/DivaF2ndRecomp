@@ -28,6 +28,7 @@ HOOKS = [
     "func_0047A980",  # requested motion speed (trace, DIVA_MOTION_TRACE)
     "func_005CDF98",  # start-up logos: skip them (options menu)
     "func_000D03D4",  # DIVA Room birthdays: the player's date (options menu)
+    "func_000964A0",  # credits Ctrl: every other frame at 60 fps
 ]
 
 
