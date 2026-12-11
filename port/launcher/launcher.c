@@ -118,14 +118,20 @@ int WINAPI wWinMain(HINSTANCE inst, HINSTANCE prev, PWSTR args, int show)
     diva_options_load(s_ini, &s_opt);
     /* The options; variables already set in the environment still win. */
     set_default(L"DIVA_60FPS", s_opt.fps60 ? L"1" : L"0");
+    if (s_opt.fps60 == 2) set_default(L"DIVA_FPS", L"120");
     set_default(L"PS3_FULLSCREEN", s_opt.fullscreen ? L"1" : L"0");
     set_default(L"PS3_WINDOW_SIZE", diva_window_sizes[s_opt.size]);
+    set_default(L"PS3_RENDER_HEIGHT", diva_render_heights[s_opt.res]);
     SetEnvironmentVariableW(L"DIVA_SETTINGS", s_ini);   /* the F1 menu in the game */
 
     /* Same switches as run.cmd; see the comments there. */
     set_default(L"PS3_LWCOND_BLOCKING", L"1");
     set_default(L"PS3_AUDIO_EVEN_PACE", L"1");
     set_default(L"RSX_OVERLAP", L"1");
+    /* The runtime logs every guest event when stderr goes to a file (run.err):
+     * ~280 MB an hour of play. Errors and warnings are written either way;
+     * PS3_VERBOSE=1 brings the event lines back. */
+    set_default(L"PS3_VERBOSE", L"0");
     set_default(L"PS3_VFS_ROOT", vfs);
     swprintf(cmd, MAX_PATH, L"%ls\\keys.ini", in_data ? data : root);
     set_default(L"PAD_KEYMAP_FILE", cmd);       /* missing: the default keys */
@@ -137,7 +143,8 @@ int WINAPI wWinMain(HINSTANCE inst, HINSTANCE prev, PWSTR args, int show)
         swprintf(cmd, MAX_PATH, L"%ls\\cache\\shadercache", data);
         set_default(L"RSX_SHADER_CACHE", cmd);
     }
-    set_default(L"PS3_CPU_CAP", L"50");           /* safety caps, never lifted here */
+    /* Safety caps, never lifted here. PS3_CPU_CAP is left to the game
+     * (port/main.cpp), which sizes it to this PC's processor count. */
     set_default(L"PS3_MEM_CAP_MB", L"6144");
 
     swprintf(cmd, sizeof cmd / sizeof *cmd, L"\"%ls\" \"%ls\" %ls", exe, elf, args ? args : L"");
@@ -156,14 +163,35 @@ int WINAPI wWinMain(HINSTANCE inst, HINSTANCE prev, PWSTR args, int show)
         CloseHandle(si.hStdError);
     if (!ok)
         return fail(EXIT_NO_START, L"Could not start the game:", exe);
+    /* Stay until the game exits: RecompLauncher counts play time and backs
+     * the saves up then, and on its own a crash would otherwise just make the
+     * window vanish. A Windows exception code (0xC0000005...) or abort() (3)
+     * gets a message saying where the logs are; a kill (Task Manager: 1 or
+     * 0xFFFFFFFF) and a normal quit (0) do not. */
     DWORD code = 0;
-    if (s_under_launcher) {
-        /* RecompLauncher counts play time and backs the saves up when the
-         * program it started exits: stay until the game does. */
-        WaitForSingleObject(pi.hProcess, INFINITE);
-        GetExitCodeProcess(pi.hProcess, &code);
-    }
+    WaitForSingleObject(pi.hProcess, INFINITE);
+    GetExitCodeProcess(pi.hProcess, &code);
     CloseHandle(pi.hThread);
     CloseHandle(pi.hProcess);
+    if (!s_under_launcher && ((code >= 0x80000000u && code != 0xFFFFFFFFu) || code == 3)) {
+        /* run.log / run.err are rewritten on the next start: keep a copy. */
+        wchar_t dir[MAX_PATH], keep_out[MAX_PATH], keep_err[MAX_PATH];
+        SYSTEMTIME t; GetLocalTime(&t);
+        swprintf(dir, MAX_PATH, L"%ls\\crashes", root);
+        CreateDirectoryW(dir, NULL);
+        swprintf(keep_out, MAX_PATH, L"%ls\\%04d-%02d-%02d_%02d-%02d-%02d_run.log", dir,
+                 t.wYear, t.wMonth, t.wDay, t.wHour, t.wMinute, t.wSecond);
+        swprintf(keep_err, MAX_PATH, L"%ls\\%04d-%02d-%02d_%02d-%02d-%02d_run.err", dir,
+                 t.wYear, t.wMonth, t.wDay, t.wHour, t.wMinute, t.wSecond);
+        if (CopyFileW(out, keep_out, FALSE)) wcscpy(out, keep_out);
+        if (err[0] && CopyFileW(err, keep_err, FALSE)) wcscpy(err, keep_err);
+        wchar_t msg[2048];
+        swprintf(msg, 2048,
+                 L"The game stopped unexpectedly (error 0x%08X).\n\n"
+                 L"What it printed is in:\n%ls\n%ls\n\n"
+                 L"To report it, \"Report a problem...\" in DivaF2nd Setup.exe puts these files in a zip on the desktop.",
+                 (unsigned)code, out, err);
+        MessageBoxW(NULL, msg, L"Project DIVA F 2nd", MB_ICONERROR);
+    }
     return (int)code;
 }

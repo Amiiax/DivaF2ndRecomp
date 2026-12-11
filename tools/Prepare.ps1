@@ -110,10 +110,6 @@ if ($setupCode -ne 0) {
         Say "wrong-input game $errorLine. Pick your BLUS-31431 disc image (.iso) or its extracted folder."
         exit 1
     }
-    if ($errorLine -match '^install the tools above') {
-        Say 'Build tools are missing. Tick "Build tools" on the setup screen and set up again.'
-        exit 1
-    }
     if ($errorLine) { Say "Setup failed: $errorLine" } else { Say "Setup failed (exit code $setupCode)." }
     exit 1
 }
@@ -124,7 +120,7 @@ Progress 0.5 'Compiling the game'
 $last = -1.0
 $env:DIVA_KEEP_LAUNCHER = '1'    # build.cmd: leave the running DivaF2nd.exe alone
 $ErrorActionPreference = 'Continue'
-& cmd.exe /c "chcp 65001 >nul & `"$Root\build.cmd`" RelWithDebInfo" 2>&1 | ForEach-Object {
+& cmd.exe /c "chcp 65001 >nul & `"$Root\build.cmd`" Release" 2>&1 | ForEach-Object {
     $line = "$_"
     $tail.Add($line); if ($tail.Count -gt 8) { $tail.RemoveAt(0) }
     if ($line -match '^\[(\d+)/(\d+)\]') {
@@ -142,6 +138,15 @@ if ($buildCode -ne 0 -or -not (Test-Path $Exe)) {
     Say "The build failed (exit code $buildCode). The lines above say why."
     exit 1
 }
+
+# 3. Compile every shader into the cache the game uses (shadercache\ next to it), so
+# no song freezes on its first one. A failure only costs those freezes back.
+Progress 0.99 'Preparing the shaders'
+Push-Location $Root
+$ErrorActionPreference = 'Continue'
+& $Exe --prepare-shaders "$Root\shaders" 2>&1 | ForEach-Object { Say "$_" }
+$ErrorActionPreference = 'Stop'
+Pop-Location
 
 Set-Content -Path $Stamp -Value $hash -Encoding ASCII
 Progress 1 'Ready to play'

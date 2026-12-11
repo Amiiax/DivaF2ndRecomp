@@ -8,8 +8,8 @@
 #   -Key           the disc key (.dkey, 32 hex characters) of an encrypted dump, such as
 #                  a Redump ISO; the ISO is then decrypted on the way (tools\Decrypt-PS3Iso.ps1).
 #                  Ignored when the ISO is already decrypted.
-#   -InstallTools  install the missing build tools with winget
-#   -NoFfmpeg      skip FFmpeg (the game runs, its movies stay black)
+#   -InstallTools  ignored (the build tools are always private, see step 1); kept for older launchers
+#   -NoFfmpeg     skip FFmpeg (the game runs, its movies stay black)
 #   -Force         redo the lift steps even if their output already exists
 #
 # Every step is skipped when its output is already there, so the script can be
@@ -23,6 +23,11 @@ param(
 )
 $ErrorActionPreference = 'Stop'
 $ProgressPreference = 'SilentlyContinue'
+# Python's UTF-8 mode: the tools open their files without an encoding, so on
+# a Japanese, Chinese or Russian Windows they wrote with the system code page
+# (cp932...) and the lift died on the first '—' in a comment. Inherited by
+# every Python the tools start themselves.
+$env:PYTHONUTF8 = '1'
 $Root = Split-Path $PSScriptRoot -Parent
 Set-Location $Root
 
@@ -32,13 +37,51 @@ $Ps3recompCommit = 'e85647a33ce5f9391788f0e3f52ab395a7fe6a89'
 $Rpcs3Url        = 'https://github.com/RPCS3/rpcs3-binaries-win/releases/download/build-26c0f450b42c28a9fe745fdfe8ff4246543a36c5/rpcs3-v0.0.44-20683-26c0f450_win64_msvc.7z'
 $Rpcs3Sha256     = '063b656739e9997bb2b7f6aaa61c2eaead9106d2542b09dfaaa091506872a14c'
 $FfmpegUrl       = 'https://github.com/FFmpeg-Builds/FFmpeg-Builds/releases/download/autobuild-2026-10-31-12-59/ffmpeg-n9.0.2-39-g7adfbe40dc-win64-lgpl-shared-9.0.zip'
+$FfmpegSha256    = 'e907b01fa4783913151237e37df2a10fa97d99a1598a021bf59d4ae62ffed4c0'
+# A private Python (the official embeddable build) and the wheels ps3recomp's
+# tools need, in ext\python: whatever Python the PC has, or none, does not matter.
+$PyEmbedUrl      = 'https://www.python.org/ftp/python/3.12.10/python-3.12.10-embed-amd64.zip'
+$PyEmbedSha256   = '4acbed6dd1c744b0376e3b1cf57ce906f9dc9e95e68824584c8099a63025a3c3'
+$Wheels = @(
+    @('https://files.pythonhosted.org/packages/8c/b1/f4b32febb3a88f73744deb4b5c8187e5e5ed5a24fd4ee54d965ccbc569cf/pycryptodome-3.24.1-cp37-abi3-win_amd64.whl', 'c00aa444033bac0379413728e92223c7e2f2b5b85fb3e9284fee19239b6ad8a4'),
+    @('https://files.pythonhosted.org/packages/50/e6/6f06fdb6a9ed32b2f7cd9c036b92d5324112c3ef7080f2c71efc367d40dd/capstone-5.0.9-py3-none-win_amd64.whl', '732cedbbb56d42e723f14d7af6387f1454194a820b4b96b56d1e53f865ef85d0'),
+    @('https://files.pythonhosted.org/packages/b2/fb/08b3f4bf05da99aba8ffea52a558758def16e8516bc75ca94ff73587e7d3/construct-2.10.70-py3-none-any.whl', 'c80be81ef595a1a821ec69dc16099550ed22197615f4320b57cc9ce2a672cb30'),
+    @('https://files.pythonhosted.org/packages/99/55/db07de81b5c630da5cbf5c7df646580ca26dfaefa593667fc6f2fe016d2e/tabulate-0.10.0-py3-none-any.whl', 'f0b0622e567335c8fabaaa659f1b33bcb6ddfe2e496071b743aa113f8774f2d3'),
+    @('https://files.pythonhosted.org/packages/a7/03/921a3d3c75785aca9ebfbfcabfbc3a1be12e2ab5265deb026d55a5a3f83e/tqdm-4.70.1-py3-none-any.whl', 'c293e525e6fef9c20e8728fd4612df02a0aa31bb5fe91ecd93e123b1b7bffa73'),
+    @('https://files.pythonhosted.org/packages/d1/d6/3965ed04c63042e047cb6a3e6ed1a63a35087b6a609aa3a15ed8ac56c221/colorama-0.4.6-py2.py3-none-any.whl', '4f1d9991f5acc0ca119f9d443620b77f9d6b33703e51011c16baf57afb285fc6')
+)
 $Sdl2Url         = 'https://github.com/libsdl-org/SDL/releases/download/release-2.32.10/SDL2-2.32.10-win32-x64.zip'
 $Sdl2Sha256      = '6cf9706eefd0a4a06dc764007934d428afaf029fabdd408a9e646048c91e18fb'
 $FwListUrl       = 'http://fus01.ps3.update.playstation.net/update/ps3/list/us/ps3-updatelist.txt'
 
-$SevenZip = 'C:\Program Files\7-Zip\7z.exe'
-$Vcvars   = 'C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\VC\Auxiliary\Build\vcvars64.bat'
-$Py       = "$Root\.venv\Scripts\python.exe"
+# The build tools, private to this folder as in WondersBeyond / PokePark 2: each one is
+# downloaded once into toolchain\<Folder>, checked by SHA-256 and marked with a .ready
+# file holding that hash. Nothing is installed on Windows, nothing asks for admin rights,
+# and deleting toolchain\ removes them. LLVM-MinGW is clang with the MinGW-w64 headers and
+# libraries (Direct3D 12 included), so Visual Studio is not needed. Path: what goes on PATH.
+$Toolchain = @(
+    @{ Name = '7-Zip 26.06 (unpacker)'; Folder = '7zr'; Kind = 'single'; Path = '7zr'; MB = 1
+       Url = 'https://github.com/ip7z/7zip/releases/download/26.06/7zr.exe'
+       Sha256 = 'e80db2dad715a6c5adabe292d31ed54e11f4e9b99ca349827b50573b175891bc' },
+    @{ Name = '7-Zip 26.06'; Folder = '7zip'; Kind = '7z'; Path = '7zip'; MB = 2
+       Url = 'https://github.com/ip7z/7zip/releases/download/26.06/7z2606-x64.exe'
+       Sha256 = '9b697f65ecc2d9b0152f5ee96d72dde522a7827690349d9307935dacf40f42ec' },
+    @{ Name = 'Git 2.56.1 (MinGit)'; Folder = 'git'; Kind = 'zip'; Path = 'git\cmd'; MB = 40
+       Url = 'https://github.com/git-for-windows/git/releases/download/v2.56.1.windows.1/MinGit-2.56.1-64-bit.zip'
+       Sha256 = '4a92850b6e917da4fd010669b614b55dccf5b0ec333a534cc4be4700dfefdafd' },
+    @{ Name = 'CMake 4.4.3'; Folder = 'cmake'; Kind = 'zip'; Path = 'cmake\cmake-4.4.3-windows-x86_64\bin'; MB = 50
+       Url = 'https://github.com/Kitware/CMake/releases/download/v4.4.3/cmake-4.4.3-windows-x86_64.zip'
+       Sha256 = '4d52ebab7193a698651639ed80d8d04fd903358843572cf44c7fd234cb7c26ab' },
+    @{ Name = 'Ninja 1.13.2'; Folder = 'ninja'; Kind = 'zip'; Path = 'ninja'; MB = 1
+       Url = 'https://github.com/ninja-build/ninja/releases/download/v1.13.2/ninja-win.zip'
+       Sha256 = '07fc8261b42b20e71d1720b39068c2e14ffcee6396b76fb7a795fb460b78dc65' },
+    @{ Name = 'LLVM-MinGW 20261117 (clang 23)'; Folder = 'llvm-mingw'; Kind = 'zip'; Path = 'llvm-mingw\llvm-mingw-20261117-ucrt-x86_64\bin'; MB = 190
+       Url = 'https://github.com/mstorsjo/llvm-mingw/releases/download/20261117/llvm-mingw-20261117-ucrt-x86_64.zip'
+       Sha256 = '4d002e330a0f703625aa5ccbc37e96f8f824413e163bfc7336774aabd2c3a412' }
+)
+$ToolDir  = "$Root\toolchain"
+$SevenZip = "$ToolDir\7zip\7z.exe"
+$Py      = "$Root\ext\python\python.exe"
 $Tools    = "$Root\ext\ps3recomp\tools"
 $Usrdir   = "$Root\game\PS3_GAME\USRDIR"
 $Elf      = "$Usrdir\EBOOT.elf"
@@ -66,17 +109,59 @@ function Test-LogLine {
     } catch { return $false }
 }
 
+# --installfw with a path always asks "Install firmware: <path>?" (no setting
+# turns it off, and the headless mode refuses to install): the box showed up on
+# the player's screen and the setup waited for an answer. Press its Yes button
+# through UI Automation, which needs neither the focus nor the mouse.
+$script:FwConfirmed = $false
+function Confirm-Rpcs3Firmware([int] $ProcessId) {
+    if ($script:FwConfirmed) { return }   # once: the box is still found while it closes
+    try {
+        Add-Type -AssemblyName UIAutomationClient, UIAutomationTypes
+        $A = [Windows.Automation.AutomationElement]
+        $cond = New-Object Windows.Automation.AndCondition (
+            (New-Object Windows.Automation.PropertyCondition ($A::ProcessIdProperty, $ProcessId)),
+            (New-Object Windows.Automation.PropertyCondition ($A::NameProperty, 'RPCS3 Firmware Installer')))
+        $dlg = $A::RootElement.FindFirst([Windows.Automation.TreeScope]::Children, $cond)
+        if (-not $dlg) { return }
+        $buttons = $dlg.FindAll([Windows.Automation.TreeScope]::Descendants,
+            (New-Object Windows.Automation.PropertyCondition ($A::ControlTypeProperty, [Windows.Automation.ControlType]::Button)))
+        foreach ($b in $buttons) {
+            if ($b.Current.Name -match '^&?Yes$') {
+                $b.GetCurrentPattern([Windows.Automation.InvokePattern]::Pattern).Invoke()
+                $script:FwConfirmed = $true
+                Write-Host '   confirmed the firmware install'
+                return
+            }
+        }
+    } catch { }
+}
+
 # RPCS3 is a GUI program: run it hidden and wait for it. --decrypt exits on its
 # own; --installfw stays open afterwards (it boots the firmware to precompile
 # it), so with -DoneLine we watch its log for that line and close it ourselves.
 function Invoke-Rpcs3 {
     param([string] $Switch, [string] $Path, [string] $DoneLine = '')
-    Get-Process rpcs3 -ErrorAction SilentlyContinue | Stop-Process -Force
+    # Only our own hidden copy: a player's RPCS3 elsewhere is left alone.
+    Get-Process rpcs3 -ErrorAction SilentlyContinue | Where-Object { $_.Path -eq $Rpcs3 } | Stop-Process -Force
+    # A fresh RPCS3 shows its Welcome dialog before doing anything: hidden, nobody
+    # can close it and --installfw waited forever. Turn it off (and the PUP
+    # "Success" box) in its GUI settings (rpcs3qt/gui_settings.h) first.
+    $gui = "$Root\ext\rpcs3\GuiConfigs\CurrentSettings.ini"
+    if (-not (Test-Path $gui) -or -not (Select-String -Path $gui -Pattern '^infoBoxEnabledWelcome=false' -Quiet)) {
+        New-Item -ItemType Directory -Force (Split-Path $gui) | Out-Null
+        $ini = if (Test-Path $gui) { (Get-Content $gui -Raw) -replace '(?m)^infoBox(EnabledWelcome|EnabledInstallPUP)=.*\r?\n', '' } else { '' }
+        $keys = "infoBoxEnabledWelcome=false`r`ninfoBoxEnabledInstallPUP=false`r`n"
+        if ($ini -match '(?m)^\[main_window\]\r?\n') { $ini = $ini -replace '(?m)^\[main_window\]\r?\n', "[main_window]`r`n$keys" }
+        else { $ini += "`r`n[main_window]`r`n$keys" }
+        Set-Content $gui $ini -Encoding ASCII -NoNewline
+    }
     $log = "$Root\ext\rpcs3\log\RPCS3.log"
     Remove-Item $log -ErrorAction SilentlyContinue
     $p = Start-Process -FilePath $Rpcs3 -ArgumentList $Switch, "`"$Path`"" -PassThru -WindowStyle Hidden
     $deadline = (Get-Date).AddMinutes(15)
     while (-not $p.HasExited) {
+        if ($Switch -eq '--installfw') { Confirm-Rpcs3Firmware $p.Id }
         if ($DoneLine -and (Test-LogLine $log $DoneLine)) {
             Start-Sleep -Seconds 2
             Stop-Process -Id $p.Id -Force -ErrorAction SilentlyContinue
@@ -94,43 +179,59 @@ function Invoke-Rpcs3 {
 }
 
 function Get-Download {
-    param([string] $Url, [string] $Out)
-    if (Test-Path $Out) { return }
-    Write-Host "   downloading $Url"
-    Invoke-WebRequest -UseBasicParsing $Url -OutFile "$Out.part"
-    Move-Item "$Out.part" $Out
+    param([string] $Url, [string] $Out, [string] $Sha256 = '')
+    if (-not (Test-Path $Out)) {
+        Write-Host "   downloading $Url"
+        Invoke-WebRequest -UseBasicParsing $Url -OutFile "$Out.part"
+        Move-Item "$Out.part" $Out
+    }
+    if ($Sha256) {
+        $got = (Get-FileHash $Out -Algorithm SHA256).Hash
+        if ($got -ine $Sha256) { Remove-Item $Out; Fail "$(Split-Path $Out -Leaf): SHA-256 mismatch ($got), download it again" }
+    }
+}
+
+# The first bytes of a file, without reading the whole of it (EBOOT.BIN is tens of MB).
+function Get-Magic {
+    param([string] $Path)
+    $fs = [IO.File]::OpenRead($Path)
+    try { $b = New-Object byte[] 3; [void]$fs.Read($b, 0, 3); return [Text.Encoding]::ASCII.GetString($b) } finally { $fs.Dispose() }
 }
 
 # ---------------------------------------------------------------------------
-Step '1/10 Build tools'
-$winget = @(
-    @{ Id = 'Git.Git';            Test = { Get-Command git -ErrorAction SilentlyContinue } },
-    @{ Id = 'Python.Python.3.12'; Test = { (Get-Command py -ErrorAction SilentlyContinue) -or (Test-Path "$env:LOCALAPPDATA\Programs\Python\Python312\python.exe") } },
-    @{ Id = 'Kitware.CMake';      Test = { (Test-Path 'C:\Program Files\CMake\bin\cmake.exe') -or (Get-Command cmake -ErrorAction SilentlyContinue) } },
-    @{ Id = 'Ninja-build.Ninja';  Test = { (Get-Command ninja -ErrorAction SilentlyContinue) -or (Test-Path "$env:LOCALAPPDATA\Microsoft\WinGet\Links\ninja.exe") } },
-    @{ Id = 'LLVM.LLVM';          Test = { Test-Path 'C:\Program Files\LLVM\bin\clang-cl.exe' } },
-    @{ Id = '7zip.7zip';          Test = { Test-Path $SevenZip } },
-    @{ Id = 'Microsoft.VisualStudio.2022.BuildTools'; Test = { Test-Path $Vcvars }
-       Override = '--quiet --wait --norestart --nocache --add Microsoft.VisualStudio.Workload.VCTools --add Microsoft.VisualStudio.Component.VC.Tools.x86.x64 --add Microsoft.VisualStudio.Component.Windows11SDK.22621 --includeRecommended' }
-)
-$missing = @($winget | Where-Object { -not (& $_.Test) })
-foreach ($t in $missing) {
-    if (-not $InstallTools) { Write-Host "   missing: $($t.Id)" -ForegroundColor Yellow; continue }
-    Write-Host "   installing $($t.Id)"
-    $wargs = @('install', '--id', $t.Id, '-e', '--silent', '--accept-package-agreements', '--accept-source-agreements')
-    if ($t.Override) { $wargs += @('--override', $t.Override) }
-    & winget @wargs
+Step '1/10 Build tools (private copy in toolchain\)'
+$downloads = "$Root\downloads"
+Add-Type -AssemblyName System.IO.Compression.FileSystem
+foreach ($t in $Toolchain) {
+    $folder = "$ToolDir\$($t.Folder)"
+    if ((Test-Path "$folder\.ready") -and (Get-Content "$folder\.ready" -Raw).Trim() -eq $t.Sha256) { Skip $t.Name; continue }
+    New-Item -ItemType Directory -Force $downloads | Out-Null
+    $file = "$downloads\$(Split-Path $t.Url -Leaf)"
+    if (-not ((Test-Path $file) -and (Get-FileHash $file -Algorithm SHA256).Hash -ieq $t.Sha256)) {
+        Write-Host "   downloading $($t.Name) ($($t.MB) MB)"
+        # curl.exe ships with Windows 10 and 11: resumes and retries, and is much faster than Invoke-WebRequest.
+        & "$env:SystemRoot\System32\curl.exe" -fsSL --retry 3 --retry-all-errors -C - -o "$file.part" $t.Url
+        if ($LASTEXITCODE -ne 0) { Remove-Item "$file.part" -ErrorAction SilentlyContinue; Fail "downloading $($t.Name) failed (curl exit code $LASTEXITCODE): check the internet connection and rerun" }
+        if ((Get-FileHash "$file.part" -Algorithm SHA256).Hash -ine $t.Sha256) { Remove-Item "$file.part"; Fail "$($t.Name): SHA-256 mismatch, rerun to download it again" }
+        Move-Item -Force "$file.part" $file
+    }
+    if (Test-Path $folder) { Remove-Item -Recurse -Force $folder }
+    New-Item -ItemType Directory -Force $folder | Out-Null
+    switch ($t.Kind) {
+        'single' { Copy-Item $file $folder }
+        'zip'    { [IO.Compression.ZipFile]::ExtractToDirectory($file, $folder) }
+        # The 7-Zip installer is itself a 7z archive: the console 7zr.exe unpacks it, nothing runs.
+        '7z'     { Invoke-Native "$ToolDir\7zr\7zr.exe" @('x', $file, "-o$folder", '-y') | Out-Null }
+    }
+    Set-Content "$folder\.ready" $t.Sha256 -Encoding ASCII
+    Remove-Item $file
+    Write-Host "   $($t.Name) ready"
 }
-if ($missing.Count -and -not $InstallTools) {
-    Fail 'install the tools above (or rerun with -InstallTools), then open a new terminal and rerun'
-}
-if ($missing.Count) {
-    # Pick up PATH changes from the installers.
-    $env:Path = [Environment]::GetEnvironmentVariable('Path', 'Machine') + ';' + [Environment]::GetEnvironmentVariable('Path', 'User')
-    $still = @($winget | Where-Object { -not (& $_.Test) } | ForEach-Object { $_.Id })
-    if ($still.Count) { Fail "still missing after winget: $($still -join ', ') (open a new terminal and rerun)" }
-}
-if (-not $missing.Count) { Skip 'all tools present' }
+if (Test-Path $downloads) { Remove-Item -Recurse -Force $downloads -ErrorAction SilentlyContinue }
+# build.cmd reads the same PATH from here, so the versions live in this table only.
+$toolPath = ($Toolchain | ForEach-Object { "$ToolDir\$($_.Path)" }) -join ';'
+Set-Content "$ToolDir\path.txt" $toolPath -Encoding ASCII
+$env:Path = "$toolPath;$env:Path"
 
 # ---------------------------------------------------------------------------
 Step '2/10 ps3recomp (pinned commit + the port''s runtime patches)'
@@ -154,13 +255,31 @@ if ($LASTEXITCODE -eq 0) {
 }
 
 # ---------------------------------------------------------------------------
-Step '3/10 Python environment'
-if (-not (Test-Path $Py)) {
-    $base = "$env:LOCALAPPDATA\Programs\Python\Python312\python.exe"
-    if (Test-Path $base) { Invoke-Native $base @('-m', 'venv', "$Root\.venv") }
-    else { Invoke-Native py @('-3.12', '-m', 'venv', "$Root\.venv") }
-    Invoke-Py @('-m', 'pip', 'install', '-q', '-r', "$sdk\requirements.txt")
-} else { Skip '.venv' }
+Step '3/10 Python (private copy in ext\python)'
+$pyDir = "$Root\ext\python"
+$pyDone = "$pyDir\ready.txt"
+if (-not (Test-Path $pyDone) -or (Get-Content $pyDone -Raw).Trim() -ne $PyEmbedSha256) {
+    if (Test-Path $pyDir) { Remove-Item -Recurse -Force $pyDir }
+    New-Item -ItemType Directory -Force "$Root\ext\dl" | Out-Null
+    Add-Type -AssemblyName System.IO.Compression.FileSystem
+    $zip = "$Root\ext\dl\python-embed.zip"
+    Get-Download $PyEmbedUrl $zip $PyEmbedSha256
+    [IO.Compression.ZipFile]::ExtractToDirectory($zip, $pyDir)
+    # A wheel is a zip: unpacking it into site-packages is installing it.
+    foreach ($w in $Wheels) {
+        $whl = "$Root\ext\dl\$(Split-Path $w[0] -Leaf)"
+        Get-Download $w[0] $whl $w[1]
+        [IO.Compression.ZipFile]::ExtractToDirectory($whl, "$pyDir\Lib\site-packages")
+    }
+    Set-Content $pyDone $PyEmbedSha256 -Encoding ASCII
+    Remove-Item -Recurse -Force "$Root\ext\dl"
+} else { Skip 'ext\python' }
+# The embeddable build only sees what its ._pth lists, NOT the running script's
+# own folder: ps3recomp's tools import their neighbours (build_spu_workloads.py
+# -> spu_program_pipeline), so both tool folders are listed. Paths are relative
+# to the ._pth. Written every run, so an older ext\python gets it too.
+Set-Content "$pyDir\python312._pth" "python312.zip`r`n.`r`nLib\site-packages`r`n..\ps3recomp\tools`r`n..\..\tools`r`nimport site" -Encoding ASCII
+Invoke-Py @('-c', 'import Crypto.Cipher.AES, capstone, construct, tabulate, tqdm, spu_program_pipeline')
 
 # ---------------------------------------------------------------------------
 Step '4/10 Game files (game\)'
@@ -168,8 +287,7 @@ Step '4/10 Game files (game\)'
 $copying = "$Root\game.incomplete"
 if ((Test-Path $copying) -and (Test-Path "$Root\game")) { Remove-Item -Recurse -Force "$Root\game" }
 # An encrypted copy left by an earlier run without its key: extract it again.
-if ($Key -and $Iso -and (Test-Path "$Usrdir\EBOOT.BIN") -and
-    [Text.Encoding]::ASCII.GetString([IO.File]::ReadAllBytes("$Usrdir\EBOOT.BIN")[0..2]) -ne 'SCE') {
+if ($Key -and $Iso -and (Test-Path "$Usrdir\EBOOT.BIN") -and (Get-Magic "$Usrdir\EBOOT.BIN") -ne 'SCE') {
     Remove-Item -Recurse -Force "$Root\game"
 }
 if (-not (Test-Path "$Usrdir\EBOOT.BIN")) {
@@ -184,29 +302,37 @@ if (-not (Test-Path "$Usrdir\EBOOT.BIN")) {
         robocopy $src "$Root\game" /E /NFL /NDL /NJH /NJS /NP | Out-Null
         if ($LASTEXITCODE -ge 8) { Fail "copying $src failed (robocopy exit code $LASTEXITCODE)" }
     } else {
-        # 7-Zip reports a harmless "Headers Error" on PS3 discs (exit code 2).
-        & $SevenZip x $Iso "-o$Root\game" -y | Out-Null
-        # An encrypted dump (Redump): decrypt it with its disc key, then extract that.
-        $eboot = "$Usrdir\EBOOT.BIN"
-        if ($Key -and (Test-Path $eboot) -and
-            [Text.Encoding]::ASCII.GetString([IO.File]::ReadAllBytes($eboot)[0..2]) -ne 'SCE') {
-            if (-not (Test-Path $Key -PathType Leaf)) { Fail "disc key not found: $Key" }
-            Write-Host '   the ISO is encrypted: decrypting it with its disc key'
-            Remove-Item -Recurse -Force "$Root\game"
-            $dec = "$Root\game.dec.iso"
-            try {
-                & "$PSScriptRoot\Decrypt-PS3Iso.ps1" -Iso $Iso -Key $Key -Out $dec | ForEach-Object { Write-Host "   $_" }
-            } catch { Remove-Item $dec -ErrorAction SilentlyContinue; Fail "decrypting the ISO failed: $($_.Exception.Message)" }
-            & $SevenZip x $dec "-o$Root\game" -y | Out-Null
-            Remove-Item $dec
+        # An encrypted dump (Redump) is decrypted with its disc key first. Only
+        # EBOOT.BIN is extracted to find out, not the whole 5 GB disc twice.
+        $src = $Iso
+        $dec = "$Root\game.dec.iso"
+        if ($Key) {
+            if (-not (Test-Path $Key -PathType Leaf)) { Remove-Item $copying; Fail "disc key not found: $Key" }
+            $probe = "$Root\game.probe"
+            if (Test-Path $probe) { Remove-Item -Recurse -Force $probe }
+            & $SevenZip x $Iso "-o$probe" 'PS3_GAME\USRDIR\EBOOT.BIN' -y | Out-Null
+            $probeEboot = "$probe\PS3_GAME\USRDIR\EBOOT.BIN"
+            $encrypted = (Test-Path $probeEboot) -and (Get-Magic $probeEboot) -ne 'SCE'
+            Remove-Item -Recurse -Force $probe -ErrorAction SilentlyContinue
+            if ($encrypted) {
+                Write-Host '   the ISO is encrypted: decrypting it with its disc key'
+                try {
+                    & "$PSScriptRoot\Decrypt-PS3Iso.ps1" -Iso $Iso -Key $Key -Out $dec | ForEach-Object { Write-Host "   $_" }
+                } catch { Remove-Item $dec -ErrorAction SilentlyContinue; Fail "decrypting the ISO failed: $($_.Exception.Message)" }
+                $src = $dec
+            }
         }
+        # 7-Zip reports a harmless "Headers Error" on PS3 discs (exit code 2);
+        # a real failure shows as a missing EBOOT.BIN just below.
+        & $SevenZip x $src "-o$Root\game" -y | Out-Null
+        if ($src -eq $dec) { Remove-Item $dec }
     }
     Remove-Item $copying
     if (-not (Test-Path "$Usrdir\EBOOT.BIN")) { Fail 'no PS3_GAME\USRDIR\EBOOT.BIN in the ISO' }
     $sfo = [Text.Encoding]::ASCII.GetString([IO.File]::ReadAllBytes("$Root\game\PS3_GAME\PARAM.SFO"))
     if ($sfo -notmatch 'BLUS31431') { Write-Host '   warning: this is not BLUS-31431; the port only supports that release' -ForegroundColor Yellow }
 } else { Skip 'game\' }
-$magic = [Text.Encoding]::ASCII.GetString([IO.File]::ReadAllBytes("$Usrdir\EBOOT.BIN")[0..2])
+$magic = Get-Magic "$Usrdir\EBOOT.BIN"
 if ($magic -ne 'SCE') {
     if ($Key) { Remove-Item -Recurse -Force "$Root\game"; Fail 'EBOOT.BIN is still disc-encrypted: the disc key does not match this ISO' }
     Fail 'EBOOT.BIN is still disc-encrypted: rerun with -Key <the disc''s .dkey>'
@@ -251,7 +377,12 @@ if (-not (Test-Path $Libsre)) {
 # ---------------------------------------------------------------------------
 Step '8/10 Lift the game''s PPU code (port\recompiled, ~200 MB of C++)'
 $recomp = "$Root\port\recompiled"
-if ($Force -or -not (Test-Path "$recomp\ppu_recomp.h") -or (Test-Path "$recomp.incomplete")) {
+# .chunk-lines marks a lift made with the 50k-line chunks: a lift from an older
+# release (600k-line, ~40 MB files) is redone, or build.cmd's parallel jobs,
+# sized for the small chunks, would run out of memory on it.
+$chunkMark = "$recomp\.chunk-lines"
+$chunkOk = (Test-Path $chunkMark) -and (Get-Content $chunkMark -Raw).Trim() -eq '50000'
+if ($Force -or -not $chunkOk -or -not (Test-Path "$recomp\ppu_recomp.h") -or (Test-Path "$recomp.incomplete")) {
     New-Item -ItemType File -Force "$recomp.incomplete" | Out-Null
     New-Item -ItemType Directory -Force "$Root\analysis" | Out-Null
     Invoke-Py @("$Tools\ppu_loader.py", $Elf, '-o', "$Root\analysis")
@@ -259,7 +390,12 @@ if ($Force -or -not (Test-Path "$recomp\ppu_recomp.h") -or (Test-Path "$recomp.i
                 '--output', "$Root\analysis\functions.json")
     if (Test-Path $recomp) { Remove-Item -Recurse -Force $recomp }
     Invoke-Py @("$Tools\ppu_lifter.py", $Elf, '--functions', "$Root\analysis\functions.json",
-                '--hle-stubs', "$Root\analysis\EBOOT.imports.json", '--output', $recomp)
+                '--hle-stubs', "$Root\analysis\EBOOT.imports.json", '--output', $recomp,
+                # 50k-line chunks (about 3 MB, as in Age of Calamity) instead of the
+                # lifter's 600k: small files spread over every core and each compile
+                # job stays small, so the build is fast and 8 GB machines can build.
+                '--chunk-lines', '50000')
+    Set-Content $chunkMark '50000' -Encoding ASCII
     Remove-Item "$recomp.incomplete"
 } else { Skip 'port\recompiled' }
 # Idempotent: renames the functions port\game_hooks.cpp overrides.
@@ -294,7 +430,7 @@ if ($NoFfmpeg) {
     Write-Host '   FFmpeg skipped (-NoFfmpeg): movies will stay black'
 } elseif (-not (Test-Path "$Root\ext\ffmpeg\include\libavcodec")) {
     $zip = "$Root\ext\ffmpeg.zip"
-    Get-Download $FfmpegUrl $zip
+    Get-Download $FfmpegUrl $zip $FfmpegSha256
     $tmp = "$Root\ext\ffmpeg.tmp"
     if (Test-Path $tmp) { Remove-Item -Recurse -Force $tmp }
     Invoke-Native $SevenZip @('x', $zip, "-o$tmp", '-y')
@@ -314,5 +450,13 @@ if (-not (Test-Path "$Root\ext\sdl2\SDL2.dll")) {
     Expand-Archive $zip -DestinationPath "$Root\ext\sdl2" -Force
     Remove-Item $zip
 } else { Skip 'ext\sdl2' }
+
+# The game's shaders, as the GPU is given them (shaders\): the game compiles them all
+# into its shader cache once (tools\Prepare.ps1 at setup, else on its first start),
+# so no song freezes the first time it meets one.
+if ($Force -or -not (Test-Path "$Root\shaders\vp_*.bin")) {
+    if (Test-Path "$Root\shaders") { Remove-Item -Recurse -Force "$Root\shaders" }
+    Invoke-Py @("$Root\tools\extract_shaders.py", "$Root\game\PS3_GAME\USRDIR\rom\shader_ps3.farc", "$Root\shaders")
+} else { Skip 'shaders' }
 
 Write-Host "`nSetup complete. Next: build.cmd, then run.cmd" -ForegroundColor Green

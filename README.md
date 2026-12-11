@@ -33,12 +33,13 @@ and compiled into a native Windows program, with the PS3 system libraries reimpl
 ## Status
 
 - **Native code**: about 20,600 PPU functions recompiled to C. The game's two small SPU programs still run in ps3recomp's SPU interpreter.
-- **Direct3D 12 renderer**: RSX command stream, vertex and fragment programs translated to HLSL at run time, with a disk cache of compiled shaders (`shadercache/`).
+- **Direct3D 12 renderer**: RSX command stream, vertex and fragment programs translated to HLSL at run time, with a disk cache of compiled shaders (`shadercache/`). Every shader of the game is compiled into it at setup (or on the first start), so songs do not freeze the first time they meet one.
 - **Playable**: title screen, save creation, Home menu, song select, rhythm game with notes and HUD, result screen.
 - **Audio**: music and sound effects through WASAPI.
 - **Movies**: H.264 decoding through FFmpeg (LGPL, loaded at run time).
 - **Input**: Xbox (XInput) and PlayStation controllers (DualShock 4, DualSense, through SDL2), keyboard.
-- **Display**: windowed (several sizes) or borderless fullscreen, VSync, FPS counter, all from the in-game [options menu](#options-menu-f1).
+- **Display**: rendered at 1080p by default (720p to 4K), windowed (several sizes) or borderless fullscreen, VSync, FPS counter, all from the in-game [options menu](#options-menu-f1).
+- **Extras**: [mods](#mods), optional [HD textures](#hd-textures), <kbd>F12</kbd> screenshots, automatic save backups.
 
 | Area | State |
 | --- | --- |
@@ -46,16 +47,18 @@ and compiled into a native Windows program, with the PS3 system libraries reimpl
 | Rhythm game | Works |
 | 60 fps | On by default, holds 60 fps on the tested songs. 30 fps (the original rate) in the options menu |
 | Lighting, stages, PV backgrounds | Work |
-| 3D characters | Work (drawn double-sided as a workaround) |
-| Opening movie, PV movies | Play |
+| 3D characters | Work |
+| Opening movie, PV movies | Play (no dropped pictures) |
+| End credits | Same length as at 30 fps, scrolling at 60 fps |
 | Home menu, effects | Work (cube icons, rings, glitter particles) |
-| Options menu (F1) | Works: controller, keyboard and mouse, pauses the game |
+| Options menu (F1) | Works: controller, keyboard and mouse; the game keeps running |
 
 ### Known limitations
 
-- The image is rendered at the game's 1280x720 and scaled to the window. Rendering at 1920x1080 is planned as an option.
 - Online features (PSN, sharing edits) are not available: the services are gone.
-- The end credits may scroll faster than on the console.
+- Downloadable content is not supported yet.
+- At 60 fps a few short effects may still run faster than at 30 fps; press <kbd>F8</kbd> when you see one (see the FAQ).
+- 120 fps is experimental: some menu decorations run faster than they should (see the FAQ).
 
 <br>
 
@@ -63,14 +66,32 @@ and compiled into a native Windows program, with the PS3 system libraries reimpl
 
 The build turns **your** copy of the game into source code on your machine, then compiles it.
 
+### With the setup (easiest)
+
+1. Download the latest release zip from [Releases](https://github.com/Amiiax/DivaF2ndRecomp/releases) and extract it
+   to a short path, such as `C:\DivaF2ndRecomp`.
+2. Start **`DivaF2nd Setup.exe`**.
+3. Pick your BLUS-31431 disc image (or its extracted folder), and its `.dkey` if the image is encrypted. Each file
+   is checked as you pick it.
+4. Press **Install**. The setup downloads its own build tools into the folder (nothing is installed on
+   Windows, no admin prompt), prepares the game and compiles it; the
+   steps and a progress bar show where it is. When it is done, press **Play** (a desktop shortcut is made too).
+
+If it stops, press **Install** again: it picks up where it stopped. **Report a problem...** makes a zip with the
+logs to attach to an issue.
+
+> **Windows says it "protected your PC"?** The setup is not signed: click *More info*, then *Run anyway*.
+
+### In a terminal
+
 In PowerShell, from the repository root:
 
 ```bat
-powershell -ExecutionPolicy Bypass -File tools\Setup.ps1 -Iso <your BLUS-31431 dump> -InstallTools
+powershell -ExecutionPolicy Bypass -File tools\Setup.ps1 -Iso <your BLUS-31431 dump>
 build.cmd
 ```
 
-`tools\Setup.ps1` installs the missing tools with winget and extracts your disc. It downloads
+`tools\Setup.ps1` downloads its build tools into `toolchain\` and extracts your disc. It downloads
 RPCS3 (used as a decryption tool only) and Sony's official PS3 system update, then generates
 the port's sources from your game and firmware. Each finished step is skipped, so you can
 rerun it after a failure. [docs/BUILDING.md](docs/BUILDING.md) explains each step.
@@ -79,8 +100,10 @@ rerun it after a failure. [docs/BUILDING.md](docs/BUILDING.md) explains each ste
 
 - **System**: Windows 10 or 11, 64-bit.
 - **Graphics**: a Direct3D 12 GPU.
-- **Memory**: 16 GB. The recompiled sources are large; the build runs two compile jobs at a time by default (`BUILD_JOBS`).
-- **Tools**: Visual Studio 2022 Build Tools, LLVM (clang-cl), CMake, Ninja, Python 3.12, 7-Zip.
+- **Memory**: 8 GB is enough. The build runs as many compile jobs as the memory and the CPU allow (about 3 minutes
+  and 3.3 GB on a 16-thread CPU); `BUILD_JOBS` overrides it.
+- **Tools**: none to install. The setup downloads its own (LLVM-MinGW clang, CMake, Ninja, Git, 7-Zip, Python)
+  into the folder, about 300 MB; no Visual Studio, no admin rights. Delete `toolchain\` to remove them.
 - **Disk space**: about 5 GB for the extracted game, 1.3 GB for the build.
 - **Game**: a dump of BLUS-31431 (`.iso`), or its extracted folder (the one holding `PS3_GAME`).
   An encrypted `.iso` (a Redump dump, for one) also needs its disc key: add `-Key <the .dkey file>`.
@@ -94,10 +117,10 @@ game up: pick your BLUS-31431 copy (and its `.dkey` if the image is encrypted), 
 which runs `tools\Prepare.ps1`) does the same as `tools\Setup.ps1` and `build.cmd`, then Play starts the game.
 The settings of the options menu and the keyboard layout are on the game's page.
 
-- **Windows only.** The setup step installs Windows build tools with winget; it was not tried through Proton.
+- **Windows only.** The setup step uses Windows build tools; it was not tried through Proton.
 - Under RecompLauncher, settings, keys, saves, the shader cache and `logs\run.log` go in the launcher's
   data folder (`recompdata`) instead of the repository root. Run by hand, nothing changes.
-- The first setup takes an hour or more and about 8 GB. A new release builds again, reusing the game files
+- The first setup takes about 10 minutes (downloads, then a 3-minute build on a recent CPU) and about 8 GB of disk. A new release builds again, reusing the game files
   and the lifted code, so your copy is not asked for again.
 
 <br>
@@ -114,21 +137,57 @@ game straight away with the right settings and no console window, and writes the
 The settings are kept in `settings.ini` and the keyboard layout in `keys.ini`, both at the repository root.
 Change them from the options menu rather than by hand.
 
+Saves are in `gamedata\dev_hdd0\home\00000001\savedata`. Each start, if they changed, a copy goes to
+`gamedata\backups\savedata_<date>_<time>` first (the 5 newest are kept; `DIVA_SAVE_BACKUPS=<n>` changes that,
+`0` turns it off). To go back to one, copy its contents over the `savedata` folder while the game is closed.
+
 <br>
 
 ## Options menu (F1)
 
 Press <kbd>F1</kbd> in the game: the menu slides in from the right, in the style of the song selection,
-and the game pauses until it is closed. It works with a controller (d-pad or left stick, **Cross** to
+and the game keeps running (so volume changes are heard at once). It works with a controller (d-pad or left stick, **Cross** to
 change, **Circle** to close, **L1 / R1** for the tabs), the keyboard (arrows, <kbd>Enter</kbd>,
-<kbd>Esc</kbd>, <kbd>PgUp</kbd> / <kbd>PgDn</kbd>) or the mouse. Changes apply at once and are saved.
+<kbd>Esc</kbd>, <kbd>PgUp</kbd> / <kbd>PgDn</kbd>) or the mouse. Changes apply at once and are saved, except the
+ones marked **RESTART**, which apply the next time the game starts.
 
 | Tab | Settings |
 | --- | --- |
-| △ Display | Display mode (windowed / fullscreen), window size (1280x720 to 2560x1440), VSync, FPS counter |
-| ○ Game | Frame rate (60 fps / 30 fps, applies at the next start), pause when the window is in the background |
+| △ Display | Display mode (windowed / fullscreen), window size, render resolution (720p to 4K), VSync (Off / On / Smooth), FPS counter, texture filtering (up to 16x anisotropic), HD textures (coming soon), aspect ratio (16:9 or stretch) |
+| ○ Game | Frame rate (60 fps / 30 fps / 120 fps experimental), pause in background, skip the start-up logos (RESTART), your birthday (celebrated in the DIVA Room), open the screenshots or save backups folder |
 | × Audio | Master volume, mute when the window is in the background |
-| □ Controls | Keyboard key of each PS3 button (press Cross, then the new key), reset to defaults |
+| □ Controls | Controller vibration, keyboard key of each PS3 button (press Cross, then the new key), reset to defaults |
+| ◇ Mods | Each mod on or off (RESTART), open the `mods` folder |
+
+<br>
+
+## Mods
+
+Put each mod in its own folder under **`mods\`** at the repository root (next to `settings.ini`),
+laid out like the game's `rom` folder. Mods load in name order, and a later one wins over an earlier
+one for the same file. A folder whose name starts with `_` is turned off.
+
+- Files at the top of a mod (`mods\MyMod\aet_adv_cmn.farc`, `pv_001.dsc`...) replace the files of the
+  same name inside `rom\data.psarc`, where nearly all the game's data lives, or are added to it.
+  The game reads that archive itself, so a modded copy is built once in `mods\.cache\` (about 3 GB,
+  a few seconds) and rebuilt only when the mods change.
+- Files in sub-folders replace the loose files at the same place under `rom\`
+  (`mods\MyMod\sound\bgm\opening.ogg`, `mods\MyMod\movie\...`).
+
+The game files are never changed: delete or rename the mod folder to go back.
+Set `DIVA_MODS=0` to start without mods.
+
+<br>
+
+## HD textures
+
+HD textures are coming in a later version: both lines of the Display tab show **SOON** and none are
+used for now, even if you made some before. They are 2x copies of the game's textures, made from your own
+game files (`PS3_HD_TEXTURES=<folder>` still loads them, for testing). The copies are
+made on your graphics card with Real-ESRGAN and stored in **`hd_textures\`** (about 2 GB for all of
+them); the first run downloads Real-ESRGAN and texconv into `toolchain\`. It takes a while, runs at
+low priority and pauses now and then, so the PC stays usable.
+From a terminal: `ext\python\python.exe tools\hd_textures.py --what ui` (menus and interface only) or `--what all`.
 
 <br>
 
@@ -157,9 +216,10 @@ options menu (Controls tab).
 <table>
 <tr><th>Key</th><th>Action</th></tr>
 <tr><td><kbd>F1</kbd></td><td>Options menu</td></tr>
-<tr><td><kbd>F11</kbd> or <kbd>Alt</kbd>+<kbd>Enter</kbd></td><td>Windowed / fullscreen</td></tr>
+<tr><td><kbd>F11</kbd> or <kbd>Alt</kbd>+<kbd>Enter</kbd></td><td>Windowed / fullscreen (kept for the next start)</td></tr>
 <tr><td><kbd>F8</kbd></td><td>Mark an animation that looks wrong (see the FAQ)</td></tr>
-<tr><td><kbd>Esc</kbd></td><td>Quit the game (closes the options menu when it is open)</td></tr>
+<tr><td><kbd>F12</kbd></td><td>Screenshot (PNG in the <code>screenshots</code> folder)</td></tr>
+<tr><td><kbd>Esc</kbd></td><td>Closes the options menu (it does not quit the game: use the window's close button or <kbd>Alt</kbd>+<kbd>F4</kbd>)</td></tr>
 </table>
 
 <br>
@@ -191,7 +251,19 @@ No. The game's code is compiled to native x64 ahead of time. The PS3 operating s
 <summary><b>Fullscreen or 1920x1080 does not look sharper.</b></summary>
 <br>
 
-The game draws its image at 1280x720, as on the PS3, and the port scales it to the window. Rendering at a higher resolution is planned.
+The image is drawn at the **Render resolution** of the options menu (Display tab, 1080p by default, up to 4K;
+applies at once), then scaled to the window. A window that does not fit the screen with its title bar
+is made smaller by Windows, which blurs it a little: use fullscreen or a smaller window size. Menu text keeps the
+sharpness of the game's own textures, made for 720p.
+</details>
+
+<details>
+<summary><b>Can it run above 60 fps?</b></summary>
+<br>
+
+As an experiment: choose **120 fps (experimental)** for the frame rate (options menu, Game tab, or
+RecompLauncher); it applies at once. Songs, characters and menus keep their speed, but some menu decorations run
+faster than they should, and the end credits play at 60 fps. On a 120 Hz (or faster) screen any VSync setting works. On a slower screen (60, 85, 100 Hz...) pick **VSync: Smooth**: the game runs at 120 and the screen shows its newest frame at each refresh, without tearing (VSync Off works too, but may tear). With VSync On the game stays at 60 fps there.
 </details>
 
 <details>
@@ -205,7 +277,7 @@ Delete `settings.ini` at the repository root (and `keys.ini` for the keyboard la
 <summary><b>My PC shut down while the game was running.</b></summary>
 <br>
 
-`DivaF2nd.exe` and `run.cmd` run the game inside a job object limited to 50 % of the CPU (`PS3_CPU_CAP`) and 6 GB of memory (`PS3_MEM_CAP_MB`), at below-normal priority. This was added after a laptop powered off twice during development. Keep those limits unless you know your machine handles the load.
+`DivaF2nd.exe` and `run.cmd` run the game inside a job object limited to 50 % of the CPU (`PS3_CPU_CAP`; at least 4 threads, so no limit on a PC with 4 or fewer) and 6 GB of memory (`PS3_MEM_CAP_MB`), at below-normal priority. This was added after a laptop powered off twice during development. Keep those limits unless you know your machine handles the load.
 </details>
 
 <details>

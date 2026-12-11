@@ -26,6 +26,9 @@ HOOKS = [
     "func_0029C368",  # 2D (AET) time step: 60 fps skips loop ends 30 fps never shows
     "func_0047A9A0",  # motion speed set-and-apply (trace, DIVA_MOTION_TRACE)
     "func_0047A980",  # requested motion speed (trace, DIVA_MOTION_TRACE)
+    "func_005CDF98",  # start-up logos: skip them (options menu)
+    "func_000D03D4",  # DIVA Room birthdays: the player's date (options menu)
+    "func_000964A0",  # credits Ctrl: half steps at 60 fps
 ]
 
 

@@ -1,25 +1,38 @@
 @echo off
-rem Configure and build the Project Diva F 2nd port with clang-cl + Ninja.
+rem Configure and build the Project Diva F 2nd port with clang (LLVM-MinGW) + Ninja,
+rem all from the private toolchain\ that tools\Setup.ps1 downloads: no Visual Studio.
 rem Usage: build.cmd [Release|RelWithDebInfo|Debug]
 setlocal
 set CONFIG=%1
-if "%CONFIG%"=="" set CONFIG=RelWithDebInfo
+if "%CONFIG%"=="" set CONFIG=Release
 set ROOT=%~dp0
-call "C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\VC\Auxiliary\Build\vcvars64.bat" >nul || exit /b 1
-set PATH=C:\Program Files\LLVM\bin;C:\Program Files\CMake\bin;%LOCALAPPDATA%\Microsoft\WinGet\Links;%ROOT%.venv\Scripts;%PATH%
+if not exist "%ROOT%toolchain\path.txt" (echo The build tools are missing: run tools\Setup.ps1 first. & exit /b 1)
+set /p TOOLPATH=<"%ROOT%toolchain\path.txt"
+set PATH=%TOOLPATH%;%ROOT%ext\python;%PATH%
+rem Python's UTF-8 mode for the generators CMake runs (see tools\Setup.ps1).
+set PYTHONUTF8=1
+rem A build folder left by the old clang-cl toolchain cannot be reused.
+if exist "%ROOT%port\build\CMakeCache.txt" findstr /c:"clang-cl" "%ROOT%port\build\CMakeCache.txt" >nul && rmdir /s /q "%ROOT%port\build"
 cmake -S "%ROOT%port" -B "%ROOT%port\build" -G Ninja ^
   -DCMAKE_BUILD_TYPE=%CONFIG% ^
-  -DCMAKE_C_COMPILER=clang-cl -DCMAKE_CXX_COMPILER=clang-cl ^
+  -DCMAKE_C_COMPILER=clang -DCMAKE_CXX_COMPILER=clang++ ^
   -DPS3RECOMP_DIR="%ROOT%ext\ps3recomp" ^
   -DRECOMP_DIR="%ROOT%port\recompiled" ^
   -DPS3RECOMP_FFMPEG_RUNTIME=ON ^
+  "-DPython3_EXECUTABLE=%ROOT%ext\python\python.exe" ^
   "-DPS3RECOMP_FFMPEG_INCLUDE_DIR=%ROOT%ext\ffmpeg\include" ^
   "-DPORT_SPU_INPUTS=" || exit /b 1
 rem PORT_SPU_INPUTS stays empty: the SPU images are lifted ahead of time into
 rem port\spu (tools\Setup.ps1) and CMake picks them up from there.
-rem The lifted PPU sources are ~40 MB each; compiling them all at once exhausts
-rem RAM. BUILD_JOBS defaults to 2 (set it higher on a machine with more memory).
-if "%BUILD_JOBS%"=="" set BUILD_JOBS=2
+rem BUILD_JOBS: as in Age of Calamity, a quarter of the CPU threads stays free so the
+rem PC stays usable, and as in PokePark 2, the memory caps it (1.5 GB for Windows,
+rem then one job per GB). Set BUILD_JOBS to override.
+rem Measured (tools\Measure-BuildRam.ps1, 16 threads, 12 jobs): 3.3 GB peak for all the
+rem compilers together, under 0.3 GB a job; 1 GB a job leaves a wide margin.
+rem shortcut: 1 GB per job holds for 50k-line chunks, re-measure if the chunks change.
+if "%BUILD_JOBS%"=="" for /f %%j in ('powershell -NoProfile -Command "$c=[Environment]::ProcessorCount; $mb=(Get-CimInstance Win32_ComputerSystem).TotalPhysicalMemory/1MB; [math]::Max(1,[math]::Min($c-[math]::Floor(($c+3)/4),[math]::Floor(($mb-1536)/1024)))"') do set BUILD_JOBS=%%j
+if "%BUILD_JOBS%"=="" set BUILD_JOBS=1
+echo Building with %BUILD_JOBS% job(s).
 cmake --build "%ROOT%port\build" -j %BUILD_JOBS% || exit /b 1
 rem FFmpeg (LGPL shared build in ext\ffmpeg) is loaded at run time for the
 rem game's H.264 movies; its DLLs must sit next to the executable.

@@ -1,9 +1,11 @@
 # Building DivaF2ndRecomp
 
-`tools\Setup.ps1` runs steps 1 to 6 end to end and skips what is already done:
+The easiest way is `DivaF2nd Setup.exe` in the release zip: a window that runs the steps
+below, then the build. In a terminal, `tools\Setup.ps1` runs steps 1 to 7 end to end and
+skips what is already done:
 
 ```bat
-powershell -ExecutionPolicy Bypass -File tools\Setup.ps1 -Iso <BLUS31431.iso> [-InstallTools] [-NoFfmpeg] [-Force]
+powershell -ExecutionPolicy Bypass -File tools\Setup.ps1 -Iso <BLUS31431.iso> [-Key <.dkey>] [-NoFfmpeg] [-Force]
 ```
 
 The sections below describe what it does, for a manual setup or when a step fails.
@@ -11,13 +13,16 @@ Paths are relative to the repository root.
 
 ## 1. Tools
 
-Install with `winget`: Python 3.12, CMake, Ninja, LLVM, Visual Studio 2022 Build
-Tools (C++ workload), 7-Zip. Create the Python environment:
-
-```bat
-py -3.12 -m venv .venv
-.venv\Scripts\pip install -r ext\ps3recomp\requirements.txt
-```
+Nothing is installed on Windows and nothing needs admin rights. `Setup.ps1` downloads
+its own build tools into `toolchain\` (about 300 MB), each pinned by its SHA-256 and
+marked with a `.ready` file once unpacked: LLVM-MinGW (clang 23 with the MinGW-w64
+headers and libraries, Direct3D 12 included, so no Visual Studio), CMake, Ninja,
+MinGit and 7-Zip. It writes their folders to `toolchain\path.txt`, which `build.cmd`
+puts on `PATH`. Delete `toolchain\` to remove them. Python is not taken from the PC: `Setup.ps1` puts the
+official embeddable Python 3.12 in `ext\python` and unpacks the wheels
+ps3recomp's tools need (`ext\ps3recomp\requirements.txt`) into its
+`Lib\site-packages`, each download pinned by its SHA-256. By hand, any Python 3.12
+with those packages works in its place.
 
 ## 2. Game files
 
@@ -35,6 +40,8 @@ This writes `game\PS3_GAME\USRDIR\EBOOT.elf`.
 
 ## 3. ps3recomp
 
+`git` is the private MinGit from `toolchain\git\cmd`.
+
 ```bat
 git clone https://github.com/sp00nznet/ps3recomp ext\ps3recomp
 git -C ext\ps3recomp checkout e85647a3
@@ -46,10 +53,10 @@ git -C ext\ps3recomp apply ..\..\patches-ps3recomp.diff
 ```bat
 set T=ext\ps3recomp\tools
 set ELF=game\PS3_GAME\USRDIR\EBOOT.elf
-.venv\Scripts\python %T%\ppu_loader.py %ELF% -o analysis
-.venv\Scripts\python %T%\find_functions.py %ELF% --seed-json analysis\EBOOT.functions.json --output analysis\functions.json
-.venv\Scripts\python %T%\ppu_lifter.py %ELF% --functions analysis\functions.json --hle-stubs analysis\EBOOT.imports.json --output port\recompiled
-.venv\Scripts\python tools\patch_lift.py
+ext\python\python %T%\ppu_loader.py %ELF% -o analysis
+ext\python\python %T%\find_functions.py %ELF% --seed-json analysis\EBOOT.functions.json --output analysis\functions.json
+ext\python\python %T%\ppu_lifter.py %ELF% --functions analysis\functions.json --hle-stubs analysis\EBOOT.imports.json --output port\recompiled --chunk-lines 50000
+ext\python\python tools\patch_lift.py
 ```
 
 `patch_lift.py` renames the functions the port overrides (`port/game_hooks.cpp`).
@@ -57,7 +64,7 @@ Then lift the two SPU programs embedded in the executable into `port/spu/`:
 
 ```bat
 set SPU_ALLOW_DATA_WORDS=1
-.venv\Scripts\python %T%\build_spu_workloads.py --input %ELF% --lifted port\spu --out port\spu\spu_workloads.c --constructor
+ext\python\python %T%\build_spu_workloads.py --input %ELF% --lifted port\spu --out port\spu\spu_workloads.c --constructor
 ```
 
 ## 5. libsre from your firmware
@@ -68,7 +75,7 @@ that only Sony's `libsre` implements. It is lifted from your own firmware:
 1. Download the official PS3 system update (`PS3UPDAT.PUP`) from Sony.
 2. `rpcs3.exe --installfw PS3UPDAT.PUP`
 3. `rpcs3.exe --decrypt <rpcs3>\dev_flash\sys\external\libsre.sprx` gives `libsre.prx`.
-4. `.venv\Scripts\python tools\gen_libsre.py libsre.prx` writes `port/prx_libsre/`.
+4. `ext\python\python tools\gen_libsre.py libsre.prx` writes `port/prx_libsre/`.
 
 ## 6. Movies and PlayStation controllers (optional)
 
@@ -77,15 +84,32 @@ Put an LGPL shared build of FFmpeg in `ext\ffmpeg` (`bin`, `include`, `lib`), an
 executable. Without FFmpeg the movies stay black; without SDL2 only XInput
 controllers and the keyboard work.
 
-## 7. Build and run
+## 7. Shaders
+
+```bat
+ext\python\python tools\extract_shaders.py game\PS3_GAME\USRDIR\rom\shader_ps3.farc shaders
+```
+
+writes every vertex and fragment program of the game to `shaders\`. After the build,
+`port\build\MyGameRecomp.exe --prepare-shaders shaders` (run from the repository root)
+compiles them all into `shadercache\` in about 20 seconds, so no song freezes the first
+time it meets a shader. Fragment programs are prepared twice, with texture unit 5 as a 2D
+texture and as the environment cube map the game binds there. The game does the same on
+its first start when its cache lacks the `prepared-*` mark (RecompLauncher's own cache
+folder, a cleared cache, a new build); it then takes that long to open once.
+
+## 8. Build and run
 
 ```bat
 build.cmd
 run.cmd
 ```
 
-`build.cmd` builds `port\build\MyGameRecomp.exe` (RelWithDebInfo, two jobs; set
-`BUILD_JOBS` for more if you have the memory) and copies `DivaF2nd.exe`, the
+`build.cmd` builds `port\build\MyGameRecomp.exe` with clang from `toolchain\` (Release; the
+lifted code at `-O1` without debug info, as Age of Calamity does, the rest at `-O2` with line
+tables in a PDB for crash reports). Compile jobs: three quarters of the CPU threads, capped
+by memory (one job per GB above the first 1.5 GB); `BUILD_JOBS` overrides it. Measured on 16 threads:
+a full build in under 3 minutes, 3.3 GB peak for 12 jobs. It copies `DivaF2nd.exe`, the
 double-click launcher, to the repository root. `run.cmd` and the launcher set
 the runtime switches the game needs and the safety limits described in the
 README. Player settings are read from `settings.ini` (the F1 options menu writes
@@ -94,7 +118,7 @@ it); an environment variable already set wins over it.
 ## RecompLauncher and releases
 
 `recomplauncher.json` describes the game for [RecompLauncher](https://recomplauncher.com).
-Its setup step is `DivaF2nd.exe --prepare --game=<iso or folder> [--dkey=<disc key>] [--install-tools]`, which
+Its setup step is `DivaF2nd.exe --prepare --game=<iso or folder> [--dkey=<disc key>]`, which
 runs `tools\Prepare.ps1` without a window: `Setup.ps1`, then `build.cmd`, with `progress`
 lines. It writes `port\build\prepare.done` (a hash of the port's sources) when the build
 is finished, and exits at once with "Already built" when that hash still matches.
@@ -105,7 +129,8 @@ When RecompLauncher starts the game it sets `RECOMPLAUNCHER_DATA`; `DivaF2nd.exe
 
 `tools\Package-Release.ps1 -Version <version>` makes the release zip
 (`DivaF2ndRecomp-<version>-Windows-x64.zip`): the committed sources, `recomplauncher.json`
-and a fresh `DivaF2nd.exe` at the top. Attach it to the GitHub release.
+and a fresh `DivaF2nd.exe` and `DivaF2nd Setup.exe` (`tools\setup\Setup.cs`, built with
+the C# compiler that ships with Windows) at the top. Attach it to the GitHub release.
 
 ## Debug switches
 

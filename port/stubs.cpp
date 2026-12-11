@@ -90,8 +90,10 @@ static uint64_t diva_cellRescGcmSurface2RescSrc(uint64_t surf_ea, uint64_t src_e
     vm_write16(d + 0x8, width);
     vm_write16(d + 0xA, height);
     vm_write32(d + 0xC, offset);
-    printf("[diva] cellRescGcmSurface2RescSrc: fmt=%u %ux%u pitch=%u offset=0x%X\n",
-           format, width, height, pitch, offset);
+    static int logged = 0;   /* called every frame: the first few only */
+    if (logged < 4 && ++logged)
+        printf("[diva] cellRescGcmSurface2RescSrc: fmt=%u %ux%u pitch=%u offset=0x%X\n",
+               format, width, height, pitch, offset);
     return CELL_OK;
 }
 

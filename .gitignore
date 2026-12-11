@@ -6,6 +6,9 @@ game/
 ext/rpcs3/
 ext/*.7z
 ext/*.sha256
+# The private build tools (tools/Setup.ps1, step 1) and their downloads
+toolchain/
+downloads/
 # Build outputs
 build/
 out/
@@ -38,6 +41,7 @@ __pycache__/
 build.log
 run.log
 /DivaF2nd.exe
+/DivaF2nd Setup.exe
 # Local working files (kept on disk, not published)
 todo.txt
 assets/cover.png
@@ -69,3 +73,11 @@ recompdata/
 .recomplauncher-tmp/
 # Release zips (tools/Package-Release.ps1)
 DivaF2ndRecomp-*.zip
+/setup.ini
+shaders/
+hd_textures/
+hd_textures.work/
+# Player mods and the archive built from them
+mods/
+screenshots/
+crashes/

@@ -11,7 +11,9 @@
 #include <cstring>
 #include <ctime>
 #include <windows.h>
+#include <mutex>
 #include <thread>
+#include <unordered_map>
 #include <utility>
 #include <vector>
 
@@ -19,6 +21,7 @@
 
 extern "C" uint8_t* vm_base;
 extern "C" void ppu_dump_guest_stack(ppu_context* ctx, const char* tag);
+extern "C" int g_rsx_vsync;   /* rsx_d3d12_backend.c: -1 until set, then 0 off / 1 on / 2 smooth */
 
 /* 60 fps: RPCS3 patch "60 FPS" by Brolijah (BLUS31431). The frame limiter in
  * func_006AF174 waits for last vblank + g_diva_frame_step (tools/patch_lift.py
@@ -27,28 +30,102 @@ extern "C" void ppu_dump_guest_stack(ppu_context* ctx, const char* tag);
  * effects run 2x fast and a few break; playability is not affected. The
  * 2D animation frame time (below) and the motion speed (func_0046DAC0) are
  * our own additions.
- * On by default; DIVA_60FPS=0 keeps the game's native 30 fps. */
+ * On by default; DIVA_60FPS=0 keeps the game's native 30 fps.
+ * DIVA_FPS=120 (experimental): every constant below takes its 120 fps value
+ * and the limiter waits for no vblank (step 0); the hook paces the frames at
+ * 1/119.88 s itself. The vblank stays at 59.94 Hz: what the game times by
+ * vblanks (some menu decorations) then sees 0 or 1 per frame -- the right
+ * speed, where a 120 Hz vblank ran it 2x fast. */
 int g_diva_frame_step = 2;
+static volatile int s_fps_max = 30;   /* 30, 60 or 120: the rate asked for (the F1 menu sets it live) */
+static int s_fps_now = 30;      /* the rate in force (the credits may lower it) */
 
-extern "C" void diva_apply_60fps(void)
+/* The patched floats, so diva_set_fps() can change the rate for a while (the
+ * credits) and back after. */
+struct FpsSite { uint32_t ea; uint32_t v30, v60, v120; };
+static FpsSite s_fps_sites[8]; static int s_fps_nsites = 0;
+static bool s_fps_patched = false;   /* the sites found: the rate can change */
+static void fps_site(uint32_t ea, uint32_t v30, uint32_t v60, uint32_t v120, const char* what)
+{
+    const uint8_t* p = vm_base + ea;
+    const uint32_t v = (uint32_t)p[0] << 24 | p[1] << 16 | p[2] << 8 | p[3];
+    if (v != v30) { printf("[diva] 60 fps: unexpected bytes at 0x%X, %s left alone\n", ea, what); return; }
+    s_fps_sites[s_fps_nsites++] = {ea, v30, v60, v120};
+}
+static float be_float(uint32_t ea)
+{
+    const uint8_t* p = vm_base + ea;
+    const uint32_t v = (uint32_t)p[0] << 24 | (uint32_t)p[1] << 16 | (uint32_t)p[2] << 8 | p[3];
+    float f; memcpy(&f, &v, 4); return f;
+}
+static void be_float_put(uint32_t ea, float f)
+{
+    uint32_t v; memcpy(&v, &f, 4);
+    uint8_t* p = vm_base + ea;
+    p[0] = (uint8_t)(v >> 24); p[1] = (uint8_t)(v >> 16); p[2] = (uint8_t)(v >> 8); p[3] = (uint8_t)v;
+}
+/* The game's frame rate (0xAA3140 + 0x10C, a float: 29.97, 59.94 or 119.88)
+ * is measured once at boot (func_00042400's calibration: the vblank rate x the
+ * time scale at 0x423C8). The default animation clock (vtable 0x9F9F50, step
+ * func_007FC194: 60 / that rate) drives the Home screen's cubes and wall, the
+ * menus' 2D loops... A rate changed later (the F1 menu, the credits) left it
+ * at the boot value: 60 -> 120 ran them 2x fast. Scaled with the time scale. */
+static const uint32_t kGameFps = 0xAA3140 + 0x10C;
+static void diva_set_fps(int fps)
+{
+    const float scale_was = be_float(0x423C8);
+    for (int i = 0; i < s_fps_nsites; i++) {
+        const uint32_t v = fps >= 120 ? s_fps_sites[i].v120 : fps >= 60 ? s_fps_sites[i].v60 : s_fps_sites[i].v30;
+        uint8_t* p = vm_base + s_fps_sites[i].ea;
+        p[0] = (uint8_t)(v >> 24); p[1] = (uint8_t)(v >> 16); p[2] = (uint8_t)(v >> 8); p[3] = (uint8_t)v;
+    }
+    g_diva_frame_step = fps >= 120 ? 0 : fps >= 60 ? 1 : 2;   /* vblanks to wait (0: paced in the hook) */
+    s_fps_now = fps;
+    const float scale_now = be_float(0x423C8), rate = be_float(kGameFps);
+    if (scale_was > 0 && scale_now != scale_was && rate > 1.0f && rate < 1000.0f)   /* 0 until calibrated */
+        be_float_put(kGameFps, rate * (scale_now / scale_was));
+}
+
+/* DIVA_FPS=120 asked for (with the 60 fps patch on). */
+static int diva_wants_120fps(void)
 {
     const char* v = getenv("DIVA_60FPS");
-    if (v && v[0] == '0') { printf("[diva] 60 fps patch off (DIVA_60FPS=0)\n"); return; }
-    g_diva_frame_step = 1;
-    uint8_t* p = vm_base + 0x423C8;
-    if (p[0] != 0x3F || p[1] || p[2] || p[3]) {   /* 0.5f, big-endian */
-        printf("[diva] 60 fps: unexpected bytes at 0x423C8, constant left alone\n");
-    } else {
-        p[0] = 0x3F; p[1] = 0x80;                   /* 1.0f */
+    const char* f = getenv("DIVA_FPS");
+    return !(v && v[0] == '0') && f && atoi(f) == 120;
+}
+
+/* 120 fps with VSync on and a screen under ~110 Hz: the frames are capped at
+ * the screen's rate, and the game, which counts frames, would run slow
+ * (100/120 of its speed on a 100 Hz screen). 60 then. VSync Smooth does not
+ * wait for the screen, so 120 stays. */
+static int diva_fps_allowed(int fps)
+{
+    if (fps < 120) return fps;
+    DEVMODEW dm = {}; dm.dmSize = sizeof dm;
+    DWORD hz = EnumDisplaySettingsW(nullptr, ENUM_CURRENT_SETTINGS, &dm) ? dm.dmDisplayFrequency : 0;
+    if (const char* e = getenv("DIVA_SCREEN_HZ")) hz = (DWORD)atoi(e);   /* for testing this */
+    int vsync = g_rsx_vsync;
+    if (vsync < 0) { const char* e = getenv("D3D12_VSYNC"); vsync = !e ? 1 : *e == '0' ? 0 : *e == '2' ? 2 : 1; }
+    if (vsync == 1 && hz > 1 && hz < 110) {
+        static DWORD said = 0;
+        if (said != hz) printf("[diva] 120 fps needs VSync Smooth or Off, or a 120 Hz screen (this one: %lu Hz): 60 fps\n", (unsigned long)hz);
+        said = hz;
+        return 60;
     }
+    return 120;
+}
+
+/* Finds the patched floats; they hold their 30 fps values until
+ * diva_set_fps() (the menu can switch to 60 or 120 later, even from 30). */
+extern "C" void diva_apply_60fps(void)
+{
+    /* 0.5f -> 1.0f -> 2.0f: the scale goes with the frame rate (fps / 60). */
+    fps_site(0x423C8, 0x3F000000, 0x3F800000, 0x40000000, "the time scale");
     /* 2D (AET) animations: func_0029C368 advances each object's time by
      * speed * scene fps * (1/30 s, the float at 0x29C35C, read nowhere else)
      * every game frame, so at 60 fps menus, dialogs, texts and the menu
-     * backgrounds ran 2x fast. A game frame is 1/60 s now. */
-    static const uint8_t k30[4] = {0x3D, 0x08, 0x88, 0x89}, k60[4] = {0x3C, 0x88, 0x88, 0x89};
-    p = vm_base + 0x29C35C;
-    if (memcmp(p, k30, 4)) printf("[diva] 60 fps: unexpected bytes at 0x29C35C, 2D animations left at 30 fps\n");
-    else memcpy(p, k60, 4);
+     * backgrounds ran 2x fast. A game frame is 1/60 s now (1/120 at 120). */
+    fps_site(0x29C35C, 0x3D088889, 0x3C888889, 0x3C088889, "2D animations");
     /* Character motions: speed = motion frames (authored at 60/s) per game
      * frame, 2.0 at 30 fps. Besides the reset default (func_0046DAC0 below),
      * two constant 2.0s are applied straight to the motion player through
@@ -61,13 +138,23 @@ extern "C" void diva_apply_60fps(void)
      * 0xE6FD38 (getter 0x290638, step 0x7FC220; DIVA Room events, the book...)
      * multiplies by a literal 2.0 at 0x7FC218 instead -- 2x fast at 60 fps. */
     static const uint32_t k2[] = {0x149264, 0x58204, 0x7FC218};
-    for (uint32_t ea : k2) {
-        p = vm_base + ea;
-        if (p[0] != 0x40 || p[1] || p[2] || p[3])    /* 2.0f */
-            printf("[diva] 60 fps: unexpected bytes at 0x%X, motion speed left alone\n", ea);
-        else { p[0] = 0x3F; p[1] = 0x80; }          /* 1.0f */
-    }
-    printf("[diva] 60 fps patch on\n");
+    for (uint32_t ea : k2) fps_site(ea, 0x40000000, 0x3F800000, 0x3F000000, "motion speed");   /* 2.0f -> 1.0f -> 0.5f */
+    s_fps_patched = true;
+    const char* v = getenv("DIVA_60FPS");
+    s_fps_max = (v && v[0] == '0') ? 30 : diva_fps_allowed(diva_wants_120fps() ? 120 : 60);
+    diva_set_fps(s_fps_max);
+    if (s_fps_max == 30) printf("[diva] 60 fps patch off (DIVA_60FPS=0)\n");
+    else printf("[diva] %d fps patch on\n", s_fps_max);
+}
+
+/* The F1 menu: 30, 60 or 120 fps, live (diva_frame_rate_tick switches on the
+ * game thread at its next frame). Called again when VSync changes, as 120
+ * may then be allowed or not. */
+extern "C" void diva_request_fps(int fps)
+{
+    const int f = diva_fps_allowed(fps >= 120 ? 120 : fps >= 60 ? 60 : 30);
+    if (f != s_fps_max) printf("[diva] frame rate: %d fps asked\n", f);
+    s_fps_max = f;
 }
 
 /* Frame limiter (0x6AF174). It waits for vblanks only; the PS3 never lets it
@@ -188,11 +275,147 @@ static void diva_ramdiff_tick(void)
     if (from_file) remove(path);
 }
 
+/* Step scan (debug, as Age of Calamity's runtime/stepscan.c): every float of
+ * guest memory that moved by the same nonzero step on two frames in a row,
+ * with that step, into stepscan_<label>.txt, plus a screenshot
+ * stepscan_<label>.png. Run it on one screen at 60 fps, switch the rate in
+ * F1, run it again: a value whose step did not halve at 120 is an animation
+ * that runs 2x fast there.
+ *   DIVA_STEPSCAN=<file>: scan when that file appears; its first line is the
+ *   label (deleted once read). */
+extern "C" void rsx_d3d12_request_screenshot(const char* path);
+static void diva_stepscan_tick(void)
+{
+    static int init = 0; static char path[512];
+    static char label[64]; static int phase = 0;
+    static std::vector<RdRegion> regs; static uint8_t* snap = nullptr;
+    static std::vector<std::pair<uint32_t, float>> cand;   /* address, step */
+    if (!init) { init = 1; const char* e = getenv("DIVA_STEPSCAN"); if (e) snprintf(path, sizeof path, "%s", e); }
+    if (!path[0]) return;
+    auto fl = [](const uint8_t* b) { const uint32_t v = (uint32_t)b[0] << 24 | (uint32_t)b[1] << 16 |
+                                                        (uint32_t)b[2] << 8 | b[3];
+                                     float f; memcpy(&f, &v, 4); return f; };
+    auto usable = [](float f) { return f == f && fabsf(f) < 1e7f; };
+    if (phase == 0) {
+        FILE* t = fopen(path, "r"); if (!t) return;
+        label[0] = 0;
+        if (!fgets(label, sizeof label, t)) label[0] = 0;
+        fclose(t); remove(path);
+        for (char* c = label; *c; c++) if (*c == '\r' || *c == '\n' || *c == ' ') { *c = 0; break; }
+        if (!label[0]) snprintf(label, sizeof label, "scan");
+        if (!strncmp(label, "fps", 3)) {   /* "fps120": switch the rate live, as the F1 menu does */
+            s_fps_max = diva_fps_allowed(atoi(label + 3));
+            fprintf(stderr, "[stepscan] frame rate asked: %d\n", s_fps_max);
+            return;
+        }
+        regs = rd_regions();
+        const size_t total = regs.empty() ? 0 : regs.back().off + (regs.back().hi - regs.back().lo);
+        snap = (uint8_t*)malloc(total ? total : 1); if (!snap) return;
+        for (const RdRegion& g : regs) memcpy(snap + g.off, vm_base + g.lo, g.hi - g.lo);
+        phase = 1; return;
+    }
+    if (phase == 1) {   /* first step: every float that moved */
+        cand.clear();
+        for (const RdRegion& g : regs)
+            for (uint32_t a = g.lo; a + 4 <= g.hi; a += 4) {
+                const size_t so = g.off + (a - g.lo);
+                const float o = fl(snap + so), n = fl(vm_base + a);
+                if (!usable(o) || !usable(n) || o == n) continue;
+                const float d = n - o;
+                if (fabsf(d) < 1e-6f || fabsf(d) > 1e4f) continue;
+                cand.push_back({a, d});
+                memcpy(snap + so, vm_base + a, 4);
+            }
+        phase = 2; return;
+    }
+    /* second step: the same again (to 0.1 %) */
+    char fn[128]; snprintf(fn, sizeof fn, "stepscan_%s.txt", label);
+    FILE* o = fopen(fn, "w");
+    size_t kept = 0;
+    for (auto& c : cand) {
+        size_t so = 0; bool found = false;
+        for (const RdRegion& g : regs) if (c.first >= g.lo && c.first < g.hi) { so = g.off + (c.first - g.lo); found = true; break; }
+        if (!found) continue;
+        const float prev = fl(snap + so), now = fl(vm_base + c.first);
+        if (!usable(now)) continue;
+        const float d = now - prev;
+        if (fabsf(d - c.second) > 1e-3f * fabsf(c.second) + 1e-7f) continue;
+        if (o) fprintf(o, "%08X %.9g %.9g\n", c.first, d, now);
+        kept++;
+    }
+    if (o) fclose(o);
+    fprintf(stderr, "[stepscan] %s: %zu floats with a steady step (%zu moved once), fps %d\n",
+            fn, kept, cand.size(), s_fps_now);
+    char shot[128]; snprintf(shot, sizeof shot, "stepscan_%s.png", label);
+    rsx_d3d12_request_screenshot(shot);
+    free(snap); snap = nullptr; cand.clear(); regs.clear(); phase = 0;
+}
+
+/* DIVA_PEEK=<file> (debug): when that file appears, each line "<hex address>
+ * [count]" prints that many big-endian words from there to stderr (as hex and
+ * float); the file is then deleted. */
+static void diva_peek_tick(void)
+{
+    static int init = 0; static char path[512];
+    if (!init) { init = 1; const char* e = getenv("DIVA_PEEK"); if (e) snprintf(path, sizeof path, "%s", e); }
+    if (!path[0]) return;
+    FILE* f = fopen(path, "r"); if (!f) return;
+    char line[128];
+    while (fgets(line, sizeof line, f)) {
+        char* end; const uint32_t a = (uint32_t)strtoul(line, &end, 16);
+        int n = (int)strtol(end, nullptr, 0); if (n <= 0) n = 1; if (n > 64) n = 64;
+        for (int i = 0; i < n; i++) {
+            const uint32_t ea = a + 4u * (uint32_t)i;
+            if (ea < 0x10000u || ea > 0xFFFFFFF0u) break;
+            MEMORY_BASIC_INFORMATION mi;
+            if (!VirtualQuery(vm_base + ea, &mi, sizeof mi) || mi.State != MEM_COMMIT) { fprintf(stderr, "[peek] %08X ?\n", ea); continue; }
+            const uint8_t* p = vm_base + ea;
+            const uint32_t v = (uint32_t)p[0] << 24 | (uint32_t)p[1] << 16 | (uint32_t)p[2] << 8 | p[3];
+            float fv; memcpy(&fv, &v, 4);
+            fprintf(stderr, "[peek] %08X %08X %g\n", ea, v, (double)fv);
+        }
+    }
+    fclose(f); remove(path); fflush(stderr);
+}
+
 /* F8 in the game window: mark "this animation looks wrong" for later study.
  * Appends the time and frame to f8/marks.txt (next to the game folder, i.e.
  * the working directory), saves the next 4 presented frames as
  * f8/markNN_iii.bmp and runs the memory diff above into marks.txt. */
 extern "C" void rsx_d3d12_request_dump(const char* dir, const char* prefix, int n);
+extern "C" void rsx_d3d12_request_screenshot(const char* path);
+
+/* F12 in the game window: the next frame as a PNG in screenshots\ next to
+ * settings.ini (DivaF2nd_<date>_<time>.png). DIVA_SHOT_AT=<frame>: a scripted
+ * press (tests). */
+static void diva_screenshot_tick(unsigned long long frames, bool focused)
+{
+    static int was_down = 0;
+    static long long at = -2;
+    if (at == -2) { const char* e = getenv("DIVA_SHOT_AT"); at = e ? atoll(e) : -1; }
+    const int down = focused && (GetAsyncKeyState(VK_F12) & 0x8000);
+    const bool pressed = (down && !was_down) || (long long)frames == at;
+    was_down = down;
+    if (!pressed) return;
+    char dir[MAX_PATH];
+    DWORD n = GetEnvironmentVariableA("DIVA_SETTINGS", dir, MAX_PATH);
+    if (n && n < MAX_PATH) { char* s = strrchr(dir, '\\'); if (s) *s = 0; else strcpy(dir, "."); }
+    else {
+        GetModuleFileNameA(NULL, dir, MAX_PATH);
+        for (int i = 0; i < 3; i++) { char* s = strrchr(dir, '\\'); if (s) *s = 0; }
+    }
+    strncat(dir, "\\screenshots", sizeof dir - strlen(dir) - 1);
+    CreateDirectoryA(dir, nullptr);
+    SYSTEMTIME t; GetLocalTime(&t);
+    char path[MAX_PATH + 64];
+    snprintf(path, sizeof path, "%s\\DivaF2nd_%04d-%02d-%02d_%02d-%02d-%02d.png", dir,
+             t.wYear, t.wMonth, t.wDay, t.wHour, t.wMinute, t.wSecond);
+    for (int k = 2; GetFileAttributesA(path) != INVALID_FILE_ATTRIBUTES && k < 100; k++)
+        snprintf(path, sizeof path, "%s\\DivaF2nd_%04d-%02d-%02d_%02d-%02d-%02d_%d.png", dir,
+                 t.wYear, t.wMonth, t.wDay, t.wHour, t.wMinute, t.wSecond, k);
+    rsx_d3d12_request_screenshot(path);
+}
+
 static void diva_f8_tick(void)
 {
     static int was_down = 0, n = 0;
@@ -201,6 +424,7 @@ static void diva_f8_tick(void)
     HWND fg = GetForegroundWindow();
     DWORD pid = 0;
     if (fg) GetWindowThreadProcessId(fg, &pid);
+    diva_screenshot_tick(frames, pid == GetCurrentProcessId());
     const int down = pid == GetCurrentProcessId() && (GetAsyncKeyState(VK_F8) & 0x8000);
     static long long auto_at = -2;   /* DIVA_F8_AT=<frame>: a scripted press (tests) */
     if (auto_at == -2) { const char* e = getenv("DIVA_F8_AT"); auto_at = e ? atoll(e) : -1; }
@@ -229,7 +453,7 @@ static void diva_f8_tick(void)
             time_t now = time(nullptr); char ts[64];
             strftime(ts, sizeof ts, "%Y-%m-%d %H:%M:%S", localtime(&now));
             fprintf(s_rd_out, "==== session %s (60 fps patch %s)\n", ts,
-                    g_diva_frame_step == 1 ? "ON" : "off");
+                    s_fps_now >= 60 ? "ON" : "off");
         }
     }
     n++;
@@ -243,6 +467,149 @@ static void diva_f8_tick(void)
     s_rd_force = 1;
 }
 
+/* Credits ("CREDIT TITLES", task object 0xDDF934, vtable 0x9F4A10): the game
+ * starts them only at the end of the story (func_000CF844, func_00370F48),
+ * through func_00090D38. DIVA_TEST_CREDITS=<seconds>: start them that long
+ * after the first game frame, over whatever screen is up, to compare their
+ * pace at 30 and 60 fps. Debug only. */
+void func_00090D38(ppu_context* ctx);
+
+/* Credits task Ctrl (vtable 0x9F4A10 slot 3, r3 = the task object). Every
+ * clock of the credits counts game frames: the staff names (timed on the
+ * task's frame count, obj+0x40F64), the 3D scene and the character the
+ * player moves (frames x 1/30 s, position trails and particles stepped once
+ * a frame -- 700+ values). At 60 fps all of it ran twice as fast as the
+ * staff roll music. DIVA_CREDITS picks what is done about it:
+ *   60 (default): Ctrl runs every frame and each step is halved (below).
+ *      Ctrl every other frame made the character judder, and blending the
+ *      state between two such steps still looked 30 fps: Ctrl draws while it
+ *      steps, so what it drew never saw the blend.
+ *   30: the whole game goes back to its native 30 fps while the credits
+ *      run (diva_frame_rate_tick), and to 60 fps after.
+ *   fast: nothing (2x fast, to compare). */
+static unsigned long long s_frames = 0, s_credits_seen = 0;
+static int credits_mode(void)   /* 0 fast, 30, 60 */
+{
+    static int m = -1;
+    if (m < 0) {
+        const char* e = getenv("DIVA_CREDITS");
+        m = !e ? 60 : !strcmp(e, "30") ? 30 : !strcmp(e, "fast") ? 0 : 60;
+    }
+    return m;
+}
+static float credits_f(const uint8_t* p)
+{
+    const uint32_t v = (uint32_t)p[0] << 24 | p[1] << 16 | p[2] << 8 | p[3];
+    float f; memcpy(&f, &v, 4); return f;
+}
+static bool credits_blendable(float a, float b)
+{
+    auto ok = [](float x) { const float m = fabsf(x); return x == 0.0f || (m > 1e-6f && m < 1e7f); };
+    if (!ok(a) || !ok(b)) return false;
+    if (a * b < 0 && fabsf(a - b) > 1.0f) return false;   /* wrapped angle, flipped sign */
+    return true;
+}
+void func_000964A0_lifted(ppu_context* ctx);
+/* Mode 60: Ctrl runs every frame (so whatever it draws is fresh at 60 fps)
+ * and each step is made worth half a 30 fps step. Ctrl draws the names and
+ * the character while it steps, so blending its state afterwards changes
+ * nothing on screen; the step itself has to be halved. After each call, in
+ * the memory Ctrl moves (the task object and the scene objects at 0xDA0000):
+ *  - a float that moved a little (a step of motion) keeps half its move;
+ *  - the frame count (obj+0x40F64) and the scene objects' countdowns, when
+ *    they moved by one, are put back every other frame (the 30 fps rate);
+ *  - the wait before the next staff line (obj+0x40F60, set to N steps when a
+ *    line is read) becomes 2N: holding it back instead lost a step per line,
+ *    since it is set again on the very call it runs out (735 lines, 25 s);
+ *  - anything else (a new line spawned, a pointer, a flag) is kept as is.
+ * Measured: 261.8 s from start to end against 262.3 s at native 30 fps, the
+ * names and the character move every frame, the character at the 30 fps
+ * speed (DIVA_CREDITS_LOG=1 logs the run time). */
+struct CreditsRange { uint32_t lo, size; };
+static uint32_t credits_rd(const uint8_t* p) { return (uint32_t)p[0] << 24 | p[1] << 16 | p[2] << 8 | p[3]; }
+static void credits_wr(uint8_t* p, uint32_t v) { p[0] = (uint8_t)(v >> 24); p[1] = (uint8_t)(v >> 16); p[2] = (uint8_t)(v >> 8); p[3] = (uint8_t)v; }
+static void credits_halve(uint8_t* o, const uint8_t* a, uint32_t size, bool odd, uint32_t obj)
+{
+    for (uint32_t i = 0; i < size; i += 4) {
+        if (!memcmp(a + i, o + i, 4)) continue;
+        const uint32_t u0 = credits_rd(a + i), u1 = credits_rd(o + i);
+        const int32_t di = (int32_t)(u1 - u0);
+        const uint32_t ea = (uint32_t)(o + i - vm_base);
+        if (ea == obj + 0x40F60) {                       /* the wait before the next line */
+            if ((int32_t)u1 > (int32_t)u0 + 1 && (int32_t)u1 > 0) credits_wr(o + i, u1 * 2);
+            continue;
+        }
+        const bool counter = ea == obj + 0x40F64 || (ea >= 0xDA0000u && ea < 0xDB0000u);
+        if (counter && (di == 1 || di == -1)) {
+            if (odd) credits_wr(o + i, u0);
+            continue;
+        }
+        const float x = credits_f(a + i), y = credits_f(o + i);
+        if (!credits_blendable(x, y) || x == 0.0f || y == 0.0f) continue;
+        if (fabsf(y - x) > 0.25f * fmaxf(fabsf(x), fabsf(y))) continue;   /* a jump, not a step */
+        const float h = x + 0.5f * (y - x); uint32_t v; memcpy(&v, &h, 4);
+        credits_wr(o + i, v);
+    }
+}
+static void credits_step(ppu_context* ctx)
+{
+    s_credits_seen = s_frames;
+    if (credits_mode() != 60 || s_fps_now != 60) { func_000964A0_lifted(ctx); return; }
+    const uint32_t obj = (uint32_t)ctx->gpr[3];
+    const CreditsRange rs[] = { {obj, 0x41000}, {0xDA0000, 0x10000} };
+    enum { N = sizeof rs / sizeof *rs };
+    static uint8_t* snap[N];
+    for (int i = 0; i < N; i++)
+        if (!snap[i] && !(snap[i] = (uint8_t*)malloc(0x41000))) { func_000964A0_lifted(ctx); return; }
+    static bool odd = false;
+    odd = !odd;
+    for (int i = 0; i < N; i++) memcpy(snap[i], vm_base + rs[i].lo, rs[i].size);
+    func_000964A0_lifted(ctx);
+    if (ctx->gpr[3] & 1) return;     /* over */
+    for (int i = 0; i < N; i++) credits_halve(vm_base + rs[i].lo, snap[i], rs[i].size, odd, obj);
+}
+void func_000964A0(ppu_context* ctx)
+{
+    static unsigned long long t0 = 0, last = 0;
+    const unsigned long long now = GetTickCount64();
+    if (!t0 || s_frames - last > 4) t0 = now;
+    last = s_frames;
+    credits_step(ctx);
+    if ((ctx->gpr[3] & 1) && getenv("DIVA_CREDITS_LOG")) {
+        fprintf(stderr, "[credits] over after %.1f s\n", (now - t0) / 1000.0);
+        t0 = 0;
+    }
+}
+
+static void diva_frame_rate_tick(void)
+{
+    s_frames++;
+    if (!s_fps_patched) return;
+    /* The credits run at 30 fps (DIVA_CREDITS=30) or at 60 with each step
+     * halved (the default; at 120 fps the game drops to 60 for them). */
+    const bool credits = s_credits_seen && s_frames - s_credits_seen < 4;
+    const int mode = credits_mode();
+    int want = s_fps_max;
+    if (credits && mode == 30) want = 30;
+    else if (credits && mode == 60 && want > 60) want = 60;
+    if (want == s_fps_now) return;
+    diva_set_fps(want);
+    printf("[diva] %s: %d fps\n", credits ? "credits" : "frame rate now", want);
+}
+
+static void diva_test_credits_tick(ppu_context* ctx)
+{
+    static long long at = -2, t0 = 0;
+    if (at == -2) { const char* e = getenv("DIVA_TEST_CREDITS"); at = e ? atoll(e) * 1000 : -1; t0 = (long long)GetTickCount64(); }
+    if (at < 0 || (long long)GetTickCount64() - t0 < at) return;
+    at = -1;
+    fprintf(stderr, "[diva] DIVA_TEST_CREDITS: starting the credits\n");
+    ppu_context saved = *ctx;
+    ctx->lr = 0;
+    func_00090D38(ctx);
+    *ctx = saved;
+}
+
 extern "C" uint32_t cellGcm_fifo_flips_behind(void);
 extern "C" void cellGcm_fifo_kick(void);
 void func_006AF174_lifted(ppu_context* ctx);
@@ -250,7 +617,7 @@ void func_006AF174(ppu_context* ctx)
 {
     static int sync = -1;
     if (sync < 0) { const char* e = getenv("DIVA_60FPS_SYNC"); sync = !(e && e[0] == '0'); }
-    if (sync && g_diva_frame_step == 1) {
+    if (sync && s_fps_now >= 60) {
         auto t0 = std::chrono::steady_clock::now();
         /* Wake the walker first: it otherwise idles up to 4 ms before it
          * reaches the flip this wait is for, every frame. */
@@ -281,6 +648,27 @@ void func_006AF174(ppu_context* ctx)
     }
     diva_f8_tick();
     diva_ramdiff_tick();
+    diva_stepscan_tick();
+    diva_peek_tick();
+    diva_test_credits_tick(ctx);
+    diva_frame_rate_tick();
+    if (s_fps_now >= 120) {
+        /* 120 fps: the limiter waits for no vblank (step 0); one frame every
+         * 1/119.88 s from here. Sleep(1) (1 ms timer resolution) while more
+         * than 1.5 ms remain, then yield; a gap over 50 ms (a load) restarts
+         * the beat instead of rushing frames to catch up. */
+        using clk = std::chrono::steady_clock;
+        static clk::time_point next{};
+        const auto period = std::chrono::duration_cast<clk::duration>(std::chrono::duration<double>(1001.0 / 120000.0));
+        clk::time_point now = clk::now();
+        if (next == clk::time_point{} || now - next > std::chrono::milliseconds(50) || next - now > std::chrono::milliseconds(50))
+            next = now;
+        while (now < next) {
+            if (next - now > std::chrono::microseconds(1500)) Sleep(1); else SwitchToThread();
+            now = clk::now();
+        }
+        next += period;
+    }
     /* PERF=1: per 120 frames, the game's own work between two limiter calls
      * vs the time the limiter itself (vblank pacing) holds the frame. */
     static int perf2 = -1;
@@ -320,21 +708,71 @@ void func_006AF174(ppu_context* ctx)
  * (func_0044C6D0) defaults it to 2.0 -- two motion frames per 30 fps game
  * frame -- and screens such as the results keep that default: Miku moved at
  * double speed there at 60 fps. At 60 fps an exact +-2.0 can only be that
- * 30 fps constant; halve it here, before anything reads it. */
-static void be32_halve_two(uint32_t ea)
+ * 30 fps constant; scale it here (60 / fps), before anything reads it.
+ * The value written is remembered per field, so when the rate changes (the
+ * credits drop 120 -> 60 or 60 -> 30) an object already set up gets the new
+ * rate's value instead of keeping the old one. */
+static std::unordered_map<uint32_t, int> s_motion_fps;   /* field -> rate its default was scaled for */
+static void motion_default(uint32_t ea, int fps)
 {
     uint8_t* p = vm_base + ea;
-    if ((p[0] == 0x40 || p[0] == 0xC0) && !p[1] && !p[2] && !p[3]) {   /* +-2.0f */
-        p[0] = (uint8_t)(p[0] == 0x40 ? 0x3F : 0xBF); p[1] = 0x80;       /* +-1.0f */
+    const uint32_t raw = (uint32_t)p[0] << 24 | p[1] << 16 | p[2] << 8 | p[3];
+    float v; memcpy(&v, &raw, 4);
+    auto it = s_motion_fps.find(ea);
+    int from;
+    if (std::fabs(v) == 2.0f) from = 30;               /* the game's (re)set 30 fps default */
+    else if (it != s_motion_fps.end() && std::fabs(v) == 60.0f / (float)it->second) from = it->second;
+    else {                                              /* the game's own speed */
+        if (it != s_motion_fps.end()) s_motion_fps.erase(it);
+        return;
     }
+    if (from == fps) return;
+    const float nv = (v < 0 ? -60.0f : 60.0f) / (float)fps;
+    uint32_t w; memcpy(&w, &nv, 4);
+    p[0] = (uint8_t)(w >> 24); p[1] = (uint8_t)(w >> 16); p[2] = (uint8_t)(w >> 8); p[3] = (uint8_t)w;
+    if (fps == 30) s_motion_fps.erase(ea); else s_motion_fps[ea] = fps;
+}
+/* A speed is per game frame: after a live rate change (the F1 menu) a motion
+ * already playing kept the old rate's speed (60 -> 120: Miku at Home 2x
+ * fast). Each object's rate is remembered and its speeds scaled on a change. */
+static void be_float_scale(uint32_t ea, float k)
+{
+    const float f = be_float(ea);
+    if (f == f && f != 0.0f && fabsf(f) < 1000.0f) be_float_put(ea, f * k);
 }
 void func_0046DAC0_lifted(ppu_context* ctx);
 void func_0046DAC0(ppu_context* ctx)
 {
-    if (g_diva_frame_step == 1) {
-        const uint32_t obj = (uint32_t)ctx->gpr[3];
-        be32_halve_two(obj + 0x36C);
-        be32_halve_two(obj + 0x374);
+    static std::mutex m;
+    const uint32_t obj = (uint32_t)ctx->gpr[3];
+    {
+        std::lock_guard<std::mutex> lock(m);
+        /* Only an object stepped on the last frames: one met again later
+         * (the same address reused for a new character) has its speed set
+         * for the rate in force and is left alone. A field still holding a
+         * scaled 30 fps default is left to motion_default (scaled once). */
+        struct Seen { int rate; unsigned long long frame; };
+        static std::unordered_map<uint32_t, Seen> rate_of;
+        Seen& seen = rate_of[obj];
+        int& was = seen.rate;
+        if (s_frames - seen.frame > 4) was = 0;
+        seen.frame = s_frames;
+        if (was && was != s_fps_now) {
+            const float k = (float)was / (float)s_fps_now;
+            for (uint32_t ea : { obj + 0x36C, obj + 0x374 }) {
+                auto it = s_motion_fps.find(ea);
+                const float v = std::fabs(be_float(ea));
+                if (v == 2.0f || (it != s_motion_fps.end() && v == 60.0f / (float)it->second)) continue;
+                be_float_scale(ea, k);
+            }
+            static int said = 0;
+            if (getenv("DIVA_MOTION_TRACE") && said++ < 40)
+                fprintf(stderr, "[motion] obj=0x%08X %d -> %d fps: speed %g, asked %g\n", obj, was, s_fps_now,
+                        be_float(obj + 0x36C), be_float(obj + 0x374));
+        }
+        was = s_fps_now;
+        motion_default(obj + 0x36C, s_fps_now);
+        motion_default(obj + 0x374, s_fps_now);
     }
     func_0046DAC0_lifted(ctx);
 }
@@ -489,7 +927,7 @@ void func_00376E44(ppu_context* ctx)
     const uint32_t obj = (uint32_t)ctx->gpr[3];
     static int pace_pv = -1;
     if (pace_pv < 0) { const char* e = getenv("DIVA_MOVIE_PACE_PV"); pace_pv = !(e && e[0] == '0'); }
-    const bool paced = g_diva_frame_step == 1 &&
+    const bool paced = s_fps_now >= 60 &&
         (pace_pv || be64_at(obj + 0x78) >> 32 == (be64_at(obj + 0x78) & 0xFFFFFFFFu));
     if (paced) {
         const uint64_t ms = 1000000, period = 33366667;   /* ns; 1001/30000 s */
@@ -565,7 +1003,7 @@ void func_0029C368(ppu_context* ctx)
 {
     const uint32_t obj = (uint32_t)ctx->gpr[3];
     func_0029C368_lifted(ctx);
-    if (g_diva_frame_step != 1) return;
+    if (s_fps_now < 60) return;
     auto rd = [](uint32_t a) { return (uint32_t)vm_base[a] << 24 | (uint32_t)vm_base[a + 1] << 16 |
                                       (uint32_t)vm_base[a + 2] << 8 | vm_base[a + 3]; };
     auto rf = [&](uint32_t a) { uint32_t v = rd(a); float f; memcpy(&f, &v, 4); return f; };
@@ -606,4 +1044,62 @@ void func_0047A980(ppu_context* ctx)
         fprintf(stderr, "[motion] request speed %g obj=0x%08llX lr=0x%llX\n", ctx->fpr[1],
                 (unsigned long long)ctx->gpr[3], (unsigned long long)ctx->lr);
     func_0047A980_lifted(ctx);
+}
+
+/* ------------------------------------------------------------------------
+ * Start-up logos ("Presented by SEGA", Crypton). func_005CDF98 steps the
+ * logo screen, state at +0x60: 0-1 load, 2-9 the two logos (timers at +0x58,
+ * the AET at +0x2C), 10 last logo done -> func_0060AF44 starts what follows,
+ * 11-13 wait and fade, 14 done. With the option on, a logo state jumps to
+ * the end of 10 (the logos are not shown, the rest runs as usual).
+ * DIVA_LOGO_TRACE=1 prints each state change.
+ * ---------------------------------------------------------------------- */
+static uint32_t be32(uint32_t ea)
+{
+    const uint8_t* p = vm_base + ea;
+    return (uint32_t)p[0] << 24 | (uint32_t)p[1] << 16 | (uint32_t)p[2] << 8 | p[3];
+}
+static void be32_put(uint32_t ea, uint32_t v)
+{
+    uint8_t* p = vm_base + ea;
+    p[0] = (uint8_t)(v >> 24); p[1] = (uint8_t)(v >> 16); p[2] = (uint8_t)(v >> 8); p[3] = (uint8_t)v;
+}
+
+extern "C" volatile int g_diva_skip_logos = 0;
+void func_0060AF44(ppu_context* ctx);
+void func_005CDF98_lifted(ppu_context* ctx);
+void func_005CDF98(ppu_context* ctx)
+{
+    static int trace = -1;
+    if (trace < 0) trace = getenv("DIVA_LOGO_TRACE") ? 1 : 0;
+    const uint32_t obj = (uint32_t)ctx->gpr[3];
+    const uint32_t st = be32(obj + 0x60);
+    if (g_diva_skip_logos && st >= 2 && st <= 9) {
+        if (trace) fprintf(stderr, "[logo] skip from state %u\n", st);
+        const uint64_t lr = ctx->lr;
+        func_001556BC(ctx);
+        ctx->gpr[3] = be32(0x9BE0D0);
+        ctx->lr = lr; func_0060AF44(ctx);
+        be32_put(obj + 0x60, 11);
+        ctx->lr = lr;
+        return;
+    }
+    func_005CDF98_lifted(ctx);
+    const uint32_t st2 = be32(obj + 0x60);
+    if (trace && st2 != st) fprintf(stderr, "[logo] state %u -> %u at %llu ms\n", st, st2, (unsigned long long)GetTickCount64());
+}
+
+/* ------------------------------------------------------------------------
+ * Player's birthday. func_000D03D4 (DIVA Room entry) compares today's MMDD
+ * with the characters' birthdays and the player's (u32 at 0xFFCB18 in the
+ * profile; the game leaves it at 101 = Jan 1 and has no screen to set it).
+ * g_diva_birthday (options menu, MMDD, 0 = leave it) is written there first.
+ * ---------------------------------------------------------------------- */
+extern "C" volatile int g_diva_birthday = 0;
+void func_000D03D4_lifted(ppu_context* ctx);
+void func_000D03D4(ppu_context* ctx)
+{
+    const int b = g_diva_birthday;
+    if (b >= 101 && b <= 1231) be32_put(0xFFCB18, (uint32_t)b);
+    func_000D03D4_lifted(ctx);
 }

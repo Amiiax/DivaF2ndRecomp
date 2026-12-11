@@ -36,3 +36,17 @@ tools/Setup.ps1 downloads the official release, which the program loads at run t
 
 RPCS3 (https://github.com/RPCS3/rpcs3, GPL-2.0) is used as an external tool to decrypt
 the game executable and firmware modules. None of its code is included here.
+
+## Real-ESRGAN
+
+The optional HD texture tool (tools/hd_textures.py) enlarges textures with
+realesrgan-ncnn-vulkan (https://github.com/xinntao/Real-ESRGAN, release v0.2.5.0): the
+program is MIT-licensed (https://github.com/xinntao/Real-ESRGAN-ncnn-vulkan) and the
+Real-ESRGAN models are under the BSD 3-Clause license. It is not part of this repository:
+the tool downloads the official release into toolchain\ when it first runs.
+
+## DirectXTex (texconv)
+
+The same tool converts textures with texconv from DirectXTex
+(https://github.com/microsoft/DirectXTex), MIT License, Copyright (c) Microsoft
+Corporation. It is downloaded the same way and not included here.

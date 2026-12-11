@@ -74,6 +74,14 @@ message(STATUS "Lifted sources:  ${RECOMP_SOURCE_COUNT} file(s)")
 # imported one arrives without SDL2, pthreads, the Metal frameworks or the
 # Winsock/XInput imports -- the link then fails on every platform for a
 # different reason. add_subdirectory hands all of that over with the target.
+if(MINGW)
+    # LLVM-MinGW (build.cmd). Windows 10 APIs (GetCurrentThreadStackLimits...):
+    # MinGW's default target is older. CodeView line tables, written to a PDB at
+    # link time, so the crash handler (dbghelp) still names functions and lines.
+    # Set here so the runtime subdirectory gets them too.
+    add_compile_definitions(_WIN32_WINNT=0x0A00)
+    add_compile_options(-gcodeview -gline-tables-only)
+endif()
 add_subdirectory("${PS3RECOMP_DIR}" "${CMAKE_BINARY_DIR}/ps3recomp_sdk"
                  EXCLUDE_FROM_ALL)
 
@@ -193,6 +201,8 @@ add_executable(${PROJECT_NAME}
     stubs.cpp
     port_extension.cpp
     game_hooks.cpp
+    mods.cpp
+    save_backup.cpp
     diag.cpp
     ${PS3RECOMP_SCAFFOLD}
     ${HLE_NID_TABLE}
@@ -261,10 +271,17 @@ set_target_properties(${PROJECT_NAME} PROPERTIES LINKER_LANGUAGE CXX)
 if(WIN32)
     target_link_libraries(${PROJECT_NAME} PRIVATE
         dbghelp
+        bcrypt
         user32
         gdi32
         winmm
     )
+endif()
+if(MINGW)
+    # The #pragma comment(lib) imports, spelt out for the MinGW linker. -static:
+    # libc++ and libunwind go into the executable, so no toolchain DLL ships beside it.
+    target_link_libraries(${PROJECT_NAME} PRIVATE d3d12 dxgi d3dcompiler gdiplus)
+    target_link_options(${PROJECT_NAME} PRIVATE -static "-Wl,--pdb=")
 endif()
 
 # ---------------------------------------------------------------------------
@@ -312,11 +329,19 @@ endif()
 #   - /bigobj on MSVC. A single lifted file routinely passes the 65,536-section
 #     limit of the default object format.
 if(MSVC)
+    # clang-cl: line tables only. Full debug info on the lifted TUs was most of
+    # the build's memory; function names and lines (crash stacks) are kept.
+    set(RECOMP_DEBUG_OPT "")
+    if(CMAKE_C_COMPILER_ID MATCHES "Clang")
+        set(RECOMP_DEBUG_OPT ";-gline-tables-only")
+    endif()
     set_source_files_properties(${RECOMP_SOURCES} PROPERTIES
-        COMPILE_OPTIONS "/w;/bigobj")
+        COMPILE_OPTIONS "/w;/bigobj${RECOMP_DEBUG_OPT}")
 else()
+    # -O1 and no debug info, as Age of Calamity builds its generated code: most of
+    # the build's time and memory go into these files, -O2 buys little on them.
     set_source_files_properties(${RECOMP_SOURCES} PROPERTIES
-        COMPILE_OPTIONS "-w;-ffp-contract=off")
+        COMPILE_OPTIONS "-w;-ffp-contract=off;-O1;-g0")
 endif()
 
 # ---------------------------------------------------------------------------
@@ -363,5 +388,8 @@ if(WIN32)
     target_link_libraries(DivaF2nd PRIVATE user32)
     if(MSVC)
         target_link_options(DivaF2nd PRIVATE /ENTRY:wWinMainCRTStartup)
+    elseif(MINGW)
+        # -municode: the wWinMain entry point.
+        target_link_options(DivaF2nd PRIVATE -municode -static)
     endif()
 endif()

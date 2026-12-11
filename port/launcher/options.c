@@ -4,23 +4,41 @@
 
 const wchar_t *const diva_window_sizes[] = { L"1280x720", L"1600x900", L"1920x1080", L"2560x1440" };
 const int diva_window_size_count = (int)(sizeof diva_window_sizes / sizeof *diva_window_sizes);
+const wchar_t *const diva_render_heights[] = { L"720", L"1080", L"1440", L"2160" };
+const int diva_render_height_count = 4;
 
 void diva_options_load(const wchar_t *ini, DivaOptions *o)
 {
     wchar_t v[32];
-    o->fps60 = GetPrivateProfileIntW(L"Options", L"Fps", 60, ini) != 30;
+    {   const UINT fps = GetPrivateProfileIntW(L"Options", L"Fps", 60, ini);
+        o->fps60 = fps == 30 ? 0 : fps == 120 ? 2 : 1; }
     o->fullscreen = GetPrivateProfileIntW(L"Options", L"Fullscreen", 0, ini) != 0;
     GetPrivateProfileStringW(L"Options", L"WindowSize", L"1280x720", v, 32, ini);
     o->size = 0;
     for (int i = 0; i < diva_window_size_count; i++)
         if (!wcscmp(v, diva_window_sizes[i])) o->size = i;
-    o->vsync = GetPrivateProfileIntW(L"Options", L"VSync", 1, ini) != 0;
+    {   const UINT v = GetPrivateProfileIntW(L"Options", L"VSync", 1, ini);
+        o->vsync = v == 0 ? 0 : v == 2 ? 2 : 1; }
     o->show_fps = GetPrivateProfileIntW(L"Options", L"ShowFps", 0, ini) != 0;
     o->pause_bg = GetPrivateProfileIntW(L"Options", L"PauseInBackground", 0, ini) != 0;
     o->volume = (int)GetPrivateProfileIntW(L"Options", L"Volume", 100, ini);
     if (o->volume < 0) o->volume = 0;
     if (o->volume > 100) o->volume = 100;
     o->mute_bg = GetPrivateProfileIntW(L"Options", L"MuteInBackground", 0, ini) != 0;
+    o->res = (int)GetPrivateProfileIntW(L"Options", L"RenderResolution", 1, ini);
+    if (o->res < 0 || o->res >= diva_render_height_count) o->res = 1;
+    o->hd_textures = GetPrivateProfileIntW(L"Options", L"HdTextures", 1, ini) != 0;
+    o->aniso = (int)GetPrivateProfileIntW(L"Options", L"Anisotropy", 4, ini);
+    if (o->aniso < 0 || o->aniso > 4) o->aniso = 4;
+    o->stretch = GetPrivateProfileIntW(L"Options", L"Stretch", 0, ini) != 0;
+    o->skip_logos = GetPrivateProfileIntW(L"Options", L"SkipLogos", 0, ini) != 0;
+    o->vibration = (int)GetPrivateProfileIntW(L"Options", L"Vibration", 100, ini);
+    if (o->vibration < 0) o->vibration = 0;
+    if (o->vibration > 100) o->vibration = 100;
+    o->bday_month = (int)GetPrivateProfileIntW(L"Options", L"BirthdayMonth", 0, ini);
+    if (o->bday_month < 0 || o->bday_month > 12) o->bday_month = 0;
+    o->bday_day = (int)GetPrivateProfileIntW(L"Options", L"BirthdayDay", 1, ini) - 1;
+    if (o->bday_day < 0 || o->bday_day > 30) o->bday_day = 0;
 }
 
 static void put_int(const wchar_t *ini, const wchar_t *key, int v)
@@ -32,7 +50,7 @@ static void put_int(const wchar_t *ini, const wchar_t *key, int v)
 
 void diva_options_save(const wchar_t *ini, const DivaOptions *o)
 {
-    WritePrivateProfileStringW(L"Options", L"Fps", o->fps60 ? L"60" : L"30", ini);
+    WritePrivateProfileStringW(L"Options", L"Fps", o->fps60 == 0 ? L"30" : o->fps60 == 2 ? L"120" : L"60", ini);
     WritePrivateProfileStringW(L"Options", L"Fullscreen", o->fullscreen ? L"1" : L"0", ini);
     WritePrivateProfileStringW(L"Options", L"WindowSize", diva_window_sizes[o->size], ini);
     put_int(ini, L"VSync", o->vsync);
@@ -40,4 +58,12 @@ void diva_options_save(const wchar_t *ini, const DivaOptions *o)
     put_int(ini, L"PauseInBackground", o->pause_bg);
     put_int(ini, L"Volume", o->volume);
     put_int(ini, L"MuteInBackground", o->mute_bg);
+    put_int(ini, L"RenderResolution", o->res);
+    put_int(ini, L"HdTextures", o->hd_textures);
+    put_int(ini, L"Anisotropy", o->aniso);
+    put_int(ini, L"Stretch", o->stretch);
+    put_int(ini, L"SkipLogos", o->skip_logos);
+    put_int(ini, L"Vibration", o->vibration);
+    put_int(ini, L"BirthdayMonth", o->bday_month);
+    put_int(ini, L"BirthdayDay", o->bday_day + 1);
 }

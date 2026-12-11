@@ -41,6 +41,7 @@
 #include "port_extension.h"   /* optional build extensions (PORT_EXTENSIONS) */
 
 #include <atomic>
+#include <cstdlib>   /* std::atexit: libc++ declares it here only */
 #include <stdint.h>
 #include <stdio.h>
 #include <stdlib.h>
@@ -136,6 +137,8 @@ extern "C" int  rsx_d3d12_backend_pump_messages(void);
 #  define rsx_backend_pump    rsx_d3d12_backend_pump_messages
 #  define RSX_BACKEND_NAME    "D3D12"
 extern "C" void diva_options_menu_init(void);   /* options_menu.c: F1 */
+extern "C" void diva_mods_init(const char* root, const char* rom);   /* mods.cpp */
+extern "C" void diva_backup_saves(void);   /* save_backup.cpp */
 #elif defined(__APPLE__)
 extern "C" int  rsx_metal_backend_init(uint32_t w, uint32_t h, const char* title);
 extern "C" void rsx_metal_backend_present(void);
@@ -418,7 +421,8 @@ static LONG WINAPI vm_commit_veh(EXCEPTION_POINTERS* ep)
  * power-off, Kernel-Power 41 with no bugcheck -- thermal/power, not a crash
  * the OS could report). Put the process in a job object so a runaway port
  * dies alone instead of taking the machine with it:
- *   PS3_CPU_CAP=<percent of the whole machine>  default 50, 0 = no cap
+ *   PS3_CPU_CAP=<percent of the whole machine>  default: 50, raised so the game
+ *                                               keeps 4 logical CPUs (no cap on 4 or fewer); 0 = no cap
  *   PS3_MEM_CAP_MB=<committed MB>               default 6144, 0 = no cap
  * The process runs at normal priority (see below). */
 static int env_int(const char* name, int def)
@@ -436,7 +440,18 @@ static void apply_safety_limits(void)
     { const char* pr = getenv("PS3_PRIORITY");
       SetPriorityClass(GetCurrentProcess(), (pr && !strcmp(pr, "normal"))
                        ? NORMAL_PRIORITY_CLASS : BELOW_NORMAL_PRIORITY_CLASS); }
-    const int cpu = env_int("PS3_CPU_CAP", 50);
+    /* 50 % of an 8-thread PC is 4 threads, of a 4-thread PC only 2: the hard
+     * cap then stalls the whole process (audio included) on the PCs that can
+     * least afford it. So the default keeps at least 4 logical CPUs.
+     * shortcut: 4 is an estimate of what the game's busy threads need; measure
+     * on a 4-thread PC and adjust. */
+    SYSTEM_INFO si;
+    GetSystemInfo(&si);
+    const int ncpu = si.dwNumberOfProcessors > 0 ? (int)si.dwNumberOfProcessors : 1;
+    int def_cpu = (400 + ncpu - 1) / ncpu;
+    if (def_cpu < 50) def_cpu = 50;
+    if (def_cpu >= 100) def_cpu = 0;   /* 4 threads or fewer: no CPU cap (the memory cap stays) */
+    const int cpu = env_int("PS3_CPU_CAP", def_cpu);
     const int mem = env_int("PS3_MEM_CAP_MB", 6144);
     if (cpu <= 0 && mem <= 0) return;
     HANDLE job = CreateJobObjectA(NULL, NULL);
@@ -566,11 +581,21 @@ static void port_extension_stop_once(void)
     if (auto stop = port_extension()->stop) stop();
 }
 
+extern "C" int rsx_d3d12_prepare_shaders(const char* dir, int once);
+
 int main(int argc, char** argv)
 {
+    /* tools/Prepare.ps1: compile the shaders tools/extract_shaders.py wrote into the cache. */
+    if (argc == 3 && !strcmp(argv[1], "--prepare-shaders"))
+        return rsx_d3d12_prepare_shaders(argv[2], 0) < 0 ? 1 : 0;
     if (argc < 2) {
         printf("usage: %s <PPU ELF>\n", argv[0]);
         return 2;
+    }
+    if (getenv("DIVA_TEST_CRASH")) {   /* tests the launcher's crash message */
+        fprintf(stderr, "[test] DIVA_TEST_CRASH: crashing on purpose\n");
+        fflush(stderr);
+        *(volatile int*)(uintptr_t)8 = 0;
     }
 
 #ifdef _WIN32
@@ -581,6 +606,18 @@ int main(int argc, char** argv)
     timeBeginPeriod(1);
     setvbuf(stdout, NULL, _IONBF, 0);   /* unbuffered: do not lose prints on a kill */
     apply_safety_limits();
+    /* No text input anywhere in the game: keep the IME and the Text Services
+     * Framework out of every thread, before any window exists. TSF failed fast
+     * once inside CoreMessaging.dll (0xE0464645), on the F1 menu's thread:
+     * its windows belong to that thread but are owned by the game window. */
+    if (HMODULE imm = LoadLibraryW(L"imm32.dll"))
+        if (auto off = (BOOL (WINAPI*)(DWORD))(void*)GetProcAddress(imm, "ImmDisableIME"))
+            printf("[main] IME and text services off: %s\n", off((DWORD)-1) ? "yes" : "no");
+    /* Shaders not prepared yet in this cache (RecompLauncher's own folder, a
+     * cleared cache, a new build): compile them now, once, so no song freezes. */
+    { char d[MAX_PATH]; DWORD n = GetModuleFileNameA(NULL, d, MAX_PATH);
+      if (n && n < MAX_PATH - 20) { *strrchr(d, '\\') = 0; strcat(d, "\\..\\..\\shaders");
+                                    rsx_d3d12_prepare_shaders(d, 1); } }
     diva_options_menu_init();
 #endif
 
@@ -604,6 +641,21 @@ int main(int argc, char** argv)
 
     derive_vfs_root(argv[1]);
     printf("[boot] VFS root: %s\n", ppu_vfs_root);
+#ifdef _WIN32
+    {   /* mods\ next to settings.ini (mods.cpp) */
+        char root[MAX_PATH], rom[1100];
+        DWORD n = GetEnvironmentVariableA("DIVA_SETTINGS", root, MAX_PATH);
+        if (n && n < MAX_PATH) { char* s = strrchr(root, '\\'); if (s) *s = 0; else strcpy(root, "."); }
+        else {
+            GetModuleFileNameA(NULL, root, MAX_PATH);
+            for (int i = 0; i < 3; i++) { char* s = strrchr(root, '\\'); if (s) *s = 0; }
+        }
+        snprintf(rom, sizeof rom, "%s\\PS3_GAME\\USRDIR\\rom", ppu_vfs_root);
+        for (char* c = rom; *c; c++) if (*c == '/') *c = '\\';
+        diva_mods_init(root, rom);
+        diva_backup_saves();
+    }
+#endif
     {   /* Title id, category and version from PARAM.SFO. Without it cellGame
          * reported the placeholder BLES00000, so the game looked for its
          * install data under BLES00000_CACHE and showed "Installed game data

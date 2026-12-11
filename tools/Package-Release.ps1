@@ -15,8 +15,8 @@ Set-Location $Root
 if (git status --porcelain --untracked-files=no) { throw 'commit your changes first: the zip is made from HEAD' }
 
 # The launcher is the port's own code; the game is built on the player's PC.
-$vcvars = 'C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\VC\Auxiliary\Build\vcvars64.bat'
-cmd /c "`"$vcvars`" >nul && set `"PATH=C:\Program Files\LLVM\bin;C:\Program Files\CMake\bin;%PATH%`" && cmake --build port\build --target DivaF2nd"
+$env:Path = (Get-Content "$Root\toolchain\path.txt" -Raw).Trim() + ";$env:Path"
+cmake --build port\build --target DivaF2nd
 if ($LASTEXITCODE -ne 0) { throw 'building DivaF2nd.exe failed' }
 
 $name = "DivaF2ndRecomp-$Version-Windows-x64"
@@ -28,6 +28,9 @@ if ($LASTEXITCODE -ne 0) { throw 'git archive failed' }
 Expand-Archive "$stage.src.zip" -DestinationPath $stage
 Remove-Item "$stage.src.zip"
 Copy-Item "$Root\port\build\DivaF2nd.exe" "$stage\DivaF2nd.exe"
+# The setup window, built with the C# compiler that ships with Windows.
+& "$env:WINDIR\Microsoft.NET\Framework64\v4.0.30319\csc.exe" /nologo /target:winexe "/win32icon:$Root\port\app.ico" /r:System.IO.Compression.dll /r:System.IO.Compression.FileSystem.dll "/out:$stage\DivaF2nd Setup.exe" "$Root\tools\setup\Setup.cs"
+if ($LASTEXITCODE -ne 0) { throw 'building DivaF2nd Setup.exe failed' }
 if (-not (Test-Path "$stage\recomplauncher.json")) { throw 'recomplauncher.json is not committed' }
 
 $zip = "$Root\$name.zip"
