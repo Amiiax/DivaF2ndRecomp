@@ -265,26 +265,112 @@ void func_00090D38(ppu_context* ctx);
  * task's frame count, obj+0x40F64), the 3D scene and the character the
  * player moves (frames x 1/30 s, position trails and particles stepped once
  * a frame -- 700+ values). At 60 fps all of it ran twice as fast as the
- * staff roll music, and running Ctrl every other frame made the character
- * judder against the rest. So while the credits run, the whole game goes
- * back to its native 30 fps (diva_frame_rate_tick), and to 60 fps after.
- * DIVA_CREDITS_30FPS=0: stay at 60 fps (to compare). */
+ * staff roll music. DIVA_CREDITS picks what is done about it:
+ *   60 (default): Ctrl runs every frame and each step is halved (below).
+ *      Ctrl every other frame made the character judder, and blending the
+ *      state between two such steps still looked 30 fps: Ctrl draws while it
+ *      steps, so what it drew never saw the blend.
+ *   30: the whole game goes back to its native 30 fps while the credits
+ *      run (diva_frame_rate_tick), and to 60 fps after.
+ *   fast: nothing (2x fast, to compare). */
 static unsigned long long s_frames = 0, s_credits_seen = 0;
+static int credits_mode(void)   /* 0 fast, 30, 60 */
+{
+    static int m = -1;
+    if (m < 0) {
+        const char* e = getenv("DIVA_CREDITS");
+        m = !e ? 60 : !strcmp(e, "30") ? 30 : !strcmp(e, "fast") ? 0 : 60;
+    }
+    return m;
+}
+static float credits_f(const uint8_t* p)
+{
+    const uint32_t v = (uint32_t)p[0] << 24 | p[1] << 16 | p[2] << 8 | p[3];
+    float f; memcpy(&f, &v, 4); return f;
+}
+static bool credits_blendable(float a, float b)
+{
+    auto ok = [](float x) { const float m = fabsf(x); return x == 0.0f || (m > 1e-6f && m < 1e7f); };
+    if (!ok(a) || !ok(b)) return false;
+    if (a * b < 0 && fabsf(a - b) > 1.0f) return false;   /* wrapped angle, flipped sign */
+    return true;
+}
 void func_000964A0_lifted(ppu_context* ctx);
-void func_000964A0(ppu_context* ctx)
+/* Mode 60: Ctrl runs every frame (so whatever it draws is fresh at 60 fps)
+ * and each step is made worth half a 30 fps step. Ctrl draws the names and
+ * the character while it steps, so blending its state afterwards changes
+ * nothing on screen; the step itself has to be halved. After each call, in
+ * the memory Ctrl moves (the task object and the scene objects at 0xDA0000):
+ *  - a float that moved a little (a step of motion) keeps half its move;
+ *  - the frame count (obj+0x40F64) and the scene objects' countdowns, when
+ *    they moved by one, are put back every other frame (the 30 fps rate);
+ *  - the wait before the next staff line (obj+0x40F60, set to N steps when a
+ *    line is read) becomes 2N: holding it back instead lost a step per line,
+ *    since it is set again on the very call it runs out (735 lines, 25 s);
+ *  - anything else (a new line spawned, a pointer, a flag) is kept as is.
+ * Measured: 261.8 s from start to end against 262.3 s at native 30 fps, the
+ * names and the character move every frame, the character at the 30 fps
+ * speed (DIVA_CREDITS_LOG=1 logs the run time). */
+struct CreditsRange { uint32_t lo, size; };
+static uint32_t credits_rd(const uint8_t* p) { return (uint32_t)p[0] << 24 | p[1] << 16 | p[2] << 8 | p[3]; }
+static void credits_wr(uint8_t* p, uint32_t v) { p[0] = (uint8_t)(v >> 24); p[1] = (uint8_t)(v >> 16); p[2] = (uint8_t)(v >> 8); p[3] = (uint8_t)v; }
+static void credits_halve(uint8_t* o, const uint8_t* a, uint32_t size, bool odd, uint32_t obj)
+{
+    for (uint32_t i = 0; i < size; i += 4) {
+        if (!memcmp(a + i, o + i, 4)) continue;
+        const uint32_t u0 = credits_rd(a + i), u1 = credits_rd(o + i);
+        const int32_t di = (int32_t)(u1 - u0);
+        const uint32_t ea = (uint32_t)(o + i - vm_base);
+        if (ea == obj + 0x40F60) {                       /* the wait before the next line */
+            if ((int32_t)u1 > (int32_t)u0 + 1 && (int32_t)u1 > 0) credits_wr(o + i, u1 * 2);
+            continue;
+        }
+        const bool counter = ea == obj + 0x40F64 || (ea >= 0xDA0000u && ea < 0xDB0000u);
+        if (counter && (di == 1 || di == -1)) {
+            if (odd) credits_wr(o + i, u0);
+            continue;
+        }
+        const float x = credits_f(a + i), y = credits_f(o + i);
+        if (!credits_blendable(x, y) || x == 0.0f || y == 0.0f) continue;
+        if (fabsf(y - x) > 0.25f * fmaxf(fabsf(x), fabsf(y))) continue;   /* a jump, not a step */
+        const float h = x + 0.5f * (y - x); uint32_t v; memcpy(&v, &h, 4);
+        credits_wr(o + i, v);
+    }
+}
+static void credits_step(ppu_context* ctx)
 {
     s_credits_seen = s_frames;
+    if (credits_mode() != 60 || g_diva_frame_step != 1) { func_000964A0_lifted(ctx); return; }
+    const uint32_t obj = (uint32_t)ctx->gpr[3];
+    const CreditsRange rs[] = { {obj, 0x41000}, {0xDA0000, 0x10000} };
+    enum { N = sizeof rs / sizeof *rs };
+    static uint8_t* snap[N];
+    for (int i = 0; i < N; i++)
+        if (!snap[i] && !(snap[i] = (uint8_t*)malloc(0x41000))) { func_000964A0_lifted(ctx); return; }
+    static bool odd = false;
+    odd = !odd;
+    for (int i = 0; i < N; i++) memcpy(snap[i], vm_base + rs[i].lo, rs[i].size);
     func_000964A0_lifted(ctx);
+    if (ctx->gpr[3] & 1) return;     /* over */
+    for (int i = 0; i < N; i++) credits_halve(vm_base + rs[i].lo, snap[i], rs[i].size, odd, obj);
+}
+void func_000964A0(ppu_context* ctx)
+{
+    static unsigned long long t0 = 0, last = 0;
+    const unsigned long long now = GetTickCount64();
+    if (!t0 || s_frames - last > 4) t0 = now;
+    last = s_frames;
+    credits_step(ctx);
+    if ((ctx->gpr[3] & 1) && getenv("DIVA_CREDITS_LOG")) {
+        fprintf(stderr, "[credits] over after %.1f s\n", (now - t0) / 1000.0);
+        t0 = 0;
+    }
 }
 
-/* Once a game frame, in the frame limiter, before it waits. */
 static void diva_frame_rate_tick(void)
 {
     s_frames++;
-    if (!s_fps_patched) return;
-    static int on = -1;
-    if (on < 0) { const char* e = getenv("DIVA_CREDITS_30FPS"); on = !(e && e[0] == '0'); }
-    if (!on) return;
+    if (!s_fps_patched || credits_mode() != 30) return;
     const bool credits = s_credits_seen && s_frames - s_credits_seen < 4;
     if (credits && g_diva_frame_step == 1) {
         diva_set_60fps(false);
