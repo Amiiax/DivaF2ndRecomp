@@ -11,7 +11,9 @@
 #include <cstring>
 #include <ctime>
 #include <windows.h>
+#include <mutex>
 #include <thread>
+#include <unordered_map>
 #include <utility>
 #include <vector>
 
@@ -558,22 +560,39 @@ void func_006AF174(ppu_context* ctx)
  * (func_0044C6D0) defaults it to 2.0 -- two motion frames per 30 fps game
  * frame -- and screens such as the results keep that default: Miku moved at
  * double speed there at 60 fps. At 60 fps an exact +-2.0 can only be that
- * 30 fps constant; halve it here, before anything reads it. */
-static void be32_halve_two(uint32_t ea, int fps)
+ * 30 fps constant; scale it here (60 / fps), before anything reads it.
+ * The value written is remembered per field, so when the rate changes (the
+ * credits drop 120 -> 60 or 60 -> 30) an object already set up gets the new
+ * rate's value instead of keeping the old one. */
+static std::unordered_map<uint32_t, int> s_motion_fps;   /* field -> rate its default was scaled for */
+static void motion_default(uint32_t ea, int fps)
 {
     uint8_t* p = vm_base + ea;
-    if ((p[0] == 0x40 || p[0] == 0xC0) && !p[1] && !p[2] && !p[3]) {   /* +-2.0f */
-        p[0] = (uint8_t)(p[0] == 0x40 ? 0x3F : 0xBF);
-        p[1] = fps >= 120 ? 0x00 : 0x80;                                  /* +-0.5f / +-1.0f */
+    const uint32_t raw = (uint32_t)p[0] << 24 | p[1] << 16 | p[2] << 8 | p[3];
+    float v; memcpy(&v, &raw, 4);
+    auto it = s_motion_fps.find(ea);
+    int from;
+    if (std::fabs(v) == 2.0f) from = 30;               /* the game's (re)set 30 fps default */
+    else if (it != s_motion_fps.end() && std::fabs(v) == 60.0f / (float)it->second) from = it->second;
+    else {                                              /* the game's own speed */
+        if (it != s_motion_fps.end()) s_motion_fps.erase(it);
+        return;
     }
+    if (from == fps) return;
+    const float nv = (v < 0 ? -60.0f : 60.0f) / (float)fps;
+    uint32_t w; memcpy(&w, &nv, 4);
+    p[0] = (uint8_t)(w >> 24); p[1] = (uint8_t)(w >> 16); p[2] = (uint8_t)(w >> 8); p[3] = (uint8_t)w;
+    if (fps == 30) s_motion_fps.erase(ea); else s_motion_fps[ea] = fps;
 }
 void func_0046DAC0_lifted(ppu_context* ctx);
 void func_0046DAC0(ppu_context* ctx)
 {
-    if (s_fps_now >= 60) {
-        const uint32_t obj = (uint32_t)ctx->gpr[3];
-        be32_halve_two(obj + 0x36C, s_fps_now);
-        be32_halve_two(obj + 0x374, s_fps_now);
+    static std::mutex m;
+    const uint32_t obj = (uint32_t)ctx->gpr[3];
+    {
+        std::lock_guard<std::mutex> lock(m);
+        motion_default(obj + 0x36C, s_fps_now);
+        motion_default(obj + 0x374, s_fps_now);
     }
     func_0046DAC0_lifted(ctx);
 }

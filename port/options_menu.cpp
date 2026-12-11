@@ -4,8 +4,8 @@
  * GDI+ on a thread of its own: the D3D12 backend is not involved. The style is
  * the song selection's: slanted bars on the right, the chosen one standing
  * out, sliding in from the right. Controller (d-pad / left stick, Cross,
- * Circle, L1/R1), keyboard and mouse all work; Select opens and closes it
- * from a controller (the game never sees Select). The game keeps running while the menu is open (so a
+ * Circle, L1/R1), keyboard and mouse all work; Select held for a second opens
+ * it from a controller (a short press goes to the game) and Select closes it. The game keeps running while the menu is open (so a
  * change is seen and heard at once) and reads a released pad.
  *
  * Settings live in settings.ini (launcher/options.c), keys in keys.ini
@@ -1095,6 +1095,7 @@ static LRESULT CALLBACK menu_proc(HWND hw, UINT msg, WPARAM wp, LPARAM lp)
 }
 
 static bool s_select_held;   /* Select's last state while the menu is closed */
+static double s_select_t0 = -1;   /* when Select went down (ms), -1 when up or used */
 
 static void pad_input(double t)
 {
@@ -1180,9 +1181,12 @@ static DWORD WINAPI menu_thread(LPVOID)
         } else if (s_release_wait) {
             if (!cellPad_menu_buttons()) { s_release_wait = false; g_pad_suppress = 0; s_select_held = false; }
         } else {
-            /* Select opens the menu from a controller (cellPad hides it from the game). */
+            /* Select held for a second opens the menu from a controller. A short
+             * press still reaches the game, which may use Select itself. */
             const bool sel = (cellPad_menu_buttons() & B_SELECT) != 0;
-            if (sel && !s_select_held) open_menu();
+            if (sel && !s_select_held) s_select_t0 = t;
+            if (sel && s_select_t0 >= 0 && t - s_select_t0 >= 1000) { s_select_t0 = -1; open_menu(); }
+            if (!sel) s_select_t0 = -1;
             s_select_held = sel;
         }
 
@@ -1303,6 +1307,6 @@ extern "C" void diva_options_menu_init(void)
 
     g_rsx_key_hook = key_hook;
     HANDLE th = getenv("DIVA_NO_MENU") ? NULL : CreateThread(NULL, 0, menu_thread, NULL, 0, NULL);
-    if (th) { CloseHandle(th); g_pad_menu_buttons = B_SELECT; }
+    if (th) CloseHandle(th);
     printf("[options] F1 menu ready, settings: %ls\n", s_ini);
 }

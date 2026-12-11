@@ -377,7 +377,12 @@ if (-not (Test-Path $Libsre)) {
 # ---------------------------------------------------------------------------
 Step '8/10 Lift the game''s PPU code (port\recompiled, ~200 MB of C++)'
 $recomp = "$Root\port\recompiled"
-if ($Force -or -not (Test-Path "$recomp\ppu_recomp.h") -or (Test-Path "$recomp.incomplete")) {
+# .chunk-lines marks a lift made with the 50k-line chunks: a lift from an older
+# release (600k-line, ~40 MB files) is redone, or build.cmd's parallel jobs,
+# sized for the small chunks, would run out of memory on it.
+$chunkMark = "$recomp\.chunk-lines"
+$chunkOk = (Test-Path $chunkMark) -and (Get-Content $chunkMark -Raw).Trim() -eq '50000'
+if ($Force -or -not $chunkOk -or -not (Test-Path "$recomp\ppu_recomp.h") -or (Test-Path "$recomp.incomplete")) {
     New-Item -ItemType File -Force "$recomp.incomplete" | Out-Null
     New-Item -ItemType Directory -Force "$Root\analysis" | Out-Null
     Invoke-Py @("$Tools\ppu_loader.py", $Elf, '-o', "$Root\analysis")
@@ -390,6 +395,7 @@ if ($Force -or -not (Test-Path "$recomp\ppu_recomp.h") -or (Test-Path "$recomp.i
                 # lifter's 600k: small files spread over every core and each compile
                 # job stays small, so the build is fast and 8 GB machines can build.
                 '--chunk-lines', '50000')
+    Set-Content $chunkMark '50000' -Encoding ASCII
     Remove-Item "$recomp.incomplete"
 } else { Skip 'port\recompiled' }
 # Idempotent: renames the functions port\game_hooks.cpp overrides.

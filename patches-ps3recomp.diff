@@ -1214,7 +1214,7 @@ index 246ca166..ed0a3134 100644
      u32 shader_control;       /* SET_SHADER_CONTROL (0x40 = 32-bit colour exports) */
      u32 fragment_program_addr;
 diff --git a/libs/video/rsx_d3d12_backend.c b/libs/video/rsx_d3d12_backend.c
-index 90238150..46b4e49c 100644
+index 90238150..e3cd4762 100644
 --- a/libs/video/rsx_d3d12_backend.c
 +++ b/libs/video/rsx_d3d12_backend.c
 @@ -37,7 +37,7 @@
@@ -5559,7 +5559,7 @@ index 90238150..46b4e49c 100644
  int rsx_d3d12_backend_init(u32 w, u32 h, const char* t)
  {
      (void)w; (void)h; (void)t;
-@@ -8186,7 +10948,91 @@ int rsx_d3d12_backend_init(u32 w, u32 h, const char* t)
+@@ -8186,7 +10948,96 @@ int rsx_d3d12_backend_init(u32 w, u32 h, const char* t)
      return -1;
  }
  void rsx_d3d12_backend_shutdown(void) {}
@@ -5642,9 +5642,14 @@ index 90238150..46b4e49c 100644
 +    int nt = (int)si.dwNumberOfProcessors - (int)(si.dwNumberOfProcessors + 3) / 4;
 +    if (nt < 1) nt = 1; if (nt > 64) nt = 64;
 +    const double t0 = hz_now_ms();
-+    HANDLE th[64]; for (int i = 0; i < nt; i++) th[i] = CreateThread(NULL, 0, prep_worker, NULL, 0, NULL);
-+    WaitForMultipleObjects(nt, th, TRUE, INFINITE);
-+    for (int i = 0; i < nt; i++) CloseHandle(th[i]);
++    /* Only the threads that started are waited for; none at all: this thread
++     * does the work itself. The sources are freed once every worker is done. */
++    HANDLE th[64]; int started = 0;
++    for (int i = 0; i < nt; i++) { HANDLE h = CreateThread(NULL, 0, prep_worker, NULL, 0, NULL); if (h) th[started++] = h; }
++    if (!started) prep_worker(NULL);
++    else WaitForMultipleObjects(started, th, TRUE, INFINITE);
++    for (int i = 0; i < started; i++) CloseHandle(th[i]);
++    nt = started ? started : 1;
 +    for (LONG i = 0; i < s_prep_n; i++) free(s_prep_src[i]);
 +    fprintf(stderr, "[PREP] %ld programs, %u compiled, %u already cached, %ld failed, %ld not decompiled, %.1f s (%d threads)\n",
 +            s_prep_n, s_hz_fxc_n, s_hz_hit_n, s_prep_fail, bad, (hz_now_ms() - t0) / 1000.0, nt);
@@ -6322,10 +6327,10 @@ index eb8f328f..ff9b1fe3 100644
  #ifdef _WIN32
      HANDLE       host_thread;
 diff --git a/runtime/syscalls/sys_timer.c b/runtime/syscalls/sys_timer.c
-index e34f133a..cd2096c5 100644
+index e34f133a..f7faa6ce 100644
 --- a/runtime/syscalls/sys_timer.c
 +++ b/runtime/syscalls/sys_timer.c
-@@ -437,14 +437,14 @@ int64_t sys_time_get_current_time(ppu_context* ctx)
+@@ -437,14 +437,30 @@ int64_t sys_time_get_current_time(ppu_context* ctx)
      uint64_t sec, nsec;
  
  #ifdef _WIN32
@@ -6338,11 +6343,27 @@ index e34f133a..cd2096c5 100644
 -    uint64_t remainder = (uint64_t)(now.QuadPart % s_qpc_freq.QuadPart);
 -    nsec = (remainder * 1000000000ULL) / (uint64_t)s_qpc_freq.QuadPart;
 +    /* Wall-clock time since the Unix epoch, as on LV2: titles build calendar
-+     * dates from it (QPC counts from host boot, so the date read 1970-01-01). */
-+    FILETIME ft;
-+    GetSystemTimePreciseAsFileTime(&ft);
-+    const uint64_t ticks = (((uint64_t)ft.dwHighDateTime << 32) | ft.dwLowDateTime)
-+                         - 116444736000000000ULL;   /* 100 ns units, 1601 -> 1970 */
++     * dates from it (QPC counts from host boot, so the date read 1970-01-01).
++     * The wall clock is read once, then advanced by QPC: a Windows clock
++     * correction (NTP) during play cannot make the game's time jump. */
++    static volatile LONG s_wall_init = 0;
++    static uint64_t s_wall0;          /* 100 ns units since 1970 at s_qpc0 */
++    static LARGE_INTEGER s_qpc0, s_qpf;
++    if (InterlockedCompareExchange(&s_wall_init, 1, 0) == 0) {
++        FILETIME ft;
++        GetSystemTimePreciseAsFileTime(&ft);
++        QueryPerformanceCounter(&s_qpc0);
++        QueryPerformanceFrequency(&s_qpf);
++        s_wall0 = (((uint64_t)ft.dwHighDateTime << 32) | ft.dwLowDateTime)
++                - 116444736000000000ULL;   /* 1601 -> 1970 */
++        InterlockedExchange(&s_wall_init, 2);
++    }
++    while (s_wall_init != 2) YieldProcessor();
++    LARGE_INTEGER q;
++    QueryPerformanceCounter(&q);
++    const uint64_t dq = (uint64_t)(q.QuadPart - s_qpc0.QuadPart);
++    const uint64_t f = (uint64_t)s_qpf.QuadPart;
++    const uint64_t ticks = s_wall0 + (dq / f) * 10000000ULL + (dq % f) * 10000000ULL / f;
 +    sec  = ticks / 10000000ULL;
 +    nsec = (ticks % 10000000ULL) * 100ULL;
  #else

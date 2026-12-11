@@ -232,15 +232,21 @@ bool rebuild(Psarc& src, const std::vector<std::pair<std::string, std::string>>&
     }
     ok = (fclose(o) == 0) && ok;
     if (!ok) { DeleteFileA(tmp.c_str()); return false; }
+    SetFileAttributesA(out.c_str(), FILE_ATTRIBUTE_NORMAL);
     DeleteFileA(out.c_str());
-    return MoveFileA(tmp.c_str(), out.c_str()) != 0;
+    if (!MoveFileA(tmp.c_str(), out.c_str())) return false;
+    /* Read-only: a game write redirected here fails instead of truncating it. */
+    SetFileAttributesA(out.c_str(), FILE_ATTRIBUTE_READONLY);
+    return true;
 }
 
 void redirect(const char* guest, char* host, size_t cap)
 {
     const char* r = strstr(guest, "/rom/");
     if (!r) {                              /* the copy the game installs in dev_hdd0 */
-        if (!s_psarc.empty() && strstr(guest, "_CACHE/USRDIR/install/data.psarc"))
+        /* Only an install copy that already exists: while the game writes
+         * one, it must not land on the cache (which is read-only as well). */
+        if (!s_psarc.empty() && strstr(guest, "_CACHE/USRDIR/install/data.psarc") && is_file(host))
             snprintf(host, cap, "%s", s_psarc.c_str());
         return;
     }

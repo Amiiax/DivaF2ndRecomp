@@ -450,6 +450,7 @@ static void apply_safety_limits(void)
     const int ncpu = si.dwNumberOfProcessors > 0 ? (int)si.dwNumberOfProcessors : 1;
     int def_cpu = (400 + ncpu - 1) / ncpu;
     if (def_cpu < 50) def_cpu = 50;
+    if (def_cpu >= 100) def_cpu = 0;   /* 4 threads or fewer: no CPU cap (the memory cap stays) */
     const int cpu = env_int("PS3_CPU_CAP", def_cpu);
     const int mem = env_int("PS3_MEM_CAP_MB", 6144);
     if (cpu <= 0 && mem <= 0) return;

@@ -246,7 +246,15 @@ class SetupForm : Form
     }
 
     // ---------------------------------------------------------------- the run
-    static string Quote(string s) { return "\"" + s.Replace("\"", "") + "\""; }
+    // Backslashes before the closing quote are doubled (Windows argument rules),
+    // or a drive root such as E:\ would escape the quote and swallow the next argument.
+    static string Quote(string s)
+    {
+        s = s.Replace("\"", "");
+        int n = 0;
+        while (n < s.Length && s[s.Length - 1 - n] == '\\') n++;
+        return "\"" + s + new string('\\', n) + "\"";
+    }
 
     // The paths picked last time (setup.ini beside the setup), so a setup that
     // stopped starts again without picking the files again.

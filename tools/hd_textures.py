@@ -1,7 +1,7 @@
 """Larger (2x) copies of the game's textures for the HD textures option.
 
 Reads every texture set (TXP) inside rom/data.psarc's FARC archives, enlarges
-the colour ones with Real-ESRGAN on the graphics card and writes them as BC7
+the colour ones with Real-ESRGAN on the graphics card and writes them as BC3
 DDS files with a full mip chain to hd_textures/<key>.dds. The port replaces a
 texture the moment it uploads one whose key (rsx_d3d12_backend.c, hd_key)
 names a file there. Nothing of the game leaves this PC: the copies are
@@ -521,7 +521,7 @@ def main():
             group.mkdir(exist_ok=True)
             f.replace(group / f.name)
         m = sum(1 for _ in big.rglob("*.png"))
-        print(f"Compressing {m} textures (BC7, mipmaps)...", flush=True)
+        print(f"Compressing {m} textures (BC3, mipmaps)...", flush=True)
         for group in sorted(p for p in big.iterdir() if p.is_dir()):
             w, h = (int(v) for v in group.name.split("x"))
             # --ignore-srgb: Real-ESRGAN's PNG files are marked sRGB, and texconv
