@@ -606,6 +606,13 @@ int main(int argc, char** argv)
     timeBeginPeriod(1);
     setvbuf(stdout, NULL, _IONBF, 0);   /* unbuffered: do not lose prints on a kill */
     apply_safety_limits();
+    /* No text input anywhere in the game: keep the IME and the Text Services
+     * Framework out of every thread, before any window exists. TSF failed fast
+     * once inside CoreMessaging.dll (0xE0464645), on the F1 menu's thread:
+     * its windows belong to that thread but are owned by the game window. */
+    if (HMODULE imm = LoadLibraryW(L"imm32.dll"))
+        if (auto off = (BOOL (WINAPI*)(DWORD))(void*)GetProcAddress(imm, "ImmDisableIME"))
+            printf("[main] IME and text services off: %s\n", off((DWORD)-1) ? "yes" : "no");
     /* Shaders not prepared yet in this cache (RecompLauncher's own folder, a
      * cleared cache, a new build): compile them now, once, so no song freezes. */
     { char d[MAX_PATH]; DWORD n = GetModuleFileNameA(NULL, d, MAX_PATH);

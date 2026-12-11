@@ -148,15 +148,16 @@ Saves are in `gamedata\dev_hdd0\home\00000001\savedata`. Each start, if they cha
 Press <kbd>F1</kbd> in the game: the menu slides in from the right, in the style of the song selection,
 and the game keeps running (so volume changes are heard at once). It works with a controller (d-pad or left stick, **Cross** to
 change, **Circle** to close, **L1 / R1** for the tabs), the keyboard (arrows, <kbd>Enter</kbd>,
-<kbd>Esc</kbd>, <kbd>PgUp</kbd> / <kbd>PgDn</kbd>) or the mouse. Changes apply at once and are saved.
+<kbd>Esc</kbd>, <kbd>PgUp</kbd> / <kbd>PgDn</kbd>) or the mouse. Changes apply at once and are saved, except the
+ones marked **RESTART**, which apply the next time the game starts.
 
 | Tab | Settings |
 | --- | --- |
-| △ Display | Display mode (windowed / fullscreen), window size, render resolution (720p to 4K, next start), VSync, FPS counter, texture filtering (up to 16x anisotropic), HD textures (and making them), aspect ratio (16:9 or stretch) |
-| ○ Game | Frame rate (60 fps / 30 fps / 120 fps experimental, next start), pause in background, skip the start-up logos, your birthday (celebrated in the DIVA Room), open the screenshots or save backups folder |
+| △ Display | Display mode (windowed / fullscreen), window size, render resolution (720p to 4K), VSync, FPS counter, texture filtering (up to 16x anisotropic), HD textures (coming soon), aspect ratio (16:9 or stretch) |
+| ○ Game | Frame rate (60 fps / 30 fps / 120 fps experimental), pause in background, skip the start-up logos (RESTART), your birthday (celebrated in the DIVA Room), open the screenshots or save backups folder |
 | × Audio | Master volume, mute when the window is in the background |
 | □ Controls | Controller vibration, keyboard key of each PS3 button (press Cross, then the new key), reset to defaults |
-| ◇ Mods | Each mod on or off (applies at the next start), open the `mods` folder |
+| ◇ Mods | Each mod on or off (RESTART), open the `mods` folder |
 
 <br>
 
@@ -180,11 +181,12 @@ Set `DIVA_MODS=0` to start without mods.
 
 ## HD textures
 
-**Make HD textures** in the Display tab of the options menu builds 2x copies of the game's textures
-from your own game files, then **HD textures** turns them on or off (no restart needed). The copies are
+HD textures are coming in a later version: both lines of the Display tab show **SOON** and none are
+used for now, even if you made some before. They are 2x copies of the game's textures, made from your own
+game files (`PS3_HD_TEXTURES=<folder>` still loads them, for testing). The copies are
 made on your graphics card with Real-ESRGAN and stored in **`hd_textures\`** (about 2 GB for all of
 them); the first run downloads Real-ESRGAN and texconv into `toolchain\`. It takes a while, runs at
-low priority and pauses now and then, so the PC stays usable; the menu shows the progress.
+low priority and pauses now and then, so the PC stays usable.
 From a terminal: `ext\python\python.exe tools\hd_textures.py --what ui` (menus and interface only) or `--what all`.
 
 <br>
@@ -250,7 +252,7 @@ No. The game's code is compiled to native x64 ahead of time. The PS3 operating s
 <br>
 
 The image is drawn at the **Render resolution** of the options menu (Display tab, 1080p by default, up to 4K;
-applies at the next start), then scaled to the window. A window that does not fit the screen with its title bar
+applies at once), then scaled to the window. A window that does not fit the screen with its title bar
 is made smaller by Windows, which blurs it a little: use fullscreen or a smaller window size. Menu text keeps the
 sharpness of the game's own textures, made for 720p.
 </details>
@@ -260,7 +262,7 @@ sharpness of the game's own textures, made for 720p.
 <br>
 
 As an experiment: choose **120 fps (experimental)** for the frame rate (options menu, Game tab, or
-RecompLauncher), then restart the game. Songs, characters and menus keep their speed, but some menu decorations run
+RecompLauncher); it applies at once. Songs, characters and menus keep their speed, but some menu decorations run
 faster than they should, and the end credits play at 60 fps. It needs VSync off or a 120 Hz (or faster) screen; otherwise the game stays at 60 fps.
 </details>
 

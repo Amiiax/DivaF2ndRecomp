@@ -49,6 +49,8 @@ extern volatile int g_diva_skip_logos;                     /* game_hooks.cpp */
 extern volatile int g_diva_birthday;
 unsigned short cellPad_menu_buttons(void);
 void cellPad_reload_keymap(void);
+void diva_request_fps(int fps);                            /* game_hooks.cpp */
+void rsx_d3d12_set_render_height(int h);                   /* rsx_d3d12_backend.c */
 }
 #define RSX_WM_SET_DISPLAY (WM_APP + 0x51)                 /* rsx_d3d12_backend.c */
 
@@ -211,10 +213,11 @@ struct Row {
     const wchar_t* help;
     bool disabled;
     int id;
+    bool restart = false;               /* applies the next time the game starts: a RESTART tag */
 };
 enum { ID_NONE, ID_MODE, ID_SIZE, ID_VSYNC, ID_FPSC, ID_RATE, ID_PAUSE, ID_VOL, ID_MUTE, ID_RESETKEYS, ID_ANISO, ID_ASPECT,
        ID_LOGOS, ID_RUMBLE, ID_BMONTH, ID_BDAY, ID_HD, ID_HDMAKE, ID_MOD, ID_MODSDIR,
-       ID_SHOTSDIR, ID_BACKUPSDIR };
+       ID_SHOTSDIR, ID_BACKUPSDIR, ID_RES };
 
 /* Mods tab: one row per folder of mods\ (mods.cpp), next to settings.ini. A
  * mod is turned off by a '_' in front of its folder name; the game reads the
@@ -262,13 +265,17 @@ static std::wstring wide(const char* s)
     return b;
 }
 
+/* HD textures are not ready: both rows show SOON and none are loaded
+ * (settings.ini keeps HdTextures for later). PS3_HD_TEXTURES still works. */
+static const bool kHdSoon = true;
+
 static std::string hd_dir(void) { return std::string(s_root) + "\\hd_textures"; }
 
 /* Point the renderer at hd_textures (or at nothing), live. */
 static void hd_apply(void)
 {
     const std::string d = hd_dir();
-    const bool on = s_opt.hd_textures && GetFileAttributesA(d.c_str()) != INVALID_FILE_ATTRIBUTES;
+    const bool on = !kHdSoon && s_opt.hd_textures && GetFileAttributesA(d.c_str()) != INVALID_FILE_ATTRIBUTES;
     rsx_hd_reload(on ? d.c_str() : "");
 }
 
@@ -423,20 +430,20 @@ static void build_model(void)
         { L"Display mode", R_CHOICE, &s_opt.fullscreen, { L"Windowed", L"Fullscreen" }, 0, 0, nullptr, false, ID_MODE },
         { L"Window size", R_CHOICE, &s_opt.size, sizes, 0, 0, L"Size of the window when not in fullscreen", false, ID_SIZE },
         { L"Render resolution", R_CHOICE, &s_opt.res, { L"720p (original)", L"1080p", L"1440p", L"2160p (4K)" }, 0, 0,
-          L"Sharper image and interface. Applies the next time the game starts", false, ID_NONE },
+          L"Sharper image and interface", false, ID_RES },
         { L"VSync", R_CHOICE, &s_opt.vsync, { L"Off", L"On" }, 0, 0, L"Off: no wait for the screen (may tear)", false, ID_VSYNC },
         { L"FPS counter", R_CHOICE, &s_opt.show_fps, { L"Off", L"On" }, 0, 0, nullptr, false, ID_FPSC },
         { L"Texture filtering", R_CHOICE, &s_opt.aniso, { L"As the game", L"Anisotropic 2x", L"Anisotropic 4x", L"Anisotropic 8x", L"Anisotropic 16x" },
           0, 0, L"Sharper textures seen at an angle (floors, stages)", false, ID_ANISO },
         { L"HD textures", R_CHOICE, &s_opt.hd_textures, { L"Off", L"On" }, 0, 0,
-          L"Use the 2x menus, notes and text made below", false, ID_HD },
-        { L"Make HD textures", R_ACTION, nullptr, {}, 0, 0, nullptr, false, ID_HDMAKE },
+          kHdSoon ? L"Coming in a later version" : L"Use the 2x menus, notes and text made below", kHdSoon, ID_HD },
+        { L"Make HD textures", R_ACTION, nullptr, {}, 0, 0, nullptr, kHdSoon, ID_HDMAKE },
         { L"Aspect ratio", R_CHOICE, &s_opt.stretch, { L"16:9 (black bars)", L"Stretch" }, 0, 0, L"On a screen that is not 16:9", false, ID_ASPECT },
     }});
     s_tabs.push_back({ L"Game", 1, {
-        { L"Frame rate", R_CHOICE, &s_opt.fps60, { L"30 fps (original)", L"60 fps", L"120 fps (experimental)" }, 0, 0, L"Applies the next time the game starts. 120: VSync off or a 120 Hz screen", false, ID_RATE },
+        { L"Frame rate", R_CHOICE, &s_opt.fps60, { L"30 fps (original)", L"60 fps", L"120 fps (experimental)" }, 0, 0, L"120: VSync off or a 120 Hz screen", false, ID_RATE },
         { L"Pause in background", R_CHOICE, &s_opt.pause_bg, { L"Off", L"On" }, 0, 0, L"Pause while another window has the focus", false, ID_PAUSE },
-        { L"Skip start-up logos", R_CHOICE, &s_opt.skip_logos, { L"Off", L"On" }, 0, 0, L"SEGA and Crypton logos (the opening movie: press Start)", false, ID_LOGOS },
+        { L"Skip start-up logos", R_CHOICE, &s_opt.skip_logos, { L"Off", L"On" }, 0, 0, L"SEGA and Crypton logos (the opening movie: press Start). Applies the next time the game starts", false, ID_LOGOS, true },
         { L"Birthday month", R_CHOICE, &s_opt.bday_month, { L"Not set", L"January", L"February", L"March", L"April", L"May", L"June",
           L"July", L"August", L"September", L"October", L"November", L"December" }, 0, 0, L"Your birthday, celebrated in the DIVA Room", false, ID_BMONTH },
         { L"Birthday day", R_CHOICE, &s_opt.bday_day, days, 0, 0, L"Your birthday, celebrated in the DIVA Room", false, ID_BDAY },
@@ -475,7 +482,7 @@ static void build_model(void)
     Tab mods{ L"Mods", 4, {} };
     for (size_t i = 0; i < s_mod_dirs.size(); i++)
         mods.rows.push_back({ s_mod_labels[i].c_str(), R_CHOICE, &s_mod_on[i], { L"Off", L"On" }, 0, (int)i,
-                              L"Applies the next time the game starts. Mods load in name order", false, ID_MOD });
+                              L"Applies the next time the game starts. Mods load in name order", false, ID_MOD, true });
     if (s_mod_dirs.empty())
         mods.rows.push_back({ L"No mods yet", R_ACTION, nullptr, {}, 0, 0,
                               L"Put each mod in its own folder in mods (see the README)", true, ID_NONE });
@@ -486,6 +493,7 @@ static void build_model(void)
 static std::wstring row_value(const Row& r)
 {
     if (r.kind == R_KEY) return key_label(s_keys[r.key].vk);
+    if ((r.id == ID_HD || r.id == ID_HDMAKE) && r.disabled) return L"SOON";
     if (r.id == ID_HDMAKE) {
         const HdJob j = hd_job();
         if (j.state == HD_RUNNING) return hd_stage_text(j);
@@ -579,6 +587,7 @@ static void change(int dir)
     }
     if (r.id == ID_MODE || r.id == ID_SIZE || r.id == ID_ASPECT) { apply_runtime(); apply_display(s_game); }
     if (r.id == ID_HD) hd_apply();
+    if (r.id == ID_RES) rsx_d3d12_set_render_height(_wtoi(diva_render_heights[s_opt.res]));
     if (r.id == ID_MOD) {                   /* rename the folder: '_' in front = off */
         const size_t i = (size_t)r.key;
         const std::wstring want = (*r.value ? L"" : L"_") + s_mod_labels[i];
@@ -590,6 +599,8 @@ static void change(int dir)
         return;
     }
     apply_runtime();
+    if (r.id == ID_RATE || r.id == ID_VSYNC)   /* after apply_runtime: 120 fps depends on VSync */
+        diva_request_fps(s_opt.fps60 == 2 ? 120 : s_opt.fps60 ? 60 : 30);
     save_all();
 }
 
@@ -832,6 +843,19 @@ static void draw_menu(int W, int H, double t)
             }
             RectF lr(lx, y, x + w - 20 * k - vw - 16 * k - lx, rh);
             g.DrawString(r.label, -1, on ? &fb : &f, lr, &sf, &tx);
+            if (r.restart) {   /* after the label: this one waits for the next start */
+                RectF lb; g.MeasureString(r.label, -1, on ? &fb : &f, PointF(0, 0), &lb);
+                Font ft(&ff, 9.5f * k, FontStyleBold, UnitPixel);
+                RectF tb; g.MeasureString(L"RESTART", -1, &ft, PointF(0, 0), &tb);
+                const float pw = tb.Width + 6 * k, ph = tb.Height + 1 * k;
+                const float px = lx + lb.Width + 4 * k, py = y + (rh - ph) / 2;
+                if (px + pw < lr.X + lr.Width) {
+                    SolidBrush pb(col(230, 240, 170, 60, ra));
+                    g.FillRectangle(&pb, RectF(px, py, pw, ph));
+                    SolidBrush pt(col(255, 40, 30, 20, ra));
+                    g.DrawString(L"RESTART", -1, &ft, PointF(px + 3 * k, py + 0.5f * k), &pt);
+                }
+            }
             RectF vr(x + w - 20 * k - vw, y, vw, rh);
             if (arrows > 0) {
                 Font fa(&ff, 11 * k, FontStyleRegular, UnitPixel);
@@ -880,6 +904,7 @@ static void draw_menu(int W, int H, double t)
                 if (!eta.empty()) h += L" - " + eta;
             } else if (j.state == HD_DONE) h = L"Ready and in use. New screens show them at once";
             else if (j.state == HD_FAILED) h = j.error[0] ? j.error : L"The tool stopped";
+            else if (r.disabled) h = L"Coming in a later version";
             else h = L"Enlarges the menus, notes and text 2x on your graphics card (about 12 minutes, once)";
             RectF hr(x0 + 10 * k, lbottom + 8 * k, x1 - x0 - 10 * k, 40 * k);
             g.DrawString(h.c_str(), -1, &f, hr, nullptr, &hb);
@@ -901,6 +926,9 @@ static void draw_fps(int* w, int* h, float k)
 {
     wchar_t s[32];
     swprintf(s, 32, g_ps3_paused ? L"PAUSED" : L"%.0f FPS", (double)g_rsx_fps);
+    static int trace = -1;   /* DIVA_FPS_TRACE=1: log what the counter shows */
+    if (trace < 0) trace = getenv("DIVA_FPS_TRACE") ? 1 : 0;
+    if (trace) fprintf(stderr, "[fps counter] %llu ms: %ls\n", (unsigned long long)GetTickCount64(), s);
     const int W = (int)(92 * k), H = (int)(26 * k);
     if (!layer_size(s_fps_layer, W, H)) return;
     memset(s_fps_layer.bits, 0, (size_t)W * H * 4);
@@ -1273,7 +1301,7 @@ extern "C" void diva_options_menu_init(void)
         if (sl) {
             *sl = 0; snprintf(s_root, sizeof s_root, "%s", d);
             snprintf(sl, sizeof d - (size_t)(sl - d), "\\hd_textures");
-            if (!getenv("PS3_HD_TEXTURES") && s_opt.hd_textures && GetFileAttributesA(d) != INVALID_FILE_ATTRIBUTES)
+            if (!getenv("PS3_HD_TEXTURES") && !kHdSoon && s_opt.hd_textures && GetFileAttributesA(d) != INVALID_FILE_ATTRIBUTES)
                 _putenv_s("PS3_HD_TEXTURES", d);
         }
     }
