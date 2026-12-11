@@ -38,7 +38,8 @@ and compiled into a native Windows program, with the PS3 system libraries reimpl
 - **Audio**: music and sound effects through WASAPI.
 - **Movies**: H.264 decoding through FFmpeg (LGPL, loaded at run time).
 - **Input**: Xbox (XInput) and PlayStation controllers (DualShock 4, DualSense, through SDL2), keyboard.
-- **Display**: windowed (several sizes) or borderless fullscreen, VSync, FPS counter, all from the in-game [options menu](#options-menu-f1).
+- **Display**: rendered at 1080p by default (720p to 4K), windowed (several sizes) or borderless fullscreen, VSync, FPS counter, all from the in-game [options menu](#options-menu-f1).
+- **Extras**: [mods](#mods), optional [HD textures](#hd-textures), <kbd>F12</kbd> screenshots, automatic save backups.
 
 | Area | State |
 | --- | --- |
@@ -47,15 +48,16 @@ and compiled into a native Windows program, with the PS3 system libraries reimpl
 | 60 fps | On by default, holds 60 fps on the tested songs. 30 fps (the original rate) in the options menu |
 | Lighting, stages, PV backgrounds | Work |
 | 3D characters | Work |
-| Opening movie, PV movies | Play |
+| Opening movie, PV movies | Play (no dropped pictures) |
+| End credits | Same length as at 30 fps, scrolling at 60 fps |
 | Home menu, effects | Work (cube icons, rings, glitter particles) |
 | Options menu (F1) | Works: controller, keyboard and mouse; the game keeps running |
 
 ### Known limitations
 
-- The image is rendered at the game's 1280x720 and scaled to the window. Rendering at 1920x1080 is planned as an option.
 - Online features (PSN, sharing edits) are not available: the services are gone.
-- The end credits may scroll faster than on the console.
+- Downloadable content is not supported yet.
+- At 60 fps a few short effects may still run faster than at 30 fps; press <kbd>F8</kbd> when you see one (see the FAQ).
 
 <br>
 
@@ -246,7 +248,10 @@ No. The game's code is compiled to native x64 ahead of time. The PS3 operating s
 <summary><b>Fullscreen or 1920x1080 does not look sharper.</b></summary>
 <br>
 
-The game draws its image at 1280x720, as on the PS3, and the port scales it to the window. Rendering at a higher resolution is planned.
+The image is drawn at the **Render resolution** of the options menu (Display tab, 1080p by default, up to 4K;
+applies at the next start), then scaled to the window. A window that does not fit the screen with its title bar
+is made smaller by Windows, which blurs it a little: use fullscreen or a smaller window size. Menu text keeps the
+sharpness of the game's own textures, made for 720p.
 </details>
 
 <details>
