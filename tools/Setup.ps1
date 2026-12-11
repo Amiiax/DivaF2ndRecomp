@@ -109,6 +109,34 @@ function Test-LogLine {
     } catch { return $false }
 }
 
+# --installfw with a path always asks "Install firmware: <path>?" (no setting
+# turns it off, and the headless mode refuses to install): the box showed up on
+# the player's screen and the setup waited for an answer. Press its Yes button
+# through UI Automation, which needs neither the focus nor the mouse.
+$script:FwConfirmed = $false
+function Confirm-Rpcs3Firmware([int] $ProcessId) {
+    if ($script:FwConfirmed) { return }   # once: the box is still found while it closes
+    try {
+        Add-Type -AssemblyName UIAutomationClient, UIAutomationTypes
+        $A = [Windows.Automation.AutomationElement]
+        $cond = New-Object Windows.Automation.AndCondition (
+            (New-Object Windows.Automation.PropertyCondition ($A::ProcessIdProperty, $ProcessId)),
+            (New-Object Windows.Automation.PropertyCondition ($A::NameProperty, 'RPCS3 Firmware Installer')))
+        $dlg = $A::RootElement.FindFirst([Windows.Automation.TreeScope]::Children, $cond)
+        if (-not $dlg) { return }
+        $buttons = $dlg.FindAll([Windows.Automation.TreeScope]::Descendants,
+            (New-Object Windows.Automation.PropertyCondition ($A::ControlTypeProperty, [Windows.Automation.ControlType]::Button)))
+        foreach ($b in $buttons) {
+            if ($b.Current.Name -match '^&?Yes$') {
+                $b.GetCurrentPattern([Windows.Automation.InvokePattern]::Pattern).Invoke()
+                $script:FwConfirmed = $true
+                Write-Host '   confirmed the firmware install'
+                return
+            }
+        }
+    } catch { }
+}
+
 # RPCS3 is a GUI program: run it hidden and wait for it. --decrypt exits on its
 # own; --installfw stays open afterwards (it boots the firmware to precompile
 # it), so with -DoneLine we watch its log for that line and close it ourselves.
@@ -133,6 +161,7 @@ function Invoke-Rpcs3 {
     $p = Start-Process -FilePath $Rpcs3 -ArgumentList $Switch, "`"$Path`"" -PassThru -WindowStyle Hidden
     $deadline = (Get-Date).AddMinutes(15)
     while (-not $p.HasExited) {
+        if ($Switch -eq '--installfw') { Confirm-Rpcs3Firmware $p.Id }
         if ($DoneLine -and (Test-LogLine $log $DoneLine)) {
             Start-Sleep -Seconds 2
             Stop-Process -Id $p.Id -Force -ErrorAction SilentlyContinue
