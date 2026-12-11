@@ -591,6 +591,11 @@ int main(int argc, char** argv)
         printf("usage: %s <PPU ELF>\n", argv[0]);
         return 2;
     }
+    if (getenv("DIVA_TEST_CRASH")) {   /* tests the launcher's crash message */
+        fprintf(stderr, "[test] DIVA_TEST_CRASH: crashing on purpose\n");
+        fflush(stderr);
+        *(volatile int*)(uintptr_t)8 = 0;
+    }
 
 #ifdef _WIN32
 #pragma comment(lib, "winmm.lib")

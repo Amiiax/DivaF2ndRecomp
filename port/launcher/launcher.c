@@ -158,14 +158,24 @@ int WINAPI wWinMain(HINSTANCE inst, HINSTANCE prev, PWSTR args, int show)
         CloseHandle(si.hStdError);
     if (!ok)
         return fail(EXIT_NO_START, L"Could not start the game:", exe);
+    /* Stay until the game exits: RecompLauncher counts play time and backs
+     * the saves up then, and on its own a crash would otherwise just make the
+     * window vanish. A Windows exception code (0xC0000005...) or abort() (3)
+     * gets a message saying where the logs are; a kill (Task Manager: 1 or
+     * 0xFFFFFFFF) and a normal quit (0) do not. */
     DWORD code = 0;
-    if (s_under_launcher) {
-        /* RecompLauncher counts play time and backs the saves up when the
-         * program it started exits: stay until the game does. */
-        WaitForSingleObject(pi.hProcess, INFINITE);
-        GetExitCodeProcess(pi.hProcess, &code);
-    }
+    WaitForSingleObject(pi.hProcess, INFINITE);
+    GetExitCodeProcess(pi.hProcess, &code);
     CloseHandle(pi.hThread);
     CloseHandle(pi.hProcess);
+    if (!s_under_launcher && ((code >= 0x80000000u && code != 0xFFFFFFFFu) || code == 3)) {
+        wchar_t msg[2048];
+        swprintf(msg, 2048,
+                 L"The game stopped unexpectedly (error 0x%08X).\n\n"
+                 L"What it printed is in:\n%ls\n%ls\n\n"
+                 L"To report it, \"Report a problem...\" in DivaF2nd Setup.exe puts these files in a zip on the desktop.",
+                 (unsigned)code, out, err);
+        MessageBoxW(NULL, msg, L"Project DIVA F 2nd", MB_ICONERROR);
+    }
     return (int)code;
 }
