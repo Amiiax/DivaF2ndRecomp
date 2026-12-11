@@ -14,7 +14,8 @@
  *  - Any other file replaces the loose file at that path under rom\
  *    (sound\bgm\*.ogg, movie\*.avc...).
  *
- * DIVA_MODS=0 turns mods off. The F1 menu shows nothing about them yet. */
+ * DIVA_MODS=0 turns mods off. The F1 menu (Mods tab) turns each one on or off by
+ * renaming its folder. */
 #ifdef _WIN32
 #include <windows.h>
 #include <bcrypt.h>
@@ -105,7 +106,7 @@ struct Psarc {
         if (fread(h, 1, 32, f) != 32 || memcmp(h, "PSAR", 4) || memcmp(h + 8, "zlib", 4)) return false;
         const uint32_t toclen = (uint32_t)be(h + 12, 4), esz = (uint32_t)be(h + 16, 4), n = (uint32_t)be(h + 20, 4);
         bsz = (uint32_t)be(h + 24, 4); flags = (uint32_t)be(h + 28, 4);
-        if (esz != 30 || bsz != 0x10000 || toclen < 32 + n * 30) return false;
+        if (esz != 30 || bsz != 0x10000 || n == 0 || toclen < 32 + n * 30) return false;
         std::vector<uint8_t> toc(toclen - 32);
         if (fread(toc.data(), 1, toc.size(), f) != toc.size()) return false;
         for (uint32_t i = 0; i < n; i++) {
