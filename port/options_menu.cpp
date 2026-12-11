@@ -213,7 +213,8 @@ struct Row {
     int id;
 };
 enum { ID_NONE, ID_MODE, ID_SIZE, ID_VSYNC, ID_FPSC, ID_RATE, ID_PAUSE, ID_VOL, ID_MUTE, ID_RESETKEYS, ID_ANISO, ID_ASPECT,
-       ID_LOGOS, ID_RUMBLE, ID_BMONTH, ID_BDAY, ID_HD, ID_HDMAKE, ID_MOD, ID_MODSDIR };
+       ID_LOGOS, ID_RUMBLE, ID_BMONTH, ID_BDAY, ID_HD, ID_HDMAKE, ID_MOD, ID_MODSDIR,
+       ID_SHOTSDIR, ID_BACKUPSDIR };
 
 /* Mods tab: one row per folder of mods\ (mods.cpp), next to settings.ini. A
  * mod is turned off by a '_' in front of its folder name; the game reads the
@@ -439,6 +440,8 @@ static void build_model(void)
         { L"Birthday month", R_CHOICE, &s_opt.bday_month, { L"Not set", L"January", L"February", L"March", L"April", L"May", L"June",
           L"July", L"August", L"September", L"October", L"November", L"December" }, 0, 0, L"Your birthday, celebrated in the DIVA Room", false, ID_BMONTH },
         { L"Birthday day", R_CHOICE, &s_opt.bday_day, days, 0, 0, L"Your birthday, celebrated in the DIVA Room", false, ID_BDAY },
+        { L"Open the screenshots folder", R_ACTION, nullptr, {}, 0, 0, L"F12 saves a screenshot there", false, ID_SHOTSDIR },
+        { L"Open the save backups folder", R_ACTION, nullptr, {}, 0, 0, L"A copy of your saves at each start (the 5 newest)", false, ID_BACKUPSDIR },
     }});
     s_tabs.push_back({ L"Audio", 2, {
         { L"Master volume", R_CHOICE, &s_opt.volume, {}, 5, 0, nullptr, false, ID_VOL },
@@ -523,11 +526,30 @@ static double now_ms(void)
     return (double)c.QuadPart * 1000.0 / (double)f.QuadPart;
 }
 
-static std::wstring mods_root(void)
+static std::wstring ini_dir(void)   /* the folder of settings.ini (the repository root) */
 {
     std::wstring d = s_ini;
     const size_t k = d.find_last_of(L"\\/");
-    return (k == std::wstring::npos ? std::wstring(L".") : d.substr(0, k)) + L"\\mods";
+    return k == std::wstring::npos ? std::wstring(L".") : d.substr(0, k);
+}
+
+static std::wstring mods_root(void) { return ini_dir() + L"\\mods"; }
+
+/* Where save_backup.cpp puts its copies: <PS3_GAMEDATA_ROOT or gamedata>\backups. */
+static std::wstring backups_root(void)
+{
+    wchar_t v[MAX_PATH];
+    const DWORD n = GetEnvironmentVariableW(L"PS3_GAMEDATA_ROOT", v, MAX_PATH);
+    std::wstring d = (n && n < MAX_PATH) ? std::wstring(v) : std::wstring(L"gamedata");
+    wchar_t full[MAX_PATH];
+    if (GetFullPathNameW(d.c_str(), MAX_PATH, full, nullptr)) d = full;
+    return d + L"\\backups";
+}
+
+static void open_folder(const std::wstring& d)
+{
+    CreateDirectoryW(d.c_str(), nullptr);
+    ShellExecuteW(nullptr, L"open", d.c_str(), nullptr, nullptr, SW_SHOWNORMAL);
 }
 
 static void save_all(void)
@@ -543,11 +565,9 @@ static void change(int dir)
     if (r.kind == R_ACTION) {
         if (dir == 0 && r.id == ID_RESETKEYS) { for (auto& k : s_keys) k.vk = k.def; keys_save(); }
         if (dir == 0 && r.id == ID_HDMAKE) hd_start();
-        if (dir == 0 && r.id == ID_MODSDIR) {
-            const std::wstring d = mods_root();
-            CreateDirectoryW(d.c_str(), nullptr);
-            ShellExecuteW(nullptr, L"open", d.c_str(), nullptr, nullptr, SW_SHOWNORMAL);
-        }
+        if (dir == 0 && r.id == ID_MODSDIR) open_folder(mods_root());
+        if (dir == 0 && r.id == ID_SHOTSDIR) open_folder(ini_dir() + L"\\screenshots");
+        if (dir == 0 && r.id == ID_BACKUPSDIR) open_folder(backups_root());
         return;
     }
     if (r.choices.empty()) {
