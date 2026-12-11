@@ -407,8 +407,18 @@ class SetupForm : Form
             {
                 Entry(z, "setup.log", log.Text);
                 Entry(z, "pc.txt", PcInfo());
-                foreach (var f in new[] { "run.log", "run.err", @"logs\run.log", "settings.ini",
-                                          @"port\build\CMakeFiles\CMakeConfigureLog.yaml" })
+                var files = new System.Collections.Generic.List<string> { "run.log", "run.err", @"logs\run.log", "settings.ini",
+                                               @"port\build\CMakeFiles\CMakeConfigureLog.yaml" };
+                // The logs DivaF2nd.exe kept after the last crashes (newest two).
+                string crashes = Path.Combine(root, "crashes");
+                if (Directory.Exists(crashes))
+                {
+                    var kept = Directory.GetFiles(crashes);
+                    Array.Sort(kept);
+                    for (int i = Math.Max(0, kept.Length - 4); i < kept.Length; i++)
+                        files.Add(@"crashes\" + Path.GetFileName(kept[i]));
+                }
+                foreach (var f in files)
                 {
                     string path = Path.Combine(root, f);
                     if (!File.Exists(path)) continue;

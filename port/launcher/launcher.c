@@ -169,6 +169,17 @@ int WINAPI wWinMain(HINSTANCE inst, HINSTANCE prev, PWSTR args, int show)
     CloseHandle(pi.hThread);
     CloseHandle(pi.hProcess);
     if (!s_under_launcher && ((code >= 0x80000000u && code != 0xFFFFFFFFu) || code == 3)) {
+        /* run.log / run.err are rewritten on the next start: keep a copy. */
+        wchar_t dir[MAX_PATH], keep_out[MAX_PATH], keep_err[MAX_PATH];
+        SYSTEMTIME t; GetLocalTime(&t);
+        swprintf(dir, MAX_PATH, L"%ls\\crashes", root);
+        CreateDirectoryW(dir, NULL);
+        swprintf(keep_out, MAX_PATH, L"%ls\\%04d-%02d-%02d_%02d-%02d-%02d_run.log", dir,
+                 t.wYear, t.wMonth, t.wDay, t.wHour, t.wMinute, t.wSecond);
+        swprintf(keep_err, MAX_PATH, L"%ls\\%04d-%02d-%02d_%02d-%02d-%02d_run.err", dir,
+                 t.wYear, t.wMonth, t.wDay, t.wHour, t.wMinute, t.wSecond);
+        if (CopyFileW(out, keep_out, FALSE)) wcscpy(out, keep_out);
+        if (err[0] && CopyFileW(err, keep_err, FALSE)) wcscpy(err, keep_err);
         wchar_t msg[2048];
         swprintf(msg, 2048,
                  L"The game stopped unexpectedly (error 0x%08X).\n\n"
