@@ -145,10 +145,10 @@ change, **Circle** to close, **L1 / R1** for the tabs), the keyboard (arrows, <k
 
 | Tab | Settings |
 | --- | --- |
-| △ Display | Display mode (windowed / fullscreen), window size (1280x720 to 2560x1440), VSync, FPS counter |
-| ○ Game | Frame rate (60 fps / 30 fps, applies at the next start), pause when the window is in the background |
+| △ Display | Display mode (windowed / fullscreen), window size, render resolution (720p to 4K, next start), VSync, FPS counter, texture filtering (up to 16x anisotropic), HD textures (and making them), aspect ratio (16:9 or stretch) |
+| ○ Game | Frame rate (60 fps / 30 fps, next start), pause in background, skip the start-up logos, your birthday (celebrated in the DIVA Room) |
 | × Audio | Master volume, mute when the window is in the background |
-| □ Controls | Keyboard key of each PS3 button (press Cross, then the new key), reset to defaults |
+| □ Controls | Controller vibration, keyboard key of each PS3 button (press Cross, then the new key), reset to defaults |
 | ◇ Mods | Each mod on or off (applies at the next start), open the `mods` folder |
 
 <br>
