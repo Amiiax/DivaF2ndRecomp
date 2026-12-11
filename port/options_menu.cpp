@@ -24,6 +24,7 @@
 #include <string>
 #include <vector>
 #include <algorithm>
+#include <climits>
 #include <shellapi.h>
 #include "launcher/options.h"
 
@@ -954,6 +955,28 @@ static void draw_hd_badge(const HdJob& j, int* w, int* h, float k)
  * Windows and the thread
  * ---------------------------------------------------------------------- */
 
+/* Remember where the windowed game window is (WindowX / WindowY in
+ * settings.ini, read back at the next start): saved once it has stayed put
+ * for a second, so a drag does not write the file at every step. Fullscreen
+ * and minimized windows are not tracked. */
+static void track_window_pos(double t)
+{
+    static double next = 0, moved_at = -1;
+    static RECT seen = { 0, 0, 0, 0 }, saved = { INT_MIN, INT_MIN, 0, 0 };
+    if (t < next) return;
+    next = t + 250;
+    if ((GetWindowLongPtrW(s_game, GWL_STYLE) & WS_POPUP) || IsIconic(s_game) || IsZoomed(s_game)) return;
+    RECT r; if (!GetWindowRect(s_game, &r)) return;
+    if (r.left != seen.left || r.top != seen.top) { seen = r; moved_at = t; return; }
+    if (moved_at < 0 || t - moved_at < 1000) return;
+    moved_at = -1;
+    if (r.left == saved.left && r.top == saved.top) return;
+    saved = r;
+    wchar_t v[16];
+    swprintf(v, 16, L"%ld", r.left); WritePrivateProfileStringW(L"Options", L"WindowX", v, s_ini);
+    swprintf(v, 16, L"%ld", r.top);  WritePrivateProfileStringW(L"Options", L"WindowY", v, s_ini);
+}
+
 static void open_menu(void)
 {
     if (s_open && !s_closing) return;
@@ -1106,6 +1129,7 @@ static DWORD WINAPI menu_thread(LPVOID)
         const double t = now_ms();
 
         if (InterlockedExchange(&s_toggle_req, 0)) { if (s_open && !s_closing) close_menu(); else open_menu(); }
+        track_window_pos(t);
 
         RECT cr; GetClientRect(s_game, &cr);
         POINT org = { 0, 0 }; ClientToScreen(s_game, &org);
@@ -1229,6 +1253,17 @@ extern "C" void diva_options_menu_init(void)
     }
     if (!getenv("DIVA_60FPS"))
         _putenv_s("DIVA_60FPS", s_opt.fps60 ? "1" : "0");
+    if (!getenv("PS3_WINDOW_POS")) {   /* where the window was last time (see track_window_pos) */
+        /* As strings: GetPrivateProfileInt turns a negative value (a monitor
+         * left of or above the main one) into 0. */
+        wchar_t xs[16] = L"", ys[16] = L"";
+        GetPrivateProfileStringW(L"Options", L"WindowX", L"", xs, 16, s_ini);
+        GetPrivateProfileStringW(L"Options", L"WindowY", L"", ys, 16, s_ini);
+        int x, y;
+        if (swscanf(xs, L"%d", &x) == 1 && swscanf(ys, L"%d", &y) == 1) {
+            char s[32]; snprintf(s, sizeof s, "%d,%d", x, y); _putenv_s("PS3_WINDOW_POS", s);
+        }
+    }
     const char* vs = getenv("D3D12_VSYNC");
     if (vs && *vs == '0') s_opt.vsync = 0;
     apply_runtime();
