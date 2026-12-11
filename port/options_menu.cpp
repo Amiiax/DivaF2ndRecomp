@@ -1053,8 +1053,14 @@ static void open_menu(void)
     s_prev_btn = cellPad_menu_buttons();   /* a button already held does not act */
     g_pad_suppress = 1;
     ShowWindow(s_menu, SW_SHOW);
-    SetForegroundWindow(s_menu);
+    const BOOL fg = SetForegroundWindow(s_menu);
     SetFocus(s_menu);
+    /* What a menu that opened but was not seen would need to be explained. */
+    RECT cr = {}; GetClientRect(s_game, &cr);
+    printf("[options] menu opened: game %ldx%ld visible=%d iconic=%d fullscreen=%d foreground=%d menu-visible=%d\n",
+           cr.right, cr.bottom, IsWindowVisible(s_game) ? 1 : 0, IsIconic(s_game) ? 1 : 0,
+           s_opt.fullscreen ? 1 : 0, fg ? 1 : 0, IsWindowVisible(s_menu) ? 1 : 0);
+    fflush(stdout);
 }
 
 static void close_menu(const char* why)
@@ -1219,11 +1225,20 @@ static DWORD WINAPI menu_thread(LPVOID)
                 layer_show(s_menu, s_menu_layer, org.x, org.y);
             }
         } else if (s_release_wait) {
-            if (!cellPad_menu_buttons()) { s_release_wait = false; g_pad_suppress = 0; s_select_held = false; }
+            const unsigned held = cellPad_menu_buttons();
+            if (!held) { s_release_wait = false; g_pad_suppress = 0; s_select_held = false; }
+            else if (held & B_SELECT) {   /* Select ignored: buttons still held since the last close */
+                static double s_last_log = -1e9;
+                if (t - s_last_log > 2000) {
+                    s_last_log = t;
+                    printf("[options] Select ignored: waiting for every button to be released (held 0x%04X)\n", held);
+                    fflush(stdout);
+                }
+            }
         } else {
             /* Select opens the menu from a controller (cellPad hides it from the game). */
             const bool sel = (cellPad_menu_buttons() & B_SELECT) != 0;
-            if (sel && !s_select_held) open_menu();
+            if (sel && !s_select_held) { printf("[options] Select pressed: opening\n"); fflush(stdout); open_menu(); }
             s_select_held = sel;
         }
 
