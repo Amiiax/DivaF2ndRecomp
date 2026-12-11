@@ -139,7 +139,7 @@ Change them from the options menu rather than by hand.
 ## Options menu (F1)
 
 Press <kbd>F1</kbd> in the game: the menu slides in from the right, in the style of the song selection,
-and the game pauses until it is closed. It works with a controller (d-pad or left stick, **Cross** to
+and the game keeps running (so volume changes are heard at once). It works with a controller (d-pad or left stick, **Cross** to
 change, **Circle** to close, **L1 / R1** for the tabs), the keyboard (arrows, <kbd>Enter</kbd>,
 <kbd>Esc</kbd>, <kbd>PgUp</kbd> / <kbd>PgDn</kbd>) or the mouse. Changes apply at once and are saved.
 
@@ -149,6 +149,24 @@ change, **Circle** to close, **L1 / R1** for the tabs), the keyboard (arrows, <k
 | ○ Game | Frame rate (60 fps / 30 fps, applies at the next start), pause when the window is in the background |
 | × Audio | Master volume, mute when the window is in the background |
 | □ Controls | Keyboard key of each PS3 button (press Cross, then the new key), reset to defaults |
+
+<br>
+
+## Mods
+
+Put each mod in its own folder under **`mods\`** at the repository root (next to `settings.ini`),
+laid out like the game's `rom` folder. Mods load in name order, and a later one wins over an earlier
+one for the same file. A folder whose name starts with `_` is turned off.
+
+- Files at the top of a mod (`mods\MyMod\aet_adv_cmn.farc`, `pv_001.dsc`...) replace the files of the
+  same name inside `rom\data.psarc`, where nearly all the game's data lives, or are added to it.
+  The game reads that archive itself, so a modded copy is built once in `mods\.cache\` (about 3 GB,
+  a few seconds) and rebuilt only when the mods change.
+- Files in sub-folders replace the loose files at the same place under `rom\`
+  (`mods\MyMod\sound\bgm\opening.ogg`, `mods\MyMod\movie\...`).
+
+The game files are never changed: delete or rename the mod folder to go back.
+Set `DIVA_MODS=0` to start without mods.
 
 <br>
 

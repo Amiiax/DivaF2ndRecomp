@@ -5649,10 +5649,25 @@ index 113553a8..b7ea58ae 100644
                  }
                  handled = 0;
 diff --git a/runtime/ppu/ppu_fs.cpp b/runtime/ppu/ppu_fs.cpp
-index 76fc1973..77e4152e 100644
+index 76fc1973..f7156241 100644
 --- a/runtime/ppu/ppu_fs.cpp
 +++ b/runtime/ppu/ppu_fs.cpp
-@@ -535,7 +535,7 @@ static void cellFsRead(ppu_context* ctx)
+@@ -148,7 +148,14 @@ extern "C" void ps3_vfs_ps3game_fallback(char* path, size_t cap);
+ 
+ /* Translate a guest path to a host path under ppu_vfs_root. Known PS3 mount
+  * prefixes are stripped; the rest is appended to the root. */
++extern "C" void (*g_ps3_fs_redirect)(const char* guest, char* host, size_t cap);   /* sys_fs.c */
++static void host_path_raw(char* out, size_t cap, const char* guest);
+ static void host_path(char* out, size_t cap, const char* guest)
++{
++    host_path_raw(out, cap, guest);
++    if (g_ps3_fs_redirect && guest) g_ps3_fs_redirect(guest, out, cap);
++}
++static void host_path_raw(char* out, size_t cap, const char* guest)
+ {
+     if (guest && (strcmp(guest, "/dev/null") == 0 || strcmp(guest, "dev/null") == 0)) {
+ #ifdef _WIN32
+@@ -535,7 +542,7 @@ static void cellFsRead(ppu_context* ctx)
      FILE* f = fd_file(fd);
      if (!f) { ctx->gpr[3] = (uint64_t)(int64_t)CELL_FS_EBADF; return; }
      uint64_t raw_nbytes = ctx->gpr[5];
@@ -5661,7 +5676,7 @@ index 76fc1973..77e4152e 100644
      if (ppu_vm_size && (uint64_t)buf + nbytes > ppu_vm_size) nbytes = ppu_vm_size - buf;
      fs_prefault(buf, nbytes);
      fs_set_dir(fd, f, 1);
-@@ -556,16 +556,16 @@ static void cellFsRead(ppu_context* ctx)
+@@ -556,16 +563,16 @@ static void cellFsRead(ppu_context* ctx)
            if (!once++) fprintf(stderr, "[fs] PS3_FSLOG_EOF: fd=%d truncated at %ld bytes\n", fd, elim);
            n = 0;
        } }
@@ -5681,7 +5696,7 @@ index 76fc1973..77e4152e 100644
  #ifdef _WIN32
      if (ps3_env_once("PS3_FSLOG") && buf==0 && raw_nbytes>0x10000) { static int _b=0; if(_b++<2){ void* fr[30]; unsigned short nn=RtlCaptureStackBackTrace(0,30,fr,0); uintptr_t mb=(uintptr_t)GetModuleHandleA(0); fprintf(stderr,"[FSBT] null-buf read caller rvas:"); for(unsigned short i=0;i<nn&&i<16;i++) fprintf(stderr," %llX",(unsigned long long)((uintptr_t)fr[i]-mb)); fprintf(stderr,"\n"); } }
  #endif
-@@ -580,9 +580,9 @@ static void cellFsRead(ppu_context* ctx)
+@@ -580,9 +587,9 @@ static void cellFsRead(ppu_context* ctx)
        if (fd>=0 && fd<64) { per_fd[fd]+=n; cnt_fd[fd]++; }
        int first_for_fd = (fd>=0 && fd<64 && cnt_fd[fd]==1);
        if(PS3_LOG_FIRST(_n, 50) || first_for_fd || ps3_env_once("FS_READ_ALL"))
@@ -6076,6 +6091,43 @@ index 6879b0ea..1d9bfe22 100644
      lv2_syscall_register(tbl, SYS_SPU_THREAD_UNBIND_QUEUE,    sys_spu_thread_stub);
      lv2_syscall_register(tbl, SYS_SPU_THREAD_GROUP_CONNECT_EVENT_ALL_THREADS, sys_spu_thread_group_connect_event_all_threads_handler);
  }
+diff --git a/runtime/syscalls/sys_fs.c b/runtime/syscalls/sys_fs.c
+index a5cdd430..e9ea469c 100644
+--- a/runtime/syscalls/sys_fs.c
++++ b/runtime/syscalls/sys_fs.c
+@@ -210,7 +210,19 @@ void ps3_vfs_ps3game_fallback(char* path, size_t cap)
+     snprintf(path, cap, "%s", alt);
+ }
+ 
++/* g_ps3_fs_redirect: set by the title to serve some files from elsewhere
++ * (mods). Called by both path translators (this one and ppu_fs.cpp's
++ * host_path) with the host path they resolved, which it may replace. */
++void (*g_ps3_fs_redirect)(const char* guest, char* host, size_t cap) = NULL;
++
++static void sys_fs_translate_path_raw(const char* ps3_path, char* host_path, int host_path_size);
+ void sys_fs_translate_path(const char* ps3_path, char* host_path, int host_path_size)
++{
++    sys_fs_translate_path_raw(ps3_path, host_path, host_path_size);
++    if (g_ps3_fs_redirect && ps3_path && host_path_size > 0)
++        g_ps3_fs_redirect(ps3_path, host_path, (size_t)host_path_size);
++}
++static void sys_fs_translate_path_raw(const char* ps3_path, char* host_path, int host_path_size)
+ {
+     /* /dev/null / dev/null device mapping */
+     if (ps3_path && (strcmp(ps3_path, "/dev/null") == 0 || strcmp(ps3_path, "dev/null") == 0)) {
+diff --git a/runtime/syscalls/sys_fs.h b/runtime/syscalls/sys_fs.h
+index ddab92d3..33fc27bf 100644
+--- a/runtime/syscalls/sys_fs.h
++++ b/runtime/syscalls/sys_fs.h
+@@ -116,6 +116,8 @@ extern char g_sys_fs_root[512];
+ 
+ /* Path translation: convert PS3 path to host path */
+ void sys_fs_translate_path(const char* ps3_path, char* host_path, int host_path_size);
++/* Set by the title: may replace the host path resolved for a guest path. */
++extern void (*g_ps3_fs_redirect)(const char* guest, char* host, size_t cap);
+ 
+ /* Syscall handlers */
+ int64_t sys_fs_open(ppu_context* ctx);
 diff --git a/runtime/syscalls/sys_ppu_thread.c b/runtime/syscalls/sys_ppu_thread.c
 index 51fd2f82..9915d6f5 100644
 --- a/runtime/syscalls/sys_ppu_thread.c

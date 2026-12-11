@@ -137,6 +137,7 @@ extern "C" int  rsx_d3d12_backend_pump_messages(void);
 #  define rsx_backend_pump    rsx_d3d12_backend_pump_messages
 #  define RSX_BACKEND_NAME    "D3D12"
 extern "C" void diva_options_menu_init(void);   /* options_menu.c: F1 */
+extern "C" void diva_mods_init(const char* root, const char* rom);   /* mods.cpp */
 #elif defined(__APPLE__)
 extern "C" int  rsx_metal_backend_init(uint32_t w, uint32_t h, const char* title);
 extern "C" void rsx_metal_backend_present(void);
@@ -626,6 +627,20 @@ int main(int argc, char** argv)
 
     derive_vfs_root(argv[1]);
     printf("[boot] VFS root: %s\n", ppu_vfs_root);
+#ifdef _WIN32
+    {   /* mods\ next to settings.ini (mods.cpp) */
+        char root[MAX_PATH], rom[1100];
+        DWORD n = GetEnvironmentVariableA("DIVA_SETTINGS", root, MAX_PATH);
+        if (n && n < MAX_PATH) { char* s = strrchr(root, '\\'); if (s) *s = 0; else strcpy(root, "."); }
+        else {
+            GetModuleFileNameA(NULL, root, MAX_PATH);
+            for (int i = 0; i < 3; i++) { char* s = strrchr(root, '\\'); if (s) *s = 0; }
+        }
+        snprintf(rom, sizeof rom, "%s\\PS3_GAME\\USRDIR\\rom", ppu_vfs_root);
+        for (char* c = rom; *c; c++) if (*c == '/') *c = '\\';
+        diva_mods_init(root, rom);
+    }
+#endif
     {   /* Title id, category and version from PARAM.SFO. Without it cellGame
          * reported the placeholder BLES00000, so the game looked for its
          * install data under BLES00000_CACHE and showed "Installed game data

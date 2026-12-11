@@ -201,6 +201,7 @@ add_executable(${PROJECT_NAME}
     stubs.cpp
     port_extension.cpp
     game_hooks.cpp
+    mods.cpp
     diag.cpp
     ${PS3RECOMP_SCAFFOLD}
     ${HLE_NID_TABLE}
@@ -269,6 +270,7 @@ set_target_properties(${PROJECT_NAME} PROPERTIES LINKER_LANGUAGE CXX)
 if(WIN32)
     target_link_libraries(${PROJECT_NAME} PRIVATE
         dbghelp
+        bcrypt
         user32
         gdi32
         winmm
