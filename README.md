@@ -171,6 +171,17 @@ Set `DIVA_MODS=0` to start without mods.
 
 <br>
 
+## HD textures
+
+**Make HD textures** in the Display tab of the options menu builds 2x copies of the game's textures
+from your own game files, then **HD textures** turns them on or off (no restart needed). The copies are
+made on your graphics card with Real-ESRGAN and stored in **`hd_textures\`** (about 2 GB for all of
+them); the first run downloads Real-ESRGAN and texconv into `toolchain\`. It takes a while, runs at
+low priority and pauses now and then, so the PC stays usable; the menu shows the progress.
+From a terminal: `python tools\hd_textures.py --what ui` (menus and interface only) or `--what all`.
+
+<br>
+
 ## Controls
 
 A controller is used when one is connected: Xbox pads through XInput, PlayStation pads (DualShock 4, DualSense,
