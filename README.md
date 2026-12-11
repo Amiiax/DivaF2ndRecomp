@@ -178,7 +178,7 @@ from your own game files, then **HD textures** turns them on or off (no restart 
 made on your graphics card with Real-ESRGAN and stored in **`hd_textures\`** (about 2 GB for all of
 them); the first run downloads Real-ESRGAN and texconv into `toolchain\`. It takes a while, runs at
 low priority and pauses now and then, so the PC stays usable; the menu shows the progress.
-From a terminal: `python tools\hd_textures.py --what ui` (menus and interface only) or `--what all`.
+From a terminal: `ext\python\python.exe tools\hd_textures.py --what ui` (menus and interface only) or `--what all`.
 
 <br>
 
