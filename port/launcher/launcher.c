@@ -128,6 +128,10 @@ int WINAPI wWinMain(HINSTANCE inst, HINSTANCE prev, PWSTR args, int show)
     set_default(L"PS3_LWCOND_BLOCKING", L"1");
     set_default(L"PS3_AUDIO_EVEN_PACE", L"1");
     set_default(L"RSX_OVERLAP", L"1");
+    /* The runtime logs every guest event when stderr goes to a file (run.err):
+     * ~280 MB an hour of play. Errors and warnings are written either way;
+     * PS3_VERBOSE=1 brings the event lines back. */
+    set_default(L"PS3_VERBOSE", L"0");
     set_default(L"PS3_VFS_ROOT", vfs);
     swprintf(cmd, MAX_PATH, L"%ls\\keys.ini", in_data ? data : root);
     set_default(L"PAD_KEYMAP_FILE", cmd);       /* missing: the default keys */

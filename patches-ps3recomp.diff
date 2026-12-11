@@ -831,6 +831,20 @@ index ab241cfa..83de98b7 100644
        } }
  
      /* Analog sticks */
+diff --git a/libs/spurs/cellSpurs.c b/libs/spurs/cellSpurs.c
+index 1d3c7272..72c799c6 100644
+--- a/libs/spurs/cellSpurs.c
++++ b/libs/spurs/cellSpurs.c
+@@ -2704,7 +2704,8 @@ s32 _cellSpursEventFlagInitialize(void* spurs, void* taskset,
+ s32 _cellSpursSendSignal(void* taskset, u32 taskId)
+ {
+     uint32_t taskset_ea = (uint32_t)(uintptr_t)taskset;
+-    printf("[cellSpurs] _SendSignal(taskset=0x%08X id=%u)\n", taskset_ea, taskId);
++    { static int s_logged = 0;   /* every frame: the first few only */
++      if (PS3_LOG_FIRST(s_logged, 8)) printf("[cellSpurs] _SendSignal(taskset=0x%08X id=%u)\n", taskset_ea, taskId); }
+     /* Real delivery now that SPU tasks execute (comment was stale). */
+     if (taskset_ea) spu_taskset_signal_task(taskset_ea, taskId);
+     return CELL_OK;
 diff --git a/libs/system/cellGame.c b/libs/system/cellGame.c
 index 538c61df..0d28adde 100644
 --- a/libs/system/cellGame.c
@@ -1042,10 +1056,30 @@ index 4929d89c..c4578e6c 100644
  {
      /* `offset` is a GUEST address; write big-endian via vm_write32. */
 diff --git a/libs/video/cellResc.c b/libs/video/cellResc.c
-index 14e50eae..85e2589d 100644
+index 14e50eae..7edf5354 100644
 --- a/libs/video/cellResc.c
 +++ b/libs/video/cellResc.c
-@@ -175,10 +175,59 @@ s32 cellRescSetDsts(u32 displayMode, const CellRescDsts* dsts)
+@@ -134,7 +134,9 @@ s32 cellRescSetBufferAddress(void* colorBuf, void* vertexBuf, void* fragmentBuf)
+ 
+ s32 cellRescSetSrc(s32 index, const CellRescSrc* src)
+ {
+-    printf("[cellResc] SetSrc(index=%d)\n", index);
++    static int s_logged = 0;   /* called every frame by some titles: the first few only */
++    const int log = PS3_LOG_FIRST(s_logged, 4);
++    if (log) printf("[cellResc] SetSrc(index=%d)\n", index);
+ 
+     if (!s_initialized)
+         return (s32)CELL_RESC_ERROR_NOT_INITIALIZED;
+@@ -149,7 +151,7 @@ s32 cellRescSetSrc(s32 index, const CellRescSrc* src)
+     s_src[index].width  = vm_read16(ea + 8);
+     s_src[index].height = vm_read16(ea + 10);
+     s_src[index].offset = vm_read32(ea + 12);
+-    printf("[cellResc] SetSrc(%d): offset=0x%X pitch=%u %ux%u fmt=%u\n", index,
++    if (log) printf("[cellResc] SetSrc(%d): offset=0x%X pitch=%u %ux%u fmt=%u\n", index,
+            s_src[index].offset, s_src[index].pitch, s_src[index].width,
+            s_src[index].height, s_src[index].format);
+     return CELL_OK;
+@@ -175,10 +177,59 @@ s32 cellRescSetDsts(u32 displayMode, const CellRescDsts* dsts)
      return CELL_OK;
  }
  
