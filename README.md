@@ -58,6 +58,7 @@ and compiled into a native Windows program, with the PS3 system libraries reimpl
 - Online features (PSN, sharing edits) are not available: the services are gone.
 - Downloadable content is not supported yet.
 - At 60 fps a few short effects may still run faster than at 30 fps; press <kbd>F8</kbd> when you see one (see the FAQ).
+- 120 fps is experimental: some menu decorations run faster than they should (see the FAQ).
 
 <br>
 
