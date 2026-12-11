@@ -23,6 +23,8 @@
 #include <wchar.h>
 #include <string>
 #include <vector>
+#include <algorithm>
+#include <shellapi.h>
 #include "launcher/options.h"
 
 #pragma comment(lib, "gdiplus.lib")
@@ -210,7 +212,15 @@ struct Row {
     int id;
 };
 enum { ID_NONE, ID_MODE, ID_SIZE, ID_VSYNC, ID_FPSC, ID_RATE, ID_PAUSE, ID_VOL, ID_MUTE, ID_RESETKEYS, ID_ANISO, ID_ASPECT,
-       ID_LOGOS, ID_RUMBLE, ID_BMONTH, ID_BDAY, ID_HD, ID_HDMAKE };
+       ID_LOGOS, ID_RUMBLE, ID_BMONTH, ID_BDAY, ID_HD, ID_HDMAKE, ID_MOD, ID_MODSDIR };
+
+/* Mods tab: one row per folder of mods\ (mods.cpp), next to settings.ini. A
+ * mod is turned off by a '_' in front of its folder name; the game reads the
+ * folder when it starts, so a change applies the next time. */
+static std::vector<std::wstring> s_mod_dirs;    /* folder names, as on disk */
+static std::vector<std::wstring> s_mod_labels;
+static std::vector<int> s_mod_on;
+static std::wstring mods_root(void);
 
 /* ------------------------------------------------------------------------
  * "Make HD textures": tools/hd_textures.py run in the background with the
@@ -440,6 +450,33 @@ static void build_model(void)
                               L"Keyboard key. Cross / Enter, then press the new key (Esc cancels)", false, ID_NONE });
     keys.rows.push_back({ L"Reset to defaults", R_ACTION, nullptr, {}, 0, 0, L"Arrows, Z X A S, Q W 1 2, Enter, Tab", false, ID_RESETKEYS });
     s_tabs.push_back(keys);
+
+    s_mod_dirs.clear(); s_mod_labels.clear(); s_mod_on.clear();
+    {
+        WIN32_FIND_DATAW fd;
+        HANDLE h = FindFirstFileW((mods_root() + L"\\*").c_str(), &fd);
+        if (h != INVALID_HANDLE_VALUE) {
+            do {
+                if (!(fd.dwFileAttributes & FILE_ATTRIBUTE_DIRECTORY) || fd.cFileName[0] == L'.') continue;
+                s_mod_dirs.push_back(fd.cFileName);
+            } while (FindNextFileW(h, &fd));
+            FindClose(h);
+        }
+    }
+    auto bare = [](const std::wstring& d) { return d[0] == L'_' ? d.substr(1) : d; };
+    std::sort(s_mod_dirs.begin(), s_mod_dirs.end(),
+              [&](const std::wstring& a, const std::wstring& b) { return _wcsicmp(bare(a).c_str(), bare(b).c_str()) < 0; });
+    s_mod_labels.reserve(s_mod_dirs.size()); s_mod_on.reserve(s_mod_dirs.size());
+    for (const std::wstring& d : s_mod_dirs) { s_mod_labels.push_back(bare(d)); s_mod_on.push_back(d[0] != L'_'); }
+    Tab mods{ L"Mods", 4, {} };
+    for (size_t i = 0; i < s_mod_dirs.size(); i++)
+        mods.rows.push_back({ s_mod_labels[i].c_str(), R_CHOICE, &s_mod_on[i], { L"Off", L"On" }, 0, (int)i,
+                              L"Applies the next time the game starts. Mods load in name order", false, ID_MOD });
+    if (s_mod_dirs.empty())
+        mods.rows.push_back({ L"No mods yet", R_ACTION, nullptr, {}, 0, 0,
+                              L"Put each mod in its own folder in mods (see the README)", true, ID_NONE });
+    mods.rows.push_back({ L"Open the mods folder", R_ACTION, nullptr, {}, 0, 0, nullptr, false, ID_MODSDIR });
+    s_tabs.push_back(mods);
 }
 
 static std::wstring row_value(const Row& r)
@@ -485,6 +522,13 @@ static double now_ms(void)
     return (double)c.QuadPart * 1000.0 / (double)f.QuadPart;
 }
 
+static std::wstring mods_root(void)
+{
+    std::wstring d = s_ini;
+    const size_t k = d.find_last_of(L"\\/");
+    return (k == std::wstring::npos ? std::wstring(L".") : d.substr(0, k)) + L"\\mods";
+}
+
 static void save_all(void)
 {
     diva_options_save(s_ini, &s_opt);
@@ -498,6 +542,11 @@ static void change(int dir)
     if (r.kind == R_ACTION) {
         if (dir == 0 && r.id == ID_RESETKEYS) { for (auto& k : s_keys) k.vk = k.def; keys_save(); }
         if (dir == 0 && r.id == ID_HDMAKE) hd_start();
+        if (dir == 0 && r.id == ID_MODSDIR) {
+            const std::wstring d = mods_root();
+            CreateDirectoryW(d.c_str(), nullptr);
+            ShellExecuteW(nullptr, L"open", d.c_str(), nullptr, nullptr, SW_SHOWNORMAL);
+        }
         return;
     }
     if (r.choices.empty()) {
@@ -509,6 +558,16 @@ static void change(int dir)
     }
     if (r.id == ID_MODE || r.id == ID_SIZE || r.id == ID_ASPECT) { apply_runtime(); apply_display(s_game); }
     if (r.id == ID_HD) hd_apply();
+    if (r.id == ID_MOD) {                   /* rename the folder: '_' in front = off */
+        const size_t i = (size_t)r.key;
+        const std::wstring want = (*r.value ? L"" : L"_") + s_mod_labels[i];
+        if (want != s_mod_dirs[i]) {
+            const std::wstring from = mods_root() + L"\\" + s_mod_dirs[i], to = mods_root() + L"\\" + want;
+            if (MoveFileW(from.c_str(), to.c_str())) s_mod_dirs[i] = want;
+            else *r.value = !*r.value;     /* in use (a file the game has open) or a name clash */
+        }
+        return;
+    }
     apply_runtime();
     save_all();
 }
@@ -557,6 +616,9 @@ static void draw_glyph(Graphics& g, int kind, float cx, float cy, float r, float
     case 2: { Pen p(col(255, 90, 169, 255, k), w);
               g.DrawLine(&p, cx - s * .8f, cy - s * .8f, cx + s * .8f, cy + s * .8f);
               g.DrawLine(&p, cx + s * .8f, cy - s * .8f, cx - s * .8f, cy + s * .8f); break; }
+    case 4: { Pen p(col(255, 255, 214, 61, k), w);   /* a diamond: Mods */
+              PointF d[4] = { PointF(cx, cy - s), PointF(cx + s, cy), PointF(cx, cy + s), PointF(cx - s, cy) };
+              g.DrawPolygon(&p, d, 4); break; }
     default: { Pen p(col(255, 255, 122, 217, k), w); g.DrawRectangle(&p, cx - s * .8f, cy - s * .8f, s * 1.6f, s * 1.6f); break; }
     }
 }

@@ -149,6 +149,7 @@ change, **Circle** to close, **L1 / R1** for the tabs), the keyboard (arrows, <k
 | ○ Game | Frame rate (60 fps / 30 fps, applies at the next start), pause when the window is in the background |
 | × Audio | Master volume, mute when the window is in the background |
 | □ Controls | Keyboard key of each PS3 button (press Cross, then the new key), reset to defaults |
+| ◇ Mods | Each mod on or off (applies at the next start), open the `mods` folder |
 
 <br>
 
