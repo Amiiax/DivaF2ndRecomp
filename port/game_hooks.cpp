@@ -21,7 +21,7 @@
 
 extern "C" uint8_t* vm_base;
 extern "C" void ppu_dump_guest_stack(ppu_context* ctx, const char* tag);
-extern "C" int g_rsx_vsync;   /* rsx_d3d12_backend.c: -1 until set, then 0/1 */
+extern "C" int g_rsx_vsync;   /* rsx_d3d12_backend.c: -1 until set, then 0 off / 1 on / 2 smooth */
 
 /* 60 fps: RPCS3 patch "60 FPS" by Brolijah (BLUS31431). The frame limiter in
  * func_006AF174 waits for last vblank + g_diva_frame_step (tools/patch_lift.py
@@ -95,8 +95,9 @@ static int diva_wants_120fps(void)
 }
 
 /* 120 fps with VSync on and a screen under ~110 Hz: the frames are capped at
- * the screen's rate, and the game, which counts frames, would run at half
- * speed or so. 60 then. */
+ * the screen's rate, and the game, which counts frames, would run slow
+ * (100/120 of its speed on a 100 Hz screen). 60 then. VSync Smooth does not
+ * wait for the screen, so 120 stays. */
 static int diva_fps_allowed(int fps)
 {
     if (fps < 120) return fps;
@@ -104,10 +105,10 @@ static int diva_fps_allowed(int fps)
     DWORD hz = EnumDisplaySettingsW(nullptr, ENUM_CURRENT_SETTINGS, &dm) ? dm.dmDisplayFrequency : 0;
     if (const char* e = getenv("DIVA_SCREEN_HZ")) hz = (DWORD)atoi(e);   /* for testing this */
     int vsync = g_rsx_vsync;
-    if (vsync < 0) { const char* e = getenv("D3D12_VSYNC"); vsync = !(e && *e == '0'); }
-    if (vsync && hz > 1 && hz < 110) {
+    if (vsync < 0) { const char* e = getenv("D3D12_VSYNC"); vsync = !e ? 1 : *e == '0' ? 0 : *e == '2' ? 2 : 1; }
+    if (vsync == 1 && hz > 1 && hz < 110) {
         static DWORD said = 0;
-        if (said != hz) printf("[diva] 120 fps needs VSync off or a 120 Hz screen (this one: %lu Hz): 60 fps\n", (unsigned long)hz);
+        if (said != hz) printf("[diva] 120 fps needs VSync Smooth or Off, or a 120 Hz screen (this one: %lu Hz): 60 fps\n", (unsigned long)hz);
         said = hz;
         return 60;
     }

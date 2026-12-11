@@ -431,7 +431,8 @@ static void build_model(void)
         { L"Window size", R_CHOICE, &s_opt.size, sizes, 0, 0, L"Size of the window when not in fullscreen", false, ID_SIZE },
         { L"Render resolution", R_CHOICE, &s_opt.res, { L"720p (original)", L"1080p", L"1440p", L"2160p (4K)" }, 0, 0,
           L"Sharper image and interface", false, ID_RES },
-        { L"VSync", R_CHOICE, &s_opt.vsync, { L"Off", L"On" }, 0, 0, L"Off: no wait for the screen (may tear)", false, ID_VSYNC },
+        { L"VSync", R_CHOICE, &s_opt.vsync, { L"Off", L"On", L"Smooth" }, 0, 0,
+          L"Smooth: 120 fps on any screen, no tearing. Off: may tear", false, ID_VSYNC },
         { L"FPS counter", R_CHOICE, &s_opt.show_fps, { L"Off", L"On" }, 0, 0, nullptr, false, ID_FPSC },
         { L"Texture filtering", R_CHOICE, &s_opt.aniso, { L"As the game", L"Anisotropic 2x", L"Anisotropic 4x", L"Anisotropic 8x", L"Anisotropic 16x" },
           0, 0, L"Sharper textures seen at an angle (floors, stages)", false, ID_ANISO },
@@ -441,7 +442,7 @@ static void build_model(void)
         { L"Aspect ratio", R_CHOICE, &s_opt.stretch, { L"16:9 (black bars)", L"Stretch" }, 0, 0, L"On a screen that is not 16:9", false, ID_ASPECT },
     }});
     s_tabs.push_back({ L"Game", 1, {
-        { L"Frame rate", R_CHOICE, &s_opt.fps60, { L"30 fps (original)", L"60 fps", L"120 fps (experimental)" }, 0, 0, L"120: VSync off or a 120 Hz screen", false, ID_RATE },
+        { L"Frame rate", R_CHOICE, &s_opt.fps60, { L"30 fps (original)", L"60 fps", L"120 fps (experimental)" }, 0, 0, L"120: a 120 Hz screen, or VSync Smooth", false, ID_RATE },
         { L"Pause in background", R_CHOICE, &s_opt.pause_bg, { L"Off", L"On" }, 0, 0, L"Pause while another window has the focus", false, ID_PAUSE },
         { L"Skip start-up logos", R_CHOICE, &s_opt.skip_logos, { L"Off", L"On" }, 0, 0, L"SEGA and Crypton logos (the opening movie: press Start). Applies the next time the game starts", false, ID_LOGOS, true },
         { L"Birthday month", R_CHOICE, &s_opt.bday_month, { L"Not set", L"January", L"February", L"March", L"April", L"May", L"June",
@@ -605,7 +606,7 @@ static void change(int dir)
 }
 
 static void open_menu(void);
-static void close_menu(void);
+static void close_menu(const char* why);
 
 static void select_tab(int t)
 {
@@ -1050,9 +1051,11 @@ static void open_menu(void)
     SetFocus(s_menu);
 }
 
-static void close_menu(void)
+static void close_menu(const char* why)
 {
     if (!s_open || s_closing) return;
+    printf("[options] menu closed: %s\n", why);   /* which input closed it */
+    fflush(stdout);
     s_closing = true; s_capture = false;
     s_anim_t0 = now_ms();
     save_all();
@@ -1082,7 +1085,10 @@ static LRESULT CALLBACK menu_proc(HWND hw, UINT msg, WPARAM wp, LPARAM lp)
         /* ZQSD on AZERTY, WASD on QWERTY: the physical keys, by scan code.
          * Checked before the pad bindings (cross is Z, L1 is Q by default). */
         const UINT sc = MapVirtualKeyW((UINT)vk, MAPVK_VK_TO_VSC);
-        if (vk == VK_ESCAPE || vk == VK_F1 || vk == VK_BACK || vk == circle) close_menu();
+        if (vk == VK_ESCAPE || vk == VK_F1 || vk == VK_BACK || vk == circle) {
+            char why[48]; snprintf(why, sizeof why, "key %s", key_name(vk).c_str());
+            close_menu(why);
+        }
         else if (vk == VK_UP || sc == 0x11) move_sel(-1);
         else if (vk == VK_DOWN || sc == 0x1F) move_sel(1);
         else if (vk == VK_LEFT || sc == 0x1E) change(-1);
@@ -1098,7 +1104,7 @@ static LRESULT CALLBACK menu_proc(HWND hw, UINT msg, WPARAM wp, LPARAM lp)
     case WM_LBUTTONDOWN: {
         if (!s_open || s_closing) return 0;
         const float mx = (float)(short)LOWORD(lp), my = (float)(short)HIWORD(lp);
-        if (!s_panel_rect.Contains(mx, my)) { close_menu(); return 0; }
+        if (!s_panel_rect.Contains(mx, my)) { close_menu("click outside the panel"); return 0; }
         for (auto& h : s_hits) {
             if (!h.r.Contains(mx, my)) continue;
             if (h.kind == 0) select_tab(h.idx);
@@ -1114,7 +1120,7 @@ static LRESULT CALLBACK menu_proc(HWND hw, UINT msg, WPARAM wp, LPARAM lp)
         return 0;
     }
     case WM_RBUTTONDOWN:
-        close_menu();
+        close_menu("right click");
         return 0;
     case WM_MOUSEACTIVATE:
         return MA_ACTIVATE;
@@ -1143,7 +1149,8 @@ static void pad_input(double t)
     if (act & B_CROSS) change(0);
     if (act & B_L1) select_tab(s_tab - 1);
     if (act & B_R1) select_tab(s_tab + 1);
-    if (act & (B_CIRCLE | B_START | B_SELECT)) close_menu();
+    if (act & (B_CIRCLE | B_START | B_SELECT))
+        close_menu(act & B_CIRCLE ? "controller circle" : act & B_START ? "controller start" : "controller select");
 }
 
 static bool game_focused(void)
@@ -1186,7 +1193,7 @@ static DWORD WINAPI menu_thread(LPVOID)
         if (!IsWindow(s_game)) break;
         const double t = now_ms();
 
-        if (InterlockedExchange(&s_toggle_req, 0)) { if (s_open && !s_closing) close_menu(); else open_menu(); }
+        if (InterlockedExchange(&s_toggle_req, 0)) { if (s_open && !s_closing) close_menu("F1"); else open_menu(); }
         track_window_pos(t);
 
         RECT cr; GetClientRect(s_game, &cr);
@@ -1326,6 +1333,7 @@ extern "C" void diva_options_menu_init(void)
     }
     const char* vs = getenv("D3D12_VSYNC");
     if (vs && *vs == '0') s_opt.vsync = 0;
+    else if (vs && *vs == '2') s_opt.vsync = 2;
     apply_runtime();
     build_model();
 

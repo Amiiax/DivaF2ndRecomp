@@ -12,7 +12,7 @@ typedef struct DivaOptions {
     int fps60;          /* frame rate: 0 the game's native 30, 1 the 60 fps patch, 2 120 fps (experimental) */
     int fullscreen;     /* 1: borderless fullscreen */
     int size;           /* index in diva_window_sizes */
-    int vsync;          /* 1: present on the vblank */
+    int vsync;          /* 0 off, 1 on (present on the vblank), 2 smooth (newest frame at the vblank) */
     int show_fps;       /* FPS counter over the game */
     int pause_bg;       /* pause while another window has the focus */
     int volume;         /* master volume, 0..100 */

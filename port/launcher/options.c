@@ -17,7 +17,8 @@ void diva_options_load(const wchar_t *ini, DivaOptions *o)
     o->size = 0;
     for (int i = 0; i < diva_window_size_count; i++)
         if (!wcscmp(v, diva_window_sizes[i])) o->size = i;
-    o->vsync = GetPrivateProfileIntW(L"Options", L"VSync", 1, ini) != 0;
+    {   const UINT v = GetPrivateProfileIntW(L"Options", L"VSync", 1, ini);
+        o->vsync = v == 0 ? 0 : v == 2 ? 2 : 1; }
     o->show_fps = GetPrivateProfileIntW(L"Options", L"ShowFps", 0, ini) != 0;
     o->pause_bg = GetPrivateProfileIntW(L"Options", L"PauseInBackground", 0, ini) != 0;
     o->volume = (int)GetPrivateProfileIntW(L"Options", L"Volume", 100, ini);
