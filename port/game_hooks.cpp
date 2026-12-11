@@ -19,6 +19,7 @@
 
 extern "C" uint8_t* vm_base;
 extern "C" void ppu_dump_guest_stack(ppu_context* ctx, const char* tag);
+extern "C" int g_rsx_vsync;   /* rsx_d3d12_backend.c: -1 until set, then 0/1 */
 
 /* 60 fps: RPCS3 patch "60 FPS" by Brolijah (BLUS31431). The frame limiter in
  * func_006AF174 waits for last vblank + g_diva_frame_step (tools/patch_lift.py
@@ -94,6 +95,19 @@ extern "C" void diva_apply_60fps(void)
     for (uint32_t ea : k2) fps_site(ea, 0x40000000, 0x3F800000, 0x3F000000, "motion speed");   /* 2.0f -> 1.0f -> 0.5f */
     s_fps_patched = true;
     s_fps_max = diva_wants_120fps() ? 120 : 60;
+    if (s_fps_max == 120) {
+        /* With VSync on, a screen under ~110 Hz caps the frames at its rate,
+         * and the game, which counts frames, would run at half speed or so. */
+        DEVMODEW dm = {}; dm.dmSize = sizeof dm;
+        DWORD hz = EnumDisplaySettingsW(nullptr, ENUM_CURRENT_SETTINGS, &dm) ? dm.dmDisplayFrequency : 0;
+        if (const char* e = getenv("DIVA_SCREEN_HZ")) hz = (DWORD)atoi(e);   /* for testing this */
+        int vsync = g_rsx_vsync;
+        if (vsync < 0) { const char* e = getenv("D3D12_VSYNC"); vsync = !(e && *e == '0'); }
+        if (vsync && hz > 1 && hz < 110) {
+            printf("[diva] 120 fps needs VSync off or a 120 Hz screen (this one: %lu Hz): 60 fps\n", (unsigned long)hz);
+            s_fps_max = 60;
+        }
+    }
     diva_set_fps(s_fps_max);
     printf("[diva] %d fps patch on\n", s_fps_max);
 }

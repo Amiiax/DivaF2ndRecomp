@@ -9,7 +9,7 @@ extern "C" {
 #endif
 
 typedef struct DivaOptions {
-    int fps60;          /* 1: 60 fps patch, 0: the game's native 30 */
+    int fps60;          /* frame rate: 0 the game's native 30, 1 the 60 fps patch, 2 120 fps (experimental) */
     int fullscreen;     /* 1: borderless fullscreen */
     int size;           /* index in diva_window_sizes */
     int vsync;          /* 1: present on the vblank */

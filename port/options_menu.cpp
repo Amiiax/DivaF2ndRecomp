@@ -433,7 +433,7 @@ static void build_model(void)
         { L"Aspect ratio", R_CHOICE, &s_opt.stretch, { L"16:9 (black bars)", L"Stretch" }, 0, 0, L"On a screen that is not 16:9", false, ID_ASPECT },
     }});
     s_tabs.push_back({ L"Game", 1, {
-        { L"Frame rate", R_CHOICE, &s_opt.fps60, { L"30 fps (original)", L"60 fps" }, 0, 0, L"Applies the next time the game starts", false, ID_RATE },
+        { L"Frame rate", R_CHOICE, &s_opt.fps60, { L"30 fps (original)", L"60 fps", L"120 fps (experimental)" }, 0, 0, L"Applies the next time the game starts", false, ID_RATE },
         { L"Pause in background", R_CHOICE, &s_opt.pause_bg, { L"Off", L"On" }, 0, 0, L"Pause while another window has the focus", false, ID_PAUSE },
         { L"Skip start-up logos", R_CHOICE, &s_opt.skip_logos, { L"Off", L"On" }, 0, 0, L"SEGA and Crypton logos (the opening movie: press Start)", false, ID_LOGOS },
         { L"Birthday month", R_CHOICE, &s_opt.bday_month, { L"Not set", L"January", L"February", L"March", L"April", L"May", L"June",
@@ -1253,6 +1253,8 @@ extern "C" void diva_options_menu_init(void)
     }
     if (!getenv("DIVA_60FPS"))
         _putenv_s("DIVA_60FPS", s_opt.fps60 ? "1" : "0");
+    if (!getenv("DIVA_FPS") && s_opt.fps60 == 2)
+        _putenv_s("DIVA_FPS", "120");
     if (!getenv("PS3_WINDOW_POS")) {   /* where the window was last time (see track_window_pos) */
         /* As strings: GetPrivateProfileInt turns a negative value (a monitor
          * left of or above the main one) into 0. */

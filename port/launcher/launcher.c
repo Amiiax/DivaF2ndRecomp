@@ -118,6 +118,7 @@ int WINAPI wWinMain(HINSTANCE inst, HINSTANCE prev, PWSTR args, int show)
     diva_options_load(s_ini, &s_opt);
     /* The options; variables already set in the environment still win. */
     set_default(L"DIVA_60FPS", s_opt.fps60 ? L"1" : L"0");
+    if (s_opt.fps60 == 2) set_default(L"DIVA_FPS", L"120");
     set_default(L"PS3_FULLSCREEN", s_opt.fullscreen ? L"1" : L"0");
     set_default(L"PS3_WINDOW_SIZE", diva_window_sizes[s_opt.size]);
     set_default(L"PS3_RENDER_HEIGHT", diva_render_heights[s_opt.res]);

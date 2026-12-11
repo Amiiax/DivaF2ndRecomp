@@ -152,7 +152,7 @@ change, **Circle** to close, **L1 / R1** for the tabs), the keyboard (arrows, <k
 | Tab | Settings |
 | --- | --- |
 | △ Display | Display mode (windowed / fullscreen), window size, render resolution (720p to 4K, next start), VSync, FPS counter, texture filtering (up to 16x anisotropic), HD textures (and making them), aspect ratio (16:9 or stretch) |
-| ○ Game | Frame rate (60 fps / 30 fps, next start), pause in background, skip the start-up logos, your birthday (celebrated in the DIVA Room) |
+| ○ Game | Frame rate (60 fps / 30 fps / 120 fps experimental, next start), pause in background, skip the start-up logos, your birthday (celebrated in the DIVA Room) |
 | × Audio | Master volume, mute when the window is in the background |
 | □ Controls | Controller vibration, keyboard key of each PS3 button (press Cross, then the new key), reset to defaults |
 | ◇ Mods | Each mod on or off (applies at the next start), open the `mods` folder |
@@ -258,9 +258,9 @@ sharpness of the game's own textures, made for 720p.
 <summary><b>Can it run above 60 fps?</b></summary>
 <br>
 
-As an experiment: set `DIVA_FPS=120` before starting the game (`set DIVA_FPS=120` then `DivaF2nd.exe` in a
-terminal), with the frame rate on 60 fps in the options menu. Songs, characters and menus keep their speed, but some
-menu decorations run faster than they should, and the end credits play at 60 fps. Turn VSync off or use a 120 Hz screen.
+As an experiment: choose **120 fps (experimental)** for the frame rate (options menu, Game tab, or
+RecompLauncher), then restart the game. Songs, characters and menus keep their speed, but some menu decorations run
+faster than they should, and the end credits play at 60 fps. It needs VSync off or a 120 Hz (or faster) screen; otherwise the game stays at 60 fps.
 </details>
 
 <details>

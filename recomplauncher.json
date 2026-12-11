@@ -60,10 +60,11 @@
     },
     {
       "id": "frame_rate", "label": "Frame rate", "group": "Display",
-      "help": "60 fps is a patch of the game. 30 fps is the console's own rate.",
+      "help": "60 fps is a patch of the game. 30 fps is the console's own rate. 120 fps is experimental: some menu decorations run fast.",
       "choices": [
         { "label": "60 fps", "set": { "Options/Fps": "60" } },
-        { "label": "30 fps", "set": { "Options/Fps": "30" } }
+        { "label": "30 fps", "set": { "Options/Fps": "30" } },
+        { "label": "120 fps (experimental)", "set": { "Options/Fps": "120" } }
       ],
       "defaults": { "Options/Fps": "60" }
     },
