@@ -958,14 +958,24 @@ static void draw_hd_badge(const HdJob& j, int* w, int* h, float k)
 /* Remember where the windowed game window is (WindowX / WindowY in
  * settings.ini, read back at the next start): saved once it has stayed put
  * for a second, so a drag does not write the file at every step. Fullscreen
- * and minimized windows are not tracked. */
+ * and minimized windows are not tracked, but a switch between windowed and
+ * fullscreen is saved (Fullscreen). */
 static void track_window_pos(double t)
 {
     static double next = 0, moved_at = -1;
     static RECT seen = { 0, 0, 0, 0 }, saved = { INT_MIN, INT_MIN, 0, 0 };
+    static int fs_seen = -1;
     if (t < next) return;
     next = t + 250;
-    if ((GetWindowLongPtrW(s_game, GWL_STYLE) & WS_POPUP) || IsIconic(s_game) || IsZoomed(s_game)) return;
+    /* Fullscreen switched with F11 / Alt+Enter (not through this menu) is
+     * kept for the next start too. */
+    const int fs = (GetWindowLongPtrW(s_game, GWL_STYLE) & WS_POPUP) != 0;
+    if (fs_seen >= 0 && fs != fs_seen) {
+        s_opt.fullscreen = fs;
+        WritePrivateProfileStringW(L"Options", L"Fullscreen", fs ? L"1" : L"0", s_ini);
+    }
+    fs_seen = fs;
+    if (fs || IsIconic(s_game) || IsZoomed(s_game)) return;
     RECT r; if (!GetWindowRect(s_game, &r)) return;
     if (r.left != seen.left || r.top != seen.top) { seen = r; moved_at = t; return; }
     if (moved_at < 0 || t - moved_at < 1000) return;
