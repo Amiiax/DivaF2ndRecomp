@@ -203,6 +203,39 @@ static void diva_ramdiff_tick(void)
  * the working directory), saves the next 4 presented frames as
  * f8/markNN_iii.bmp and runs the memory diff above into marks.txt. */
 extern "C" void rsx_d3d12_request_dump(const char* dir, const char* prefix, int n);
+extern "C" void rsx_d3d12_request_screenshot(const char* path);
+
+/* F12 in the game window: the next frame as a PNG in screenshots\ next to
+ * settings.ini (DivaF2nd_<date>_<time>.png). DIVA_SHOT_AT=<frame>: a scripted
+ * press (tests). */
+static void diva_screenshot_tick(unsigned long long frames, bool focused)
+{
+    static int was_down = 0;
+    static long long at = -2;
+    if (at == -2) { const char* e = getenv("DIVA_SHOT_AT"); at = e ? atoll(e) : -1; }
+    const int down = focused && (GetAsyncKeyState(VK_F12) & 0x8000);
+    const bool pressed = (down && !was_down) || (long long)frames == at;
+    was_down = down;
+    if (!pressed) return;
+    char dir[MAX_PATH];
+    DWORD n = GetEnvironmentVariableA("DIVA_SETTINGS", dir, MAX_PATH);
+    if (n && n < MAX_PATH) { char* s = strrchr(dir, '\\'); if (s) *s = 0; else strcpy(dir, "."); }
+    else {
+        GetModuleFileNameA(NULL, dir, MAX_PATH);
+        for (int i = 0; i < 3; i++) { char* s = strrchr(dir, '\\'); if (s) *s = 0; }
+    }
+    strncat(dir, "\\screenshots", sizeof dir - strlen(dir) - 1);
+    CreateDirectoryA(dir, nullptr);
+    SYSTEMTIME t; GetLocalTime(&t);
+    char path[MAX_PATH + 64];
+    snprintf(path, sizeof path, "%s\\DivaF2nd_%04d-%02d-%02d_%02d-%02d-%02d.png", dir,
+             t.wYear, t.wMonth, t.wDay, t.wHour, t.wMinute, t.wSecond);
+    for (int k = 2; GetFileAttributesA(path) != INVALID_FILE_ATTRIBUTES && k < 100; k++)
+        snprintf(path, sizeof path, "%s\\DivaF2nd_%04d-%02d-%02d_%02d-%02d-%02d_%d.png", dir,
+                 t.wYear, t.wMonth, t.wDay, t.wHour, t.wMinute, t.wSecond, k);
+    rsx_d3d12_request_screenshot(path);
+}
+
 static void diva_f8_tick(void)
 {
     static int was_down = 0, n = 0;
@@ -211,6 +244,7 @@ static void diva_f8_tick(void)
     HWND fg = GetForegroundWindow();
     DWORD pid = 0;
     if (fg) GetWindowThreadProcessId(fg, &pid);
+    diva_screenshot_tick(frames, pid == GetCurrentProcessId());
     const int down = pid == GetCurrentProcessId() && (GetAsyncKeyState(VK_F8) & 0x8000);
     static long long auto_at = -2;   /* DIVA_F8_AT=<frame>: a scripted press (tests) */
     if (auto_at == -2) { const char* e = getenv("DIVA_F8_AT"); auto_at = e ? atoll(e) : -1; }
