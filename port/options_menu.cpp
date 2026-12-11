@@ -1230,7 +1230,7 @@ static DWORD WINAPI menu_thread(LPVOID)
 
 /* Keys pressed in the game window. While the menu is open they are its own
  * (Windows may have kept the focus on the game window): passed on, and the
- * game window does not act on them (Escape there closes the game). */
+ * game window does not act on them. */
 static int key_hook(void*, unsigned vk)
 {
     if (s_open && !s_closing) { PostMessageW(s_menu, WM_KEYDOWN, vk, 0); return 1; }

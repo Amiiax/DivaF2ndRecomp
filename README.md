@@ -217,7 +217,7 @@ options menu (Controls tab).
 <tr><td><kbd>F11</kbd> or <kbd>Alt</kbd>+<kbd>Enter</kbd></td><td>Windowed / fullscreen (kept for the next start)</td></tr>
 <tr><td><kbd>F8</kbd></td><td>Mark an animation that looks wrong (see the FAQ)</td></tr>
 <tr><td><kbd>F12</kbd></td><td>Screenshot (PNG in the <code>screenshots</code> folder)</td></tr>
-<tr><td><kbd>Esc</kbd></td><td>Quit the game (closes the options menu when it is open)</td></tr>
+<tr><td><kbd>Esc</kbd></td><td>Closes the options menu (it does not quit the game: use the window's close button or <kbd>Alt</kbd>+<kbd>F4</kbd>)</td></tr>
 </table>
 
 <br>
