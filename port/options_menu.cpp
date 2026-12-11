@@ -698,6 +698,10 @@ static RectF s_panel_rect;
 static void draw_menu(int W, int H, double t)
 {
     if (!layer_size(s_menu_layer, W, H)) return;
+    /* Window size only matters in windowed mode: greyed in fullscreen. */
+    for (Tab& tb : s_tabs)
+        for (Row& rw : tb.rows)
+            if (rw.id == ID_SIZE) rw.disabled = s_opt.fullscreen != 0;
     memset(s_menu_layer.bits, 0, (size_t)W * H * 4);
     Bitmap bmp(W, H, W * 4, PixelFormat32bppPARGB, (BYTE*)s_menu_layer.bits);
     Graphics g(&bmp);
@@ -909,6 +913,8 @@ static void draw_menu(int W, int H, double t)
             else h = L"Enlarges the menus, notes and text 2x on your graphics card (about 12 minutes, once)";
             RectF hr(x0 + 10 * k, lbottom + 8 * k, x1 - x0 - 10 * k, 40 * k);
             g.DrawString(h.c_str(), -1, &f, hr, nullptr, &hb);
+        } else if (r.id == ID_SIZE && r.disabled) {
+            g.DrawString(L"Used in windowed mode (fullscreen fills the screen)", -1, &f, PointF(x0 + 10 * k, lbottom + 8 * k), &hb);
         } else if (r.help) g.DrawString(r.help, -1, &f, PointF(x0 + 10 * k, lbottom + 8 * k), &hb);
         Font fc(&ff, 12 * k, FontStyleRegular, UnitPixel);
         SolidBrush cb(col(255, 204, 238, 238, a));
