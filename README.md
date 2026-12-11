@@ -255,6 +255,15 @@ sharpness of the game's own textures, made for 720p.
 </details>
 
 <details>
+<summary><b>Can it run above 60 fps?</b></summary>
+<br>
+
+As an experiment: set `DIVA_FPS=120` before starting the game (`set DIVA_FPS=120` then `DivaF2nd.exe` in a
+terminal), with the frame rate on 60 fps in the options menu. Songs, characters and menus keep their speed, but some
+menu decorations run faster than they should, and the end credits play at 60 fps. Turn VSync off or use a 120 Hz screen.
+</details>
+
+<details>
 <summary><b>How do I go back to the default settings?</b></summary>
 <br>
 
