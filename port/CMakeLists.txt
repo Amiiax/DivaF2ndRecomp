@@ -202,6 +202,7 @@ add_executable(${PROJECT_NAME}
     port_extension.cpp
     game_hooks.cpp
     mods.cpp
+    save_backup.cpp
     diag.cpp
     ${PS3RECOMP_SCAFFOLD}
     ${HLE_NID_TABLE}

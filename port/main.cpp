@@ -138,6 +138,7 @@ extern "C" int  rsx_d3d12_backend_pump_messages(void);
 #  define RSX_BACKEND_NAME    "D3D12"
 extern "C" void diva_options_menu_init(void);   /* options_menu.c: F1 */
 extern "C" void diva_mods_init(const char* root, const char* rom);   /* mods.cpp */
+extern "C" void diva_backup_saves(void);   /* save_backup.cpp */
 #elif defined(__APPLE__)
 extern "C" int  rsx_metal_backend_init(uint32_t w, uint32_t h, const char* title);
 extern "C" void rsx_metal_backend_present(void);
@@ -639,6 +640,7 @@ int main(int argc, char** argv)
         snprintf(rom, sizeof rom, "%s\\PS3_GAME\\USRDIR\\rom", ppu_vfs_root);
         for (char* c = rom; *c; c++) if (*c == '/') *c = '\\';
         diva_mods_init(root, rom);
+        diva_backup_saves();
     }
 #endif
     {   /* Title id, category and version from PARAM.SFO. Without it cellGame

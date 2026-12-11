@@ -1,0 +1,88 @@
+/* Save backups: on every start, before the game can write anything, a copy of
+ * the save folder (gamedata\dev_hdd0\home\00000001\savedata, or under
+ * PS3_GAMEDATA_ROOT -- the same place cellSaveData.c uses) goes to
+ * gamedata\backups\savedata_<date>_<time>\. Only when the saves changed since
+ * the last copy (sizes and dates of every file, in backups\last.sig), and only
+ * the newest DIVA_SAVE_BACKUPS copies are kept (default 5; 0 = no backups).
+ * To restore one, copy its contents back over the savedata folder. */
+#include <windows.h>
+#include <algorithm>
+#include <cstdio>
+#include <cstdlib>
+#include <cstring>
+#include <filesystem>
+#include <string>
+#include <system_error>
+#include <vector>
+
+namespace fs = std::filesystem;
+
+static unsigned long long tree_signature(const fs::path& dir, unsigned* files)
+{
+    std::vector<std::string> lines;
+    std::error_code ec;
+    for (auto it = fs::recursive_directory_iterator(dir, ec); !ec && it != fs::recursive_directory_iterator(); it.increment(ec)) {
+        if (!it->is_regular_file(ec)) continue;
+        const unsigned long long size = it->file_size(ec);
+        const long long when = (long long)it->last_write_time(ec).time_since_epoch().count();
+        lines.push_back(fs::relative(it->path(), dir, ec).generic_string() + "|" + std::to_string(size) + "|" + std::to_string(when));
+    }
+    std::sort(lines.begin(), lines.end());
+    unsigned long long h = 1469598103934665603ull;   /* FNV-1a */
+    for (const auto& l : lines) { for (unsigned char c : l) { h ^= c; h *= 1099511628211ull; } h ^= '\n'; h *= 1099511628211ull; }
+    *files = (unsigned)lines.size();
+    return h;
+}
+
+extern "C" void diva_backup_saves(void)
+{
+    int keep = 5;
+    if (const char* e = getenv("DIVA_SAVE_BACKUPS")) keep = atoi(e);
+    if (keep <= 0) return;
+    const char* env = getenv("PS3_GAMEDATA_ROOT");
+    const fs::path root = (env && *env) ? fs::path(env) : fs::path("gamedata");
+    const fs::path src = root / "dev_hdd0" / "home" / "00000001" / "savedata";
+    const fs::path base = root / "backups";
+    std::error_code ec;
+    if (!fs::is_directory(src, ec)) return;
+    unsigned files = 0;
+    const unsigned long long sig = tree_signature(src, &files);
+    if (!files) return;
+
+    char sigtxt[32];
+    snprintf(sigtxt, sizeof sigtxt, "%016llx", sig);
+    const fs::path sigfile = base / "last.sig";
+    if (FILE* f = _wfopen(sigfile.c_str(), L"rb")) {
+        char old[32] = {0};
+        const size_t n = fread(old, 1, sizeof old - 1, f);
+        fclose(f);
+        old[n] = 0;
+        if (!strcmp(old, sigtxt)) { printf("[saves] backup up to date\n"); return; }
+    }
+
+    SYSTEMTIME t; GetLocalTime(&t);
+    char name[64];
+    snprintf(name, sizeof name, "savedata_%04d-%02d-%02d_%02d-%02d-%02d",
+             t.wYear, t.wMonth, t.wDay, t.wHour, t.wMinute, t.wSecond);
+    const fs::path dst = base / name, part = base / (std::string(name) + ".part");
+    fs::create_directories(base, ec);
+    fs::remove_all(part, ec);
+    fs::copy(src, part, fs::copy_options::recursive, ec);
+    if (ec) { printf("[saves] backup FAILED (%s)\n", ec.message().c_str()); fs::remove_all(part, ec); return; }
+    fs::rename(part, dst, ec);
+    if (ec) { printf("[saves] backup FAILED (%s)\n", ec.message().c_str()); fs::remove_all(part, ec); return; }
+    if (FILE* f = _wfopen(sigfile.c_str(), L"wb")) { fputs(sigtxt, f); fclose(f); }
+    printf("[saves] %u files backed up to %s\n", files, dst.string().c_str());
+
+    /* Keep the newest `keep` (names sort by date). */
+    std::vector<fs::path> all;
+    for (auto& d : fs::directory_iterator(base, ec)) {
+        const std::string n = d.path().filename().string();
+        if (d.is_directory() && n.rfind("savedata_", 0) == 0 && n.find(".part") == std::string::npos) all.push_back(d.path());
+    }
+    std::sort(all.begin(), all.end());
+    for (size_t i = 0; i + keep < all.size(); i++) {
+        fs::remove_all(all[i], ec);
+        printf("[saves] removed old backup %s\n", all[i].filename().string().c_str());
+    }
+}

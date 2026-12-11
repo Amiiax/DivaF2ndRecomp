@@ -134,6 +134,10 @@ game straight away with the right settings and no console window, and writes the
 The settings are kept in `settings.ini` and the keyboard layout in `keys.ini`, both at the repository root.
 Change them from the options menu rather than by hand.
 
+Saves are in `gamedata\dev_hdd0\home\00000001\savedata`. Each start, if they changed, a copy goes to
+`gamedata\backups\savedata_<date>_<time>` first (the 5 newest are kept; `DIVA_SAVE_BACKUPS=<n>` changes that,
+`0` turns it off). To go back to one, copy its contents over the `savedata` folder while the game is closed.
+
 <br>
 
 ## Options menu (F1)
