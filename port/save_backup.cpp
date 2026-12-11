@@ -19,17 +19,17 @@ namespace fs = std::filesystem;
 
 static unsigned long long tree_signature(const fs::path& dir, unsigned* files)
 {
-    std::vector<std::string> lines;
+    std::vector<std::wstring> lines;   /* wide: no ANSI conversion, which throws on some names */
     std::error_code ec;
     for (auto it = fs::recursive_directory_iterator(dir, ec); !ec && it != fs::recursive_directory_iterator(); it.increment(ec)) {
         if (!it->is_regular_file(ec)) continue;
         const unsigned long long size = it->file_size(ec);
         const long long when = (long long)it->last_write_time(ec).time_since_epoch().count();
-        lines.push_back(fs::relative(it->path(), dir, ec).generic_string() + "|" + std::to_string(size) + "|" + std::to_string(when));
+        lines.push_back(fs::relative(it->path(), dir, ec).generic_wstring() + L"|" + std::to_wstring(size) + L"|" + std::to_wstring(when));
     }
     std::sort(lines.begin(), lines.end());
     unsigned long long h = 1469598103934665603ull;   /* FNV-1a */
-    for (const auto& l : lines) { for (unsigned char c : l) { h ^= c; h *= 1099511628211ull; } h ^= '\n'; h *= 1099511628211ull; }
+    for (const auto& l : lines) { for (wchar_t c : l) { h ^= (unsigned)c; h *= 1099511628211ull; } h ^= '\n'; h *= 1099511628211ull; }
     *files = (unsigned)lines.size();
     return h;
 }
@@ -72,17 +72,17 @@ extern "C" void diva_backup_saves(void)
     fs::rename(part, dst, ec);
     if (ec) { printf("[saves] backup FAILED (%s)\n", ec.message().c_str()); fs::remove_all(part, ec); return; }
     if (FILE* f = _wfopen(sigfile.c_str(), L"wb")) { fputs(sigtxt, f); fclose(f); }
-    printf("[saves] %u files backed up to %s\n", files, dst.string().c_str());
+    printf("[saves] %u files backed up to %ls\n", files, dst.c_str());
 
     /* Keep the newest `keep` (names sort by date). */
     std::vector<fs::path> all;
     for (auto& d : fs::directory_iterator(base, ec)) {
-        const std::string n = d.path().filename().string();
-        if (d.is_directory() && n.rfind("savedata_", 0) == 0 && n.find(".part") == std::string::npos) all.push_back(d.path());
+        const std::wstring n = d.path().filename().wstring();
+        if (d.is_directory(ec) && n.rfind(L"savedata_", 0) == 0 && n.find(L".part") == std::wstring::npos) all.push_back(d.path());
     }
     std::sort(all.begin(), all.end());
     for (size_t i = 0; i + keep < all.size(); i++) {
         fs::remove_all(all[i], ec);
-        printf("[saves] removed old backup %s\n", all[i].filename().string().c_str());
+        printf("[saves] removed old backup %ls\n", all[i].filename().c_str());
     }
 }
