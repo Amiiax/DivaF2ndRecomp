@@ -3,9 +3,11 @@
 // "progress <0-1> <text>" and "wrong-input <field> <reason>" lines.
 // Built by tools\Package-Release.ps1 with the C# compiler that ships with
 // Windows (C# 5, .NET Framework 4), so it needs no build tools of its own:
-//   csc /nologo /target:winexe /win32icon:port\app.ico /win32manifest:tools\setup\Setup.manifest
-//       /r:System.IO.Compression.dll
-//       /r:System.IO.Compression.FileSystem.dll "/out:DivaF2nd Setup.exe" tools\setup\Setup.cs
+//   csc /nologo /target:winexe /optimize+ /win32icon:port\app.ico /win32manifest:tools\setup\Setup.manifest
+//       "/out:DivaF2nd Setup.exe" tools\setup\Setup.cs
+// Its side jobs (report zip, desktop shortcut, stopping the step) are in
+// tools\setup-tasks.ps1: an exe that did them itself was flagged by antivirus
+// machine learning.
 using System;
 using System.Diagnostics;
 using System.Drawing;
@@ -321,7 +323,7 @@ class SetupForm : Form
         SetBusy(true);
         Say("Starting...", SystemColors.ControlText);
         try { proc.Start(); }
-        catch (Exception ex) { proc = null; SetBusy(false); Say("PowerShell could not start: " + ex.Message, Bad); return; }
+        catch (Exception ex) { proc = null; SetBusy(false); Say("The setup step could not start: " + ex.Message, Bad); return; }
         proc.BeginOutputReadLine();
         proc.BeginErrorReadLine();
     }
@@ -412,84 +414,44 @@ class SetupForm : Form
         if (show) { log.SelectionStart = log.TextLength; log.ScrollToCaret(); }
     }
 
-    // ---------------------------------------------------------------- report
+    // ---------------------------------------------------------------- side jobs
+    // Report, shortcut and stop run in tools\setup-tasks.ps1 (through
+    // tools\setup-task.cmd), not here. Returns what the task printed, or null when it worked.
+    string Task(string args)
+    {
+        try
+        {
+            var psi = new ProcessStartInfo(Path.Combine(root, @"tools\setup-task.cmd"), args)
+            {
+                WorkingDirectory = root, UseShellExecute = false, CreateNoWindow = true,
+                RedirectStandardOutput = true, StandardOutputEncoding = Encoding.UTF8
+            };
+            using (var p = Process.Start(psi))
+            {
+                string output = p.StandardOutput.ReadToEnd().Trim();
+                p.WaitForExit();
+                return p.ExitCode == 0 ? null : (output.Length > 0 ? output : "exit code " + p.ExitCode);
+            }
+        }
+        catch (Exception ex) { return ex.Message; }
+    }
+
     // DivaF2nd-report.zip on the desktop: the setup's log, the game's logs and
     // what the PC is. Nothing of the game itself.
     void MakeReport()
     {
-        string desktop = Environment.GetFolderPath(Environment.SpecialFolder.DesktopDirectory);
-        string zip = Path.Combine(desktop, "DivaF2nd-report.zip");
         try
         {
-            if (File.Exists(zip)) File.Delete(zip);
-            using (var z = System.IO.Compression.ZipFile.Open(zip, System.IO.Compression.ZipArchiveMode.Create))
-            {
-                Entry(z, "setup.log", log.Text);
-                Entry(z, "pc.txt", PcInfo());
-                var files = new System.Collections.Generic.List<string> { "run.log", "run.err", @"logs\run.log", "settings.ini",
-                                               @"port\build\CMakeFiles\CMakeConfigureLog.yaml" };
-                // The logs DivaF2nd.exe kept after the last crashes (newest two).
-                string crashes = Path.Combine(root, "crashes");
-                if (Directory.Exists(crashes))
-                {
-                    var kept = Directory.GetFiles(crashes);
-                    Array.Sort(kept);
-                    for (int i = Math.Max(0, kept.Length - 4); i < kept.Length; i++)
-                        files.Add(@"crashes\" + Path.GetFileName(kept[i]));
-                }
-                foreach (var f in files)
-                {
-                    string path = Path.Combine(root, f);
-                    if (!File.Exists(path)) continue;
-                    // The game may still hold its log open.
-                    using (var src = new FileStream(path, FileMode.Open, FileAccess.Read, FileShare.ReadWrite | FileShare.Delete))
-                    using (var dst = z.CreateEntry(f.Replace('\\', '/')).Open())
-                        src.CopyTo(dst);
-                }
-            }
-            Process.Start("explorer.exe", "/select,\"" + zip + "\"");
-            Say("DivaF2nd-report.zip is on your desktop: attach it to an issue on GitHub, with what you were doing.", SystemColors.ControlText);
+            Directory.CreateDirectory(Path.Combine(root, "logs"));
+            File.WriteAllText(Path.Combine(root, @"logs\setup.log"), log.Text, new UTF8Encoding(false));
         }
-        catch (Exception ex) { Say("The report could not be made: " + ex.Message, Bad); }
-    }
-
-    static void Entry(System.IO.Compression.ZipArchive z, string name, string text)
-    {
-        using (var w = new StreamWriter(z.CreateEntry(name).Open(), new UTF8Encoding(false))) w.Write(text);
-    }
-
-    [System.Runtime.InteropServices.StructLayout(System.Runtime.InteropServices.LayoutKind.Sequential)]
-    class MemoryStatus
-    {
-        public uint Length = 64, Load;
-        public ulong Total, Free, TotalPage, FreePage, TotalVirtual, FreeVirtual, FreeExtended;
-    }
-    [System.Runtime.InteropServices.DllImport("kernel32.dll")]
-    static extern bool GlobalMemoryStatusEx([System.Runtime.InteropServices.In, System.Runtime.InteropServices.Out] MemoryStatus m);
-
-    // One line each, so one that fails does not cost the others.
-    static void Line(StringBuilder sb, string label, Func<string> value)
-    {
-        try { sb.AppendLine(label + ": " + value()); }
-        catch (Exception ex) { sb.AppendLine(label + ": (" + ex.Message + ")"); }
-    }
-
-    // Only what .NET itself says (the GPU is in run.log, written by the game).
-    string PcInfo()
-    {
-        var sb = new StringBuilder();
-        Line(sb, "Windows", () => Environment.OSVersion.VersionString + (Environment.Is64BitOperatingSystem ? ", 64-bit" : ", 32-bit"));
-        Line(sb, "Memory", () =>
-        {
-            var m = new MemoryStatus();
-            GlobalMemoryStatusEx(m);
-            return (m.Total >> 20) + " MB, " + (m.Free >> 20) + " MB free";
-        });
-        Line(sb, "CPU threads", () => Environment.ProcessorCount.ToString());
-        Line(sb, "Free disk", () => { var d = new DriveInfo(Path.GetPathRoot(root)); return (d.AvailableFreeSpace >> 30) + " GB on " + d.Name; });
-        Line(sb, "Folder", () => root);
-        Line(sb, "Build tools ready", () => ToolsReady().ToString());
-        return sb.ToString();
+        catch (Exception ex) { Say("The report could not be made: " + ex.Message, Bad); return; }
+        UseWaitCursor = true;
+        string error = Task("report");
+        UseWaitCursor = false;
+        if (error == null)
+            Say("DivaF2nd-report.zip is on your desktop: attach it to an issue on GitHub, with what you were doing.", SystemColors.ControlText);
+        else Say("The report could not be made: " + error, Bad);
     }
 
     // ---------------------------------------------------------------- after the build
@@ -502,47 +464,10 @@ class SetupForm : Form
         return exe;
     }
 
-    [System.Runtime.InteropServices.ComImport, System.Runtime.InteropServices.Guid("00021401-0000-0000-C000-000000000046")]
-    class ShellLink { }
-
-    [System.Runtime.InteropServices.ComImport, System.Runtime.InteropServices.Guid("000214F9-0000-0000-C000-000000000046"),
-     System.Runtime.InteropServices.InterfaceType(System.Runtime.InteropServices.ComInterfaceType.InterfaceIsIUnknown)]
-    interface IShellLinkW
-    {
-        void GetPath([System.Runtime.InteropServices.Out, System.Runtime.InteropServices.MarshalAs(System.Runtime.InteropServices.UnmanagedType.LPWStr)] StringBuilder file, int cch, IntPtr fd, uint flags);
-        void GetIDList(out IntPtr pidl);
-        void SetIDList(IntPtr pidl);
-        void GetDescription([System.Runtime.InteropServices.Out, System.Runtime.InteropServices.MarshalAs(System.Runtime.InteropServices.UnmanagedType.LPWStr)] StringBuilder name, int cch);
-        void SetDescription([System.Runtime.InteropServices.MarshalAs(System.Runtime.InteropServices.UnmanagedType.LPWStr)] string name);
-        void GetWorkingDirectory([System.Runtime.InteropServices.Out, System.Runtime.InteropServices.MarshalAs(System.Runtime.InteropServices.UnmanagedType.LPWStr)] StringBuilder dir, int cch);
-        void SetWorkingDirectory([System.Runtime.InteropServices.MarshalAs(System.Runtime.InteropServices.UnmanagedType.LPWStr)] string dir);
-        void GetArguments([System.Runtime.InteropServices.Out, System.Runtime.InteropServices.MarshalAs(System.Runtime.InteropServices.UnmanagedType.LPWStr)] StringBuilder args, int cch);
-        void SetArguments([System.Runtime.InteropServices.MarshalAs(System.Runtime.InteropServices.UnmanagedType.LPWStr)] string args);
-        void GetHotkey(out short key);
-        void SetHotkey(short key);
-        void GetShowCmd(out int cmd);
-        void SetShowCmd(int cmd);
-        void GetIconLocation([System.Runtime.InteropServices.Out, System.Runtime.InteropServices.MarshalAs(System.Runtime.InteropServices.UnmanagedType.LPWStr)] StringBuilder path, int cch, out int icon);
-        void SetIconLocation([System.Runtime.InteropServices.MarshalAs(System.Runtime.InteropServices.UnmanagedType.LPWStr)] string path, int icon);
-        void SetRelativePath([System.Runtime.InteropServices.MarshalAs(System.Runtime.InteropServices.UnmanagedType.LPWStr)] string path, uint reserved);
-        void Resolve(IntPtr hwnd, uint flags);
-        void SetPath([System.Runtime.InteropServices.MarshalAs(System.Runtime.InteropServices.UnmanagedType.LPWStr)] string file);
-    }
-
     void MakeShortcut()
     {
-        try
-        {
-            string desktop = Environment.GetFolderPath(Environment.SpecialFolder.DesktopDirectory);
-            string exe = Launcher();
-            var link = (IShellLinkW)new ShellLink();
-            link.SetPath(exe);
-            link.SetWorkingDirectory(root);
-            link.SetIconLocation(exe, 0);
-            link.SetDescription("Project DIVA F 2nd");
-            ((System.Runtime.InteropServices.ComTypes.IPersistFile)link).Save(Path.Combine(desktop, "Project DIVA F 2nd.lnk"), true);
-        }
-        catch (Exception ex) { Append("The desktop shortcut could not be made: " + ex.Message); }
+        string error = Task("shortcut");
+        if (error != null) Append("The desktop shortcut could not be made: " + error);
     }
 
     void Play()
@@ -563,12 +488,7 @@ class SetupForm : Form
                                 MessageBoxButtons.YesNo, MessageBoxIcon.Question) != DialogResult.Yes) { e.Cancel = true; return; }
             stopping = true;
             // The whole tree: Setup.ps1, winget, RPCS3, the compiler.
-            try
-            {
-                var kill = new ProcessStartInfo("taskkill", "/T /F /PID " + proc.Id) { CreateNoWindow = true, UseShellExecute = false };
-                Process.Start(kill).WaitForExit();
-            }
-            catch { }
+            try { Task("stop " + proc.Id); } catch { }
         }
         base.OnFormClosing(e);
     }
