@@ -1,2 +1,27 @@
 // Icon of the port executables (generated from assets/icon.png).
 1 ICON "app.ico"
+
+// The version block Windows shows in the file's properties.
+1 VERSIONINFO
+FILEVERSION 0,2,1,0
+PRODUCTVERSION 0,2,1,0
+FILEOS 0x40004
+FILETYPE 0x1
+BEGIN
+    BLOCK "StringFileInfo"
+    BEGIN
+        BLOCK "040904B0"
+        BEGIN
+            VALUE "CompanyName", "DivaF2ndRecomp project"
+            VALUE "FileDescription", "Project DIVA F 2nd Recomp"
+            VALUE "FileVersion", "0.2.1"
+            VALUE "LegalCopyright", "DivaF2ndRecomp contributors, see LICENSE"
+            VALUE "ProductName", "DivaF2ndRecomp"
+            VALUE "ProductVersion", "0.2.1"
+        END
+    END
+    BLOCK "VarFileInfo"
+    BEGIN
+        VALUE "Translation", 0x409, 1200
+    END
+END

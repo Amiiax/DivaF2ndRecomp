@@ -3,7 +3,8 @@
 // "progress <0-1> <text>" and "wrong-input <field> <reason>" lines.
 // Built by tools\Package-Release.ps1 with the C# compiler that ships with
 // Windows (C# 5, .NET Framework 4), so it needs no build tools of its own:
-//   csc /nologo /target:winexe /win32icon:port\app.ico /r:System.IO.Compression.dll
+//   csc /nologo /target:winexe /win32icon:port\app.ico /win32manifest:tools\setup\Setup.manifest
+//       /r:System.IO.Compression.dll
 //       /r:System.IO.Compression.FileSystem.dll "/out:DivaF2nd Setup.exe" tools\setup\Setup.cs
 using System;
 using System.Diagnostics;
@@ -13,6 +14,16 @@ using System.IO;
 using System.Text;
 using System.Text.RegularExpressions;
 using System.Windows.Forms;
+using System.Reflection;
+
+// The version block Windows shows in the file's properties.
+[assembly: AssemblyTitle("Project DIVA F 2nd Recomp - Setup")]
+[assembly: AssemblyDescription("Builds the PC port of Project DIVA F 2nd from your own PS3 disc")]
+[assembly: AssemblyProduct("DivaF2ndRecomp")]
+[assembly: AssemblyCompany("DivaF2ndRecomp project")]
+[assembly: AssemblyCopyright("DivaF2ndRecomp contributors, see LICENSE")]
+[assembly: AssemblyVersion("0.2.1.0")]
+[assembly: AssemblyFileVersion("0.2.1.0")]
 
 static class SetupApp
 {
@@ -456,12 +467,6 @@ class SetupForm : Form
     [System.Runtime.InteropServices.DllImport("kernel32.dll")]
     static extern bool GlobalMemoryStatusEx([System.Runtime.InteropServices.In, System.Runtime.InteropServices.Out] MemoryStatus m);
 
-    static string Reg(string key, string name)
-    {
-        using (var k = Microsoft.Win32.Registry.LocalMachine.OpenSubKey(key))
-            return k == null ? "" : Convert.ToString(k.GetValue(name));
-    }
-
     // One line each, so one that fails does not cost the others.
     static void Line(StringBuilder sb, string label, Func<string> value)
     {
@@ -469,31 +474,18 @@ class SetupForm : Form
         catch (Exception ex) { sb.AppendLine(label + ": (" + ex.Message + ")"); }
     }
 
+    // Only what .NET itself says (the GPU is in run.log, written by the game).
     string PcInfo()
     {
         var sb = new StringBuilder();
-        const string nt = @"SOFTWARE\Microsoft\Windows NT\CurrentVersion";
-        Line(sb, "Windows", () => Reg(nt, "ProductName") + " " + Reg(nt, "DisplayVersion") + " (build " + Reg(nt, "CurrentBuild") + ")");
+        Line(sb, "Windows", () => Environment.OSVersion.VersionString + (Environment.Is64BitOperatingSystem ? ", 64-bit" : ", 32-bit"));
         Line(sb, "Memory", () =>
         {
             var m = new MemoryStatus();
             GlobalMemoryStatusEx(m);
             return (m.Total >> 20) + " MB, " + (m.Free >> 20) + " MB free";
         });
-        Line(sb, "CPU", () => Reg(@"HARDWARE\DESCRIPTION\System\CentralProcessor\0", "ProcessorNameString").Trim() + ", " + Environment.ProcessorCount + " threads");
-        Line(sb, "GPU", () =>
-        {
-            var gpus = new StringBuilder();
-            const string cls = @"SYSTEM\CurrentControlSet\Control\Class\{4d36e968-e325-11ce-bfc1-08002be10318}";
-            using (var k = Microsoft.Win32.Registry.LocalMachine.OpenSubKey(cls))
-                foreach (var n in k.GetSubKeyNames())
-                {
-                    if (n.Length != 4) continue;   // 0000, 0001...: the adapters
-                    string d = Reg(cls + "\\" + n, "DriverDesc");
-                    if (d.Length > 0) gpus.Append(d).Append(" (driver ").Append(Reg(cls + "\\" + n, "DriverVersion")).Append(")  ");
-                }
-            return gpus.ToString();
-        });
+        Line(sb, "CPU threads", () => Environment.ProcessorCount.ToString());
         Line(sb, "Free disk", () => { var d = new DriveInfo(Path.GetPathRoot(root)); return (d.AvailableFreeSpace >> 30) + " GB on " + d.Name; });
         Line(sb, "Folder", () => root);
         Line(sb, "Build tools ready", () => ToolsReady().ToString());
@@ -510,21 +502,45 @@ class SetupForm : Form
         return exe;
     }
 
+    [System.Runtime.InteropServices.ComImport, System.Runtime.InteropServices.Guid("00021401-0000-0000-C000-000000000046")]
+    class ShellLink { }
+
+    [System.Runtime.InteropServices.ComImport, System.Runtime.InteropServices.Guid("000214F9-0000-0000-C000-000000000046"),
+     System.Runtime.InteropServices.InterfaceType(System.Runtime.InteropServices.ComInterfaceType.InterfaceIsIUnknown)]
+    interface IShellLinkW
+    {
+        void GetPath([System.Runtime.InteropServices.Out, System.Runtime.InteropServices.MarshalAs(System.Runtime.InteropServices.UnmanagedType.LPWStr)] StringBuilder file, int cch, IntPtr fd, uint flags);
+        void GetIDList(out IntPtr pidl);
+        void SetIDList(IntPtr pidl);
+        void GetDescription([System.Runtime.InteropServices.Out, System.Runtime.InteropServices.MarshalAs(System.Runtime.InteropServices.UnmanagedType.LPWStr)] StringBuilder name, int cch);
+        void SetDescription([System.Runtime.InteropServices.MarshalAs(System.Runtime.InteropServices.UnmanagedType.LPWStr)] string name);
+        void GetWorkingDirectory([System.Runtime.InteropServices.Out, System.Runtime.InteropServices.MarshalAs(System.Runtime.InteropServices.UnmanagedType.LPWStr)] StringBuilder dir, int cch);
+        void SetWorkingDirectory([System.Runtime.InteropServices.MarshalAs(System.Runtime.InteropServices.UnmanagedType.LPWStr)] string dir);
+        void GetArguments([System.Runtime.InteropServices.Out, System.Runtime.InteropServices.MarshalAs(System.Runtime.InteropServices.UnmanagedType.LPWStr)] StringBuilder args, int cch);
+        void SetArguments([System.Runtime.InteropServices.MarshalAs(System.Runtime.InteropServices.UnmanagedType.LPWStr)] string args);
+        void GetHotkey(out short key);
+        void SetHotkey(short key);
+        void GetShowCmd(out int cmd);
+        void SetShowCmd(int cmd);
+        void GetIconLocation([System.Runtime.InteropServices.Out, System.Runtime.InteropServices.MarshalAs(System.Runtime.InteropServices.UnmanagedType.LPWStr)] StringBuilder path, int cch, out int icon);
+        void SetIconLocation([System.Runtime.InteropServices.MarshalAs(System.Runtime.InteropServices.UnmanagedType.LPWStr)] string path, int icon);
+        void SetRelativePath([System.Runtime.InteropServices.MarshalAs(System.Runtime.InteropServices.UnmanagedType.LPWStr)] string path, uint reserved);
+        void Resolve(IntPtr hwnd, uint flags);
+        void SetPath([System.Runtime.InteropServices.MarshalAs(System.Runtime.InteropServices.UnmanagedType.LPWStr)] string file);
+    }
+
     void MakeShortcut()
     {
         try
         {
             string desktop = Environment.GetFolderPath(Environment.SpecialFolder.DesktopDirectory);
-            var shellType = Type.GetTypeFromProgID("WScript.Shell");
-            object shell = Activator.CreateInstance(shellType);
-            object link = shellType.InvokeMember("CreateShortcut", System.Reflection.BindingFlags.InvokeMethod, null, shell,
-                                                 new object[] { Path.Combine(desktop, "Project DIVA F 2nd.lnk") });
-            var lt = link.GetType();
             string exe = Launcher();
-            lt.InvokeMember("TargetPath", System.Reflection.BindingFlags.SetProperty, null, link, new object[] { exe });
-            lt.InvokeMember("WorkingDirectory", System.Reflection.BindingFlags.SetProperty, null, link, new object[] { root });
-            lt.InvokeMember("IconLocation", System.Reflection.BindingFlags.SetProperty, null, link, new object[] { exe + ",0" });
-            lt.InvokeMember("Save", System.Reflection.BindingFlags.InvokeMethod, null, link, null);
+            var link = (IShellLinkW)new ShellLink();
+            link.SetPath(exe);
+            link.SetWorkingDirectory(root);
+            link.SetIconLocation(exe, 0);
+            link.SetDescription("Project DIVA F 2nd");
+            ((System.Runtime.InteropServices.ComTypes.IPersistFile)link).Save(Path.Combine(desktop, "Project DIVA F 2nd.lnk"), true);
         }
         catch (Exception ex) { Append("The desktop shortcut could not be made: " + ex.Message); }
     }
