@@ -29,7 +29,7 @@ Expand-Archive "$stage.src.zip" -DestinationPath $stage
 Remove-Item "$stage.src.zip"
 Copy-Item "$Root\port\build\DivaF2nd.exe" "$stage\DivaF2nd.exe"
 # The setup window, built with the C# compiler that ships with Windows.
-& "$env:WINDIR\Microsoft.NET\Framework64\v4.0.30319\csc.exe" /nologo /target:winexe /optimize+ "/win32icon:$Root\port\app.ico" "/win32manifest:$Root\tools\setup\Setup.manifest""/out:$stage\DivaF2nd Setup.exe" "$Root\tools\setup\Setup.cs"
+& "$env:WINDIR\Microsoft.NET\Framework64\v4.0.30319\csc.exe" /nologo /target:winexe /optimize+ "/win32icon:$Root\port\app.ico" "/win32manifest:$Root\tools\setup\Setup.manifest" "/out:$stage\DivaF2nd Setup.exe" "$Root\tools\setup\Setup.cs"
 if ($LASTEXITCODE -ne 0) { throw 'building DivaF2nd Setup.exe failed' }
 if (-not (Test-Path "$stage\recomplauncher.json")) { throw 'recomplauncher.json is not committed' }
 
