@@ -4,8 +4,8 @@
 1 24 "setup.manifest"
 
 1 VERSIONINFO
-FILEVERSION 0,2,1,0
-PRODUCTVERSION 0,2,1,0
+FILEVERSION 0,2,2,0
+PRODUCTVERSION 0,2,2,0
 FILEOS 0x40004
 FILETYPE 0x1
 BEGIN
@@ -15,12 +15,12 @@ BEGIN
         BEGIN
             VALUE "CompanyName", "DivaF2ndRecomp project"
             VALUE "FileDescription", "Project DIVA F 2nd Recomp - Setup"
-            VALUE "FileVersion", "0.2.1"
+            VALUE "FileVersion", "0.2.2"
             VALUE "InternalName", "DivaF2nd Setup"
             VALUE "LegalCopyright", "DivaF2ndRecomp contributors, see LICENSE"
             VALUE "OriginalFilename", "DivaF2nd Setup.exe"
             VALUE "ProductName", "DivaF2ndRecomp"
-            VALUE "ProductVersion", "0.2.1"
+            VALUE "ProductVersion", "0.2.2"
         END
     END
     BLOCK "VarFileInfo"
