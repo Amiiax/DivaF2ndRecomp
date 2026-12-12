@@ -392,4 +392,15 @@ if(WIN32)
         # -municode: the wWinMain entry point.
         target_link_options(DivaF2nd PRIVATE -municode -static)
     endif()
+
+    # "DivaF2nd Setup.exe": the setup window of the release zip (launcher/setup.c).
+    add_executable(DivaF2ndSetup WIN32 launcher/setup.c setup.rc)
+    set_target_properties(DivaF2ndSetup PROPERTIES OUTPUT_NAME "DivaF2nd Setup")
+    target_compile_definitions(DivaF2ndSetup PRIVATE UNICODE _UNICODE)
+    target_link_libraries(DivaF2ndSetup PRIVATE user32 gdi32 comctl32 comdlg32 shell32 ole32)
+    if(MSVC)
+        target_link_options(DivaF2ndSetup PRIVATE /ENTRY:wWinMainCRTStartup)
+    elseif(MINGW)
+        target_link_options(DivaF2ndSetup PRIVATE -municode -static)
+    endif()
 endif()

@@ -1,0 +1,30 @@
+// "DivaF2nd Setup.exe" (launcher/setup.c): icon, version block and the manifest
+// that gives it the visual styles of Windows.
+1 ICON "app.ico"
+1 24 "setup.manifest"
+
+1 VERSIONINFO
+FILEVERSION 0,2,1,0
+PRODUCTVERSION 0,2,1,0
+FILEOS 0x40004
+FILETYPE 0x1
+BEGIN
+    BLOCK "StringFileInfo"
+    BEGIN
+        BLOCK "040904B0"
+        BEGIN
+            VALUE "CompanyName", "DivaF2ndRecomp project"
+            VALUE "FileDescription", "Project DIVA F 2nd Recomp - Setup"
+            VALUE "FileVersion", "0.2.1"
+            VALUE "InternalName", "DivaF2nd Setup"
+            VALUE "LegalCopyright", "DivaF2ndRecomp contributors, see LICENSE"
+            VALUE "OriginalFilename", "DivaF2nd Setup.exe"
+            VALUE "ProductName", "DivaF2ndRecomp"
+            VALUE "ProductVersion", "0.2.1"
+        END
+    END
+    BLOCK "VarFileInfo"
+    BEGIN
+        VALUE "Translation", 0x409, 1200
+    END
+END

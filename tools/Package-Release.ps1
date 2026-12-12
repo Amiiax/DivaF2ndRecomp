@@ -14,10 +14,11 @@ Set-Location $Root
 
 if (git status --porcelain --untracked-files=no) { throw 'commit your changes first: the zip is made from HEAD' }
 
-# The launcher is the port's own code; the game is built on the player's PC.
+# The launcher and the setup window are the port's own code; the game is built
+# on the player's PC.
 $env:Path = (Get-Content "$Root\toolchain\path.txt" -Raw).Trim() + ";$env:Path"
-cmake --build port\build --target DivaF2nd
-if ($LASTEXITCODE -ne 0) { throw 'building DivaF2nd.exe failed' }
+cmake --build port\build --target DivaF2nd DivaF2ndSetup
+if ($LASTEXITCODE -ne 0) { throw 'building DivaF2nd.exe or DivaF2nd Setup.exe failed' }
 
 $name = "DivaF2ndRecomp-$Version-Windows-x64"
 $stage = Join-Path ([IO.Path]::GetTempPath()) $name
@@ -28,9 +29,7 @@ if ($LASTEXITCODE -ne 0) { throw 'git archive failed' }
 Expand-Archive "$stage.src.zip" -DestinationPath $stage
 Remove-Item "$stage.src.zip"
 Copy-Item "$Root\port\build\DivaF2nd.exe" "$stage\DivaF2nd.exe"
-# The setup window, built with the C# compiler that ships with Windows.
-& "$env:WINDIR\Microsoft.NET\Framework64\v4.0.30319\csc.exe" /nologo /target:winexe /optimize+ "/win32icon:$Root\port\app.ico" "/win32manifest:$Root\tools\setup\Setup.manifest" "/out:$stage\DivaF2nd Setup.exe" "$Root\tools\setup\Setup.cs"
-if ($LASTEXITCODE -ne 0) { throw 'building DivaF2nd Setup.exe failed' }
+Copy-Item "$Root\port\build\DivaF2nd Setup.exe" "$stage\DivaF2nd Setup.exe"
 if (-not (Test-Path "$stage\recomplauncher.json")) { throw 'recomplauncher.json is not committed' }
 
 $zip = "$Root\$name.zip"
