@@ -1,5 +1,5 @@
 diff --git a/libs/audio/cellAudio.c b/libs/audio/cellAudio.c
-index a21adb80..d13691a2 100644
+index a21adb80..4fca7b1f 100644
 --- a/libs/audio/cellAudio.c
 +++ b/libs/audio/cellAudio.c
 @@ -365,6 +365,29 @@ static void audio_backend_shutdown(void)
@@ -47,7 +47,7 @@ index a21adb80..d13691a2 100644
          s_wasapi_render->lpVtbl->ReleaseBuffer(s_wasapi_render, num_samples,
                                                 mute ? AUDCLNT_BUFFERFLAGS_SILENT : 0);
      }
-@@ -439,6 +468,57 @@ static inline float ld_be_f32(const float* p)
+@@ -439,6 +468,63 @@ static inline float ld_be_f32(const float* p)
  }
  
  /* Mix one block from all active ports into s_mix_buffer (stereo float) */
@@ -55,19 +55,25 @@ index a21adb80..d13691a2 100644
 + * for the previous one; under load it sometimes finishes a little after this
 + * thread's 5.33 ms deadline, and the empty block was played as a 5 ms hole
 + * (a click -- heard as crackly / "saturated" music, 1-5 per 5 s in Knife).
-+ * When a running port's next block is empty right after one with sound, give
-+ * the guest up to PS3_AUDIO_LATE_MS (default 4; 0 = off) to fill it. The
-+ * device keeps 3 blocks (16 ms) queued ahead (EVEN_PACE lead), so waiting
-+ * does not starve it. */
++ * When a running port's next block is not fully written right after one with
++ * sound, give the guest up to PS3_AUDIO_LATE_MS (default 4; 0 = off) to finish
++ * it. The device keeps 3 blocks (16 ms) queued ahead (EVEN_PACE lead), so
++ * waiting does not starve it.
++ * "Fully written" is its LAST frame holding a sample: the game writes a block
++ * from its first frame to its last, and the wait used to end on the first
++ * non-zero word -- the block was then mixed with only its first 5-70 of 256
++ * frames there, the rest silent, and cleared under the guest's writes: ~60
++ * clicks a song (the "background noise" players heard and the PS3 doesn't
++ * have). A block that really ends in silence just waits out the window. */
 +static u8 s_port_prev_nz[CELL_AUDIO_PORT_MAX];
 +static unsigned g_audio_late_saved, g_audio_late_missed;
 +
-+static int audio_port_block_empty(const AudioPortSlot* port)
++static int audio_port_block_incomplete(const AudioPortSlot* port)
 +{
 +    const u32 nch = (u32)port->param.nChannel, nblock = (u32)port->param.nBlock;
 +    if (!nch || !nblock) return 0;
 +    const u32* w = (const u32*)(port->buffer + (u32)(port->read_index % nblock) * CELL_AUDIO_BLOCK_SAMPLES * nch);
-+    for (u32 i = 0; i < CELL_AUDIO_BLOCK_SAMPLES * nch; i++) if (w[i]) return 0;
++    for (u32 i = (CELL_AUDIO_BLOCK_SAMPLES - 1) * nch; i < CELL_AUDIO_BLOCK_SAMPLES * nch; i++) if (w[i]) return 0;
 +    return 1;
 +}
 +
@@ -86,14 +92,14 @@ index a21adb80..d13691a2 100644
 +        port = s_ports[p];
 +        mutex_unlock(&s_audio_mutex);
 +        if (!port.in_use || !port.running || !port.buffer || !s_port_prev_nz[p]) continue;
-+        if (!audio_port_block_empty(&port)) continue;
++        if (!audio_port_block_incomplete(&port)) continue;
 +#ifdef _WIN32
 +        LARGE_INTEGER qf, t0, now; QueryPerformanceFrequency(&qf); QueryPerformanceCounter(&t0);
 +        int filled = 0;
 +        for (;;) {
 +            YieldProcessor(); Sleep(0);
 +            if (!s_ports[p].running) break;             /* stopped meanwhile */
-+            if (!audio_port_block_empty(&port)) { filled = 1; break; }
++            if (!audio_port_block_incomplete(&port)) { filled = 1; break; }
 +            QueryPerformanceCounter(&now);
 +            if ((now.QuadPart - t0.QuadPart) * 1000 >= (long long)late_ms * qf.QuadPart) break;
 +        }
@@ -105,7 +111,7 @@ index a21adb80..d13691a2 100644
  static void audio_mix_one_block(void)
  {
      memset(s_mix_buffer, 0, sizeof(s_mix_buffer));
-@@ -534,9 +614,31 @@ static void audio_mix_one_block(void)
+@@ -534,9 +620,31 @@ static void audio_mix_one_block(void)
              s_mix_buffer[s * 2 + 1] += right;
          }
  
@@ -137,7 +143,7 @@ index a21adb80..d13691a2 100644
          memset(src, 0, CELL_AUDIO_BLOCK_SAMPLES * nch * sizeof(float));
  
          /* Keep the monotonic counter for tags/timestamps, but publish the
-@@ -624,6 +726,7 @@ static unsigned __stdcall audio_mix_thread_func(void* arg)
+@@ -624,6 +732,7 @@ static unsigned __stdcall audio_mix_thread_func(void* arg)
      LARGE_INTEGER qf, q0; QueryPerformanceFrequency(&qf); QueryPerformanceCounter(&q0);
      unsigned long long blocks = 0;
      while (s_mix_thread_running) {
@@ -145,7 +151,7 @@ index a21adb80..d13691a2 100644
          const int room = audio_backend_room();
          if (room >= 0 && room < CELL_AUDIO_BLOCK_SAMPLES) { audio_backend_wait(); continue; }
  #if AUDIO_BACKEND_WASAPI
-@@ -632,7 +735,29 @@ static unsigned __stdcall audio_mix_thread_func(void* arg)
+@@ -632,7 +741,29 @@ static unsigned __stdcall audio_mix_thread_func(void* arg)
          if (room >= 0 && blocks > 64 &&
              (UINT32)room + CELL_AUDIO_BLOCK_SAMPLES / 2 >= s_wasapi_buf_frames) g_audio_underruns++;
  #endif
@@ -176,7 +182,7 @@ index a21adb80..d13691a2 100644
              LARGE_INTEGER now; QueryPerformanceCounter(&now);
              const long long due = q0.QuadPart +
                  (long long)(blocks * CELL_AUDIO_BLOCK_SAMPLES * qf.QuadPart / CELL_AUDIO_SAMPLE_RATE);
-@@ -644,6 +769,7 @@ static unsigned __stdcall audio_mix_thread_func(void* arg)
+@@ -644,6 +775,7 @@ static unsigned __stdcall audio_mix_thread_func(void* arg)
                      (long long)(blocks * CELL_AUDIO_BLOCK_SAMPLES * qf.QuadPart / CELL_AUDIO_SAMPLE_RATE);
          }
          blocks++;
@@ -184,7 +190,7 @@ index a21adb80..d13691a2 100644
          /* Mix and submit one block */
          audio_mix_one_block();
          /* AUDIO_PEAK=1: report the mixed block's peak amplitude periodically so
-@@ -661,15 +787,16 @@ static unsigned __stdcall audio_mix_thread_func(void* arg)
+@@ -661,15 +793,16 @@ static unsigned __stdcall audio_mix_thread_func(void* arg)
              { int nz = 0; for (u32 i = 0; i < CELL_AUDIO_BLOCK_SAMPLES * 2; i++) if (s_mix_buffer[i] != 0.0f) { nz = 1; break; }
                if (!nz) z++; }
              if (now - t0 >= 5000) {
