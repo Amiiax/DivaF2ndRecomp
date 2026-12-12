@@ -52,15 +52,14 @@ static HANDLE open_log(const wchar_t *path)
                        FILE_ATTRIBUTE_NORMAL, NULL);
 }
 
-/* --prepare: RecompLauncher's setup step. tools\Prepare.ps1 gets the whole
- * command line (it skips --prepare) and our stdout/stderr, so its progress
- * lines reach the launcher; its exit code is ours. */
+/* --prepare: RecompLauncher's setup step. tools\prepare.cmd (which runs
+ * Prepare.ps1) gets the whole command line (it skips --prepare) and our
+ * stdout/stderr, so its progress lines reach the launcher; its exit code is
+ * ours. /s: cmd drops the outer quotes and keeps the rest as written. */
 static int prepare(const wchar_t *root, const wchar_t *args)
 {
     static wchar_t cmd[32768];
-    swprintf(cmd, 32768,
-             L"powershell.exe -NoProfile -NonInteractive -ExecutionPolicy Bypass -File \"%ls\\tools\\Prepare.ps1\" %ls",
-             root, args);
+    swprintf(cmd, 32768, L"cmd.exe /d /s /c \"\"%ls\\tools\\prepare.cmd\" %ls\"", root, args);
     STARTUPINFOW si = { sizeof si };
     PROCESS_INFORMATION pi;
     si.dwFlags = STARTF_USESTDHANDLES;

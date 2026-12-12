@@ -1,4 +1,4 @@
-// "DivaF2nd Setup.exe": the setup window. It runs tools\Prepare.ps1 (the step
+// "DivaF2nd Setup.exe": the setup window. It runs tools\prepare.cmd (Prepare.ps1, the step
 // RecompLauncher runs too: Setup.ps1, then build.cmd) and shows its
 // "progress <0-1> <text>" and "wrong-input <field> <reason>" lines.
 // Built by tools\Package-Release.ps1 with the C# compiler that ships with
@@ -293,14 +293,14 @@ class SetupForm : Form
     void Start()
     {
         SavePaths();
-        var args = new StringBuilder("-NoProfile -NonInteractive -ExecutionPolicy Bypass -File ");
-        args.Append(Quote(Path.Combine(root, @"tools\Prepare.ps1")));
+        // tools\prepare.cmd runs Prepare.ps1, as for RecompLauncher.
+        var args = new StringBuilder();
         if (GamePath().Length > 0) args.Append(' ').Append(Quote("--game=" + GamePath()));
         if (KeyPath().Length > 0) args.Append(' ').Append(Quote("--dkey=" + KeyPath()));
 
         proc = new Process
         {
-            StartInfo = new ProcessStartInfo("powershell.exe", args.ToString())
+            StartInfo = new ProcessStartInfo(Path.Combine(root, @"tools\prepare.cmd"), args.ToString().TrimStart())
             {
                 WorkingDirectory = root, UseShellExecute = false, CreateNoWindow = true,
                 RedirectStandardOutput = true, RedirectStandardError = true,
