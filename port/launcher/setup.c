@@ -23,7 +23,7 @@
 #define WM_APP_EXIT (WM_APP + 2)
 
 enum {
-    ID_GAME = 100, ID_GAME_FILE, ID_GAME_FOLDER, ID_KEY, ID_KEY_FILE,
+    ID_GAME = 100, ID_GAME_FILE, ID_GAME_FOLDER, ID_KEY, ID_KEY_FILE, ID_DLC, ID_DLC_FOLDER,
     ID_SHORTCUT, ID_DETAILS, ID_REPORT, ID_CLOSE
 };
 
@@ -42,13 +42,15 @@ static const wchar_t *const STEP_NAMES[] = {
 
 static HINSTANCE s_inst;
 static HWND s_win, s_icon, s_title, s_sub, s_intro, s_game_label, s_game, s_game_file, s_game_folder,
-            s_game_check, s_key_label, s_key, s_key_file, s_key_check, s_tools_check, s_shortcut,
+            s_game_check, s_key_label, s_key, s_key_file, s_key_check, s_dlc_label, s_dlc, s_dlc_folder,
+            s_dlc_check, s_tools_check, s_shortcut,
             s_bar, s_status, s_log, s_details, s_report, s_go, s_close;
 static HWND s_marks[NSTEPS], s_names[NSTEPS];
 static HFONT s_font, s_bold, s_big, s_mono;
 static HBRUSH s_bg;
 static int s_accent_y;
 static wchar_t s_root[MAX_PATH];
+static wchar_t s_dlc_done[MAX_PATH];   /* the DLC folder installed last (setup.ini) */
 static HANDLE s_proc;
 static DWORD s_pid;
 static int s_built, s_stopping, s_current = -1, s_steps_shown, s_log_shown;
@@ -217,6 +219,54 @@ static int key_ok(wchar_t *text)
     return ok;
 }
 
+/* .pkg files in a folder and its sub-folders (a few levels: DLC dumps come as
+ * PS3\<title id>\packages\*.pkg). */
+static int count_pkgs(const wchar_t *dir, int depth)
+{
+    wchar_t pat[MAX_PATH];
+    swprintf(pat, MAX_PATH, L"%ls\\*", dir);
+    WIN32_FIND_DATAW fd;
+    HANDLE h = FindFirstFileW(pat, &fd);
+    if (h == INVALID_HANDLE_VALUE) return 0;
+    int n = 0;
+    do {
+        if (fd.dwFileAttributes & FILE_ATTRIBUTE_DIRECTORY) {
+            if (depth > 0 && wcscmp(fd.cFileName, L".") && wcscmp(fd.cFileName, L"..")) {
+                wchar_t sub[MAX_PATH];
+                swprintf(sub, MAX_PATH, L"%ls\\%ls", dir, fd.cFileName);
+                n += count_pkgs(sub, depth - 1);
+            }
+        } else {
+            size_t l = wcslen(fd.cFileName);
+            if (l > 4 && !_wcsicmp(fd.cFileName + l - 4, L".pkg")) n++;
+        }
+    } while (FindNextFileW(h, &fd));
+    FindClose(h);
+    return n;
+}
+
+/* 1 ok, 0 bad, -1 none given (the DLC are optional). */
+static int dlc_ok(wchar_t *text)
+{
+    wchar_t d[MAX_PATH];
+    get_path(s_dlc, d);
+    if (!d[0]) { wcscpy(text, L"none (optional)"); return -1; }
+    if (!dir_exists(d)) { wcscpy(text, L"folder not found"); return 0; }
+    int n = count_pkgs(d, 4);
+    if (!n) { wcscpy(text, L"no DLC package (.pkg) in this folder"); return 0; }
+    swprintf(text, 256, L"%d package(s) found%ls", n,
+             !_wcsicmp(d, s_dlc_done) ? L", installed" : L", installed when you press Install");
+    return 1;
+}
+
+/* A DLC folder picked but not installed yet: Install comes back, even once the game is built. */
+static int dlc_pending(void)
+{
+    wchar_t d[MAX_PATH];
+    get_path(s_dlc, d);
+    return d[0] && _wcsicmp(d, s_dlc_done);
+}
+
 static void refresh(void)
 {
     if (s_proc) return;
@@ -226,12 +276,15 @@ static void refresh(void)
     mark(s_game_check, !gp[0] && !have_copy() ? -1 : g, text);
     int k = key_ok(text);
     mark(s_key_check, k, text);
+    int d = dlc_ok(text);
+    mark(s_dlc_check, d, text);
     int ready = tools_ready();
     mark(s_tools_check, ready ? 1 : -1,
          ready ? L"build tools ready (toolchain folder)"
                : L"build tools: downloaded into the toolchain folder (about 300 MB), nothing is installed on Windows");
-    SetWindowTextW(s_go, s_built ? L"Play" : L"Install");
-    EnableWindow(s_go, s_built || (g && k != 0));
+    int play = s_built && !dlc_pending();
+    SetWindowTextW(s_go, play ? L"Play" : L"Install");
+    EnableWindow(s_go, play || ((s_built || (g && k != 0)) && d != 0));
 }
 
 /* ------------------------------------------------------------ layout */
@@ -262,6 +315,10 @@ static void layout(void)
     place(s_key, x, y, box, 23, 1);
     place(s_key_file, x + box + 6, y - 1, 80, 25, 1);              y += 25 + 3;
     place(s_key_check, x + 2, y, W, 18, 1);                        y += 18 + 8;
+    place(s_dlc_label, x, y, W, 18, 1);                            y += 18 + 2;
+    place(s_dlc, x, y, box, 23, 1);
+    place(s_dlc_folder, x + box + 6, y - 1, 80, 25, 1);            y += 25 + 3;
+    place(s_dlc_check, x + 2, y, W, 18, 1);                        y += 18 + 8;
     place(s_tools_check, x + 2, y, W, 18, 1);                      y += 18 + 6;
     place(s_shortcut, x, y, W, 20, 1);                             y += 20 + 8;
     if (s_steps_shown) y += 4;
@@ -322,11 +379,11 @@ static void pick_file(HWND box, const wchar_t *filter)
     if (GetOpenFileNameW(&ofn)) SetWindowTextW(box, file);
 }
 
-static void pick_folder(HWND box)
+static void pick_folder(HWND box, const wchar_t *title)
 {
     BROWSEINFOW bi = { 0 };
     bi.hwndOwner = s_win;
-    bi.lpszTitle = L"Choose the folder holding PS3_GAME";
+    bi.lpszTitle = title;
     bi.ulFlags = BIF_RETURNONLYFSDIRS | BIF_NEWDIALOGSTYLE;
     PIDLIST_ABSOLUTE id = SHBrowseForFolderW(&bi);
     if (!id) return;
@@ -347,21 +404,27 @@ static void load_paths(void)
     char *s = buf;
     if ((unsigned char)s[0] == 0xEF && (unsigned char)s[1] == 0xBB && (unsigned char)s[2] == 0xBF) s += 3;
     for (char *line = strtok(s, "\r\n"); line; line = strtok(NULL, "\r\n")) {
-        HWND box = !strncmp(line, "game=", 5) ? s_game : !strncmp(line, "dkey=", 5) ? s_key : NULL;
+        if (!strncmp(line, "dlcdone=", 8)) {
+            if (!MultiByteToWideChar(CP_UTF8, 0, line + 8, -1, s_dlc_done, MAX_PATH)) s_dlc_done[0] = 0;
+            continue;
+        }
+        HWND box = !strncmp(line, "game=", 5) ? s_game : !strncmp(line, "dkey=", 5) ? s_key
+                 : !strncmp(line, "dlc=", 4) ? s_dlc : NULL;
         if (!box) continue;
         wchar_t w[MAX_PATH * 2];
-        if (MultiByteToWideChar(CP_UTF8, 0, line + 5, -1, w, MAX_PATH * 2)) SetWindowTextW(box, w);
+        if (MultiByteToWideChar(CP_UTF8, 0, strchr(line, '=') + 1, -1, w, MAX_PATH * 2)) SetWindowTextW(box, w);
     }
     free(buf);
 }
 
 static void save_paths(void)
 {
-    wchar_t ini[MAX_PATH], g[MAX_PATH], k[MAX_PATH], text[MAX_PATH * 2 + 32];
+    wchar_t ini[MAX_PATH], g[MAX_PATH], k[MAX_PATH], d[MAX_PATH], text[MAX_PATH * 4 + 64];
     path_join(ini, L"setup.ini");
     get_path(s_game, g);
     get_path(s_key, k);
-    swprintf(text, MAX_PATH * 2 + 32, L"game=%ls\r\ndkey=%ls\r\n", g, k);
+    get_path(s_dlc, d);
+    swprintf(text, MAX_PATH * 4 + 64, L"game=%ls\r\ndkey=%ls\r\ndlc=%ls\r\ndlcdone=%ls\r\n", g, k, d, s_dlc_done);
     write_utf8(ini, text);
 }
 
@@ -483,7 +546,7 @@ static DWORD WINAPI waiter(LPVOID arg)
 static void set_busy(int busy)
 {
     EnableWindow(s_go, !busy);
-    HWND inputs[] = { s_game, s_key, s_shortcut, s_game_file, s_game_folder, s_key_file, s_report };
+    HWND inputs[] = { s_game, s_key, s_dlc, s_shortcut, s_game_file, s_game_folder, s_key_file, s_dlc_folder, s_report };
     for (size_t i = 0; i < sizeof inputs / sizeof *inputs; i++) EnableWindow(inputs[i], !busy);
     SetWindowTextW(s_close, busy ? L"Cancel" : L"Close");
 }
@@ -501,11 +564,13 @@ static void step(int i)
 static void start(void)
 {
     save_paths();
-    wchar_t args[MAX_PATH * 3] = L"", g[MAX_PATH], k[MAX_PATH];
+    wchar_t args[MAX_PATH * 4] = L"", g[MAX_PATH], k[MAX_PATH], d[MAX_PATH];
     get_path(s_game, g);
     get_path(s_key, k);
-    if (g[0]) append_quoted(args, MAX_PATH * 3, L"--game=", g);
-    if (k[0]) append_quoted(args, MAX_PATH * 3, L"--dkey=", k);
+    get_path(s_dlc, d);
+    if (g[0]) append_quoted(args, MAX_PATH * 4, L"--game=", g);
+    if (k[0]) append_quoted(args, MAX_PATH * 4, L"--dkey=", k);
+    if (d[0]) append_quoted(args, MAX_PATH * 4, L"--dlc=", d);
 
     SetWindowTextW(s_log, L"");
     SendMessageW(s_bar, PBM_SETPOS, 0, 0);
@@ -543,7 +608,7 @@ static void on_line(wchar_t *line)
         wchar_t *field = line + 12, *reason = wcschr(field, L' ');
         reason = reason ? reason + 1 : line;
         append(reason);
-        SetFocus(!wcsncmp(field, L"dkey ", 5) ? s_key : s_game);
+        SetFocus(!wcsncmp(field, L"dkey ", 5) ? s_key : !wcsncmp(field, L"dlc ", 4) ? s_dlc : s_game);
         MessageBoxW(s_win, reason, L"Project DIVA F 2nd - Setup", MB_OK | MB_ICONWARNING);
     } else append(line);
 }
@@ -566,6 +631,8 @@ static void on_exit(DWORD code)
     if (s_stopping) return;
     s_built = code == 0;
     if (s_built) {
+        get_path(s_dlc, s_dlc_done);
+        save_paths();
         step(NSTEPS);
         SendMessageW(s_bar, PBM_SETPOS, 1000, 0);
         say(L"Ready to play. Press F1 in the game for the options.", OK_C);
@@ -666,6 +733,10 @@ static void create_controls(void)
     s_key = make(L"EDIT", L"", WS_TABSTOP | WS_BORDER | ES_AUTOHSCROLL, ID_KEY, s_font);
     s_key_file = button(L"Browse...", ID_KEY_FILE, BS_PUSHBUTTON);
     s_key_check = label(L"", s_font, NOTE_C);
+    s_dlc_label = label(L"DLC (optional): the folder holding your DLC packages (.pkg)", s_bold, (COLORREF)-1);
+    s_dlc = make(L"EDIT", L"", WS_TABSTOP | WS_BORDER | ES_AUTOHSCROLL, ID_DLC, s_font);
+    s_dlc_folder = button(L"Folder...", ID_DLC_FOLDER, BS_PUSHBUTTON);
+    s_dlc_check = label(L"", s_font, NOTE_C);
     s_tools_check = label(L"", s_font, NOTE_C);
     s_shortcut = button(L"Create a desktop shortcut", ID_SHORTCUT, BS_AUTOCHECKBOX);
     SendMessageW(s_shortcut, BM_SETCHECK, BST_CHECKED, 0);
@@ -703,13 +774,14 @@ static LRESULT CALLBACK wndproc(HWND h, UINT msg, WPARAM wp, LPARAM lp)
     switch (msg) {
     case WM_COMMAND:
         switch (LOWORD(wp)) {
-        case ID_GAME: case ID_KEY: if (HIWORD(wp) == EN_CHANGE) refresh(); return 0;
+        case ID_GAME: case ID_KEY: case ID_DLC: if (HIWORD(wp) == EN_CHANGE) refresh(); return 0;
         case ID_GAME_FILE: pick_file(s_game, L"PS3 disc image (*.iso)\0*.iso\0All files (*.*)\0*.*\0"); return 0;
-        case ID_GAME_FOLDER: pick_folder(s_game); return 0;
+        case ID_GAME_FOLDER: pick_folder(s_game, L"Choose the folder holding PS3_GAME"); return 0;
+        case ID_DLC_FOLDER: pick_folder(s_dlc, L"Choose the folder holding your DLC packages (.pkg)"); return 0;
         case ID_KEY_FILE: pick_file(s_key, L"Disc key (*.dkey)\0*.dkey\0All files (*.*)\0*.*\0"); return 0;
         case ID_DETAILS: show_log(!s_log_shown); return 0;
         case ID_REPORT: make_report(); return 0;
-        case IDOK: if (IsWindowEnabled(s_go)) { if (s_built) play(); else start(); } return 0;
+        case IDOK: if (IsWindowEnabled(s_go)) { if (s_built && !dlc_pending()) play(); else start(); } return 0;
         case ID_CLOSE: PostMessageW(h, WM_CLOSE, 0, 0); return 0;
         }
         break;

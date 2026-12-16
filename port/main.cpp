@@ -139,6 +139,22 @@ extern "C" int  rsx_d3d12_backend_pump_messages(void);
 extern "C" void diva_options_menu_init(void);   /* options_menu.c: F1 */
 extern "C" void diva_mods_init(const char* root, const char* rom);   /* mods.cpp */
 extern "C" void diva_backup_saves(void);   /* save_backup.cpp */
+extern "C" void (*g_ps3_fs_redirect)(const char* guest, char* host, size_t cap);   /* sys_fs.c */
+/* The game lists its DLC folder (/dev_hdd0/game/NPUB31488/USRDIR/dlc) with the
+ * raw sys_fs syscalls, and sys_fs.c sends every path holding "USRDIR/" to
+ * <root>/USRDIR/... (a workaround for another title), where nothing is: the
+ * DLC were never found. Resolve /dev_hdd0 the way the cellFs layer (ppu_fs)
+ * does, <root>/<rest>, then let the mods (mods.cpp) redirect as before. */
+static void (*s_mods_redirect)(const char* guest, char* host, size_t cap);
+static void diva_fs_redirect(const char* guest, char* host, size_t cap)
+{
+    static const char* hdd0_root = getenv("PS3_HDD0_ROOT");   /* sys_fs.c maps that one itself */
+    if (!hdd0_root && !strncmp(guest, "/dev_hdd0/", 10)) {
+        snprintf(host, cap, "%s/%s", ppu_vfs_root, guest + 10);
+        for (char* c = host; *c; c++) if (*c == '\\') *c = '/';
+    }
+    if (s_mods_redirect) s_mods_redirect(guest, host, cap);
+}
 #elif defined(__APPLE__)
 extern "C" int  rsx_metal_backend_init(uint32_t w, uint32_t h, const char* title);
 extern "C" void rsx_metal_backend_present(void);
@@ -653,6 +669,8 @@ int main(int argc, char** argv)
         snprintf(rom, sizeof rom, "%s\\PS3_GAME\\USRDIR\\rom", ppu_vfs_root);
         for (char* c = rom; *c; c++) if (*c == '/') *c = '\\';
         diva_mods_init(root, rom);
+        s_mods_redirect = g_ps3_fs_redirect;
+        g_ps3_fs_redirect = diva_fs_redirect;
         diva_backup_saves();
     }
 #endif

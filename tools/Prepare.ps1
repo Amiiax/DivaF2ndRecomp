@@ -1,12 +1,14 @@
 # RecompLauncher's setup step: DivaF2nd.exe --prepare runs this without a window.
 #
-#   DivaF2nd.exe --prepare --game=<BLUS-31431 iso or folder> [--dkey=<disc key>] [--install-tools]
+#   DivaF2nd.exe --prepare --game=<BLUS-31431 iso or folder> [--dkey=<disc key>] [--dlc=<folder>] [--install-tools]
 #
 # Runs tools\Setup.ps1, then build.cmd, and prints "progress <0-1> <text>" lines
 # for the launcher. A wrong copy ends with "wrong-input game <reason>". When the
 # build already matches this release's sources it prints "progress 1 Already
 # built". Without --game it rebuilds from game\ (the copy kept by an earlier
-# run). Everything stays in the release folder, as with a manual build.
+# run). --dlc installs the DLC packages (.pkg) found in that folder
+# (tools\Install-Dlc.ps1), also when the game is already built. Everything
+# stays in the release folder, as with a manual build.
 $ErrorActionPreference = 'Stop'
 $Root = Split-Path $PSScriptRoot -Parent
 Set-Location $Root
@@ -15,10 +17,12 @@ try { [Console]::OutputEncoding = [Text.Encoding]::UTF8 } catch { }
 
 $Game = ''
 $Dkey = ''
+$Dlc  = ''
 $InstallTools = $false
 foreach ($a in $args) {
     if ($a -like '--game=*') { $Game = $a.Substring(7) }
     elseif ($a -like '--dkey=*') { $Dkey = $a.Substring(7) }
+    elseif ($a -like '--dlc=*') { $Dlc = $a.Substring(6) }
     elseif ($a -eq '--install-tools') { $InstallTools = $true }
 }
 
@@ -31,6 +35,22 @@ function Progress([double] $f, [string] $text) {
     [Console]::Out.Flush()
 }
 function Say([string] $text) { [Console]::Out.WriteLine($text); [Console]::Out.Flush() }
+
+# tools\Install-Dlc.ps1, its progress mapped onto [$from, $to] of the bar.
+function Install-Dlc([double] $from, [double] $to) {
+    if (-not $Dlc) { return }
+    Progress $from 'Installing the DLC'
+    $ErrorActionPreference = 'Continue'
+    & powershell.exe -NoProfile -NonInteractive -ExecutionPolicy Bypass -File "$Root\tools\Install-Dlc.ps1" -Dlc $Dlc 2>&1 | ForEach-Object {
+        $line = "$_"
+        if ($line -match '^progress (\S+) (.*)$') {
+            Progress ($from + ($to - $from) * [double]::Parse($Matches[1], [Globalization.CultureInfo]::InvariantCulture)) $Matches[2]
+        } elseif ($line.Trim()) { Say $line.Trim() }
+    }
+    $code = $LASTEXITCODE
+    $ErrorActionPreference = 'Stop'
+    if ($code -ne 0) { Say 'wrong-input dlc No DLC could be installed from this folder: the details say why.'; exit 1 }
+}
 
 # What the build is made from: this release's own files. A new release with
 # other sources builds again; the same one does not.
@@ -53,6 +73,7 @@ Progress 0 'Checking the build'
 $hash = Get-SourceHash
 if ((Test-Path $Stamp) -and (Test-Path $Exe) -and (Test-Path $Elf) -and
     ((Get-Content $Stamp -Raw).Trim() -eq $hash)) {
+    Install-Dlc 0.99 0.995
     Progress 1 'Already built'
     exit 0
 }
@@ -148,6 +169,7 @@ $ErrorActionPreference = 'Continue'
 $ErrorActionPreference = 'Stop'
 Pop-Location
 
+Install-Dlc 0.99 0.995
 Set-Content -Path $Stamp -Value $hash -Encoding ASCII
 Progress 1 'Ready to play'
 exit 0

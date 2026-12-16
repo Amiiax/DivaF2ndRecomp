@@ -39,7 +39,7 @@ and compiled into a native Windows program, with the PS3 system libraries reimpl
 - **Movies**: H.264 decoding through FFmpeg (LGPL, loaded at run time).
 - **Input**: Xbox (XInput) and PlayStation controllers (DualShock 4, DualSense, through SDL2), keyboard.
 - **Display**: rendered at 1080p by default (720p to 4K), windowed (several sizes) or borderless fullscreen, VSync, FPS counter, all from the in-game [options menu](#options-menu-f1).
-- **Extras**: [mods](#mods), optional [HD textures](#hd-textures), <kbd>F12</kbd> screenshots, automatic save backups.
+- **Extras**: your own [DLC](#dlc), [mods](#mods), optional [HD textures](#hd-textures), <kbd>F12</kbd> screenshots, automatic save backups.
 
 | Area | State |
 | --- | --- |
@@ -72,7 +72,7 @@ The build turns **your** copy of the game into source code on your machine, then
    to a short path, such as `C:\DivaF2ndRecomp`.
 2. Start **`DivaF2nd Setup.exe`**.
 3. Pick your BLUS-31431 disc image (or its extracted folder), and its `.dkey` if the image is encrypted. Each file
-   is checked as you pick it.
+   is checked as you pick it. If you own DLC, also pick the folder holding their `.pkg` files (optional).
 4. Press **Install**. The setup downloads its own build tools into the folder (nothing is installed on
    Windows, no admin prompt), prepares the game and compiles it; the
    steps and a progress bar show where it is. When it is done, press **Play** (a desktop shortcut is made too).
@@ -176,6 +176,17 @@ one for the same file. A folder whose name starts with `_` is turned off.
 
 The game files are never changed: delete or rename the mod folder to go back.
 Set `DIVA_MODS=0` to start without mods.
+
+<br>
+
+## DLC
+
+The DLC you bought for the PS3 version (songs, modules, skins: content ids `UP0177-NPUB31488_00-...`) work too.
+In the setup, pick the folder holding their `.pkg` files (sub-folders are searched) and press **Install**; on a
+game that is already built only the DLC are installed. In a terminal: `tools\Install-Dlc.ps1 -Dlc <folder>`.
+
+They are installed with RPCS3 (already used by the setup) into `game\game\NPUB31488`, where the game finds them
+on its next start. The `.rap` license files are not needed.
 
 <br>
 
