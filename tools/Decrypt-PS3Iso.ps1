@@ -77,7 +77,7 @@ public static class Ps3IsoDecryptor
 }
 '@
 
-$hex = (Get-Content -Raw $Key).Trim()
+$hex = (Get-Content -Raw -LiteralPath $Key).Trim()
 if ($hex -notmatch '^[0-9A-Fa-f]{32}$') { throw "Key must be 32 hex characters" }
 $keyBytes = [byte[]]::new(16)
 for ($i = 0; $i -lt 16; $i++) { $keyBytes[$i] = [Convert]::ToByte($hex.Substring($i * 2, 2), 16) }
@@ -92,5 +92,5 @@ if ($D1) {
 }
 
 $sw = [Diagnostics.Stopwatch]::StartNew()
-$result = [Ps3IsoDecryptor]::Run((Resolve-Path $Iso).Path, $keyBytes, [IO.Path]::GetFullPath($Out))
+$result = [Ps3IsoDecryptor]::Run((Resolve-Path -LiteralPath $Iso).Path, $keyBytes, [IO.Path]::GetFullPath($Out))
 "$result in $([int]$sw.Elapsed.TotalSeconds)s"

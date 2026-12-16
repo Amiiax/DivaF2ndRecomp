@@ -292,13 +292,15 @@ if ($Key -and $Iso -and (Test-Path "$Usrdir\EBOOT.BIN") -and (Get-Magic "$Usrdir
 }
 if (-not (Test-Path "$Usrdir\EBOOT.BIN")) {
     if (-not $Iso) { Fail 'game\ is empty: pass -Iso <your BLUS-31431 dump>' }
-    if (-not (Test-Path $Iso)) { Fail "ISO not found: $Iso" }
+    # -LiteralPath: dump folders are often named like "BLUS31431-[Project DIVA F 2nd]",
+    # and PowerShell reads [ ] in a plain path as a wildcard.
+    if (-not (Test-Path -LiteralPath $Iso)) { Fail "ISO not found: $Iso" }
     New-Item -ItemType File -Force $copying | Out-Null
-    if (Test-Path $Iso -PathType Container) {
+    if (Test-Path -LiteralPath $Iso -PathType Container) {
         # An extracted disc: the folder holding PS3_GAME, or PS3_GAME itself.
-        $src = (Resolve-Path $Iso).Path
-        if (-not (Test-Path "$src\PS3_GAME") -and (Split-Path $src -Leaf) -eq 'PS3_GAME') { $src = Split-Path $src -Parent }
-        if (-not (Test-Path "$src\PS3_GAME\USRDIR\EBOOT.BIN")) { Remove-Item $copying; Fail 'no PS3_GAME\USRDIR\EBOOT.BIN in that folder' }
+        $src = [IO.Path]::GetFullPath($Iso).TrimEnd('\')
+        if (-not (Test-Path -LiteralPath "$src\PS3_GAME") -and [IO.Path]::GetFileName($src) -eq 'PS3_GAME') { $src = [IO.Path]::GetDirectoryName($src) }
+        if (-not (Test-Path -LiteralPath "$src\PS3_GAME\USRDIR\EBOOT.BIN")) { Remove-Item $copying; Fail 'no PS3_GAME\USRDIR\EBOOT.BIN in that folder' }
         robocopy $src "$Root\game" /E /NFL /NDL /NJH /NJS /NP | Out-Null
         if ($LASTEXITCODE -ge 8) { Fail "copying $src failed (robocopy exit code $LASTEXITCODE)" }
     } else {
@@ -307,7 +309,7 @@ if (-not (Test-Path "$Usrdir\EBOOT.BIN")) {
         $src = $Iso
         $dec = "$Root\game.dec.iso"
         if ($Key) {
-            if (-not (Test-Path $Key -PathType Leaf)) { Remove-Item $copying; Fail "disc key not found: $Key" }
+            if (-not (Test-Path -LiteralPath $Key -PathType Leaf)) { Remove-Item $copying; Fail "disc key not found: $Key" }
             $probe = "$Root\game.probe"
             if (Test-Path $probe) { Remove-Item -Recurse -Force $probe }
             & $SevenZip x $Iso "-o$probe" 'PS3_GAME\USRDIR\EBOOT.BIN' -y | Out-Null
