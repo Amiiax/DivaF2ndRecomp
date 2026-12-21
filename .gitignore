@@ -34,6 +34,8 @@ cap.txt
 hide.txt
 memdump.txt
 duck_fp.hlsl
+duck_fp.bin
+tools/mm_cpk.py
 fp_dump.hlsl
 vp2_dump.hlsl
 dbg.txt

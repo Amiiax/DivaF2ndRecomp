@@ -25,6 +25,7 @@ typedef struct DivaOptions {
     int vibration;      /* controller vibration strength, 0..100 */
     int bday_month;     /* player's birthday: 0 = left to the game, else 1..12 */
     int bday_day;       /* 0..30 (day - 1; settings.ini keeps the day) */
+    int button_icons;   /* 0 auto (Xbox when an XInput controller is connected), 1 PlayStation, 2 Xbox */
     int language;       /* game menus: 0 English (the game's), 1 French (lang/fr.txt, mods.cpp); at the next start */
 } DivaOptions;
 

@@ -153,7 +153,7 @@ ones marked **RESTART**, which apply the next time the game starts.
 
 | Tab | Settings |
 | --- | --- |
-| △ Display | Display mode (windowed / fullscreen), window size, render resolution (720p to 4K), VSync (Off / On / Smooth), FPS counter, texture filtering (up to 16x anisotropic), HD textures (coming soon), aspect ratio (16:9 or stretch) |
+| △ Display | Display mode (windowed / fullscreen), window size, render resolution (720p to 4K), VSync (Off / On / Smooth), FPS counter, texture filtering (up to 16x anisotropic), HD textures (coming soon), button icons (Auto / PlayStation / Xbox: Xbox icons on the notes, the prompts and the texts), aspect ratio (16:9 or stretch) |
 | ○ Game | Language (English / Français, RESTART: menus, module and item names, tutorials; songs, lyrics and character names stay as they are), frame rate (60 fps / 30 fps / 120 fps experimental), pause in background, skip the start-up logos (RESTART), your birthday (celebrated in the DIVA Room), open the screenshots or save backups folder |
 | × Audio | Master volume, mute when the window is in the background |
 | □ Controls | Controller vibration, keyboard key of each PS3 button (press Cross, then the new key), reset to defaults |

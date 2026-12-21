@@ -240,6 +240,14 @@ endif()
 # F1 options menu drawn over the game window (options_menu.cpp).
 if(WIN32)
     target_sources(${PROJECT_NAME} PRIVATE options_menu.cpp launcher/options.c)
+    # Xbox button icons (button_icons.cpp): the atlas, embedded as a byte array.
+    set(_icons_png "${CMAKE_CURRENT_SOURCE_DIR}/../assets/button_icons_xbox.png")
+    set(_icons_c "${CMAKE_CURRENT_BINARY_DIR}/button_icons_png.c")
+    set_property(DIRECTORY APPEND PROPERTY CMAKE_CONFIGURE_DEPENDS "${_icons_png}")
+    file(READ "${_icons_png}" _icons_hex HEX)
+    string(REGEX REPLACE "([0-9a-f][0-9a-f])" "0x\\1," _icons_hex "${_icons_hex}")
+    file(WRITE "${_icons_c}" "const unsigned char g_button_icons_png[] = {${_icons_hex}};\nconst unsigned int g_button_icons_png_size = sizeof g_button_icons_png;\n")
+    target_sources(${PROJECT_NAME} PRIVATE button_icons.cpp "${_icons_c}")
     # French menus (mods.cpp, Language option): lang/fr.txt, embedded.
     set(_fr_txt "${CMAKE_CURRENT_SOURCE_DIR}/../lang/fr.txt")
     set(_fr_c "${CMAKE_CURRENT_BINARY_DIR}/lang_fr_txt.c")

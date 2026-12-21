@@ -47,6 +47,8 @@ extern volatile int g_rsx_aniso;                           /* rsx_d3d12_backend.
 extern volatile int g_rsx_stretch;
 extern volatile int g_diva_skip_logos;                     /* game_hooks.cpp */
 extern volatile int g_diva_birthday;
+void diva_button_icons_set(int mode);                       /* button_icons.cpp */
+void diva_button_icons_tick(void);
 unsigned short cellPad_menu_buttons(void);
 void cellPad_reload_keymap(void);
 void diva_request_fps(int fps);                            /* game_hooks.cpp */
@@ -189,6 +191,7 @@ static void apply_runtime(void)
     g_diva_skip_logos = s_opt.skip_logos;
     g_pad_rumble_scale = s_opt.vibration;
     g_diva_birthday = s_opt.bday_month ? s_opt.bday_month * 100 + s_opt.bday_day + 1 : 0;
+    diva_button_icons_set(s_opt.button_icons);
 }
 
 static void apply_display(HWND game)
@@ -217,7 +220,7 @@ struct Row {
 };
 enum { ID_NONE, ID_MODE, ID_SIZE, ID_VSYNC, ID_FPSC, ID_RATE, ID_PAUSE, ID_VOL, ID_MUTE, ID_RESETKEYS, ID_ANISO, ID_ASPECT,
        ID_LOGOS, ID_RUMBLE, ID_BMONTH, ID_BDAY, ID_HD, ID_HDMAKE, ID_MOD, ID_MODSDIR,
-       ID_SHOTSDIR, ID_BACKUPSDIR, ID_RES, ID_LANG };
+       ID_SHOTSDIR, ID_BACKUPSDIR, ID_RES, ID_ICONS, ID_LANG };
 
 /* Mods tab: one row per folder of mods\ (mods.cpp), next to settings.ini. A
  * mod is turned off by a '_' in front of its folder name; the game reads the
@@ -439,6 +442,8 @@ static void build_model(void)
         { L"HD textures", R_CHOICE, &s_opt.hd_textures, { L"Off", L"On" }, 0, 0,
           kHdSoon ? L"Coming in a later version" : L"Use the 2x menus, notes and text made below", kHdSoon, ID_HD },
         { L"Make HD textures", R_ACTION, nullptr, {}, 0, 0, nullptr, kHdSoon, ID_HDMAKE },
+        { L"Button icons", R_CHOICE, &s_opt.button_icons, { L"Auto", L"PlayStation", L"Xbox" }, 0, 0,
+          L"Auto: Xbox icons while an Xbox controller is connected", false, ID_ICONS },
         { L"Aspect ratio", R_CHOICE, &s_opt.stretch, { L"16:9 (black bars)", L"Stretch" }, 0, 0, L"On a screen that is not 16:9", false, ID_ASPECT },
     }});
     s_tabs.push_back({ L"Game", 1, {
@@ -1247,6 +1252,7 @@ static DWORD WINAPI menu_thread(LPVOID)
         /* Paused only with the window in the background (option). The menu
          * itself does not pause: volume and other changes are heard live. */
         g_ps3_paused = s_opt.pause_bg && !game_focused();
+        diva_button_icons_tick();
 
         /* FPS counter: top-left of the game, refreshed twice a second. */
         const bool want_fps = s_opt.show_fps && visible;

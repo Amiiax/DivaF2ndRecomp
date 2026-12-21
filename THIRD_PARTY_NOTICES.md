@@ -45,6 +45,12 @@ program is MIT-licensed (https://github.com/xinntao/Real-ESRGAN-ncnn-vulkan) and
 Real-ESRGAN models are under the BSD 3-Clause license. It is not part of this repository:
 the tool downloads the official release into toolchain\ when it first runs.
 
+## Kenney Input Prompts
+
+The Xbox button icons (assets/button_icons_xbox.png, made by tools/make_button_icons.py)
+are built from Kenney's "Input Prompts" 1.5 (https://kenney.nl/assets/input-prompts),
+Creative Commons Zero (CC0). Thanks to Kenney (www.kenney.nl).
+
 ## M PLUS Rounded 1c
 
 The French sentences of the tutorials (lang/tutorial_fr.bin, made by tools/make_tutorial_fr.py)

@@ -39,6 +39,8 @@ void diva_options_load(const wchar_t *ini, DivaOptions *o)
     if (o->bday_month < 0 || o->bday_month > 12) o->bday_month = 0;
     o->bday_day = (int)GetPrivateProfileIntW(L"Options", L"BirthdayDay", 1, ini) - 1;
     if (o->bday_day < 0 || o->bday_day > 30) o->bday_day = 0;
+    o->button_icons = (int)GetPrivateProfileIntW(L"Options", L"ButtonIcons", 0, ini);
+    if (o->button_icons < 0 || o->button_icons > 2) o->button_icons = 0;
     o->language = (int)GetPrivateProfileIntW(L"Options", L"Language", 0, ini);
     if (o->language < 0 || o->language > 1) o->language = 0;
 }
@@ -68,5 +70,6 @@ void diva_options_save(const wchar_t *ini, const DivaOptions *o)
     put_int(ini, L"Vibration", o->vibration);
     put_int(ini, L"BirthdayMonth", o->bday_month);
     put_int(ini, L"BirthdayDay", o->bday_day + 1);
+    put_int(ini, L"ButtonIcons", o->button_icons);
     put_int(ini, L"Language", o->language);
 }
