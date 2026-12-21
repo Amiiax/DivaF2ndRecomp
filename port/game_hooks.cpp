@@ -351,6 +351,90 @@ static void diva_stepscan_tick(void)
     free(snap); snap = nullptr; cand.clear(); regs.clear(); phase = 0;
 }
 
+/* DIVA_WATCH=<hex address> (debug): which guest code writes that word. The
+ * host page holding it gets PAGE_GUARD; each write to the word records the
+ * guest lr (the return address of the writer's last call, so inside or just
+ * past the writing function) and r3; one line per new (lr) to stderr. */
+extern "C" PPU_THREAD_LOCAL ppu_context* g_active_ctx;
+static volatile uint32_t s_watch_ea = 0;
+static uint8_t* s_watch_page = nullptr;
+static DWORD s_watch_tls = TLS_OUT_OF_INDEXES;
+static LONG CALLBACK diva_watch_veh(PEXCEPTION_POINTERS ep)
+{
+    const DWORD code = ep->ExceptionRecord->ExceptionCode;
+    if (code == STATUS_GUARD_PAGE_VIOLATION) {
+        const ULONG_PTR addr = ep->ExceptionRecord->ExceptionInformation[1];
+        if ((uint8_t*)addr < s_watch_page || (uint8_t*)addr >= s_watch_page + 4096) return EXCEPTION_CONTINUE_SEARCH;
+        const uint8_t* w = vm_base + s_watch_ea;
+        if (ep->ExceptionRecord->ExceptionInformation[0] == 1 && (uint8_t*)addr >= w && (uint8_t*)addr < w + 4) {
+            ppu_context* c = g_active_ctx;
+            static uint32_t seen[64]; static int nseen = 0;
+            const uint32_t lr = c ? (uint32_t)c->lr : 0;
+            bool known = false; for (int i = 0; i < nseen; i++) if (seen[i] == lr) known = true;
+            if (!known && nseen < 64) {
+                seen[nseen++] = lr;
+                fprintf(stderr, "[watch] write to %08X: lr=%08X r3=%08X r31=%08X r30=%08X\n", s_watch_ea, lr,
+                        c ? (uint32_t)c->gpr[3] : 0, c ? (uint32_t)c->gpr[31] : 0, c ? (uint32_t)c->gpr[30] : 0);
+                if (c) ppu_dump_guest_stack(c, "watch"); fflush(stderr);
+            }
+        }
+        ep->ContextRecord->EFlags |= 0x100;           /* single-step, then re-arm */
+        TlsSetValue(s_watch_tls, (LPVOID)1);
+        return EXCEPTION_CONTINUE_EXECUTION;
+    }
+    if (code == STATUS_SINGLE_STEP && TlsGetValue(s_watch_tls)) {
+        TlsSetValue(s_watch_tls, nullptr);
+        DWORD old; VirtualProtect(s_watch_page, 4096, PAGE_READWRITE | PAGE_GUARD, &old);
+        return EXCEPTION_CONTINUE_EXECUTION;
+    }
+    return EXCEPTION_CONTINUE_SEARCH;
+}
+static void diva_watch_tick(void)
+{
+    static int init = 0;
+    if (init) return;
+    init = 1;
+    const char* e = getenv("DIVA_WATCH");
+    if (!e) return;
+    s_watch_ea = (uint32_t)strtoul(e, nullptr, 16);
+    s_watch_page = (uint8_t*)((uintptr_t)(vm_base + s_watch_ea) & ~(uintptr_t)4095);
+    s_watch_tls = TlsAlloc();
+    AddVectoredExceptionHandler(1, diva_watch_veh);
+    DWORD old; VirtualProtect(s_watch_page, 4096, PAGE_READWRITE | PAGE_GUARD, &old);
+    fprintf(stderr, "[watch] watching %08X\n", s_watch_ea);
+}
+
+/* DIVA_ALTSCAN=<file> (debug): when the file appears ("<hex lo> <hex hi>"),
+ * snapshot that range on 5 consecutive frames and print each word that
+ * alternates (A B A B A, A != B): what a 30 Hz step leaves on one frame in
+ * two. The file is then deleted. */
+static void diva_altscan_tick(void)
+{
+    static int init = 0; static char path[512];
+    static uint32_t lo = 0, hi = 0; static int phase = 0;
+    static std::vector<uint8_t> snap[5];
+    if (!init) { init = 1; const char* e = getenv("DIVA_ALTSCAN"); if (e) snprintf(path, sizeof path, "%s", e); }
+    if (!path[0]) return;
+    if (phase == 0) {
+        FILE* f = fopen(path, "r"); if (!f) return;
+        unsigned a = 0, b = 0; const int got = fscanf(f, "%x %x", &a, &b); fclose(f); remove(path);
+        if (got != 2 || b <= a || b - a > 0x100000) return;
+        lo = a & ~3u; hi = b;
+    }
+    snap[phase].assign(vm_base + lo, vm_base + hi);
+    if (++phase < 5) return;
+    phase = 0;
+    auto w = [](const std::vector<uint8_t>& v, size_t i) { return (uint32_t)v[i] << 24 | (uint32_t)v[i + 1] << 16 | (uint32_t)v[i + 2] << 8 | v[i + 3]; };
+    int n = 0;
+    for (size_t i = 0; i + 4 <= snap[0].size(); i += 4) {
+        const uint32_t a = w(snap[0], i), b = w(snap[1], i);
+        if (a != b && w(snap[2], i) == a && w(snap[3], i) == b && w(snap[4], i) == a && n++ < 200)
+            fprintf(stderr, "[altscan] %08X %08X <-> %08X\n", lo + (uint32_t)i, a, b);
+    }
+    fprintf(stderr, "[altscan] %d alternating words in %08X..%08X\n", n, lo, hi);
+    fflush(stderr);
+}
+
 /* DIVA_PEEK=<file> (debug): when that file appears, each line "<hex address>
  * [count]" prints that many big-endian words from there to stderr (as hex and
  * float); the file is then deleted. */
@@ -581,20 +665,182 @@ void func_000964A0(ppu_context* ctx)
     }
 }
 
+/* The game's task list: manager at *0xA2F794, its +4 the head of a circular
+ * list (node +0 next, +8 task); a task's name is a char[32] at +0x22
+ * (func_00054DA4). Read on the game thread between frames, when the game
+ * itself is not changing it.
+ * DIVA Room: its clocks, the "touch" mini-game (the heart gauge, the dodges),
+ * the other mini-games and the gift / drink animations count game frames --
+ * at 60 fps all of it ran 2x fast or skipped steps. While any DIVA_ROOM* or
+ * MINIGAME* task runs, the room's tasks step at 30 Hz (func_00055878 below),
+ * the mini-games at the game's native 30 fps, or
+ * with DIVA_ROOM_FPS=30 the whole game goes back to its native 30 fps.
+ * DIVA_TASK_TRACE=1 logs each task started or ended. */
+static bool task_name_slow(const char* n)
+{
+    return !strncmp(n, "DIVA_ROOM", 9) || strstr(n, "MINIGAME") != nullptr;
+}
+static bool task_name_minigame(const char* n);
+static bool s_minigame_active = false;
+static bool diva_room_running(void)
+{
+    static int trace = -1;
+    if (trace < 0) trace = getenv("DIVA_TASK_TRACE") ? 1 : 0;
+    auto rd = [](uint32_t a) { return (uint32_t)vm_base[a] << 24 | (uint32_t)vm_base[a + 1] << 16 |
+                                      (uint32_t)vm_base[a + 2] << 8 | vm_base[a + 3]; };
+    auto ok = [](uint32_t a) { return a >= 0x10000u && a < 0xC0000000u; };
+    const uint32_t mgr = rd(0xA2F794);
+    if (!ok(mgr)) return false;
+    const uint32_t head = rd(mgr + 4);
+    if (!ok(head)) return false;
+    bool slow = false, mini = false;
+    static std::vector<uint32_t> seen; std::vector<uint32_t> now;
+    uint32_t node = rd(head);
+    for (int i = 0; i < 1024 && ok(node) && node != head; i++, node = rd(node)) {
+        const uint32_t task = rd(node + 8);
+        if (!ok(task)) continue;
+        char name[33]; memcpy(name, vm_base + task + 0x22, 32); name[32] = 0;
+        if (task_name_slow(name)) slow = true;
+        if (task_name_minigame(name)) mini = true;
+        if (trace) {
+            now.push_back(task);
+            bool known = false; for (uint32_t t : seen) if (t == task) { known = true; break; }
+            if (!known) fprintf(stderr, "[task] + 0x%08X %s\n", task, name);
+        }
+    }
+    if (trace) {
+        for (uint32_t t : seen) {
+            bool still = false; for (uint32_t u : now) if (u == t) { still = true; break; }
+            if (!still) fprintf(stderr, "[task] - 0x%08X\n", t);
+        }
+        seen.swap(now);
+    }
+    s_minigame_active = mini;
+    return slow;
+}
+
+/* DIVA_ROOM_FPS: 30 = the whole game at 30 fps in the DIVA Room (the safe
+ * fallback); unset = 60, with the room's logic at 30 Hz (below). */
+static int room_fps_mode(void)
+{
+    static int m = -1;
+    if (m < 0) { const char* e = getenv("DIVA_ROOM_FPS"); m = (e && atoi(e) == 30) ? 30 : 60; }
+    return m;
+}
+
+/* Task step (0x55878, r3 = the task): while the task runs (+0x10 == 1) it
+ * calls Init (vtable +0x08) until it returns true, then Ctrl (+0x0C) once a
+ * game frame until it returns true, then Dest (+0x10). Drawing is a separate
+ * pass (+0x14, func_00055F90). Above 30 fps, the tasks that time the room's
+ * characters get their Ctrl on one frame in fps/30: their scripts, walks,
+ * gift and drink events count Ctrl calls, as on the PS3 at 30 fps. The
+ * drawing, the characters' motions (ROB_* tasks) and the rest of the room
+ * keep the full rate.
+ * Only those tasks: the menus at 30 Hz made the kitchen timer's reels
+ * (DIVA_ROOM_MENU) and the happiness gauge (DIVA_ROOM_2D) shake a pixel every
+ * frame, and with the menus at 60 Hz but the room's manager (or the free
+ * mode, DIVA_ROOM_FREE) at 30 Hz a
+ * choice made in a menu (a one-frame request) was never seen. The gadgets
+ * stay at 60 Hz too: the kitchen timer counts real seconds either way, and
+ * at 30 Hz leaving its screen hung.
+ * The buttons: the game's "pressed" flags last one game frame, and a press
+ * that came on a skipped frame was lost (2 in 3). So the pad is read
+ * (func_0034F628 below) on the frames where the room steps only: a press
+ * reaches every task on such a frame.
+ * DIVA_ROOM_SKIP=0 turns it off (2x fast, to compare);
+ * DIVA_ROOM_THROTTLE=<name,...> replaces the list of tasks stepped at 30 Hz;
+ * DIVA_ROOM_POLL_LEAD=1 reads the pad one frame before the room's step
+ * instead of on it. */
+static bool room_throttled(const char* n)
+{
+    static char list[1024]; static int init = 0;
+    if (!init) {
+        init = 1;
+        const char* e = getenv("DIVA_ROOM_THROTTLE");
+        snprintf(list, sizeof list, ",%s,", e ? e :
+                 "DIVA_ROOM_CHARACTER,DIVA_ROOM_EVENT,DIVA_ROOM_ONEGAI,DIVA_ROOM_COMM");
+    }
+    char k[40]; snprintf(k, sizeof k, ",%s,", n);
+    return strstr(list, k) != nullptr;
+}
+/* The mini-games: the whole game at 30 fps. The communication mode (touch:
+ * the heart gauge, the dodges) too by default: stepped at 30 Hz like the
+ * rest, its Ctrl also draws the hand pointer, which then blinked at 30 Hz.
+ * DIVA_ROOM_COMM=60 keeps 60 fps there with DIVA_ROOM_COMM stepped at 30 Hz
+ * (right speed, blinking hand). */
+static bool room_comm_60(void)
+{
+    static int v = -1;
+    if (v < 0) { const char* e = getenv("DIVA_ROOM_COMM"); v = e && atoi(e) == 60; }
+    return v != 0;
+}
+static bool task_name_minigame(const char* n)
+{
+    return strstr(n, "MINIGAME") != nullptr || !strcmp(n, "DIVA_ROOM_GAME") ||
+           (!strcmp(n, "DIVA_ROOM_COMM") && !room_comm_60());
+}
+static bool s_room_active = false;
+static int room_skip_on(void)
+{
+    static int on = -1;
+    if (on < 0) { const char* e = getenv("DIVA_ROOM_SKIP"); on = !(e && e[0] == '0'); }
+    return on;
+}
+/* The room steps on frames where s_frames % div == 0. */
+static bool room_throttling(int* div)
+{
+    *div = s_fps_now / 30;
+    return room_skip_on() && s_room_active && *div >= 2;
+}
+void func_00055878_lifted(ppu_context* ctx);
+void func_00055878(ppu_context* ctx)
+{
+    int div;
+    if (room_throttling(&div) && s_frames % (unsigned)div != 0) {
+        const uint32_t task = (uint32_t)ctx->gpr[3];
+        auto rd = [](uint32_t a) { return (uint32_t)vm_base[a] << 24 | (uint32_t)vm_base[a + 1] << 16 |
+                                          (uint32_t)vm_base[a + 2] << 8 | vm_base[a + 3]; };
+        if (task >= 0x10000u && task < 0xC0000000u && rd(task + 0x10) == 1 && rd(task + 0xC) == 2) {
+            char name[33]; memcpy(name, vm_base + task + 0x22, 32); name[32] = 0;
+            if (room_throttled(name))
+                return;   /* the 30 Hz beat: no Ctrl this frame */
+        }
+    }
+    func_00055878_lifted(ctx);
+}
+/* Raw pad read (0x34F628, from the input manager 0x35127C once a frame):
+ * skipped on the frames the room does not step, so the buttons stay as last
+ * read and the "pressed" edges fall on the room's frames. */
+void func_0034F628_lifted(ppu_context* ctx);
+void func_0034F628(ppu_context* ctx)
+{
+    int div;
+    if (room_throttling(&div)) {
+        static int lead = -1;
+        if (lead < 0) { const char* e = getenv("DIVA_ROOM_POLL_LEAD"); lead = e && e[0] == '1'; }
+        if ((s_frames + (unsigned)lead) % (unsigned)div != 0) return;
+    }
+    func_0034F628_lifted(ctx);
+}
+
 static void diva_frame_rate_tick(void)
 {
     s_frames++;
     if (!s_fps_patched) return;
+    const bool room60 = room_fps_mode() == 60;
     /* The credits run at 30 fps (DIVA_CREDITS=30) or at 60 with each step
      * halved (the default; at 120 fps the game drops to 60 for them). */
     const bool credits = s_credits_seen && s_frames - s_credits_seen < 4;
+    s_room_active = diva_room_running();
+    const bool room = s_room_active && (!room60 || s_minigame_active);
     const int mode = credits_mode();
     int want = s_fps_max;
-    if (credits && mode == 30) want = 30;
+    if (room) want = 30;
+    else if (credits && mode == 30) want = 30;
     else if (credits && mode == 60 && want > 60) want = 60;
     if (want == s_fps_now) return;
     diva_set_fps(want);
-    printf("[diva] %s: %d fps\n", credits ? "credits" : "frame rate now", want);
+    printf("[diva] %s: %d fps\n", room ? "DIVA Room" : credits ? "credits" : "frame rate now", want);
 }
 
 static void diva_test_credits_tick(ppu_context* ctx)
@@ -650,6 +896,8 @@ void func_006AF174(ppu_context* ctx)
     diva_ramdiff_tick();
     diva_stepscan_tick();
     diva_peek_tick();
+    diva_watch_tick();
+    diva_altscan_tick();
     diva_test_credits_tick(ctx);
     diva_frame_rate_tick();
     if (s_fps_now >= 120) {
@@ -775,6 +1023,23 @@ void func_0046DAC0(ppu_context* ctx)
         motion_default(obj + 0x374, s_fps_now);
     }
     func_0046DAC0_lifted(ctx);
+    /* DIVA_ROOM_MOTION_TRACE=1: each speed change of a motion object while a
+     * DIVA Room task runs, with the caller (debug). */
+    static int rtrace = -1;
+    if (rtrace < 0) rtrace = getenv("DIVA_ROOM_MOTION_TRACE") ? 1 : 0;
+    if (rtrace && s_room_active) {
+        static std::unordered_map<uint32_t, uint32_t> last;
+        static unsigned lines = 0;
+        const uint32_t sp = (uint32_t)vm_base[obj + 0x36C] << 24 | (uint32_t)vm_base[obj + 0x36D] << 16 |
+                            (uint32_t)vm_base[obj + 0x36E] << 8 | vm_base[obj + 0x36F];
+        auto it = last.find(obj);
+        if ((it == last.end() || it->second != sp) && lines++ < 400) {
+            fprintf(stderr, "[rmotion] f=%llu fps=%d obj=0x%08X speed %g asked %g\n", s_frames, s_fps_now, obj,
+                    be_float(obj + 0x36C), be_float(obj + 0x374));
+            fflush(stderr);
+        }
+        last[obj] = sp;
+    }
 }
 
 static void guest_cstr(uint32_t ea, char* out, size_t cap)
