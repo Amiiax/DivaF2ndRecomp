@@ -240,6 +240,22 @@ endif()
 # F1 options menu drawn over the game window (options_menu.cpp).
 if(WIN32)
     target_sources(${PROJECT_NAME} PRIVATE options_menu.cpp launcher/options.c)
+    # French menus (mods.cpp, Language option): lang/fr.txt, embedded.
+    set(_fr_txt "${CMAKE_CURRENT_SOURCE_DIR}/../lang/fr.txt")
+    set(_fr_c "${CMAKE_CURRENT_BINARY_DIR}/lang_fr_txt.c")
+    set_property(DIRECTORY APPEND PROPERTY CMAKE_CONFIGURE_DEPENDS "${_fr_txt}")
+    file(READ "${_fr_txt}" _fr_hex HEX)
+    string(REGEX REPLACE "([0-9a-f][0-9a-f])" "0x\\1," _fr_hex "${_fr_hex}")
+    file(WRITE "${_fr_c}" "const unsigned char g_lang_fr_txt[] = {${_fr_hex}0};\nconst unsigned int g_lang_fr_txt_size = sizeof g_lang_fr_txt - 1;\n")
+    target_sources(${PROJECT_NAME} PRIVATE "${_fr_c}")
+    # Its tutorial blackboard sentences (tools/make_tutorial_fr.py), embedded.
+    set(_board_bin "${CMAKE_CURRENT_SOURCE_DIR}/../lang/tutorial_fr.bin")
+    set(_board_c "${CMAKE_CURRENT_BINARY_DIR}/tutorial_fr_bin.c")
+    set_property(DIRECTORY APPEND PROPERTY CMAKE_CONFIGURE_DEPENDS "${_board_bin}")
+    file(READ "${_board_bin}" _board_hex HEX)
+    string(REGEX REPLACE "([0-9a-f][0-9a-f])" "0x\\1," _board_hex "${_board_hex}")
+    file(WRITE "${_board_c}" "const unsigned char g_tutorial_fr[] = {${_board_hex}};\nconst unsigned int g_tutorial_fr_size = sizeof g_tutorial_fr;\n")
+    target_sources(${PROJECT_NAME} PRIVATE "${_board_c}")
     target_link_libraries(${PROJECT_NAME} PRIVATE gdiplus)
 endif()
 

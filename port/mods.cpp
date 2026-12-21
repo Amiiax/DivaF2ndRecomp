@@ -14,6 +14,9 @@
  *  - Any other file replaces the loose file at that path under rom\
  *    (sound\bgm\*.ogg, movie\*.avc...).
  *
+ * Language (settings.ini Language=1, F1 menu): the French menus of lang/fr.txt
+ * go in like a first mod: the text table, the names, the tutorials' blackboard.
+ *
  * DIVA_MODS=0 turns mods off. The F1 menu (Mods tab) turns each one on or off by
  * renaming its folder. */
 #ifdef _WIN32
@@ -30,6 +33,10 @@
 
 extern "C" void (*g_ps3_fs_redirect)(const char* guest, char* host, size_t cap);   /* sys_fs.c */
 extern "C" char* stbi_zlib_decode_malloc(const char* buffer, int len, int* outlen);    /* stb_image */
+extern "C" const unsigned char g_lang_fr_txt[];       /* lang/fr.txt, embedded (CMakeLists.txt) */
+extern "C" const unsigned int g_lang_fr_txt_size;
+extern "C" const unsigned char g_tutorial_fr[];       /* lang/tutorial_fr.bin, embedded */
+extern "C" const unsigned int g_tutorial_fr_size;
 
 namespace {
 
@@ -139,7 +146,263 @@ struct Psarc {
         }
         return names.size() == ents.size() - 1;
     }
+    /* The bytes of the file named `name` (case does not matter). */
+    bool read(const std::string& name, std::vector<uint8_t>& out)
+    {
+        size_t i = 0;
+        while (i < names.size() && lower(names[i]) != lower(name)) i++;
+        if (i == names.size()) return false;
+        const Ent& e = ents[i + 1];
+        out.clear();
+        _fseeki64(f, (long long)e.off, SEEK_SET);
+        for (uint64_t k = 0; k < nblocks(e.size); k++) {
+            const uint32_t z = blocks[e.blk + k] ? blocks[e.blk + k] : bsz;
+            const uint64_t want = std::min<uint64_t>(bsz, e.size - k * bsz);
+            std::vector<char> c(z);
+            if (fread(c.data(), 1, z, f) != z) return false;
+            if (z == want) { out.insert(out.end(), c.begin(), c.end()); continue; }
+            int len = 0;
+            char* d = stbi_zlib_decode_malloc(c.data(), (int)z, &len);
+            if (!d) return false;
+            out.insert(out.end(), d, d + len); free(d);
+        }
+        return out.size() == e.size;
+    }
 };
+
+/* DIVAFILE: "DIVAFILE", two LE sizes, then the file in AES-128-ECB. */
+bool aes_ecb_key(std::vector<uint8_t>& b, bool encrypt, const char* key16)
+{
+    BCRYPT_ALG_HANDLE alg = nullptr;
+    BCRYPT_KEY_HANDLE key = nullptr;
+    bool ok = BCryptOpenAlgorithmProvider(&alg, BCRYPT_AES_ALGORITHM, nullptr, 0) == 0
+           && BCryptSetProperty(alg, BCRYPT_CHAINING_MODE, (PUCHAR)BCRYPT_CHAIN_MODE_ECB, sizeof BCRYPT_CHAIN_MODE_ECB, 0) == 0
+           && BCryptGenerateSymmetricKey(alg, &key, nullptr, 0, (PUCHAR)key16, 16, 0) == 0;
+    if (ok) {
+        std::vector<uint8_t> o(b.size());
+        ULONG got = 0;
+        ok = (encrypt ? BCryptEncrypt(key, b.data(), (ULONG)b.size(), nullptr, nullptr, 0, o.data(), (ULONG)o.size(), &got, 0)
+                      : BCryptDecrypt(key, b.data(), (ULONG)b.size(), nullptr, nullptr, 0, o.data(), (ULONG)o.size(), &got, 0)) == 0;
+        if (ok) b.swap(o);
+    }
+    if (key) BCryptDestroyKey(key);
+    if (alg) BCryptCloseAlgorithmProvider(alg, 0);
+    return ok;
+}
+bool aes_ecb(std::vector<uint8_t>& b, bool encrypt) { return aes_ecb_key(b, encrypt, "file access deny"); }
+
+uint32_t le32(const uint8_t* p) { return p[0] | p[1] << 8 | p[2] << 16 | (uint32_t)p[3] << 24; }
+void set_le32(uint8_t* p, uint32_t v) { for (int i = 0; i < 4; i++) p[i] = (uint8_t)(v >> (8 * i)); }
+void set_be32(uint8_t* p, uint32_t v) { for (int i = 0; i < 4; i++) p[i] = (uint8_t)(v >> (24 - 8 * i)); }
+
+/* The game's text table (str_array_en.str) with the strings of a translation
+ * swapped in. STRA: a 0x40 header (LE data size at 0x14), at 0x40 the count and
+ * offset of a table of {offset, id} (BE, offsets from the start), the strings,
+ * then the POF0 / EOFC sections. The table keeps its place, so POF0 (where the
+ * offsets are) is copied as is; only the strings and the sizes change.
+ * Translation: UTF-8 lines "id<TAB>text", \n for a new line, \\ for \, # for
+ * a comment; an id it does not list keeps the game's string. */
+bool translate_strings(std::vector<uint8_t>& file, const char* txt, size_t len)
+{
+    std::map<uint32_t, std::string> tr;
+    for (size_t a = 0; a < len;) {
+        size_t b = a;
+        while (b < len && txt[b] != '\n') b++;
+        std::string line(txt + a, b - a);
+        a = b + 1;
+        if (!line.empty() && line.back() == '\r') line.pop_back();
+        const size_t tab = line.find('\t');
+        if (line.empty() || line[0] < '0' || line[0] > '9' || tab == std::string::npos) continue;
+        std::string s;
+        for (size_t i = tab + 1; i < line.size(); i++) {
+            if (line[i] == '\\' && i + 1 < line.size()) { s += line[i + 1] == 'n' ? '\n' : line[i + 1]; i++; }
+            else s += line[i];
+        }
+        tr[(uint32_t)strtoul(line.c_str(), nullptr, 10)] = s;
+    }
+    if (file.size() < 32 || memcmp(file.data(), "DIVAFILE", 8)) return false;
+    const uint32_t plain = le32(&file[12]);
+    std::vector<uint8_t> d(file.begin() + 16, file.end());
+    if (!aes_ecb(d, false) || plain > d.size()) return false;
+    d.resize(plain);
+    if (d.size() < 0x48 || memcmp(d.data(), "STRA", 4)) return false;
+    const uint32_t count = (uint32_t)be(&d[0x40], 4), table = (uint32_t)be(&d[0x44], 4);
+    const uint32_t pof = 0x40 + le32(&d[0x14]);
+    if (table + 8ull * count > pof || pof + 4 > d.size() || memcmp(&d[pof], "POF0", 4)) return false;
+
+    std::vector<uint8_t> o(d.begin(), d.begin() + table + 8 * count);
+    while (o.size() % 16) o.push_back(0);
+    for (uint32_t i = 0; i < count; i++) {
+        uint8_t* ent = &o[table + 8 * i];
+        const uint32_t off = (uint32_t)be(ent, 4), id = (uint32_t)be(ent + 4, 4);
+        auto t = tr.find(id);
+        std::string s;
+        if (t != tr.end()) s = t->second;
+        else if (off < pof) s = (const char*)&d[off];   /* the game's strings end with a 0 */
+        set_be32(ent, (uint32_t)o.size());
+        o.insert(o.end(), s.begin(), s.end());
+        o.push_back(0);
+    }
+    while (o.size() % 16) o.push_back(0);
+    const uint32_t npof = (uint32_t)o.size();
+    o.insert(o.end(), d.begin() + pof, d.end());
+    set_le32(&o[0x14], npof - 0x40);
+    set_le32(&o[0x04], le32(&o[0x04]) + npof - pof);   /* everything after the 0x20 header up to EOFC */
+
+    while (o.size() % 16) o.push_back(0);
+    if (!aes_ecb(o, true)) return false;
+    file.assign((const uint8_t*)"DIVAFILE", (const uint8_t*)"DIVAFILE" + 8);
+    file.resize(16);
+    set_le32(&file[8], (uint32_t)o.size());
+    set_le32(&file[12], (uint32_t)o.size());
+    file.insert(file.end(), o.begin(), o.end());
+    return true;
+}
+
+extern "C" char* stbi_zlib_decode_noheader_malloc(const char* buffer, int len, int* outlen);
+
+/* A FARC of the game (AES-ECB with the key "project_diva.bin", then gzip) and
+ * its files, unpacked; written back as a plain FArc, which the game reads as
+ * well. */
+struct FarcFile { std::string name; std::vector<uint8_t> data; };
+bool farc_read(const std::vector<uint8_t>& farc, std::vector<FarcFile>& out)
+{
+    if (farc.size() < 0x40 || memcmp(farc.data(), "FARC", 4)) return false;
+    const uint32_t flags = (uint32_t)be(&farc[8], 4);
+    const size_t end = 8 + (size_t)be(&farc[4], 4);
+    if (end > farc.size()) return false;
+    for (size_t p = 0x1C; p < end;) {
+        const size_t z = std::find(farc.begin() + p, farc.begin() + end, 0) - farc.begin();
+        if (z + 13 > end) return false;
+        FarcFile f;
+        f.name.assign((const char*)&farc[p], z - p);
+        const uint64_t off = be(&farc[z + 1], 4), csz = be(&farc[z + 5], 4), pad = (csz + 15) & ~15ull;
+        p = z + 13;
+        if (off + pad > farc.size()) return false;
+        std::vector<uint8_t> d(farc.begin() + off, farc.begin() + off + pad);
+        if ((flags & 4) && !aes_ecb_key(d, false, "project_diva.bin")) return false;
+        d.resize(csz);
+        if (flags & 2) {   /* gzip: skip its header, then raw deflate */
+            if (d.size() < 18 || d[0] != 0x1f || d[1] != 0x8b) return false;
+            size_t q = 10;
+            const uint8_t fl = d[3];
+            if (fl & 4) q += 2 + (d[q] | d[q + 1] << 8);
+            if (fl & 8) while (q < d.size() && d[q++]) {}
+            if (fl & 16) while (q < d.size() && d[q++]) {}
+            if (fl & 2) q += 2;
+            if (q >= d.size()) return false;
+            int n = 0;
+            char* u = stbi_zlib_decode_noheader_malloc((const char*)&d[q], (int)(d.size() - q), &n);
+            if (!u) return false;
+            f.data.assign(u, u + n); free(u);
+        } else f.data.swap(d);
+        out.push_back(std::move(f));
+    }
+    return !out.empty();
+}
+
+/* FArc: magic, BE header size (from offset 8), BE alignment, {name, BE offset,
+ * BE size} per file, 'x' up to the aligned data. */
+std::vector<uint8_t> farc_write(const std::vector<FarcFile>& files)
+{
+    size_t head = 4;
+    for (const FarcFile& f : files) head += f.name.size() + 1 + 8;
+    auto align = [](size_t n) { return (n + 0x3F) & ~(size_t)0x3F; };
+    std::vector<uint8_t> o = { 'F', 'A', 'r', 'c' };
+    put(o, head, 4);
+    put(o, 0x40, 4);
+    size_t at = align(8 + head);
+    for (const FarcFile& f : files) {
+        o.insert(o.end(), f.name.begin(), f.name.end());
+        o.push_back(0);
+        put(o, at, 4);
+        put(o, f.data.size(), 4);
+        at = align(at + f.data.size());
+    }
+    for (const FarcFile& f : files) {
+        o.resize(align(o.size()), 'x');
+        o.insert(o.end(), f.data.begin(), f.data.end());
+    }
+    return o;
+}
+
+/* A name table (gm_module_tbl.farc, gm_customize_item_tbl.farc...) with the names
+ * of a translation ("module.N.name<TAB>text" lines) swapped in: the archive
+ * holds one .bin, a "key=value" text. */
+bool translate_names(std::vector<uint8_t>& farc, const char* txt, size_t len)
+{
+    std::map<std::string, std::string> tr;   /* "module.N.name", "cstm_item.N.name"... -> text */
+    for (size_t a = 0; a < len;) {
+        size_t b = a;
+        while (b < len && txt[b] != '\n') b++;
+        std::string line(txt + a, b - a);
+        a = b + 1;
+        if (!line.empty() && line.back() == '\r') line.pop_back();
+        const size_t tab = line.find('\t');
+        if (tab != std::string::npos && tab > 5 && line[0] != '#' && line.compare(tab - 5, 5, ".name") == 0) tr[line.substr(0, tab)] = line.substr(tab + 1);
+    }
+    std::vector<FarcFile> files;
+    if (tr.empty() || !farc_read(farc, files) || files.size() != 1) return false;
+    const std::string text(files[0].data.begin(), files[0].data.end());
+    std::string out;
+    int done = 0;
+    for (size_t a = 0; a < text.size();) {
+        size_t b = text.find('\n', a);
+        if (b == std::string::npos) b = text.size(); else b++;
+        std::string line = text.substr(a, b - a);
+        a = b;
+        const size_t eq = line.find('=');
+        auto t = eq == std::string::npos ? tr.end() : tr.find(line.substr(0, eq));
+        if (t != tr.end()) {
+            const size_t e = line.find_first_of("\r\n", eq);
+            line = line.substr(0, eq + 1) + t->second + (e == std::string::npos ? "" : line.substr(e));
+            done++;
+        }
+        out += line;
+    }
+    files[0].data.assign(out.begin(), out.end());
+    farc = farc_write(files);
+    return done > 0;
+}
+
+/* The tutorials' blackboard (spr_gam_pv700.farc, spr_gam_pv741.farc): its
+ * sentences are pictures. Write ours (lang/tutorial_fr.bin, see
+ * tools/make_tutorial_fr.py) over them in the DXT5 textures of the .spr. */
+bool translate_board(std::vector<uint8_t>& farc, const char*, size_t)
+{
+    std::vector<FarcFile> files;
+    if (g_tutorial_fr_size < 8 || memcmp(g_tutorial_fr, "TBFR", 4) || !farc_read(farc, files)) return false;
+    int n = 0;
+    char* u = stbi_zlib_decode_malloc((const char*)g_tutorial_fr + 8, (int)g_tutorial_fr_size - 8, &n);
+    if (!u) return false;
+    const std::vector<uint8_t> b(u, u + n); free(u);
+    if (b.size() != be(&g_tutorial_fr[4], 4)) return false;
+    int done = 0;
+    for (size_t p = 0; p + 52 <= b.size();) {
+        const std::string name((const char*)&b[p], strnlen((const char*)&b[p], 32));
+        const uint64_t tex = be(&b[p + 32], 4), bx = be(&b[p + 36], 4), by = be(&b[p + 40], 4), bw = be(&b[p + 44], 4), bh = be(&b[p + 48], 4);
+        const size_t src = p + 52;
+        p = src + bw * bh * 16;
+        if (p > b.size()) return false;
+        auto f = std::find_if(files.begin(), files.end(), [&](const FarcFile& x) { return x.name == name; });
+        if (f == files.end()) continue;          /* the other tutorial */
+        /* TXP set: count at 4, a table of texture offsets at 12; texture: its
+         * level 0's offset at 12; level: w, h, format (9 = DXT5) at 4, data at 24. */
+        std::vector<uint8_t>& d = f->data;
+        static const uint8_t kSet[4] = { 3, 'P', 'X', 'T' };
+        const uint64_t set = std::search(d.begin(), d.end(), kSet, kSet + 4) - d.begin();
+        auto u32 = [&](uint64_t at) { return at + 4 <= d.size() ? be(&d[at], 4) : ~0ull; };
+        if (u32(set + 4) == ~0ull || tex >= u32(set + 4)) return false;
+        const uint64_t t = set + u32(set + 12 + 4 * tex), m = t + u32(t + 12);
+        const uint64_t w = u32(m + 4) / 4, h = u32(m + 8) / 4;
+        if (u32(m + 12) != 9 || bx + bw > w || by + bh > h || m + 24 + w * h * 16 > d.size()) return false;
+        for (uint64_t y = 0; y < bh; y++)
+            memcpy(&d[m + 24 + ((by + y) * w + bx) * 16], &b[src + y * bw * 16], bw * 16);
+        done++;
+    }
+    farc = farc_write(files);
+    return done > 0;
+}
 
 /* Write the archive with the given entries swapped or added. */
 bool rebuild(Psarc& src, const std::vector<std::pair<std::string, std::string>>& files, const std::string& out)
@@ -268,17 +531,74 @@ extern "C" void diva_mods_init(const char* root, const char* rom)
     std::vector<std::string> mods;
     WIN32_FIND_DATAA fd;
     HANDLE h = FindFirstFileA((dir + "\\*").c_str(), &fd);
-    if (h == INVALID_HANDLE_VALUE) return;
-    do {
-        if (!(fd.dwFileAttributes & FILE_ATTRIBUTE_DIRECTORY)) continue;
-        if (fd.cFileName[0] == '.' || fd.cFileName[0] == '_') continue;
-        mods.push_back(fd.cFileName);
-    } while (FindNextFileA(h, &fd));
-    FindClose(h);
+    if (h != INVALID_HANDLE_VALUE) {
+        do {
+            if (!(fd.dwFileAttributes & FILE_ATTRIBUTE_DIRECTORY)) continue;
+            if (fd.cFileName[0] == '.' || fd.cFileName[0] == '_') continue;
+            mods.push_back(fd.cFileName);
+        } while (FindNextFileA(h, &fd));
+        FindClose(h);
+    }
     std::sort(mods.begin(), mods.end(), [](const std::string& a, const std::string& b) { return lower(a) < lower(b); });
-    if (mods.empty()) return;
 
     std::map<std::string, ModFile> chosen;   /* lower rel -> file, later mods win */
+    /* Language (F1 menu, settings.ini): the menus' text, built into the cache
+     * from the game's own table, before the mods so that a mod still wins. */
+    const int lang = (int)GetPrivateProfileIntA("Options", "Language", 0, (std::string(root) + "\\settings.ini").c_str());
+    if (lang == 1) {
+        /* Each file of the game the translation changes, and how. */
+        struct LangFile { const char* entry; const char* out; bool (*make)(std::vector<uint8_t>&, const char*, size_t); };
+        static const LangFile kFiles[] = {
+            { "str_array_en.str",   "str_array_fr.str",   translate_strings },   /* menus */
+            { "gm_module_tbl.farc", "gm_module_tbl_fr.farc", translate_names },   /* module names */
+            { "gm_customize_item_tbl.farc", "gm_customize_item_tbl_fr.farc", translate_names },
+            { "gm_customize_skin_tbl.farc", "gm_customize_skin_tbl_fr.farc", translate_names },
+            { "spr_gam_pv700.farc", "spr_gam_pv700_fr.farc", translate_board },   /* tutorial blackboard */
+            { "spr_gam_pv741.farc", "spr_gam_pv741_fr.farc", translate_board },   /* ... and the EXTREME one */
+        };
+        const std::string cache = dir + "\\.cache", sigf = cache + "\\lang_fr.sig";
+        uint32_t hash = 2166136261u;   /* FNV-1a of the translation: rebuilt when it changes */
+        for (unsigned i = 0; i < g_lang_fr_txt_size; i++) hash = (hash ^ g_lang_fr_txt[i]) * 16777619u;
+        for (unsigned i = 0; i < g_tutorial_fr_size; i++) hash = (hash ^ g_tutorial_fr[i]) * 16777619u;
+        WIN32_FILE_ATTRIBUTE_DATA a;
+        char key[64];
+        snprintf(key, sizeof key, "%08x|%u|%llu", hash, g_lang_fr_txt_size,
+                 GetFileAttributesExA((std::string(rom) + "\\data.psarc").c_str(), GetFileExInfoStandard, &a)
+                     ? (unsigned long long)((uint64_t)a.nFileSizeHigh << 32 | a.nFileSizeLow) : 0ull);
+        std::string old;
+        if (FILE* f = fopen(sigf.c_str(), "rb")) { char b[64] = {}; old.assign(b, fread(b, 1, sizeof b - 1, f)); fclose(f); }
+        bool fresh = old == key;
+        for (const LangFile& lf : kFiles) fresh = fresh && is_file(cache + "\\" + lf.out);
+        bool built[sizeof kFiles / sizeof kFiles[0]] = {};
+        if (fresh) for (bool& x : built) x = true;
+        else {
+            Psarc p;
+            CreateDirectoryA(dir.c_str(), nullptr);
+            CreateDirectoryA(cache.c_str(), nullptr);
+            DeleteFileA(sigf.c_str());
+            const bool open = p.open(std::string(rom) + "\\data.psarc");
+            bool all = open;
+            for (size_t i = 0; open && i < sizeof kFiles / sizeof kFiles[0]; i++) {
+                const LangFile& lf = kFiles[i];
+                const std::string out = cache + "\\" + lf.out;
+                std::vector<uint8_t> file;
+                DeleteFileA(out.c_str());
+                if (p.read(lf.entry, file) && lf.make(file, (const char*)g_lang_fr_txt, g_lang_fr_txt_size))
+                    if (FILE* f = fopen(out.c_str(), "wb")) {
+                        built[i] = fwrite(file.data(), 1, file.size(), f) == file.size();
+                        built[i] = (fclose(f) == 0) && built[i];
+                    }
+                printf("[lang] French %s: %s\n", lf.entry, built[i] ? "built" : "could not be built, English kept");
+                all = all && built[i];
+            }
+            if (p.f) fclose(p.f);
+            if (all) if (FILE* f = fopen(sigf.c_str(), "wb")) { fputs(key, f); fclose(f); }
+        }
+        for (size_t i = 0; i < sizeof kFiles / sizeof kFiles[0]; i++)
+            if (built[i]) chosen[kFiles[i].entry] = { kFiles[i].entry, cache + "\\" + kFiles[i].out, g_lang_fr_txt_size, hash };
+    }
+    if (mods.empty() && chosen.empty()) return;
+
     for (const std::string& m : mods) {
         std::vector<ModFile> files;
         scan(dir + "\\" + m, "", files);

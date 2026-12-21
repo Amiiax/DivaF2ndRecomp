@@ -1,0 +1,3402 @@
+# Hatsune Miku: Project DIVA F 2nd - French menus (Language option, F1 menu).
+# One line per string: game string id, a tab, the text. "\n" is a new line.
+# Song names, lyrics and character names are left to the game.
+100000	Jouez au jeu de rythme.
+100001	Passez du temps chez les personnages.
+100002	Achetez des modules et des objets.
+100003	Créez vos propres clips et partitions.
+100004	Assistez à des concerts RA et prenez des photos.
+100005	Assistez à des concerts et prenez des photos.
+100006	Téléchargez et partagez des données.
+100007	Consultez vos records.
+100008	Modifiez les réglages du jeu.
+100009	Lancez le tutoriel.
+100010	Accédez au jeu de rythme.
+100011	Jouez aux Edits.
+100012	Choisissez une chanson.
+100013	Choisissez une chanson.
+100014	Choisissez une chanson.
+100015	Choisissez un mode de connexion.
+100016	Choisissez une salle pour envoyer un Edit.
+100017	Choisissez une salle pour recevoir un Edit.
+100018	Choisissez une salle pour échanger vos profils.
+100019	Choisissez une option.
+100020	Choisissez la musique à utiliser.
+100021	Réglez le tempo (BPM) et la mesure.
+100022	Choisissez le module qui apparaîtra dans le clip.
+100023	Choisissez le décor du clip.
+100024	Choisissez un Edit.
+100025	Choisissez un exemple d'Edit.
+100026	Partagez et téléchargez des Edits.
+100027	Échangez des données entre PlayStation®Vita.
+100028	Échangez des données avec la PlayStation®Vita.
+100029	Échangez des données avec la PlayStation®3.
+100030	Partagez et téléchargez des Edits.
+100031	Cherchez un joueur par son ID en ligne.
+100032	Téléchargez un Edit de la liste publique.
+100033	Partagez et téléchargez des Edits.
+100034	Choisissez comment lancer la recherche.
+100035	Choisissez un ami.
+100036	Choisissez les données à télécharger.
+100037	Échangez vos Edits avec la PlayStation®Vita.
+100038	Échangez vos Edits avec la PlayStation®3.
+100039	Synchronisez vos données avec la PlayStation®Vita.
+100040	Échangez vos Edits avec la PlayStation®Vita.
+100041	Synchronisez vos données avec la PlayStation®3.
+100042	Échangez vos Edits avec la PlayStation®3.
+100043	Synchronisez vos données avec le réseau.
+100044	Supprimez les données système du réseau.
+100045	Assistez à des concerts en RA.
+100046	Prenez des photos avec les personnages.
+100047	Scannez des marqueurs bonus.
+100048	Assistez à des concerts.
+100049	Choisissez un décor, une pose, et photographiez !
+200000	: Retour
+200001	: Retour
+200002	: OK
+200003	: Déplacer   : OK   : Retour
+200004	: Déplacer   : OK   : Retour
+200005	: Déplacer   : Pivoter   : Zoom   : Réinit. rotation   : OK
+200006	: Déplacer   : Pivoter   : Tourner autour/Zoom   : Réinit. rotation   : OK
+200007	: Aide   : Déplacer   : Difficulté   : Page   : Aperçu   : Trier   : OK   : Retour
+200008	: Déplacer   : Difficulté   : OK   : Retour
+200009	: Déplacer   : OK   : Retour
+200010	: OK   : Retour
+200011	: Déplacer   : OK   : Fermer
+200012	: Déplacer   : OK   : Retour
+200013	: Déplacer   : Changer   : Aperçu   : Fermer
+200014	: Déplacer   : OK   : Fermer
+200015	: Déplacer   : OK
+200016	: Fermer
+200017	: Aide   : Déplacer   : Onglet   : Page   : OK   : Retour
+200018	: Déplacer   : Favori   : OK   : Retour
+200019	: Déplacer   : Favori   : OK   : Retour
+200020	: Source audio   : Onglet   : Déplacer   : Page   : Aperçu   : OK   : Retour
+200021	: Source audio   : Onglet   : Déplacer   : Page   : Aperçu   : OK   : Retour
+200022	: Déplacer   : OK   : Retour
+200023	: Déplacer   : Page   : OK   : Retour
+200024	: Déplacer   : Page   : OK   : Retour
+200025	: Déplacer   : OK   : Retour
+200026	: Déplacer   : Saut rapide   : Pivoter   : Aperçu   : OK   : Retour
+200027	: Déplacer   : Saut rapide   : Pivoter   : Zoom   : Aperçu   : OK   : Retour
+200028	: Déplacer   : Saut rapide   : OK   : Retour
+200029	: Déplacer   : Saut rapide   : Aperçu   : OK   : Retour
+200030	: Quantité   : Déplacer   : OK   : Retour
+200031	: Déplacer   : OK   : Retour
+200032	Sauvegarde... Veuillez patienter.
+200033	: Déplacer   : OK   : Retour
+200034	: Déplacer   : Type de morceau   : Page   : OK   : Retour
+200035	: Aide   : Onglet   : Déplacer   : Page   : Aperçu   : OK   : Retour
+200036	: Aide   : Mode repère   : OK   : Retour
+200037	: Aide   : Déplacer   : Zoom   : OK   : Retour
+200038	: Menu pause   : Guide   : Zoom   : Cadre du marqueur   : Paroles ON/OFF
+200039	: Retour
+200040	: Déplacer   : OK   : Retour
+200041	: Guide   : Retour
+200042	: Aide   : Guide   : Personnage   : Photo   : Déplacer perso   : Pivoter/Zoom    : Axe/Inclinaison    : Menu   : Réinit. position   : Retour
+200043	: Personnage   : Déplacer   : Position du menu   : OK   : Fermer
+200044	: Déplacer   : OK   : Retour
+200045	: Aide   : Déplacer   : OK   : Retour
+200046	: Déplacer   : Réinit. personnalisation   : OK   : Retour
+200047	: Déplacer   : Personnage   : Réinit. personnalisation   : OK   : Retour
+200048	: Déplacer   : Saut rapide   : Pivoter   : Zoom   : OK   : Retour
+200049	: Déplacer   : Saut rapide   : Pivoter   : Zoom   : Porter   : Retour
+200050	: Déplacer   : Choisir   : Retour
+200051	: Déplacer   : Page   : OK   : Retour
+200052	: Aide   : Options   : Plein écran   : Saut rapide   : Déplacer   : Choisir   : Zoom   : Aperçu vidéo   : Menu Edit   : OK
+200053	: Aide   : Options   : Plein écran   : Saut rapide   : Déplacer   : Choisir   : Zoom   : Aperçu vidéo   : Menu Edit
+200054	: Aide   : Options   : Écran principal   : Lignes ON/OFF   : Saut rapide   : Déplacer   : Choisir   : Zoom   : Aperçu vidéo   : Menu Edit   : OK
+200055	: Aide   : Options   : Écran principal   : Lignes ON/OFF   : Saut rapide   : Déplacer   : Choisir   : Zoom   : Aperçu vidéo   : Menu Edit
+200056	: Déplacer   : OK   : Retour
+200057	: Onglet   : Déplacer   : Page   : Aperçu   : OK   : Retour
+200058	: Aide   : Déplacer   : BPM/Mesure   : Aperçu   : Métronome   : OK   : Retour
+200059	: Aperçu   : Mesurer le BPM   : Retour
+200060	: Déplacer   : OK   : Retour
+200061	: Déplacer   : OK   : Retour
+200062	: Réglages   : OK/Clavier   : Retour
+200063	: Choisir   : Saut rapide   : OK/Couleur   : Retour
+200064	: Déplacer   : Réglages   : OK   : Retour
+200065	: Déplacer   : Réglages   : OK   : Retour
+200066	: Déplacer   : Réglages   : OK   : Retour
+200067	: Déplacer   : Catégorie   : Ajouter à la palette   : Page   : OK   : Retour
+200068	: Déplacer   : Catégorie   : Modifier la palette   : Page   : OK   : Retour
+200069	: Aide   : Déplacer   : Réglages   : Point de vue   : Déplacer perso   : OK/Clavier   : Retour
+200070	: Aide   : Déplacer   : Catégorie   : Point de vue   : Zoom   : Aperçu   : Ajouter à la palette   : Page   : OK   : Retour
+200071	: Aide   : Déplacer   : Catégorie   : Point de vue   : Zoom   : Aperçu   : Modifier la palette   : Page   : OK   : Retour
+200072	: Déplacer   : Réglages   : Sans transition   : Point de vue   : Zoom   : Aperçu   : OK/Clavier   : Retour
+200073	: Déplacer   : Catégorie   : Point de vue   : Zoom   : Aperçu   : Page   : OK   : Retour
+200074	: Déplacer   : Catégorie   : Ajouter à la palette   : Page   : OK   : Retour
+200075	: Déplacer   : Catégorie   : Modifier la palette   : Page   : OK   : Retour
+200076	: Déplacer   : Réglages   : Sans transition   : Aperçu   : OK/Clavier   : Retour
+200077	: Choisir   : Page   : OK   : Retour
+200078	: Déplacer   : Catégorie   : Ajouter à la palette   : Page   : OK   : Retour
+200079	: Déplacer   : Catégorie   : Modifier la palette   : Page   : OK   : Retour
+200080	: Réglages   : Sans transition   : Aperçu   : OK/Clavier   : Retour
+200081	: Déplacer   : Réglages   : Sans transition   : Aperçu   : OK/Clavier   : Retour
+200082	: Déplacer   : Catégorie   : Point de vue   : Zoom   : Ajouter à la palette   : Page   : OK   : Retour
+200083	: Déplacer   : Catégorie   : Point de vue   : Zoom   : Modifier la palette   : Page   : OK   : Retour
+200084	: Déplacer   : Réglages   : Sans transition   : Point de vue   : Zoom   : Aperçu   : OK/Clavier   : Retour
+200085	: Déplacer   : Catégorie   : Ajouter à la palette   : Page   : OK   : Retour
+200086	: Déplacer   : Catégorie   : Modifier la palette   : Page   : OK   : Retour
+200087	: Déplacer   : Réglages   : Sans transition   : Aperçu   : OK/Clavier   : Retour
+200088	: Déplacer   : Catégorie   : Page   : OK   : Retour
+200089	: Déplacer   : Aperçu   : Page   : OK   : Retour
+200090	: Déplacer   : Catégorie   : Aperçu   : Ajouter à la palette   : Page   : OK   : Retour
+200091	: Déplacer   : Catégorie   : Aperçu   : Modifier la palette   : Page   : OK   : Retour
+200092	: Aide   : Déplacer   : Réglages   /: Caméra   +/: Caméra et point focal   +/: Point focal   : Aperçu   : OK/Clavier   : Retour
+200093	: Déplacer   : Réglages   : OK   : Retour
+200094	: Réglages   : Réinitialiser   : Motif   : OK   : Retour
+200095	: Déplacer   : Catégorie   : Aperçu   : Ajouter à la palette   : Page   : OK   : Retour
+200096	: Déplacer   : Catégorie   : Aperçu   : Modifier la palette   : Page   : OK   : Retour
+200097	: Déplacer   : Réglages   : Aperçu   : OK/Clavier   : Retour
+200098	: Déplacer   : Catégorie   : Aperçu   : Ajouter à la palette   : Page   : OK   : Retour
+200099	: Déplacer   : Catégorie   : Aperçu   : Modifier la palette   : Page   : OK   : Retour
+200100	: Déplacer   : Réglages   : Aperçu   : OK/Clavier   : Retour
+200101	: Déplacer   : Page   : OK   : Retour
+200102	: Déplacer   : OK   : Retour
+200103	: Déplacer   : OK   : Retour
+200104	: Déplacer   : OK   : Retour
+200105	: Déplacer   : Réglages   : Aperçu   : Métronome   : OK/Clavier   : Retour
+200106	: Déplacer   : Réglages   : OK   : Retour
+200107	: Aide   : Déplacer   : OK   : Retour
+200108	: Déplacer   : OK   : Retour
+200109	: Déplacer   : OK   : Retour
+200110	: Déplacer   : Saut rapide   : OK   : Retour
+200111	: Déplacer   : OK   : Retour
+200112	: Cible   : Cible double   ＋: Note longue   : Scratch   : Double scratch   ＋: Scratch lié   : Retour
+200113	: Cible   : Cible double   ＋: Note longue   : Étoile   : Étoile double   ＋: Étoiles reliées   : Retour
+200114	: Cible   +: Note longue   : Scratch   ＋/: Scratch lié   ＋: Aperçu vidéo   : Déplacer   : Saut rapide   : Retour
+200115	: Cible   +: Note longue   : Étoile   ＋/: Étoiles reliées   ＋: Aperçu vidéo   : Déplacer   : Saut rapide   : Retour
+200116	: Déplacer   : OK   : Retour
+200117	: Bouger   : Déplacer   : OK   : Retour
+200118	: Déplacer   : Bouger   : Page   : OK   : Retour
+200119	: Position/Trajectoire   : Bouger   : Saut rapide   : Menu Edit   : Aperçu vidéo   : OK   : Retour
+200120	: Position/Trajectoire   : Position   +: Position précise   : OK   : Retour
+200121	: Position/Trajectoire   : Trajectoire   +: Trajectoire précise   : Copier la précédente   : OK   : Retour
+200122	: Déplacer   : Saut rapide   : OK   : Retour
+200123	: Déplacer   : Saut rapide   : OK   : Retour
+200124	: Aide   : Déplacer   : OK   : Retour
+200125	: Déplacer   : Écouter le son   : OK   : Fermer
+200126	: Déplacer   : Écouter le son   : OK   : Fermer
+200127	: Déplacer   : Écouter le son   : OK   : Fermer
+200128	: Déplacer   : Réglages   : Page   : OK   : Fermer
+200129	: Déplacer   : OK   : Retour
+200130	: Quitter   : Réinit. position
+200131	: Déplacer   : Page   : Aperçu   /: Caméra   : OK   : Retour
+200132	: Déplacer   : Aperçu   : Métronome   : OK   : Retour
+200133	: Déplacer   : Aperçu   : Métronome   : OK   : Retour
+200134	: Retour
+200135	: OK   : Retour
+200136	: Aide   : Page   : Déplacer   : OK   : Retour
+200137	: Aide   : OK   : Retour
+200138	: Déplacer   : Page   : OK   : Retour
+200139	: Déplacer   : OK   : Retour
+200140	: Déplacer   : Page   : Ajouter/retirer du classement   : Actualiser   : OK   : Retour
+200141	: Déplacer   : Semaine/Total   : Page   : OK   : Retour
+200142	: Déplacer   : OK   : Retour
+200143	: Déplacer   : Volume   : Aperçu   : Par défaut   : Retour
+200144	: Déplacer   : Changer   : Par défaut   : Retour
+200145	: Déplacer   : Par défaut   : OK   : Retour
+200146	: Fermer   : Continuer   : Retour
+200147	: Continuer   : Retour
+200148	: Aide   : Point de vue   : Zoom   : Caméra   : Menu   : Mode Communication   : Retour
+200149	: Aide   : Menu   : Retour
+200150	: Déplacer   : OK   : Retour
+200151	: Déplacer   : OK   : Retour
+200152	: Retour
+200153	: Régler l'heure   : OK   : Retour
+200154	: Type d'alarme   : Déplacer   : Page   : Aperçu   : OK   : Retour
+200155	: Aide   : Tout cocher/décocher   : Déplacer   : Page   : Menu de sélection   : Cocher/décocher   : OK   : Retour
+200156	: Déplacer   : OK   : Retour
+200157	: Stick   : Bouger   : Choisir   : Zoom   : Coller   : Retour
+200158	: Aide   : Déplacer   : OK   : Retour
+200159	: Déplacer   : OK   : Retour
+200160	: Déplacer   : OK   : Retour
+200161	: Changer de morceau   : Retour
+200162	: Déplacer   : Page   : Retour
+200163	: Déplacer   : OK   : Retour
+200164	: Déplacer   : Page   : OK   : Retour
+200165	: Déplacer   : Menu du profil   : OK   : Retour
+200166	: Changer de profil   : Modifier les infos   : Retour
+200167	: Déplacer   : Page   : Retour
+200168	: Déplacer   : OK   : Retour
+200169	: Aide   : Onglet   : Déplacer   : Page   : OK   : Retour
+200170	: Déplacer   : Page   : OK   : Retour
+200171	: Déplacer   : Page   : OK   : Retour
+200172	: Changer   : Déplacer   : Aperçu   : OK   : Retour
+200173	: Déplacer   : Page   : Aperçu   : OK   : Retour
+200174	: Déplacer   : Page   : OK   : Retour
+200175	: Déplacer   : Page   : OK   : Retour
+200176	: Déplacer   : OK   : Retour
+200177	: Déplacer   : OK   : Retour
+200178	: Déplacer   : Pivoter   : OK   : Retour
+200179	: Déplacer   : Pivoter   : OK   : Retour
+200180	: Déplacer   : OK   : Retour
+200181	: Déplacer   : Pivoter   : OK   : Retour
+200182	: Déplacer   : OK   : Retour
+200183	: Choisir l'objet   : OK   : Retour
+200184	: Choisir l'objet   : OK   : Retour
+200185	: Position   : Tout retirer   : Placer/Échanger   : Retour
+200186	: Position   : Tout retirer   : Placer/Échanger   : Retour
+200187	: Position   : Tout retirer   : Placer/Échanger   : Retour
+200188	: Déplacer   : Saut rapide   : Aperçu   : OK   : Retour
+200189	: Créer la miniature   : Supprimer la miniature   : Retour
+200190	: Déplacer   : Page   : OK   : Retour
+200191	: Aide   : Onglet   : Déplacer   : Page   : Retour
+200192	: Déplacer   : Page   : OK   : Retour
+200193	: Source audio   : Onglet   : Déplacer   : Page   : Aperçu   : OK
+200194	: Source audio   : Onglet   : Déplacer   : Page   : Aperçu   : OK
+200195	: Personnage   : Déplacer   : Réglages   : Position du menu   : Fermer
+200196	: Afficher le menu   : Personnage   : Déplacer   : Réglages   : Position du menu   : Fermer
+200197	: Déplacer   : OK   : Retour
+200198	: Déplacer   : Page   : Relancer la recherche   : Détails   : OK   : Retour
+200199	: Déplacer   : Page   : OK   : Retour
+200200	: Déplacer   : Page   : Relancer la recherche   : Choisir le personnage   : OK   : Retour
+200201	: Déplacer   : Page   : Menu du profil   : OK   : Retour
+200202	: Déplacer   : Changer   : OK   : Retour
+200203	: Aide   : Point de vue   : Caméra   : Menu   : Mode Communication   : Retour
+200204	: Déplacer   : Page   : Détails   : OK   : Retour
+200205	: Déplacer   : Page   : OK   : Retour
+200206	: Déplacer   : OK   : Retour
+200207	: Déplacer   : Page   : OK   : Retour
+300000	: Aide   : Déplacer   : Difficulté   : Page   : Aperçu   : Trier   : OK   : Retour
+300001	: Déplacer   : OK   /: Fermer
+300002	: Aide   : Déplacer   : Onglet   : Page   : OK   : Retour
+300003	: Source audio   : Onglet   : Déplacer   : Page   : Aperçu   : OK   : Retour
+300004	: Source audio   : Onglet   : Déplacer   : Page   : Aperçu   : OK   : Retour
+300005	: Source audio   : Onglet   : Déplacer   : Page   : Aperçu   : OK
+300006	: Source audio   : Onglet   : Déplacer   : Page   : Aperçu  : OK
+300007	: Déplacer   : Saut rapide   : Pivoter   : Aperçu   : OK   : Retour
+300008	: Déplacer   : Saut rapide   : Pivoter   : Zoom   : Aperçu   : OK   : Retour
+300009	: Déplacer   : Saut rapide   : OK   : Retour
+300010	: Déplacer   : Saut rapide   : Aperçu   : OK   : Retour
+300011	: Déplacer   : Saut rapide   : Pivoter   : Zoom   : OK   : Retour
+300012	: Déplacer   : Saut rapide   : Pivoter   : Zoom   : Porter   : Retour
+300013	: Déplacer   : Page   : OK   : Retour
+300014	: Déplacer   : Page   : OK   : Retour
+300015	: Déplacer   : Page   : OK   : Retour
+300016	: Déplacer   : Page   : Retour
+300017	: Aide   : Onglet   : Déplacer   : Page   : OK   : Retour
+300018	: Type d'alarme   : Déplacer   +/: Déplacer vite   : Aperçu   : OK   : Retour
+300019	: Aide   : Tout cocher/décocher   : Déplacer   : Page   : Menu de sélection   : Cocher/décocher   : OK   : Retour
+300020	: Déplacer   : Page   : Retour
+300021	: Aide   : Déplacer   +/: Déplacer vite   : OK   : Retour
+300022	: Déplacer   +/: Déplacer vite   : OK   : Retour
+300023	: Changer   : Déplacer   +/: Déplacer vite   : Aperçu   : OK   : Retour
+300024	: Onglet   : Déplacer   ＋/: Déplacer vite   : Aperçu   : OK   : Retour
+300025	: Déplacer   +/: Déplacer vite   : OK   : Retour
+300026	: Déplacer   +/: Déplacer vite   : OK   : Retour
+300027	: Guide   : Aide   : Personnage  : Photo   : Déplacer perso   : Pivoter/Zoom   : Axe/Inclinaison   : Menu   : Réinit. position   : Retour
+300028	: Personnage   : Déplacer   : Position du menu   : OK   : Fermer
+300029	: Déplacer   : Page   : Aperçu   : OK   : Retour
+300030	: Onglet   : Déplacer   : Page   : Aperçu   : OK   : Retour
+300031	: Déplacer   : Page   : Aperçu   /: Caméra   : OK   : Retour
+300032	: Déplacer   : OK   : Retour
+300033	: Choisir   : Saut rapide   : OK/Couleur   : Retour
+300034	: Aide   : Déplacer   : Réglages   : Point de vue   : Déplacer perso   : OK/Clavier   : Retour
+300035	: Déplacer   : Catégorie   : Point de vue   : Zoom   : Aperçu   : Page   : OK   : Retour
+300036	: Choisir   : Page   : OK   : Retour
+300037	: Déplacer   : Catégorie   : Page   : OK   : Retour
+300038	: Déplacer   : Réglages   : OK   : Retour
+300039	: Déplacer   : OK   : Retour
+300040	: Déplacer   : OK   : Retour
+300041	: Déplacer   : Saut rapide   : OK   : Retour
+300042	: Déplacer   : Saut rapide   : Aperçu vidéo   : OK   : Retour
+300043	: Déplacer   : Saut rapide   : Aperçu vidéo   : OK   : Retour
+300044	: Déplacer   : Page   : OK   : Retour
+300045	: Déplacer   : Page   : OK   : Retour
+300046	: Déplacer   : Saut rapide   : OK   : Retour
+300047	: Bouger   : Saut rapide   : Déplacer   : Page   : OK   : Retour
+300048	: Position/Trajectoire   : Bouger   : Saut rapide   : Menu Edit   : Aperçu vidéo   : OK   : Retour
+300049	: Déplacer   : Saut rapide   : OK   : Retour
+300050	: Déplacer   : Saut rapide   : OK   : Retour
+300051	: Déplacer   : Page   : Réglages   : OK   : Retour
+300052	: Déplacer   : Saut rapide   : OK   : Retour
+300053	: Aide   : Main   : Côté dos   : Toucher   : Menu   : Retour
+300054	: Déplacer   : OK   : Retour
+300055	: Déplacer   : Pivoter   : OK   : Retour
+300056	: Déplacer   : Pivoter   : OK   : Retour
+300057	: Déplacer   : OK   : Retour
+300058	: Déplacer   : Pivoter   : OK   : Retour
+300059	: Personnage   : Déplacer   : Réglages   : Position du menu   : OK   : Fermer
+300060	: Afficher le menu   : Personnage   : Déplacer   : Réglages   : Position du menu   : Fermer
+300061	: Aide   : Onglet   : Déplacer   : Page   : Menu Edit   : OK   : Retour
+300062	: Déplacer   : Page   : OK   : Retour
+1000000	Revenir au menu principal ?
+1000001	Revenir à la DIVA Room ?
+1000002	Lancer le tutoriel ?
+1000003	À quel tutoriel\nvoulez-vous jouer ?
+1000004	Jouer cette chanson ?
+1000005	Regarder le clip\nde cette chanson ?
+1000006	Revenir au choix des chansons ?
+1000007	Revenir à l'écran titre ?
+1000008	Revenir à l'écran titre ?\nTout ce qui n'est pas sauvegardé sera perdu.
+1000009	Vous allez quitter le mode Edit.\nTout ce qui n'est pas sauvegardé sera perdu.\nQuitter quand même ?
+1000010	Ouvrir le menu Personnaliser ?
+1000011	Passer en mode AR Live ?
+1000012	Jouer cette chanson ?
+1000013	Mode avec marqueur RA\n\nCadrez le marqueur RA à l'écran :\nil sera détecté automatiquement.\nPas de marqueur ? Appuyez sur .
+1000014	Filmez ce qui vous entoure pour stabiliser la scène.\nBougez doucement la PS Vita : plus il y a de bâtons\nlumineux, mieux c'est.\nPour revenir en arrière, sortez le marqueur RA\ndu cadre et appuyez sur .
+1000015	Mode sans marqueur RA\n\nChoisissez où faire apparaître le personnage : .\nVous avez un marqueur RA ? Appuyez sur  pour l'utiliser.
+1000016	Filmez ce qui vous entoure pour stabiliser la scène. Bougez\ndoucement la PS Vita pour voir plus de bâtons lumineux.
+1000017	Impossible de créer la scène.\nChoisissez un endroit bien éclairé, avec\ndes couleurs vives et des formes nettes.\n\nAppuyez sur  pour revenir.
+1000018	Cadrez le marqueur RA à l'écran.
+1000019	Filmez ce qui vous entoure pour stabiliser la scène. Bougez\ndoucement la PS Vita pour voir plus de bâtons lumineux.
+1000020	Quitter le mode Portrait ?
+1000021	Quitter le Photo Studio ?
+1000022	Ouvrir le menu Personnaliser ?
+1000023	Remettre tout le monde à sa place ?
+1000024	Supprimer cette disposition ?
+1000025	Arrêter le mini-jeu ?
+1000026	Encore une partie ?
+1000027	Acheter\n« %s »\npour %d Diva Points ?
+1000028	Merci, et amusez-vous bien !
+1000029	Il vous manque des Diva Points !
+1000030	Il n'y a pas de skin en vente\npour l'instant.
+1000031	Revenir au mode Portrait ?
+1000032	Revenir au Photo Studio ?
+1000033	Revenir à AR Live ?
+1000034	Revenir au Live Studio ?
+1000035	[Chansons à l'honneur]\n\nLes titres aux couleurs de l'arc-en-ciel sont\n« à l'honneur » : réussissez-les pour gagner\nplus de Diva Points que d'habitude.\nLe bonus ne tombe qu'une fois, ne le laissez pas filer !
+1000036	Vos données système n'ont pas été sauvegardées.\nLe Cross-Save et la sauvegarde auto vont être désactivés.\nPour les réactiver, choisissez « Sauvegarder »\ndans le menu « Autres ».
+1000037	Vous n'avez aucun Edit.\nRetour au menu du jeu de rythme.
+1000038	Il n'y a rien à éditer.
+1000039	Ajouter aux favoris
+1000040	Renommer le favori
+1000041	Supprimer le favori
+1000042	Déplacer le favori
+1000043	Renommer ce favori ?
+1000044	Supprimer ce favori ?
+1000045	Déplacer ce favori ?
+1000046	Ajouter à vos favoris ?
+1000047	Ajouté aux favoris.
+1000048	Impossible d'ajouter aux favoris.
+1000049	Aller à la boutique ?
+1000050	Ce module n'accepte aucun accessoire.
+1000051	Ce module n'est pas disponible dans la DIVA Room.
+1000052	Retirer tous les accessoires ?
+1000053	Ce texte n'a pas pu être saisi.
+1000054	Revenir à la personnalisation ?
+1000055	Il n'y a rien à charger.
+1000056	Reprendre l'édition ?
+1000057	Charger ce favori ?
+1000058	Remplacer ce favori ?
+1000059	Vous ne pouvez pas charger\nles favoris d'un autre personnage.
+1000060	C'est déjà dans vos favoris.
+1000061	Annuler ces modifications ?
+1000062	Ajouter à votre palette ?
+1000063	Renommer la palette
+1000064	Supprimer la palette
+1000065	Renommer la palette ?
+1000066	Supprimer la palette ?
+1000067	Créer de nouvelles données système pour\n« Hatsune Miku: Project DIVA F 2nd » ?
+1000068	Ce jeu peut sauvegarder tout seul votre progression.\nActiver la sauvegarde automatique ?\n\n* Vous pourrez changer d'avis dans le menu Autres.\n* Le mode Edit n'est pas concerné : pensez à sauvegarder.
+1000071	La capacité vidéo est dépassée.\nChangez de modules pour faire de la place.
+1000072	Remettre le dernier module utilisé ?
+1000073	Mettre le module conseillé ?
+1000074	Remettre le module par défaut ?
+1000075	Annuler ces modifications ?
+1000076	Vous n'avez pas encore obtenu ce titre.
+1000077	Ce profil est verrouillé : impossible de le supprimer.
+1000078	Supprimer ce profil ?
+1000079	Il ne reste plus aucun profil téléchargé.\nFermeture de la liste.
+1000081	Sur certains téléviseurs, l'image peut déborder.\n\nRéglez-la pour voir le cadre rouge en entier.\nVous retrouverez ce réglage dans le menu « Autres ».
+1000082	Voir ce qu'il y a à débloquer ?
+1000083	Vous pouvez récupérer, une seule fois, votre sauvegarde\nde « Hatsune Miku: Project DIVA f ».\nVous commencerez alors avec les modules\net les accessoires que vous aviez déjà.\n\n\nLa transférer maintenant ?\n\nVous pourrez aussi le faire plus tard,\ndepuis le menu « Autres ».
+1000084	Vous pouvez récupérer, une seule fois, votre sauvegarde\nde « Hatsune Miku: Project DIVA F ».\nVous commencerez alors avec les modules\net les accessoires que vous aviez déjà.\n\n\nLa transférer maintenant ?\n\nVous pourrez aussi le faire\nplus tard dans le jeu.
+1000085	Nouvelle chanson disponible :\n« %s » !
+1000086	Le tutoriel « %s » est maintenant disponible.
+1000087	Le module « %s »\nest arrivé à la boutique !
+1000088	L'accessoire « %s »\nest arrivé à la boutique !
+1000089	La DIVA Room de %s vous ouvre ses portes.
+1000090	Le thème de chambre « %s »\nest arrivé à la boutique.
+1000091	Le meuble « %s »\nest arrivé à la boutique.
+1000092	L'objet de chambre « %s »\nest arrivé à la boutique.
+1000093	Le cadeau « %s »\nest arrivé à la boutique.
+1000094	« %s »\nest maintenant disponible au Live Studio.
+1000095	« %s »\nest maintenant disponible en AR Live.
+1000096	Le skin « %s »\nest arrivé à la boutique.
+1000097	Vous avez gagné le titre\n« %s ».
+1000099	Vous pouvez maintenant aller à
+1000103	« %s »,
+1000105	Sauvegarde terminée.
+1000106	Pour utiliser le mode Edit, il faut\ntélécharger le contenu « Edit Mode ».\n\nCe contenu gratuit se télécharge \nsur le PlayStation®Store.\nVoir le manuel pour plus de détails.
+1000107	Pour utiliser le mode Edit Play, il faut\nd'abord le contenu « Edit Mode ».\n\nLe contenu « Edit Mode » se télécharge \ngratuitement sur le PlayStation®Store.\nVoir le manuel pour plus de détails.
+1000108	Pour utiliser les morceaux du mode Edit, il faut\nd'abord le contenu « Edit Mode ».\n\nLe contenu « Edit Mode » se télécharge\ngratuitement sur le PlayStation®Store.\nVoir le manuel pour plus de détails.
+1000109	Aucune caméra détectée : le mode RA est indisponible.
+1000110	Les données système ont été supprimées. Le Cross-Save et\nla sauvegarde auto sont désactivés. Vous pouvez\nles réactiver avec « Sauvegarder » dans le menu\n« Autres » en sauvegardant les données système.
+1000111	L'espace pour les morceaux Piapro est plein.\nPour sauvegarder ce morceau, supprimez d'autres\nmorceaux Piapro pour libérer au moins\n[%dKB].\n\nPour supprimer un morceau Piapro, allez dans\nl'onglet « Morceaux Piapro » de la sélection des chansons\net appuyez sur .
+1000112	Échec de la sauvegarde. La première sauvegarde n'a pas pu\ncréer les trois emplacements de données système.
+1000113	Vérification de la sauvegarde...
+1000114	Ce morceau est introuvable. Il a été retiré de la liste.
+1000115	Vous pouvez importer la sauvegarde de la version japonaise de \n« Hatsune Miku: Project DIVA F 2nd » si elle a déjà été \nenvoyée sur le « PSN » par Cross-Save.\n\nLa progression n'est importée qu'une seule fois.\nPour importer plusieurs fois une sauvegarde japonaise, \nsupprimez votre sauvegarde sur le réseau.
+1000116	Se connecter au réseau et importer la sauvegarde \nde la version japonaise de « Hatsune Miku: Project DIVA F 2nd » ?
+1000117	Téléchargement de la sauvegarde.
+1000118	Sauvegarde introuvable.
+1000119	Sauvegarde trouvée :\nchoisissez la sauvegarde à importer.
+1000120	Temps de jeu （%d:%d:%d）
+1000121	La sauvegarde importée deviendra les données système %d.\nSi les données système %d existent, elles seront écrasées. \nSauvegarder la sauvegarde japonaise de « Hatsune Miku: Project DIVA F 2nd » \ncomme données système %d ?
+1000122	La sauvegarde de la version japonaise de « Hatsune Miku: Project DIVA F 2nd » \na bien été enregistrée.  \nChoisissez-la dans « LOAD GAME » sur \nl'écran titre pour commencer.
+1000123	Annuler l'importation de la sauvegarde ?
+1100000	Une erreur de connexion s'est produite.
+1100001	La connexion a été perdue.
+1100002	Le délai de connexion est dépassé.
+1100003	Vous êtes déconnecté du « PSN ».\nLes services réseau de cette application sont indisponibles.
+1100005	Connexion réseau
+1100006	Données publiques
+1100007	Données privées
+1100008	Connexion ad hoc
+1100009	Dos
+1100010	Connexion au réseau avec des données privées.\nVoulez-vous continuer ?
+1100012	Ajout aux favoris...
+1100013	Ajouté\naux favoris.
+1100014	Échec de l'ajout\naux favoris.\nRéessayer ?
+1100015	Le serveur ne répond pas.\nÉchec de l'ajout aux favoris.\nRéessayer ?
+1100016	Vos données
+1100017	Recherche de données
+1100018	Liste des données en ligne
+1100019	Chargement de vos données...
+1100020	Échec du chargement\nde vos données.
+1100021	Le serveur ne répond pas.\nÉchec du chargement\nde vos données.
+1100022	Saisir un ID en ligne
+1100023	Choisir dans la liste d'amis
+1100024	Récupération des résultats...
+1100025	Impossible d'obtenir\nles résultats.
+1100026	Le serveur ne répond pas.\nImpossible d'obtenir\nles résultats.
+1100027	Saisissez l'ID en ligne du joueur.
+1100028	Données introuvables.
+1100029	Récupération de la liste en ligne...
+1100030	Impossible de récupérer\nla liste en ligne.
+1100031	Impossible de récupérer le Classement des Edits.\nPatientez un peu puis réessayez.
+1100032	Impossible de récupérer les Nouveaux Edits.\nPatientez un peu puis réessayez.
+1100033	Le serveur ne répond pas.\nImpossible de récupérer\nla liste en ligne.
+1100034	Nouveau
+1100035	Total
+1100036	Semaine
+1100037	Points
+1100038	VIDÉO SEULE
+1100039	ID D'ENVOI : %s
+1100040	Téléchargement...
+1100041	Échec du téléchargement.
+1100042	Le serveur ne répond pas.\nÉchec du téléchargement.
+1100043	N°
+1100044	TITRE
+1100045	INFOS
+1100046	MISE À JOUR
+1100047	Envoyé par %s.\n「%ls」\n(%s)\n\n%s\n
+1100048	Ces données ont été supprimées.
+1100049	Sauvegarder l'Edit
+1100050	Supprimer l'Edit
+1100051	Supprimer des données
+1100052	Impossible de récupérer les données.
+1100053	(Supprimé)
+1100054	Envoyer l'Edit ?
+1100055	Données déjà envoyées.\nÉcraser ces données ?
+1100056	Envoi de l'Edit...
+1100057	Edit envoyé.\nIl apparaîtra dans la liste en ligne\nd'ici peu.
+1100058	Échec de l'envoi\nde l'Edit.
+1100059	Le serveur ne répond pas.\nÉchec de l'envoi\nde l'Edit.
+1100060	Téléchargement de l'Edit...
+1100061	Échec du téléchargement\nde l'Edit.
+1100062	Le serveur ne répond pas.\nÉchec du téléchargement\nde l'Edit.
+1100063	Edit\ntéléchargé.
+1100064	Suppression de l'Edit...
+1100065	Échec de la suppression\nde l'Edit.
+1100066	Le serveur ne répond pas.\nÉchec de la suppression\nde l'Edit.
+1100067	Edit\nsupprimé.
+1100068	Les données système doivent être sauvegardées.\nVoulez-vous continuer ?
+1100104	Écran du stockage en ligne
+1100111	Envoyer un Edit
+1100112	Recevoir un Edit
+1100113	Envoyer un profil
+1100114	Recevoir un profil
+1100115	Liste des joueurs
+1100116	En attente des autres joueurs...
+1100117	Vérification des autorisations...
+1100118	Edit envoyé.
+1100119	Edit reçu.
+1100120	Profils échangés.
+1100121	Choisissez une salle.
+1100122	La connexion a été perdue.
+1100123	Nombre maximum\nde profils enregistrés\natteint.
+1100124	Sauvegarde des données système.\nContinuer ?
+1100125	En attente de connexion...
+1100126	Transmission...
+1100127	Connexion impossible.
+1100128	Connexion annulée.
+1100129	Connexion avec l'expéditeur annulée.
+1100130	Connexion avec le destinataire annulée.
+1100131	Connexion interrompue.
+1100132	Connexion interrompue.
+1100133	Aucune réponse. Tentative de connexion abandonnée.
+1100134	Connexion ad hoc perdue.
+1100135	Erreur de connexion.\nTransfert impossible.
+1100136	Télécharger les données ?
+1100137	Envoyer vos données ?
+1100138	Supprimer ces données ?
+1100139	Écraser les données ?
+1100140	Saisie du texte impossible.
+1100141	Ce morceau est trop volumineux\npour être importé.
+1100142	Il n'y a plus assez de place !
+1200000	Copier\nla dernière position ?
+1200001	Réinitialiser\nl'angle de la caméra ?
+1200002	L'animation sera réglée\nen conséquence.
+1200003	Impossible de supprimer une animation\navec un instrument en main.
+1200004	Impossible de copier une animation\navec un instrument en main.
+1200005	Impossible de déplacer une animation\navec un instrument en main.
+1200006	Impossible de modifier une animation\navec un instrument en main.
+1200007	Impossible de régler une animation\navec un instrument en main.
+1200008	Choisissez où copier cet \nEdit.
+1200009	Edit chargé.
+1200010	Échec de la copie de l'Edit.
+1200011	Copie de l'Edit annulée.
+1200012	Échec du chargement de l'Edit.
+1200013	Chargement de l'Edit annulé.
+1200014	Échec de la suppression de l'Edit.
+1200015	Suppression de l'Edit annulée.
+1200016	Un mot de passe est défini.\nSaisissez le mot de passe.\n pour annuler et\nrevenir au menu Edit.
+1200017	Mot de passe incorrect !\n pour annuler et\nrevenir au menu Edit.
+1200018	Mot de passe incorrect !\nRetour au menu Edit.
+1200019	Un mot de passe est défini.\nSaisissez le mot de passe.\n pour annuler et\nrevenir aux options d'édition.
+1200020	Mot de passe incorrect !\n pour annuler et\nrevenir aux options d'édition.
+1200021	Mot de passe incorrect !\nRetour aux options d'édition.
+1200022	Mot de passe accepté
+1200023	Lancez le morceau avec , puis\nappuyez sur  en rythme\npendant 30 secondes : le BPM\nmoyen sera calculé.
+1200024	Les cibles après cette mesure seront supprimées\net la saisie passera en temps réel.\nSi le BPM ne correspond pas, la chanson\net les cibles peuvent être décalées.\nRemarque : en saisie en temps réel,\n« Annuler » du menu Edit ne pourra\npas défaire les modifications.
+1200025	Les cibles dans la boucle seront supprimées\net la saisie passera en temps réel.\nSi le BPM ne correspond pas, la chanson\net les cibles peuvent être décalées.\nRemarque : en saisie en temps réel,\n« Annuler » du menu Edit ne pourra \npas défaire les modifications.
+1200026	Vous avez placé trop\nd'éléments.
+1200027	Impossible de placer d'autres Technical\nZones. Pour en placer, supprimez-en\nune déjà placée.
+1200028	Impossible de placer une Technical Zone\nici : elle est trop proche d'une\nTechnical Zone existante.
+1200029	Les cibles, Chance Time et Technical\nZones après cette mesure peuvent être\nsupprimés si la mesure change.\n\nRemarque : si vous changez la mesure,\n« Annuler » du menu Edit ne pourra \npas défaire les modifications.
+1200030	Certaines données ont été remplacées pour\nla lecture, car vous n'avez pas encore\nacheté le contenu associé.
+1200031	La capacité vidéo est dépassée.\nChangez de module ou de décor\npour faire de la place.
+1200032	Aucune donnée trouvée.
+1200033	Boucle trop courte.
+1200034	Choisissez d'abord le début.
+1200035	Choisissez d'abord la fin.
+1200036	Choisissez d'abord une plage.
+1200037	Modifiez la longueur.
+1200038	Vous ne pouvez plus ajouter de paroles.
+1200039	Votre clip est trop lourd pour continuer.\nAllégez-le un peu.
+1200040	Le chargement remplacera votre Edit actuel :\ntout ce qui n'est pas sauvegardé\nsera perdu. Continuer ?
+1200041	Seules les cibles déjà placées\nseront prises en compte. Continuer ?
+1200042	Aucune boucle réglée. \npour refaire les réglages depuis le menu.
+1200043	Cette boucle est trop courte : il faut\nau moins l'équivalent d'une noire.
+1200044	Mode d'édition\nLe contenu est le même dans les deux modes.
+1200045	Choisissez une plage prédéfinie\net appuyez sur .
+1200046	Choisissez une plage et\nappuyez sur .
+1200047	Nom de la chanson\n%s\n\nCréateur\n%s\n\nTransférer cette sauvegarde ?
+1200048	Transfert des données du jeu précédent...
+1200049	Données transférées.\nSauvegarde...
+1200050	Un mot de passe d'envoi a\nété défini. Allez dans « Mot de passe »\ndes options d'édition\npour le voir.
+1200051	Capacité des Edits dépassée.\nAllégez les clips et les placements\nde vos Edits, puis réessayez.
+1200052	La miniature actuelle sera\nremplacée. Continuer ?
+1200053	Miniature créée. \nElle est visible dans « Infos\ndu morceau » des \noptions d'édition.
+1200054	La miniature sera supprimée.\nContinuer ?
+1200055	Réglez la plage d'édition.
+1200056	Impossible de placer le triolet.\nChangez son emplacement.
+1200057	Impossible de supprimer la cible.\n\nAjustez les cibles voisines pour\nque les cibles de la ligne de lien\nsoient à moins de 4 temps\nles unes des autres, puis réessayez.
+1200058	Infos de la source audio
+1200059	Aucune info de source audio.\nSaisissez-les dans les options d'édition.
+1200060	Le morceau de l'Edit a été\nremplacé, car vous n'avez pas\nle morceau associé.
+1200061	Tailles réelles
+1200062	Tailles identiques
+1200063	: Insérer une cible
+1200064	: Retour
+1300002	La liste des déblocages,\nen deux mots.
+1300003	Edit Play,\nen deux mots.
+1300008	Les demandes des\npersonnages,\nen deux mots.
+1300010	La communication\navec les personnages,\nen deux mots.
+1300016	L'écran d'édition,\nen deux mots.
+1300017	Le mode simple,\nen deux mots.
+1300018	Mikudayo,\nen deux mots.
+1300019	La personnalisation,\nen deux mots.
+1300020	Placer les personnages,\nen deux mots.
+1300021	Les animations,\nen deux mots.
+1300022	Les caméras,\nen deux mots.
+1300023	Les cibles,\nen deux mots.
+1300024	Les options d'édition,\nen deux mots.
+1300025	AR Live,\nen deux mots.
+1300026	Les portraits,\nen deux mots.
+1300027	Le Photo Studio,\nen deux mots.
+1300028	Le choix des chansons,\nen deux mots.
+1300029	Le mode réseau,\nen deux mots.
+1300030	Le Live Studio,\nen deux mots.
+1400000	Réaménager cette chambre ?
+1400001	Ouvrir le menu Personnaliser ?
+1400002	Voir ce que les objets peuvent déclencher ?
+1400003	Offrir un cadeau ?
+1400004	Voir la collection d'événements ?
+1400005	Aller à %s ?
+1400006	Utiliser : %s ?
+1400007	Aller à la boutique ?
+1400008	Aller à la boutique ?
+1400009	Offrir : %s \nà %s ?
+1400010	Quitter les réglages (%s) ?
+1400011	Modifier les réglages (%s) ?
+1400012	On fait une partie ?
+1400013	Vous y êtes déjà !
+1400014	Cette chambre n'est pas encore accessible.
+1400015	Ce gadget n'est pas encore disponible.
+1400016	Enlever tout ce qu'il y a\nsur le sol ?
+1400017	Enlever tout ce qu'il y a\nsur l'étagère ?
+1400018	Enlever tout ce qu'il y a\nau mur ?
+1400019	Il y a déjà 22 objets dans la chambre.\nImpossible d'en ajouter un de plus.
+1400020	L'image est affichée sur l'écran.
+1400021	Impossible de charger cette image.\nIl faut un fichier JPG ou PNG\nde 256x256 à 1920x1080 pixels,\nde 10 Mo au maximum.
+1400022	Échec du chargement.
+1400023	Accepter cette demande ?
+1400024	Pour ce cadeau, ce n'est peut-être pas le moment...
+1400025	ce personnage
+1500000	Éteindre la TV ?
+1500001	Supprimer cette playlist ?
+1500002	Supprimer ce morceau ?
+1500003	Lancer la lecture ?
+1500006	Annuler
+1500007	Il n'y a plus de place. Retirez\ndes éléments de la playlist.
+1600000	Impossible de charger cette image.\nIl faut un fichier JPG ou PNG\nde 256x256 à 1920x1080 pixels,\nde 10 Mo au maximum.
+1600001	Échec du chargement.
+1600002	Choisir un nouveau fond ?
+1600003	Photos du menu XMBESC_TM
+1600004	Images 2D
+1600005	Réinitialiser le fond
+1600006	Échec de l'enregistrement de l'image.\nLibérez de l'espace.
+1600007	Échec de l'enregistrement de l'image.
+1700000	Impossible d'utiliser la sauvegarde d'un autre utilisateur.
+1700001	Espace insuffisant.
+1700002	Supprimer d'autres sauvegardes pour faire de la place ?
+1700007	Annuler la sauvegarde ?
+1700008	Annuler le chargement ?
+1700009	Annuler la suppression ?
+1700010	Échec de la sauvegarde.\nAnnuler la sauvegarde ?
+1700011	Échec du chargement.\nAnnuler le chargement ?
+1700012	Échec de la suppression.\nAnnuler la suppression ?
+1700013	Échec de la sauvegarde de\n%s.\nAnnuler la sauvegarde ?
+1700014	Échec du chargement de\n%s.\nAnnuler le chargement ?
+1800000	Le jeu va être installé.\nIl faut au moins %lld Mo d'espace libre\npour l'installation. Voulez-vous continuer ?
+1800001	Annuler l'installation ?
+1800002	Installation terminée.
+1800003	Arrêt de l'installation. Veuillez patienter.
+1800004	Installation en cours. N'éteignez pas la PlayStation®3.
+1800005	Encore %d minutes...
+1800006	Encore %d secondes...
+1800007	Échec de l'installation des données du jeu.
+1800008	Les données du jeu sont déjà installées.
+1800009	Les données installées sont corrompues.\nLe jeu démarre sans les données installées.\n\nPour régler le problème, quittez le jeu et\nsupprimez les données suivantes :\n« Hatsune Miku: Project DIVA F 2nd Install Data »\n\nVous pouvez réinstaller depuis le menu « Autres ».
+1800010	Échec de l'enregistrement du Classement des Edits.\n\nLes infos de jeu n'apparaîtront pas\nsur les Edits en ligne des autres joueurs.
+1800011	Échec de l'enregistrement des données réseau temporaires.\n\nIl y aura plus de transferts réseau,\nmais la progression n'est pas touchée.
+1800012	Les infos du Classement des Edits sont endommagées.\nSuppression des données endommagées.\n\nLes infos Edit Play sauvegardées n'apparaîtront pas\nsur les Edits en ligne des autres joueurs.
+1800013	Les données réseau temporaires sont endommagées.\nSuppression des données endommagées.\n\nLa progression n'est pas touchée.
+1800014	La liste des morceaux Piapro est endommagée.\nDébut de la réparation.
+1800015	Morceau Piapro endommagé trouvé.\nRéparation impossible. Suppression des données endommagées.
+1800016	Réparation de la liste Piapro.\n%u/%u fichiers terminés
+1800017	Liste des morceaux Piapro réparée.
+1800018	Morceau trouvé hors de la\nliste des morceaux Piapro.\nAjout à la liste...
+1800019	Ajout à la liste Piapro.\n%u/%u fichiers terminés
+1800020	Ajouté à la liste Piapro.
+2000000	Règle le volume du son des\n\ntouches en jeu.
+2000001	Règle le volume de la\n\nmusique.
+2000002	Règle le volume des bruitages.
+2000003	Choisissez comment faire les\n\nscratchs en jeu.\n\n« Écran » : seulement sur\n\nl'écran tactile.
+2000004	Choisissez comment faire les\n\nscratchs en jeu.\n\n« Pavé arrière » : seulement\n\nsur le pavé tactile arrière.
+2000005	Choisissez comment faire les\n\nscratchs en jeu.\n\n« Les deux » : sur l'écran et\n\nsur le pavé tactile arrière.
+2000006	Avance ou retarde les icônes\n\nde mélodie si votre TV affiche\n\nl'image en retard.
+2000007	Si vous ratez une note (MISS),\n\nle chant continue-t-il ou\n\ns'arrête-t-il ?
+2000008	Règle la sensibilité des\n\nscratchs.
+2000009	Règle la sensibilité des coups\n\nde stick.
+2000010	Règle le Cross-Save.\n\n\n\nLe manuel explique ce qui est\n\nsauvegardé, et à quel moment.
+2000011	Le jeu sauvegarde tout seul\n\nvotre progression.
+2000012	Sauvegarde votre progression.
+2000013	★Charger une sauvegarde
+2000014	★Supprimer une sauvegarde
+2000015	Retourne à l'écran titre.
+2000016	Avance ou retarde les icônes\n\nde mélodie si votre TV affiche\n\nl'image en retard. Ne concerne\n\nque le mode Edit Play.
+2000017	Règle la taille de l'image.
+2000018	Active la 3D pour les clips\n\net le Live Studio.
+2000019	Règle la profondeur de\n\nl'image 3D.
+2000020	Règle à quel point l'image 3D\n\nsort de l'écran.
+2000021	Active la 3D pour les clips\n\net le Live Studio.\n\nIl faut un téléviseur 3D.
+2000022	Règle la profondeur de\n\nl'image 3D. Il faut un\n\ntéléviseur 3D.
+2000023	Règle à quel point l'image 3D\n\nsort de l'écran. Il faut un\n\ntéléviseur 3D.
+2000024	Règle les options de jeu et la\n\nlangue des sous-titres :\n\njaponais en romaji ou\n\nanglais.
+2000025	Règle le son.
+2000026	Règle l'affichage.
+2000027	Règle le bon moment pour\n\nappuyer quand une icône\n\narrive sur sa cible.
+2000028	Installe les données du jeu\n\nsur la PlayStation®3.
+2000029	Récupère la sauvegarde du\n\npremier « Project DIVA F/f ».
+2000030	Règle les bords de l'image.
+2000031	Lancer le calibrage ?
+2000032	Trois icônes de mélodie vont traverser l'écran lentement.\n\nAppuyez sur  quand chacune passe sur sa cible.
+2000033	Le décalage de l'affichage a bien été calculé.\n\nSi vous avez touché les trois cibles,\nle réglage devrait être bon.
+2000034	Calibrer le timing des boutons
+2000035	Refaire
+2000036	Confirmer
+2000037	Règle le volume du son joué\n\nquand vous réussissez le\n\nChance Time.
+2000038	Choisissez comment faire les\n\nscratchs en jeu.\n\n« Stick » : avec les sticks\n\ngauche et droit.
+2000041	Affiche les paroles traduites\n\nen anglais, ou en japonais\n\nécrit en lettres latines.\n\nCertaines chansons n'ont pas\n\nde traduction.
+2100011	Tout retirer
+2100012	Les BAD et MISS comptent
+2100013	comme des SAFE : pas de
+2100014	perte d'énergie, mais une
+2100015	note « SO CLOSE ».
+2100016	Si votre énergie tombe à 0,
+2100017	elle remonte à 100 %.
+2100018	Une seule fois, attention !
+2100020	COOL, GOOD et SAFE sont
+2100021	plus faciles à obtenir : le
+2100022	timing est moins strict.
+2100024	Fini les cibles doubles
+2100025	et les étoiles
+2100026	doubles.
+2100028	Fini les cibles doubles
+2100029	et les étoiles
+2100030	doubles.
+2100032	Jouez les étoiles ☆ avec
+2100033	avec ///.
+2100036	Jouez les étoiles ☆ avec
+2100037	avec /.
+2100040	Les cibles apparaissent au
+2100041	dernier moment.
+2100044	Les GOOD et les SAFE font
+2100045	perdre de l'énergie, et la
+2100046	jauge ne remonte pas
+2100047	au-delà de la moitié.
+2100048	Les icônes de mélodie vont
+2100049	plus vite que d'habitude.
+2100052	Les icônes de mélodie et les
+2100053	cibles sont toutes petites.
+2100056	Les icônes de mélodie
+2100057	arrivent de n'importe où.
+2100060	Retire tous les objets
+2100061	équipés.
+2200000	Téléchargez des Edits du\n\nclassement.
+2200001	Téléchargez les Edits les\n\nplus récents.
+2200002	Cherchez les Edits d'autres\n\njoueurs.
+2200003	Consultez les profils des\n\nauteurs des Edits que vous\n\navez téléchargés.
+2200004	Modifiez votre profil.\n\nLes autres joueurs pourront\n\nle voir.
+2200005	Partagez vos Edits avec tout\n\nle monde sur le « PSN ».
+2200006	Cherchez un morceau par\n\nmot-clé.
+2200007	Cherchez un morceau par\n\ntag.
+2200008	Choisissez un morceau parmi\n\nles favoris de votre compte\n\nPiapro.
+2200009	Vous avez l'ID d'envoi d'un\n\nEdit ? Téléchargez-le ici.
+2200010	Téléchargez les Edits de vos\n\namis « PSN ».
+2200011	Saisissez l'ID en ligne d'un\n\njoueur pour télécharger les\n\nEdits qu'il a publiés.
+2200012	Cherchez par mot-clé parmi\n\nles Edits publiés sur\n\nPiapro.
+2200013	Cherchez les Edits qui\n\nutilisent un morceau de vos\n\nfavoris Piapro.
+3000201	Retrouvez ici les modules et les objets à débloquer\nen jouant au jeu de rythme.
+3000202	Les conditions « Par chanson » se remplissent en jouant\nla chanson choisie. Pour les conditions « Communes »,\npeu importe la chanson : toutes vos parties comptent.
+3000203	Un nom en blanc ? C'est déjà débloqué ! S'il est grisé,\nplacez le curseur dessus pour savoir comment l'obtenir.
+3000204	Chaque élément débloqué dévoile les conditions de ses\nvoisins du dessus et du dessous. Une fois ces conditions\nremplies, l'objet vous attend à la boutique !
+3000301	Ici, vous jouez aux Edits que vous avez téléchargés ou\ncréés. Pour faire le ménage, passez par le mode Edit.
+3000302	Un coup de coeur pour un Edit ? Sélectionnez-le et\nappuyez sur  pour l'ajouter à vos favoris !
+3000303	L'onglet « Favoris » n'affiche que vos coups de coeur.
+3000304	Quand vous vous connectez au réseau, vos favoris font\ngrimper le compteur de leurs créateurs. Pour voir le\nvôtre, rendez-vous dans le menu réseau.
+3000401	Changez ici la tenue des personnages (leur « module »)\net le skin du jeu de rythme. Et passez à la boutique :\nil y a des looks pour tous les goûts !
+3000402	Chaque personnage a son module, et vous pouvez confier\nla chanson à quelqu'un d'autre dans le choix des parties.\nUne fois débloqués, les modules conseillés pour chaque\nchanson sont aussi proposés !
+3000403	Certaines chansons ont des invités surprises. Remplissez\nles bonnes conditions, et vous pourrez changer leur\nmodule à eux aussi.
+3000404	Un module, quelques accessoires, et que la fête commence !\nAppuyez sur  pour repartir de zéro à tout moment. Vos\ntenues préférées se sauvegardent et se chargent dans les\nréglages des modules.
+3000701	La DIVA Room, c'est là que vivent Miku et ses amis.
+3000702	Appuyez sur  pour ouvrir le menu de la chambre.\nAvec « Réaménager », changez le thème et disposez\nmeubles et objets à votre goût.
+3000703	Certains objets donnent des idées aux personnages, qui\nviendront s'en servir. Pour savoir lesquels, ouvrez\n« Événements d'objets » dans le menu.
+3000704	« Cadeaux » vous permet de gâter le personnage. Selon\nle cadeau, et selon ce que vous avez déjà offert,\nchacun réagit à sa façon !
+3000705	« Gadgets » donne accès aux objets un peu spéciaux :\nréveil, télé, juke-box... Amusez-vous !
+3000706	Quand un personnage est vraiment de bonne humeur, il\nlui arrive de demander quelque chose. Une icône spéciale\nau-dessus de sa tête ? Passez en mode Communication :\nil vous dira de quoi il a envie !
+3000707	Dites oui, et vous gagnerez son affection. Alors,\nprêtez-lui l'oreille !
+3000801	Quand un personnage est vraiment de bonne humeur, il\nlui arrive de demander quelque chose. Une bulle spéciale ?\nPassez en mode Communication pour savoir ce qu'il veut !
+3000802	Dites oui, et vous gagnerez son affection. Alors,\nprêtez-lui l'oreille !
+3000901	« Réaménager », c'est la chambre comme vous l'aimez !\nChoisissez un objet, puis appuyez sur  pour\nl'installer.
+3000902	« Changer d'ensemble » remplace tous les meubles d'un\ncoup. Encore faut-il en avoir, bien sûr !
+3000903	Choisissez un emplacement, puis appuyez sur  pour y\nposer l'objet. Vous pouvez aussi l'échanger ou l'enlever.\nÀ vous le feng shui !\n
+3001101	Un peu de musique ?\nChoisissez un morceau et lancez-le !
+3001102	Avec les playlists, composez vos propres petits albums.\nPour commencer, choisissez « Nouvelle playlist » : elle\ns'ajoutera à la liste de gauche.
+3001103	Appuyez sur  sur une playlist pour la « Modifier »,\nla « Renommer », la « Réorganiser » ou la\n« Supprimer ».
+3001104	« Modifier », puis « Ajouter » : votre playlist gagne une\nchanson. Au choix, un titre du jeu qui a son clip, ou un\nMP3 enregistré sur votre console.
+3001105	Dans la liste de droite, vous pouvez « Réorganiser » ou\n« Supprimer » les morceaux. Quand « Espace utilisé »\natteint 100 %, c'est plein ! Et attention, cet espace\nest partagé entre toutes vos playlists.
+3001106	Votre playlist est prête ? Écoutez-la, dans l'ordre,\nau hasard ou en boucle. Mettez « Chambre » sur « ON »\npour qu'elle résonne aussi dans la DIVA Room.
+3001201	Envie de regarder un clip ?\nIl n'y a qu'à choisir !
+3001202	Réunissez vos clips préférés dans une playlist pour les\nregarder à volonté. Choisissez « Nouvelle playlist » :\nelle s'ajoutera à la liste de gauche.
+3001203	Appuyez sur  sur une playlist pour la « Modifier »,\nla « Renommer », la « Réorganiser » ou la\n« Supprimer ».
+3001204	« Modifier », puis « Ajouter », pour y mettre un clip de\n« Hatsune Miku: Project DIVA F 2nd ». Le menu de droite\nsert à le « Personnaliser », à régler le « Bonus Event »,\nà le « Réorganiser » ou à le « Supprimer ».
+3001205	« Bonus Event » décide si la scène bonus du clip est\nmontrée ou non. Et n'oubliez pas : toutes playlists\nconfondues, pas question de dépasser les 100 % affichés\nen haut à droite !
+3001206	Installez-vous et lancez la playlist, au hasard ou en\nboucle ! Les modules sont ceux du jeu de rythme.\nLes touches directionnelles changent de clip, START\npermet de quitter.
+3001301	Profitez des illustrations et du film d'ouverture en\nplein écran.
+3001302	Appuyez sur  pour ouvrir le menu : choisissez l'image\naffichée sur l'écran de la chambre, ou celles des écrans\nde chargement.
+3001303	Avec , ajoutez une image aux écrans de chargement\nou retirez-la. Vous pouvez aussi l'afficher sur l'écran\nde la DIVA Room.
+3001304	Et si vous montriez vos propres images ? Choisissez-les\nparmi celles de votre console.
+3001305	Il faut des images JPEG ou PNG de 256x256 à 1920x1080,\nde 10 Mo au maximum. Les JPEG progressifs et les PNG\nentrelacés ne passent pas, désolé !
+3001401	Prêt à créer votre propre Edit ? Imaginez le clip,\npuis placez les touches et les étoiles ☆ à jouer.
+3001402	Commençons par le commencement : choisissez « Nouvelles\ndonnées », puis le mode simple (idéal pour débuter !) ou\nle mode normal (pour les habitués).
+3001403	Côté musique, prenez une chanson du jeu ou un MP3 de\nvotre console. Passez de l'onglet Vidéo à l'onglet MP3\npour trouver votre bonheur.
+3001404	Réglez ensuite le BPM et la mesure. Avec une chanson du\njeu, il n'y a rien à toucher. Avec un MP3, en revanche,\nc'est à vous de jouer.
+3001405	Il faut maintenant un décor pour votre clip. Pas de\nstress : BPM, mesure, modules et décor se changent\naussi en cours de route.
+3001406	Au tour des personnages : trois au maximum, avec leurs\nmodules et leurs accessoires. Quand tout le monde est\nprêt, l'édition peut commencer !
+3001407	Voici l'écran d'édition. Chaque ligne correspond à un\ntype de réglage. Haut et bas pour changer de ligne,\ngauche et droite pour avancer ou reculer dans le temps.
+3001408	Sur la ligne de temps, placez vos personnages, faites-les\nbouger, changez leurs expressions et dirigez la caméra.\nIl y a aussi les fonds, les effets et les paroles.
+3001409	Sur la ligne « Cibles », placez les notes à jouer, le\nChance Time et les Technical Zones. Une seule\ncontrainte : rien dans la première mesure !
+3001410	À tout moment, regardez un aperçu, le clip en entier, ou\nfaites un essai. Vérifiez petit à petit, vous vous\nfaciliterez la vie. Allez, au travail :\nà vous de créer votre Edit !
+3001501	Réglez ici le BPM et la mesure. Le BPM, c'est le nombre\nde battements par minute, autrement dit la vitesse de\nla chanson. Saisissez-le vous-même, ou laissez le jeu\nle calculer.
+3001502	Pour calculer le BPM, lancez le morceau avec , puis\nappuyez sur  en suivant la musique.
+3001601	En mode Edit, tout se passe sur la ligne de temps : on y\npose des boîtes et des icônes pour créer le clip et la\npartition. Pour commencer, choisissez une ligne à gauche.
+3001602	Haut et bas changent de ligne. La barre rouge, elle, se\ndéplace dans le temps, à gauche ou à droite. Et avec le\nstick droit, vous zoomez.
+3001603	Besoin de recul ? Dézoomez pour tout voir d'un coup.\nLes barres se grisent et on ne peut plus rien modifier :\nil suffit de zoomer à nouveau pour reprendre le travail.
+3001604	Personnages, scène sonore, effets, paroles : chaque\nligne s'occupe d'une partie de votre clip.
+3001605	Sur la ligne d'un personnage (1P, 2P, etc.), d'autres\nréglages apparaissent : ses animations, les expressions\nde son visage et bien plus.
+3001606	Appuyez sur  pour ouvrir le menu de la ligne choisie.\nSur une boîte ou une icône déjà posée, vous pourrez\nchanger ses réglages ou sa durée.
+3001607	C'est sur la ligne « Cibles » que naît la partition.\n« Insérer des cibles » fixe les notes et leur timing,\n« Placer les cibles » leur position à l'écran.
+3001608	En haut à droite s'affichent la capacité vidéo et la\ncapacité de placements. Gare à ne pas dépasser !
+3001609	L'icône RA est rouge, à côté de « Capacité vidéo » ?\nVotre Edit fonctionne aussi en mode AR Live !
+3001610	 lance un aperçu rapide.  ouvre le menu Edit, où\nvous pouvez supprimer des boîtes et des icônes.\n« Annuler » rattrape vos erreurs, mais restez prudent\nquand vous supprimez.
+3001611	Appuyez sur START pour ouvrir les options d'édition :\nsauvegarde, modules et essai du jeu, tout est là.
+3001701	Le mode simple vous mâche le travail ! La ligne de temps\ncontient déjà des boîtes et des icônes. Déplacez la barre\nrouge, puis essayez d'autres animations et décors.
+3001702	Chaque élément a son menu, où vous réglez ses détails,\nsa durée et le reste. Faites un clip qui vous ressemble !
+3001703	La ligne « Cibles » sert à composer la partition.\n« Insérer des cibles » dit quand elles arrivent,\n« Placer les cibles », à quel endroit.
+3001704	Une fois à l'aise, choisissez dans les options d'édition\nles lignes à afficher.\nEt maintenant, épatez-nous avec votre clip !
+3001801	Mikudayo est un cas à part : impossible de changer ses\naccessoires ou de lui mettre quelque chose en main.\nPour passer à un autre module, faites votre choix dans\nle menu Personnaliser.
+3001901	Affichez ou cachez ici les accessoires des personnages :\nchapeaux, lunettes et compagnie. Il y en a pour la tête,\nle visage, la poitrine et le dos.
+3001902	Choisissez la tenue dans « Personnaliser », dans les\n« Options d'édition ». Elle n'apparaît dans l'aperçu\nqu'une fois réglée sur la ligne de personnalisation.
+3002001	Cette ligne place le personnage : où il est, à quelle\nhauteur et de quel côté il regarde.
+3002002	Pour déplacer un personnage, donnez-lui un point de\ndépart et un point d'arrivée. S'ils sont identiques, il\nne bougera pas.
+3002101	Choisissez une animation dans la liste et le personnage\ns'anime ! Réglez aussi sa vitesse, le moment où elle\ncommence et l'enchaînement avec la suivante.
+3002201	Placez la caméra et choisissez ce qu'elle regarde, puis\naffinez son trajet dans « Réglages ». Pour la faire\nbouger, posez des clés dans la boîte : six au maximum.
+3002301	Deux fois la même touche : cible double. Une touche\nmaintenue plus une direction : cible longue. Le stick\ndroit place une étoile ☆, qui peut elle aussi être\ndouble ou reliée à d'autres.
+3002302	« Saisir la position » place la cible. Pour choisir par\noù arrive l'icône de mélodie, prenez « Saisir le trajet »\npuis appuyez sur .
+3002401	Dans les « Options d'édition », essayez votre Edit et\nsauvegardez-le. Il y a aussi plein d'autres réglages à\ndécouvrir.
+3002402	« Affichage de la ligne de temps » cache les lignes dont\nvous ne vous servez pas. On y voit tout de suite plus\nclair !
+3002403	Dans « Infos du morceau », notez le titre, l'auteur et un\ncommentaire, et choisissez la difficulté. Votre nom\ns'affiche dans Edit Play et en réseau.
+3002404	« Mot de passe » affiche votre mot de passe. Si vous\npartagez votre Edit, personne ne pourra le modifier sans\nlui.
+3002405	Le mot de passe est créé automatiquement. Rassurez-vous,\non peut jouer à votre Edit sans le connaître.
+3002406	« Importer des données musicales » reprend la partition\nd'un autre Edit que vous avez téléchargé.
+3002407	Les Edits ne se sauvegardent PAS tout seuls ! Pensez à\nle faire avant de quitter, sinon tout sera perdu.\nOn vous aura prévenu !
+3002501	Vos personnages en concert chez vous, grâce à la réalité\naugmentée ! Choisissez d'abord « Mode RA ». Pas de\nmarqueur sous la main ? Prenez le « Mode sans\nmarqueur RA ».
+3002502	Avec le marqueur RA officiel, les personnages sont à la\nbonne taille à coup sûr. Appuyez sur la touche L pour\npasser en « Mode avec marqueur RA ».
+3002503	Posez le marqueur bien à plat et cadrez-le dans le carré\nvert, à 30 cm au moins de la console. Dans les deux\nmodes, un lieu aux formes et aux couleurs nettes donne\nde meilleurs résultats.
+3002504	Une fois le personnage là, bougez doucement la PS®Vita\npour agrandir la scène. Plus il y a de bâtons lumineux\net plus la jauge monte, plus l'image sera stable !
+3002505	Pendant le concert, restez près de l'endroit choisi. Si\nvous vous éloignez trop, revenez cadrer le marqueur.\nEt n'oubliez pas les photos, avec la touche R !
+3002506	Avec un Edit, ni décor ni notes à l'écran, mais les\nposes du personnage, les jeux de lumière et le reste\nsont bien là !
+3002601	Place à la séance photo ! Faites glisser les personnages\ndu doigt ou avec les touches directionnelles. Les sticks\nservent à zoomer et à tourner, la touche L à changer de\npersonnage.
+3002602	Pose, expression, regard... Tout est dans « Réglage de la\npose ». Quand c'est parfait, appuyez sur R : souriez !\nVos mises en scène préférées se sauvegardent aussi.
+3002603	Le menu cache le personnage ? Appuyez sur  pour le\ndéplacer, ou sur START pour le faire disparaître.
+3002701	Place à la séance photo ! Les touches directionnelles\ndéplacent les personnages, le stick droit les tourne et\nle stick gauche zoome. Pour changer de personnage,\nappuyez sur .
+3002702	 ouvre le menu. Pose, expression, regard... Tout est\ndans « Réglage de la pose ». Quand c'est parfait, appuyez\nsur  : souriez ! Vos mises en scène préférées se\nsauvegardent aussi.
+3002703	« Réglages de l'image » change le fond. Prenez une image\ndu jeu, ou l'une de celles enregistrées sur votre\nPlayStation®3.
+3002704	Il faut des images JPEG ou PNG de 256x256 à 1920x1080,\nde 10 Mo au maximum. Les JPEG progressifs et les PNG\nentrelacés ne passent pas, désolé !
+3002705	Dernier détail : gardez au moins 16 Mo d'espace libre sur\nvotre PlayStation®3, sinon l'image ne se chargera pas.
+3002706	Le menu cache le personnage ? Appuyez sur  pour le\ndéplacer, ou sur START pour le faire disparaître.
+3002801	Choisissez la musique de votre Edit. En vous connectant\nau « PSN », vous pouvez aussi télécharger des morceaux\ndepuis Piapro.
+3002802	Piapro est le site de Crypton Future Media, Inc., les\ncréateurs de Hatsune Miku. Les fans y partagent leurs\ncréations : une vraie caverne d'Ali Baba !
+3002803	Pour récupérer un morceau, ouvrez « Morceaux Piapro » et\nchoisissez « Rechercher de la musique sur Piapro ».
+3002804	Il vous faut un ID Piapro et un mot de passe DIVA. Tout\nest expliqué dans le manuel.
+3002805	Cherchez un morceau par mot-clé ou par tag, ou piochez\ndans vos favoris du site Piapro.
+3002806	Avant de télécharger un morceau, vous devez accepter les\nconditions fixées par son auteur. Merci de les\nrespecter !
+3002807	Si un Edit utilise un morceau Piapro, ce morceau se\ntélécharge tout seul.
+3002808	Les Edits créés avec un morceau Piapro portent la marque\nPiapro. Quand vous les envoyez sur le réseau, ils sont\naussi publiés à votre nom sur Piapro.
+3002901	Connectez-vous au « PSN » pour découvrir les Edits et les\nprofils des autres joueurs. Partagez-y aussi vos propres\ncréations !
+3002902	Jetez un oeil au classement des Edits : il change toutes\nles semaines, alors revenez souvent !
+3002903	« Nouveaux Edits » réunit les dernières créations, de la\nplus récente à la plus ancienne.
+3002904	Pour trouver un Edit, saisissez son ID d'envoi ou l'ID en\nligne de son auteur, ou regardez ce que vos amis ont\nenvoyé.
+3002905	Vous avez un compte Piapro ? Cherchez les Edits qui en\nutilisent les morceaux, par mot-clé ou parmi vos\nfavoris.
+3002906	« Vos données » sert à envoyer et à gérer vos Edits, 80\nau maximum. Rendez-les publics pour que tout le monde\ny joue !
+3002907	Vous pouvez proposer jusqu'à 10 Edits au classement et\ndans les « Nouveaux Edits ».
+3002908	Si vous publiez un Edit créé avec un morceau Piapro, il\napparaîtra sur Piapro à côté de ce morceau.
+3002909	Vous pouvez aussi envoyer un Edit sans le rendre public.\nPersonne ne le verra dans les listes, mais...
+3002910	...si vous autorisez le partage, il suffit de connaître\nson ID d'envoi pour le télécharger. Pratique pour le\nréserver à vos amis !
+3002911	« Modifier votre profil » personnalise le profil que les\nautres voient sur le « PSN ». Votre anniversaire et vos\ninfos de jeu peuvent rester secrets.
+3002912	Attention : chaque Edit partagé est accompagné de votre\nprofil !
+3002913	Quand vous téléchargez un Edit, le profil de son auteur\nrejoint votre liste. Vous pouvez aussi en ajouter un en\nsaisissant un ID en ligne.
+3100101	Bienvenue dans le jeu de rythme ! Voyons les bases.\nChoisissez d'abord une chanson et une difficulté.\nDans « Personnaliser », changez la tenue des personnages\net l'habillage de l'écran de jeu (le « skin ») !
+3100102	Touchez un personnage pour passer en Communication.\nIdéal pour faire connaissance !
+3100103	Caressez-lui la tête pour gonfler le ballon coeur, mais\nsans le faire éclater ! Si vous en faites trop, ou si\nvous touchez là où il ne faut pas, il va se fâcher.\nAttention où vous mettez les doigts !
+3100104	Avec un peu de doigté, vous déclencherez la « Fever »\nde l'amitié ! D'habitude, mieux vaut ne pas embêter les\npersonnages, mais pendant la Fever, tout est permis !
+3100105	Pendant la Fever, le ballon coeur n'éclate pas :\nprofitez-en jusqu'à la dernière seconde ! Avec un peu\nd'entraînement, vous deviendrez ami avec tout le monde.
+3100106	Rien que pour vous, une petite astuce !\nTerminez le Chance Time par un double scratch sur la\ndernière étoile ☆ : le clip se jouera sans sa scène bonus.
+3101101	Bienvenue dans le jeu de rythme ! Voyons les bases.\nChoisissez d'abord une chanson et une difficulté.\nDans « Personnaliser », changez la tenue des personnages\net l'habillage de l'écran de jeu (le « skin ») !
+3101102	Un conseil important !\nCertains téléviseurs affichent l'image avec un léger\nretard. Si vos appuis vous semblent décalés, réglez le\ntiming des boutons.
+3101103	Pour cela, mettez la partie en pause, choisissez\n« Options », puis « Calibrer le timing des boutons ».\nVous trouverez aussi ce réglage dans les options du jeu,\nau menu Autres.
+3101104	Dans la DIVA Room, appuyez sur  pour passer en mode\nCommunication et faire connaissance ! Le stick gauche\ndéplace la main, et  sert à toucher le personnage.
+3101105	Caressez-lui la tête pour gonfler le ballon coeur, mais\nsans le faire éclater ! Si vous en faites trop, ou si\nvous touchez là où il ne faut pas, il va se fâcher.\nAttention où vous mettez les doigts !
+3101106	Avec un peu de doigté, vous déclencherez la « Fever »\nde l'amitié ! D'habitude, mieux vaut ne pas embêter les\npersonnages, mais pendant la Fever, tout est permis !
+3101107	Pendant la Fever, le ballon coeur n'éclate pas :\nprofitez-en jusqu'à la dernière seconde ! Avec un peu\nd'entraînement, vous deviendrez ami avec tout le monde.
+3101108	Vos personnages préférés montent sur scène rien que pour\nvous ! Choisissez une chanson, ou toute une playlist.\nLes modules se changent dans le menu Personnaliser.
+3101109	Agitez votre bâton lumineux à coups de stick droit et\nmettez l'ambiance !
+3101110	 et  changent de caméra. Le stick gauche la\ndéplace, les touches directionnelles choisissent ce\nqu'elle regarde, et  et  servent à zoomer.
+3101111	En mode auto, les caméras s'enchaînent toutes seules.\nVous ne pouvez alors plus les diriger, ni avec le stick\ngauche, ni avec les touches directionnelles.
+3101112	Rien que pour vous, une petite astuce !\nTerminez le Chance Time par un coup des deux sticks sur la\ndernière étoile ☆ : le clip se jouera sans sa scène bonus.
+3101113	L'icône RA est rouge, à côté de la capacité vidéo ?\nVotre Edit fonctionne aussi en mode AR Live dans\n« Hatsune Miku: Project DIVA F 2nd » sur\nPlayStation®Vita !
+3110101	« Hatsune Miku: Project DIVA F 2nd » propose des\nsous-titres en anglais pour la plupart des chansons.\nLes activer est un jeu d'enfant.
+3110102	Dans le menu Autres, réglez « Sous-titres » sur\n« English ». Ils s'afficheront aussi au Live Studio.
+3110103	Dans « Hatsune Miku: Project DIVA F 2nd », les chansons\npeuvent avoir des sous-titres en anglais.\nLes activer est un jeu d'enfant.
+3110104	Dans le menu Autres, réglez « Sous-titres » sur\n« English ». Ils s'afficheront aussi en mode AR Live.
+3110105	Les sous-titres en anglais existent aussi en mode RA !\nRéglez « Sous-titres » sur « English » dans le menu\nAutres.
+3110106	Les sous-titres en anglais existent aussi au Live Studio !\nRéglez « Sous-titres » sur « English » dans le menu\nAutres.
+6000000	Oui
+6000001	Non
+6000005	－－－－－
+6000010	Afficher
+6000011	Ne pas afficher
+6000012	Réglages
+6000013	Changer la longueur
+6000014	Quitter
+6000015	Saisie manuelle
+6000016	Préréglages
+6000017	Aucun
+6000018	Difficulté
+6000020	Saisir les paroles
+6000021	Choisir la palette
+6000022	Mouvement des lèvres
+6000023	Choisir la main
+6000024	Choisir l'expression
+6000025	Changer l'effet
+6000026	Changer le fondu
+6000027	SANS NOM
+6000028	Saisissez un commentaire.
+6000029	AUCUNE DONNÉE
+6000030	Saisissez un mot de passe
+6000031	Vous pouvez saisir un commentaire.
+6000032	Régler le Chance Time
+6000033	Régler la Technical Zone
+6010000	Options
+6010001	Autres menus
+6010002	Son des boutons
+6010003	Musique
+6010004	Bruitages
+6010005	Commandes des étoiles
+6010006	Calibrer le timing des boutons
+6010007	Chant après une erreur
+6010008	Sauvegarde auto
+6010009	Sauvegarder
+6010010	★Charger une sauvegarde
+6010011	★Supprimer une sauvegarde
+6010012	Revenir à l'écran titre
+6010013	Options 1
+6010014	Options 2
+6010015	Timing d'Edit Play
+6010016	Taille de l'écran
+6010018	Profondeur 3D
+6010019	Jaillissement 3D
+6010020	Installer les données du jeu
+6010021	Volume de la musique
+6010022	Volume des boutons
+6010023	Volume des bruitages
+6010024	Calibrer le timing des boutons
+6010025	Timing d'Edit Play
+6010026	Régler la profondeur 3D
+6010027	Régler le jaillissement 3D
+6010028	Volume du Chance Time
+6010029	Sensibilité du scratch
+6010030	Réinit. la 3D des chansons
+6010031	Écran
+6010032	Pavé arrière
+6010033	Les deux
+6010034	Pas chanté
+6010035	Chanté
+6010036	Bas
+6010037	Moyen
+6010038	Haut
+6010039	Options du jeu
+6010040	Options du son
+6010041	Options TV
+6010042	Calibrage rapide du timing
+6010043	Importer les Edits du jeu précédent
+6010044	Cross-Save
+6010047	Recalibrer
+6010048	Confirmer
+6010049	Stick
+6010050	Auto
+6010051	Manuel
+6010052	Sensibilité des coups de stick
+6010053	Zone d'affichage
+6010054	Tutoriel
+6010055	Jeu de rythme
+6010056	Menu principal
+6010057	Sous-titres
+6010058	Romaji japonais
+6020000	Chambre de Miku
+6020001	Chambre de Rin
+6020002	Chambre de Len
+6020003	Chambre de Luka
+6020004	Chambre de Kaito
+6020005	Chambre de Meiko
+6020006	Chambre des invités
+6020007	(Vous êtes ici)
+6020008	Réaménager
+6020009	Personnaliser
+6020010	Événements d'objets
+6020011	Cadeaux
+6020012	Gadgets
+6020013	Collection d'événements
+6020014	Affinité
+6020015	Changer de chambre
+6020016	Réveil
+6020017	Minuteur
+6020018	Juke-box
+6020019	TV
+6020020	Console de jeu
+6020021	Galerie d'art
+6020022	Thèmes de chambre
+6020023	Meubles
+6020024	Objets à placer
+6020025	Boutique
+6020026	Tables
+6020027	Chaises
+6020028	Étagères
+6020029	Lits
+6020030	Ensembles de meubles
+6020031	Écrans
+6020032	Objets au sol
+6020033	Objets d'étagère
+6020034	Objets muraux
+6020035	Changer
+6020036	Cadeaux - Nourriture
+6020037	Cadeaux - Divers
+6020038	Boutique
+6020039	 : affinité au niveau 1.
+6020040	 : affinité au niveau 2.
+6020041	 : affinité au niveau 3.
+6020042	 : affinité au niveau 4.
+6020043	 : affinité au niveau 5.
+6020044	 : affinité au maximum !
+6020045	Vous n'avez pas encore vu\ncet événement.
+6020046	Changer d'ensemble
+6020047	Alarme électrique
+6020048	Sonnerie
+6020049	Chants d'oiseaux
+6020050	Disposer les objets
+6030000	Choisir la playlist
+6030001	Nouvelle playlist
+6030002	Ajouter
+6030003	Playlist
+6030004	Nom de la playlist
+6030005	Espace utilisé
+6030006	Réorganiser
+6030007	Bonus Event
+6030008	Supprimer
+6030009	Afficher sur l'écran
+6030010	Retirer de la chambre
+6030011	Tout afficher
+6030012	Réinit. les images
+6030013	Écran de chargement
+6030014	Retirer de la chambre
+6030015	Image perso sur l'écran
+6030016	Réinit. l'image de l'écran
+6030017	Publié le : %4d/%2d/%2d　%2d:%02d
+6030018	Producteur :
+6030019	Durée du morceau : %02d:02d
+6030020	Taille du fichier : %.1f Mo
+6030021	Nom complet du créateur : %s
+6030022	Titre du morceau : %s
+6030023	Nom du créateur : %s
+6030024	Détails
+6030025	Supprimer
+6030026	Supprimer ce morceau Piapro ?
+6030027	Taille
+6030028	Morceau d'Edit : clip
+6030029	Morceau d'Edit : MP3
+6030030	Morceau d'Edit : morceau Piapro
+6030031	Télécharger le morceau de cet Edit\ndepuis Piapro ?
+6040001	Aléatoire
+6050000	Menu Personnaliser
+6050002	Aléatoire
+6050003	Non défini
+6050004	Changer
+6050005	Choix des parties
+6050006	Vidéo
+6050007	Charger un favori
+6050008	Modifier les favoris
+6050009	Annuler les changements
+6050010	Module
+6050011	Tête
+6050012	Visage
+6050013	Poitrine
+6050014	Dos
+6050015	Réglages de personnalisation
+6050016	Boutique
+6050017	Perso.
+6050018	Retirer
+6050019	Module utilisé avant
+6050020	Ensemble conseillé
+6050021	Par défaut
+6050022	Skin
+6050023	Personnalisation %02d
+6050024	Personnalisation
+6050025	Nommez votre personnalisation.
+6060000	Infos de jeu
+6060001	Infos par morceau
+6060002	Liste des titres
+6060003	Mon profil
+6060004	Profil d'un ami
+6060005	Genre
+6060006	Homme
+6060007	Femme
+6060008	Secret
+6060009	Menu des records
+6060011	Anniversaire
+6060015	Titre
+6060016	Saisir le texte
+6060017	Morceau favori
+6060018	Module
+6060019	Perso.
+6060020	Verrouiller/déverrouiller
+6060021	Verrouiller/déverrouiller
+6060022	Écrire un mémo
+6060023	Supprimer
+6060024	Profil
+6060025	Liste des profils
+6060026	Écrire un commentaire
+6060027	Pseudo
+6060028	Commentaire
+6060029	Morceau favori
+6070000	Modules/personnalisation
+6070001	Cadeaux
+6070002	Objets de chambre
+6070003	Objets de tête
+6070004	Objets de visage
+6070005	Objets de poitrine
+6070006	Objets de dos
+6080001	Nouveau
+6080002	 Données d'installation
+6080003	 Données système temporaires
+6080004	Préparation des\ndonnées système.
+6080006	SEULE
+6080008	Difficulté :
+6080009	Morceau Piapro
+6080010	(Inutilisé)
+6080011	Ces données système sont vides. Chargement impossible.\n Pour une nouvelle partie, sauvegardez dans ces données système.
+6080012	Données système
+6080013	Données Edit
+6080014	Miniatures d'Edit
+6080015	Données de miniature.
+6080016	Sauvegarde de la miniature.
+6080017	Chargement de la miniature.
+6080018	Suppression de la miniature.
+6080019	Données système%d
+6080020	Données Edit%d
+6080021	Miniatures d'Edit%d
+6090000	Bouton
+6090001	Maintien
+6090002	Double
+6090003	Scratch
+6090004	Coup de stick
+6090005	Lien
+6090006	Étoile double
+6090007	Comme bouton
+6090008	Comme scratch
+6090009	Coup de stick
+6099000	Objets d'aide
+6099001	Son des boutons
+6099002	Commencer
+6100000	Revenir au jeu
+6100001	Revenir au clip
+6100002	Choix des chansons
+6100003	Revenir à la playlist
+6100004	Revenir à l'édition
+6100005	Réessayer
+6100006	Options
+6100007	Réglages 3D
+6100008	Dos
+6110000	Skin
+11000000	Film d'ouverture
+11001001	Film d'ouverture
+11002000	Image teaser
+11002001	Photo de la boîte A
+11002002	Photo de la boîte B
+11002005	Photo de groupe Piapro
+11050000	Mer calme
+11050001	Aurore
+11050002	Poireaaau
+11050003	Labyrinthe Miku-Miku
+11050004	Fond de partitions
+11050005	Rose
+11050006	Mer
+11050007	Fond mécha
+11050008	Studio abandonné
+11050009	Nostalgie
+11050010	Écran de sélection VS
+11050011	Salle de classe en bois 2
+11050012	Rayons lumineux !
+11050013	Ciel bleu dégagé
+11050014	Main
+11050015	Cercles
+11050016	Nuée de poussins
+11050017	Château ou un truc du genre
+11050018	Corbeille de fruits
+11050019	Scintillant
+11050020	Bonnes vieilles mires de couleur
+11050021	Ordinateur
+11050022	Clair de lune et musique
+11050023	Soleil
+11050024	Sons à foison
+11050025	À travers le vent de neige
+11050026	Mer d'étoiles
+11050027	Fond
+11050028	Jeu de combat
+11050029	Fond loufoque
+11050030	Chambre
+11050031	Forêt sombre
+30000000	Affichage des ombres
+30000001	Choisir l'animation
+30000002	Réglages de l'animation
+30000003	Choisir la scène
+30000004	Toutes les expressions
+30000005	Choisir l'expression 1
+30000006	Choisir l'expression 2
+30000007	Choisir la palette
+30000008	Réglage de l'axe Z
+30000009	Réglages BPM/mesure
+30000010	Mesurer le BPM
+30000011	Choisir la scène de départ
+30000012	Choisir les illustrations 2D
+30000013	Menu Edit
+30000014	Personnaliser
+30000015	Réglages du regard
+30000016	Affichage du modèle
+30000017	Réglages des paupières
+30000018	Changer la couleur
+30000019	Toutes les animations
+30000020	Quotidien
+30000021	Objets
+30000022	Actions
+30000023	Théâtre
+30000024	Danse A
+30000025	Danse B
+30000026	Danses uniques
+30000027	Instruments
+30000028	Toutes les caméras
+30000029	Caméra fixe
+30000030	Caméra zoom
+30000031	Caméra glissante
+30000032	Caméra de suivi
+30000033	Caméra personnage
+30000034	Caméra rotative
+30000035	Caméra grue
+30000036	Réglages de la caméra
+30000037	Tous les fonds
+30000038	Scène 1
+30000039	Scène 2
+30000040	Scène 3
+30000041	Illustrations 2D 1
+30000042	Illustrations 2D 2
+30000043	Illustrations 2D 3
+30000044	Illustrations 2D 4
+30000045	Illustrations 2D 5
+30000046	Réglages de la scène
+30000047	Choisir l'effet
+30000048	Catégorie 1
+30000049	Catégorie 2
+30000050	Catégorie 3
+30000051	Catégorie 4
+30000052	Tous les placements
+30000053	Placements fixes
+30000054	Placements mobiles
+30000055	Choisir l'objet
+30000056	Objet main gauche
+30000057	Objet main droite
+30000058	Objet à deux mains
+30000059	Instruments
+30000060	Affichage du modèle
+30000061	Position du personnage
+30000062	Réglages de l'expression
+30000063	Choisir l'effet facial
+30000064	Regard
+30000065	Réglages du clignement
+30000066	Pose de la main gauche
+30000067	Pose de la main droite
+30000068	Pose main gauche
+30000069	Pose main droite
+30000070	Choisir la forme de bouche
+30000071	Réglages de la bouche
+30000072	Réglages du rythme
+30000073	Réglages du BPM
+30000074	Réglages de la mesure
+30000075	Réglages des cibles
+30000076	Cibles : insérer des cibles
+30000077	Méthode de saisie
+30000078	Menu Edit
+30000079	Insérer des repères
+30000080	Début du morceau
+30000081	Fin du morceau
+30000082	Placer un repère
+30000083	Régler le Chance Time
+30000084	Régler la Technical Zone
+30000085	Ajouter à la palette
+30000086	Modifier la palette
+30000087	Réglages des effets
+30000088	Réglages des fondus
+30000089	Affichage de la personnalisation
+30000090	Tous les fondus
+30000091	Fondu entrant
+30000092	Fondu sortant
+30001000	Garder les placements et revenir
+30001001	Ligne basse (gauche → droite)
+30001002	Ligne basse (droite → gauche)
+30001003	Ligne haute (gauche → droite)
+30001004	Ligne haute (droite → gauche)
+30001005	Aller-retour (depuis le bas à gauche)
+30001006	Aller-retour (depuis le bas à droite)
+30001007	Double aller-retour (depuis le bas à gauche)
+30001008	Double aller-retour (depuis le bas à droite)
+30001009	Ligne verticale (depuis le haut à gauche)
+30001010	Ligne verticale (depuis le haut à droite)
+30001011	Arc (sommet) (gauche → droite)
+30001012	Arc (sommet) (droite → gauche)
+30001013	Arc (creux) (gauche → droite)
+30001014	Arc (creux) (droite → gauche)
+30001015	Parallélogramme 1 (horaire)
+30001016	Parallélogramme 1 (anti-horaire)
+30001017	Parallélogramme 2 (horaire)
+30001018	Parallélogramme 2 (anti-horaire)
+30001019	Triangle équilatéral (horaire)
+30001020	Triangle équilatéral (anti-horaire)
+30001021	Petit cercle (horaire)
+30001022	Petit cercle (anti-horaire)
+30001023	Grand cercle (horaire)
+30001024	Grand cercle (anti-horaire)
+30002001	Insérer des cibles
+30002002	Placer les cibles
+30002003	Saisie normale
+30002004	Saisie en triolets
+30002005	Saisie en temps réel
+30002006	Pour entrer une cible scratch,
+30002007	touchez ce bouton.
+30002008	Placez les cibles sur
+30002009	la ligne de temps.
+30002010	Triolet de noires
+30002011	Triolet de croches
+30002012	Nombre maximum de \ntriolets atteint.
+30002013	Appuyez sur  pour régler
+30002014	la plage des triolets.
+30002015	Depuis le début
+30002016	Depuis la position actuelle
+30002017	Dans la boucle seulement
+30002018	Régler la position
+30002019	Régler le trajet
+30002020	Préréglages
+30002021	Choisir un préréglage
+30002022	Appliquer le préréglage
+30003001	Réglez la durée de
+30003002	ce Chance Time.
+30003003	Réglez la durée de
+30003004	cette Technical Zone.
+30003005	Réglages du BPM
+30003006	Réglages de la mesure
+30003008	Mesure
+30003009	BPM maximum dépassé.
+30003010	Réglage de mesure dépassé.
+30003011	Fin du clip
+30003012	Début du morceau
+30003013	Placer un repère
+30003014	Début du morceau
+30003015	Nombre maximum de \nrepères atteint.
+30003016	Placez un repère avec .
+30003017	Appuyez sur  pour revenir.
+30003018	Appuyez sur  pour créer une miniature.
+31000000	Réglages de boucle
+31000001	Déplacer
+31000002	Copier
+31000003	Créer la miniature du titre
+31000004	Supprimer
+31000005	Ajouter à la palette
+31000006	Modifier la palette
+31000007	Couleur de la boîte
+31000008	Grille ON/OFF
+31000009	Repère précédent
+31000010	Repère suivant
+31000011	Annuler
+31000012	Rétablir
+31000013	Déplacer le placement
+31000014	Retourner verticalement
+31000015	Retourner horizontalement
+31000016	Décaler la plage
+31000017	Copier la plage
+31000018	Supprimer la plage
+31000101	Nouvelles données
+31000102	Charger des données
+31000103	Supprimer des données
+31000104	Dupliquer des données
+31000105	Tutoriel
+31000106	Mode d'édition
+31000107	Le contenu est le même dans les deux modes.
+31000108	Mode simple
+31000109	Mode normal
+31000110	Charger un exemple d'Edit
+31000111	Importer les Edits du jeu précédent
+32000000	Nom de l'animation
+32000001	Nom de l'effet
+32000002	Nom de la scène
+32000003	Vitesse
+32000004	Transition
+32000005	Durée de transition
+32000006	Position de départ
+32000007	Position du personnage
+32000008	Clignement
+32000009	Paupières ouvertes
+32000010	Clignement ON
+32000011	Clignement OFF
+32000012	Fermer
+32000013	Forme de bouche
+32000014	Forme de main
+32000015	Direction du regard
+32000016	Effets faciaux
+32000017	Nom de l'objet
+32000018	Expression
+32000019	Horizontal
+32000020	Vertical
+32000021	Profondeur
+32000022	Direction
+32000023	Orientation
+32000024	Position caméra   Position X
+32000025	                  Position Y
+32000026	                  Position Z
+32000027	Orientation       Position X
+32000028	                  Position Y
+32000029	                  Position Z
+32000030	Aucun
+32000032	Regard
+32000035	Position de l'animation
+32000036	Vidéo
+32000037	Placements
+32000038	Nom du fondu
+32000039	Position du fondu
+32000040	Réglages de la scène
+33000000	Écran d'édition principal
+33000001	Personnage
+33000002	Personnage : afficher le modèle
+33000003	Personnage : afficher la personnalisation
+33000004	Personnage : afficher l'ombre
+33000005	Personnage : placement
+33000006	Personnage : animation
+33000007	Personnage : expression
+33000008	Personnage : effet facial
+33000009	Personnage : regard
+33000010	Personnage : clignement
+33000011	Personnage : pose main droite
+33000012	Personnage : pose main gauche
+33000013	Personnage : forme de bouche
+33000014	Personnage : objet
+33000015	Scène sonore
+33000016	Caméra
+33000017	Effet
+33000018	Fondu
+33000019	Paroles
+33000020	Rythme
+33000021	Cibles
+33000022	Cibles : insérer des cibles
+33000023	Cibles : insérer : saisie normale
+33000024	Cibles : insérer : temps réel
+33000025	Cibles : insérer : triolets
+34000000	Démarrer du début
+34000001	Essai
+34000002	Démarrer à la mesure précédente
+34000003	Regarder
+34000004	Regarder depuis le début
+34000005	Regarder depuis la mesure précédente
+34000006	Charger
+34000007	Sauvegarder
+34000008	Importer des données musicales
+34000009	Affichage de la ligne de temps
+34000010	Affichage auto temps/mesures
+34000011	Afficher le temps
+34000012	Afficher les mesures
+34000013	Nom de ma palette
+34000014	Saisir les paroles
+34000015	Saisir le titre
+34000016	Saisir l'auteur de l'Edit
+34000017	Saisir la source audio
+34000018	Écrire un commentaire
+34000019	Changer la difficulté
+34000020	Mot de passe
+34000021	Personnaliser
+34000022	Taille du personnage ON/OFF
+34000023	Plein écran ON/OFF
+34000024	Infos du morceau
+34000025	Effets sonores
+34000026	Réglages de la grille
+34000027	Terminer l'édition
+34000028	Son des boutons
+34000029	Son du scratch
+34000030	Son du stick
+34000031	Faites un essai de votre Edit.
+34000032	Choisissez « Démarrer à la mesure
+34000033	précédente » pour la reprendre.
+34000035	Appuyez sur SELECT pour afficher
+34000036	ou masquer le temps/la mesure.
+34000037	Regardez votre Edit en action.
+34000038	Choisissez « Regarder depuis la
+34000039	mesure précédente » pour reprendre
+34000040	à la mesure précédente.
+34000041	Appuyez sur SELECT pour afficher
+34000042	ou masquer le temps/la mesure.
+34000043	Choisissez les éléments affichés
+34000044	sur la ligne de temps.
+34000045	Masquez les lignes déjà terminées
+34000046	pour y voir plus clair.
+34000047	Réglages actuels
+34000048	Son des boutons
+34000049	Son du scratch
+34000050	Son du stick
+34000051	Importer des données musicales
+34000052	Importe les cibles et autres
+34000053	placements d'un autre Edit.
+34000054	(Après un import de données musicales,
+34000055	« Annuler » ne permettra plus de
+34000056	revenir à votre Edit d'origine)
+34000057	Mot de passe
+34000058	Voir/réinitialiser votre mot de passe.
+34000059	Infos du morceau
+34000060	Nom du morceau
+34000061	Infos du créateur
+34000062	Source audio
+34000063	Notes
+34000064	Miniature
+34000065	Sauvegarde l'Edit.
+34000066	Charge un Edit.
+34000067	Quitter le mode Edit.
+34000068	Réinitialiser le mot de passe
+34000069	Bouton
+34000070	Maintien
+34000071	Double
+34000072	Scratch
+34000073	Lien
+34000074	Étoile double
+34000075	Aucun
+34000076	Comme bouton
+34000077	Comme scratch
+34000078	Oui
+34000079	Coup de stick
+34000080	Coup de stick
+34000081	Réglages du skin
+35000000	Repères
+35000002	Afficher le modèle
+35000003	Afficher la personnalisation
+35000004	Afficher l'ombre
+35000005	Position du personnage
+35000006	Animation 1P
+35000007	Objets 1P
+35000008	Expression 1P
+35000009	Effet facial 1P
+35000010	Main gauche 1P
+35000011	Main droite 1P
+35000012	Regard 1P
+35000013	Clignement 1P
+35000014	Mouvement des lèvres 1P
+35000016	Afficher le modèle
+35000017	Afficher la personnalisation
+35000018	Afficher l'ombre
+35000019	Position du personnage
+35000020	Animation 2P
+35000021	Objets 2P
+35000022	Expression 2P
+35000023	Effet facial 2P
+35000024	Main gauche 2P
+35000025	Main droite 2P
+35000026	Regard 2P
+35000027	Clignement 2P
+35000028	Mouvement des lèvres 2P
+35000030	Afficher le modèle
+35000031	Afficher la personnalisation
+35000032	Afficher l'ombre
+35000033	Position du personnage
+35000034	Animation 3P
+35000035	Objets 3P
+35000036	Expression 3P
+35000037	Effet facial 3P
+35000038	Main gauche 3P
+35000039	Main droite 3P
+35000040	Regard 3P
+35000041	Clignement 3P
+35000042	Mouvement des lèvres 3P
+35000043	Scène sonore
+35000044	Caméra
+35000045	Fondu
+35000046	Effet
+35000047	Paroles
+35000048	Rythme
+35000049	Cibles
+35000052	Clignement
+35000053	Afficher la personnalisation
+35000054	Objets
+35000055	Regard
+35000056	Animation
+35000057	Mouvement des lèvres
+35000058	Position du personnage
+35000059	Afficher l'ombre
+35000060	Effets faciaux
+35000061	Afficher le modèle
+35000062	Expression
+35000100	▼Personnage
+35000101	▲Personnage
+36000000	Afficher
+36000001	Durée de transition
+36000002	Afficher le modèle
+36000003	Vitesse de lecture
+36000004	Position de départ
+36000005	Transition
+36000006	Ouvrir/fermer
+36000007	Clignement
+36000008	Horizontal
+36000009	Vertical
+36000010	Profondeur
+36000011	Direction
+36000012	Cercle du personnage
+36000013	Modifier la clé
+36000014	Supprimer la clé
+36000015	Ajouter une clé
+36000016	Choisissez la position \nde la nouvelle clé.
+36000017	Choisissez la clé à modifier.
+36000018	Trajet de la caméra
+36000019	Accélération
+36000020	Linéaire
+36000021	Courbe
+36000022	Inclinaison de la caméra
+36000023	Copier la dernière position
+36000024	Effets de mise en scène
+36000025	Réinitialiser l'angle
+36000026	Courbe
+36000027	Ligne
+36000028	PAR DÉFAUT
+36000029	Motif A
+36000030	Motif B
+36000031	Motif C
+36000032	Motif D
+36000033	Pos. caméra
+36000034	Point focal
+36000035	Focus personnage
+36000036	Personnage ciblé
+36000037	Point focal
+36000101	Position initiale
+36000102	[Fixe] Avant/Proche
+36000103	[Fixe] Avant/Moyen
+36000104	[Fixe] Avant/Loin
+36000105	[Fixe] Droite/Proche
+36000106	[Fixe] Droite/Moyen
+36000107	[Fixe] Droite/Loin
+36000108	[Fixe] Gauche/Proche
+36000109	[Fixe] Gauche/Moyen
+36000110	[Fixe] Gauche/Loin
+36000111	[Zoom] Avant/Loin → Proche
+36000112	[Zoom] Avant/Proche → Loin
+36000113	[Zoom] Droite/Loin → Proche
+36000114	[Zoom] Droite/Proche → Loin
+36000115	[Zoom] Gauche/Loin → Proche
+36000116	[Zoom] Gauche/Proche → Loin
+36000117	[Glisse] Droite → Gauche / Proche
+36000118	[Glisse] Gauche → Droite / Proche
+36000119	[Glisse] Droite → Gauche / Loin
+36000120	[Glisse] Gauche → Droite / Loin
+36000121	[Suivi] Droite → Gauche
+36000122	[Suivi] Gauche → Droite
+36000123	[Suivi] Haut → Bas
+36000124	[Suivi] Bas → Haut
+36000125	[Perso] Droite de l'écran → Personnage
+36000126	[Perso] Gauche de l'écran → Personnage
+36000127	[Perso] Haut de l'écran → Personnage
+36000128	[Perso] Personnage → Haut de l'écran
+36000129	[Perso] Droite de l'écran → Visage
+36000130	[Perso] Gauche de l'écran → Visage
+36000131	[Perso] Visage → Gauche de l'écran
+36000132	[Perso] Visage → Droite de l'écran
+36000133	[Perso] Bas de l'écran → Visage
+36000134	[Perso] Haut de l'écran → Visage
+36000135	[Perso] Visage → Haut de l'écran
+36000136	[Perso] Visage → Bas de l'écran
+36000137	[Rotation] Droite → Centre/Proche → Gauche/Bas
+36000138	[Rotation] Droite → Centre/Proche → Gauche/Milieu
+36000139	[Rotation] Droite → Centre/Proche → Gauche/Haut
+36000140	[Rotation] Gauche → Centre/Proche → Droite/Bas
+36000141	[Rotation] Gauche → Centre/Proche → Droite/Milieu
+36000142	[Rotation] Gauche → Centre/Proche → Droite/Haut
+36000143	[Rotation] Droite → Centre → Gauche/Bas
+36000144	[Rotation] Droite → Centre → Gauche/Milieu
+36000145	[Rotation] Droite → Centre → Gauche/Haut
+36000146	[Rotation] Gauche → Centre → Droite/Bas
+36000147	[Rotation] Gauche → Centre → Droite/Milieu
+36000148	[Rotation] Gauche → Centre → Droite/Haut
+36000149	[Tour complet] Droite → Tour complet/Proche
+36000150	[Tour complet] Droite → Tour complet/Milieu
+36000151	[Tour complet] Droite → Tour complet/Loin
+36000152	[Tour complet] Gauche → Tour complet/Proche
+36000153	[Tour complet] Gauche → Tour complet/Milieu
+36000154	[Tour complet] Gauche → Tour complet/Loin
+36000155	[Grue] Proche/Bas → Haut
+36000156	[Grue] Proche/Haut → Bas
+36000157	[Grue] Loin/Bas → Haut
+36000158	[Grue] Loin/Haut → Bas
+36000159	[Grue] Haut de l'écran → Proche
+36000160	[Grue] Proche → Loin → Haut
+36000161	[Grue diagonale] Bas-gauche → Proche → Haut-droite
+36000162	[Grue diagonale] Haut-droite → Proche → Bas-gauche
+36000163	[Grue diagonale] Bas-droite → Proche → Haut-gauche
+36000164	[Grue diagonale] Haut-gauche → Proche → Bas-droite
+36000165	[Grue diagonale] Bas-gauche → Haut-droite
+36000166	[Grue diagonale] Haut-droite → Bas-gauche
+36000167	[Grue diagonale] Bas-droite → Haut-gauche
+36000168	[Grue diagonale] Haut-gauche → Bas-droite
+36000201	Rougeur 1
+36000202	Rougeur 2
+36000203	Rougeur 3
+36000204	Rougeur 4
+36000205	Larmes 1
+36000206	Larmes 2
+36000207	Morne
+36000208	Colère
+36000209	Goutte de sueur 1
+36000210	Goutte de sueur 2
+36000211	Éclat (oeil gauche)
+36000212	Éclat (dents)
+36000213	Torrent de larmes
+36000214	Éclat (oeil droit)
+36000215	Réserve
+36000216	Visage
+36000217	Poitrine
+36000218	Taille
+36000219	Tête
+36000220	Dos
+36000222	Vitesse de lecture
+36000223	Régler la boucle
+36000224	Annuler la boucle
+36000225	Impossible d'ajouter d'autres paroles.
+36000226	Position et angle ensemble
+36000227	Position seulement
+36000228	Angle seulement
+36000229	Blanc : fondu entrant
+36000230	Blanc : fondu sortant
+36000231	Noir : fondu entrant
+36000232	Noir : fondu sortant
+36000233	Fondu entrant  Blanc
+36000234	Fondu entrant  Noir
+36000235	Fondu entrant  Rouge
+36000236	Fondu entrant  Vert
+36000237	Fondu entrant  Bleu
+36000238	Fondu entrant  Jaune
+36000239	Fondu entrant  Rose
+36000240	Fondu entrant  Turquoise
+36000241	Fondu entrant  Orange
+36000242	Fondu entrant  Violet
+36000243	Fondu sortant  Blanc
+36000244	Fondu sortant  Noir
+36000245	Fondu sortant  Rouge
+36000246	Fondu sortant  Vert
+36000247	Fondu sortant  Bleu
+36000248	Fondu sortant  Jaune
+36000249	Fondu sortant  Rose
+36000250	Fondu sortant  Turquoise
+36000251	Fondu sortant  Orange
+36000252	Fondu sortant  Violet
+36000253	Durée de lecture
+36000254	Position de départ de la lecture
+36000255	Position de départ de la lecture
+36000256	Position de l'effet
+36000301	Centre
+36000302	Centre-droite
+36000303	Centre-gauche
+36000304	Droite
+36000305	Gauche
+36000306	Avant centre
+36000307	Avant centre-droite
+36000308	Avant centre-gauche
+36000309	Avant droite
+36000310	Avant gauche
+36000311	Arrière centre
+36000312	Arrière centre-droite
+36000313	Arrière centre-gauche
+36000314	Arrière droite
+36000315	Arrière gauche
+36000316	Fond centre
+36000317	Tout devant centre
+36000318	Extrême droite
+36000319	Extrême gauche
+36000320	Arrière centre → Centre
+36000321	Arrière centre → Tout devant centre
+36000322	Centre → Tout devant centre
+36000323	Tout devant centre → Centre
+36000324	Droite → Gauche
+36000325	Gauche → Droite
+36000326	Centre-droite → Centre-gauche
+36000327	Centre-gauche → Centre-droite
+36000328	Droite → Centre
+36000329	Gauche → Centre
+36000330	Centre-droite → Centre
+36000331	Centre-gauche → Centre
+36000332	Droite → Centre-droite
+36000333	Gauche → Centre-gauche
+36000334	Fond centre → Extrême droite
+36000335	Fond centre → Extrême gauche
+36000336	Extrême droite → Tout devant centre
+36000337	Extrême gauche → Tout devant centre
+36000338	Tout devant centre → Extrême droite
+36000339	Tout devant centre → Extrême gauche
+36000340	Extrême droite → Fond centre
+36000341	Extrême gauche → Fond centre
+36000342	Centre → Centre-droite
+36000343	Centre → Centre-gauche
+36000344	Arrière centre → Centre-droite
+36000345	Arrière centre → Centre-gauche
+36000346	Fond centre → Droite
+36000347	Fond centre → Gauche
+36000348	Arrière droite → Avant droite
+36000349	Arrière gauche → Avant gauche
+36000350	Avant droite → Arrière droite
+36000351	Avant gauche → Arrière gauche
+36000352	Arrière centre → Droite
+36000353	Arrière centre → Gauche
+36000354	Droite → Avant centre
+36000355	Gauche → Avant centre
+36000401	Position de départ
+36000402	Position de fin
+36000403	Copier la dernière position
+36000501	Rétro
+36000502	Instantané
+36000503	Doux
+36000504	Éclatant
+36000505	Contraste
+36000506	Lavis sombre
+36000507	Lavis clair
+36000508	Cinéma (rouge)
+36000509	Cinéma (bleu)
+36000510	Monochrome
+36000511	Sépia
+37000000	Créateur inconnu
+37000001	Titre inconnu
+37000002	%s\najouté\nà vos favoris.
+37000003	%s\nretiré\nde vos favoris.
+37100000	Charger un exemple
+37100001	Saisissez un mot de passe
+37100002	Nouvelles données
+37100003	Titre du morceau MP3
+37100004	Mesure
+37100011	Mesure %d
+37100100	Mesure %04d ; temps %d.%d\n
+40000000	Et si on changeait un peu la déco ?
+40000001	Ça ne t'embête pas si je me change ?
+40000002	Je peux changer de chaîne ?
+40000003	Je peux mettre une autre musique ?
+40000004	Dis, tu viens jouer ?
+40000005	Merci, mais ça ira pour l'instant.
+40000006	Encore ? Je crois que j'en ai déjà plein.
+40000007	Arrête !
+40000008	Oh, toi alors ! Ça suffit !
+40000009	Bon, ça suffit maintenant !
+40000010	Non, non et non !
+40000011	Pas maintenant, d'accord ?
+40000012	Euh...
+40000013	Euh... Une autre fois, peut-être.
+40000014	Non, non et non !
+40000015	Grr ! J'en... j'en ai assez !
+40000016	Alors, euh...
+40000017	Merci !
+40000018	Dis...
+40000019	Dis, dis...
+40000020	Tu restes un peu avec moi ?
+40000021	D'accord ?
+40000022	C'est vrai ?!
+40000023	Trop bien !
+40000024	Héhé !
+40000025	Tu sais...
+40000026	Euh...
+40000027	Je voulais juste te dire...
+40000028	Restons toujours ensemble.
+40000029	Promis, hein ?
+40000030	Super ! C'est ça, l'idée !
+40000031	Parfait ! Continue comme ça !
+40000032	On continue ! C'est parti !
+40000033	Bien !
+40000034	Bravo !
+40000035	Pfiou...
+40000100	Dis, on refait la déco ?
+40000101	Je veux changer de tenue !
+40000102	Je peux zapper ?
+40000103	On écoute autre chose !
+40000104	Eh, viens jouer !
+40000105	Non, ça va, là. Plus tard, OK ?
+40000106	Encore ça ? Non merci.
+40000107	Eh !
+40000108	Allez, stop, c'est fini !
+40000109	Et voilà, terminé !
+40000110	Non, non, non ! Arrête !
+40000111	C'est bon, c'est bon, ça suffit...
+40000112	Euh...
+40000113	Mmh... Plus tard, OK ?
+40000114	Non, non, non !
+40000115	Oh, ça va ! ...Qu'est-ce qui te prend ?!
+40000116	Euh...
+40000117	Merci.
+40000118	Dis, dis...
+40000119	Youhou, y a quelqu'un ?
+40000120	Viens, on traîne ensemble !
+40000121	OK ?
+40000122	C'est vrai ?!
+40000123	T'es génial !
+40000124	Héhé !
+40000125	Eh !
+40000126	Euh...
+40000127	Enfin, tu vois...
+40000128	Je veux pas que tu partes, OK ?
+40000129	Promets-moi de rester !
+40000130	Ouais ! Continue !
+40000131	Trop fort ! Bien joué !
+40000132	Pas mal ! Lâche rien !
+40000133	Bien joué !
+40000134	Ouais !
+40000135	Pfff...
+40000200	Et si on refaisait un peu la déco ?
+40000201	J'ai envie de changer de tenue.
+40000202	Je zappe, OK ?
+40000203	Eh, on change de musique !
+40000204	Eh, on se fait une partie ?
+40000205	Merci pour tout ça, mais c'est bon pour l'instant.
+40000206	Encore ça ? C'est gentil, mais... franchement.
+40000207	Eh !
+40000208	Oh là, doucement ! Ça suffit.
+40000209	Eeeet... tu peux arrêter, maintenant.
+40000210	Stop, stop, stop !
+40000211	Oh, allez...
+40000212	*soupir*
+40000213	Euh... Repasse plus tard.
+40000214	Stop, stop, stop !
+40000215	Eh ! ...C'est quoi, ton problème ?!
+40000216	E-Eh...
+40000217	Alors, euh...
+40000218	Merci.
+40000219	Héhé.
+40000220	Tiens, prends ça !
+40000221	Là, là...
+40000222	Mmh !
+40000223	Merci ! Continue !
+40000224	NULL
+40000225	NULL
+40000226	NULL
+40000227	NULL
+40000228	NULL
+40000229	NULL
+40000230	Bien joué ! On remet ça ?
+40000231	Joli ! Continue !
+40000232	Pas mal ! C'est parti !
+40000233	Trop fort !
+40000234	La classe !
+40000235	Oh, mince...
+40000300	Il serait temps de refaire la décoration.
+40000301	Ça ne te dérange pas si je me change ?
+40000302	Je peux changer de chaîne ?
+40000303	J'aimerais écouter autre chose.
+40000304	Une petite partie, ça te dit ?
+40000305	C'est gentil, mais ça ira pour l'instant.
+40000306	Encore ça ? N'insiste pas.
+40000307	Dis donc, toi !
+40000308	Arrête ! Ça suffit, maintenant.
+40000309	Allons, allons, on se calme.
+40000310	C'est inadmissible !
+40000311	Ce n'est pas vraiment le moment...
+40000312	Hmm...
+40000313	Hmm... On verra ça plus tard, d'accord ?
+40000314	C'est inadmissible !
+40000315	Non ! ...Je n'en reviens pas !
+40000316	Dis, euh...
+40000317	Merci.
+40000318	Hihi.
+40000319	Alors...
+40000320	On pourrait passer un moment ensemble.
+40000321	D'accord ?
+40000322	Oh, toi alors !
+40000323	Tu me combles de joie !
+40000324	Hihi.
+40000325	Hé !
+40000326	Tu sais...
+40000327	Euh...
+40000328	On restera toujours ensemble, n'est-ce pas ?
+40000329	Promets-le-moi !
+40000330	Merveilleux ! On en refait une ?
+40000331	Bien ! Continue !
+40000332	Courage, on y est presque !
+40000333	Oui !
+40000334	Beau travail !
+40000335	Non...
+40000400	Allez, on refait la déco !
+40000401	J'ai envie de mettre autre chose !
+40000402	Bon, moi, je change de chaîne.
+40000403	Ça te va si je change la musique ?
+40000404	Allez, on fait une partie !
+40000405	Merci, mais ça ira pour l'instant.
+40000406	Encore ça ? Merci, mais non merci.
+40000407	Dis donc, toi !
+40000408	Arrête ! Ça suffit.
+40000409	Ça suffit !
+40000410	Non mais ça va, oui ? Trop, c'est trop !
+40000411	Ce n'est pas vraiment le moment...
+40000412	Euh...
+40000413	Euh... On voit ça plus tard, d'accord ?
+40000414	Non mais ça va, oui ? Trop, c'est trop !
+40000415	Bon, ça suffit. Tu es impossible.
+40000416	S-Salut, toi.
+40000417	Euh...
+40000418	Merci.
+40000419	Héhéhé.
+40000420	Hmpf !
+40000421	Voilà, voilà.
+40000422	Mmh !
+40000423	Je compte sur toi !
+40000424	NULL
+40000425	NULL
+40000426	NULL
+40000427	NULL
+40000428	NULL
+40000429	NULL
+40000430	Génial ! Vas-y, fonce !
+40000431	Joli ! Continue !
+40000432	Tiens le rythme ! On passe à la suite !
+40000433	Bien !
+40000434	Pas mal !
+40000435	Aïe, aïe, aïe...
+40000500	Un petit coup de neuf ne ferait pas de mal, ici.
+40000501	Ça t'embête si je me change ?
+40000502	Je change de chaîne, d'accord ?
+40000503	Je peux mettre une autre chanson ?
+40000504	Allez, viens jouer !
+40000505	Ça ira pour l'instant. Une autre fois ?
+40000506	Encore... ? J'en ai bien assez comme ça.
+40000507	Eh, dis donc !
+40000508	Bon, ça suffit !
+40000509	Je crois qu'on va s'arrêter là, d'accord ?
+40000510	Arrête ! J'en ai ma claque !
+40000511	Ce n'est pas le moment.
+40000512	Oh, allez...
+40000513	Hmm... Un peu plus tard, peut-être ?
+40000514	Arrête ! J'en ai ma claque !
+40000515	Non mais je rêve ! ...Laisse-moi tranquille !
+40000516	Euh...
+40000517	Merci.
+40000518	Dis...
+40000519	Dis... Écoute-moi !
+40000520	Et si on passait un moment ensemble ?
+40000521	D'accord ?
+40000522	Hihi !
+40000523	Génial !
+40000524	Héhé !
+40000525	Hé !
+40000526	Alors, euh...
+40000527	Écoute...
+40000528	Tu seras toujours là pour moi, hein ?
+40000529	Promets-le-moi !
+40000530	C'est bien parti ! Continue !
+40000531	Parfait ! On recommence !
+40000532	Montre-moi de quoi tu es capable ! Allez !
+40000533	Ouais !
+40000534	Bien !
+40000535	Oh là là...
+50000000	Dummy
+50000001	Jouer avec marqueur RA
+50000002	Jouer sans marqueur RA
+50000003	Arrêter le concert
+50000004	« %s »\n Capacité vidéo de cet Edit : %d％. \n\nLes Edits de plus de %d％ de capacité vidéo \nne peuvent pas être joués en mode AR Live.
+50000005	Paroles :
+50000006	Musique :
+50000011	Entier
+50000500	Choisir la pose
+50000501	Charger la disposition
+50000502	Sauvegarder la disposition
+50000503	Modifier la disposition
+50000504	Réglages de l'image
+50000505	Personnaliser
+50000510	Expression
+50000511	Bouche
+50000512	Suivi du regard
+50000513	Ombres
+50000514	Groupes de poses
+50000516	Modifier
+50000517	Pose
+50000518	Orientation
+50000520	Inversé
+50000521	Catégorie
+50000522	Animation
+50000523	Début de la lecture
+50000524	Instrument
+50000530	Disposition %02d
+50000531	AUCUNE DONNÉE
+50000532	Renommer
+50000533	Réorganiser
+50000534	Supprimer
+50000535	Disposition %02d
+50000536	Nommer la disposition
+50000540	Position
+50000541	Luminosité
+50000542	Filtre de couleur
+50000543	Affichage de la date
+50000550	Avant
+50000551	Arrière
+50000552	Sombre
+50000554	Lumineux
+50000556	Rétro
+50000557	Instantané
+50000558	Doux
+50000559	Éclatant
+50000560	Contraste
+50000561	Lavis sombre
+50000562	Lavis clair
+50000563	Cinéma (rouge)
+50000564	Cinéma (bleu)
+50000565	Monochrome
+50000566	Sépia
+50000567	Aucun
+50000568	En bas à droite
+50000569	En bas à gauche
+50000570	En haut à droite
+50000571	En haut à gauche
+50001001	Peace
+50001002	Coeur
+50001003	Pose signature
+50001004	Demi-coeur
+50001006	Tout là-haut !
+50001007	Bye-bye !
+50001008	Miaou♪
+50001009	Apesanteur
+50001010	Abattu
+50001011	Garde-à-vous !
+50001012	Saut !
+50001013	Hé, toi !
+50001014	Viens là !
+50001015	Sage
+50001016	Hourra !
+50001017	Hihi♪
+50001018	Petits secrets
+50001019	Plein d'entrain
+50001020	En équilibre
+50001021	Par ici !
+50001022	À fond !
+50001023	Ici et là
+50001024	Le Penseur
+50001025	Assis
+50001026	Aïe !
+50001027	Numéro un !
+50001028	Poignée de main
+50001029	T'en penses quoi ?
+50001030	Ouaiiis !
+50001031	Nan-nan !
+50001032	Que faire... ?
+50001033	Double peace 1
+50001034	Bonjour !
+50001035	Trébucher
+50001036	Pleurer
+50001037	Oh, je sais pas !
+50001038	Ouais !
+50001039	Non !
+50001040	Découragé
+50001041	C'est ça !
+50001042	Pas question !
+50001043	S'il te plaît ?
+50001044	Double peace 2
+50001045	Double peace 3
+50001046	Sieste
+50001047	Offrir un cadeau
+50001048	Bras dessus 1
+50001049	Bras dessus 2
+50001050	Main dans la main 1
+50001051	Main dans la main 2
+50001052	Entraîner
+50001053	Entraîné
+50001054	Tenir quelqu'un
+50001055	Être tenu
+50001056	Peace assis
+50001057	Peace penché assis
+50001058	Coeur assis
+50001059	Demi-coeur assis
+50001060	Tope-là assis
+50001061	Frimeur assis
+50001062	Ouaiiis ! assis
+50001063	Sage assis
+50001064	Double peace assis
+50001065	Aïe ! assis
+50001066	Penseur assis
+50001067	Miaou♪ assis
+50001068	Bras en oreiller
+50001069	Bond
+50001070	Debout viril 1
+50001071	Debout viril 2
+50001072	Assis viril 1
+50001073	Assis viril 2
+50001101	Yeux fermés
+50001102	Déterminé
+50001103	Peiné
+50001104	Peiné (yeux fermés)
+50001105	Angoisse
+50001106	Impatient
+50001107	Émerveillé
+50001108	Alerte
+50001109	Pétillant
+50001110	Sage
+50001111	Doux
+50001112	Détendu
+50001113	Trop radieux
+50001114	Pensif
+50001115	Inquiet
+50001116	Inquiet (yeux fermés)
+50001117	Seul
+50001118	Absent
+50001119	Calme
+50001120	Triste
+50001121	Triste (yeux fermés)
+50001122	Léger sourire
+50001123	Grand sourire
+50001124	Confiant
+50001125	Confiant (yeux fermés)
+50001126	Troublé
+50001127	Troublé (yeux fermés)
+50001128	Larmoyant
+50001129	Larmoyant (yeux fermés)
+50001130	Surpris
+50001131	Grand choc
+50001132	Regard en coin
+50001133	Sexy
+50001134	Clin d'oeil (droit)
+50001135	Clin d'oeil (gauche)
+50001136	Clin d'oeil pétillant (droit)
+50001137	Clin d'oeil pétillant (gauche)
+50001138	Pleurs (><)
+50001139	Pleurs (><) + choc
+50001140	Yeux blancs
+50001141	Yeux blancs + choc
+50001144	Rougeur 1
+50001145	Rougeur 2
+50001146	Rougeur 3
+50001147	Rougeur 4
+50001148	Rougeur 5
+50001149	Rougeur 6
+50001150	Rougeur 7
+50001151	Rougeur 8
+50001152	Larmes 1
+50001153	Larmes 2
+50001154	Larmes 3
+50001155	Larmes 4
+50001206	Surpris
+50001207	Tombante
+50001208	Tombante (légère)
+50001209	Léger sourire
+50001210	Sourire
+50001211	Bisou
+50001212	Dents
+50001213	Dents serrées
+50001214	Petit rire
+50001215	Bouche bée
+50001216	Crier
+50001217	Hurlement
+50001218	Marmonner
+50001219	Grand sourire
+50001220	Bouche de chat
+50001221	Neutre
+51000000	Luminosité
+51000001	Filtre de couleur
+51000002	Affichage de la date
+51000003	Format d'image
+51000004	Photos du menu XMB (TM)
+51000005	Images 2D
+51000006	Réinitialiser le fond
+51000007	JPEG (haute qualité)
+51000008	JPEG (basse qualité)
+60000000	AUCUNE DONNÉE
+60000001	Se connecter au « PSN » ?
+60000002	Les données système doivent être\nsauvegardées. Continuer ?
+60000101	a publié l'Edit « %s ». (ID d'envoi : %s)
+60000102	a ajouté l'Edit « %s » à ses favoris. (ID d'envoi : %s)
+60000103	a gagné %06d points au total sur l'Edit « %s ». (ID d'envoi : %s)
+60000104	a obtenu le titre « %s ».
+60000105	a obtenu un Perfect sur « %s » « %s ».
+60000106	a joué au jeu de rythme pour la première fois.
+60000107	a joué à Edit Play pour la première fois.
+60000108	a utilisé la personnalisation pour la première fois.
+60000109	a visité une DIVA Room pour la première fois.
+60000110	a visité la boutique pour la première fois.
+60000111	a modifié des données pour la première fois.
+60000112	a joué à AR Live pour la première fois.
+60000113	a utilisé AR Portrait pour la première fois.
+60000114	s'est connecté au réseau pour la première fois.
+60000115	a consulté ses records pour la première fois.
+60001001	Classement des Edits
+60001002	Nouveaux Edits
+60001003	Rechercher des Edits
+60001004	Liste des profils
+60001005	Modifier votre profil
+60001006	Vos données
+60001007	Recherche par ID d'envoi
+60001008	Liste d'amis
+60001009	Recherche par ID en ligne
+60001010	Recherche Piapro par mot-clé
+60001011	Recherche par favoris musicaux
+60001012	Ajouter un profil par ID en ligne
+60001013	Recherche par mot-clé
+60001014	Recherche par tag
+60001015	Favoris Piapro
+60001016	Menu réseau
+60001017	Menu de recherche musicale
+60001018	Revenir au menu principal ?
+60001019	Revenir à la sélection des chansons ?
+60002001	Saisissez votre ID Piapro et le mot de passe DIVA.\n\nVous pouvez les créer sur le site de Piapro.\n\n\nHttp://piapro.jp/
+60002002	ID Piapro
+60002003	Mot de passe DIVA
+60002004	S'inscrire sur Piapro
+60002006	Annuler
+60002007	Le jeu va se fermer et votre navigateur\nva ouvrir le site officiel de Piapro.\nLes données non sauvegardées seront perdues.\nVoulez-vous continuer ?
+60002008	Téléchargement d'oeuvres
+60002009	Pour télécharger, vous devez accepter\nles conditions de licence ci-dessous.
+60002010	J'accepte
+60002011	Je refuse
+60002012	Conditions de licence
+60002013	Les membres Piapro doivent respecter\nles conditions ci-dessous concernant la copie\net la diffusion de ces oeuvres.
+60002014	Rechercher de la musique sur Piapro
+60002015	Impossible de charger les données Piapro.\nLe fichier est peut-être corrompu.\n\nEssayez de supprimer puis de retélécharger les données.
+60002016	Vérifiez que le nom de l'auteur (%s) est affiché.
+60002017	Usage commercial interdit.
+60002018	Ne modifiez le produit d'aucune façon.
+60002019	Aucune licence n'a été accordée.
+60002020	Ces données musicales sont hébergées sur le site Piapro\n(http://piapro.jp [^]), géré par Crypton Future Media, Inc.,\net peuvent être téléchargées selon les conditions\nde la licence accordée par la personne qui les a publiées.
+60002021	Message de Piapro
+60003001	Voulez-vous vous connecter au réseau et utiliser le Cross-Save ?\n\nLe Cross-Save permet de partager la sauvegarde entre\nPlayStation®Vita et PlayStation®3 en vous connectant\nau « PSN » avec le même compte Sony Entertainment\nNetwork sur les deux systèmes.
+60003002	Voulez-vous utiliser le Cross-Save automatiquement ?\n\nSi vous choisissez « Non », vous pourrez toujours\nutiliser le Cross-Save au chargement du jeu ou\nen sauvegardant depuis le menu Autres.\n\nCe réglage peut être changé plus tard dans\nle menu Options du jeu.
+60003003	Vous avez déjà envoyé des données Cross-Save\nsur le réseau.\n\nVous pouvez continuer avec cette sauvegarde,\nou la supprimer et commencer une nouvelle partie.
+60003004	Continuer avec les données Cross-Save
+60003005	Supprimer les données Cross-Save et recommencer
+60003006	Échec du Cross-Save. Les données précédentes n'ont\npeut-être pas été sauvegardées correctement.\n\nVoulez-vous quitter la partie et redémarrer\navec les données système du réseau ?\nSi vous choisissez cette option, la progression\ndepuis le dernier Cross-Save sera perdue.
+60003007	Si vous choisissez cette option, la progression\ndepuis le dernier Cross-Save sera perdue.\n\nContinuer ?
+60003008	Ignorer les données système du réseau et\nenvoyer votre progression actuelle ?\nSi vous choisissez cette option, votre progression\nactuelle sera utilisée pour le Cross-Save.\n\nSi vous choisissez « Non », le Cross-Save sera\ndésactivé pendant que vous jouez.
+60003009	Si vous choisissez cette option, votre \nsauvegarde sur le réseau sera réinitialisée.\n\nContinuer ?
+60003010	Annulation du Cross-Save, retour au jeu.\n\nPour réactiver le Cross-Save, choisissez\n« Autres » dans le menu principal, puis\n« Options du jeu » pour changer vos réglages.
+60003011	Faire un Cross-Save de vos données ?
+60003012	Sauvegarde terminée.\n\nVoulez-vous aussi faire un Cross-Save ?
+60003013	Cross-Save en cours...
+60003014	Les données système envoyées sur le réseau après\nvotre dernier Cross-Save seront supprimées.\nComme continuer pourrait vous faire perdre des données\nde jeu, les données système du réseau sont inutilisables.\n\nÀ l'écran suivant, vous devrez soit ignorer\nles données système du réseau, soit désactiver\nle Cross-Save et continuer à jouer.\n\nVous pouvez aussi commencer une NOUVELLE PARTIE avec\nles données système actuellement sur le réseau.\n
+60003015	Cross-Save annulé : des données système plus récentes ont été \nenvoyées au serveur pendant le Cross-Save.
+60003016	Impossible d'utiliser le Cross-Save avec la sauvegarde\nd'un autre utilisateur.\n\nPour utiliser le Cross-Save, supprimez l'application « Hatsune Miku: \nProject DIVA F 2nd » depuis le menu principal, \net réinitialisez votre sauvegarde.
+60004001	ID en ligne
+60004002	ID d'envoi
+60005001	Les services en ligne sont désactivés sur votre compte Sony Entertainment Network (contrôle parental).
+60005002	Le chat est désactivé sur votre compte Sony Entertainment Network (restrictions de chat).
+60005003	Compte Sony Entertainment Network trouvé,\n\nmais aucun profil n'a été envoyé.
+60005501	Menu de recherche d'Edits
+60005502	Vous n'avez aucun ami.
+60005503	Choisir un ami
+60006001	Voulez-vous rendre votre Edit public ?\nIl apparaîtra dans le Classement des Edits et les Nouveaux Edits.\nDix Edits au maximum peuvent être publics. Vous pouvez retirer\nun Edit depuis l'écran Vos données.\n\nChoisissez « Non » pour l'envoyer en privé.\nSi vous autorisez le partage de cet Edit, les autres \npourront le trouver avec son ID d'envoi.
+60006002	Partager cet Edit comme mise à jour ?
+60006003	Écraser ces données ?\n\nLes données envoyées avant seront perdues.
+60006004	Impossible d'envoyer cet Edit \ncar il appartient à un autre compte.
+60006005	Seuls 10 Edits peuvent apparaître dans\n\nle Classement des Edits et les Nouveaux Edits.\n\nAppuyez sur  dans Vos données pour activer/désactiver.\n\nEnvoyer sans partager dans le Classement des Edits\nou les Nouveaux Edits ?
+60006006	Voulez-vous publier un commentaire pour %s\npour indiquer que vous avez utilisé « %s » ?\nCe commentaire sera publié sur le site Piapro.
+60006007	Commentaire pour le créateur
+60006008	%s\n\nVoulez-vous publier ce commentaire ?
+60006009	Envoi terminé.
+60006010	Sauvegarder ces données
+60006011	Supprimer la sauvegarde
+60006012	Voulez-vous télécharger\nl'Edit de %s\n« %s » ?
+60006013	Téléchargement terminé.
+60006014	Voulez-vous supprimer\n« %s » ?
+60006015	Supprimé.
+60006016	Mise à jour terminée.
+60006017	Téléchargement terminé.
+60007001	Vos données
+60007002	Envoyer
+60007003	Télécharger
+60007004	Supprimer
+60007005	Cet Edit sera retiré du classement.\nIl n'apparaîtra plus dans le\nClassement des Edits ni dans les Nouveaux Edits.\n\nTous les points gagnés par cet Edit seront perdus\ndéfinitivement.\n\nVoulez-vous retirer cet Edit du classement ?
+60007006	Cet Edit sera ajouté au classement.\nIl apparaîtra dans le\nClassement des Edits et les Nouveaux Edits.\n\nIl sera placé dans les Nouveaux Edits\nselon sa date et son heure de publication.\n\nVoulez-vous ajouter cet Edit au classement ?
+60007007	Un Edit privé ne peut pas être classé.\nIl doit être rendu public à l'envoi pour\napparaître dans le classement.
+60007008	Jusqu'à 10 Edits peuvent apparaître dans\nle Classement des Edits et les Nouveaux Edits.
+60007009	Pseudo
+60007010	Anniversaire
+60007011	Genre
+60007012	Titre
+60007013	Commentaire
+60007014	Anniversaire : public
+60007015	Anniversaire : privé
+60007016	Infos de jeu : privées
+60007017	Partage : emplacement 1
+60007018	Partage : emplacement 2
+60007019	Partage : emplacement 3
+60007020	Régler l'anniversaire
+60007021	Janv.
+60007022	Févr.
+60007023	Mars
+60007024	Avr.
+60007025	Mai
+60007026	Juin
+60007027	Juil.
+60007028	Août
+60007029	Sept.
+60007030	Oct.
+60007031	Nov.
+60007032	Déc.
+60007034	Homme
+60007035	Femme
+60007036	C'est un secret
+60007038	Personnage
+60008001	Données de %s
+60008002	Publié le : %d/%d/%d %d:%02d
+60008003	ID d'envoi : (privé)
+60008004	ID d'envoi : %s %s %s %s %s
+60008005	Difficulté :
+60008006	Infos du créateur :
+60008007	Infos de la source audio :
+60008008	Téléchargements : %d
+60008009	Favoris : %d
+60008010	Points au total : %d
+60008101	Nom du producteur :
+60008102	Durée du morceau : %02d:%02d
+60008103	Nombre d'Edits : %d
+60008104	Nombre de morceaux : %d
+60008105	Charger la suite
+60008106	Charger la page précédente
+60008107	Dossier de favoris Piapro (musique)
+60008110	Mot-clé
+60008201	Impossible de télécharger le morceau\n\n« %s ».
+60008202	Impossible de télécharger ces données\ncar elles dépassent 20 Mo.
+60008203	Voir les conditions de licence du morceau\n\n« %s ».
+60008204	Télécharger le morceau\n\n« %s » depuis Piapro ?
+60008205	Données téléchargées et sauvegardées.
+60008301	Ajouter un profil par compte SEN
+60008302	ID en ligne
+60008303	ID en ligne :
+60008304	Commentaire :
+60008305	Vous pouvez saisir un commentaire.
+60008306	Cet ID est déjà enregistré.
+60008307	Écrire un mémo
+60008308	Supprimer ce profil ?
+60008309	Données de %s
+60008310	Privé
+60010001	Accès aux données...
+60010002	Téléchargement...\n%3d%% terminé\n\nAppuyez sur  pour annuler.
+60010003	Envoi...\n%3d%% terminé\n\nAppuyez sur  pour annuler.
+60010004	Envoi...\n\nVeuillez patienter.
+60010005	Suppression...
+60010006	Mise à jour...
+60010007	Connexion...
+60010008	Connexion à Piapro...
+60010009	Annulation...
+60010010	Sauvegarde...
+60010011	Veuillez patienter.
+60020001	Une erreur de connexion s'est produite.
+60020002	Une erreur de communication s'est produite.\nPatientez un peu puis réessayez l'envoi.
+60020003	Déconnecté du « PSN ».\nReconnectez-vous pour accéder à :\n\n- Cross-Save\n- Mode réseau
+60020004	Échec de la connexion au « PSN ».\n\nRéessayer ?
+60020005	Échec de la connexion à Piapro\nvia le serveur Piapro.\n\nRéessayer ?\n
+60020006	Échec de la connexion à Piapro\nvia le « PSN ».\n\nRéessayer ?\n
+60020007	Le serveur Piapro ne répond pas.\nConnexion à Piapro impossible.\n\nRéessayer ?
+60020008	Échec de l'authentification Piapro.\nVérifiez votre ID Piapro\net votre mot de passe DIVA.
+60020009	Échec de l'authentification Piapro.\nSaisissez votre mot de passe DIVA.
+60020010	Les fonctions Piapro ne sont\npas disponibles pour le moment.
+60020011	Échec du téléchargement\nde l'Edit.\n\nRéessayer ?
+60020012	Délai dépassé.\nÉchec du téléchargement\nde l'Edit.\n\nRéessayer ?
+60020013	Échec de l'envoi.\n\nRéessayer l'envoi ?
+60020014	Délai dépassé.\nÉchec de l'envoi.\n\nRéessayer l'envoi ?
+60020015	Échec de l'envoi.\n\nL'écran Vos données a peut-être changé.\nRetour à l'écran Vos données pour obtenir les\ndernières informations.
+60020016	L'Edit a été envoyé sur le\n« PSN », mais ses informations\nn'ont pas pu être publiées sur Piapro.\n\nL'Edit peut être téléchargé, mais\nil n'est ni cherchable sur Piapro ni visible\nsur le site Piapro.\nPatientez un peu puis réessayez l'envoi.
+60020017	Edit envoyé.\n\nÉchec de l'envoi de la miniature.
+60020018	L'Edit a été envoyé sur le\n« PSN », mais la miniature n'a pas\npu être envoyée et ses informations\nn'ont pas pu être publiées sur Piapro.\n\nL'Edit peut être téléchargé, mais\nil n'est ni cherchable sur Piapro ni visible\nsur le site Piapro.\nPatientez un peu puis réessayez l'envoi.
+60020019	Échec de la suppression.\n\nRéessayer ?
+60020020	Délai dépassé.\nÉchec de la suppression.\n\nRéessayer ?
+60020021	Échec de la mise à jour.\n\nRéessayer ?
+60020022	Délai dépassé.\nÉchec de la mise à jour.\n\nRéessayer ?
+60020023	Échec de la mise à jour.\n\nL'écran Vos données a peut-être changé.\nRécupération des dernières informations.
+60020024	Données introuvables.
+60020025	Impossible de trouver l'Edit\nindiqué, envoyé par\n%s.
+60020026	Impossible d'obtenir les données.\n\nRéessayer ?
+60020027	Délai dépassé.\nImpossible d'obtenir les données.\n\nRéessayer ?
+60020028	Impossible d'obtenir les données\ndu « PSN ».\n\nRéessayer ?
+60020029	Le « PSN » ne répond pas.\nImpossible d'obtenir les données.\n\nRéessayer ?
+60020030	Impossible d'obtenir les données\ndu serveur Piapro.\n\nRéessayer ?
+60020031	Le serveur Piapro ne répond pas.\nImpossible d'obtenir les données.\n\nRéessayer ?
+60020032	Impossible d'obtenir les données.\n\nRéessayer ?
+60020033	Impossible d'obtenir les données.
+60020034	Échec du téléchargement\ndepuis le « PSN ».\n\nRéessayer ?
+60020035	Échec du téléchargement\ndepuis le « PSN ».\n\nRéessayer ?
+60020036	Échec du téléchargement\ndepuis le serveur Piapro.\n\nRéessayer ?
+60020037	Le serveur Piapro ne répond pas.\nÉchec du téléchargement.\n\nRéessayer ?
+60020038	Échec de l'envoi des données.
+60020039	Données téléchargées, mais\nla sauvegarde a échoué.\n\nRéessayer la sauvegarde ?
+60020040	Une erreur de communication s'est produite.\nConnexion au réseau impossible.\nVérifiez votre connexion réseau.
+60020041	Impossible de sauvegarder cet élément :\nson format de données est illisible.
+60020042	ID d'envoi incorrect.\nVérifiez votre saisie.
+60020043	ID en ligne incorrect.\nVérifiez votre saisie.
+60020044	Aucun résultat.
+60020045	Données introuvables.\n\nL'écran Vos données a peut-être changé.\nRetour à l'écran Vos données pour obtenir les\ndernières informations.
+60020046	ID d'envoi non valide.\nVoulez-vous le saisir à nouveau ?
+60020047	Les infos de jeu sont privées.
+60020048	Téléchargement impossible : la personne\nqui l'a publié ne l'autorise pas.
+60020049	Aucun Edit.
+60020050	Connexion au réseau impossible.
+70000000	Grands débuts
+70000001	Bienvenue dans DIVA !
+70000002	Au pays de l'EXTREME
+70000003	L'initié
+70000004	Joueur débutant
+70000005	Joueur intermédiaire
+70000006	Joueur avancé
+70000007	Joueur pro
+70000008	Mon premier Perfect
+70000009	Mon idole
+70000010	Notre idole
+70000011	L'idole de tous
+70000012	Idole mondiale
+70000013	Idole galactique
+70000014	Idole de l'univers
+70000015	Idole du multivers
+70000016	Réalisateur en chef
+70000017	Technicien
+70000018	Sous les projecteurs
+70000019	Cinéphile exigeant
+70000020	Mon premier Drop Out
+70000021	Ah, si près...
+70000022	I ♡ MIKU
+70000023	I ♡ RIN
+70000024	I ♡ LEN
+70000025	I ♡ LUKA
+70000026	I ♡ KAITO
+70000027	L'entourage de Meiko
+70000028	Présentation du groupe
+70000029	Fou d'accessoires
+70000030	Joueur acharné
+70000031	Presque parfait
+70000032	Sur le fil du rasoir
+70000033	Enfin SAFE
+70000034	39 GET !
+70000035	Challenger
+70000036	Réflexes éclair
+70000037	Calme et serein
+70000038	Oeil de lynx
+70000039	Instrument de précision
+70000040	Relier les points
+70000041	As du déblocage
+70000042	Performance éditée
+70000043	Public attentif
+70000044	Pouce en l'air !
+70000045	Toc, toc, toc !
+70000046	BFF de Miku
+70000047	BFF de Rin
+70000048	BFF de Len
+70000049	BFF de Luka
+70000050	BFF de Kaito
+70000051	BFF de Meiko
+70000052	Zone de confort
+70000053	Le calme après la tempête
+70000054	À votre service
+70000055	Tape dans la main
+70000056	En rythme et sans faute
+70000057	Maître décorateur
+70000058	Passion mode
+70000059	Capitaine Générosité
+70000060	Bon appétit !
+70000061	Bonjour !
+70000062	Mélomane
+70000063	Cinéphile
+70000064	Critique d'art
+70000065	Tireur d'élite
+70000066	Éditeur débutant
+70000067	P comme Producteur
+70000068	Set list
+70000069	Photographe
+70000070	Présence en ligne
+70000071	La bande
+70000072	Le placard de Miku
+70000073	La malle de Rin
+70000074	Le casier de Len
+70000075	La commode de Luka
+70000076	La garde-robe de Kaito
+70000077	Le boudoir de Meiko
+70000078	Collectionneur de modules
+70000079	Roi du mix and match
+70000080	Fan de skins
+70000081	Maître des modules
+70000082	Personnalisez-moi tout ça !
+70000083	Bain de skins
+70000084	Chambre avec vue
+70000085	Accro aux meubles
+70000086	Accessoiriste
+70000087	Pluie de cadeaux
+70000088	Organisateur d'événements
+70000089	Grande galerie
+70000090	Fortuné
+70000091	Miku pleine aux as
+70000092	Faire sauter la banque
+70000093	La vie de Miku et des stars
+70000094	Une journée ordinaire
+70000095	Marathon DIVA !
+70000096	Hé, t'as gagné !
+70000097	Renommée
+70000098	Maître des titres
+70010000	Commencer à jouer.
+70010001	Terminer le tutoriel.
+70010002	Terminer le tutoriel EXTREME.
+70010003	Terminer le tutoriel EXTREME
+70010004	Réussir toutes les chansons en EASY.
+70010005	Réussir toutes les chansons en NORMAL.
+70010006	Réussir toutes les chansons en HARD.
+70010007	Réussir toutes les chansons en EXTREME.
+70010008	Réussir une chanson avec un PERFECT.
+70010009	PERFECT sur toutes les chansons en
+70010010	PERFECT sur toutes les chansons en
+70010011	PERFECT sur toutes les chansons en
+70010012	PERFECT sur 10 chansons en
+70010013	PERFECT sur 20 chansons en
+70010014	PERFECT sur 30 chansons en
+70010015	PERFECT sur toutes les chansons en
+70010016	Réussir le Chance Time de
+70010017	Réussir toutes les Technical
+70010018	Réussir 10 chansons à l'honneur.
+70010019	Regarder les clips de toutes
+70010020	Faire votre premier DROP×OUT.
+70010021	Faire votre premier SO CLOSE.
+70010022	Réussir 100 chansons avec Hatsune
+70010023	Réussir 100 chansons avec
+70010024	Réussir 100 chansons avec
+70010025	Réussir 100 chansons avec
+70010026	Réussir 100 chansons avec Kaito.
+70010027	Réussir 100 chansons avec Meiko.
+70010028	Utiliser chaque personnage une fois
+70010029	Jouer une fois avec chaque module.
+70010030	Jouer au jeu de rythme 500
+70010031	Réussir avec un seul SAFE.
+70010032	Réussir 39 fois avec un seul SAFE.
+70010033	Réussir une chanson avec un SAFE
+70010034	Obtenir exactement 39 de l'un des
+70010035	Jouer une chanson avec trois
+70010036	Réussir toutes les chansons avec
+70010037	Réussir toutes les chansons avec
+70010038	Réussir toutes les chansons avec
+70010039	Réussir toutes les chansons avec
+70010040	Réussir toutes les chansons avec
+70010041	Débloquer tout ce qui figure
+70010042	Jouer 10 fois à des Edits.
+70010043	Regarder 10 clips d'Edit Play.
+70010044	Ajouter un morceau aux favoris
+70010045	Visiter une fois la DIVA Room
+70010046	Atteindre l'affinité maximale
+70010047	Atteindre l'affinité maximale
+70010048	Atteindre l'affinité maximale
+70010049	Atteindre l'affinité maximale
+70010050	Atteindre l'affinité maximale
+70010051	Atteindre l'affinité maximale
+70010052	Déclencher le mode Fever en
+70010053	Redonner le sourire à un perso
+70010054	Exaucer 10 demandes de personnages.
+70010055	Réussir Patty Cake.
+70010056	Réussir Patty Cake sans une
+70010057	Réaménager 50 fois au total.
+70010058	Changer de module 10 fois
+70010059	Offrir 50 cadeaux au total.
+70010060	Utiliser le minuteur pendant au
+70010061	Utiliser le réveil et éteindre
+70010062	Changer la musique d'une chambre
+70010063	Regarder un clip à la télé.
+70010064	Afficher une image sur un écran
+70010065	Marquer 3 900 000 points ou
+70010066	Créer un Edit.
+70010067	Passer 100 heures en mode Edit.
+70010068	Voir tous les concerts en mode
+70010069	Prendre 10 photos en mode
+70010070	Télécharger un Edit depuis le
+70010071	Ajouter 10 entrées à votre
+70010072	Obtenir tous les modules de
+70010073	Obtenir tous les modules de
+70010074	Obtenir tous les modules de
+70010075	Obtenir tous les modules de
+70010076	Obtenir tous les modules de Kaito.
+70010077	Obtenir tous les modules de Meiko.
+70010078	Réunir 87 modules.
+70010079	Réunir 51 éléments de
+70010080	Réunir 23 skins.
+70010081	Réunir tous les modules.
+70010082	Réunir tous les éléments de
+70010083	Réunir tous les skins.
+70010084	Réunir tous les thèmes de chambre.
+70010085	Réunir tous les meubles.
+70010086	Réunir tous les objets à placer.
+70010087	Réunir tous les cadeaux.
+70010088	Voir tous les événements de la DIVA Room.
+70010089	Réunir toutes les illustrations de
+70010090	Réunir 100 000 Diva Points
+70010091	Réunir 1 000 000 Diva Points
+70010092	Réunir 10 000 000 Diva Points
+70010093	Réunir 99 999 999 Diva Points
+70010094	Jouer au jeu pendant plus de
+70010095	Jouer au jeu pendant plus de
+70010096	Voir le générique.
+70010097	Obtenir 50 titres.
+70010098	Obtenir tous les titres.
+70020002	
+70020003	avec un PERFECT.
+70020009	EASY.
+70020010	NORMAL.
+70020011	HARD.
+70020012	EXTREME.
+70020013	EXTREME.
+70020014	EXTREME.
+70020015	EXTREME.
+70020016	toutes les chansons
+70020017	Zones de toutes les
+70020018	
+70020019	les chansons du jeu de rythme.
+70020022	Miku.
+70020023	Kagamine Rin.
+70020024	Kagamine Len.
+70020025	Megurine Luka.
+70020026	
+70020027	
+70020028	dans le jeu de rythme.
+70020029	
+70020030	fois.
+70020032	
+70020033	sur la toute dernière note.
+70020034	COOL/GOOD/SAFE/BAD/MISS dans
+70020035	objets de défi à la fois.
+70020036	Stealthy Target.
+70020037	Chaos Storm.
+70020038	Overclocker.
+70020039	Cool Perfectionist+.
+70020040	Nanotargetter.
+70020041	dans l'écran des déblocages.
+70020042	
+70020043	
+70020044	dans Edit Play.
+70020045	de chaque personnage.
+70020046	avec Hatsune Miku.
+70020047	avec Kagamine Rin.
+70020048	avec Kagamine Len.
+70020049	avec Megurine Luka.
+70020050	avec Kaito.
+70020051	avec Meiko.
+70020052	communiquant avec un
+70020053	d'humeur massacrante.
+70020054	
+70020056	seule erreur.
+70020057	
+70020058	au total.
+70020059	
+70020060	moins 3 minutes.
+70020061	l'alarme.
+70020062	avec le juke-box.
+70020064	avec la Galerie d'art.
+70020065	plus pendant le générique.
+70020067	
+70020068	AR Live.
+70020069	Portrait.
+70020070	Classement des Edits.
+70020071	liste de profils.
+70020072	Hatsune Miku.
+70020073	Kagamine Rin.
+70020074	Kagamine Len.
+70020075	Megurine Luka.
+70020076	
+70020077	
+70020078	
+70020079	personnalisation.
+70020080	
+70020081	
+70020082	personnalisation.
+70020083	
+70020084	
+70020085	
+70020086	
+70020087	
+70020088	
+70020089	la Galerie d'art.
+70020090	au total.
+70020091	au total.
+70020092	au total.
+70020093	au total.
+70020094	24 heures au total.
+70020095	100 heures au total.
+70030016	du jeu de rythme.
+70030017	chansons du jeu de rythme.
+70030028	
+70030034	les résultats d'une chanson.
+70030036	
+70030037	
+70030038	
+70030039	
+70030040	
+70030052	personnage.
+70030070	
+70040068	Voir tous les concerts du
+70040069	Prendre 10 photos au Photo
+70050068	Live Studio.
+70050069	Studio.
+80000001	Cyberpod (Miku)
+80000002	Cyberpod (Rin)
+80000003	Cyberpod (Len)
+80000004	Cyberpod (Luka)
+80000005	Cyberpod (Meiko)
+80000006	Cyberpod (Kaito)
+80000007	Jardins suspendus
+80000008	Terminale
+80000009	Chambre de fille
+80000010	Château bleu
+80000011	Sous les cerisiers
+80000012	Plage d'été
+80000013	Jours écarlates
+80000014	Fête de Noël
+80000015	Des bonbons ou un sort
+80000016	Café classique
+80000017	393 Quest F
+80000018	Asiatique
+80000019	Chalet en rondins
+80000020	Gothique
+80000021	Forestier
+80000022	Naturel
+80000023	Minimaliste
+80000024	Usine à jouets
+80000025	Personnage
+80000026	Chambre de chaton
+80000027	39 000 lieues
+80000028	Cabane dans l'arbre
+80000029	Boîte de nuit
+80000030	Ruines musicales
+80000031	Japon d'antan
+80000100	Retirer
+90000000	Réussir cette chanson.
+90000003	Réussir cette chanson 5 fois.
+90000006	Réussir cette chanson 6 fois.
+90000009	Réussir la chanson en HARD.
+90000012	Finir chaque titre en NORMAL.
+90000015	Finir chaque titre en HARD.
+90000018	Finir chaque titre en EXTREME.
+90000021	Obtenir la note GREAT.
+90000024	Finir cette chanson sur un
+90000025	DROP×OUT.
+90000027	Réussir cette chanson avec
+90000028	ses modules conseillés.
+90000030	Finir 393 fois une chanson
+90000031	ou utiliser le Cross-Save.
+90000033	Jouer toutes les difficultés.
+90000036	Réussir 10 Technical Zones.
+90000039	Réussir 39 Technical Zones.
+90000042	Faire un combo de 100 notes en
+90000043	une seule partie.
+90000045	Faire un combo de 85 notes en
+90000048	Réussir cette chanson avec
+90000049	l'objet de défi
+90000050	« Cool Perfectionist+ ».
+90000052	l'objet de défi
+90000053	« Stealthy Target ».
+90000055	l'objet de défi Overclocker.
+90000057	Réussir cette chanson avec
+90000058	l'objet de défi Chaos Storm.
+90000061	l'objet de défi
+90000062	« Nano-targeter ».
+90000063	Finir cette chanson en portant
+90000064	l'accessoire
+90000065	« Clé de remontoir ».
+90000067	l'accessoire « Coeur ».
+90000070	l'accessoire
+90000071	« Ailes mécaniques ».
+90000073	l'accessoire « Monocle ».
+90000076	l'accessoire
+90000077	« Fausse moustache ».
+90000079	l'accessoire
+90000080	« Nid d'oiseau ».
+90000082	l'accessoire
+90000083	« Cache-oeil blanc ».
+90000085	l'accessoire
+90000086	« Masque blanc ».
+90000088	l'accessoire
+90000089	« Queues de nekomata ».
+90000090	Finir cette chanson en portant
+90000091	l'accessoire
+90000092	« Petit haut-de-forme ».
+90000094	l'accessoire « Cartable noir »
+90000095	ou « Cartable rouge ».
+90000096	Porter un objet de visage et
+90000097	terminer cette chanson.
+90000099	Porter un objet de dos et
+90000102	Réussir cette chanson avec 0
+90000103	COOL, GOOD, SAFE, BAD ou
+90000104	MISS (au choix).
+90000105	Réussir cette chanson avec 12
+90000108	Réussir cette chanson avec 21
+90000111	Réussir cette chanson avec 39
+90000114	Réussir 30 chansons au total
+90000115	avec Hatsune Miku.
+90000117	Réussir 35 chansons au total
+90000120	Réussir 40 chansons au total
+90000123	Réussir 45 chansons au total
+90000126	Réussir 50 chansons au total
+90000130	avec Kagamine Rin.
+90000145	avec Kagamine Len.
+90000157	avec Megurine Luka.
+90000169	avec Kaito.
+90000178	avec Meiko.
+90000192	Réussir au total
+90000193	3 chansons.
+90000196	5 chansons.
+90000199	2 chansons.
+90000202	9 chansons.
+90000205	10 chansons.
+90000208	8 chansons.
+90000211	11 chansons.
+90000214	14 chansons.
+90000217	20 chansons.
+90000220	17 chansons.
+90000223	24 chansons.
+90000226	25 chansons.
+90000229	23 chansons.
+90000232	26 chansons.
+90000235	29 chansons.
+90000238	35 chansons.
+90000241	32 chansons.
+90000244	39 chansons.
+90000247	42 chansons.
+90000250	38 chansons.
+90000253	50 chansons.
+90000256	55 chansons.
+90000259	60 chansons.
+90000262	65 chansons.
+90000265	70 chansons.
+90000268	75 chansons.
+90000271	80 chansons.
+90000274	85 chansons.
+90000277	90 chansons.
+90000280	95 chansons.
+90000283	100 chansons.
+90000286	105 chansons.
+90000289	110 chansons.
+90000292	115 chansons.
+90000295	120 chansons.
+90000298	125 chansons.
+90000301	130 chansons.
+90000304	135 chansons.
+90000307	140 chansons.
+90000310	145 chansons.
+90000313	150 chansons.
+90000316	155 chansons.
+90000319	160 chansons.
+90000322	165 chansons.
+90000325	170 chansons.
+90000328	175 chansons.
+90000331	180 chansons.
+90000334	185 chansons.
+90000337	190 chansons.
+90000340	195 chansons.
+90000343	200 chansons.
+90000345	Réussir après un nouvel essai.
+90000348	Réussir la chanson après
+90000349	l'avoir relancée 3 fois.
+90000351	Réussir la chanson après
+90000352	l'avoir relancée 4 fois.
+90000354	Cumuler 260 notes en combo
+90000355	sur cette chanson.
+90000357	Cumuler 393 notes en combo
+90000358	sur cette chanson.
+90000360	Cumuler 500 notes en combo
+90000361	sur cette chanson.
+90000363	Cumuler 529 notes en combo
+90000364	sur cette chanson.
+90000366	Cumuler 630 notes en combo
+90000367	sur cette chanson.
+90000369	Cumuler 712 notes en combo
+90000370	sur cette chanson.
+90000372	Cumuler 968 notes en combo
+90000373	sur cette chanson.
+90000375	Cumuler 1000 notes en combo
+90000376	sur cette chanson.
+90000378	Cumuler 3939 notes en combo
+90000379	sur cette chanson.
+90000381	Atteindre un score total de
+90000382	1 000 000 sur cette chanson.
+90000384	Cumuler 696 notes en combo
+90000385	sur cette chanson.
+90000388	2 000 000 sur cette chanson.
+90000391	3 000 000 sur cette chanson.
+90000394	3 930 000 sur cette chanson.
+90000397	6 300 000 sur cette chanson.
+90000400	8 150 000 sur cette chanson.
+90000402	Réussir une chanson en HARD.
+90000405	Finir 5 chansons différentes
+90000406	dans le jeu de rythme.
+90000408	Finir 10 chansons différentes
+90000411	Finir 15 chansons différentes
+90000414	Finir 20 chansons différentes
+90000417	Finir 25 chansons différentes
+90000420	Finir 30 chansons différentes
+90000423	Finir 35 chansons différentes
+90000426	Réussir 39 chansons au total
+90000427	avec Hatsune Miku.
+90000429	Cumuler 815 notes en combo
+90000430	sur cette chanson.
+90000432	Cumuler 556 notes en combo
+90000433	sur cette chanson.
+90000435	Cumuler 860 notes en combo
+90000436	sur cette chanson.
+# Module names (gm_module_tbl.farc), from the official French of Mega Mix+.
+module.0.name	Hatsune Miku (original)
+module.1.name	Hatsune Miku (append)
+module.2.name	Ciel profond
+module.3.name	Papillon violet
+module.4.name	Memoria
+module.5.name	Scientifique
+module.6.name	Pierretta
+module.7.name	Innocente
+module.8.name	Ange obscur
+module.9.name	Souvenirs d'été
+module.10.name	Émeraude
+module.11.name	Solitude
+module.12.name	Déesse sacrée
+module.13.name	Tenue PSO
+module.14.name	Chaton à clochettes
+module.15.name	Agitation
+module.16.name	Chanteuse spatiale
+module.17.name	Pulsations
+module.18.name	Pensée
+module.19.name	Miku pilote (ver. 2012)
+module.20.name	Chef d'usine impitoyable
+module.21.name	Hello, Good Night.
+module.22.name	Maillot de bain à pois
+module.23.name	Maillot de bain
+module.24.name	Yukata
+module.25.name	Miku coureuse
+module.26.name	Fille au ruban
+module.27.name	Kagamine Rin (original)
+module.28.name	Kagamine Rin (append)
+module.29.name	Mélancolie
+module.30.name	Transmission
+module.31.name	Sakura Moon
+module.32.name	Ame
+module.33.name	Bikini à rayures
+module.34.name	Maillot de bain scolaire
+module.35.name	Yukata
+module.36.name	Apprentie magicienne
+module.37.name	Tenue d'entrainement R
+module.38.name	Uniforme traditionnel
+module.39.name	Kagamine Len (original)
+module.40.name	Kagamine Len (append)
+module.41.name	Feu d'artifice
+module.42.name	Réception
+module.43.name	Phoenix Moon
+module.44.name	Grue
+module.45.name	Bad Boy
+module.46.name	Slip de bain
+module.47.name	Yukata
+module.48.name	Tenue d'entrainement L
+module.49.name	Membre du conseil étudiant
+module.50.name	Tenue Border Break
+module.51.name	Megurine Luka (original)
+module.52.name	Tenue confortable
+module.53.name	Blanc éternel
+module.54.name	Amour
+module.55.name	Rubis
+module.56.name	Bikini
+module.57.name	Maillot de bain sportif
+module.58.name	Yukata
+module.59.name	Nymphe des bois
+module.60.name	Queen Bee
+module.61.name	Après les cours
+module.62.name	Kaito (original)
+module.63.name	Requiem
+module.64.name	Coupable
+module.65.name	Général
+module.66.name	Short de bain sportif
+module.67.name	Yukata
+module.68.name	Génie
+module.69.name	Uniforme★Parka
+module.70.name	Meiko (original)
+module.71.name	Bleu cristal
+module.72.name	Noël rouge
+module.73.name	Paréo long
+module.74.name	Water-polo
+module.75.name	Yukata
+module.76.name	Sifflet
+module.77.name	Étudiante
+module.78.name	Sakine Meiko (original)
+module.79.name	Bad Boy alt.
+module.80.name	Général alt.
+module.81.name	Tenue à fleurs de cerisier
+module.82.name	Tenue papillons
+module.83.name	Tenue éventails
+module.84.name	Tenue à feuilles d'érable
+module.85.name	Tenue à camélias
+module.86.name	Tenue bleu azur
+module.87.name	Tenue futuriste
+module.88.name	Ciseaux
+module.89.name	Espiègle
+module.90.name	Fan nº 1 de Rin
+module.91.name	Tenue papillons alt.
+module.92.name	Fan nº 2 de Rin
+module.93.name	Honey Whip
+module.94.name	Snow Miku 2013
+module.95.name	Snow Miku 2013 alt.
+module.96.name	Futuriste
+module.97.name	Chaton
+module.98.name	Magicienne
+module.99.name	Chaperon rouge
+module.100.name	Tenue décontractée
+module.101.name	Hatsune Miku (papillons)
+module.102.name	Chasseuse de coeurs
+module.103.name	Dualité
+module.104.name	Robe blanche
+module.105.name	Robe rétro
+module.106.name	Bonbon acidulé
+module.107.name	Uniforme scolaire
+module.108.name	Orbite
+module.109.name	Gothique
+module.110.name	Au naturel
+module.111.name	Démons et morts-vivants
+module.112.name	∞
+module.113.name	Noble
+module.114.name	Hatsune Miku V3
+module.115.name	Suprême
+module.116.name	Météorite
+module.117.name	Tenue dimensionnelle
+module.118.name	Chat noir
+module.119.name	Hana-Kotoba
+module.120.name	Kasha
+module.121.name	Regrets
+module.122.name	Marionnette alt.
+module.123.name	Sirène
+module.124.name	Papillon de nuit
+module.125.name	Avant-garde
+module.126.name	Menteuse
+module.127.name	Urban Pop
+module.128.name	Rosa Bianca
+module.129.name	Breathe With You
+module.130.name	Robe arc-en-ciel
+module.131.name	Robe orange
+module.132.name	Magical Mirai
+module.133.name	Rosa Bianca alt.
+module.134.name	Marionnette
+module.135.name	Haut pastel
+module.136.name	Chat noir alt.
+module.137.name	Reactor
+module.138.name	Raspberry
+module.139.name	Raspberry (renard)
+module.140.name	Cheerful Candy
+module.141.name	Heat Haze
+module.142.name	Dreaming Panda
+module.143.name	Tournesol
+module.144.name	Charlatan
+module.145.name	Soleil
+module.146.name	Robe de fée
+module.147.name	Jeune punk
+module.148.name	Indigo
+module.149.name	Indigo (renard)
+module.150.name	Pull à la taille
+module.151.name	Strangely Dark
+module.152.name	Polar Bear in Love
+module.153.name	Eraser
+module.154.name	Rose épineuse
+module.155.name	Ciel
+module.156.name	Manteau blanc
+module.157.name	Megurine Luka (fleur)
+module.158.name	Fräulein
+module.159.name	Tenue de sorcière
+module.160.name	Nation cybernétique
+module.161.name	Hard Rock
+module.162.name	Tenue VF
+module.163.name	Recruteuse
+module.164.name	Héritière
+module.165.name	Tentation
+module.166.name	Floral
+module.167.name	Chat cybernétique
+module.168.name	Shigure
+module.169.name	Violet
+module.170.name	Veste blanche
+module.171.name	KAITO V3
+module.172.name	Originator
+module.173.name	Rosa Blue
+module.174.name	Rosa Blue alt.
+module.175.name	Vacances
+module.176.name	Manteau douillet
+module.177.name	Momiji
+module.178.name	Écarlate
+module.179.name	Lorelei
+module.180.name	Tenue taisho
+module.181.name	Embrasée
+module.182.name	Robe à rubans
+module.183.name	Tentation alt.
+# Customization items (gm_customize_item_tbl.farc): the official French of Mega Mix+ where it has them.
+cstm_item.0.name	Lunettes sans monture argentées
+cstm_item.1.name	Lunettes sans monture rouges
+cstm_item.2.name	Lunettes à demi-monture argentées
+cstm_item.3.name	Lunettes à demi-monture marron
+cstm_item.4.name	Lunettes à monture orange
+cstm_item.5.name	Lunettes à monture noire
+cstm_item.6.name	Lunettes à demi-monture inf. bleues
+cstm_item.7.name	Lunettes à demi-monture inf. roses
+cstm_item.8.name	Lunettes tourbillon
+cstm_item.9.name	Lunettes pointues noires
+cstm_item.10.name	Lunettes pointues rouges
+cstm_item.11.name	Lunettes de soleil
+cstm_item.12.name	Lunettes de protection
+cstm_item.13.name	Visière cybernétique
+cstm_item.14.name	Monocle
+cstm_item.15.name	Masque de sommeil
+cstm_item.16.name	Masque de sommeil (anime)
+cstm_item.17.name	Cache-oeil noir
+cstm_item.18.name	Cache-oeil vert
+cstm_item.19.name	Cache-oeil jaune
+cstm_item.20.name	Cache-oeil orange
+cstm_item.21.name	Cache-oeil rose
+cstm_item.22.name	Cache-oeil bleu
+cstm_item.23.name	Cache-oeil rouge
+cstm_item.24.name	Cache-oeil blanc
+cstm_item.25.name	Masque de bian lian bleu
+cstm_item.26.name	Masque de bian lian rouge
+cstm_item.27.name	Masque de papillon
+cstm_item.28.name	Masque de bal masqué
+cstm_item.29.name	Masque de fantôme
+cstm_item.30.name	Masque à gaz
+cstm_item.31.name	Masque de nô (démon)
+cstm_item.32.name	Masque de nô (femme)
+cstm_item.33.name	Masque de nô (vieil homme)
+cstm_item.34.name	Masque blanc
+cstm_item.35.name	Masque blanc (avec langue)
+cstm_item.36.name	Masque blanc (ω)
+cstm_item.37.name	Masque blanc (ε)
+cstm_item.38.name	Moustaches de chat
+cstm_item.39.name	Auréole
+cstm_item.40.name	Poussins
+cstm_item.41.name	Calot d'infirmière
+cstm_item.42.name	Bandeau de maid
+cstm_item.43.name	Oreilles de chat noires
+cstm_item.44.name	Oreilles de chat blanches
+cstm_item.45.name	Oreilles de chat orange
+cstm_item.46.name	Oreilles de lapin noires
+cstm_item.47.name	Oreilles de lapin blanches
+cstm_item.48.name	Oreilles de lapin roses
+cstm_item.49.name	Corne d'oni
+cstm_item.50.name	Cornes de démon
+cstm_item.51.name	Épi vert
+cstm_item.52.name	Épi jaune R
+cstm_item.53.name	Épi jaune L
+cstm_item.54.name	Épi rose
+cstm_item.55.name	Épi bleu
+cstm_item.56.name	Épi marron
+cstm_item.57.name	Noeud papillon doré
+cstm_item.58.name	Noeud papillon noir
+cstm_item.59.name	Noeud papillon rouge
+cstm_item.60.name	Ruban bleu
+cstm_item.61.name	Ruban jaune
+cstm_item.62.name	Ruban rose
+cstm_item.63.name	Clochette dorée
+cstm_item.64.name	Clochette argentée
+cstm_item.65.name	Ailes légères
+cstm_item.66.name	Ailes d'ange
+cstm_item.67.name	Ailes de papillon
+cstm_item.68.name	Ailes de démon
+cstm_item.69.name	Ours en peluche
+cstm_item.70.name	Sac à dos
+cstm_item.71.name	Besace
+cstm_item.72.name	Cartable noir
+cstm_item.73.name	Cartable rouge
+cstm_item.74.name	Réacteur dorsal
+cstm_item.75.name	Queue de chat noire
+cstm_item.76.name	Queue de chat blanche
+cstm_item.77.name	Queue de chat à rayures
+cstm_item.78.name	Queue de lapin noire
+cstm_item.79.name	Queue de lapin blanche
+cstm_item.80.name	Queue de lapin rose
+cstm_item.81.name	Queue de renard
+cstm_item.82.name	Queue de démon
+cstm_item.83.name	Casquette de puyo rouge
+cstm_item.84.name	Barrette de puyo verte
+cstm_item.85.name	Clé de remontoir
+cstm_item.86.name	Couronne dorée
+cstm_item.87.name	Couronne de platine
+cstm_item.88.name	Lunettes chic indigo
+cstm_item.89.name	Lunettes chic violettes
+cstm_item.90.name	Lunettes rondes argentées
+cstm_item.91.name	Lunettes rondes marron
+cstm_item.92.name	Tako Luka
+cstm_item.93.name	Shiteyan'yo
+cstm_item.94.name	Hachune Miku
+cstm_item.95.name	Larval Rin
+cstm_item.96.name	Masque de sommeil (comics)
+cstm_item.97.name	Lunettes chic
+cstm_item.98.name	Lunettes de natation
+cstm_item.99.name	Lunettes amusantes
+cstm_item.100.name	Nez de clown
+cstm_item.101.name	Masque de renard
+cstm_item.102.name	Petit haut-de-forme
+cstm_item.103.name	Toque de chef
+cstm_item.104.name	Eboshi
+cstm_item.105.name	Mikudayo
+cstm_item.106.name	Badge
+cstm_item.107.name	Badge Miku
+cstm_item.108.name	Badge Rin
+cstm_item.109.name	Badge Len
+cstm_item.110.name	Badge Luka
+cstm_item.111.name	Badge Kaito
+cstm_item.112.name	Badge Meiko
+cstm_item.113.name	Sac à dos avec posters
+cstm_item.114.name	Cartable noir avec flûte
+cstm_item.115.name	Cartable rouge avec flûte
+cstm_item.116.name	Mikudayo (mini)
+cstm_item.117.name	Fausse moustache
+cstm_item.118.name	Masque anonyme
+cstm_item.119.name	Lunettes PD-001
+cstm_item.120.name	Lunettes PD-002 à demi-monture inf.
+cstm_item.121.name	Masque pour les yeux
+cstm_item.122.name	Bec
+cstm_item.123.name	Demi-masque
+cstm_item.124.name	Lunettes trop grandes
+cstm_item.125.name	Masque de soudeur
+cstm_item.126.name	Bandeau de yurei
+cstm_item.127.name	Oreilles de chien
+cstm_item.128.name	Parabole
+cstm_item.129.name	!?
+cstm_item.130.name	Fureur
+cstm_item.131.name	Gouttes de sueur (droite)
+cstm_item.132.name	Gouttes de sueur (gauche)
+cstm_item.133.name	Coeur flottant
+cstm_item.134.name	Nid d'oiseau
+cstm_item.135.name	Ailes de démon (tête)
+cstm_item.136.name	Chapeau festif rouge
+cstm_item.137.name	Chapeau festif bleu
+cstm_item.138.name	Chapeau festif jaune
+cstm_item.139.name	Grand requin blanc
+cstm_item.140.name	Tête de citrouille
+cstm_item.141.name	Cornes de bélier
+cstm_item.142.name	Tête de bonhomme de neige
+cstm_item.143.name	Tête de bonhomme de neige souriant
+cstm_item.144.name	Lumière de signalisation verte
+cstm_item.145.name	Lumière de signalisation rouge
+cstm_item.146.name	Harmonica
+cstm_item.147.name	Col détachable
+cstm_item.148.name	Badge de débutant
+cstm_item.149.name	Coeur
+cstm_item.150.name	Médaille d'or
+cstm_item.151.name	Médaille d'argent
+cstm_item.152.name	Médaille de bronze
+cstm_item.153.name	Bavette Miku
+cstm_item.154.name	Bavette Rin
+cstm_item.155.name	Bavette Len
+cstm_item.156.name	Bavette Luka
+cstm_item.157.name	Bavette Kaito
+cstm_item.158.name	Bavette Meiko
+cstm_item.159.name	Coeur brisé
+cstm_item.160.name	Ailes mécaniques
+cstm_item.161.name	Gros bouton rouge
+cstm_item.162.name	Queue de chien
+cstm_item.163.name	Sac
+cstm_item.164.name	Chat qui pend
+cstm_item.165.name	Queue de dinosaure
+cstm_item.166.name	Queues de nekomata
+cstm_item.167.name	Queues de renard
+# Skins (gm_customize_skin_tbl.farc).
+cstm_skin.0.name	Skin par défaut
+cstm_skin.1.name	Skin doré
+cstm_skin.2.name	Skin platine
+cstm_skin.3.name	Miku (concept)
+cstm_skin.4.name	Rin (concept)
+cstm_skin.5.name	Len (concept)
+cstm_skin.6.name	Luka (concept)
+cstm_skin.7.name	Kaito (concept)
+cstm_skin.8.name	Meiko (concept)
+cstm_skin.9.name	All Stars (musique arc-en-ciel)
+cstm_skin.10.name	Brigade Mikudayo
+cstm_skin.11.name	Mikunano (fleurs)
+cstm_skin.12.name	Visuel principal (A)
+cstm_skin.13.name	Visuel principal (B)
+cstm_skin.14.name	Souvenirs d'été (marron)
+cstm_skin.15.name	Chaton à clochettes (rayures)
+cstm_skin.16.name	Miku et des chats
+cstm_skin.17.name	Rin (rouge et noir)
+cstm_skin.18.name	Len (arc-en-ciel)
+cstm_skin.19.name	Rin (posture de la grue)
+cstm_skin.20.name	Len (posture du tigre)
+cstm_skin.21.name	Innocente et Amour (rose)
+cstm_skin.22.name	Luka (fleurs)
+cstm_skin.23.name	All Stars (musique)
+cstm_skin.24.name	Requiem (roses rouges)
+cstm_skin.25.name	Meiko (haut-parleur)
+cstm_skin.26.name	Pierretta (cirque)

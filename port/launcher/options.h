@@ -25,6 +25,7 @@ typedef struct DivaOptions {
     int vibration;      /* controller vibration strength, 0..100 */
     int bday_month;     /* player's birthday: 0 = left to the game, else 1..12 */
     int bday_day;       /* 0..30 (day - 1; settings.ini keeps the day) */
+    int language;       /* game menus: 0 English (the game's), 1 French (lang/fr.txt, mods.cpp); at the next start */
 } DivaOptions;
 
 extern const wchar_t *const diva_window_sizes[];

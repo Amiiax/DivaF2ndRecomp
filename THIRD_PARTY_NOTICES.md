@@ -45,6 +45,12 @@ program is MIT-licensed (https://github.com/xinntao/Real-ESRGAN-ncnn-vulkan) and
 Real-ESRGAN models are under the BSD 3-Clause license. It is not part of this repository:
 the tool downloads the official release into toolchain\ when it first runs.
 
+## M PLUS Rounded 1c
+
+The French sentences of the tutorials (lang/tutorial_fr.bin, made by tools/make_tutorial_fr.py)
+are drawn with the font M PLUS Rounded 1c (https://fonts.google.com/specimen/M+PLUS+Rounded+1c),
+SIL Open Font License 1.1. The font itself is not included.
+
 ## DirectXTex (texconv)
 
 The same tool converts textures with texconv from DirectXTex
