@@ -14,8 +14,9 @@
  *  - Any other file replaces the loose file at that path under rom\
  *    (sound\bgm\*.ogg, movie\*.avc...).
  *
- * Language (settings.ini Language=1, F1 menu): the French menus of lang/fr.txt
- * go in like a first mod: the text table, the names, the tutorials' blackboard.
+ * Language (settings.ini Language=1..5, F1 menu): the menus of lang/<code>.txt
+ * go in like a first mod: the text table and, in French only, the names and the
+ * tutorials' blackboard.
  *
  * DIVA_MODS=0 turns mods off. The F1 menu (Mods tab) turns each one on or off by
  * renaming its folder. */
@@ -33,8 +34,9 @@
 
 extern "C" void (*g_ps3_fs_redirect)(const char* guest, char* host, size_t cap);   /* sys_fs.c */
 extern "C" char* stbi_zlib_decode_malloc(const char* buffer, int len, int* outlen);    /* stb_image */
-extern "C" const unsigned char g_lang_fr_txt[];       /* lang/fr.txt, embedded (CMakeLists.txt) */
-extern "C" const unsigned int g_lang_fr_txt_size;
+#define LANG(c) extern "C" const unsigned char g_lang_##c##_txt[]; extern "C" const unsigned int g_lang_##c##_txt_size;
+LANG(fr) LANG(es) LANG(de) LANG(it) LANG(pt)          /* lang/<code>.txt, embedded (CMakeLists.txt) */
+#undef LANG
 extern "C" const unsigned char g_tutorial_fr[];       /* lang/tutorial_fr.bin, embedded */
 extern "C" const unsigned int g_tutorial_fr_size;
 
@@ -545,31 +547,40 @@ extern "C" void diva_mods_init(const char* root, const char* rom)
     /* Language (F1 menu, settings.ini): the menus' text, built into the cache
      * from the game's own table, before the mods so that a mod still wins. */
     const int lang = (int)GetPrivateProfileIntA("Options", "Language", 0, (std::string(root) + "\\settings.ini").c_str());
-    if (lang == 1) {
+    struct Lang { const char* code; const unsigned char* txt; unsigned size; };
+    const Lang kLangs[] = {                  /* from Language=1 on (options_menu.cpp) */
+        { "fr", g_lang_fr_txt, g_lang_fr_txt_size }, { "es", g_lang_es_txt, g_lang_es_txt_size },
+        { "de", g_lang_de_txt, g_lang_de_txt_size }, { "it", g_lang_it_txt, g_lang_it_txt_size },
+        { "pt", g_lang_pt_txt, g_lang_pt_txt_size },
+    };
+    if (lang >= 1 && lang <= (int)(sizeof kLangs / sizeof kLangs[0])) {
+        const Lang& lg = kLangs[lang - 1];
         /* Each file of the game the translation changes, and how. */
-        struct LangFile { const char* entry; const char* out; bool (*make)(std::vector<uint8_t>&, const char*, size_t); };
-        static const LangFile kFiles[] = {
-            { "str_array_en.str",   "str_array_fr.str",   translate_strings },   /* menus */
-            { "gm_module_tbl.farc", "gm_module_tbl_fr.farc", translate_names },   /* module names */
-            { "gm_customize_item_tbl.farc", "gm_customize_item_tbl_fr.farc", translate_names },
-            { "gm_customize_skin_tbl.farc", "gm_customize_skin_tbl_fr.farc", translate_names },
-            { "spr_gam_pv700.farc", "spr_gam_pv700_fr.farc", translate_board },   /* tutorial blackboard */
-            { "spr_gam_pv741.farc", "spr_gam_pv741_fr.farc", translate_board },   /* ... and the EXTREME one */
+        struct LangFile { const char* entry; bool (*make)(std::vector<uint8_t>&, const char*, size_t); };
+        static const LangFile kFiles[] = {   /* after the first: French only (no names in the others yet) */
+            { "str_array_en.str", translate_strings },   /* menus */
+            { "gm_module_tbl.farc", translate_names },   /* module names */
+            { "gm_customize_item_tbl.farc", translate_names },
+            { "gm_customize_skin_tbl.farc", translate_names },
+            { "spr_gam_pv700.farc", translate_board },   /* tutorial blackboard */
+            { "spr_gam_pv741.farc", translate_board },   /* ... and the EXTREME one */
         };
-        const std::string cache = dir + "\\.cache", sigf = cache + "\\lang_fr.sig";
+        const size_t kAll = sizeof kFiles / sizeof kFiles[0], nfiles = lang == 1 ? kAll : 1;
+        const std::string cache = dir + "\\.cache", sigf = cache + "\\lang_" + lg.code + ".sig";
+        auto out_of = [&](const LangFile& lf) { return cache + "\\" + lg.code + "_" + lf.entry; };
         uint32_t hash = 2166136261u;   /* FNV-1a of the translation: rebuilt when it changes */
-        for (unsigned i = 0; i < g_lang_fr_txt_size; i++) hash = (hash ^ g_lang_fr_txt[i]) * 16777619u;
-        for (unsigned i = 0; i < g_tutorial_fr_size; i++) hash = (hash ^ g_tutorial_fr[i]) * 16777619u;
+        for (unsigned i = 0; i < lg.size; i++) hash = (hash ^ lg.txt[i]) * 16777619u;
+        if (lang == 1) for (unsigned i = 0; i < g_tutorial_fr_size; i++) hash = (hash ^ g_tutorial_fr[i]) * 16777619u;
         WIN32_FILE_ATTRIBUTE_DATA a;
         char key[64];
-        snprintf(key, sizeof key, "%08x|%u|%llu", hash, g_lang_fr_txt_size,
+        snprintf(key, sizeof key, "%08x|%u|%llu", hash, lg.size,
                  GetFileAttributesExA((std::string(rom) + "\\data.psarc").c_str(), GetFileExInfoStandard, &a)
                      ? (unsigned long long)((uint64_t)a.nFileSizeHigh << 32 | a.nFileSizeLow) : 0ull);
         std::string old;
         if (FILE* f = fopen(sigf.c_str(), "rb")) { char b[64] = {}; old.assign(b, fread(b, 1, sizeof b - 1, f)); fclose(f); }
         bool fresh = old == key;
-        for (const LangFile& lf : kFiles) fresh = fresh && is_file(cache + "\\" + lf.out);
-        bool built[sizeof kFiles / sizeof kFiles[0]] = {};
+        for (size_t i = 0; i < nfiles; i++) fresh = fresh && is_file(out_of(kFiles[i]));
+        bool built[kAll] = {};
         if (fresh) for (bool& x : built) x = true;
         else {
             Psarc p;
@@ -578,24 +589,24 @@ extern "C" void diva_mods_init(const char* root, const char* rom)
             DeleteFileA(sigf.c_str());
             const bool open = p.open(std::string(rom) + "\\data.psarc");
             bool all = open;
-            for (size_t i = 0; open && i < sizeof kFiles / sizeof kFiles[0]; i++) {
+            for (size_t i = 0; open && i < nfiles; i++) {
                 const LangFile& lf = kFiles[i];
-                const std::string out = cache + "\\" + lf.out;
+                const std::string out = out_of(lf);
                 std::vector<uint8_t> file;
                 DeleteFileA(out.c_str());
-                if (p.read(lf.entry, file) && lf.make(file, (const char*)g_lang_fr_txt, g_lang_fr_txt_size))
+                if (p.read(lf.entry, file) && lf.make(file, (const char*)lg.txt, lg.size))
                     if (FILE* f = fopen(out.c_str(), "wb")) {
                         built[i] = fwrite(file.data(), 1, file.size(), f) == file.size();
                         built[i] = (fclose(f) == 0) && built[i];
                     }
-                printf("[lang] French %s: %s\n", lf.entry, built[i] ? "built" : "could not be built, English kept");
+                printf("[lang] %s %s: %s\n", lg.code, lf.entry, built[i] ? "built" : "could not be built, English kept");
                 all = all && built[i];
             }
             if (p.f) fclose(p.f);
             if (all) if (FILE* f = fopen(sigf.c_str(), "wb")) { fputs(key, f); fclose(f); }
         }
-        for (size_t i = 0; i < sizeof kFiles / sizeof kFiles[0]; i++)
-            if (built[i]) chosen[kFiles[i].entry] = { kFiles[i].entry, cache + "\\" + kFiles[i].out, g_lang_fr_txt_size, hash };
+        for (size_t i = 0; i < nfiles; i++)
+            if (built[i]) chosen[kFiles[i].entry] = { kFiles[i].entry, out_of(kFiles[i]), lg.size, hash };
     }
     if (mods.empty() && chosen.empty()) return;
 

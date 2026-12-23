@@ -1,0 +1,1175 @@
+# Hatsune Miku: Project DIVA F 2nd - German menus (Language option, F1 menu).
+# One line per string: game string id, a tab, the text. "\n" is a new line.
+# A string that is not here stays in English. Song names, lyrics and character names are left to the game.
+100000	Spiele das Rhythmusspiel.
+100001	Besuche die Charaktere in ihrem Zimmer.
+100002	Kaufe Module und Gegenstände.
+100003	Erstelle eigene Videos und Notenfolgen.
+100004	Sieh dir AR-Konzerte an und mach Fotos.
+100005	Sieh dir Konzerte an und mach Fotos.
+100006	Daten herunterladen und teilen.
+100007	Sieh dir deine Rekorde an.
+100008	Ändere die Spieleinstellungen.
+100009	Spiele das Tutorial.
+100010	Zum Rhythmusspiel.
+100011	Edits spielen.
+100012	Wähle einen Song.
+100013	Wähle einen Song.
+100014	Wähle einen Song.
+100015	Wähle eine Verbindungsart.
+100019	Wähle eine Option.
+100020	Wähle den Titel.
+100021	Stelle Tempo (BPM) und Taktart ein.
+100022	Wähle das Modul für das Video.
+100023	Wähle die Bühne für das Video.
+100024	Wähle einen Edit.
+100025	Wähle einen Beispiel-Edit.
+100026	Edits teilen und herunterladen.
+100030	Edits teilen und herunterladen.
+100033	Edits teilen und herunterladen.
+100046	Mach Fotos mit den Charakteren.
+100048	Sieh dir Konzerte an.
+100049	Wähle Hintergrund und Posen für Fotos.
+200000	: Zurück
+200001	: Zurück
+200002	: OK
+200003	: Cursor bewegen   : OK   : Zurück
+200004	: Cursor bewegen   : OK   : Zurück
+200005	: Cursor bewegen   : Drehen   : Zoom   : Drehung zurücksetzen   : OK
+200006	: Cursor bewegen   : Drehen   : Position drehen/Zoom   : Drehung zurücksetzen   : OK
+200007	: Hilfe   : Cursor bewegen   : Schwierigkeit ändern   : Seite blättern   : Vorschau   : Sortieren   : OK   : Zurück   
+200008	: Cursor bewegen   : Schwierigkeit ändern   : OK   : Zurück
+200009	: Cursor bewegen   : OK   : Zurück
+200010	: OK   : Zurück
+200011	: Cursor bewegen   : OK   : Schließen
+200012	: Cursor bewegen   : OK   : Zurück
+200013	: Cursor bewegen   : Ändern   : Vorschau   : Schließen
+200014	: Cursor bewegen   : OK   : Schließen
+200015	: Cursor bewegen   : OK
+200016	: Schließen
+200017	: Hilfe   : Cursor bewegen   : Reiter wechseln   : Seite blättern   : OK   : Zurück
+200018	: Cursor bewegen   : Favorit   : OK   : Zurück
+200019	: Cursor bewegen   : Favorit   : OK   : Zurück
+200020	: Audiodaten bearbeiten   : Reiter wechseln   : Cursor bewegen   : Seite blättern   : Vorschau   : OK   : Zurück
+200021	: Audiodaten bearbeiten   : Reiter wechseln   : Cursor bewegen   : Seite blättern   : Vorschau   : OK   : Zurück
+200022	: Cursor bewegen   : OK   : Zurück
+200023	: Cursor bewegen   : Seite blättern   : OK   : Zurück
+200024	: Cursor bewegen   : Seite blättern   : OK   : Zurück
+200025	: Cursor bewegen   : OK   : Zurück
+200026	: Cursor bewegen   : Schnell bewegen   : Drehen   : Vorschau zeigen   : OK   : Zurück
+200027	: Cursor bewegen   : Schnell bewegen   : Drehen   : Zoom   : Vorschau zeigen   : OK   : Zurück
+200028	: Cursor bewegen   : Schnell bewegen   : OK   : Zurück
+200029	: Cursor bewegen   : Schnell bewegen   : Vorschau zeigen   : OK   : Zurück
+200030	: Menge ändern   : Cursor bewegen   : OK   : Zurück
+200031	: Cursor bewegen   : OK   : Zurück
+200032	Wird gespeichert... Bitte warten.
+200033	: Cursor bewegen   : OK   : Zurück
+200034	: Cursor bewegen   : Titelart   : Seite blättern   : OK   : Zurück
+200035	: Hilfe   : Reiter wechseln   : Cursor bewegen   : Seite blättern   : Vorschau   : OK   : Zurück
+200036	: Hilfe   : Marker-Modus ändern   : OK   : Zurück
+200037	: Hilfe   : Cursor bewegen   : Zoom   : OK   : Zurück
+200038	: Pausenmenü   : Anleitung zeigen   : Zoom   : Marker-Rahmen zeigen   : Liedtext ein/aus
+200039	: Zurück
+200040	: Cursor bewegen   : OK   : Zurück
+200041	: Anleitung zeigen   : Zurück
+200042	: Hilfe   : Anleitung zeigen   : Charakter wechseln   : Auslöser   : Charakter bewegen   : Seitlich drehen/Zoom    : Achse drehen/Neigen    : Menü   : Position zurücksetzen   : Zurück
+200043	: Charakter wechseln   : Cursor bewegen   : Menü verschieben   : OK   : Schließen
+200044	: Cursor bewegen   : OK   : Zurück
+200045	: Hilfe   : Cursor bewegen   : OK   : Zurück
+200046	: Cursor bewegen   : Anpassung zurücksetzen   : OK   : Zurück
+200047	: Cursor bewegen   : Charakter wechseln   : Anpassung zurücksetzen   : OK   : Zurück
+200048	: Cursor bewegen   : Schnell bewegen   : Drehen   : Zoom   : OK   : Zurück
+200049	: Cursor bewegen   : Schnell bewegen   : Drehen   : Zoom   : Anziehen   : Zurück
+200050	: Cursor bewegen   : Auswählen   : Zurück
+200051	: Cursor bewegen   : Seite blättern   : OK   : Zurück
+200052	: Hilfe   : Optionen   : Vollbild   : Schnell bewegen   : Bewegen   : Auswählen   : Zoom   : Videovorschau   : Editiermenü   : OK
+200053	: Hilfe   : Optionen   : Vollbild   : Schnell bewegen   : Bewegen   : Auswählen   : Zoom   : Videovorschau   : Editiermenü
+200054	: Hilfe   : Optionen   : Hauptbildschirm   : Linien ein/aus   : Schnell bewegen   : Bewegen   : Auswählen   : Zoom   : Videovorschau   : Editiermenü   : OK
+200055	: Hilfe   : Optionen   : Hauptbildschirm   : Linien ein/aus   : Schnell bewegen   : Bewegen   : Auswählen   : Zoom   : Videovorschau   : Editiermenü
+200056	: Cursor bewegen   : OK   : Zurück
+200057	: Reiter wechseln   : Cursor bewegen   : Seite blättern   : Vorschau   : OK   : Zurück
+200058	: Hilfe   : Cursor bewegen   : BPM-/Takteinstellungen   : Vorschau   : Metronom   : OK   : Zurück
+200059	: Vorschau   : BPM messen   : Zurück
+200060	: Cursor bewegen   : OK   : Zurück
+200061	: Cursor bewegen   : OK   : Zurück
+200062	: Einstellung ändern   : OK/Tastatur   : Zurück
+200063	: Auswählen   : Schnell bewegen   : OK/Farbe ändern   : Zurück
+200064	: Cursor bewegen   : Einstellung ändern   : OK   : Zurück
+200065	: Cursor bewegen   : Einstellung ändern   : OK   : Zurück
+200066	: Cursor bewegen   : Einstellung ändern   : OK   : Zurück
+200067	: Cursor bewegen   : Kategorie wechseln   : Zur Palette hinzufügen   : Seite blättern   : OK   : Zurück
+200068	: Cursor bewegen   : Kategorie wechseln   : Palette bearbeiten   : Seite blättern   : OK   : Zurück
+200069	: Hilfe   : Cursor bewegen   : Einstellung ändern   : Blickpunkt bewegen   : Charakter bewegen   : OK/Tastatur   : Zurück
+200070	: Hilfe   : Cursor bewegen   : Kategorie wechseln   : Blickpunkt bewegen   : Zoom   : Vorschau   : Zur Palette hinzufügen   : Seite blättern   : OK   : Zurück
+200071	: Hilfe   : Cursor bewegen   : Kategorie wechseln   : Blickpunkt bewegen   : Zoom   : Vorschau   : Palette bearbeiten   : Seite blättern   : OK   : Zurück
+200072	: Cursor bewegen   : Einstellung ändern   : Übergänge aus   : Blickpunkt bewegen   : Zoom   : Vorschau   : OK/Tastatur   : Zurück
+200073	: Cursor bewegen   : Kategorie wechseln   : Blickpunkt bewegen   : Zoom   : Vorschau   : Seite blättern   : OK   : Zurück
+200074	: Cursor bewegen   : Kategorie wechseln   : Zur Palette hinzufügen   : Seite blättern   : OK   : Zurück
+200075	: Cursor bewegen   : Kategorie wechseln   : Palette bearbeiten   : Seite blättern   : OK   : Zurück
+200076	: Cursor bewegen   : Einstellung ändern   : Übergänge aus   : Vorschau   : OK/Tastatur   : Zurück
+200077	: Auswählen   : Seite blättern   : OK   : Zurück
+200078	: Cursor bewegen   : Kategorie wechseln   : Zur Palette hinzufügen   : Seite blättern   : OK   : Zurück
+200079	: Cursor bewegen   : Kategorie wechseln   : Palette bearbeiten   : Seite blättern   : OK   : Zurück
+200080	: Einstellung ändern   : Übergänge aus   : Vorschau   : OK/Tastatur   : Zurück
+200081	: Cursor bewegen   : Einstellung ändern   : Übergänge aus   : Vorschau   : OK/Tastatur   : Zurück
+200082	: Cursor bewegen   : Kategorie wechseln   : Blickpunkt bewegen   : Zoom   : Zur Palette hinzufügen   : Seite blättern   : OK   : Zurück
+200083	: Cursor bewegen   : Kategorie wechseln   : Blickpunkt bewegen   : Zoom   : Palette bearbeiten   : Seite blättern   : OK   : Zurück
+200084	: Cursor bewegen   : Einstellung ändern   : Übergänge aus   : Blickpunkt bewegen   : Zoom   : Vorschau   : OK/Tastatur   : Zurück
+200085	: Cursor bewegen   : Kategorie wechseln   : Zur Palette hinzufügen   : Seite blättern   : OK   : Zurück
+200086	: Cursor bewegen   : Kategorie wechseln   : Palette bearbeiten   : Seite blättern   : OK   : Zurück
+200087	: Cursor bewegen   : Einstellung ändern   : Übergänge aus   : Vorschau   : OK/Tastatur   : Zurück
+200088	: Cursor bewegen   : Kategorie wechseln   : Seite blättern   : OK   : Zurück
+200089	: Cursor bewegen   : Vorschau   : Seite blättern   : OK   : Zurück
+200090	: Cursor bewegen   : Kategorie wechseln   : Vorschau   : Zur Palette hinzufügen   : Seite blättern   : OK   : Zurück
+200091	: Cursor bewegen   : Kategorie wechseln   : Vorschau   : Palette bearbeiten   : Seite blättern   : OK   : Zurück
+200092	: Hilfe   : Cursor bewegen   : Einstellung ändern   /: Kamera bewegen   +/: Kamera & Fokus bewegen   +/: Fokus bewegen   : Vorschau   : OK/Tastatur   : Zurück
+200093	: Cursor bewegen   : Einstellung ändern   : OK   : Zurück
+200094	: Einstellung ändern   : Zurücksetzen   : Muster wechseln   : OK   : Zurück
+200095	: Cursor bewegen   : Kategorie wechseln   : Vorschau   : Zur Palette hinzufügen   : Seite blättern   : OK   : Zurück
+200096	: Cursor bewegen   : Kategorie wechseln   : Vorschau   : Palette bearbeiten   : Seite blättern   : OK   : Zurück
+200097	: Cursor bewegen   : Einstellung ändern   : Vorschau   : OK/Tastatur   : Zurück
+200098	: Cursor bewegen   : Kategorie wechseln   : Vorschau   : Zur Palette hinzufügen   : Seite blättern   : OK   : Zurück
+200099	: Cursor bewegen   : Kategorie wechseln   : Vorschau   : Palette bearbeiten   : Seite blättern   : OK   : Zurück
+200100	: Cursor bewegen   : Einstellung ändern   : Vorschau   : OK/Tastatur   : Zurück
+200101	: Cursor bewegen   : Seite blättern   : OK   : Zurück
+200102	: Cursor bewegen   : OK   : Zurück
+200103	: Cursor bewegen   : OK   : Zurück
+200104	: Cursor bewegen   : OK   : Zurück
+200105	: Cursor bewegen   : Einstellung ändern   : Vorschau   : Metronom   : OK/Tastatur   : Zurück
+200106	: Cursor bewegen   : Einstellung ändern   : OK   : Zurück
+200107	: Hilfe   : Cursor bewegen   : OK   : Zurück
+200108	: Cursor bewegen   : OK   : Zurück
+200109	: Cursor bewegen   : OK   : Zurück
+200110	: Cursor bewegen   : Schnell bewegen   : OK   : Zurück
+200111	: Cursor bewegen   : OK   : Zurück
+200112	: Note   : Doppelnote   ＋: Lange Note   : Scratch   : Doppel-Scratch   ＋: Verbundener Scratch   : Zurück
+200113	: Note   : Doppelnote   ＋: Lange Note   : Flick   : Doppel-Flick   ＋: Verbundener Flick   : Zurück
+200114	: Note   +: Lange Note   : Scratch   ＋/: Verbundener Scratch   ＋: Videovorschau   : Cursor bewegen   : Schnell bewegen   : Zurück
+200115	: Note   +: Lange Note   : Flick   ＋/: Verbundener Flick   ＋: Videovorschau   : Cursor bewegen   : Schnell bewegen   : Zurück
+200116	: Cursor bewegen   : OK   : Zurück
+200117	: Bewegen   : Cursor bewegen   : OK   : Zurück
+200118	: Cursor bewegen   : Bewegen   : Seite blättern   : OK   : Zurück
+200119	: Position/Flugbahn   : Bewegen   : Schnell bewegen   : Editiermenü   : Videovorschau   : OK   : Zurück
+200120	: Position/Flugbahn   : Position bewegen   +: Position fein einstellen   : OK   : Zurück
+200121	: Position/Flugbahn   : Flugbahn einstellen   +: Flugbahn fein einstellen   : Letzte Flugbahn kopieren   : OK   : Zurück
+200122	: Cursor bewegen   : Schnell bewegen   : OK   : Zurück
+200123	: Cursor bewegen   : Schnell bewegen   : OK   : Zurück
+200124	: Hilfe   : Cursor bewegen   : OK   : Zurück
+200125	: Cursor bewegen   : Tastenton anhören   : OK   : Schließen
+200126	: Cursor bewegen   : Scratch-Ton anhören   : OK   : Schließen
+200127	: Cursor bewegen   : Flick-Ton anhören   : OK   : Schließen
+200128	: Cursor bewegen   : Einstellung ändern   : Seite blättern   : OK   : Schließen
+200129	: Cursor bewegen   : OK   : Zurück
+200130	: Beenden   : Position zurücksetzen
+200131	: Cursor bewegen   : Seite blättern   : Vorschau   /: Kamera bewegen   : OK   : Zurück
+200132	: Cursor bewegen   : Vorschau   : Metronom   : OK   : Zurück
+200133	: Cursor bewegen   : Vorschau   : Metronom   : OK   : Zurück
+200134	: Zurück
+200135	: OK   : Zurück
+200136	: Hilfe   : Seite blättern   : Cursor bewegen   : OK   : Zurück
+200137	: Hilfe   : OK   : Zurück
+200138	: Cursor bewegen   : Seite blättern   : OK   : Zurück
+200139	: Cursor bewegen   : OK   : Zurück
+200140	: Cursor bewegen   : Seite blättern   : Zur Rangliste/Entfernen   : Neu laden   : OK   : Zurück
+200141	: Cursor bewegen   : Woche/Gesamt   : Seite blättern   : OK   : Zurück
+200142	: Cursor bewegen   : OK   : Zurück
+200143	: Cursor bewegen   : Lautstärke ändern   : Vorschau   : Standardwert   : Zurück
+200144	: Cursor bewegen   : Ändern   : Standardwert   : Zurück
+200145	: Cursor bewegen   : Standardwert   : OK   : Zurück
+200146	: Schließen   : Weiter   : Zurück
+200147	: Weiter   : Zurück
+200148	: Hilfe   : Blickpunkt bewegen   : Zoom   : Kamera wechseln   : Menü öffnen   : Kommunikationsmodus   : Zurück
+200149	: Hilfe   : Menü öffnen   : Zurück
+200150	: Cursor bewegen   : OK   : Zurück
+200151	: Cursor bewegen   : OK   : Zurück
+200152	: Zurück
+200153	: Zeit ändern   : OK   : Zurück
+200154	: Alarmart ändern   : Cursor bewegen   : Seite blättern   : Vorschau   : OK   : Zurück
+200155	: Hilfe   : Alle Bilder an/ab   : Cursor bewegen   : Seite blättern   : Auswahlmenü   : Bild an/ab   : OK   : Zurück
+200156	: Cursor bewegen   : OK   : Zurück
+200157	: Mit Stick bewegen   : Bewegen   : Auswählen   : Zoom   : Festlegen   : Zurück
+200158	: Hilfe   : Cursor bewegen   : OK   : Zurück
+200159	: Cursor bewegen   : OK   : Zurück
+200160	: Cursor bewegen   : OK   : Zurück
+200161	: Titel wechseln   : Zurück
+200162	: Cursor bewegen   : Seite blättern   : Zurück
+200163	: Cursor bewegen   : OK   : Zurück
+200164	: Cursor bewegen   : Seite blättern   : OK   : Zurück
+200165	: Cursor bewegen   : Profilmenü   : OK   : Zurück
+200166	: Profil wechseln   : Angaben ändern   : Zurück
+200167	: Cursor bewegen   : Seite blättern   : Zurück
+200168	: Cursor bewegen   : OK   : Zurück
+200169	: Hilfe   : Reiter wechseln   : Cursor bewegen   : Seite blättern   : OK   : Zurück
+200170	: Cursor bewegen   : Seite blättern   : OK   : Zurück
+200171	: Cursor bewegen   : Seite blättern   : OK   : Zurück
+200172	: Ändern   : Cursor bewegen   : Vorschau   : OK   : Zurück
+200173	: Cursor bewegen   : Seite blättern   : Vorschau   : OK   : Zurück
+200174	: Cursor bewegen   : Seite blättern   : OK   : Zurück
+200175	: Cursor bewegen   : Seite blättern   : OK   : Zurück
+200176	: Cursor bewegen   : OK   : Zurück
+200177	: Cursor bewegen   : OK   : Zurück
+200178	: Cursor bewegen   : Drehen   : OK   : Zurück
+200179	: Cursor bewegen   : Drehen   : OK   : Zurück
+200180	: Cursor bewegen   : OK   : Zurück
+200181	: Cursor bewegen   : Drehen   : OK   : Zurück
+200182	: Cursor bewegen   : OK   : Zurück
+200183	: Objekt wählen   : OK   : Zurück
+200184	: Objekt wählen   : OK   : Zurück
+200185	: Position bewegen   : Alle Objekte entfernen   : Platzieren/Tauschen   : Zurück
+200186	: Position bewegen   : Alle Objekte entfernen   : Platzieren/Tauschen   : Zurück
+200187	: Position bewegen   : Alle Objekte entfernen   : Platzieren/Tauschen   : Zurück
+200188	: Cursor bewegen   : Schnell bewegen   : Vorschau   : OK   : Zurück
+200189	: Vorschaubild erstellen   : Vorschaubild löschen   : Zurück
+200190	: Cursor bewegen   : Seite blättern   : OK   : Zurück
+200191	: Hilfe   : Reiter wechseln   : Cursor bewegen   : Seite blättern   : Zurück
+200192	: Cursor bewegen   : Seite blättern   : OK   : Zurück
+200193	: Audiodaten bearbeiten   : Reiter wechseln   : Cursor bewegen   : Seite blättern   : Vorschau   : OK
+200194	: Audiodaten bearbeiten   : Reiter wechseln   : Cursor bewegen   : Seite blättern   : Vorschau   : OK
+200195	: Charakter wechseln   : Cursor bewegen   : Einstellung ändern   : Menü verschieben   : Schließen
+200196	: Menü zeigen   : Charakter wechseln   : Cursor bewegen   : Einstellung ändern   : Menü verschieben   : Schließen
+200197	: Cursor bewegen   : OK   : Zurück
+200198	: Cursor bewegen   : Seite blättern   : Neue Suche   : Details zeigen   : OK   : Zurück
+200199	: Cursor bewegen   : Seite blättern   : OK   : Zurück
+200200	: Cursor bewegen   : Seite blättern   : Neue Suche   : Charakter festlegen   : OK   : Zurück
+200201	: Cursor bewegen   : Seite blättern   : Profilmenü   : OK   : Zurück
+200202	: Cursor bewegen   : Ändern   : OK   : Zurück
+200203	: Hilfe   : Blickpunkt bewegen   : Kamera wechseln   : Menü öffnen   : Kommunikationsmodus   : Zurück
+200204	: Cursor bewegen   : Seite blättern   : Details zeigen   : OK   : Zurück
+200205	: Cursor bewegen   : Seite blättern   : OK   : Zurück
+200206	: Cursor bewegen   : OK   : Zurück
+200207	: Cursor bewegen   : Seite blättern   : OK   : Zurück
+300000	: Hilfe   : Cursor bewegen   : Schwierigkeit ändern   : Seite blättern   : Vorschau   : Sortieren   : OK   : Zurück
+300001	: Cursor bewegen   : OK   /: Schließen
+300002	: Hilfe   : Cursor bewegen   : Reiter wechseln   : Seite blättern   : OK   : Zurück
+300003	: Audiodaten bearbeiten   : Reiter wechseln   : Cursor bewegen   : Seite blättern   : Vorschau   : OK   : Zurück
+300004	: Audiodaten bearbeiten   : Reiter wechseln   : Cursor bewegen   : Seite blättern   : Vorschau   : OK   : Zurück
+300005	: Audiodaten bearbeiten   : Reiter wechseln   : Cursor bewegen   : Seite blättern   : Vorschau   : OK
+300006	: Audiodaten bearbeiten   : Reiter wechseln   : Cursor bewegen   : Seite blättern   : Vorschau  : OK
+300007	: Cursor bewegen   : Schnell bewegen   : Drehen   : Vorschau zeigen   : OK   : Zurück
+300008	: Cursor bewegen   : Schnell bewegen   : Drehen   : Zoom   : Vorschau zeigen   : OK   : Zurück
+300009	: Cursor bewegen   : Schnell bewegen   : OK   : Zurück
+300010	: Cursor bewegen   : Schnell bewegen   : Vorschau zeigen   : OK   : Zurück
+300011	: Cursor bewegen   : Schnell bewegen   : Drehen   : Zoom   : OK   : Zurück
+300012	: Cursor bewegen   : Schnell bewegen   : Drehen   : Zoom   : Anziehen   : Zurück
+300013	: Cursor bewegen   : Seite blättern   : OK   : Zurück
+300014	: Cursor bewegen   : Seite blättern   : OK   : Zurück
+300015	: Cursor bewegen   : Seite blättern   : OK   : Zurück
+300016	: Cursor bewegen   : Seite blättern   : Zurück
+300017	: Hilfe   : Reiter wechseln   : Cursor bewegen   : Seite blättern   : OK   : Zurück
+300018	: Alarmart ändern   : Cursor bewegen   +/: Cursor schnell bewegen   : Vorschau   : OK   : Zurück
+300019	: Hilfe   : Alle Bilder an/ab   : Cursor bewegen   : Seite blättern   : Auswahlmenü   : Bilder an/ab   : OK   : Zurück
+300020	: Cursor bewegen   : Seite blättern   : Zurück
+300021	: Hilfe   : Cursor bewegen   +/: Cursor schnell bewegen   : OK   : Zurück
+300022	: Cursor bewegen   +/: Cursor schnell bewegen   : OK   : Zurück
+300023	: Ändern   : Cursor bewegen   +/: Cursor schnell bewegen   : Vorschau   : OK   : Zurück
+300024	: Reiter wechseln   : Cursor bewegen   ＋/: Cursor schnell bewegen   : Vorschau   : OK   : Zurück
+300025	: Cursor bewegen   +/: Cursor schnell bewegen   : OK   : Zurück
+300026	: Cursor bewegen   +/: Cursor schnell bewegen   : OK   : Zurück
+300027	: Anleitung zeigen   : Hilfe   : Charakter wechseln   : Auslöser   : Charakter bewegen   : Seitlich drehen/Zoom   : Achse drehen/Neigen   : Menü   : Position zurücksetzen   : Zurück
+300028	: Charakter wechseln   : Cursor bewegen   : Menü verschieben   : OK   : Schließen
+300029	: Cursor bewegen   : Seite blättern   : Vorschau   : OK   : Zurück
+300030	: Reiter wechseln   : Cursor bewegen   : Seite blättern   : Vorschau   : OK   : Zurück
+300031	: Cursor bewegen   : Seite blättern   : Vorschau   /: Kamera bewegen   : OK   : Zurück
+300032	: Cursor bewegen   : OK   : Zurück
+300033	: Auswählen   : Schnell bewegen   : OK/Farbe ändern   : Zurück
+300034	: Hilfe   : Cursor bewegen   : Einstellung ändern   : Blickpunkt bewegen   : Charakter bewegen   : OK/Tastatur   : Zurück
+300035	: Cursor bewegen   : Kategorie wechseln   : Blickpunkt bewegen   : Zoom   : Vorschau   : Seite blättern   : OK   : Zurück
+300036	: Auswählen   : Seite blättern   : OK   : Zurück
+300037	: Cursor bewegen   : Kategorie wechseln   : Seite blättern   : OK   : Zurück
+300038	: Cursor bewegen   : Einstellung ändern   : OK   : Zurück
+300039	: Cursor bewegen   : OK   : Zurück
+300040	: Cursor bewegen   : OK   : Zurück
+300041	: Cursor bewegen   : Schnell bewegen   : OK   : Zurück
+300042	: Cursor bewegen   : Schnell bewegen   : Videovorschau   : OK   : Zurück
+300043	: Cursor bewegen   : Schnell bewegen   : Videovorschau   : OK   : Zurück
+300044	: Cursor bewegen   : Seite blättern   : OK   : Zurück
+300045	: Cursor bewegen   : Seite blättern   : OK   : Zurück
+300046	: Cursor bewegen   : Schnell bewegen   : OK   : Zurück
+300047	: Bewegen   : Schnell bewegen   : Cursor bewegen   : Seite blättern   : OK   : Zurück
+300048	: Position/Flugbahn   : Bewegen   : Schnell bewegen   : Editiermenü   : Videovorschau   : OK   : Zurück
+300049	: Cursor bewegen   : Schnell bewegen   : OK   : Zurück
+300050	: Cursor bewegen   : Schnell bewegen   : OK   : Zurück
+300051	: Cursor bewegen   : Seite blättern   : Einstellung ändern   : OK   : Zurück
+300052	: Cursor bewegen   : Schnell bewegen   : OK   : Zurück
+300053	: Hilfe   : Hand bewegen   : Rückseite   : Berühren   : Menü öffnen   : Zurück
+300054	: Cursor bewegen   : OK   : Zurück
+300055	: Cursor bewegen   : Drehen   : OK   : Zurück
+300056	: Cursor bewegen   : Drehen   : OK   : Zurück
+300057	: Cursor bewegen   : OK   : Zurück
+300058	: Cursor bewegen   : Drehen   : OK   : Zurück
+300059	: Charakter wechseln   : Cursor bewegen   : Einstellung ändern   : Menü verschieben   : OK   : Schließen
+300060	: Menü zeigen   : Charakter wechseln   : Cursor bewegen   : Einstellung ändern   : Menü verschieben   : Schließen
+300061	: Hilfe   : Reiter wechseln   : Cursor bewegen   : Seite blättern   : Editiermenü   : OK   : Zurück
+300062	: Cursor bewegen   : Seite blättern   : OK   : Zurück
+1000000	Zum Hauptmenü zurückkehren?
+1000001	Zum DIVA Room zurückkehren?
+1000002	Das Tutorial spielen?
+1000003	Wähle das Tutorial,\ndas du spielen möchtest.
+1000004	Diesen Song spielen?
+1000005	Das Video zu diesem\nSong ansehen?
+1000006	Zur Songauswahl zurückkehren?
+1000007	Zum Titelbildschirm zurückkehren?
+1000008	Zum Titelbildschirm zurückkehren?\nUngespeicherte Daten gehen verloren.
+1000009	Du verlässt den Edit-Modus.\nUngespeicherte Änderungen gehen verloren.\nMöchtest du fortfahren?
+1000010	Zum Anpassungsmenü wechseln?
+1000012	Diesen Song spielen?
+1000020	Porträtmodus beenden?
+1000021	Fotostudio verlassen?
+1000022	Zum Anpassungsmenü wechseln?
+1000023	Position zurücksetzen?
+1000024	Diese Anordnung löschen?
+1000025	Minispiel beenden?
+1000026	Noch einmal spielen?
+1000027	\n"%s"\nfür %d Diva Points kaufen?
+1000028	Viel Spaß mit deinem Einkauf!
+1000029	Du hast nicht genug Diva Points!
+1000030	Zurzeit sind keine Skins\nerhältlich.
+1000031	Zum Porträtmodus zurückkehren?
+1000032	Zum Fotostudio zurückkehren?
+1000034	Zum Live Studio zurückkehren?
+1000035	[Song im Rampenlicht]\n\nSongs in Regenbogenfarben stehen\nim Rampenlicht. Schaffst du sie,\nbekommst du mehr Diva Points als sonst.\nDu hast nur eine Chance, also nutze sie!
+1000037	Keine Edits vorhanden. Zurück\nzum Rhythmusspiel-Menü.
+1000038	Es gibt nichts zu bearbeiten.
+1000039	Zu Favoriten hinzufügen
+1000040	Favorit umbenennen
+1000041	Favorit löschen
+1000042	Favorit verschieben
+1000043	Diesen Favoriten umbenennen?
+1000044	Diesen Favoriten löschen?
+1000045	Diesen Favoriten verschieben?
+1000046	Zu deinen Favoriten hinzufügen?
+1000047	Zu den Favoriten hinzugefügt.
+1000048	Konnte nicht zu den Favoriten hinzugefügt werden.
+1000049	Zum Shop wechseln?
+1000050	Für dieses Modul gibt es keine Anpassung.
+1000051	Dieses Modul geht im DIVA Room nicht.
+1000052	Alle getragenen Gegenstände ablegen?
+1000053	Text konnte nicht eingegeben werden.
+1000054	Zur Anpassung zurückkehren?
+1000055	Es gibt keine Daten zum Laden.
+1000056	Zum Bearbeiten zurückkehren?
+1000057	Diesen Favoriten laden?
+1000058	Diesen Favoriten überschreiben?
+1000059	Favoriten anderer Charaktere\nkönnen nicht geladen werden.
+1000060	Ist schon in deinen Favoriten.
+1000061	Diese Änderungen verwerfen?
+1000062	Zu deiner Palette hinzufügen?
+1000063	Palette umbenennen
+1000064	Palette löschen
+1000065	Palette umbenennen?
+1000066	Palette löschen?
+1000067	Neue Systemdaten für\n"Hatsune Miku: Project DIVA F 2nd" anlegen?
+1000068	Dieses Spiel speichert automatisch.\nMöchtest du das automatische Speichern nutzen?\n\n* Später im Menü "Sonstiges" änderbar.\n* Der Edit-Modus speichert nicht automatisch.
+1000071	Die Videokapazität reicht nicht.\nÄndere die Module, um Platz zu schaffen.
+1000072	Zum zuletzt benutzten Modul wechseln?
+1000073	Zum empfohlenen Modul wechseln?
+1000074	Zum Standardmodul wechseln?
+1000075	Diese Änderungen verwerfen?
+1000076	Diesen Titel hast du noch nicht freigeschaltet.
+1000077	Dieses Profil ist gesperrt und nicht löschbar.
+1000078	Dieses Profil löschen?
+1000081	Bei manchen Fernsehern muss die\nBildgröße angepasst werden.\nDer rote Rahmen muss ganz sichtbar sein.\nAuch im Menü "Sonstiges" einstellbar.
+1000082	Freischaltbares ansehen?
+1000085	Neuer Song verfügbar:\n"%s".
+1000086	Du kannst jetzt das Tutorial "%s" spielen.
+1000087	Neues Modul im Shop:\n"%s"!
+1000088	Neuer Anpassungsgegenstand im Shop:\n"%s"!
+1000089	Du kannst jetzt den DIVA Room von %s besuchen.
+1000090	Neues Zimmerthema im Shop:\n"%s".
+1000091	Neues Möbelstück im Shop:\n"%s".
+1000092	Neuer Zimmergegenstand im Shop:\n"%s".
+1000093	Neues Geschenk im Shop:\n"%s".
+1000094	Jetzt im Live Studio:\n"%s".
+1000096	Neuer Skin im Shop:\n"%s".
+1000097	Du hast einen Titel verdient:\n"%s".
+1000105	Gespeichert.
+1000113	Speicherdaten werden geprüft...
+1100009	Zurück
+1100140	Text konnte nicht eingegeben werden.
+1400000	Dieses Zimmer umgestalten?
+1400001	Zum Anpassungsmenü wechseln?
+1400002	Objekt-Ereignisse ansehen?
+1400003	Ein Geschenk auswählen?
+1400004	Ereignissammlung ansehen?
+1400005	Zu %s gehen?
+1400006	%s benutzen?
+1400007	Zum Shop gehen?
+1400008	Zum Shop gehen?
+1400009	%s\nan %s verschenken?
+1400010	Einstellungen für %s verlassen?
+1400011	Einstellungen für %s ändern?
+1400012	Lust auf ein Spiel?
+1400013	Du bist schon in diesem Zimmer.
+1400014	Dieses Zimmer ist noch gesperrt.
+1400015	Dieses Gerät ist noch gesperrt.
+1400016	Alle Gegenstände vom\nBoden entfernen?
+1400017	Alle Gegenstände vom\nRegal entfernen?
+1400018	Alle Gegenstände von der\nWand entfernen?
+1400019	Du hast 22 Gegenstände platziert.\nMehr geht nicht.
+1400020	Bild auf dem Monitor eingestellt.
+1400022	Laden fehlgeschlagen.
+1400023	Diese Bitte annehmen?
+1400024	Für dieses Geschenk passt es gerade nicht...
+1400025	diesen Charakter
+1500000	Den Fernseher ausschalten?
+1500001	Diese Playlist löschen?
+1500002	Diesen Titel löschen?
+1500003	Wiedergabe starten?
+1500006	Abbrechen
+1600001	Laden fehlgeschlagen.
+1600002	Einen neuen Hintergrund wählen?
+1600004	2D-Bilder
+1600005	Hintergrund zurücksetzen
+1600007	Bild konnte nicht gespeichert werden.
+1700001	Nicht genug Speicherplatz.
+1700007	Speichern abbrechen?
+1700008	Laden abbrechen?
+1700009	Löschen abbrechen?
+1700010	Speichern fehlgeschlagen.\nSpeichern abbrechen?
+1700011	Laden fehlgeschlagen.\nLaden abbrechen?
+1700012	Löschen fehlgeschlagen.\nLöschen abbrechen?
+1800000	Das Spiel wird installiert.\nDafür werden mindestens %lldMB freier\nSpeicher benötigt. Fortfahren?
+1800001	Installation abbrechen?
+1800002	Installation abgeschlossen.
+1800005	Noch %d Minuten...
+1800006	Noch %d Sekunden...
+2000000	Lautstärke der Tastentöne\n\nim Rhythmusspiel.
+2000001	Lautstärke der\n\nHintergrundmusik.
+2000002	Lautstärke der Effekte.
+2000006	Passt das Timing der\n\nSymbole an die\n\nTV-Verzögerung an.
+2000007	Legt fest, ob bei MISS\n\nim Rhythmusspiel\n\nweitergesungen wird.
+2000008	Scratch-Empfindlichkeit.
+2000009	Flick-Empfindlichkeit.
+2000011	Automatisches Speichern\n\nein- oder ausschalten.
+2000012	Speichert den Fortschritt.
+2000013	★Daten laden
+2000014	★Daten löschen
+2000015	Zurück zum\n\nTitelbildschirm.
+2000017	Bildgröße einstellen.
+2000018	3D für Videos und Live\n\nStudio ein/aus.
+2000019	3D-Tiefe einstellen.
+2000020	3D-Pop-out einstellen.
+2000021	3D für Videos und Live\n\nStudio ein/aus.\n\nNur mit einem\n\n3D-Fernseher.
+2000022	3D-Tiefe einstellen.\n\nNur mit einem\n\n3D-Fernseher.
+2000023	3D-Pop-out einstellen.\n\nNur mit einem\n\n3D-Fernseher.
+2000024	Spieleinstellungen und\n\nUntertitel: Romaji oder\n\nEnglisch.
+2000025	Toneinstellungen.
+2000026	Bildeinstellungen.
+2000027	Kalibriert das Timing der\n\nNoten im Rhythmusspiel.
+2000028	Installiert Spieldaten auf\n\nder PlayStation®3.
+2000030	Sicheren Bereich anpassen.
+2000031	Kalibrierung starten?
+2000032	Drei Symbole ziehen langsam über den Bildschirm.\n\nDrücke , wenn sie genau auf der Note liegen.
+2000034	Tasten-Timing kalibrieren
+2000035	Wiederholen
+2000036	Bestätigen
+2000037	Lautstärke bei\n\ngeschaffter Chance Time.
+2000038	Scratch-Steuerung im\n\nRhythmusspiel.\n\n"Stick" nutzt den linken\n\nund rechten Stick.
+2100011	Alle entfernen
+2100012	BAD/MISS zählen als SAFE:
+2100013	keine Energie geht verloren,
+2100014	aber die Wertung
+2100015	ist "SO CLOSE".
+2100016	Sinkt die Energie auf 0,
+2100017	füllt dieses Objekt sie
+2100018	einmalig auf 100% auf.
+2100020	Das Timing für
+2100021	COOL, GOOD und SAFE
+2100022	ist weniger streng.
+2100024	Doppelnoten und
+2100025	Doppelsterne
+2100026	erscheinen nicht mehr.
+2100028	Doppelnoten und
+2100029	Doppelsterne
+2100030	erscheinen nicht mehr.
+2100032	☆-Noten lassen sich mit
+2100033	/// treffen.
+2100036	☆-Noten lassen sich mit
+2100037	/ treffen.
+2100040	Die Noten erscheinen
+2100041	später als sonst.
+2100044	GOOD und SAFE
+2100045	kosten Energie,
+2100046	und die Leiste füllt
+2100047	sich nur zur Hälfte.
+2100048	Die Symbole fliegen
+2100049	schneller als sonst.
+2100052	Symbole und Noten
+2100053	sind kleiner als sonst.
+2100056	Die Symbole kommen aus
+2100057	zufälligen Richtungen.
+2100060	Entfernt alle gewählten
+2100061	Gegenstände.
+2200000	Edits aus der Rangliste\n\nherunterladen.
+6000000	Ja
+6000001	Nein
+6000010	Anzeigen
+6000011	Nicht anzeigen
+6000012	Einstellungen ändern
+6000013	Länge ändern
+6000014	Beenden
+6000015	Manuelle Eingabe
+6000016	Vorlagen
+6000017	Keine
+6000018	Schwierigkeit
+6000020	Liedtext eingeben
+6000021	Palette wählen
+6000022	Lippenbewegung wählen
+6000023	Hand wählen
+6000024	Ausdruck wählen
+6000025	Effekt ändern
+6000026	Blende ändern
+6000027	KEIN NAME
+6000028	Gib einen Kommentar ein.
+6000029	KEINE DATEN
+6000030	Passwort eingeben
+6000032	Chance Time festlegen
+6000033	Technical Zone festlegen
+6010000	Optionen
+6010001	Weitere Menüs
+6010002	Tastentöne
+6010003	Musik
+6010004	Soundeffekte
+6010005	Stern-Steuerung
+6010006	Tasten-Timing kalibrieren
+6010007	Gesang bei Fehlern
+6010008	Autom. Speichern
+6010009	Speichern
+6010010	★Daten laden
+6010011	★Daten löschen
+6010012	Zum Titelbildschirm
+6010013	Optionen 1
+6010014	Optionen 2
+6010015	Edit-Timing anpassen
+6010016	Bildgröße
+6010018	3D-Tiefe
+6010019	3D-Pop-out
+6010020	Spieldaten installieren
+6010021	Musiklautstärke
+6010022	Lautstärke Tastentöne
+6010023	Effektlautstärke
+6010024	Tasten-Timing kalibrieren
+6010025	Edit-Timing anpassen
+6010026	3D-Tiefe einstellen
+6010027	3D-Pop-out einstellen
+6010028	Lautstärke Chance Time
+6010029	Scratch-Empfindlichkeit
+6010030	3D-Einstellungen zurücksetzen
+6010031	Bildschirm
+6010033	Beide
+6010034	Nicht gesungen
+6010035	Gesungen
+6010036	Niedrig
+6010037	Mittel
+6010038	Hoch
+6010039	Spieloptionen
+6010040	Tonoptionen
+6010041	TV-Optionen
+6010042	Einfache Kalibrierung
+6010043	Edits des Vorgängers importieren
+6010047	Neu kalibrieren
+6010048	Bestätigen
+6010049	Stick
+6010050	Auto
+6010051	Manuell
+6010052	Flick-Empfindlichkeit
+6010053	Sicherer Bereich
+6010054	Tutorial
+6010055	Rhythmusspiel
+6010056	Hauptmenü
+6010057	Untertitel-Optionen
+6010058	Japanisch (Romaji)
+6020000	Mikus Zimmer
+6020001	Rins Zimmer
+6020002	Lens Zimmer
+6020003	Lukas Zimmer
+6020004	Kaitos Zimmer
+6020005	Meikos Zimmer
+6020006	Zimmer der Extras
+6020007	(du bist hier)
+6020008	Umgestalten
+6020009	Anpassen
+6020010	Objekt-Ereignisse
+6020011	Geschenke
+6020012	Geräte
+6020013	Ereignissammlung
+6020014	Freundschaft
+6020015	Zimmer wechseln
+6020016	Wecker
+6020017	Küchenuhr
+6020018	Jukebox
+6020019	Fernseher
+6020020	Spielkonsole
+6020021	Kunstgalerie
+6020022	Zimmerthemen
+6020023	Möbel
+6020024	Platzierbare Objekte
+6020025	Shop
+6020026	Tische
+6020027	Stühle
+6020028	Regale
+6020029	Betten
+6020030	Möbelsets
+6020031	Monitore
+6020032	Bodenobjekte
+6020033	Regalobjekte
+6020034	Wandobjekte
+6020035	Wechseln
+6020036	Geschenke: Essen
+6020037	Geschenke: Sonstiges
+6020038	Shop
+6020039	: Freundschaft Stufe 1!
+6020040	: Freundschaft Stufe 2!
+6020041	: Freundschaft Stufe 3!
+6020042	: Freundschaft Stufe 4!
+6020043	: Freundschaft Stufe 5!
+6020044	: Freundschaft auf Maximum!
+6020045	Dieses Ereignis hast\ndu noch nicht gesehen.
+6020046	Set wechseln
+6020047	Elektrischer Wecker
+6020048	Glockenwecker
+6020049	Vogelgezwitscher
+6020050	Objekte platzieren
+6030000	Playlist wählen
+6030001	Neue Playlist erstellen
+6030002	Hinzufügen
+6030003	Playlist
+6030004	Name der Playlist
+6030005	Belegt
+6030006	Verschieben
+6030007	Bonus-Event
+6030008	Löschen
+6030009	Auf dem Monitor zeigen
+6030010	Aus dem Zimmer entfernen
+6030011	Alle Bilder verwenden
+6030012	Bilder zurücksetzen
+6030013	Als Ladebildschirm
+6030014	Aus dem Zimmer entfernen
+6030015	Eigenes Monitorbild
+6030016	Monitorbild zurücksetzen
+6030024	Details
+6030025	Löschen
+6030027	Größe
+6040001	Zufällig
+6050000	Anpassungsmenü
+6050002	Zufällig
+6050003	Nicht festgelegt
+6050004	Wechseln
+6050005	Part-Auswahl
+6050006	Video
+6050007	Favorit laden
+6050008	Favoriten bearbeiten
+6050009	Änderungen verwerfen
+6050010	Modul
+6050011	Kopf
+6050012	Gesicht
+6050013	Brust
+6050014	Zurück
+6050015	Anpassung
+6050016	Shop
+6050017	Char.
+6050018	Entfernen
+6050019	Zuletzt benutztes Modul
+6050020	Empfohlenes Set
+6050021	Standard verwenden
+6050022	Skin
+6050023	Anpassung %02d
+6050024	Anpassung
+6050025	Gib deiner Anpassung einen Namen.
+6060000	Spieldaten
+6060001	Daten pro Song
+6060002	Titelliste
+6060003	Mein Profil
+6060005	Geschlecht
+6060006	Männlich
+6060007	Weiblich
+6060008	Geheim
+6060009	Rekordmenü
+6060011	Geburtstag
+6060015	Titel
+6060016	Text eingeben
+6060017	Lieblingssong
+6060018	Modul
+6060019	Char.
+6060020	Sperren/Entsperren
+6060021	Sperren/Entsperren
+6060023	Löschen
+6060024	Profil
+6060025	Profilliste
+6060026	Kommentar schreiben
+6060027	Spitzname
+6060028	Kommentar
+6060029	Lieblingssong festlegen
+6070000	Module und Anpassung
+6070001	Geschenke
+6070002	Zimmerobjekte
+6070003	Kopf-Gegenstände
+6070004	Gesicht-Gegenstände
+6070005	Brust-Gegenstände
+6070006	Rücken-Gegenstände
+6080001	Neu erstellen
+6080004	Systemdaten werden\nvorbereitet.
+6080006	NUR
+6080008	Schwierigkeit:
+6080010	(Unbenutzt)
+6080012	Systemdaten
+6080019	Systemdaten%d
+6090000	Taste
+6090001	Halten
+6090002	Doppelt
+6090005	Verbunden
+6090007	Wie Taste
+6090008	Wie Scratch
+6090009	Wie Flick
+6099000	Hilfsgegenstände
+6099001	Tastentöne
+6099002	Starten
+6100000	Zurück zum Spiel
+6100001	Zurück zum Video
+6100002	Zurück zur Songauswahl
+6100003	Zurück zur Playlist
+6100004	Zurück zum Bearbeiten
+6100005	Wiederholen
+6100006	Optionen
+6100007	3D-Einstellungen
+6100008	Zurück
+6110000	Skin
+11000000	Eröffnungsfilm
+11001001	Eröffnungsfilm
+11050027	Hintergrund
+11050030	Zimmer
+30000000	Schatteneinstellungen
+30000001	Animation wählen
+30000002	Animationseinstellungen
+30000003	Bühne wählen
+30000004	Alle Ausdrücke
+30000005	Ausdruck 1 wählen
+30000006	Ausdruck 2 wählen
+30000007	Palette wählen
+30000008	Z-Achse einstellen
+30000009	BPM- und Takteinstellungen
+30000010	BPM messen
+30000011	Startbühne wählen
+30000012	2D-Bilder wählen
+30000013	Editiermenü
+30000014	Anpassen
+30000018	Farbe ändern
+30000019	Alle Animationen
+30000020	Alltag
+30000021	Gegenstände
+30000022	Aktionen
+30000023	Drama
+30000024	Tanz A
+30000025	Tanz B
+30000026	Einzeltänze
+30000027	Instrumente
+30000028	Alle Kameras
+30000029	Feste Kamera
+30000030	Zoomkamera
+30000031	Gleitende Kamera
+30000032	Verfolgerkamera
+30000033	Charakterkamera
+30000034	Drehende Kamera
+30000035	Krankamera
+30000036	Kameraeinstellungen
+30000037	Alle Hintergründe
+30000038	Bühne 1
+30000039	Bühne 2
+30000040	Bühne 3
+30000041	2D-Bilder 1
+30000042	2D-Bilder 2
+30000043	2D-Bilder 3
+30000044	2D-Bilder 4
+30000045	2D-Bilder 5
+30000046	Bühneneinstellungen
+30000047	Effekt wählen
+30000048	Kategorie 1
+30000049	Kategorie 2
+30000050	Kategorie 3
+30000051	Kategorie 4
+30000055	Gegenstand wählen
+30000056	Linke Hand
+30000057	Rechte Hand
+30000058	Beide Hände
+30000059	Instrumente
+30000061	Charakterposition
+30000062	Ausdruck einstellen
+30000073	BPM-Einstellungen
+30000074	Takteinstellungen
+30000075	Noteneinstellungen
+30000078	Editiermenü
+30000083	Chance Time festlegen
+30000084	Technical Zone festlegen
+30000085	Zur Palette hinzufügen
+30000086	Palette bearbeiten
+30000087	Effekteinstellungen
+30000091	Einblenden
+30000092	Ausblenden
+30002001	Noten einfügen
+30002002	Noten platzieren
+30002003	Normale Eingabe
+30002004	Triolen-Eingabe
+30002005	Echtzeit-Eingabe
+30002020	Vorlagen
+30003005	BPM-Einstellungen
+30003006	Takteinstellungen
+30003008	Taktart
+31000000	Schleife einstellen
+31000001	Verschieben
+31000002	Kopieren
+31000003	Vorschaubild erstellen
+31000004	Löschen
+31000005	Zur Palette hinzufügen
+31000006	Palette bearbeiten
+31000011	Rückgängig
+31000012	Wiederholen
+31000101	Neue Daten erstellen
+31000102	Daten laden
+31000104	Daten duplizieren
+31000105	Tutorial
+31000106	Edit-Modus wählen
+31000107	Beide Modi bearbeiten denselben Inhalt.
+31000108	Einfacher Modus
+31000109	Normaler Modus
+31000110	Beispiel-Edit laden
+31000111	Edits des Vorgängers importieren
+32000003	Geschwindigkeit
+32000004	Übergang
+32000018	Ausdruck
+32000019	Horizontal
+32000020	Vertikal
+32000021	Tiefe
+32000030	Keine
+32000036	Video
+32000040	Bühneneinstellungen
+33000001	Charakter
+33000015	Bühne
+33000016	Kamera
+33000017	Effekt
+33000018	Blende
+33000019	Liedtext
+33000020	Rhythmus
+33000021	Noten
+34000000	Von Anfang an
+34000001	Testspiel
+34000003	Ansehen
+34000004	Von Anfang an ansehen
+34000006	Laden
+34000007	Speichern
+34000014	Liedtext eingeben
+34000015	Songname eingeben
+34000016	Edit-Ersteller eingeben
+34000018	Kommentar schreiben
+34000019	Schwierigkeit ändern
+34000020	Passwort-Einstellungen
+34000021	Anpassen
+34000024	Titelangaben eingeben
+34000027	Bearbeiten beenden
+34000048	Tastenton
+34000049	Scratch-Ton
+34000050	Stick-Ton
+34000057	Passwort-Einstellungen
+34000065	Speichert den Edit.
+34000066	Lädt einen Edit.
+34000067	Beendet den Edit-Modus.
+34000069	Taste
+34000070	Halten
+34000071	Doppelt
+34000073	Verbunden
+34000075	Keine
+34000076	Wie Taste
+34000077	Wie Scratch
+34000078	Ja
+34000080	Wie Flick
+34000081	Skin-Einstellungen
+35000043	Bühne
+35000044	Kamera
+35000045	Blende
+35000046	Effekt
+35000047	Liedtext
+35000048	Rhythmus
+35000049	Noten
+35000054	Gegenstände
+35000056	Animation
+35000062	Ausdruck
+36000000	Anzeigen
+36000005	Übergang
+36000008	Horizontal
+36000009	Vertikal
+36000010	Tiefe
+36000028	STANDARD
+36000216	Gesicht
+36000217	Brust
+36000219	Kopf
+36000220	Zurück
+36000253	Spielzeit
+36000301	Mitte
+36000304	Rechts
+36000305	Links
+37000000	Ersteller unbekannt
+37000001	Songtitel unbekannt
+37000002	%s\nwurde zu deinen\nFavoriten hinzugefügt.
+37000003	%s\nwurde aus deinen\nFavoriten entfernt.
+37100000	Beispieldaten laden
+37100001	Passwort eingeben
+37100002	Neue Daten
+37100004	Takt
+37100011	Takt %d
+50000505	Anpassen
+50000510	Ausdruck
+50000522	Animation
+50000531	KEINE DATEN
+50000533	Verschieben
+50000534	Löschen
+50000567	Keine
+51000005	2D-Bilder
+51000006	Hintergrund zurücksetzen
+60000000	KEINE DATEN
+60001004	Profilliste
+60001018	Zum Hauptmenü zurückkehren?
+60002006	Abbrechen
+60007004	Löschen
+60007010	Geburtstag
+60007011	Geschlecht
+60007012	Titel
+60007034	Männlich
+60007035	Weiblich
+60007038	Charakter
+60008005	Schwierigkeit:
+60008308	Dieses Profil löschen?
+70010000	Beginne das Spiel.
+70010001	Schaffe das Tutorial.
+70010002	Schaffe das EXTREME-Tutorial.
+70010003	Schaffe das EXTREME-Tutorial
+70010004	Schaffe alle Songs auf EASY.
+70010005	Schaffe alle Songs auf NORMAL.
+70010006	Schaffe alle Songs auf HARD.
+70010007	Alle Songs auf EXTREME.
+70010008	Schaffe ein PERFECT.
+70010009	Alle Songs auf EASY
+70010010	Alle Songs auf NORMAL
+70010011	Alle Songs auf HARD
+70010012	10 Songs auf EXTREME
+70010013	20 Songs auf EXTREME
+70010014	30 Songs auf EXTREME
+70010015	Alle Songs auf EXTREME
+70010018	Schaffe 10 Rampenlicht-Songs.
+70010020	Erhalte dein erstes DROP×OUT.
+70010021	Erhalte dein erstes SO CLOSE.
+70010022	Schaffe 100 Songs mit
+70010023	Schaffe 100 Songs mit
+70010024	Schaffe 100 Songs mit
+70010025	Schaffe 100 Songs mit
+70010029	Spiele mit jedem Modul.
+70010042	Spiele 10-mal Edits.
+70010043	Sieh dir 10 Edit-Videos an.
+70010044	Markiere einen Edit
+70010045	Besuche den DIVA Room
+70010054	Erfülle 10 Bitten.
+70010057	Gestalte 50-mal um.
+70010059	Verschenke 50 Geschenke.
+70010063	Sieh ein Video im Fernseher.
+70010066	Erstelle einen Edit.
+70010067	100 Stunden im Edit-Modus.
+70010076	Erhalte alle Kaito-Module.
+70010077	Erhalte alle Meiko-Module.
+70010078	Sammle 87 Module.
+70010080	Sammle 23 Skins.
+70010081	Sammle alle Module.
+70010083	Sammle alle Skins.
+70010084	Sammle alle Zimmerthemen.
+70010085	Sammle alle Möbel.
+70010086	Sammle alle Zimmerobjekte.
+70010087	Sammle alle Geschenke.
+70010088	Sieh alle DIVA-Room-Events.
+70010096	Sieh dir den Abspann an.
+70010097	Verdiene 50 Titel.
+70010098	Verdiene alle Titel.
+70020003	mit einem PERFECT.
+70020009	mit einem PERFECT.
+70020010	mit einem PERFECT.
+70020011	mit einem PERFECT.
+70020012	mit einem PERFECT.
+70020013	mit einem PERFECT.
+70020014	mit einem PERFECT.
+70020015	mit einem PERFECT.
+70020022	Hatsune Miku.
+70020023	Kagamine Rin.
+70020024	Kagamine Len.
+70020025	Megurine Luka.
+70020044	als Favorit.
+70020045	jedes Charakters.
+80000025	Charakter
+80000100	Entfernen
+90000000	Schaffe diesen Song einmal.
+90000003	Schaffe diesen Song 5-mal.
+90000006	Schaffe diesen Song 6-mal.
+90000009	Schaffe diesen Song auf HARD.
+90000012	Schaffe alle Songs auf NORMAL.
+90000015	Schaffe alle Songs auf HARD.
+90000018	Alle Songs auf EXTREME.
+90000021	Erhalte die Wertung GREAT.
+90000024	Verliere diesen Song mit
+90000025	DROP×OUT.
+90000027	Schaffe diesen Song mit dem
+90000028	empfohlenen Modul.
+90000030	Schaffe 393-mal das Spiel
+90000031	oder nutze Cross-Save.
+90000033	Spiele jede Schwierigkeit.
+90000036	Schaffe 10 Technical Zones.
+90000039	Schaffe 39 Technical Zones.
+90000042	Schaffe eine 100er-Combo in
+90000043	einem Durchgang.
+90000045	Schaffe eine 85er-Combo in
+90000048	Schaffe diesen Song mit
+90000049	"Cool Perfectionist+"
+90000050	(Herausforderung).
+90000052	"Stealthy Target"
+90000053	(Herausforderung).
+90000055	"Overclocker" (Challenge).
+90000057	Schaffe diesen Song mit
+90000058	"Chaos Storm" (Challenge).
+90000061	"Nano-targeter"
+90000062	(Herausforderung).
+90000063	Schaffe diesen Song mit
+90000064	"Wind-Up Key"
+90000065	(Gegenstand).
+90000067	"Heart" (Gegenstand).
+90000070	"Mechanical Wings"
+90000071	(Gegenstand).
+90000073	"Monocle" (Gegenstand).
+90000076	"Fake Mustache"
+90000077	(Gegenstand).
+90000079	"Bird's Nest"
+90000080	(Gegenstand).
+90000082	"White Eyepatch"
+90000083	(Gegenstand).
+90000085	"White Mask"
+90000086	(Gegenstand).
+90000088	"Nekomata Tails"
+90000089	(Gegenstand).
+90000090	Schaffe diesen Song mit
+90000091	"Mini Silk Hat"
+90000092	(Gegenstand).
+90000094	"Black Bookbag" oder
+90000095	"Red Bookbag" (Gegenstand).
+90000096	Schaffe diesen Song mit einem
+90000097	Gesicht-Gegenstand.
+90000102	Schaffe diesen Song mit 0-mal
+90000103	COOL, GOOD, SAFE, BAD oder
+90000104	MISS.
+90000105	Schaffe diesen Song mit 12-mal
+90000108	Schaffe diesen Song mit 21-mal
+90000111	Schaffe diesen Song mit 39-mal
+90000114	Schaffe insgesamt 30 Songs
+90000115	mit Hatsune Miku.
+90000117	Schaffe insgesamt 35 Songs
+90000120	Schaffe insgesamt 40 Songs
+90000123	Schaffe insgesamt 45 Songs
+90000126	Schaffe insgesamt 50 Songs
+90000130	mit Kagamine Rin.
+90000145	mit Kagamine Len.
+90000157	mit Megurine Luka.
+90000169	mit Kaito.
+90000178	mit Meiko.
+90000192	Schaffe insgesamt
+90000193	3 Songs.
+90000196	5 Songs.
+90000199	2 Songs.
+90000202	9 Songs.
+90000205	10 Songs.
+90000208	8 Songs.
+90000211	11 Songs.
+90000214	14 Songs.
+90000217	20 Songs.
+90000220	17 Songs.
+90000223	24 Songs.
+90000226	25 Songs.
+90000229	23 Songs.
+90000232	26 Songs.
+90000235	29 Songs.
+90000238	35 Songs.
+90000241	32 Songs.
+90000244	39 Songs.
+90000247	42 Songs.
+90000250	38 Songs.
+90000253	50 Songs.
+90000256	55 Songs.
+90000259	60 Songs.
+90000262	65 Songs.
+90000265	70 Songs.
+90000268	75 Songs.
+90000271	80 Songs.
+90000274	85 Songs.
+90000277	90 Songs.
+90000280	95 Songs.
+90000283	100 Songs.
+90000286	105 Songs.
+90000289	110 Songs.
+90000292	115 Songs.
+90000295	120 Songs.
+90000298	125 Songs.
+90000301	130 Songs.
+90000304	135 Songs.
+90000307	140 Songs.
+90000310	145 Songs.
+90000313	150 Songs.
+90000316	155 Songs.
+90000319	160 Songs.
+90000322	165 Songs.
+90000325	170 Songs.
+90000328	175 Songs.
+90000331	180 Songs.
+90000334	185 Songs.
+90000337	190 Songs.
+90000340	195 Songs.
+90000343	200 Songs.
+90000345	Wiederhole und schaffe ihn.
+90000348	Wiederhole diesen Song 3-mal
+90000349	und schaffe ihn.
+90000351	Wiederhole diesen Song 4-mal
+90000352	und schaffe ihn.
+90000354	Sammle 260 Combo-Noten hier
+90000355	insgesamt.
+90000357	Sammle 393 Combo-Noten hier
+90000358	insgesamt.
+90000360	Sammle 500 Combo-Noten hier
+90000361	insgesamt.
+90000363	Sammle 529 Combo-Noten hier
+90000364	insgesamt.
+90000366	Sammle 630 Combo-Noten hier
+90000367	insgesamt.
+90000369	Sammle 712 Combo-Noten hier
+90000370	insgesamt.
+90000372	Sammle 968 Combo-Noten hier
+90000373	insgesamt.
+90000375	Sammle 1000 Combo-Noten hier
+90000376	insgesamt.
+90000378	Sammle 3939 Combo-Noten hier
+90000379	insgesamt.
+90000381	Erreiche insgesamt
+90000382	1.000.000 Punkte in dem Song.
+90000384	Sammle 696 Combo-Noten hier
+90000385	insgesamt.
+90000388	2.000.000 Punkte in dem Song.
+90000391	3.000.000 Punkte in dem Song.
+90000394	3.930.000 Punkte in dem Song.
+90000397	6.300.000 Punkte in dem Song.
+90000400	8.150.000 Punkte in dem Song.
+90000402	Schaffe einen Song auf HARD.
+90000405	Schaffe 5 verschiedene Songs
+90000406	im Rhythmusspiel.
+90000408	Schaffe 10 verschiedene Songs
+90000411	Schaffe 15 verschiedene Songs
+90000414	Schaffe 20 verschiedene Songs
+90000417	Schaffe 25 verschiedene Songs
+90000420	Schaffe 30 verschiedene Songs
+90000423	Schaffe 35 verschiedene Songs
+90000426	Schaffe insgesamt 39 Songs
+90000427	mit Hatsune Miku.
+90000429	Sammle 815 Combo-Noten hier
+90000430	insgesamt.
+90000432	Sammle 556 Combo-Noten hier
+90000433	insgesamt.
+90000435	Sammle 860 Combo-Noten hier
+90000436	insgesamt.

@@ -1,0 +1,1175 @@
+# Hatsune Miku: Project DIVA F 2nd - Italian menus (Language option, F1 menu).
+# One line per string: game string id, a tab, the text. "\n" is a new line.
+# A string that is not here stays in English. Song names, lyrics and character names are left to the game.
+100000	Gioca al gioco musicale.
+100001	Passa il tempo nella stanza di un personaggio.
+100002	Acquista moduli e oggetti.
+100003	Crea i tuoi video e i tuoi spartiti.
+100004	Guarda concerti in AR e scatta foto.
+100005	Guarda concerti e scatta foto.
+100006	Scarica e condividi dati.
+100007	Consulta i tuoi record.
+100008	Modifica le impostazioni del gioco.
+100009	Gioca il tutorial.
+100010	Vai al gioco musicale.
+100011	Vai a giocare gli Edit.
+100012	Scegli una canzone.
+100013	Scegli una canzone.
+100014	Scegli una canzone.
+100015	Scegli un tipo di connessione.
+100019	Scegli un'opzione.
+100020	Scegli il brano da usare.
+100021	Imposta tempo (BPM) e metro.
+100022	Scegli il modulo per il video.
+100023	Scegli il palco per il video.
+100024	Scegli un Edit.
+100025	Scegli un Edit di esempio.
+100026	Condividi e scarica Edit.
+100030	Condividi e scarica Edit.
+100033	Condividi e scarica Edit.
+100046	Scatta foto con i personaggi.
+100048	Guarda concerti.
+100049	Scegli sfondi e pose per le foto.
+200000	: Indietro
+200001	: Indietro
+200002	: OK
+200003	: Muovi cursore   : OK   : Indietro
+200004	: Muovi cursore   : OK   : Indietro
+200005	: Muovi cursore   : Ruota   : Zoom   : Azzera rotazione   : OK
+200006	: Muovi cursore   : Ruota   : Ruota posizione/Zoom   : Azzera rotazione   : OK
+200007	: Aiuto   : Muovi cursore   : Cambia difficoltà   : Cambia pagina   : Anteprima   : Ordina   : OK   : Indietro   
+200008	: Muovi cursore   : Cambia difficoltà   : OK   : Indietro
+200009	: Muovi cursore   : OK   : Indietro
+200010	: OK   : Indietro
+200011	: Muovi cursore   : OK   : Chiudi
+200012	: Muovi cursore   : OK   : Indietro
+200013	: Muovi cursore   : Cambia   : Anteprima   : Chiudi
+200014	: Muovi cursore   : OK   : Chiudi
+200015	: Muovi cursore   : OK
+200016	: Chiudi
+200017	: Aiuto   : Muovi cursore   : Cambia scheda   : Cambia pagina   : OK   : Indietro
+200018	: Muovi cursore   : Preferito   : OK   : Indietro
+200019	: Muovi cursore   : Preferito   : OK   : Indietro
+200020	: Modifica dati audio   : Cambia scheda   : Muovi cursore   : Cambia pagina   : Anteprima   : OK   : Indietro
+200021	: Modifica dati audio   : Cambia scheda   : Muovi cursore   : Cambia pagina   : Anteprima   : OK   : Indietro
+200022	: Muovi cursore   : OK   : Indietro
+200023	: Muovi cursore   : Cambia pagina   : OK   : Indietro
+200024	: Muovi cursore   : Cambia pagina   : OK   : Indietro
+200025	: Muovi cursore   : OK   : Indietro
+200026	: Muovi cursore   : Movimento rapido   : Ruota   : Mostra anteprima   : OK   : Indietro
+200027	: Muovi cursore   : Movimento rapido   : Ruota   : Zoom   : Mostra anteprima   : OK   : Indietro
+200028	: Muovi cursore   : Movimento rapido   : OK   : Indietro
+200029	: Muovi cursore   : Movimento rapido   : Mostra anteprima   : OK   : Indietro
+200030	: Cambia quantità   : Muovi cursore   : OK   : Indietro
+200031	: Muovi cursore   : OK   : Indietro
+200032	Salvataggio in corso... Attendi.
+200033	: Muovi cursore   : OK   : Indietro
+200034	: Muovi cursore   : Tipo di brano   : Cambia pagina   : OK   : Indietro
+200035	: Aiuto   : Cambia scheda   : Muovi cursore   : Cambia pagina   : Anteprima   : OK   : Indietro
+200036	: Aiuto   : Cambia modalità marker   : OK   : Indietro
+200037	: Aiuto   : Muovi cursore   : Zoom   : OK   : Indietro
+200038	: Menu pausa   : Mostra guida   : Zoom   : Mostra cornice   : Testo sì/no
+200039	: Indietro
+200040	: Muovi cursore   : OK   : Indietro
+200041	: Mostra guida   : Indietro
+200042	: Aiuto   : Mostra guida   : Cambia personaggio   : Scatta   : Muovi personaggio   : Ruota di lato/Zoom    : Ruota asse/Inclina    : Menu   : Azzera posizione   : Indietro
+200043	: Cambia personaggio   : Muovi cursore   : Sposta il menu   : OK   : Chiudi
+200044	: Muovi cursore   : OK   : Indietro
+200045	: Aiuto   : Muovi cursore   : OK   : Indietro
+200046	: Muovi cursore   : Azzera personalizzazione   : OK   : Indietro
+200047	: Muovi cursore   : Cambia personaggio   : Azzera personalizzazione   : OK   : Indietro
+200048	: Muovi cursore   : Movimento rapido   : Ruota   : Zoom   : OK   : Indietro
+200049	: Muovi cursore   : Movimento rapido   : Ruota   : Zoom   : Indossa   : Indietro
+200050	: Muovi cursore   : Seleziona   : Indietro
+200051	: Muovi cursore   : Cambia pagina   : OK   : Indietro
+200052	: Aiuto   : Opzioni   : Schermo intero   : Movimento rapido   : Muovi   : Seleziona   : Zoom   : Anteprima video   : Menu di modifica   : OK
+200053	: Aiuto   : Opzioni   : Schermo intero   : Movimento rapido   : Muovi   : Seleziona   : Zoom   : Anteprima video   : Menu di modifica
+200054	: Aiuto   : Opzioni   : Schermata principale   : Linee sì/no   : Movimento rapido   : Muovi   : Seleziona   : Zoom   : Anteprima video   : Menu di modifica   : OK
+200055	: Aiuto   : Opzioni   : Schermata principale   : Linee sì/no   : Movimento rapido   : Muovi   : Seleziona   : Zoom   : Anteprima video   : Menu di modifica
+200056	: Muovi cursore   : OK   : Indietro
+200057	: Cambia scheda   : Muovi cursore   : Cambia pagina   : Anteprima   : OK   : Indietro
+200058	: Aiuto   : Muovi cursore   : Impostazioni BPM/tempo   : Anteprima   : Metronomo   : OK   : Indietro
+200059	: Anteprima   : Misura BPM   : Indietro
+200060	: Muovi cursore   : OK   : Indietro
+200061	: Muovi cursore   : OK   : Indietro
+200062	: Cambia impostazioni   : OK/Tastiera   : Indietro
+200063	: Seleziona   : Movimento rapido   : OK/Cambia colore   : Indietro
+200064	: Muovi cursore   : Cambia impostazioni   : OK   : Indietro
+200065	: Muovi cursore   : Cambia impostazioni   : OK   : Indietro
+200066	: Muovi cursore   : Cambia impostazioni   : OK   : Indietro
+200067	: Muovi cursore   : Cambia categoria   : Aggiungi alla tavolozza   : Cambia pagina   : OK   : Indietro
+200068	: Muovi cursore   : Cambia categoria   : Modifica tavolozza   : Cambia pagina   : OK   : Indietro
+200069	: Aiuto   : Muovi cursore   : Cambia impostazioni   : Muovi visuale   : Muovi personaggio   : OK/Tastiera   : Indietro
+200070	: Aiuto   : Muovi cursore   : Cambia categoria   : Muovi visuale   : Zoom   : Anteprima   : Aggiungi alla tavolozza   : Cambia pagina   : OK   : Indietro
+200071	: Aiuto   : Muovi cursore   : Cambia categoria   : Muovi visuale   : Zoom   : Anteprima   : Modifica tavolozza   : Cambia pagina   : OK   : Indietro
+200072	: Muovi cursore   : Cambia impostazioni   : Senza transizioni   : Muovi visuale   : Zoom   : Anteprima   : OK/Tastiera   : Indietro
+200073	: Muovi cursore   : Cambia categoria   : Muovi visuale   : Zoom   : Anteprima   : Cambia pagina   : OK   : Indietro
+200074	: Muovi cursore   : Cambia categoria   : Aggiungi alla tavolozza   : Cambia pagina   : OK   : Indietro
+200075	: Muovi cursore   : Cambia categoria   : Modifica tavolozza   : Cambia pagina   : OK   : Indietro
+200076	: Muovi cursore   : Cambia impostazioni   : Senza transizioni   : Anteprima   : OK/Tastiera   : Indietro
+200077	: Seleziona   : Cambia pagina   : OK   : Indietro
+200078	: Muovi cursore   : Cambia categoria   : Aggiungi alla tavolozza   : Cambia pagina   : OK   : Indietro
+200079	: Muovi cursore   : Cambia categoria   : Modifica tavolozza   : Cambia pagina   : OK   : Indietro
+200080	: Cambia impostazioni   : Senza transizioni   : Anteprima   : OK/Tastiera   : Indietro
+200081	: Muovi cursore   : Cambia impostazioni   : Senza transizioni   : Anteprima   : OK/Tastiera   : Indietro
+200082	: Muovi cursore   : Cambia categoria   : Muovi visuale   : Zoom   : Aggiungi alla tavolozza   : Cambia pagina   : OK   : Indietro
+200083	: Muovi cursore   : Cambia categoria   : Muovi visuale   : Zoom   : Modifica tavolozza   : Cambia pagina   : OK   : Indietro
+200084	: Muovi cursore   : Cambia impostazioni   : Senza transizioni   : Muovi visuale   : Zoom   : Anteprima   : OK/Tastiera   : Indietro
+200085	: Muovi cursore   : Cambia categoria   : Aggiungi alla tavolozza   : Cambia pagina   : OK   : Indietro
+200086	: Muovi cursore   : Cambia categoria   : Modifica tavolozza   : Cambia pagina   : OK   : Indietro
+200087	: Muovi cursore   : Cambia impostazioni   : Senza transizioni   : Anteprima   : OK/Tastiera   : Indietro
+200088	: Muovi cursore   : Cambia categoria   : Cambia pagina   : OK   : Indietro
+200089	: Muovi cursore   : Anteprima   : Cambia pagina   : OK   : Indietro
+200090	: Muovi cursore   : Cambia categoria   : Anteprima   : Aggiungi alla tavolozza   : Cambia pagina   : OK   : Indietro
+200091	: Muovi cursore   : Cambia categoria   : Anteprima   : Modifica tavolozza   : Cambia pagina   : OK   : Indietro
+200092	: Aiuto   : Muovi cursore   : Cambia impostazioni   /: Muovi telecamera   +/: Muovi telecamera e fuoco   +/: Muovi fuoco   : Anteprima   : OK/Tastiera   : Indietro
+200093	: Muovi cursore   : Cambia impostazioni   : OK   : Indietro
+200094	: Cambia impostazioni   : Azzera   : Cambia schema   : OK   : Indietro
+200095	: Muovi cursore   : Cambia categoria   : Anteprima   : Aggiungi alla tavolozza   : Cambia pagina   : OK   : Indietro
+200096	: Muovi cursore   : Cambia categoria   : Anteprima   : Modifica tavolozza   : Cambia pagina   : OK   : Indietro
+200097	: Muovi cursore   : Cambia impostazioni   : Anteprima   : OK/Tastiera   : Indietro
+200098	: Muovi cursore   : Cambia categoria   : Anteprima   : Aggiungi alla tavolozza   : Cambia pagina   : OK   : Indietro
+200099	: Muovi cursore   : Cambia categoria   : Anteprima   : Modifica tavolozza   : Cambia pagina   : OK   : Indietro
+200100	: Muovi cursore   : Cambia impostazioni   : Anteprima   : OK/Tastiera   : Indietro
+200101	: Muovi cursore   : Cambia pagina   : OK   : Indietro
+200102	: Muovi cursore   : OK   : Indietro
+200103	: Muovi cursore   : OK   : Indietro
+200104	: Muovi cursore   : OK   : Indietro
+200105	: Muovi cursore   : Cambia impostazioni   : Anteprima   : Metronomo   : OK/Tastiera   : Indietro
+200106	: Muovi cursore   : Cambia impostazioni   : OK   : Indietro
+200107	: Aiuto   : Muovi cursore   : OK   : Indietro
+200108	: Muovi cursore   : OK   : Indietro
+200109	: Muovi cursore   : OK   : Indietro
+200110	: Muovi cursore   : Movimento rapido   : OK   : Indietro
+200111	: Muovi cursore   : OK   : Indietro
+200112	: Nota   : Nota doppia   ＋: Nota lunga   : Scratch   : Scratch doppio   ＋: Scratch collegato   : Indietro
+200113	: Nota   : Nota doppia   ＋: Nota lunga   : Flick   : Flick doppio   ＋: Flick collegato   : Indietro
+200114	: Nota   +: Nota lunga   : Scratch   ＋/: Scratch collegato   ＋: Anteprima video   : Muovi cursore   : Movimento rapido   : Indietro
+200115	: Nota   +: Nota lunga   : Flick   ＋/: Flick collegato   ＋: Anteprima video   : Muovi cursore   : Movimento rapido   : Indietro
+200116	: Muovi cursore   : OK   : Indietro
+200117	: Muovi   : Muovi cursore   : OK   : Indietro
+200118	: Muovi cursore   : Muovi   : Cambia pagina   : OK   : Indietro
+200119	: Posizione/Traiettoria   : Muovi   : Movimento rapido   : Menu di modifica   : Anteprima video   : OK   : Indietro
+200120	: Posizione/Traiettoria   : Muovi posizione   +: Regola posizione   : OK   : Indietro
+200121	: Posizione/Traiettoria   : Impostazioni traiettoria   +: Regola traiettoria   : Copia traiettoria precedente   : OK   : Indietro
+200122	: Muovi cursore   : Movimento rapido   : OK   : Indietro
+200123	: Muovi cursore   : Movimento rapido   : OK   : Indietro
+200124	: Aiuto   : Muovi cursore   : OK   : Indietro
+200125	: Muovi cursore   : Ascolta suono tasto   : OK   : Chiudi
+200126	: Muovi cursore   : Ascolta suono scratch   : OK   : Chiudi
+200127	: Muovi cursore   : Ascolta suono flick   : OK   : Chiudi
+200128	: Muovi cursore   : Cambia impostazioni   : Cambia pagina   : OK   : Chiudi
+200129	: Muovi cursore   : OK   : Indietro
+200130	: Esci   : Azzera posizione
+200131	: Muovi cursore   : Cambia pagina   : Anteprima   /: Muovi telecamera   : OK   : Indietro
+200132	: Muovi cursore   : Anteprima   : Metronomo   : OK   : Indietro
+200133	: Muovi cursore   : Anteprima   : Metronomo   : OK   : Indietro
+200134	: Indietro
+200135	: OK   : Indietro
+200136	: Aiuto   : Cambia pagina   : Muovi cursore   : OK   : Indietro
+200137	: Aiuto   : OK   : Indietro
+200138	: Muovi cursore   : Cambia pagina   : OK   : Indietro
+200139	: Muovi cursore   : OK   : Indietro
+200140	: Muovi cursore   : Cambia pagina   : Aggiungi/Togli da classifica   : Ricarica   : OK   : Indietro
+200141	: Muovi cursore   : Settimanale/Totale   : Cambia pagina   : OK   : Indietro
+200142	: Muovi cursore   : OK   : Indietro
+200143	: Muovi cursore   : Regola volume   : Anteprima   : Predefinito   : Indietro
+200144	: Muovi cursore   : Cambia   : Predefinito   : Indietro
+200145	: Muovi cursore   : Predefinito   : OK   : Indietro
+200146	: Chiudi   : Continua   : Indietro
+200147	: Continua   : Indietro
+200148	: Aiuto   : Muovi visuale   : Zoom   : Cambia telecamera   : Apri menu   : Modalità comunicazione   : Indietro
+200149	: Aiuto   : Apri menu   : Indietro
+200150	: Muovi cursore   : OK   : Indietro
+200151	: Muovi cursore   : OK   : Indietro
+200152	: Indietro
+200153	: Cambia ora   : OK   : Indietro
+200154	: Cambia tipo di sveglia   : Muovi cursore   : Cambia pagina   : Anteprima   : OK   : Indietro
+200155	: Aiuto   : Seleziona/Deseleziona tutte   : Muovi cursore   : Cambia pagina   : Menu di selezione   : Seleziona/Deseleziona   : OK   : Indietro
+200156	: Muovi cursore   : OK   : Indietro
+200157	: Muovi con lo stick   : Muovi   : Seleziona   : Zoom   : Fissa   : Indietro
+200158	: Aiuto   : Muovi cursore   : OK   : Indietro
+200159	: Muovi cursore   : OK   : Indietro
+200160	: Muovi cursore   : OK   : Indietro
+200161	: Cambia brano   : Indietro
+200162	: Muovi cursore   : Cambia pagina   : Indietro
+200163	: Muovi cursore   : OK   : Indietro
+200164	: Muovi cursore   : Cambia pagina   : OK   : Indietro
+200165	: Muovi cursore   : Menu profilo   : OK   : Indietro
+200166	: Cambia profilo   : Cambia dati   : Indietro
+200167	: Muovi cursore   : Cambia pagina   : Indietro
+200168	: Muovi cursore   : OK   : Indietro
+200169	: Aiuto   : Cambia scheda   : Muovi cursore   : Cambia pagina   : OK   : Indietro
+200170	: Muovi cursore   : Cambia pagina   : OK   : Indietro
+200171	: Muovi cursore   : Cambia pagina   : OK   : Indietro
+200172	: Cambia   : Muovi cursore   : Anteprima   : OK   : Indietro
+200173	: Muovi cursore   : Cambia pagina   : Anteprima   : OK   : Indietro
+200174	: Muovi cursore   : Cambia pagina   : OK   : Indietro
+200175	: Muovi cursore   : Cambia pagina   : OK   : Indietro
+200176	: Muovi cursore   : OK   : Indietro
+200177	: Muovi cursore   : OK   : Indietro
+200178	: Muovi cursore   : Ruota   : OK   : Indietro
+200179	: Muovi cursore   : Ruota   : OK   : Indietro
+200180	: Muovi cursore   : OK   : Indietro
+200181	: Muovi cursore   : Ruota   : OK   : Indietro
+200182	: Muovi cursore   : OK   : Indietro
+200183	: Scegli oggetto   : OK   : Indietro
+200184	: Scegli oggetto   : OK   : Indietro
+200185	: Muovi posizione   : Togli tutti gli oggetti   : Posiziona/Scambia   : Indietro
+200186	: Muovi posizione   : Togli tutti gli oggetti   : Posiziona/Scambia   : Indietro
+200187	: Muovi posizione   : Togli tutti gli oggetti   : Posiziona/Scambia   : Indietro
+200188	: Muovi cursore   : Movimento rapido   : Anteprima   : OK   : Indietro
+200189	: Crea miniatura   : Elimina miniatura   : Indietro
+200190	: Muovi cursore   : Cambia pagina   : OK   : Indietro
+200191	: Aiuto   : Cambia scheda   : Muovi cursore   : Cambia pagina   : Indietro
+200192	: Muovi cursore   : Cambia pagina   : OK   : Indietro
+200193	: Modifica dati audio   : Cambia scheda   : Muovi cursore   : Cambia pagina   : Anteprima   : OK
+200194	: Modifica dati audio   : Cambia scheda   : Muovi cursore   : Cambia pagina   : Anteprima   : OK
+200195	: Cambia personaggio   : Muovi cursore   : Cambia impostazioni   : Sposta il menu   : Chiudi
+200196	: Mostra menu   : Cambia personaggio   : Muovi cursore   : Cambia impostazioni   : Sposta il menu   : Chiudi
+200197	: Muovi cursore   : OK   : Indietro
+200198	: Muovi cursore   : Cambia pagina   : Ripeti ricerca   : Mostra dettagli   : OK   : Indietro
+200199	: Muovi cursore   : Cambia pagina   : OK   : Indietro
+200200	: Muovi cursore   : Cambia pagina   : Ripeti ricerca   : Scegli personaggio   : OK   : Indietro
+200201	: Muovi cursore   : Cambia pagina   : Menu profilo   : OK   : Indietro
+200202	: Muovi cursore   : Cambia   : OK   : Indietro
+200203	: Aiuto   : Muovi visuale   : Cambia telecamera   : Apri menu   : Modalità comunicazione   : Indietro
+200204	: Muovi cursore   : Cambia pagina   : Mostra dettagli   : OK   : Indietro
+200205	: Muovi cursore   : Cambia pagina   : OK   : Indietro
+200206	: Muovi cursore   : OK   : Indietro
+200207	: Muovi cursore   : Cambia pagina   : OK   : Indietro
+300000	: Aiuto   : Muovi cursore   : Cambia difficoltà   : Cambia pagina   : Anteprima   : Ordina   : OK   : Indietro
+300001	: Muovi cursore   : OK   /: Chiudi
+300002	: Aiuto   : Muovi cursore   : Cambia scheda   : Cambia pagina   : OK   : Indietro
+300003	: Modifica dati audio   : Cambia scheda   : Muovi cursore   : Cambia pagina   : Anteprima   : OK   : Indietro
+300004	: Modifica dati audio   : Cambia scheda   : Muovi cursore   : Cambia pagina   : Anteprima   : OK   : Indietro
+300005	: Modifica dati audio   : Cambia scheda   : Muovi cursore   : Cambia pagina   : Anteprima   : OK
+300006	: Modifica dati audio   : Cambia scheda   : Muovi cursore   : Cambia pagina   : Anteprima  : OK
+300007	: Muovi cursore   : Movimento rapido   : Ruota   : Mostra anteprima   : OK   : Indietro
+300008	: Muovi cursore   : Movimento rapido   : Ruota   : Zoom   : Mostra anteprima   : OK   : Indietro
+300009	: Muovi cursore   : Movimento rapido   : OK   : Indietro
+300010	: Muovi cursore   : Movimento rapido   : Mostra anteprima   : OK   : Indietro
+300011	: Muovi cursore   : Movimento rapido   : Ruota   : Zoom   : OK   : Indietro
+300012	: Muovi cursore   : Movimento rapido   : Ruota   : Zoom   : Indossa   : Indietro
+300013	: Muovi cursore   : Cambia pagina   : OK   : Indietro
+300014	: Muovi cursore   : Cambia pagina   : OK   : Indietro
+300015	: Muovi cursore   : Cambia pagina   : OK   : Indietro
+300016	: Muovi cursore   : Cambia pagina   : Indietro
+300017	: Aiuto   : Cambia scheda   : Muovi cursore   : Cambia pagina   : OK   : Indietro
+300018	: Cambia tipo di sveglia   : Muovi cursore   +/: Muovi cursore veloce   : Anteprima   : OK   : Indietro
+300019	: Aiuto   : Seleziona/Deseleziona tutte   : Muovi cursore   : Cambia pagina   : Menu di selezione   : Seleziona/Deseleziona   : OK   : Indietro
+300020	: Muovi cursore   : Cambia pagina   : Indietro
+300021	: Aiuto   : Muovi cursore   +/: Muovi cursore veloce   : OK   : Indietro
+300022	: Muovi cursore   +/: Muovi cursore veloce   : OK   : Indietro
+300023	: Cambia   : Muovi cursore   +/: Muovi cursore veloce   : Anteprima   : OK   : Indietro
+300024	: Cambia scheda   : Muovi cursore   ＋/: Muovi cursore veloce   : Anteprima   : OK   : Indietro
+300025	: Muovi cursore   +/: Muovi cursore veloce   : OK   : Indietro
+300026	: Muovi cursore   +/: Muovi cursore veloce   : OK   : Indietro
+300027	: Mostra guida   : Aiuto   : Cambia personaggio   : Scatta   : Muovi personaggio   : Ruota di lato/Zoom   : Ruota asse/Inclina   : Menu   : Azzera posizione   : Indietro
+300028	: Cambia personaggio   : Muovi cursore   : Sposta il menu   : OK   : Chiudi
+300029	: Muovi cursore   : Cambia pagina   : Anteprima   : OK   : Indietro
+300030	: Cambia scheda   : Muovi cursore   : Cambia pagina   : Anteprima   : OK   : Indietro
+300031	: Muovi cursore   : Cambia pagina   : Anteprima   /: Muovi telecamera   : OK   : Indietro
+300032	: Muovi cursore   : OK   : Indietro
+300033	: Seleziona   : Movimento rapido   : OK/Cambia colore   : Indietro
+300034	: Aiuto   : Muovi cursore   : Cambia impostazioni   : Muovi visuale   : Muovi personaggio   : OK/Tastiera   : Indietro
+300035	: Muovi cursore   : Cambia categoria   : Muovi visuale   : Zoom   : Anteprima   : Cambia pagina   : OK   : Indietro
+300036	: Seleziona   : Cambia pagina   : OK   : Indietro
+300037	: Muovi cursore   : Cambia categoria   : Cambia pagina   : OK   : Indietro
+300038	: Muovi cursore   : Cambia impostazioni   : OK   : Indietro
+300039	: Muovi cursore   : OK   : Indietro
+300040	: Muovi cursore   : OK   : Indietro
+300041	: Muovi cursore   : Movimento rapido   : OK   : Indietro
+300042	: Muovi cursore   : Movimento rapido   : Anteprima video   : OK   : Indietro
+300043	: Muovi cursore   : Movimento rapido   : Anteprima video   : OK   : Indietro
+300044	: Muovi cursore   : Cambia pagina   : OK   : Indietro
+300045	: Muovi cursore   : Cambia pagina   : OK   : Indietro
+300046	: Muovi cursore   : Movimento rapido   : OK   : Indietro
+300047	: Muovi   : Movimento rapido   : Muovi cursore   : Cambia pagina   : OK   : Indietro
+300048	: Posizione/Traiettoria   : Muovi   : Movimento rapido   : Menu di modifica   : Anteprima video   : OK   : Indietro
+300049	: Muovi cursore   : Movimento rapido   : OK   : Indietro
+300050	: Muovi cursore   : Movimento rapido   : OK   : Indietro
+300051	: Muovi cursore   : Cambia pagina   : Cambia impostazioni   : OK   : Indietro
+300052	: Muovi cursore   : Movimento rapido   : OK   : Indietro
+300053	: Aiuto   : Muovi la mano   : Lato posteriore   : Tocca   : Apri menu   : Indietro
+300054	: Muovi cursore   : OK   : Indietro
+300055	: Muovi cursore   : Ruota   : OK   : Indietro
+300056	: Muovi cursore   : Ruota   : OK   : Indietro
+300057	: Muovi cursore   : OK   : Indietro
+300058	: Muovi cursore   : Ruota   : OK   : Indietro
+300059	: Cambia personaggio   : Muovi cursore   : Cambia impostazioni   : Sposta il menu   : OK   : Chiudi
+300060	: Mostra menu   : Cambia personaggio   : Muovi cursore   : Cambia impostazioni   : Sposta il menu   : Chiudi
+300061	: Aiuto   : Cambia scheda   : Muovi cursore   : Cambia pagina   : Menu di modifica   : OK   : Indietro
+300062	: Muovi cursore   : Cambia pagina   : OK   : Indietro
+1000000	Tornare al menu principale?
+1000001	Tornare alla DIVA Room?
+1000002	Giocare il tutorial?
+1000003	Scegli il tutorial\nche vuoi giocare.
+1000004	Giocare questa canzone?
+1000005	Guardare il video\ndi questa canzone?
+1000006	Tornare alla scelta delle canzoni?
+1000007	Tornare alla schermata del titolo?
+1000008	Tornare alla schermata del titolo?\nI dati non salvati andranno persi.
+1000009	Stai uscendo dalla modalità Edit.\nLe modifiche non salvate andranno perse.\nVuoi continuare?
+1000010	Andare al menu di personalizzazione?
+1000012	Giocare questa canzone?
+1000020	Uscire dalla modalità ritratto?
+1000021	Uscire dallo studio fotografico?
+1000022	Andare al menu di personalizzazione?
+1000023	Azzerare la posizione?
+1000024	Eliminare questa composizione?
+1000025	Terminare il minigioco?
+1000026	Giocare di nuovo?
+1000027	Acquistare\n"%s"\nper %d Diva Points?
+1000028	Goditi il tuo acquisto!
+1000029	Non hai abbastanza Diva Points!
+1000030	Al momento non ci sono skin\nin vendita.
+1000031	Tornare alla modalità ritratto?
+1000032	Tornare allo studio fotografico?
+1000034	Tornare al Live Studio?
+1000035	[Canzone in evidenza]\n\nI brani con i colori dell'arcobaleno\nsono "canzoni in evidenza". Completandole\nottieni più Diva Points del solito.\nHai una sola occasione, non perderla!
+1000037	Nessun Edit. Ritorno\nal menu del gioco musicale.
+1000038	Non ci sono dati da modificare.
+1000039	Aggiungi ai preferiti
+1000040	Rinomina preferito
+1000041	Elimina preferito
+1000042	Riordina preferito
+1000043	Rinominare questo preferito?
+1000044	Eliminare questo preferito?
+1000045	Spostare questo preferito?
+1000046	Aggiungere ai preferiti?
+1000047	Aggiunto ai preferiti.
+1000048	Impossibile aggiungere ai preferiti.
+1000049	Andare al negozio?
+1000050	Questo modulo non si può personalizzare.
+1000051	Questo modulo non si può usare nella DIVA Room.
+1000052	Togliere tutti gli oggetti indossati?
+1000053	Impossibile inserire il testo.
+1000054	Tornare alla personalizzazione?
+1000055	Non ci sono dati da caricare.
+1000056	Tornare alla modifica?
+1000057	Caricare questo preferito?
+1000058	Sovrascrivere questo preferito?
+1000059	Non puoi caricare i preferiti\ndi altri personaggi.
+1000060	È già tra i preferiti.
+1000061	Annullare queste modifiche?
+1000062	Aggiungere alla tavolozza?
+1000063	Rinomina tavolozza
+1000064	Elimina tavolozza
+1000065	Rinominare la tavolozza?
+1000066	Eliminare la tavolozza?
+1000067	Creare nuovi dati di sistema per\n"Hatsune Miku: Project DIVA F 2nd"?
+1000068	Questo gioco supporta il salvataggio automatico.\nVuoi attivarlo?\n\n* Puoi cambiarlo poi nel menu Altro.\n* La modalità Edit non salva da sola.
+1000071	Capacità video insufficiente.\nCambia i moduli per fare spazio.
+1000072	Usare il modulo precedente?
+1000073	Usare il modulo consigliato?
+1000074	Usare il modulo predefinito?
+1000075	Annullare queste modifiche?
+1000076	Non hai ancora sbloccato questo titolo.
+1000077	Questo profilo è bloccato e non eliminabile.
+1000078	Eliminare questo profilo?
+1000081	Con alcuni televisori bisogna regolare\nla dimensione dell'immagine.\nLa cornice rossa deve stare nello schermo.\nLo trovi anche nel menu Altro.
+1000082	Vedere gli sbloccabili?
+1000085	Nuova canzone disponibile:\n"%s".
+1000086	Ora puoi giocare il tutorial "%s".
+1000087	Ora puoi acquistare al negozio\nil modulo "%s"!
+1000088	Ora puoi acquistare al negozio\nl'oggetto "%s"!
+1000089	Ora puoi andare nella DIVA Room di %s.
+1000090	Ora puoi acquistare il tema della stanza\n"%s".
+1000091	Ora puoi acquistare il mobile\n"%s".
+1000092	Ora puoi acquistare l'oggetto da stanza\n"%s".
+1000093	Ora puoi acquistare il regalo\n"%s".
+1000094	Ora puoi vedere nel Live Studio\n"%s".
+1000096	Ora puoi acquistare la skin\n"%s".
+1000097	Hai ottenuto il titolo\n"%s".
+1000105	Salvato.
+1000113	Controllo dei salvataggi...
+1100009	Indietro
+1100140	Impossibile inserire il testo.
+1400000	Rinnovare questa stanza?
+1400001	Andare al menu di personalizzazione?
+1400002	Vedere gli eventi degli oggetti?
+1400003	Scegliere un regalo?
+1400004	Vedere la raccolta di eventi?
+1400005	Andare in %s?
+1400006	Usare %s?
+1400007	Andare al negozio?
+1400008	Andare al negozio?
+1400009	Regalare %s\na %s?
+1400010	Uscire dalle impostazioni di %s?
+1400011	Cambiare le impostazioni di %s?
+1400012	Ti va un gioco?
+1400013	Sei già in questa stanza.
+1400014	Non puoi ancora andare in questa stanza.
+1400015	Non puoi ancora usare questo apparecchio.
+1400016	Togliere tutti gli\noggetti dal pavimento?
+1400017	Togliere tutti gli\noggetti dallo scaffale?
+1400018	Togliere tutti gli\noggetti dalla parete?
+1400019	Hai posizionato 22 oggetti.\nNon ce ne stanno altri.
+1400020	Immagine impostata sul monitor.
+1400022	Caricamento non riuscito.
+1400023	Accettare questa richiesta?
+1400024	Forse non è il momento per questo regalo...
+1400025	questo personaggio
+1500000	Spegnere la TV?
+1500001	Eliminare questa playlist?
+1500002	Eliminare questo brano?
+1500003	Avviare la riproduzione?
+1500006	Annulla
+1600001	Caricamento non riuscito.
+1600002	Scegliere un nuovo sfondo?
+1600004	Immagini 2D
+1600005	Ripristina sfondo
+1600007	Impossibile salvare l'immagine.
+1700001	Spazio insufficiente.
+1700007	Annullare il salvataggio?
+1700008	Annullare il caricamento?
+1700009	Annullare l'eliminazione?
+1700010	Salvataggio non riuscito.\nAnnullare il salvataggio?
+1700011	Caricamento non riuscito.\nAnnullare il caricamento?
+1700012	Eliminazione non riuscita.\nAnnullare l'eliminazione?
+1800000	Il gioco verrà installato.\nServono almeno %lldMB di spazio libero\nper l'installazione. Continuare?
+1800001	Annullare l'installazione?
+1800002	Installazione completata.
+1800005	%d minuti rimanenti...
+1800006	%d secondi rimanenti...
+2000000	Volume dei tasti\n\nnel gioco musicale.
+2000001	Volume della musica\n\ndi sottofondo.
+2000002	Volume degli effetti.
+2000006	Regola il tempo delle\n\nicone per compensare il\n\nritardo del televisore.
+2000007	Scegli se la voce si sente\n\nquando manchi una nota\n\n(MISS) nel gioco.
+2000008	Sensibilità dello scratch.
+2000009	Sensibilità del flick.
+2000011	Attiva o disattiva il\n\nsalvataggio automatico.
+2000012	Salva i progressi.
+2000013	★Carica dati
+2000014	★Elimina dati
+2000015	Torna alla schermata\n\ndel titolo.
+2000017	Regola la dimensione\n\ndell'immagine.
+2000018	Attiva o disattiva il 3D\n\nin video e Live Studio.
+2000019	Regola la profondità 3D.
+2000020	Regola il rilievo 3D.
+2000021	Attiva o disattiva il 3D\n\nin video e Live Studio.\n\nServe un televisore 3D.
+2000022	Regola la profondità 3D.\n\nServe un televisore 3D.
+2000023	Regola il rilievo 3D.\n\nServe un televisore 3D.
+2000024	Impostazioni di gioco e\n\nsottotitoli: romaji\n\no inglese.
+2000025	Regola l'audio.
+2000026	Regola lo schermo.
+2000027	Calibra il tempo delle\n\nnote nel gioco musicale.
+2000028	Installa i dati del gioco\n\nsulla PlayStation®3.
+2000030	Regola l'area sicura.
+2000031	Avviare la calibrazione?
+2000032	Tre icone attraverseranno lentamente lo schermo.\n\nPremi  quando ognuna è sopra la nota.
+2000034	Calibra i tasti
+2000035	Ripeti
+2000036	Conferma
+2000037	Volume del suono quando\n\nriesci in un Chance Time.
+2000038	Comandi dello scratch nel\n\ngioco musicale.\n\nScegli "Stick" per usare\n\ngli stick.
+2100011	Togli tutto
+2100012	I BAD/MISS valgono come
+2100013	SAFE e non perdi energia,
+2100014	ma il voto finale
+2100015	sarà "SO CLOSE".
+2100016	Se l'energia arriva a 0,
+2100017	questo oggetto la riporta
+2100018	al 100% una sola volta.
+2100020	Il tempo richiesto è
+2100021	meno severo per
+2100022	COOL, GOOD e SAFE.
+2100024	Non appaiono più
+2100025	note doppie né
+2100026	stelle doppie.
+2100028	Non appaiono più
+2100029	note doppie né
+2100030	stelle doppie.
+2100032	Puoi colpire le ☆
+2100033	con ///.
+2100036	Puoi colpire le ☆
+2100037	con /.
+2100040	Le note appaiono più
+2100041	tardi del normale.
+2100044	L'energia scende con
+2100045	GOOD e SAFE,
+2100046	e la barra si riempie
+2100047	solo a metà.
+2100048	Le icone sono più
+2100049	veloci del normale.
+2100052	Icone e note sono più
+2100053	piccole del normale.
+2100056	Le icone arrivano da
+2100057	direzioni casuali.
+2100060	Toglie tutti gli
+2100061	oggetti impostati.
+2200000	Scarica Edit dalla\n\nclassifica.
+6000000	Sì
+6000001	No
+6000010	Mostra
+6000011	Non mostrare
+6000012	Cambia impostazioni
+6000013	Cambia durata
+6000014	Esci
+6000015	Inserimento manuale
+6000016	Predefiniti
+6000017	Nessuno
+6000018	Difficoltà
+6000020	Inserisci testo
+6000021	Scegli tavolozza
+6000022	Scegli movimento labbra
+6000023	Scegli mano
+6000024	Scegli espressione
+6000025	Cambia effetto
+6000026	Cambia dissolvenza
+6000027	SENZA NOME
+6000028	Scrivi un commento.
+6000029	NESSUN DATO
+6000030	Inserisci una password
+6000032	Imposta Chance Time
+6000033	Imposta zona tecnica
+6010000	Opzioni
+6010001	Altri menu
+6010002	Suoni dei tasti
+6010003	Musica
+6010004	Effetti sonori
+6010005	Comandi delle stelle
+6010006	Calibra i tasti
+6010007	Voce sugli errori
+6010008	Salvataggio automatico
+6010009	Salva
+6010010	★Carica dati
+6010011	★Elimina dati
+6010012	Torna al titolo
+6010013	Opzioni 1
+6010014	Opzioni 2
+6010015	Regola tempo degli Edit
+6010016	Dimensione schermo
+6010018	Profondità 3D
+6010019	Rilievo 3D
+6010020	Installa dati di gioco
+6010021	Volume musica
+6010022	Volume tasti
+6010023	Volume effetti
+6010024	Calibra i tasti
+6010025	Regola tempo degli Edit
+6010026	Regola profondità 3D
+6010027	Regola rilievo 3D
+6010028	Volume Chance Time
+6010029	Sensibilità scratch
+6010030	Azzera 3D della canzone
+6010031	Schermo
+6010033	Entrambi
+6010034	Senza voce
+6010035	Con voce
+6010036	Bassa
+6010037	Media
+6010038	Alta
+6010039	Opzioni di gioco
+6010040	Opzioni audio
+6010041	Opzioni TV
+6010042	Calibrazione semplice
+6010043	Importa Edit del gioco precedente
+6010047	Ricalibra
+6010048	Conferma
+6010049	Stick
+6010050	Auto
+6010051	Manuale
+6010052	Sensibilità flick
+6010053	Regolazione area sicura
+6010054	Tutorial
+6010055	Gioco musicale
+6010056	Menu principale
+6010057	Opzioni sottotitoli
+6010058	Giapponese in romaji
+6020000	Stanza di Miku
+6020001	Stanza di Rin
+6020002	Stanza di Len
+6020003	Stanza di Luka
+6020004	Stanza di Kaito
+6020005	Stanza di Meiko
+6020006	Stanza degli extra
+6020007	(sei qui)
+6020008	Rinnova
+6020009	Personalizza
+6020010	Eventi oggetti
+6020011	Regali
+6020012	Apparecchi
+6020013	Raccolta eventi
+6020014	Affinità
+6020015	Cambia stanza
+6020016	Sveglia
+6020017	Timer da cucina
+6020018	Jukebox
+6020019	TV
+6020020	Console
+6020021	Galleria d'arte
+6020022	Temi della stanza
+6020023	Mobili
+6020024	Oggetti da posizionare
+6020025	Negozio
+6020026	Tavoli
+6020027	Sedie
+6020028	Scaffali
+6020029	Letti
+6020030	Set di mobili
+6020031	Monitor
+6020032	Oggetti da pavimento
+6020033	Oggetti da scaffale
+6020034	Oggetti da parete
+6020035	Cambia
+6020036	Regali: cibo
+6020037	Regali: vari
+6020038	Negozio
+6020039	: affinità al livello 1!
+6020040	: affinità al livello 2!
+6020041	: affinità al livello 3!
+6020042	: affinità al livello 4!
+6020043	: affinità al livello 5!
+6020044	: affinità al massimo!
+6020045	Non hai ancora visto\nquesto evento.
+6020046	Cambia set
+6020047	Sveglia elettrica
+6020048	Sveglia a campana
+6020049	Canto di uccellini
+6020050	Posiziona oggetti
+6030000	Scegli playlist
+6030001	Crea nuova playlist
+6030002	Aggiungi
+6030003	Playlist
+6030004	Nome della playlist
+6030005	Spazio usato
+6030006	Riordina
+6030007	Evento bonus
+6030008	Elimina
+6030009	Metti sul monitor
+6030010	Togli dalla stanza
+6030011	Usa tutte le immagini
+6030012	Ripristina immagini
+6030013	Usa nel caricamento
+6030014	Togli dalla stanza
+6030015	Immagine personale
+6030016	Ripristina il monitor
+6030024	Dettagli
+6030025	Elimina
+6030027	Dimensione
+6040001	Casuale
+6050000	Menu di personalizzazione
+6050002	Casuale
+6050003	Non impostato
+6050004	Cambia
+6050005	Scelta della parte
+6050006	Video
+6050007	Carica preferito
+6050008	Modifica preferiti
+6050009	Annulla modifiche
+6050010	Modulo
+6050011	Testa
+6050012	Viso
+6050013	Petto
+6050014	Indietro
+6050015	Personalizzazione
+6050016	Negozio
+6050017	Pers.
+6050018	Togli
+6050019	Modulo precedente
+6050020	Set consigliato
+6050021	Usa predefinito
+6050022	Skin
+6050023	Personalizzazione %02d
+6050024	Personalizzazione
+6050025	Dai un nome alla personalizzazione.
+6060000	Dati di gioco
+6060001	Dati per canzone
+6060002	Elenco titoli
+6060003	Il mio profilo
+6060005	Sesso
+6060006	Uomo
+6060007	Donna
+6060008	Segreto
+6060009	Menu dei record
+6060011	Compleanno
+6060015	Titolo
+6060016	Inserisci testo
+6060017	Canzone preferita
+6060018	Modulo
+6060019	Pers.
+6060020	Blocca/Sblocca
+6060021	Blocca/Sblocca
+6060023	Elimina
+6060024	Profilo
+6060025	Elenco profili
+6060026	Scrivi commento
+6060027	Soprannome
+6060028	Commento
+6060029	Scelta canzone preferita
+6070000	Moduli e oggetti
+6070001	Regali
+6070002	Oggetti da stanza
+6070003	Oggetti per la testa
+6070004	Oggetti per il viso
+6070005	Oggetti per il petto
+6070006	Oggetti per la schiena
+6080001	Crea
+6080004	Preparazione dei\ndati di sistema.
+6080006	SOLO
+6080008	Difficoltà:
+6080010	(Non usato)
+6080012	Dati di sistema
+6080019	Dati di sistema%d
+6090000	Tasto
+6090001	Tenuta
+6090002	Doppia
+6090005	Legata
+6090007	Come il tasto
+6090008	Come lo scratch
+6090009	Come il flick
+6099000	Oggetti di aiuto
+6099001	Suoni dei tasti
+6099002	Inizia
+6100000	Torna al gioco
+6100001	Torna al video
+6100002	Torna alle canzoni
+6100003	Torna alla playlist
+6100004	Torna alla modifica
+6100005	Riprova
+6100006	Opzioni
+6100007	Impostazioni 3D
+6100008	Indietro
+6110000	Skin
+11000000	Filmato iniziale
+11001001	Filmato iniziale
+11050027	Sfondo
+11050030	Stanza
+30000000	Impostazioni ombra
+30000001	Scegli animazione
+30000002	Impostazioni animazione
+30000003	Scegli palco
+30000004	Tutte le espressioni
+30000005	Scegli espressione 1
+30000006	Scegli espressione 2
+30000007	Scegli tavolozza
+30000008	Impostazione asse Z
+30000009	Impostazioni BPM e metro
+30000010	Misura BPM
+30000011	Scegli palco iniziale
+30000012	Scegli illustrazioni 2D
+30000013	Menu di modifica
+30000014	Personalizza
+30000018	Cambia colore
+30000019	Tutte le animazioni
+30000020	Quotidiano
+30000021	Oggetti
+30000022	Azioni
+30000023	Dramma
+30000024	Ballo A
+30000025	Ballo B
+30000026	Balli singoli
+30000027	Strumenti
+30000028	Tutte le telecamere
+30000029	Telecamera fissa
+30000030	Telecamera con zoom
+30000031	Telecamera scorrevole
+30000032	Telecamera al seguito
+30000033	Telecamera personaggio
+30000034	Telecamera rotante
+30000035	Telecamera gru
+30000036	Impostazioni telecamera
+30000037	Tutti gli sfondi
+30000038	Palco 1
+30000039	Palco 2
+30000040	Palco 3
+30000041	Illustrazioni 2D 1
+30000042	Illustrazioni 2D 2
+30000043	Illustrazioni 2D 3
+30000044	Illustrazioni 2D 4
+30000045	Illustrazioni 2D 5
+30000046	Impostazioni palco
+30000047	Scegli effetto
+30000048	Categoria 1
+30000049	Categoria 2
+30000050	Categoria 3
+30000051	Categoria 4
+30000055	Scegli oggetto
+30000056	Oggetto mano sinistra
+30000057	Oggetto mano destra
+30000058	Oggetto a due mani
+30000059	Strumenti
+30000061	Posizione personaggio
+30000062	Impostazioni espressione
+30000073	Impostazioni BPM
+30000074	Impostazioni metro
+30000075	Impostazioni note
+30000078	Menu di modifica
+30000083	Imposta Chance Time
+30000084	Imposta zona tecnica
+30000085	Aggiungi alla tavolozza
+30000086	Modifica tavolozza
+30000087	Impostazioni effetto
+30000091	Dissolvenza in entrata
+30000092	Dissolvenza in uscita
+30002001	Inserisci note
+30002002	Posiziona note
+30002003	Inserimento normale
+30002004	Inserimento terzine
+30002005	Inserimento in tempo reale
+30002020	Predefiniti
+30003005	Impostazioni BPM
+30003006	Impostazioni metro
+30003008	Metro
+31000000	Impostazioni loop
+31000001	Sposta
+31000002	Copia
+31000003	Crea miniatura
+31000004	Elimina
+31000005	Aggiungi alla tavolozza
+31000006	Modifica tavolozza
+31000011	Annulla
+31000012	Ripeti
+31000101	Crea nuovi dati
+31000102	Carica dati
+31000104	Duplica dati
+31000105	Tutorial
+31000106	Scegli la modalità
+31000107	Le due modalità modificano gli stessi dati.
+31000108	Modalità semplice
+31000109	Modalità normale
+31000110	Carica Edit di esempio
+31000111	Importa Edit del gioco precedente
+32000003	Velocità
+32000004	Transizione
+32000018	Espressione
+32000019	Orizzontale
+32000020	Verticale
+32000021	Profondità
+32000030	Nessuno
+32000036	Video
+32000040	Impostazioni palco
+33000001	Personaggio
+33000015	Palco
+33000016	Telecamera
+33000017	Effetto
+33000018	Dissolvenza
+33000019	Testo
+33000020	Ritmo
+33000021	Note
+34000000	Dall'inizio
+34000001	Prova
+34000003	Guarda
+34000004	Guarda dall'inizio
+34000006	Carica
+34000007	Salva
+34000014	Inserisci testo
+34000015	Inserisci il titolo
+34000016	Inserisci l'autore
+34000018	Scrivi commento
+34000019	Cambia difficoltà
+34000020	Impostazioni password
+34000021	Personalizza
+34000024	Dati del brano
+34000027	Termina la modifica
+34000048	Suono tasto
+34000049	Suono scratch
+34000050	Suono stick
+34000057	Impostazioni password
+34000065	Salva l'Edit.
+34000066	Carica un Edit.
+34000067	Esce dalla modalità Edit.
+34000069	Tasto
+34000070	Tenuta
+34000071	Doppia
+34000073	Legata
+34000075	Nessuno
+34000076	Come il tasto
+34000077	Come lo scratch
+34000078	Sì
+34000080	Come il flick
+34000081	Impostazioni skin
+35000043	Palco
+35000044	Telecamera
+35000045	Dissolvenza
+35000046	Effetto
+35000047	Testo
+35000048	Ritmo
+35000049	Note
+35000054	Oggetti
+35000056	Animazione
+35000062	Espressione
+36000000	Mostra
+36000005	Transizione
+36000008	Orizzontale
+36000009	Verticale
+36000010	Profondità
+36000028	PREDEFINITO
+36000216	Viso
+36000217	Petto
+36000219	Testa
+36000220	Indietro
+36000253	Tempo di gioco
+36000301	Centro
+36000304	Destra
+36000305	Sinistra
+37000000	Autore sconosciuto
+37000001	Titolo sconosciuto
+37000002	%s\nè stato aggiunto\nai preferiti.
+37000003	%s\nè stato tolto\ndai preferiti.
+37100000	Carica esempio
+37100001	Inserisci una password
+37100002	Nuovi dati
+37100004	Battuta
+37100011	Battuta %d
+50000505	Personalizza
+50000510	Espressione
+50000522	Animazione
+50000531	NESSUN DATO
+50000533	Riordina
+50000534	Elimina
+50000567	Nessuno
+51000005	Immagini 2D
+51000006	Ripristina sfondo
+60000000	NESSUN DATO
+60001004	Elenco profili
+60001018	Tornare al menu principale?
+60002006	Annulla
+60007004	Elimina
+60007010	Compleanno
+60007011	Sesso
+60007012	Titolo
+60007034	Uomo
+60007035	Donna
+60007038	Personaggio
+60008005	Difficoltà:
+60008308	Eliminare questo profilo?
+70010000	Inizia il gioco.
+70010001	Completa il tutorial.
+70010002	Completa il tutorial EXTREME.
+70010003	Completa il tutorial EXTREME
+70010004	Completa tutto in EASY.
+70010005	Completa tutto in NORMAL.
+70010006	Completa tutto in HARD.
+70010007	Completa tutto in EXTREME.
+70010008	Completa un brano in PERFECT.
+70010009	Tutti i brani in EASY
+70010010	Tutti i brani in NORMAL
+70010011	Tutti i brani in HARD
+70010012	10 brani in EXTREME
+70010013	20 brani in EXTREME
+70010014	30 brani in EXTREME
+70010015	Tutti i brani in EXTREME
+70010018	Completa 10 brani in evidenza.
+70010020	Ottieni il primo DROP×OUT.
+70010021	Ottieni il primo SO CLOSE.
+70010022	Completa 100 canzoni con
+70010023	Completa 100 canzoni con
+70010024	Completa 100 canzoni con
+70010025	Completa 100 canzoni con
+70010029	Usa ogni modulo una volta.
+70010042	Gioca 10 Edit.
+70010043	Guarda 10 video di Edit.
+70010044	Aggiungi un brano ai
+70010045	Visita la DIVA Room di
+70010054	Esaudisci 10 richieste.
+70010057	Rinnova 50 volte.
+70010059	Fai 50 regali.
+70010063	Guarda un video sulla TV.
+70010066	Crea un Edit.
+70010067	100 ore in modalità Edit.
+70010076	Tutti i moduli di Kaito.
+70010077	Tutti i moduli di Meiko.
+70010078	Raccogli 87 moduli.
+70010080	Raccogli 23 skin.
+70010081	Raccogli tutti i moduli.
+70010083	Raccogli tutte le skin.
+70010084	Raccogli tutti i temi.
+70010085	Raccogli tutti i mobili.
+70010086	Raccogli gli oggetti da stanza
+70010087	Raccogli tutti i regali.
+70010088	Guarda tutti gli eventi.
+70010096	Guarda i titoli di coda.
+70010097	Ottieni 50 titoli.
+70010098	Ottieni tutti i titoli.
+70020003	con un PERFECT.
+70020009	con un PERFECT.
+70020010	con un PERFECT.
+70020011	con un PERFECT.
+70020012	con un PERFECT.
+70020013	con un PERFECT.
+70020014	con un PERFECT.
+70020015	con un PERFECT.
+70020022	Hatsune Miku.
+70020023	Kagamine Rin.
+70020024	Kagamine Len.
+70020025	Megurine Luka.
+70020044	preferiti negli Edit.
+70020045	ogni personaggio.
+80000025	Personaggio
+80000100	Togli
+90000000	Completa questa canzone.
+90000003	Completala 5 volte.
+90000006	Completala 6 volte.
+90000009	Completala in HARD.
+90000012	Completa tutto in NORMAL.
+90000015	Completa tutto in HARD.
+90000018	Completa tutto in EXTREME.
+90000021	Ottieni la valutazione GREAT.
+90000024	Fallisci questa canzone con
+90000025	un DROP×OUT.
+90000027	Completa questa canzone con il
+90000028	modulo consigliato.
+90000030	Completa 393 volte il gioco
+90000031	musicale o usa il Cross-Save.
+90000033	Gioca ogni difficoltà.
+90000036	Supera 10 zone tecniche.
+90000039	Supera 39 zone tecniche.
+90000042	Fai una combo di 100 note in
+90000043	una sola partita.
+90000045	Fai una combo di 85 note in
+90000048	Completa questa canzone con
+90000049	"Cool Perfectionist+"
+90000050	(oggetto sfida).
+90000052	"Stealthy Target"
+90000053	(oggetto sfida).
+90000055	"Overclocker" (sfida).
+90000057	Completa questa canzone con
+90000058	"Chaos Storm" (sfida).
+90000061	"Nano-targeter"
+90000062	(oggetto sfida).
+90000063	Completa questa canzone con
+90000064	"Wind-Up Key"
+90000065	(oggetto).
+90000067	"Heart" (oggetto).
+90000070	"Mechanical Wings"
+90000071	(oggetto).
+90000073	"Monocle" (oggetto).
+90000076	"Fake Mustache"
+90000077	(oggetto).
+90000079	"Bird's Nest"
+90000080	(oggetto).
+90000082	"White Eyepatch"
+90000083	(oggetto).
+90000085	"White Mask"
+90000086	(oggetto).
+90000088	"Nekomata Tails"
+90000089	(oggetto).
+90000090	Completa questa canzone con
+90000091	"Mini Silk Hat"
+90000092	(oggetto).
+90000094	"Black Bookbag" o
+90000095	"Red Bookbag" (oggetto).
+90000096	Completa questa canzone con
+90000097	un oggetto sul viso.
+90000102	Completa questa canzone con 0
+90000103	tra COOL, GOOD, SAFE, BAD o
+90000104	MISS.
+90000105	Completa questa canzone con 12
+90000108	Completa questa canzone con 21
+90000111	Completa questa canzone con 39
+90000114	Completa in tutto 30 canzoni
+90000115	con Hatsune Miku.
+90000117	Completa in tutto 35 canzoni
+90000120	Completa in tutto 40 canzoni
+90000123	Completa in tutto 45 canzoni
+90000126	Completa in tutto 50 canzoni
+90000130	con Kagamine Rin.
+90000145	con Kagamine Len.
+90000157	con Megurine Luka.
+90000169	con Kaito.
+90000178	con Meiko.
+90000192	Completa in tutto
+90000193	3 canzoni.
+90000196	5 canzoni.
+90000199	2 canzoni.
+90000202	9 canzoni.
+90000205	10 canzoni.
+90000208	8 canzoni.
+90000211	11 canzoni.
+90000214	14 canzoni.
+90000217	20 canzoni.
+90000220	17 canzoni.
+90000223	24 canzoni.
+90000226	25 canzoni.
+90000229	23 canzoni.
+90000232	26 canzoni.
+90000235	29 canzoni.
+90000238	35 canzoni.
+90000241	32 canzoni.
+90000244	39 canzoni.
+90000247	42 canzoni.
+90000250	38 canzoni.
+90000253	50 canzoni.
+90000256	55 canzoni.
+90000259	60 canzoni.
+90000262	65 canzoni.
+90000265	70 canzoni.
+90000268	75 canzoni.
+90000271	80 canzoni.
+90000274	85 canzoni.
+90000277	90 canzoni.
+90000280	95 canzoni.
+90000283	100 canzoni.
+90000286	105 canzoni.
+90000289	110 canzoni.
+90000292	115 canzoni.
+90000295	120 canzoni.
+90000298	125 canzoni.
+90000301	130 canzoni.
+90000304	135 canzoni.
+90000307	140 canzoni.
+90000310	145 canzoni.
+90000313	150 canzoni.
+90000316	155 canzoni.
+90000319	160 canzoni.
+90000322	165 canzoni.
+90000325	170 canzoni.
+90000328	175 canzoni.
+90000331	180 canzoni.
+90000334	185 canzoni.
+90000337	190 canzoni.
+90000340	195 canzoni.
+90000343	200 canzoni.
+90000345	Riprovala e completala.
+90000348	Riprova questa canzone 3 volte
+90000349	e completala.
+90000351	Riprova questa canzone 4 volte
+90000352	e completala.
+90000354	Somma 260 note in combo qui
+90000355	in tutto.
+90000357	Somma 393 note in combo qui
+90000358	in tutto.
+90000360	Somma 500 note in combo qui
+90000361	in tutto.
+90000363	Somma 529 note in combo qui
+90000364	in tutto.
+90000366	Somma 630 note in combo qui
+90000367	in tutto.
+90000369	Somma 712 note in combo qui
+90000370	in tutto.
+90000372	Somma 968 note in combo qui
+90000373	in tutto.
+90000375	Somma 1000 note in combo qui
+90000376	in tutto.
+90000378	Somma 3939 note in combo qui
+90000379	in tutto.
+90000381	Ottieni in tutto
+90000382	1.000.000 punti in questo brano.
+90000384	Somma 696 note in combo qui
+90000385	in tutto.
+90000388	2.000.000 punti in questo brano.
+90000391	3.000.000 punti in questo brano.
+90000394	3.930.000 punti in questo brano.
+90000397	6.300.000 punti in questo brano.
+90000400	8.150.000 punti in questo brano.
+90000402	Completa un brano in HARD.
+90000405	Completa 5 canzoni diverse
+90000406	nel gioco musicale.
+90000408	Completa 10 canzoni diverse
+90000411	Completa 15 canzoni diverse
+90000414	Completa 20 canzoni diverse
+90000417	Completa 25 canzoni diverse
+90000420	Completa 30 canzoni diverse
+90000423	Completa 35 canzoni diverse
+90000426	Completa in tutto 39 canzoni
+90000427	con Hatsune Miku.
+90000429	Somma 815 note in combo qui
+90000430	in tutto.
+90000432	Somma 556 note in combo qui
+90000433	in tutto.
+90000435	Somma 860 note in combo qui
+90000436	in tutto.

@@ -42,7 +42,7 @@ void diva_options_load(const wchar_t *ini, DivaOptions *o)
     o->button_icons = (int)GetPrivateProfileIntW(L"Options", L"ButtonIcons", 0, ini);
     if (o->button_icons < 0 || o->button_icons > 2) o->button_icons = 0;
     o->language = (int)GetPrivateProfileIntW(L"Options", L"Language", 0, ini);
-    if (o->language < 0 || o->language > 1) o->language = 0;
+    if (o->language < 0 || o->language > 5) o->language = 0;
 }
 
 static void put_int(const wchar_t *ini, const wchar_t *key, int v)

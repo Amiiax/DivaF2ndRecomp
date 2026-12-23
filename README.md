@@ -39,7 +39,7 @@ and compiled into a native Windows program, with the PS3 system libraries reimpl
 - **Movies**: H.264 decoding through FFmpeg (LGPL, loaded at run time).
 - **Input**: Xbox (XInput) and PlayStation controllers (DualShock 4, DualSense, through SDL2), keyboard.
 - **Display**: rendered at 1080p by default (720p to 4K), windowed (several sizes) or borderless fullscreen, VSync, FPS counter, all from the in-game [options menu](#options-menu-f1).
-- **Languages**: the game's menus in English or French (F1 menu).
+- **Languages**: the game's menus in English, French, Spanish, German, Italian or Portuguese (F1 menu).
 - **Extras**: your own [DLC](#dlc), [mods](#mods), optional [HD textures](#hd-textures), <kbd>F12</kbd> screenshots, automatic save backups.
 
 | Area | State |
@@ -154,7 +154,7 @@ ones marked **RESTART**, which apply the next time the game starts.
 | Tab | Settings |
 | --- | --- |
 | △ Display | Display mode (windowed / fullscreen), window size, render resolution (720p to 4K), VSync (Off / On / Smooth), FPS counter, texture filtering (up to 16x anisotropic), HD textures (coming soon), button icons (Auto / PlayStation / Xbox: Xbox icons on the notes, the prompts and the texts), aspect ratio (16:9 or stretch) |
-| ○ Game | Language (English / Français, RESTART: menus, module and item names, tutorials; songs, lyrics and character names stay as they are), frame rate (60 fps / 30 fps / 120 fps experimental), pause in background, skip the start-up logos (RESTART), your birthday (celebrated in the DIVA Room), open the screenshots or save backups folder |
+| ○ Game | Language (English / Français / Español / Deutsch / Italiano / Português, RESTART). French also covers module and item names and the tutorials; in the other four the main menus, options, dialogs and unlock conditions are translated, the rest stays in English. Songs, lyrics and character names stay as they are, frame rate (60 fps / 30 fps / 120 fps experimental), pause in background, skip the start-up logos (RESTART), your birthday (celebrated in the DIVA Room), open the screenshots or save backups folder |
 | × Audio | Master volume, mute when the window is in the background |
 | □ Controls | Controller vibration, keyboard key of each PS3 button (press Cross, then the new key), reset to defaults |
 | ◇ Mods | Each mod on or off (RESTART), open the `mods` folder |
