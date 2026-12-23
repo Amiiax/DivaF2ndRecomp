@@ -41,7 +41,9 @@ ICONS = ([(f"note_{b}", 1) for b in "ABXY"] + [(f"nlong_{b}", 1) for b in "ABXY"
          [(f"tgt_{b}", 1) for b in "ABXY"] + [(f"tlong_{b}", 1) for b in "ABXY"] +
          [(f"sdw_{b}", 1) for b in "ABXY"] + [(f"wht_{b}", 1) for b in "ABXY"] +
          [(f"face_{b}", 1) for b in "ABXY"] +
-         [("LB", 1), ("RB", 1), ("LT", 1), ("RT", 1), ("LS", 1), ("RS", 1), ("menu", 1), ("view", 1)])
+         [("LB", 1), ("RB", 1), ("LT", 1), ("RT", 1), ("LS", 1), ("RS", 1), ("menu", 1), ("view", 1)] +
+         [(f"brd_{b}", 1) for b in "ABXY"] + [("chalk_B", 1), ("disc_B", 1), ("blank", 1)] +
+         [(f"hold_{b}_{half}", 1) for b in "YBAX" for half in "tb"])
 COLS = 8
 
 
@@ -219,6 +221,14 @@ def letter_note(kind, b, halo=HALO):
     if kind in ("sdw", "wht"):
         m = grow(L, 5 * u).filter(ImageFilter.GaussianBlur(4 * u))
         return layer_of(m, WHITE if kind == "wht" else (0, 0, 0))
+    if kind == "brd":       # in the sentences of the tutorials' blackboard: white, a dark green edge
+        im.alpha_composite(layer_of(grow(L, 7 * u), (0, 48, 0)))
+        im.alpha_composite(layer_of(L, WHITE))
+        return im
+    if kind == "chalk":     # the same, over the board of the Play menu's picture
+        im.alpha_composite(layer_of(solid(layer_of(grow(L, 26 * u), WHITE)), (17, 66, 17)))
+        im.alpha_composite(layer_of(L, WHITE))
+        return im
     if kind == "note":
         # the cross: a dark drop shadow down-right, a thin black edge, the
         # colour lighter at the top, a gloss over the upper part
@@ -265,10 +275,46 @@ def letter_note(kind, b, halo=HALO):
     return im
 
 
+# The hold notes on the tutorials' board (SPR_GAM_PV700_C12_IMG, 488 x 180): four
+# columns, each kept as a top and a bottom half to fit the atlas' cells, size for size.
+HOLD = (122, 90)
+
+
+def hold_note(name):
+    """Half of a hold note: its trail, bent like the game's, and a target at each end."""
+    _, b, half = name.split("_")
+    w, h = HOLD[0], 2 * HOLD[1]
+    im = Image.new("RGBA", (w * SS, h * SS), (0, 0, 0, 0))
+    (x0, y0), (x1, y1), (x2, y2) = (32, 146), (38, 68), (90, 34)
+    path = [((1 - t) ** 2 * x0 + 2 * t * (1 - t) * x1 + t * t * x2, (1 - t) ** 2 * y0 + 2 * t * (1 - t) * y1 + t * t * y2)
+            for t in (i / 200 for i in range(24, 177))]        # its ends hidden by the letters
+    col = NOTE_COLORS[b]
+    for r, c in ((17, (205, 205, 215)), (14.5, NAVY), (8.5, col), (3.5, tuple(v + (255 - v) // 2 for v in col))):
+        d = ImageDraw.Draw(im)
+        for x, y in path:
+            d.ellipse([(x - r) * SS, (y - r) * SS, (x + r) * SS, (y + r) * SS], fill=c + (255,))
+    letter = letter_note("tgt", b, (4, 0.8))
+    letter = Image.alpha_composite(under(solid(letter), NAVY), letter)
+    letter = letter.crop(drawn_box(letter)).resize((58 * SS, 54 * SS), Image.LANCZOS)
+    for x, y in ((x0, y0), (x2, y2)):
+        im.alpha_composite(letter, (int((x - 29) * SS), int((y - 27) * SS)))
+    top = 0 if half == "t" else HOLD[1]
+    return im.resize((w, h), Image.LANCZOS).crop((0, top, w, top + HOLD[1]))
+
+
 def compose(name, k, halo=HALO):
     """One icon, from the pack's pictures."""
+    if name == "blank":        # clears a place, for icons laid OVER it
+        return Image.new("RGBA", (CELL, CELL), (0, 0, 0, 0))
+    if name == "disc_B":       # the head of the small hold note in the sound options
+        im = Image.new("RGBA", (400, 400), (0, 0, 0, 0))
+        ImageDraw.Draw(im).ellipse([20, 20, 380, 380], fill=NAVY + (255,))
+        letter = layer_of(letter_mask("B"), WHITE)
+        letter = letter.crop(drawn_box(letter)).resize((210, 210), Image.LANCZOS)
+        im.alpha_composite(letter, (98, 95))
+        return im
     kind, _, b = name.partition("_")
-    if kind in ("note", "nlong", "tgt", "tlong", "sdw", "wht"):
+    if kind in ("note", "nlong", "tgt", "tlong", "sdw", "wht", "brd", "chalk"):
         return letter_note(kind, b, halo)
     src = {"face": f"xbox_button_color_{b.lower()}", "LB": "xbox_lb", "RB": "xbox_rb", "LT": "xbox_lt",
            "RT": "xbox_rt", "LS": "xbox_ls", "RS": "xbox_rs", "menu": "xbox_button_menu",
@@ -310,6 +356,10 @@ def make_icons():
     atlas = Image.new("RGBA", (COLS * CELL, (y + 1) * CELL), (0, 0, 0, 0))
     refs = {}
     for name, wide in ICONS:
+        if name.startswith("hold_"):
+            atlas.alpha_composite(hold_note(name), placed[name][:2])
+            refs[name] = placed[name][:2] + HOLD
+            continue
         icon = compose(name, k)
         ref = drawn_box(compose(name, k, HALO_PLACE)) if name.startswith(("tgt_", "tlong_")) else None
         im, r = fit(icon, CELL, CELL, ref)
@@ -352,6 +402,47 @@ TRAIL_FROM = {"KISEKI02": "KISEKI06", "KISEKI04": "KISEKI02", "KISEKI05": "KISEK
 # The letters' size in their place, % of the width and height that fits: a
 # little smaller than the symbols they replace, and a little flatter.
 LETTER_SCALE = (87, 77)
+BOARD_SCALE = (74, 74)
+OVER = 0x1000             # spot icon = OVER | icon: laid over the picture, nothing cleared
+# The symbols in the sentences of the tutorials' board; the W arrows drawn on it.
+BOARD = {"C03_TXT01": "brd_B", "C04_TXT01": "brd_A", "C05_TXT01": "brd_X", "C06_TXT01": "brd_Y"}
+BOARD_NOTES = ((0, 74, "note_Y"), (104, 72, "note_B"), (197, 68, "note_A"), (292, 68, None))   # C01_IMG; None: its cross
+BOARD_ARROWS = (("UP", 0), ("DOWN", 184), ("LEFT", 276))     # x in SPR_GAM_PV700_C07_IMG
+# "the square button" in a sentence of the other tutorial: English, French
+SQUARE = {"": (1618, 610, 52, 52), "fr": (1730, 614, 48, 50)}
+
+
+def in_french(blob, name):
+    """The .spr with lang/tutorial_fr.bin's pictures in it, as port/mods.cpp makes it."""
+    import struct
+    import zlib
+    d, b = bytearray(blob), zlib.decompress((ROOT / "lang/tutorial_fr.bin").read_bytes()[8:])
+    u32 = lambda at: struct.unpack(">I", d[at:at + 4])[0]
+    s, p = d.index(b"\x03PXT"), 0
+    while p < len(b):
+        tex, bx, by, bw, bh = struct.unpack(">5I", b[p + 32:p + 52])
+        if b[p:p + 32].rstrip(b"\0").decode() == name:
+            t = s + u32(s + 12 + 4 * tex)
+            m = t + u32(t + 12)
+            for y in range(bh):
+                at = m + 24 + ((by + y) * (u32(m + 4) // 4) + bx) * 16
+                d[at:at + bw * 16] = b[p + 52 + y * bw * 16:p + 52 + (y + 1) * bw * 16]
+        p += 52 + bw * bh * 16
+    return bytes(d)
+
+
+def pictures():
+    """Symbols inside bigger pictures: (archive, texture) -> [(centre x, y, size, icon)]."""
+    return {
+        # the tutorial's board: the pad's buttons, dark then lit
+        ("spr_gam_pv700.farc", 0): [(1805, 1612, 48, "face_Y"), (1854, 1661, 48, "face_B"), (1805, 1710, 48, "face_A"),
+                                    (1756, 1661, 48, "face_X"),
+                                    (2008, 1572, 48, "face_B"), (1936, 1580, 48, "face_A"), (1936, 1652, 48, "face_X"), (2008, 1644, 48, "face_Y")],
+        # the Play menu: Edit Play's timeline, the Tutorial's board
+        ("spr_sel_pvsw.farc", 0): [(217, 241, 19, "face_B"), (238, 235, 19, "face_A"), (259, 228, 19, "face_X"), (280, 224, 19, "face_Y"),
+                                   (648, 190, 20, "face_Y"), (672, 205, 20, "face_B"), (633, 214, 20, "face_X"), (657, 228, 20, "face_A"),
+                                   (746, 139, 24, "face_B"), (612, 98, 26, "chalk_B")],
+    }
 
 
 # The editor's targets (spr_edit_cmn, texture 0) are stored as luma + chroma and
@@ -394,23 +485,23 @@ def make_table(placed, refs):
     import struct
     aes = AES.new(FARC_KEY, AES.MODE_ECB)
     files, read = psarc_files(ROOT / "game" / "PS3_GAME" / "USRDIR" / "rom" / "data.psarc")
-    want = {"spr_gam_cmn.farc", "spr_fnt_cmn.farc", "spr_sel_option.farc", "spr_edit_cmn.farc"}
+    want = {"spr_gam_cmn.farc", "spr_fnt_cmn.farc", "spr_sel_option.farc", "spr_edit_cmn.farc",
+            "spr_gam_pv700.farc", "spr_gam_pv741.farc", "spr_sel_pvsw.farc", "spr_sel_start.farc"}
     order = [n for n, _ in ICONS]
     entries = {}   # key -> list of (x, y, w, h, icon index)
     sources = {}   # cross sprite (e.g. "TGT_BATSU_LONG") -> (index, key, rect)
     copies = []    # (key, rect, source sprite)
     arrows = []    # (key, rect, kind, direction)
     hue = {}       # (kind, direction) -> the arrow's main colour in the game
-    for name, ent in files:
-        base = os.path.basename(name)
-        if base not in want:
-            continue
+    todo = [(os.path.basename(n), e, lang) for n, e in files if os.path.basename(n) in want
+            for lang in (("", "fr") if "_gam_pv" in n else ("",))]
+    for base, ent, lang in todo:
         spi = spr = None
         for inner, raw in farc_entries(read(ent), aes):
             if inner.endswith(".spi"):
                 spi = raw
             elif inner.endswith(".spr"):
-                spr = raw
+                spr = in_french(raw, inner) if lang else raw
         # sprite names (.spi): entries of (hash, name offset, index | flags)
         nspr, poff = struct.unpack(">2I", spi[0x28:0x30])
         names = {}
@@ -420,6 +511,11 @@ def make_table(placed, refs):
                 names[idx & 0xFFFF] = spi[no:spi.index(b"\0", no)].decode("ascii", "replace")
         _f, _t, _nt, ns, so = struct.unpack(">5I", spr[0x20:0x34])
         texs = list(textures(spr))
+        for (b, ti), spots in pictures().items():
+            if b == base:
+                tw, th, fmt, data, big = texs[ti]
+                key = hd_key(upload_bytes(tw, th, fmt, data, big)[1], tw, th, 77)
+                entries.setdefault(key, []).extend((cx - s // 2, cy - s // 2, s, s, OVER | order.index(i)) for cx, cy, s, i in spots)
         for i in range(ns):
             o = so + 0x28 * i
             ti = struct.unpack(">I", spr[o:o + 4])[0]
@@ -432,7 +528,7 @@ def make_table(placed, refs):
                 key = EDIT_KEY
             else:
                 up = upload_bytes(tw, th, fmt, data, big)
-                if not up or up[0] != 28:      # only RGBA8 textures are painted
+                if not up or up[0] not in (28, 77):      # only RGBA8 and DXT5 textures are painted
                     continue
                 key = hd_key(up[1], tw, th, up[0])
             x, y, w, h = (int(round(v)) for v in (x, y, w, h))
@@ -464,7 +560,26 @@ def make_table(placed, refs):
                 hi, lo = px[:, :3].max(1), px[:, :3].min(1)
                 sel = px[(px[:, 3] > 128) & ((hi - lo) * 10 > hi * 6)]
                 hue[am.groups()] = tuple(int(v) for v in np.median(sel[:, :3], 0))
-            icon = icon_for(sprite)
+            if sprite.endswith("_PV700_C07_IMG"):
+                arrows += [(key, (x + dx, y, 90, h), "BUTTON", d) for d, dx in BOARD_ARROWS]
+            if sprite.endswith("_PV700_C01_IMG"):
+                src = "BOARD_" + lang            # its cross (blue, as X is), kept before the A is drawn
+                sources[src] = (len(sources), key, (x, y, w, h))
+                entries.setdefault(key, []).append((x + 198, y, 66, 68, CAPTURE | sources[src][0]))
+                entries[key].append((x, y, w, h, order.index("blank")))
+                entries[key] += [(x + dx, y, dw, 70, OVER | order.index(i)) for dx, dw, i in BOARD_NOTES if i]
+                copies.append((key, (x + 294, y, 66, 68), src))
+            if sprite.endswith("_PV700_C12_IMG"):
+                entries.setdefault(key, []).append((x, y, w, h, order.index("blank")))
+                entries[key] += [(x + HOLD[0] * c, y + HOLD[1] * r) + HOLD + (OVER | order.index(f"hold_{b}_{'tb'[r]}"),)
+                                 for c, b in enumerate("YBAX") for r in (0, 1)]
+            if sprite.endswith("_SEL_START_MM_SEICN_01"):
+                entries.setdefault(key, []).append((x + 4, y + 4, w - 8, h - 8, order.index("note_B")))
+            if sprite.endswith("_SEL_START_MM_SEICN_02"):
+                entries.setdefault(key, []).append((x + 7, y + 16, 32, 32, OVER | order.index("disc_B")))
+            if sprite.endswith("_PV741_C14"):
+                entries.setdefault(key, []).append(SQUARE[lang] + (order.index("brd_X"),))
+            icon = BOARD.get(sprite.partition("_PV700_")[2]) or icon_for(sprite)
             if isinstance(icon, tuple) and icon[0] == "arrow":
                 arrows.append((key, (x, y, w, h), icon[1], icon[2]))
             elif isinstance(icon, tuple):
@@ -502,7 +617,7 @@ def make_table(placed, refs):
              f"static const ButtonIconCell kIconCells[{len(ICONS)}] = {{"]
     for n, _ in ICONS:
         px, py, pw, ph = placed[n]
-        sx, sy = LETTER_SCALE if n.split("_")[0] in ("note", "nlong", "tgt", "tlong", "sdw", "wht") else (100, 100)
+        sx, sy = BOARD_SCALE if n.startswith("brd_") else LETTER_SCALE if n.split("_")[0] in ("note", "nlong", "tgt", "tlong", "sdw", "wht") else (100, 100)
         rx, ry, rw, rh = refs[n]
         lines.append(f"    {{ {px}, {py}, {pw}, {ph}, {sx}, {sy}, {rx}, {ry}, {rw}, {rh} }},   /* {n} */")
     lines += ["};", "", f"static const int kCrossCount = {len(sources)};   /* sources (crosses, trails) for icon & 0x2000 / 0x4000 */",
@@ -519,7 +634,7 @@ def make_table(placed, refs):
         for s in spots:
             name = (f"recolour to {recolors[s[4] & 0xFF][:3]}" if s[4] & RECOLOR else
                     f"keep source {s[4] & 0xFF}" if s[4] & CAPTURE else
-                    f"draw source {s[4] & 0xFF}" if s[4] & COPY else order[s[4]])
+                    f"draw source {s[4] & 0xFF}" if s[4] & COPY else order[s[4] & 0xFFF])
             lines.append(f"    {{ {s[0]}, {s[1]}, {s[2]}, {s[3]}, {s[4]} }},   /* {name} */")
         lines.append("};")
     lines.append(f"static const ButtonIconTexture kIconTextures[{len(entries)}] = {{")

@@ -5,7 +5,7 @@
  * the "x: OK" prompts at the bottom of the menus and in the texts, the
  * note preview of the options.
  *
- * The renderer hands over every RGBA8 texture of a size listed in
+ * The renderer hands over every RGBA8 or DXT5 texture of a size listed in
  * button_icons_table.h as it uploads it (g_rsx_tex_patch, rsx_d3d12_backend.c),
  * with its key; when the key is one of the table's, each symbol's rectangle is
  * cleared and the matching icon (assets/button_icons_xbox.png, Kenney's
@@ -87,8 +87,8 @@ const ButtonIconTexture* find(const char* key)
 
 int shape(uint32_t w, uint32_t h, uint32_t dxgi)
 {
-    if (!s_xbox || dxgi != 28) return 0;
-    char k[32]; snprintf(k, sizeof k, "_%ux%u_28", w, h);
+    if (!s_xbox || (dxgi != 28 && dxgi != 77)) return 0;
+    char k[32]; snprintf(k, sizeof k, "_%ux%u_%u", w, h, dxgi);
     for (const ButtonIconTexture& t : kIconTextures)
         if (strstr(t.key, k)) return 1;
     return 0;
@@ -122,7 +122,7 @@ void sample(const Src& src, float u0, float v0, float u1, float v1, float out[4]
  * upload = the picture's last line), and its texels as G,B,A,R: the game's
  * A8R8G8B8 data as the renderer uploads it, the shader putting the channels
  * back in place. */
-void paint(uint8_t* p, uint32_t pitch, uint32_t w, uint32_t h, const ButtonIconSpot& s, const Src& src)
+void paint(uint8_t* p, uint32_t pitch, uint32_t w, uint32_t h, const ButtonIconSpot& s, const Src& src, bool over = false)
 {
     const Box& b = src.ref.w ? src.ref : src.b;
     const float fitk = fminf((float)s.w / b.w, (float)s.h / b.h);
@@ -132,7 +132,7 @@ void paint(uint8_t* p, uint32_t pitch, uint32_t w, uint32_t h, const ButtonIconS
     /* The game's symbol can spill a texel or two past its rectangle: clear a
      * 2 texel margin too (the sprites sit at least 4 apart). */
     const int M = 2;
-    for (int y = (int)s.y - M; y < (int)(s.y + s.h) + M; y++) {
+    for (int y = (int)s.y - M; !over && y < (int)(s.y + s.h) + M; y++) {
         if (y < 0 || y >= (int)h) continue;
         uint8_t* row = p + (size_t)(h - 1 - y) * pitch;
         for (int x = (int)s.x - M; x < (int)(s.x + s.w) + M; x++)
@@ -144,8 +144,13 @@ void paint(uint8_t* p, uint32_t pitch, uint32_t w, uint32_t h, const ButtonIconS
             float c[4];
             sample(src, b.x + (x - ox) / kx, b.y + (y - oy) / ky,
                    b.x + (x + 1 - ox) / kx, b.y + (y + 1 - oy) / ky, c);
-            const float a = c[3];
+            float a = c[3];
             uint8_t* t = row + (size_t)x * 4;
+            if (over) {                        /* laid over what is there */
+                if (a <= 0) continue;
+                const float k = (1 - a) * t[2] / 255.f;
+                c[0] += k * t[3]; c[1] += k * t[0]; c[2] += k * t[1]; a += k;
+            }
             /* straight colour (the colour of the icon even where it fades out,
              * so filtering at its edge does not darken it) */
             const float r = a > 0 ? c[0] / a : 0, g = a > 0 ? c[1] / a : 0, bl = a > 0 ? c[2] / a : 0;
@@ -249,11 +254,109 @@ void capture(const uint8_t* p, uint32_t pitch, uint32_t w, uint32_t h, const But
     }
 }
 
+/* One DXT5 block <-> 16 texels G,B,A,R (as above; the blocks' rows, like the
+ * RGBA8 textures', are stored bottom first). */
+void bc3_palette(const uint8_t* b, int al[8], int co[4][3])
+{
+    al[0] = b[0]; al[1] = b[1];
+    for (int i = 1; i < 7; i++)
+        al[i + 1] = b[0] > b[1] ? ((7 - i) * b[0] + i * b[1]) / 7 : i < 5 ? ((5 - i) * b[0] + i * b[1]) / 5 : i == 5 ? 0 : 255;
+    for (int k = 0; k < 2; k++) {
+        const int c = b[8 + 2 * k] | b[9 + 2 * k] << 8, r = c >> 11, g = c >> 5 & 63, l = c & 31;
+        co[k][0] = r << 3 | r >> 2; co[k][1] = g << 2 | g >> 4; co[k][2] = l << 3 | l >> 2;
+    }
+    for (int i = 0; i < 3; i++) { co[2][i] = (2 * co[0][i] + co[1][i]) / 3; co[3][i] = (co[0][i] + 2 * co[1][i]) / 3; }
+}
+
+void bc3_decode(const uint8_t* b, uint8_t* out, size_t stride)
+{
+    int al[8], co[4][3];
+    bc3_palette(b, al, co);
+    uint64_t ai = 0; for (int i = 0; i < 6; i++) ai |= (uint64_t)b[2 + i] << (8 * i);
+    for (int i = 0; i < 16; i++) {
+        uint8_t* t = out + (i / 4) * stride + (i % 4) * 4;
+        const int* c = co[b[12 + i / 4] >> (2 * (i % 4)) & 3];
+        t[0] = (uint8_t)c[1]; t[1] = (uint8_t)c[2]; t[2] = (uint8_t)al[ai >> (3 * i) & 7]; t[3] = (uint8_t)c[0];
+    }
+}
+
+void bc3_encode(const uint8_t* in, size_t stride, uint8_t* b)
+{
+    static const int kAt[3] = { 3, 0, 1 };               /* R, G, B in G,B,A,R */
+    auto px = [&](int i) { return in + (i / 4) * stride + (i % 4) * 4; };
+    int amin = 255, amax = 0, n = 0;
+    float mean[3] = { 0, 0, 0 }, cov[3][3] = { { 0 } }, axis[3] = { 1, 1, 1 };
+    for (int i = 0; i < 16; i++) {
+        const int a = px(i)[2];
+        amin = a < amin ? a : amin; amax = a > amax ? a : amax;
+        if (a) { n++; for (int k = 0; k < 3; k++) mean[k] += px(i)[kAt[k]]; }
+    }
+    for (float& m : mean) m /= n ? n : 1;
+    for (int i = 0; i < 16; i++)                         /* the colour nobody sees does not count */
+        if (px(i)[2])
+            for (int j = 0; j < 3; j++) for (int k = 0; k < 3; k++) cov[j][k] += (px(i)[kAt[j]] - mean[j]) * (px(i)[kAt[k]] - mean[k]);
+    for (int it = 0; it < 8; it++) {                     /* the line the colours lie along */
+        float v[3], l = 0;
+        for (int j = 0; j < 3; j++) { v[j] = cov[j][0] * axis[0] + cov[j][1] * axis[1] + cov[j][2] * axis[2]; l = fmaxf(l, fabsf(v[j])); }
+        if (l <= 0) break;
+        for (int j = 0; j < 3; j++) axis[j] = v[j] / l;
+    }
+    const float len = axis[0] * axis[0] + axis[1] * axis[1] + axis[2] * axis[2];
+    float lo = 0, hi = 0;
+    for (int i = 0; i < 16; i++)
+        if (px(i)[2]) {
+            float d = 0; for (int k = 0; k < 3; k++) d += (px(i)[kAt[k]] - mean[k]) * axis[k];
+            lo = fminf(lo, d / len); hi = fmaxf(hi, d / len);
+        }
+    b[0] = (uint8_t)amax; b[1] = (uint8_t)amin;
+    for (int e = 0; e < 2; e++) {
+        int q[3];
+        for (int k = 0; k < 3; k++) {
+            const float v = fminf(255.f, fmaxf(0.f, mean[k] + (e ? lo : hi) * axis[k]));
+            q[k] = (int)(v * (k == 1 ? 63 : 31) / 255.f + 0.5f);
+        }
+        const int c = q[0] << 11 | q[1] << 5 | q[2];
+        b[8 + 2 * e] = (uint8_t)c; b[9 + 2 * e] = (uint8_t)(c >> 8);
+    }
+    int al[8], co[4][3];
+    bc3_palette(b, al, co);
+    uint64_t ai = 0; uint32_t ci = 0;
+    for (int i = 0; i < 16; i++) {
+        int best = 0, bd = 1 << 30;
+        for (int k = 0; k < 8; k++) if (abs(al[k] - px(i)[2]) < bd) { bd = abs(al[k] - px(i)[2]); best = k; }
+        ai |= (uint64_t)best << (3 * i);
+        best = 0; bd = 1 << 30;
+        for (int k = 0; k < 4; k++) {
+            int d = 0; for (int j = 0; j < 3; j++) { const int x = co[k][j] - px(i)[kAt[j]]; d += x * x; }
+            if (d < bd) { bd = d; best = k; }
+        }
+        ci |= (uint32_t)best << (2 * i);
+    }
+    for (int i = 0; i < 6; i++) b[2 + i] = (uint8_t)(ai >> (8 * i));
+    for (int i = 0; i < 4; i++) b[12 + i] = (uint8_t)(ci >> (8 * i));
+}
+
 void patch(const char* key, uint8_t* p, uint32_t pitch, uint32_t w, uint32_t h, uint32_t dxgi)
 {
-    if (!s_xbox || dxgi != 28) return;
+    if (!s_xbox || (dxgi != 28 && dxgi != 77)) return;
     const ButtonIconTexture* t = find(key);
     if (!t || !load_atlas()) return;
+    if (dxgi == 77) {   /* painted unpacked; only the blocks that changed are packed again */
+        const size_t row = (size_t)w * 4;
+        std::vector<uint8_t> px(row * h), was;
+        for (uint32_t y = 0; y + 4 <= h; y += 4)
+            for (uint32_t x = 0; x + 4 <= w; x += 4) bc3_decode(p + (size_t)(y / 4) * pitch + x * 4, &px[y * row + x * 4], row);
+        was = px;
+        patch(key, px.data(), (uint32_t)row, w, h, 28);
+        for (uint32_t y = 0; y + 4 <= h; y += 4)
+            for (uint32_t x = 0; x + 4 <= w; x += 4) {
+                const size_t at = y * row + x * 4;
+                bool same = true;
+                for (int i = 0; i < 4 && same; i++) same = !memcmp(&px[at + i * row], &was[at + i * row], 16);
+                if (!same) bc3_encode(&px[at], row, p + (size_t)(y / 4) * pitch + x * 4);
+            }
+        return;
+    }
     bool kept = false;
     for (int i = 0; i < t->count; i++)          /* the crosses first, as the game drew them */
         if (t->spots[i].icon & 0x2000) {
@@ -269,8 +372,9 @@ void patch(const char* key, uint8_t* p, uint32_t pitch, uint32_t w, uint32_t h, 
             if (c.px.empty()) { s_cross_missing = true; continue; }
             paint(p, pitch, w, h, sp, Src{ c.px.data(), c.w, Box{ 0, 0, c.w, c.h } });
         } else {
-            const ButtonIconCell& ic = kIconCells[sp.icon];
-            paint(p, pitch, w, h, sp, Src{ s_atlas, s_aw, s_box[sp.icon], ic.sx, ic.sy, Box{ ic.rx, ic.ry, ic.rw, ic.rh } });
+            const int k = sp.icon & 0xFFF;     /* & 0x1000: over the picture */
+            const ButtonIconCell& ic = kIconCells[k];
+            paint(p, pitch, w, h, sp, Src{ s_atlas, s_aw, s_box[k], ic.sx, ic.sy, Box{ ic.rx, ic.ry, ic.rw, ic.rh } }, sp.icon & 0x1000);
         }
     }
     /* A texture painted earlier lacked a source seen only now: upload again. */

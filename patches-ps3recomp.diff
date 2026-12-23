@@ -2303,7 +2303,7 @@ index 246ca166..ed0a3134 100644
      u32 shader_control;       /* SET_SHADER_CONTROL (0x40 = 32-bit colour exports) */
      u32 fragment_program_addr;
 diff --git a/libs/video/rsx_d3d12_backend.c b/libs/video/rsx_d3d12_backend.c
-index 90238150..4c9e4d26 100644
+index 90238150..a53be404 100644
 --- a/libs/video/rsx_d3d12_backend.c
 +++ b/libs/video/rsx_d3d12_backend.c
 @@ -37,7 +37,7 @@
@@ -4200,7 +4200,7 @@ index 90238150..4c9e4d26 100644
 +}
 +
 +/* Texture patches (the port's button icons, port/button_icons.cpp): an
-+ * RGBA8 upload whose size g_rsx_tex_patch_shape accepts is keyed like an HD
++ * RGBA8 or BC3 upload whose size g_rsx_tex_patch_shape accepts is keyed like an HD
 + * texture and handed to g_rsx_tex_patch, which may paint into the upload
 + * bytes (rows as uploaded, `pitch` apart) before they are copied.
 + * rsx_tex_invalidate_all: upload every cached texture again at its next use
@@ -4409,7 +4409,7 @@ index 90238150..4c9e4d26 100644
 +    /* HD textures: the key of what was just decoded (see hd_init). */
 +    char hd_k[64]; int hd_hit = 0;
 +    hd_init();
-+    const int patch_shape = g_rsx_tex_patch && !dxt && dxfmt == DXGI_FORMAT_R8G8B8A8_UNORM &&
++    const int patch_shape = g_rsx_tex_patch && (dxfmt == DXGI_FORMAT_R8G8B8A8_UNORM || dxfmt == DXGI_FORMAT_BC3_UNORM) &&
 +                            g_rsx_tex_patch_shape && g_rsx_tex_patch_shape(w, h, (u32)dxfmt);
 +    if ((s_hd_dump[0] || patch_shape || hd_shape_known(w, h, (u32)dxfmt)) && !cube && w >= 8 && h >= 8 &&
 +        (dxfmt == DXGI_FORMAT_R8G8B8A8_UNORM || dxfmt == DXGI_FORMAT_BC1_UNORM ||
