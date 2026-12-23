@@ -480,6 +480,17 @@ static void diva_screenshot_tick(unsigned long long frames, bool focused)
     const int down = focused && (GetAsyncKeyState(VK_F12) & 0x8000);
     const bool pressed = (down && !was_down) || (long long)frames == at;
     was_down = down;
+    /* DIVA_SHOT_FILE=<file>: when the file appears, the next frame is saved to
+     * the path it holds (hidden test runs, which nothing can photograph). */
+    static const char* sf = getenv("DIVA_SHOT_FILE");
+    if (sf && (frames & 7) == 0) {
+        char to[MAX_PATH] = "";
+        if (FILE* f = fopen(sf, "r")) {
+            if (fgets(to, sizeof to, f)) to[strcspn(to, "\r\n")] = 0;
+            fclose(f); remove(sf);
+            if (to[0]) rsx_d3d12_request_screenshot(to);
+        }
+    }
     if (!pressed) return;
     char dir[MAX_PATH];
     DWORD n = GetEnvironmentVariableA("DIVA_SETTINGS", dir, MAX_PATH);

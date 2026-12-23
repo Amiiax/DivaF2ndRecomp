@@ -1065,6 +1065,13 @@ static void track_window_pos(double t)
     swprintf(v, 16, L"%ld", r.top);  WritePrivateProfileStringW(L"Options", L"WindowY", v, s_ini);
 }
 
+/* PS3_WINDOW_HIDDEN=1 (unattended tests): nothing of the port is shown. */
+static bool hidden_run(void)
+{
+    static const char* e = getenv("PS3_WINDOW_HIDDEN");
+    return e && *e && *e != '0';
+}
+
 static void open_menu(void)
 {
     if (s_open && !s_closing) return;
@@ -1075,9 +1082,12 @@ static void open_menu(void)
     s_anim_t0 = now_ms(); s_tab_t0 = -1e9;
     s_prev_btn = cellPad_menu_buttons();   /* a button already held does not act */
     g_pad_suppress = 1;
-    ShowWindow(s_menu, SW_SHOW);
-    const BOOL fg = SetForegroundWindow(s_menu);
-    SetFocus(s_menu);
+    BOOL fg = FALSE;
+    if (!hidden_run()) {
+        ShowWindow(s_menu, SW_SHOW);
+        fg = SetForegroundWindow(s_menu);
+        SetFocus(s_menu);
+    }
     /* What a menu that opened but was not seen would need to be explained. */
     RECT cr = {}; GetClientRect(s_game, &cr);
     printf("[options] menu opened: game %ldx%ld visible=%d iconic=%d fullscreen=%d foreground=%d menu-visible=%d\n",
@@ -1279,7 +1289,7 @@ static DWORD WINAPI menu_thread(LPVOID)
                 s_open = s_closing = false;
                 ShowWindow(s_menu, SW_HIDE);
                 s_release_wait = true;
-                SetForegroundWindow(s_game);
+                if (!hidden_run()) SetForegroundWindow(s_game);
                 if (s_pick) pick_end();
             } else if (visible) {
                 draw_menu(W, H, t);
@@ -1305,7 +1315,7 @@ static DWORD WINAPI menu_thread(LPVOID)
 
         /* Paused only with the window in the background (option). The menu
          * itself does not pause: volume and other changes are heard live. */
-        g_ps3_paused = s_opt.pause_bg && !game_focused();
+        g_ps3_paused = s_opt.pause_bg && !hidden_run() && !game_focused();
         diva_button_icons_tick();
 
         /* FPS counter: top-left of the game, refreshed twice a second. */
