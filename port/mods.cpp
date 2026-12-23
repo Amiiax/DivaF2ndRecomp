@@ -568,7 +568,7 @@ extern "C" void diva_mods_init(const char* root, const char* rom)
         const Lang& lg = kLangs[lang - 1];
         /* Each file of the game the translation changes, and how. */
         struct LangFile { const char* entry; bool (*make)(std::vector<uint8_t>&, const char*, size_t); };
-        static const LangFile kFiles[] = {   /* after the first: French only (no names in the others yet) */
+        static const LangFile kFiles[] = {   /* the last two: French only (pictures) */
             { "str_array_en.str", translate_strings },   /* menus */
             { "gm_module_tbl.farc", translate_names },   /* module names */
             { "gm_customize_item_tbl.farc", translate_names },
@@ -576,7 +576,7 @@ extern "C" void diva_mods_init(const char* root, const char* rom)
             { "spr_gam_pv700.farc", translate_board },   /* tutorial blackboard */
             { "spr_gam_pv741.farc", translate_board },   /* ... and the EXTREME one */
         };
-        const size_t kAll = sizeof kFiles / sizeof kFiles[0], nfiles = lang == 1 ? kAll : 1;
+        const size_t kAll = sizeof kFiles / sizeof kFiles[0], nfiles = lang == 1 ? kAll : 4;
         const std::string cache = dir + "\\.cache", sigf = cache + "\\lang_" + lg.code + ".sig";
         auto out_of = [&](const LangFile& lf) { return cache + "\\" + lg.code + "_" + lf.entry; };
         uint32_t hash = 2166136261u;   /* FNV-1a of the translation: rebuilt when it changes */

@@ -1173,3 +1173,1004 @@
 90000433	in tutto.
 90000435	Somma 860 note in combo qui
 90000436	in tutto.
+40000000	Forse è ora di rinnovare un po'.
+40000001	Ti dispiace se mi cambio?
+40000002	Posso cambiare canale?
+40000003	Posso cambiare musica?
+40000004	Ehi, giochiamo a qualcosa!
+40000005	Grazie, ma per ora sono a posto.
+40000006	Ancora questo? Mi sa che ne ho abbastanza.
+40000007	Smettila!
+40000008	Dai, adesso basta!
+40000009	Basta così!
+40000010	No, no e no!
+40000011	Non adesso, va bene?
+40000012	Ehm...
+40000013	Ehm... Magari dopo.
+40000014	No, no e no!
+40000015	Uffa! Non... non ne posso più!
+40000016	Allora, ehm...
+40000017	Grazie!
+40000018	Ehi...
+40000019	Ehi, ehi...
+40000020	Stiamo un po' insieme!
+40000021	Va bene?
+40000022	Davvero!?
+40000023	Che bello!
+40000024	Eheh!
+40000025	Sai...
+40000026	Ehm...
+40000027	Volevo solo dirti...
+40000028	Restiamo sempre insieme.
+40000029	Promettimelo, va bene?
+40000030	Ottimo! Così si fa!
+40000031	Perfetto! Continua così!
+40000032	Continua così! Si va!
+40000033	Bene!
+40000034	Ce l'hai fatta!
+40000035	Ahi ahi...
+40000100	Ehi, rinnoviamo questo posto!
+40000101	Voglio cambiarmi!
+40000102	Posso cambiare canale?
+40000103	Ascoltiamo qualcos'altro!
+40000104	Ehi, giochiamo a qualcosa!
+40000105	Adesso sono a posto. Dopo, va bene?
+40000106	Ancora? No, grazie.
+40000107	Ehi!
+40000108	Basta, abbiamo finito!
+40000109	Finito!
+40000110	No, no, no! Smettila!
+40000111	Ok, ok, basta così...
+40000112	Eh...
+40000113	Mmm... Magari dopo, ok?
+40000114	No, no e no!
+40000115	Ma dai! ...Che ti prende!?
+40000116	Ehm...
+40000117	Grazie.
+40000118	Ehi ehi...
+40000119	C'è nessunooo?
+40000120	Stiamo insieme!
+40000121	Ok?
+40000122	Davvero!?
+40000123	Sei il massimo!
+40000124	Eheh!
+40000125	Ehi!
+40000126	Ehm...
+40000127	Allora...
+40000128	Non voglio che tu te ne vada, ok?
+40000129	Promettimi che resti!
+40000130	Evviva! Continua così!
+40000131	Forte! Bravissimi!
+40000132	Niente male! Avanti!
+40000133	Ottimo!
+40000134	Evviva!
+40000135	Uffa...
+40000200	Che ne dici di rinnovare un po'?
+40000201	Voglio togliermi questi vestiti.
+40000202	Cambio canale, ok?
+40000203	Ehi, cambiamo musica!
+40000204	Ehi, giochiamo a qualcosa!
+40000205	Grazie di tutto, ma per ora basta così.
+40000206	Ancora questo? Grazie, ma... insomma.
+40000207	Ehi!
+40000208	Ehi, ehi, ehi. Basta così.
+40000209	Eee... ora puoi smettere.
+40000210	Ferma, ferma, ferma!
+40000211	Ma dai...
+40000212	*sospiro*
+40000213	Eh... Ripassa più tardi.
+40000214	Ferma, ferma, ferma!
+40000215	Ehi! ...Che problema hai!?
+40000216	E-Ehi...
+40000217	Allora, eh...
+40000218	Grazie.
+40000219	Eheh.
+40000220	Beccati questo!
+40000221	Su, su...
+40000222	Mh!
+40000223	Grazie! Continua così!
+40000230	Ottimo! Rifacciamolo!
+40000231	Bel colpo! Continua così!
+40000232	Niente male! Si va!
+40000233	Forte!
+40000234	Impressionante!
+40000235	Oh, no...
+40000300	Credo sia ora di rinnovare.
+40000301	Ti dispiace se mi cambio?
+40000302	Posso cambiare canale?
+40000303	Vorrei cambiare musica.
+40000304	Ti va di giocare a qualcosa?
+40000305	Apprezzo il pensiero, ma per ora basta così.
+40000306	Ancora questo? Lascia perdere.
+40000307	Ehi, tu!
+40000308	Ferma! Ora basta.
+40000309	Su, su, non esageriamo.
+40000310	Inaccettabile!
+40000311	Non è il momento migliore...
+40000312	Mmm...
+40000313	Mmm... Possiamo fare dopo?
+40000314	Inaccettabile!
+40000315	No! ...Non ci posso credere!
+40000316	Ehi, ehm...
+40000317	Grazie.
+40000318	Eh, eh.
+40000319	Allora...
+40000320	Dovremmo stare un po' insieme.
+40000321	Va bene?
+40000322	Oh, ma dai!
+40000323	Mi rendi così felice!
+40000324	Eh, eh.
+40000325	Ehi!
+40000326	Senti...
+40000327	Ehm...
+40000328	Staremo sempre insieme, vero?
+40000329	Promettimelo!
+40000330	Meraviglioso! Un altro giro!
+40000331	Bene! Continua così!
+40000332	Non arrenderti!
+40000333	Sì!
+40000334	Ottimo lavoro!
+40000335	No...
+40000400	Facciamo qualche lavoretto.
+40000401	Ho voglia di mettermi altro!
+40000402	Adesso cambio canale.
+40000403	Va bene se cambio musica?
+40000404	Ok, giochiamo a qualcosa!
+40000405	Grazie, ma per adesso basta così.
+40000406	Ancora questo, eh? No, grazie mille.
+40000407	Ehi, tu!
+40000408	Ferma! Basta così.
+40000409	Adesso basta!
+40000410	Basta! Quando è troppo è troppo!
+40000411	Non è il momento migliore...
+40000412	Ehm...
+40000413	Ehm... Ne riparliamo dopo, ok?
+40000414	Basta! Quando è troppo è troppo!
+40000415	Ok, basta. Sei impossibile.
+40000416	C-Ciao.
+40000417	Ehm...
+40000418	Grazie.
+40000419	Eh eh eh.
+40000420	Hmpf!
+40000421	Ecco fatto.
+40000422	Mh!
+40000423	Conto su di te!
+40000430	Fantastico! Vai, vai!
+40000431	Bene! Continua così!
+40000432	Non mollare! Prossimo giro!
+40000433	Bene!
+40000434	Niente male!
+40000435	Oh cielo...
+40000500	Questo posto ha bisogno di una rinfrescata.
+40000501	Ti dispiace se mi metto qualcos'altro?
+40000502	Cambio canale, d'accordo?
+40000503	Posso mettere un'altra canzone?
+40000504	Ehi, giochiamo a qualcosa!
+40000505	Per ora sono a posto. Magari dopo?
+40000506	Ancora...? Non me ne servono altri.
+40000507	Ehi, piano!
+40000508	Ok, basta così!
+40000509	Direi che abbiamo finito, ok?
+40000510	Smettila! Sono stufa!
+40000511	Non è un buon momento.
+40000512	Andiamo...
+40000513	Mmm... Un po' più tardi?
+40000514	Smettila! Sono stufa!
+40000515	Santo cielo! ...Adesso non ti reggo proprio!
+40000516	Ehmm...
+40000517	Grazie.
+40000518	Ehi...
+40000519	Ehi... Ascolta!
+40000520	Dovremmo passare del tempo insieme!
+40000521	Va bene?
+40000522	Eh, eh!
+40000523	Fantastico!
+40000524	Eheh!
+40000525	Ehi!
+40000526	Allora, ehm...
+40000527	Senti...
+40000528	Ci sarai sempre per me, vero?
+40000529	Promettimelo!
+40000530	Va alla grande! Avanti!
+40000531	Perfetto! Rifacciamolo!
+40000532	Fammi vedere cosa sai fare! Via!
+40000533	Evviva!
+40000534	Bene!
+40000535	Oh, santo cielo...
+70000000	Grande debutto
+70000001	Benvenuti in DIVA!
+70000002	La terra dell'EXTREME
+70000003	Iniziazione
+70000004	Livello principiante
+70000005	Livello intermedio
+70000006	Livello avanzato
+70000007	Livello professionista
+70000008	Il mio primo perfetto
+70000009	Il mio idolo
+70000010	Il nostro idolo
+70000011	L'idolo di tutti
+70000012	Idolo mondiale
+70000013	Idolo galattico
+70000014	Idolo dell'universo
+70000015	Idolo del multiverso
+70000016	Regia generale
+70000017	Pura tecnica
+70000018	Sotto i riflettori
+70000019	Cinefilo esigente
+70000020	Il mio primo DROP OUT
+70000021	Ahi, per un pelo!
+70000027	Il seguito di Meiko
+70000028	Presentazione del gruppo
+70000029	Mania dei moduli
+70000030	Giocatore incallito
+70000031	Quasi impeccabile
+70000032	Sul filo del rasoio
+70000033	SAFE, finalmente
+70000034	39 GET!
+70000035	Sfidante
+70000036	Riflessi pronti
+70000037	Sangue freddo
+70000038	Occhio d'aquila
+70000039	Precisione millimetrica
+70000040	Unisci i puntini
+70000041	Maestro degli sblocchi
+70000042	Spettacolo su misura
+70000043	Occhio da editor
+70000044	Mi piace!
+70000045	Permesso!
+70000046	Migliore amico di Miku
+70000047	Migliore amico di Rin
+70000048	Migliore amico di Len
+70000049	Migliore amico di Luka
+70000050	Migliore amico di Kaito
+70000051	Migliore amico di Meiko
+70000052	Zona di comfort
+70000053	La quiete dopo la tempesta
+70000054	Il più richiesto
+70000055	Batti batti le manine
+70000056	A tempo di musica
+70000057	Maestro d'arredo
+70000058	Passione per la moda
+70000059	Capitan Generosità
+70000060	Buon appetito!
+70000061	Buongiorno!
+70000062	Audiofilo
+70000063	Appassionato di cinema
+70000064	Critico d'arte
+70000065	Mira infallibile
+70000066	Editor alle prime armi
+70000067	P come produttore
+70000068	Scaletta
+70000069	Fotografo
+70000070	Presenza nella comunità
+70000071	La compagnia
+70000072	L'armadio di Miku
+70000073	Il baule di Rin
+70000074	L'armadietto di Len
+70000075	Il comò di Luka
+70000076	Il guardaroba di Kaito
+70000077	Il boudoir di Meiko
+70000078	Collezionista di moduli
+70000079	Maestro degli abbinamenti
+70000080	A fior di skin
+70000081	Maestro dei moduli
+70000082	Personalizziamo tutto!
+70000083	Tutte le skin
+70000084	Camera con vista
+70000085	Mania dei mobili
+70000086	Re degli accessori
+70000087	Pioggia di regali
+70000088	Organizzatore di eventi
+70000089	Grande galleria
+70000090	Benestante
+70000091	Miku piena di soldi
+70000092	Il banco salta
+70000093	Vita da ricchi e Miku
+70000094	Un giorno della vita
+70000095	Scorpacciata di DIVA!
+70000096	Ehi, hai vinto!
+70000097	Fama
+70000098	Maestro dei titoli
+70010016	Riesci nel Chance Time e completa
+70010017	Completa le Technical Zone di tutte
+70010019	Guarda i video di tutte le canzoni.
+70010026	Completa 100 canzoni con Kaito.
+70010027	Completa 100 canzoni con Meiko.
+70010028	Usa una volta ogni personaggio nel
+70010030	Gioca 500 volte al gioco musicale.
+70010031	Completa con un solo SAFE.
+70010032	Completa 39 volte con 1 SAFE.
+70010033	Completa una canzone con un SAFE
+70010035	Gioca con tre oggetti sfida
+70010036	Completa tutte le canzoni con
+70010037	Completa tutte le canzoni con Chaos
+70010038	Completa tutte le canzoni con
+70010039	Completa tutte le canzoni con Cool
+70010040	Completa tutte le canzoni con
+70010041	Sblocca tutto quello che c'è nella
+70010046	Porta al massimo l'affinità con
+70010047	Porta al massimo l'affinità con
+70010048	Porta al massimo l'affinità con
+70010049	Porta al massimo l'affinità con
+70010050	Porta al massimo l'affinità con
+70010051	Porta al massimo l'affinità con
+70010052	Attiva la febbre toccando un
+70010053	Tira su un personaggio di pessimo
+70010055	Completa Patty Cake.
+70010056	Completa Patty Cake senza nessun
+70010058	Cambia modulo 10 volte in tutto.
+70010060	Usa il timer da cucina per almeno 3
+70010061	Usa la sveglia e spegni l'allarme.
+70010062	Cambia la musica di una stanza con
+70010064	Mostra un'immagine della galleria
+70010065	Fai almeno 3 900 000 punti nei
+70010070	Scarica un Edit dalla classifica
+70010071	Aggiungi 10 profili al tuo elenco.
+70010072	Ottieni tutti i moduli di Hatsune
+70010073	Ottieni tutti i moduli di Kagamine
+70010074	Ottieni tutti i moduli di Kagamine
+70010075	Ottieni tutti i moduli di Megurine
+70010079	Raccogli 51 oggetti di
+70010082	Raccogli tutti gli oggetti di
+70010089	Raccogli tutte le illustrazioni
+70010090	Raccogli 100 000 Diva Points in
+70010091	Raccogli 1 000 000 Diva Points in
+70010092	Raccogli 10 000 000 Diva Points in
+70010093	Raccogli 99 999 999 Diva Points in
+70010094	Gioca per più di 24 ore in tutto.
+70010095	Gioca per più di 100 ore in tutto.
+70020016	tutte le canzoni.
+70020017	le canzoni.
+70020019	 
+70020026	 
+70020027	 
+70020028	gioco musicale.
+70020030	 
+70020032	 
+70020033	sull'ultima nota.
+70020035	insieme.
+70020036	Stealthy Target.
+70020037	Storm.
+70020038	Overclocker.
+70020039	Perfectionist+.
+70020040	Nanotargetter.
+70020041	schermata degli sblocchi.
+70020046	Hatsune Miku.
+70020047	Kagamine Rin.
+70020048	Kagamine Len.
+70020049	Megurine Luka.
+70020050	Kaito.
+70020051	Meiko.
+70020052	personaggio.
+70020053	umore.
+70020056	errore.
+70020058	 
+70020060	minuti.
+70020061	 
+70020062	il jukebox.
+70020064	su un monitor.
+70020065	titoli di coda.
+70020070	degli Edit.
+70020071	 
+70020072	Miku.
+70020073	Rin.
+70020074	Len.
+70020075	Luka.
+70020079	personalizzazione.
+70020082	personalizzazione.
+70020089	della galleria.
+70020090	tutto.
+70020091	tutto.
+70020092	tutto.
+70020093	tutto.
+70020094	 
+70020095	 
+70030016	 
+70030017	 
+70030028	 
+70030036	 
+70030037	 
+70030038	 
+70030039	 
+70030040	 
+70030052	 
+70030070	 
+1000110	I dati di sistema sono stati eliminati. Il salvataggio\nautomatico è disattivato. Per riattivarlo, salva da\n"Salva" nel menu "Other".
+1000112	Salvataggio non riuscito. Impossibile creare i tre\nspazi per i dati di sistema.
+1000114	Brano non trovato. È stato tolto dall'elenco.
+1000118	Nessun salvataggio trovato.
+1100048	Questi dati sono stati eliminati.
+1100049	Salva Edit
+1100050	Elimina Edit
+1100051	Elimina dati
+1100052	Impossibile ottenere i dati.
+1100053	(Eliminato)
+1100064	Eliminazione dell'Edit...
+1100065	Impossibile\neliminare l'Edit.
+1100067	Edit\neliminato.
+1100068	Bisogna salvare i dati di sistema.\nVuoi continuare?
+1100124	I dati di sistema verranno salvati.\nVa bene?
+1100138	Eliminare questi dati?
+1100139	Sovrascrivere i dati?
+1100141	Questo brano è troppo grande\nper essere importato.
+1100142	Spazio insufficiente!
+1200000	Copiare\nl'ultima posizione?
+1200001	Ripristinare\nl'angolo della telecamera?
+1200002	Le impostazioni dell'animazione\nverranno adattate.
+1200003	Non puoi eliminare un'animazione\nmentre usi uno strumento.
+1200004	Non puoi copiare un'animazione\nmentre usi uno strumento.
+1200005	Non puoi spostare un'animazione\nmentre usi uno strumento.
+1200006	Non puoi modificare un'animazione\nmentre usi uno strumento.
+1200007	Non puoi impostare un'animazione\nmentre usi uno strumento.
+1200008	Scegli dove copiare\nquesto Edit.
+1200009	Edit caricato.
+1200010	Impossibile copiare l'Edit.
+1200011	Copia dell'Edit annullata.
+1200012	Impossibile caricare l'Edit.
+1200013	Caricamento dell'Edit annullato.
+1200014	Impossibile eliminare l'Edit.
+1200015	Eliminazione dell'Edit annullata.
+1200016	Questo Edit ha una password.\nInseriscila.\nPremi  per annullare e\ntornare al menu Edit.
+1200017	Password errata!\nPremi  per annullare e\ntornare al menu Edit.
+1200018	Password errata!\nRitorno al menu Edit.
+1200019	Questo Edit ha una password.\nInseriscila.\nPremi  per annullare e\ntornare alle opzioni.
+1200020	Password errata!\nPremi  per annullare e\ntornare alle opzioni.
+1200021	Password errata!\nRitorno alle opzioni.
+1200022	Password accettata
+1200023	Premi  per far partire il brano.\nPremi  a tempo per\n30 secondi per calcolare\nla media dei BPM.
+1200024	Le note da questa battuta in poi verranno\neliminate e si passerà al tempo reale.\nSe i BPM non corrispondono, canzone e note\npotrebbero non essere sincronizzate.\nNota: in tempo reale non potrai annullare\nle modifiche con "Annulla".
+1200025	Le note nel ciclo verranno eliminate\ne si passerà al tempo reale.\nSe i BPM non corrispondono, canzone e note\npotrebbero non essere sincronizzate.\nNota: in tempo reale non potrai annullare\nle modifiche con "Annulla".
+1200026	Spazio per gli oggetti\nesaurito.
+1200027	Non puoi mettere altre Technical\nZone. Per aggiungerne una,\neliminane un'altra.
+1200028	Non puoi mettere qui una\nTechnical Zone: è troppo vicina\na un'altra.
+1200030	Alcuni dati sono stati sostituiti\nperché non possiedi il\ncontenuto corrispondente.
+1200031	Il video è troppo grande.\nCambia modulo o palco\nper liberare spazio.
+1200032	Nessun dato trovato.
+1200033	Il ciclo è troppo corto.
+1200034	Imposta l'inizio.
+1200035	Imposta la fine.
+1200036	Imposta l'intervallo.
+1200037	Cambia la durata.
+1200038	Non puoi aggiungere altro testo.
+1200039	Il video è troppo grande per continuare.\nRiducine le dimensioni.
+1200040	Caricando perderai tutte le\nmodifiche non salvate.\nVuoi continuare?
+1200041	Verranno incluse solo le note\ncreate finora. Va bene?
+1200042	Nessun ciclo impostato. Premi \nper regolarlo dal menu.
+1200043	Il ciclo è troppo corto: deve durare\nalmeno un quarto.
+1200044	Scegli la modalità di modifica\nIl contenuto è lo stesso in entrambe.
+1200045	Scegli un intervallo già pronto\ne premi .
+1200046	Scegli un intervallo\ne premi .
+1200052	La miniatura del titolo verrà\nsostituita. Va bene?
+1200053	Miniatura creata.\nLa trovi in "Dati del brano",\nnelle opzioni.
+1200054	La miniatura verrà eliminata.\nVa bene?
+1200055	Imposta l'intervallo di modifica.
+1200056	La terzina non sta bene qui.\nSpostala.
+1200057	Impossibile eliminare la nota.\n\nSposta le note vicine in modo\nche quelle collegate distino al\nmassimo 4 battiti tra loro,\npoi riprova.
+1200058	Origine della musica dell'Edit
+1200059	Nessun dato sull'origine.\nInseriscili nelle opzioni.
+1200060	La musica dell'Edit è stata\nsostituita perché non hai\nil brano originale.
+1200061	Usa altezze reali
+1200062	Usa la stessa altezza
+1200063	: Inserisci nota
+1200064	: Indietro
+1300002	Ecco una breve guida\nagli sblocchi.
+1300003	Ecco una breve guida\na Edit Play.
+1300008	Ecco una breve guida\nalle richieste\ndei personaggi.
+1300010	Ecco una breve guida\nper comunicare con\ni personaggi.
+1300016	Ecco una breve guida\nalla schermata di modifica.
+1300017	Ecco una breve guida\nalla modalità semplice.
+1300018	Ecco una breve guida\na Mikudayo.
+1300019	Ecco una breve guida\nalla personalizzazione.
+1300020	Ecco una breve guida\nalla posizione dei personaggi.
+1300021	Ecco una breve guida\nalle animazioni.
+1300022	Ecco una breve guida\nalle telecamere.
+1300023	Ecco una breve guida\nalle note.
+1300024	Ecco una breve guida\nalle opzioni degli Edit.
+1300026	Ecco una breve guida\nai ritratti.
+1300027	Ecco una breve guida\nal Photo Studio.
+1300028	Ecco una breve guida\nalla scelta delle canzoni.
+1300030	Ecco una breve guida\nal Live Studio.
+1400021	Caricamento non riuscito.\nScegli un'immagine JPG o PNG da\n256x256 a 1920x1080 e di\n10MB al massimo.
+1500007	Spazio insufficiente. Togli\nqualcosa dalla playlist.
+1600000	Caricamento non riuscito.\nScegli un'immagine JPG o PNG da\n256x256 a 1920x1080 e di\n10MB al massimo.
+1600006	Impossibile salvare l'immagine.\nLibera un po' di spazio.
+1700000	Non puoi usare i salvataggi di un altro utente.
+1700013	Impossibile salvare\n%s.\nAnnullare il salvataggio?
+1700014	Impossibile caricare\n%s.\nAnnullare il caricamento?
+1800003	Installazione in annullamento. Attendi.
+1800004	Installazione in corso. Non chiudere il gioco.
+1800007	Impossibile installare i dati di gioco.
+1800008	I dati di gioco sono già installati.
+2000016	Regola il tempo delle\n\nicone per compensare il\n\nritardo della TV. Vale\n\nsolo per Edit Play.
+2000033	La regolazione per il ritardo\ndello schermo è stata calcolata.\nSe colpisci tutte e tre le note,\nil tempo è giusto.
+2000041	Scegli tra la traduzione\n\nin inglese e il testo\n\ngiapponese in romaji.\n\nAlcune canzoni non hanno\n\nla traduzione.
+6000031	Puoi scrivere un commento.
+6080011	Questo spazio è vuoto e non può essere caricato.\nQuando inizi una nuova partita, salvala qui.
+60000002	Bisogna salvare i dati di sistema.\nContinuare?
+60001019	Tornare alla scelta delle canzoni?
+60006015	Eliminato.
+60008305	Puoi scrivere un commento.
+60010010	Salvataggio...
+60010011	Attendi.
+60020044	Nessun risultato.
+60020049	Nessun Edit.
+3000201	Qui trovi i moduli e gli oggetti che puoi sbloccare\ngiocando al gioco musicale.
+3000202	Le condizioni del brano si completano giocando la canzone\nscelta. Quelle comuni contano per tutte le canzoni che\ngiochi.
+3000203	Se il nome di un oggetto è bianco, l'hai già sbloccato.\nSe è grigio, selezionalo con il cursore per vedere la\ncondizione.
+3000204	Quando sblocchi un oggetto, appaiono le condizioni di\nquelli sopra e sotto. Poi potrai comprarlo nel negozio!
+3000301	Qui puoi giocare gli Edit che hai creato o ricevuto. Per\neliminare quelli che non vuoi più, vai nella modalità\nEdit.
+3000302	Segna i tuoi Edit preferiti con un cuore! Scegli un Edit\ne premi .
+3000303	Nella scheda dei preferiti vedi solo gli Edit che hai\nsegnato.
+3000401	Qui puoi cambiare i moduli dei personaggi e la skin del\ngioco musicale. Nel negozio trovi tanti stili diversi!
+3000402	Ogni personaggio ha i suoi moduli, e puoi scambiare i\npersonaggi nella scelta della parte. Quando li sblocchi,\npuoi usare anche i moduli consigliati per la canzone!
+3000403	In alcune canzoni ci sono ospiti speciali. Se soddisfi\ncerte condizioni, puoi cambiare anche i loro moduli.
+3000404	Scegli moduli e oggetti e che la festa cominci! Con \nazzeri la personalizzazione. Nelle impostazioni dei\nmoduli puoi salvare e caricare i tuoi completi preferiti.
+3000701	Nella DIVA Room vivono Miku e i suoi amici.
+3000702	Premi  per aprire il menu della stanza. Con "Rinnova"\npuoi cambiare il tema e sistemare mobili e oggetti.
+3000703	Alcuni oggetti nella stanza fanno reagire il personaggio.\nIn "Eventi oggetti" trovi l'elenco di questi eventi.
+3000704	Con "Regali" puoi fare un regalo al personaggio! Ognuno\nreagisce in modo diverso secondo il tipo e il numero di\nregali.
+3000705	In "Apparecchi" puoi giocare con oggetti che hanno\nfunzioni speciali.
+3000706	Quando un personaggio è di ottimo umore, potrebbe\nchiederti qualcosa. Se vedi un'icona speciale sopra la\nsua testa, avvicinati per scoprire cosa vuole!
+3000707	Se accetti la richiesta di un personaggio, ti vorrà più\nbene. Ascoltalo!
+3000801	Quando un personaggio è di ottimo umore, potrebbe\nchiederti qualcosa. Se vedi un'icona speciale sopra la\nsua testa, avvicinati per scoprire cosa vuole!
+3000802	Se accetti la richiesta di un personaggio, ti vorrà più\nbene. Ascoltalo!
+3000901	Con "Rinnova" puoi sistemare la stanza come ti pare.\nScegli un oggetto e premi  per metterlo al suo posto!
+3000902	"Cambia set" cambia tutti i mobili in una volta. Se non\nhai mobili, ovviamente, non serve a niente!
+3000903	Per sistemare un oggetto, scegli il posto e premi .\nPuoi anche cambiarlo o toglierlo. Libera la fantasia!
+3001101	Ti va di ascoltare una canzone? Scegli un brano e via!
+3001102	Con le playlist crei i tuoi album personali. Scegli "Crea\nnuova playlist" per aggiungerne una a sinistra.
+3001103	Scegli una playlist e premi  per aprire il menu:\nmodificare, rinominare, riordinare o eliminare.
+3001104	Modifica la playlist e scegli "Aggiungi" per inserire una\ncanzone: una del gioco con il video, o un tuo MP3.
+3001105	Nell'elenco a destra puoi riordinare o eliminare i brani.\nQuando "Spazio usato" arriva al 100% non ce ne stanno\naltri. Lo spazio è comune a tutte le playlist.
+3001106	Aggiungi brani e ascolta la tua playlist! Puoi ripeterla\no mescolarla. Con "Stanza" su "ON" suonerà nella DIVA\nRoom.
+3001201	Vuoi guardare un video? Scegline uno!
+3001202	Puoi fare una playlist con i tuoi video preferiti. Scegli\n"Crea nuova playlist" per aggiungerne una a sinistra.
+3001203	Scegli una playlist e premi  per aprire il menu:\nmodificare, rinominare, riordinare o eliminare.
+3001204	Modifica la playlist e scegli "Aggiungi" per inserire una\ncanzone del gioco. Dal menu a destra puoi\npersonalizzarla, attivare l'evento bonus, riordinarla o\neliminarla.
+3001205	"Evento bonus" decide se mostrare l'evento bonus del\nvideo. Ricorda: tutte le playlist insieme non possono\nsuperare il 100% indicato in alto a destra.
+3001206	Prova la tua playlist! Puoi ripeterla o mescolarla. I\nmoduli sono quelli del gioco musicale. Cambia brano con i\ntasti direzionali e premi START per uscire.
+3001301	Qui puoi vedere a schermo intero le illustrazioni e il\nfilmato di apertura.
+3001302	Premi  per aprire il menu. Puoi mettere immagini sul\nmonitor della stanza o scegliere quelle dei caricamenti.
+3001303	Premi  per aggiungere o togliere un'immagine dai\ncaricamenti. Puoi anche mostrarla sul monitor della DIVA\nRoom.
+3001304	E puoi usare anche le tue immagini personali.
+3001305	Le immagini devono essere tra 256x256 e 1920x1080, di\n10MB al massimo, in JPEG o PNG. I JPEG progressivi e i\nPNG interlacciati non funzionano.
+3001401	Stai per creare il tuo Edit! Puoi montare i tuoi video e\npiazzare le note e le ☆ che appaiono nel gioco.
+3001402	Partiamo dalle basi. Scegli "Crea nuovi dati", poi la\nmodalità semplice, ideale per cominciare, o quella\nnormale, se hai già esperienza.
+3001403	Per la musica puoi usare le canzoni del gioco o i tuoi\nMP3. Cambia scheda per trovare quella che ti piace.
+3001404	Ora imposta i BPM e il tempo della canzone. Se è del\ngioco sono già giusti. Se è un MP3, devi inserirli tu.
+3001405	Poi scegli un palco per il tuo video. Niente paura: BPM,\ntempo, moduli e palco si possono cambiare anche dopo.
+3001406	Il passo dopo è scegliere moduli e oggetti. Un Edit può\navere fino a tre personaggi. Fatto questo, si comincia!
+3001407	Questa è la schermata di modifica. Le impostazioni sono\ndivise in righe: scegline una con su e giù, e spostati\nnel tempo con sinistra e destra.
+3001408	Sulla linea del tempo imposti posizione, animazioni ed\nespressioni dei personaggi e muovi la telecamera. Puoi\nanche cambiare sfondo e aggiungere effetti e testo.
+3001409	Nella riga "Note" piazzi le note del gioco e il loro\ntempo, più il Chance Time e le Technical Zone. Nella\nprima battuta non si può mettere niente.
+3001410	Mentre modifichi puoi vedere un'anteprima, il video\nintero o fare una prova. Conviene controllare un pezzo\nalla volta. Si comincia!
+3001501	Qui imposti i BPM e il tempo. I BPM sono i battiti al\nminuto, cioè la velocità della canzone. Puoi scriverli o\nfarli calcolare.
+3001502	Per calcolare i BPM, premi  per far partire il brano e\npoi  a tempo di musica.
+3001601	Nella modalità Edit metti riquadri e icone sulla linea\ndel tempo per creare video e note. Scegli una riga a\nsinistra e comincia ad aggiungere.
+3001602	Cambia riga con su e giù e sposta la barra rossa a\nsinistra e a destra. Con la levetta destra fai lo zoom.
+3001603	Se allontani la vista, vedi tutto a colpo d'occhio. Le\nbarre diventano grigie e non si può modificare niente.\nAvvicinala per continuare.
+3001604	Modifica il video cambiando le righe di personaggi,\npalco, effetti e testo.
+3001605	Scegliendo la riga di un personaggio (1P, 2P...) appaiono\naltre impostazioni, come animazioni ed espressioni.
+3001606	Premi  su una riga per aprire il suo menu. Scegli\nun'icona o un riquadro già messo per cambiarne le\nimpostazioni o la durata.
+3001607	Nella riga "Note" crei le note del gioco. Con "Inserisci\nnote" decidi quali e quando, con "Posiziona note" dove\nappaiono.
+3001608	In alto a destra vedi lo spazio usato dal video e dagli\noggetti. Non superare il limite!
+3001610	Premi  per vedere un'anteprima. Con  apri il menu\nper eliminare icone e riquadri. "Annulla" torna indietro,\nma attenzione quando elimini.
+3001611	Premi START nella schermata principale per aprire le\nopzioni: salvare, cambiare moduli o fare una prova.
+3001701	La modalità semplice ha già dei dati pronti! Sposta la\nbarra rossa per modificarli. Riquadri e icone ci sono\ngià: prova altre animazioni e altri palchi.
+3001702	Ogni elemento apre il suo menu, dove puoi cambiare\nimpostazioni, durata e altro. Crea un video con il tuo\nstile!
+3001703	Nella riga "Note" crei le note del gioco. Usa "Inserisci\nnote" e "Posiziona note" per decidere quando e dove\nappaiono.
+3001704	Quando ci hai preso la mano, usa le opzioni per scegliere\nquali righe mostrare. E ora, crea un video fantastico!
+3001801	Il modulo Mikudayo è un caso speciale: non può indossare\noggetti né tenere niente in mano. Per cambiarlo, scegline\nun altro in "Personalizza".
+3001901	Qui puoi mostrare o nascondere gli oggetti dei\npersonaggi, come cappelli e occhiali: per testa, viso,\npetto e schiena.
+3001902	In "Personalizza", nelle opzioni, scegli il vestito del\npersonaggio. Un modulo appare nell'anteprima solo se lo\nimposti nella sua riga.
+3002001	In questa riga imposti la posizione del personaggio: il\npunto, l'altezza e la direzione in cui guarda.
+3002002	Per far muovere un personaggio, imposta una posizione\niniziale e una finale. Se sono uguali, resta fermo.
+3002101	Scegli un'animazione dall'elenco. Puoi cambiare la\nvelocità, il punto iniziale e le transizioni (ON o OFF).
+3002201	Qui imposti la posizione della telecamera e il punto\ninquadrato, e in "Cambia impostazioni" il percorso. Per\nmuoverla, metti fino a sei chiavi per riquadro.
+3002301	Premi due volte lo stesso tasto per una nota doppia.\nTieni premuto un tasto e usa le direzioni per una nota\nlunga. Premi la levetta destra per una ☆, anche doppia o\ncollegata.
+3002302	Per prima cosa scegli la posizione di una nota. Per la\ntraiettoria dell'icona, apri l'inserimento della\ntraiettoria e premi  per scegliere quella che vuoi.
+3002401	Nelle opzioni puoi provare il tuo Edit e salvarlo. E ci\nsono tante altre impostazioni!
+3002402	Puoi nascondere dalla schermata principale le righe che\nnon usi, per lavorare meglio.
+3002403	In "Dati del brano" scrivi titolo, autore, commenti e\ndifficoltà. L'autore appare quando si gioca l'Edit.
+3002404	"Impostazioni password" mostra la tua password. Se\ncondividi un Edit, nessuno può modificarlo senza.
+3002405	La password viene impostata da sola, ma per giocare un\nEdit non serve.
+3002406	Puoi anche caricare le note di un altro Edit che\npossiedi.
+3002407	Gli Edit NON si salvano da soli! Salva sempre il tuo\nlavoro prima di uscire, o lo perderai. Non dimenticarlo!
+3002701	Fai un servizio fotografico ai tuoi personaggi! Spostali\ncon i tasti direzionali, ruotali con la levetta destra e\nusa la sinistra per lo zoom. Con  cambi personaggio.
+3002702	Premi  per aprire il menu e scegliere posa,\nespressione e altro. Quando è tutto perfetto, scatta con\n. Puoi anche salvare le tue composizioni!
+3002703	Nelle impostazioni immagine puoi cambiare lo sfondo: con\nimmagini del gioco o con le tue.
+3002704	Le immagini devono essere tra 256x256 e 1920x1080, di\n10MB al massimo, in JPEG o PNG. I JPEG progressivi e i\nPNG interlacciati non funzionano.
+3002705	Inoltre servono almeno 16MB liberi per caricare\nun'immagine.
+3100101	Ti diamo il benvenuto nel gioco musicale! Prima scegli\nuna canzone e la difficoltà. In "Personalizza" puoi\ncambiare i moduli dei personaggi e la skin della\nschermata di gioco.
+3100103	Accarezza la testa per gonfiare il palloncino a cuore, ma\nnon farlo scoppiare! Se scoppia, o se tocchi dove non gli\npiace, il personaggio si arrabbia un po'. Attento alle\ndita!
+3100104	Se ci sai fare, al personaggio potrebbe venire la febbre!\nDi solito punzecchiarlo non è una buona idea, ma con la\nfebbre vale tutto!
+3100105	Durante la febbre il palloncino non scoppia, quindi tocca\nquanto vuoi finché non finisce il tempo! Fai pratica e\ndiventa amico di tutti!
+3101101	Ti diamo il benvenuto nel gioco musicale! Prima scegli\nuna canzone e la difficoltà. In "Personalizza" puoi\ncambiare i moduli dei personaggi e la skin della\nschermata di gioco.
+3101102	Un consiglio importante! Secondo il televisore, potresti\ndover regolare il tempo dei tasti per compensare il\nritardo dell'immagine. Se qualcosa non torna, calibralo.
+3101103	Durante una canzone apri la pausa, scegli "Opzioni" e poi\n"Calibra i tasti". Lo trovi anche in "Opzioni di gioco",\nnel menu Other della schermata Home.
+3101104	Premi  nella DIVA Room per avvicinarti al personaggio!\nMuovi la mano con la levetta sinistra e premi  per\ntoccarlo.
+3101105	Accarezza la testa per gonfiare il palloncino a cuore, ma\nnon farlo scoppiare! Se scoppia, o se tocchi dove non gli\npiace, il personaggio si arrabbia un po'. Attento alle\ndita!
+3101106	Se ci sai fare, al personaggio potrebbe venire la febbre!\nDi solito punzecchiarlo non è una buona idea, ma con la\nfebbre vale tutto!
+3101107	Durante la febbre il palloncino non scoppia, quindi tocca\nquanto vuoi finché non finisce il tempo! Fai pratica e\ndiventa amico di tutti!
+3101108	Goditi un concerto dei tuoi personaggi preferiti! Scegli\nuna canzone dall'elenco o usa una playlist. In\n"Personalizza" cambi i moduli.
+3101109	Muovi la levetta destra per agitare i bastoncini luminosi\ne scaldare il concerto!
+3101110	Con  e  cambi telecamera, con i tasti direzionali\nsposti il punto inquadrato. Muovi la telecamera con la\nlevetta sinistra e usa  e  per lo zoom.
+3101111	In automatico le telecamere cambiano da sole ogni tanto.\nIn questa modalità non puoi muoverle con la levetta\nsinistra né con i tasti direzionali.
+3101112	Un trucco che trovi solo qui! Se fai uno scratch doppio\nsull'ultima ☆ del Chance Time, vedrai il video senza\nevento bonus.
+3110101	Per quasi tutte le canzoni ci sono i sottotitoli in\ninglese! Attivarli è facilissimo.
+3110102	Dalla schermata Home apri il menu Other e metti "Opzioni\nsottotitoli" su "English". Appariranno anche nel Live\nStudio.
+3110106	Anche nel Live Studio ci sono i sottotitoli! Apri il menu\nOther e metti "Opzioni sottotitoli" su "English".
+module.1.name	Hatsune Miku lucente
+module.2.name	Cielo profondo
+module.3.name	Farfalla viola
+module.4.name	Memoria
+module.5.name	Dottoressa
+module.6.name	Circense
+module.7.name	Innocente
+module.8.name	Angelo nero
+module.9.name	Ricordi estivi
+module.10.name	Smeraldo
+module.11.name	Solitaria
+module.12.name	Entità divina
+module.13.name	Stile FOnewearl
+module.14.name	Gattina ammantata
+module.15.name	Turbamento
+module.16.name	Cantante stellare
+module.17.name	Pulsazione
+module.18.name	Viola del pensiero
+module.19.name	Miku pilota Ver. 2012
+module.20.name	Tiranna della fabbrica
+module.21.name	Buonanotte.
+module.22.name	Bikini a pois
+module.23.name	Costume da bagno
+module.24.name	Yukata
+module.25.name	Miku velocista
+module.26.name	Amante dei fiocchi
+module.28.name	Kagamine Rin lucente
+module.29.name	Malinconia
+module.30.name	Trasmettitore
+module.31.name	Sakura lunare
+module.32.name	Ame
+module.33.name	Bikini a righe
+module.34.name	Costume scolastico
+module.35.name	Yukata
+module.36.name	Apprendista maga
+module.37.name	Stile ed energia R
+module.38.name	Scuola tradizionale
+module.40.name	Kagamine Len lucente
+module.41.name	Fuochi d'artificio
+module.42.name	Ricevitore
+module.43.name	Phoenix Moon
+module.44.name	Gru
+module.45.name	Ragazzaccio
+module.46.name	Costume a pantaloncino
+module.47.name	Yukata
+module.48.name	Stile ed energia L
+module.49.name	Consiglio studentesco
+module.50.name	Operatrice di Border Break
+module.52.name	Leggero e informale
+module.53.name	Candore eterno
+module.54.name	Amour
+module.55.name	Rubino
+module.56.name	Bikini
+module.57.name	Costume da gara
+module.58.name	Yukata
+module.59.name	Ninfa dei boschi
+module.60.name	Ape regina
+module.61.name	Modalità dopo scuola
+module.62.name	KAITO originale
+module.63.name	Requiem
+module.64.name	Colpevole
+module.65.name	Generale
+module.66.name	Costume sportivo
+module.67.name	Yukata
+module.68.name	Genio
+module.69.name	Divisa scolastica★Felpa
+module.70.name	MEIKO originale
+module.71.name	Cristallo blu
+module.72.name	Rosso Natale
+module.73.name	Pareo lungo
+module.74.name	Pallanuoto
+module.75.name	Yukata
+module.76.name	Fischietto
+module.77.name	Diploma
+module.79.name	Ragazzaccio Alt.
+module.80.name	Generale Alt.
+module.81.name	Ichi-no-Sakura Bocciolo
+module.82.name	Ni-no-Sakura Farfalla
+module.83.name	Ni-no-Sakura Danza del ventaglio
+module.84.name	San-no-Sakura Acero
+module.85.name	Rei-no-Sakura Camelia
+module.86.name	Rei-no-Sakura Neve azzurra
+module.87.name	Collegamenti
+module.88.name	Sforbiciato
+module.89.name	Illusionista
+module.90.name	Fan N.1 di Rin-chan
+module.91.name	Ni-no-Sakura farfalla alt.
+module.92.name	Fan N.2 di Rin-chan
+module.93.name	Dolce frusta
+module.94.name	Miku nevosa 2013
+module.95.name	Miku nevosa 2013 Alt.
+module.96.name	Futuristico
+module.97.name	Gattina
+module.98.name	Maghetta
+module.99.name	Cappuccetto Rosso
+module.100.name	Passeggiata
+module.101.name	Hatsune Miku Farfalla
+module.102.name	Cacciatrice di cuori
+module.103.name	Combattuta
+module.104.name	Abito bianco
+module.105.name	Abito vintage
+module.106.name	Caramella colorata
+module.107.name	Scuola
+module.108.name	Orbitale
+module.109.name	Gotico
+module.110.name	Naturale
+module.111.name	Demoni e morti
+module.112.name	???
+module.113.name	Nobile
+module.114.name	Hatsune Miku V3
+module.115.name	Suprema
+module.116.name	Meteorite
+module.117.name	Dimensionale
+module.118.name	Gatta nera
+module.119.name	Hana-Kotoba
+module.120.name	Elegante
+module.121.name	Rimpianto
+module.122.name	Marionetta alt.
+module.123.name	Sirena
+module.124.name	Farfalla chiar di luna
+module.125.name	Avant-garde
+module.126.name	Bugiarda
+module.127.name	Pop urbano
+module.128.name	Rosa bianca
+module.129.name	Respiriamo insieme
+module.130.name	Righe arcobaleno
+module.131.name	Fior d'arancio
+module.132.name	Magical Mirai
+module.133.name	Rosa Bianca alt.
+module.134.name	Burattino
+module.135.name	Colori pastello vaporosi
+module.136.name	Gatta nera Alt.
+module.137.name	Reazione
+module.138.name	Lampone
+module.139.name	Volpe lampone
+module.140.name	Caramella vivace
+module.141.name	Stile ardente
+module.142.name	Panda sognatrice
+module.143.name	Girasole
+module.144.name	Imbrogliona
+module.145.name	Soleil
+module.146.name	Abito da fatina
+module.147.name	Stile punk
+module.148.name	Indaco
+module.149.name	Volpe indaco
+module.150.name	Tuta della scuola
+module.151.name	Una strana oscurità
+module.152.name	Orso polare innamorato
+module.153.name	Eliminatore
+module.154.name	Rosaspina
+module.155.name	Ciel
+module.156.name	Bianco e stiloso
+module.157.name	Megurine Luka Bocciolo
+module.158.name	Fräulein
+module.159.name	Stile streghetta
+module.160.name	Cybernation
+module.161.name	Hard Rock
+module.162.name	Tuta VF
+module.163.name	Reclutatrice
+module.164.name	Erede
+module.165.name	Tentazione
+module.166.name	Floreale
+module.167.name	Gatto cibernetico
+module.168.name	Shigure
+module.169.name	Violetto
+module.170.name	Completo bianco
+module.171.name	KAITO V3
+module.172.name	Creatore
+module.173.name	Rosa blu
+module.174.name	Rosa Blue alt.
+module.175.name	Vacanze
+module.176.name	Cappotto soffice
+module.177.name	Momiji
+module.178.name	Porpora
+module.179.name	Lorelei
+module.180.name	Nostalgia Taisho
+module.181.name	Fiammeggiante
+module.182.name	Mare di fiocchi
+module.183.name	Tentazione alt.
+cstm_item.0.name	Occhiali senza montatura argentati
+cstm_item.1.name	Occhiali senza montatura rossi
+cstm_item.2.name	Occhiali semimontati argento
+cstm_item.3.name	Occhiali semimontati marroni
+cstm_item.4.name	Occhiali con montatura arancione
+cstm_item.5.name	Occhiali con montatura nera
+cstm_item.6.name	Occhiali con montatura bassa blu
+cstm_item.7.name	Occhiali con montatura bassa rosa
+cstm_item.8.name	Occhiali spessi
+cstm_item.9.name	Occhiali a punta neri
+cstm_item.10.name	Occhiali a punta rossi
+cstm_item.11.name	Occhiali da sole
+cstm_item.12.name	Occhialoni
+cstm_item.13.name	Visore cibernetico
+cstm_item.14.name	Monocolo
+cstm_item.15.name	Maschera occhi
+cstm_item.16.name	Maschera occhi anime
+cstm_item.17.name	Benda nera
+cstm_item.18.name	Benda verde
+cstm_item.19.name	Benda gialla
+cstm_item.20.name	Benda arancione
+cstm_item.21.name	Benda rosa
+cstm_item.22.name	Benda blu
+cstm_item.23.name	Benda rossa
+cstm_item.24.name	Benda bianca
+cstm_item.25.name	Maschera teatrale cinese blu
+cstm_item.26.name	Maschera teatrale cinese rossa
+cstm_item.27.name	Maschera da farfalla
+cstm_item.28.name	Maschera elegante
+cstm_item.29.name	Maschera da fantasma
+cstm_item.30.name	Maschera antigas
+cstm_item.31.name	Maschera Noh (demone)
+cstm_item.32.name	Maschera Noh (donna)
+cstm_item.33.name	Maschera Noh (anziano)
+cstm_item.34.name	Mascherina bianca
+cstm_item.35.name	Mascherina bianca (lingua)
+cstm_item.36.name	Mascherina bianca
+cstm_item.37.name	Mascherina bianca
+cstm_item.38.name	Baffi da gatto
+cstm_item.39.name	Aureola
+cstm_item.40.name	Pulcini
+cstm_item.41.name	Cappello da infermiera
+cstm_item.42.name	Cerchietto da domestica
+cstm_item.43.name	Orecchie da gatto nere
+cstm_item.44.name	Orecchie da gatto bianche
+cstm_item.45.name	Orecchie da gatto arancioni
+cstm_item.46.name	Orecchie da coniglio nere
+cstm_item.47.name	Orecchie da coniglio bianche
+cstm_item.48.name	Orecchie da coniglio rosa
+cstm_item.49.name	Corno da Oni
+cstm_item.50.name	Corna diaboliche
+cstm_item.51.name	Ciuffo verde
+cstm_item.52.name	Ciuffo giallo (D)
+cstm_item.53.name	Ciuffo giallo (S)
+cstm_item.54.name	Ciuffo rosa
+cstm_item.55.name	Ciuffo blu
+cstm_item.56.name	Ciuffo marrone
+cstm_item.57.name	Papillon dorato
+cstm_item.58.name	Papillon nero
+cstm_item.59.name	Papillon rosso
+cstm_item.60.name	Fiocco blu
+cstm_item.61.name	Fiocco giallo
+cstm_item.62.name	Fiocco rosa
+cstm_item.63.name	Sonaglio dorato
+cstm_item.64.name	Sonaglio argentato
+cstm_item.65.name	Ali di luce
+cstm_item.66.name	Ali angeliche
+cstm_item.67.name	Ali da farfalla
+cstm_item.68.name	Ali diaboliche
+cstm_item.69.name	Orsacchiotto
+cstm_item.70.name	Zaino
+cstm_item.71.name	Sacco
+cstm_item.72.name	Cartella nera
+cstm_item.73.name	Cartella rossa
+cstm_item.74.name	Jet pack
+cstm_item.75.name	Coda da gatto nera
+cstm_item.76.name	Coda da gatto bianca
+cstm_item.77.name	Coda da gatto tigrata
+cstm_item.78.name	Coda da coniglio nera
+cstm_item.79.name	Coda da coniglio bianca
+cstm_item.80.name	Coda da coniglio rosa
+cstm_item.81.name	Coda da volpe
+cstm_item.82.name	Coda diabolica
+cstm_item.83.name	Cappello Puyo rosso
+cstm_item.84.name	Fermaglio Puyo verde
+cstm_item.85.name	Carica a molla
+cstm_item.86.name	Corona d'oro
+cstm_item.87.name	Corona di platino
+cstm_item.88.name	Occhiali eleganti indaco
+cstm_item.89.name	Occhiali eleganti viola
+cstm_item.90.name	Occhiali tondi argentati
+cstm_item.91.name	Occhiali tondi marroni
+cstm_item.92.name	Tako Luka
+cstm_item.93.name	Shiteyan'yo
+cstm_item.94.name	Hachune Miku
+cstm_item.95.name	Larval Rin
+cstm_item.96.name	Maschera da fumetto
+cstm_item.97.name	Occhiali da sole eleganti
+cstm_item.98.name	Occhialini da nuoto
+cstm_item.99.name	Occhiali buffi
+cstm_item.100.name	Naso da clown
+cstm_item.101.name	Maschera da volpe
+cstm_item.102.name	Mini-tuba
+cstm_item.103.name	Cappello da chef
+cstm_item.104.name	Eboshi
+cstm_item.105.name	Mikudayo
+cstm_item.106.name	Coccarda
+cstm_item.107.name	Targhetta di Miku
+cstm_item.108.name	Targhetta di Rin
+cstm_item.109.name	Targhetta di Len
+cstm_item.110.name	Targhetta di Luka
+cstm_item.111.name	Targhetta di Kaito
+cstm_item.112.name	Targhetta di Meiko
+cstm_item.113.name	Zaino con poster
+cstm_item.114.name	Cartella nera con flauto
+cstm_item.115.name	Cartella rossa con flauto
+cstm_item.116.name	Mikudayo (mini)
+cstm_item.117.name	Baffi finti
+cstm_item.118.name	Censura
+cstm_item.119.name	Occhiali PD-001
+cstm_item.120.name	Occhiali PD-002
+cstm_item.121.name	Benda per gli occhi
+cstm_item.122.name	Becco
+cstm_item.123.name	Mezza maschera
+cstm_item.124.name	Occhiali enormi
+cstm_item.125.name	Maschera da saldatore
+cstm_item.126.name	Cerchietto da Yurei
+cstm_item.127.name	Orecchie da cane
+cstm_item.128.name	Parabola
+cstm_item.129.name	???
+cstm_item.130.name	Fumo da rabbia
+cstm_item.131.name	Gocce di sudore (destra)
+cstm_item.132.name	Gocce di sudore (sinistra)
+cstm_item.133.name	Cuore sospeso
+cstm_item.134.name	Nido di uccelli
+cstm_item.135.name	Ali diaboliche da testa
+cstm_item.136.name	Cappellino rosso
+cstm_item.137.name	Cappellino blu
+cstm_item.138.name	Cappellino giallo
+cstm_item.139.name	Squalo bianco
+cstm_item.140.name	Zucca intagliata
+cstm_item.141.name	Corna da ariete
+cstm_item.142.name	Pupazzo di neve
+cstm_item.143.name	Pupazzo di neve allegro
+cstm_item.144.name	Lucina verde
+cstm_item.145.name	Lucina rossa
+cstm_item.146.name	Armonica
+cstm_item.147.name	Colletto removibile
+cstm_item.148.name	Stemma principiante
+cstm_item.149.name	Cuore
+cstm_item.150.name	Medaglia d'oro
+cstm_item.151.name	Medaglia d'argento
+cstm_item.152.name	Medaglia di bronzo
+cstm_item.153.name	Bavaglino di Miku
+cstm_item.154.name	Bavaglino di Rin
+cstm_item.155.name	Bavaglino di Len
+cstm_item.156.name	Bavaglino di Luka
+cstm_item.157.name	Bavaglino di Kaito
+cstm_item.158.name	Bavaglino di Meiko
+cstm_item.159.name	Cuore spezzato
+cstm_item.160.name	Ali meccaniche
+cstm_item.161.name	Pulsante rosso
+cstm_item.162.name	Coda da cane
+cstm_item.163.name	Valigetta
+cstm_item.164.name	Gatto appeso
+cstm_item.165.name	Coda da dinosauro
+cstm_item.166.name	Code da nekomata
+cstm_item.167.name	Nove code da volpe
+cstm_skin.0.name	Skin predefinita
+cstm_skin.1.name	Skin oro
+cstm_skin.2.name	Skin platino
+cstm_skin.3.name	Miku (concept)
+cstm_skin.4.name	Rin (concept)
+cstm_skin.5.name	Len (concept)
+cstm_skin.6.name	Luka (concept)
+cstm_skin.7.name	Kaito (concept)
+cstm_skin.8.name	Meiko (concept)
+cstm_skin.9.name	Tutti (arcobaleno musicale)
+cstm_skin.10.name	Brigata Mikudayo
+cstm_skin.11.name	Mikunano (fiori)
+cstm_skin.12.name	Immagine principale (A)
+cstm_skin.13.name	Immagine principale (B)
+cstm_skin.14.name	Ricordi d'estate (marrone)
+cstm_skin.15.name	Mantella da gattina (righe)
+cstm_skin.16.name	Miku con i gatti
+cstm_skin.17.name	Rin (rosso e nero)
+cstm_skin.18.name	Len (arcobaleno)
+cstm_skin.19.name	Rin (posa della gru)
+cstm_skin.20.name	Len (posa della tigre)
+cstm_skin.21.name	Innocent & Amour (rose)
+cstm_skin.22.name	Luka (fiori)
+cstm_skin.23.name	Tutti (musica)
+cstm_skin.24.name	Requiem (rose rosse)
+cstm_skin.25.name	Meiko (altoparlante)
+cstm_skin.26.name	Pierretta (circo)
