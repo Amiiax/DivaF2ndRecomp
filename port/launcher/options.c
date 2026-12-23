@@ -32,6 +32,7 @@ void diva_options_load(const wchar_t *ini, DivaOptions *o)
     if (o->aniso < 0 || o->aniso > 4) o->aniso = 4;
     o->stretch = GetPrivateProfileIntW(L"Options", L"Stretch", 0, ini) != 0;
     o->skip_logos = GetPrivateProfileIntW(L"Options", L"SkipLogos", 0, ini) != 0;
+    o->live_cheer = GetPrivateProfileIntW(L"Options", L"LiveCheer", 1, ini) != 0;
     o->vibration = (int)GetPrivateProfileIntW(L"Options", L"Vibration", 100, ini);
     if (o->vibration < 0) o->vibration = 0;
     if (o->vibration > 100) o->vibration = 100;
@@ -67,6 +68,7 @@ void diva_options_save(const wchar_t *ini, const DivaOptions *o)
     put_int(ini, L"Anisotropy", o->aniso);
     put_int(ini, L"Stretch", o->stretch);
     put_int(ini, L"SkipLogos", o->skip_logos);
+    put_int(ini, L"LiveCheer", o->live_cheer);
     put_int(ini, L"Vibration", o->vibration);
     put_int(ini, L"BirthdayMonth", o->bday_month);
     put_int(ini, L"BirthdayDay", o->bday_day + 1);

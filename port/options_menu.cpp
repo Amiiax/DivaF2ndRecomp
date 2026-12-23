@@ -47,6 +47,7 @@ extern volatile int g_pad_rumble_scale;                    /* cellPad.c */
 extern volatile int g_rsx_aniso;                           /* rsx_d3d12_backend.c */
 extern volatile int g_rsx_stretch;
 extern volatile int g_diva_skip_logos;                     /* game_hooks.cpp */
+extern volatile int g_diva_live_cheer;
 extern volatile int g_diva_birthday;
 void diva_button_icons_set(int mode);                       /* button_icons.cpp */
 void diva_button_icons_tick(void);
@@ -190,6 +191,7 @@ static void apply_runtime(void)
     g_rsx_aniso = aniso[s_opt.aniso];
     g_rsx_stretch = s_opt.stretch;
     g_diva_skip_logos = s_opt.skip_logos;
+    g_diva_live_cheer = s_opt.live_cheer;
     g_pad_rumble_scale = s_opt.vibration;
     g_diva_birthday = s_opt.bday_month ? s_opt.bday_month * 100 + s_opt.bday_day + 1 : 0;
     diva_button_icons_set(s_opt.button_icons);
@@ -464,6 +466,8 @@ static void build_model(void)
           L"The game's menus (not the songs or the lyrics). Applies the next time the game starts", false, ID_LANG, true },
         { L"Pause in background", R_CHOICE, &s_opt.pause_bg, { L"Off", L"On" }, 0, 0, L"Pause while another window has the focus", false, ID_PAUSE },
         { L"Skip start-up logos", R_CHOICE, &s_opt.skip_logos, { L"Off", L"On" }, 0, 0, L"SEGA and Crypton logos (the opening movie: press Start). Applies the next time the game starts", false, ID_LOGOS, true },
+        { L"Live audience", R_CHOICE, &s_opt.live_cheer, { L"Follows you", L"Always cheers" }, 0, 0,
+          L"Live shows: the audience only waves while you move the right stick (original), or always", false, ID_NONE },
         { L"Birthday month", R_CHOICE, &s_opt.bday_month, { L"Not set", L"January", L"February", L"March", L"April", L"May", L"June",
           L"July", L"August", L"September", L"October", L"November", L"December" }, 0, 0, L"Your birthday, celebrated in the DIVA Room", false, ID_BMONTH },
         { L"Birthday day", R_CHOICE, &s_opt.bday_day, days, 0, 0, L"Your birthday, celebrated in the DIVA Room", false, ID_BDAY },

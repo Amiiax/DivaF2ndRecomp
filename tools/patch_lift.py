@@ -31,6 +31,7 @@ HOOKS = [
     "func_000964A0",  # credits Ctrl: half steps at 60 fps
     "func_00055878",  # task step (Ctrl): DIVA Room logic at 30 Hz at 60 fps
     "func_00315EC8",  # reads a picture back from the GPU (photos)
+    "func_00028B50",  # live shows: the audience's beat (options menu)
     "func_0034F628",  # raw pad read: on the DIVA Room's 30 Hz frames only
 ]
 

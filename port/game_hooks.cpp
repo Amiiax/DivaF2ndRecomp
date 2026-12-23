@@ -673,6 +673,23 @@ void func_00315EC8(ppu_context* ctx)
     rsx_d3d12_guest_read(0, 0);
 }
 
+/* Live shows, once per beat: after 4 beats without the right stick the audience
+ * goes still with its lights off. func_000289D0(this, 1) is what the stick calls. */
+extern "C" volatile int g_diva_live_cheer = 1;
+void func_000289D0(ppu_context* ctx);
+void func_00028B50_lifted(ppu_context* ctx);
+void func_00028B50(ppu_context* ctx)
+{
+    if (g_diva_live_cheer) {
+        const uint64_t self = ctx->gpr[3];
+        ctx->gpr[4] = 1;
+        func_000289D0(ctx);
+        ctx->gpr[3] = self;
+        vm_write32(self + 0x38, 0);                /* beats since the last wave */
+    }
+    func_00028B50_lifted(ctx);
+}
+
 void func_000964A0(ppu_context* ctx)
 {
     static unsigned long long t0 = 0, last = 0;
