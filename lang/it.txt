@@ -384,7 +384,7 @@
 1000097	Hai ottenuto il titolo\n"%s".
 1000105	Salvato.
 1000113	Controllo dei salvataggi...
-1100009	Indietro
+1100009	Schiena
 1100140	Impossibile inserire il testo.
 1400000	Rinnovare questa stanza?
 1400001	Andare al menu di personalizzazione?
@@ -601,7 +601,7 @@
 6020019	TV
 6020020	Console
 6020021	Galleria d'arte
-6020022	Temi della stanza
+6020022	Temi stanza
 6020023	Mobili
 6020024	Oggetti da posizionare
 6020025	Negozio
@@ -664,7 +664,7 @@
 6050011	Testa
 6050012	Viso
 6050013	Petto
-6050014	Indietro
+6050014	Schiena
 6050015	Personalizzazione
 6050016	Negozio
 6050017	Pers.
@@ -732,7 +732,7 @@
 6100005	Riprova
 6100006	Opzioni
 6100007	Impostazioni 3D
-6100008	Indietro
+6100008	Schiena
 6110000	Skin
 11000000	Filmato iniziale
 11001001	Filmato iniziale
@@ -901,7 +901,7 @@
 36000216	Viso
 36000217	Petto
 36000219	Testa
-36000220	Indietro
+36000220	Schiena
 36000253	Tempo di gioco
 36000301	Centro
 36000304	Destra

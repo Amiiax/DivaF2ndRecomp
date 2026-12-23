@@ -1032,7 +1032,7 @@
 6020019	TV
 6020020	Console de jeu
 6020021	Galerie d'art
-6020022	Thèmes de chambre
+6020022	Thèmes
 6020023	Meubles
 6020024	Objets à placer
 6020025	Boutique

@@ -384,7 +384,7 @@
 1000097	Du hast einen Titel verdient:\n"%s".
 1000105	Gespeichert.
 1000113	Speicherdaten werden geprüft...
-1100009	Zurück
+1100009	Rücken
 1100140	Text konnte nicht eingegeben werden.
 1400000	Dieses Zimmer umgestalten?
 1400001	Zum Anpassungsmenü wechseln?
@@ -664,7 +664,7 @@
 6050011	Kopf
 6050012	Gesicht
 6050013	Brust
-6050014	Zurück
+6050014	Rücken
 6050015	Anpassung
 6050016	Shop
 6050017	Char.
@@ -732,7 +732,7 @@
 6100005	Wiederholen
 6100006	Optionen
 6100007	3D-Einstellungen
-6100008	Zurück
+6100008	Rücken
 6110000	Skin
 11000000	Eröffnungsfilm
 11001001	Eröffnungsfilm
@@ -901,7 +901,7 @@
 36000216	Gesicht
 36000217	Brust
 36000219	Kopf
-36000220	Zurück
+36000220	Rücken
 36000253	Spielzeit
 36000301	Mitte
 36000304	Rechts

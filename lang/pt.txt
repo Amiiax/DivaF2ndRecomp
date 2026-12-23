@@ -384,7 +384,7 @@
 1000097	Você ganhou o título\n"%s".
 1000105	Salvo.
 1000113	Verificando os dados salvos...
-1100009	Voltar
+1100009	Costas
 1100140	Não foi possível digitar o texto.
 1400000	Redecorar este quarto?
 1400001	Ir para o menu de personalização?
@@ -601,7 +601,7 @@
 6020019	TV
 6020020	Videogame
 6020021	Galeria de arte
-6020022	Temas de quarto
+6020022	Temas
 6020023	Móveis
 6020024	Itens para colocar
 6020025	Loja
@@ -664,7 +664,7 @@
 6050011	Cabeça
 6050012	Rosto
 6050013	Peito
-6050014	Voltar
+6050014	Costas
 6050015	Ajustes de personalização
 6050016	Loja
 6050017	Pers.
@@ -732,7 +732,7 @@
 6100005	Tentar de novo
 6100006	Opções
 6100007	Ajustes 3D
-6100008	Voltar
+6100008	Costas
 6110000	Skin
 11000000	Vídeo de abertura
 11001001	Vídeo de abertura
@@ -901,7 +901,7 @@
 36000216	Rosto
 36000217	Peito
 36000219	Cabeça
-36000220	Voltar
+36000220	Costas
 36000253	Tempo de jogo
 36000301	Centro
 36000304	Direita

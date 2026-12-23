@@ -384,7 +384,7 @@
 1000097	Has conseguido el título\n"%s".
 1000105	Guardado.
 1000113	Comprobando los datos guardados...
-1100009	Atrás
+1100009	Espalda
 1100140	No se pudo escribir el texto.
 1400000	¿Redecorar esta sala?
 1400001	¿Ir al menú de personalización?
@@ -601,7 +601,7 @@
 6020019	Tele
 6020020	Consola
 6020021	Galería de arte
-6020022	Temas de sala
+6020022	Temas
 6020023	Muebles
 6020024	Objetos para colocar
 6020025	Tienda
@@ -664,7 +664,7 @@
 6050011	Cabeza
 6050012	Cara
 6050013	Pecho
-6050014	Atrás
+6050014	Espalda
 6050015	Ajustes de personalización
 6050016	Tienda
 6050017	Pers.
@@ -732,7 +732,7 @@
 6100005	Reintentar
 6100006	Opciones
 6100007	Ajustes 3D
-6100008	Atrás
+6100008	Espalda
 6110000	Skin
 11000000	Vídeo de apertura
 11001001	Vídeo de apertura
@@ -901,7 +901,7 @@
 36000216	Cara
 36000217	Pecho
 36000219	Cabeza
-36000220	Atrás
+36000220	Espalda
 36000253	Tiempo de juego
 36000301	Centro
 36000304	Derecha
