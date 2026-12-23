@@ -183,7 +183,7 @@ function Invoke-Rpcs3 {
 # curl.exe ships with Windows 10 and 11: resumes and retries, and is much faster than Invoke-WebRequest.
 function Invoke-Curl {
     param([string] $Url, [string] $Part, [string] $Name)
-    & "$env:SystemRoot\System32\curl.exe" -fsSL --retry 3 --retry-all-errors -C - -o $Part $Url
+    & "$env:SystemRoot\System32\curl.exe" -fsSL --connect-timeout 30 --speed-limit 1000 --speed-time 60 --retry 3 --retry-all-errors -C - -o $Part $Url
     if ($LASTEXITCODE -ne 0) { Remove-Item $Part -ErrorAction SilentlyContinue; Fail "downloading $Name failed (curl exit code $LASTEXITCODE): check the internet connection and rerun" }
 }
 
