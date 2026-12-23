@@ -48,56 +48,84 @@ static const ButtonIconCell kIconCells[36] = {
     { 384, 512, 128, 128, 100, 100, 384, 512, 128, 128 },   /* view */
 };
 
-static const int kCrossCount = 12;   /* sources (crosses, trails) for icon & 0x2000 / 0x4000 */
+static const int kCrossCount = 16;   /* sources (crosses, trails) for icon & 0x2000 / 0x4000 */
 
 /* icon & 0x8000: recolour the symbol to kRecolor[icon & 0xFF] */
 /* (r, g, b, mode, whiteness power x10, light r, g, b). mode 0: the colour
  * as it is; 1: vivid (the shading lifted, highlights kept bright); 2: two
  * tones, the symbol's light part taking the light colour */
-static const unsigned char kRecolor[6][8] = {{ 0, 175, 58, 0, 10, 0, 0, 0 }, { 0, 115, 250, 2, 10, 85, 210, 242 }, { 254, 181, 4, 1, 10, 0, 0, 0 }, { 0, 157, 52, 0, 10, 0, 0, 0 }, { 0, 101, 69, 0, 10, 0, 0, 0 }, { 0, 110, 220, 0, 10, 0, 0, 0 } };
+static const unsigned char kRecolor[6][8] = {{ 0, 157, 52, 0, 10, 0, 0, 0 }, { 0, 110, 220, 0, 10, 0, 0, 0 }, { 254, 181, 4, 1, 10, 0, 0, 0 }, { 0, 175, 58, 0, 10, 0, 0, 0 }, { 0, 115, 250, 2, 10, 85, 210, 242 }, { 0, 101, 69, 0, 10, 0, 0, 0 } };
 
 struct ButtonIconSpot { unsigned short x, y, w, h, icon; };
 struct ButtonIconTexture { const char* key; int count; const ButtonIconSpot* spots; };
 
 static const ButtonIconSpot kSpots0[] = {
-    { 134, 286, 56, 58, 8192 },   /* keep source 0 */
+    { 466, 130, 48, 48, 8192 },   /* keep source 0 */
+    { 466, 130, 48, 48, 0 },   /* note_A */
+    { 518, 130, 48, 48, 8193 },   /* keep source 1 */
+    { 518, 130, 48, 48, 0 },   /* note_A */
+    { 570, 126, 48, 48, 8194 },   /* keep source 2 */
+    { 570, 126, 48, 48, 0 },   /* note_A */
+    { 622, 126, 48, 48, 8195 },   /* keep source 3 */
+    { 622, 126, 48, 48, 0 },   /* note_A */
+    { 882, 106, 48, 48, 1 },   /* note_B */
+    { 934, 106, 48, 48, 1 },   /* note_B */
+    { 466, 182, 48, 48, 1 },   /* note_B */
+    { 518, 182, 48, 48, 1 },   /* note_B */
+    { 674, 166, 48, 48, 3 },   /* note_Y */
+    { 726, 162, 48, 48, 3 },   /* note_Y */
+    { 914, 2, 48, 48, 3 },   /* note_Y */
+    { 966, 2, 48, 48, 3 },   /* note_Y */
+    { 466, 78, 48, 48, 16384 },   /* draw source 0 */
+    { 518, 78, 48, 48, 16385 },   /* draw source 1 */
+    { 570, 74, 48, 48, 16386 },   /* draw source 2 */
+    { 622, 74, 48, 48, 16387 },   /* draw source 3 */
+    { 674, 114, 48, 48, 32768 },   /* recolour to (0, 157, 52) */
+    { 726, 110, 48, 48, 32768 },   /* recolour to (0, 157, 52) */
+    { 778, 110, 48, 48, 32769 },   /* recolour to (0, 110, 220) */
+    { 830, 106, 48, 48, 32769 },   /* recolour to (0, 110, 220) */
+    { 882, 54, 48, 48, 32770 },   /* recolour to (254, 181, 4) */
+    { 934, 54, 48, 48, 32770 },   /* recolour to (254, 181, 4) */
+};
+static const ButtonIconSpot kSpots1[] = {
+    { 134, 286, 56, 58, 8196 },   /* keep source 4 */
     { 134, 286, 56, 58, 0 },   /* note_A */
-    { 194, 282, 52, 52, 8193 },   /* keep source 1 */
+    { 194, 282, 52, 52, 8197 },   /* keep source 5 */
     { 194, 282, 52, 52, 4 },   /* nlong_A */
     { 142, 146, 64, 66, 1 },   /* note_B */
     { 70, 314, 60, 60, 5 },   /* nlong_B */
     { 146, 218, 64, 60, 3 },   /* note_Y */
     { 2, 386, 62, 56, 7 },   /* nlong_Y */
-    { 2, 2, 68, 68, 8194 },   /* keep source 2 */
+    { 2, 2, 68, 68, 8198 },   /* keep source 6 */
     { 2, 2, 68, 68, 16 },   /* sdw_A */
-    { 2, 74, 68, 68, 8195 },   /* keep source 3 */
+    { 2, 74, 68, 68, 8199 },   /* keep source 7 */
     { 2, 74, 68, 68, 20 },   /* wht_A */
-    { 74, 2, 66, 66, 16386 },   /* draw source 2 */
-    { 70, 378, 48, 48, 16385 },   /* draw source 1 */
-    { 74, 74, 65, 65, 16387 },   /* draw source 3 */
-    { 146, 74, 66, 66, 16394 },   /* draw source 10 */
-    { 2, 146, 68, 68, 16395 },   /* draw source 11 */
-    { 2, 218, 66, 64, 32768 },   /* recolour to (0, 175, 58) */
-    { 74, 146, 64, 68, 32769 },   /* recolour to (0, 115, 250) */
+    { 74, 2, 66, 66, 16390 },   /* draw source 6 */
+    { 70, 378, 48, 48, 16389 },   /* draw source 5 */
+    { 74, 74, 65, 65, 16391 },   /* draw source 7 */
+    { 146, 74, 66, 66, 16398 },   /* draw source 14 */
+    { 2, 146, 68, 68, 16399 },   /* draw source 15 */
+    { 2, 218, 66, 64, 32771 },   /* recolour to (0, 175, 58) */
+    { 74, 146, 64, 68, 32772 },   /* recolour to (0, 115, 250) */
     { 74, 218, 66, 64, 32770 },   /* recolour to (254, 181, 4) */
     { 218, 2, 20, 56, 32770 },   /* recolour to (254, 181, 4) */
 };
-static const ButtonIconSpot kSpots1[] = {
-    { 0, 0, 128, 64, 8199 },   /* keep source 7 */
-    { 0, 0, 128, 64, 16389 },   /* draw source 5 */
-};
 static const ButtonIconSpot kSpots2[] = {
-    { 0, 0, 128, 64, 8198 },   /* keep source 6 */
-    { 0, 0, 128, 64, 16388 },   /* draw source 4 */
-};
-static const ButtonIconSpot kSpots3[] = {
-    { 0, 0, 128, 64, 16391 },   /* draw source 7 */
-};
-static const ButtonIconSpot kSpots4[] = {
-    { 0, 0, 128, 64, 8197 },   /* keep source 5 */
+    { 0, 0, 128, 64, 8203 },   /* keep source 11 */
     { 0, 0, 128, 64, 16393 },   /* draw source 9 */
 };
+static const ButtonIconSpot kSpots3[] = {
+    { 0, 0, 128, 64, 8202 },   /* keep source 10 */
+    { 0, 0, 128, 64, 16392 },   /* draw source 8 */
+};
+static const ButtonIconSpot kSpots4[] = {
+    { 0, 0, 128, 64, 16395 },   /* draw source 11 */
+};
 static const ButtonIconSpot kSpots5[] = {
+    { 0, 0, 128, 64, 8201 },   /* keep source 9 */
+    { 0, 0, 128, 64, 16397 },   /* draw source 13 */
+};
+static const ButtonIconSpot kSpots6[] = {
     { 0, 0, 24, 24, 25 },   /* face_B */
     { 50, 0, 24, 24, 24 },   /* face_A */
     { 100, 0, 24, 24, 27 },   /* face_Y */
@@ -111,54 +139,55 @@ static const ButtonIconSpot kSpots5[] = {
     { 750, 0, 24, 24, 32 },   /* LS */
     { 800, 0, 24, 24, 33 },   /* RS */
 };
-static const ButtonIconSpot kSpots6[] = {
-    { 0, 0, 128, 64, 8201 },   /* keep source 9 */
-};
 static const ButtonIconSpot kSpots7[] = {
-    { 0, 0, 128, 64, 8200 },   /* keep source 8 */
+    { 0, 0, 128, 64, 8205 },   /* keep source 13 */
 };
 static const ButtonIconSpot kSpots8[] = {
+    { 0, 0, 128, 64, 8204 },   /* keep source 12 */
+};
+static const ButtonIconSpot kSpots9[] = {
     { 82, 318, 76, 76, 17 },   /* sdw_B */
     { 322, 306, 74, 70, 19 },   /* sdw_Y */
     { 242, 318, 76, 76, 21 },   /* wht_B */
     { 402, 306, 73, 69, 23 },   /* wht_Y */
-    { 154, 430, 70, 70, 8202 },   /* keep source 10 */
+    { 154, 430, 70, 70, 8206 },   /* keep source 14 */
     { 154, 430, 70, 70, 8 },   /* tgt_A */
-    { 230, 430, 72, 72, 8203 },   /* keep source 11 */
+    { 230, 430, 72, 72, 8207 },   /* keep source 15 */
     { 230, 430, 72, 72, 12 },   /* tlong_A */
     { 306, 430, 72, 72, 9 },   /* tgt_B */
     { 366, 102, 80, 80, 13 },   /* tlong_B */
     { 170, 238, 78, 74, 11 },   /* tgt_Y */
     { 414, 222, 80, 76, 15 },   /* tlong_Y */
-    { 458, 418, 52, 54, 16384 },   /* draw source 0 */
-    { 2, 238, 78, 76, 32771 },   /* recolour to (0, 157, 52) */
-    { 478, 90, 20, 56, 32772 },   /* recolour to (0, 101, 69) */
-    { 466, 158, 20, 56, 32773 },   /* recolour to (0, 110, 220) */
-    { 334, 222, 76, 80, 32773 },   /* recolour to (0, 110, 220) */
+    { 458, 418, 52, 54, 16388 },   /* draw source 4 */
+    { 2, 238, 78, 76, 32768 },   /* recolour to (0, 157, 52) */
+    { 478, 90, 20, 56, 32773 },   /* recolour to (0, 101, 69) */
+    { 466, 158, 20, 56, 32769 },   /* recolour to (0, 110, 220) */
+    { 334, 222, 76, 80, 32769 },   /* recolour to (0, 110, 220) */
     { 86, 238, 78, 76, 32770 },   /* recolour to (254, 181, 4) */
 };
-static const ButtonIconSpot kSpots9[] = {
+static const ButtonIconSpot kSpots10[] = {
     { 78, 2, 64, 66, 1 },   /* note_B */
     { 2, 2, 72, 72, 9 },   /* tgt_B */
 };
-static const ButtonIconSpot kSpots10[] = {
-    { 0, 0, 128, 64, 16390 },   /* draw source 6 */
-};
 static const ButtonIconSpot kSpots11[] = {
-    { 0, 0, 128, 64, 8196 },   /* keep source 4 */
-    { 0, 0, 128, 64, 16392 },   /* draw source 8 */
+    { 0, 0, 128, 64, 16394 },   /* draw source 10 */
 };
-static const ButtonIconTexture kIconTextures[12] = {
-    { "0a7aa0b96ebaa4dd_256x512_28", 21, kSpots0 },
-    { "27dc47ad5e037d29_128x64_28", 2, kSpots1 },
-    { "280f573a8bf38c12_128x64_28", 2, kSpots2 },
-    { "31e07e767e5fd243_128x64_28", 1, kSpots3 },
-    { "36526afda0a0dcce_128x64_28", 2, kSpots4 },
-    { "44e1d2cd276b57f6_1024x32_28", 12, kSpots5 },
-    { "49b8ef7b9cb6db05_128x64_28", 1, kSpots6 },
-    { "58993a1c10eb303f_128x64_28", 1, kSpots7 },
-    { "6baae21a72af5163_512x512_28", 18, kSpots8 },
-    { "8ce94bd4c6dc9249_256x128_28", 2, kSpots9 },
-    { "a6920c418d45984e_128x64_28", 1, kSpots10 },
-    { "e2e1158698f688e5_128x64_28", 2, kSpots11 },
+static const ButtonIconSpot kSpots12[] = {
+    { 0, 0, 128, 64, 8200 },   /* keep source 8 */
+    { 0, 0, 128, 64, 16396 },   /* draw source 12 */
+};
+static const ButtonIconTexture kIconTextures[13] = {
+    { "01114a9d8cd77ac7_1024x256_28", 26, kSpots0 },
+    { "0a7aa0b96ebaa4dd_256x512_28", 21, kSpots1 },
+    { "27dc47ad5e037d29_128x64_28", 2, kSpots2 },
+    { "280f573a8bf38c12_128x64_28", 2, kSpots3 },
+    { "31e07e767e5fd243_128x64_28", 1, kSpots4 },
+    { "36526afda0a0dcce_128x64_28", 2, kSpots5 },
+    { "44e1d2cd276b57f6_1024x32_28", 12, kSpots6 },
+    { "49b8ef7b9cb6db05_128x64_28", 1, kSpots7 },
+    { "58993a1c10eb303f_128x64_28", 1, kSpots8 },
+    { "6baae21a72af5163_512x512_28", 18, kSpots9 },
+    { "8ce94bd4c6dc9249_256x128_28", 2, kSpots10 },
+    { "a6920c418d45984e_128x64_28", 1, kSpots11 },
+    { "e2e1158698f688e5_128x64_28", 2, kSpots12 },
 };

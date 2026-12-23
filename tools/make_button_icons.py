@@ -354,8 +354,22 @@ TRAIL_FROM = {"KISEKI02": "KISEKI06", "KISEKI04": "KISEKI02", "KISEKI05": "KISEK
 LETTER_SCALE = (87, 77)
 
 
+# The editor's targets (spr_edit_cmn, texture 0) are stored as luma + chroma and
+# made RGBA8 by the game itself: the key is the one of the result, read once from
+# the renderer (PS3_HD_DUMP=<dir>, editor open).
+EDIT_KEY = "01114a9d8cd77ac7_1024x256_28"
+
+
 def icon_for(sprite):
-    """(icon) for a sprite name of spr_gam_cmn / spr_sel_option, or None."""
+    """(icon) for a sprite name of spr_gam_cmn / spr_sel_option / spr_edit_cmn, or None."""
+    e = re.search(r"_EDIT_CMN_TARGET_(BATSU|MARU|SHIKAKU|SANKAKU|UP|LEFT|DOWN)(_LONG|_W)?(_A)?$", sprite)
+    if e:
+        what = e.group(1)      # a hold has its bar beside it: the same letter
+        if what in ARROW_FROM:
+            return ("arrow", "TARGET", what)
+        if what == "SHIKAKU":
+            return ("copy", "EDIT_" + sprite.split("_EDIT_CMN_")[1].replace("SHIKAKU", "BATSU"))
+        return f"note_{SHAPE[what]}"
     a = re.search(r"_GAM_CMN_(BUTTON|TARGET|TARGET_HAND)_(UP|RIGHT|DOWN|LEFT)$", sprite)
     if a:
         return ("arrow", a.group(1), a.group(2)) if a.group(2) in ARROW_FROM else None
@@ -380,7 +394,7 @@ def make_table(placed, refs):
     import struct
     aes = AES.new(FARC_KEY, AES.MODE_ECB)
     files, read = psarc_files(ROOT / "game" / "PS3_GAME" / "USRDIR" / "rom" / "data.psarc")
-    want = {"spr_gam_cmn.farc", "spr_fnt_cmn.farc", "spr_sel_option.farc"}
+    want = {"spr_gam_cmn.farc", "spr_fnt_cmn.farc", "spr_sel_option.farc", "spr_edit_cmn.farc"}
     order = [n for n, _ in ICONS]
     entries = {}   # key -> list of (x, y, w, h, icon index)
     sources = {}   # cross sprite (e.g. "TGT_BATSU_LONG") -> (index, key, rect)
@@ -403,7 +417,7 @@ def make_table(placed, refs):
         for i in range(nspr):
             _h, no, idx = struct.unpack(">3I", spi[poff + 12 * i:poff + 12 * i + 12])
             if not (idx >> 28) & 1:
-                names[idx & 0xFFFF] = spi[no:spi.index(b"\0", no)].decode("ascii")
+                names[idx & 0xFFFF] = spi[no:spi.index(b"\0", no)].decode("ascii", "replace")
         _f, _t, _nt, ns, so = struct.unpack(">5I", spr[0x20:0x34])
         texs = list(textures(spr))
         for i in range(ns):
@@ -412,10 +426,15 @@ def make_table(placed, refs):
             x, y, w, h = struct.unpack(">4f", spr[o + 24:o + 40])
             sprite = names.get(i, "")
             tw, th, fmt, data, big = texs[ti]
-            up = upload_bytes(tw, th, fmt, data, big)
-            if not up or up[0] != 28:      # only RGBA8 textures are painted
-                continue
-            key = hd_key(up[1], tw, th, up[0])
+            if base == "spr_edit_cmn.farc":
+                if ti != 0:
+                    continue
+                key = EDIT_KEY
+            else:
+                up = upload_bytes(tw, th, fmt, data, big)
+                if not up or up[0] != 28:      # only RGBA8 textures are painted
+                    continue
+                key = hd_key(up[1], tw, th, up[0])
             x, y, w, h = (int(round(v)) for v in (x, y, w, h))
             if sprite.endswith("_FNT_CMN_BTN"):
                 for c, icon in enumerate(STRIP):
@@ -432,6 +451,10 @@ def make_table(placed, refs):
                 copies.append((key, (x, y, w, h), TRAIL_FROM[tm.group(1)] + tm.group(2)))
             if "_GAM_CMN_" in sprite and re.search(r"_(BUTTON|TGT)_(SDW_|WHT_)?BATSU(_LONG)?$", sprite):
                 src = sprite.split("_GAM_CMN_")[1]
+                sources[src] = (len(sources), key, (x, y, w, h))
+                entries.setdefault(key, []).append((x, y, w, h, CAPTURE | sources[src][0]))
+            if re.search(r"_EDIT_CMN_TARGET_BATSU(_LONG)?(_A)?$", sprite):
+                src = "EDIT_" + sprite.split("_EDIT_CMN_")[1]
                 sources[src] = (len(sources), key, (x, y, w, h))
                 entries.setdefault(key, []).append((x, y, w, h, CAPTURE | sources[src][0]))
             am = re.search(r"_GAM_CMN_(BUTTON|TARGET|TARGET_HAND)_(UP|RIGHT|DOWN|LEFT)$", sprite)
