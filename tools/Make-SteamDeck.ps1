@@ -66,6 +66,7 @@ Add-Folder 'hd_textures'
 Add-Folder 'mods' -Skip '\\\.cache\\data\.'
 Add-Folder 'music'
 Add-Folder 'edits' -Copy
+Add-Folder 'photos' -Copy
 if ($Saves) { Add-Folder 'gamedata' -Copy -Skip '^gamedata\\backups\\' }
 
 # The player's own settings, then what the Deck needs: 1280x800, 60 Hz, Xbox icons.

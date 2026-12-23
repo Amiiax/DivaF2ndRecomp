@@ -205,6 +205,7 @@ add_executable(${PROJECT_NAME}
     save_backup.cpp
     unlock_all.cpp
     edit_share.cpp
+    photo.cpp
     diag.cpp
     ${PS3RECOMP_SCAFFOLD}
     ${HLE_NID_TABLE}

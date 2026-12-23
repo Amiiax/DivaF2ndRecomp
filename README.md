@@ -214,6 +214,12 @@ in Edit Mode, in the **MP3** tab of the song list, under their file name.
 
 In Edit Mode, Select on the controller is the game's own help: open the port's menu with <kbd>F1</kbd> on the keyboard.
 
+## Your photos
+
+Photos taken in the Photo Studio or a live show go in the `photos` folder next to `DivaF2nd.exe`
+(<kbd>F1</kbd> > Game > **Open the photos folder**). A JPG or PNG file you put there (256x256 to 1920x1080, 10 MB at most)
+can be the Photo Studio's background: Image Setup > XMB photos.
+
 ## Sharing Edits
 
 The `edits` folder next to `DivaF2nd.exe` holds the Edits to share, as `.divaedit` files

@@ -663,6 +663,16 @@ static void credits_step(ppu_context* ctx)
     if (ctx->gpr[3] & 1) return;     /* over */
     for (int i = 0; i < N; i++) credits_halve(vm_base + rs[i].lo, snap[i], rs[i].size, odd, obj);
 }
+/* A picture read back from the GPU (Photo Studio, Live Studio photos): r4 x r5. */
+extern "C" void rsx_d3d12_guest_read(uint32_t w, uint32_t h);
+void func_00315EC8_lifted(ppu_context* ctx);
+void func_00315EC8(ppu_context* ctx)
+{
+    rsx_d3d12_guest_read((uint32_t)ctx->gpr[4], (uint32_t)ctx->gpr[5]);
+    func_00315EC8_lifted(ctx);
+    rsx_d3d12_guest_read(0, 0);
+}
+
 void func_000964A0(ppu_context* ctx)
 {
     static unsigned long long t0 = 0, last = 0;

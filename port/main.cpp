@@ -140,6 +140,8 @@ extern "C" void diva_options_menu_init(void);   /* options_menu.c: F1 */
 extern "C" void diva_mods_init(const char* root, const char* rom);   /* mods.cpp */
 extern "C" void diva_backup_saves(void);   /* save_backup.cpp */
 extern "C" void diva_edits_init(const char* root);   /* edit_share.cpp */
+extern "C" void diva_photo_init(const char* root);   /* photo.cpp */
+extern "C" void diva_photo_register(void);
 extern "C" void (*g_ps3_fs_redirect)(const char* guest, char* host, size_t cap);   /* sys_fs.c */
 /* The game lists its DLC folder (/dev_hdd0/game/NPUB31488/USRDIR/dlc) with the
  * raw sys_fs syscalls, and sys_fs.c sends every path holding "USRDIR/" to
@@ -679,6 +681,7 @@ int main(int argc, char** argv)
         g_ps3_fs_redirect = diva_fs_redirect;
         diva_backup_saves();
         diva_edits_init(root);
+        diva_photo_init(root);
     }
 #endif
     {   /* Title id, category and version from PARAM.SFO. Without it cellGame
@@ -695,6 +698,9 @@ int main(int argc, char** argv)
     ppu_hle_init();          /* firmware import NID -> HLE handlers */
     ppu_sysprx_register();   /* boot-critical CRT */
     ppu_fs_register();       /* cellFs over the game directory */
+#ifdef _WIN32
+    diva_photo_register();   /* the photo libraries the runtime does not have */
+#endif
     lv2_init_syscalls();     /* the lv2 syscall table */
     { extern void ps3_sampler_start(void); ps3_sampler_start(); }  /* PS3_SAMPLE=<ms>: CPU profile */
 

@@ -224,7 +224,7 @@ int  diva_unlock_state(void);
 static const wchar_t kUnlockHelp[] = L"Songs, modules, items, skins, DIVA Room, gallery. Your saves are copied first";
 enum { ID_NONE, ID_MODE, ID_SIZE, ID_VSYNC, ID_FPSC, ID_RATE, ID_PAUSE, ID_VOL, ID_MUTE, ID_RESETKEYS, ID_ANISO, ID_ASPECT,
        ID_LOGOS, ID_RUMBLE, ID_BMONTH, ID_BDAY, ID_HD, ID_HDMAKE, ID_MOD, ID_MODSDIR, ID_DLCDIR, ID_EDITSDIR,
-       ID_SHOTSDIR, ID_BACKUPSDIR, ID_RES, ID_ICONS, ID_LANG, ID_UNLOCK, ID_PICK };
+       ID_SHOTSDIR, ID_PHOTOSDIR, ID_BACKUPSDIR, ID_RES, ID_ICONS, ID_LANG, ID_UNLOCK, ID_PICK };
 
 /* Mods tab: one row per folder of mods\ (mods.cpp), next to settings.ini. A
  * mod is turned off by a '_' in front of its folder name; the game reads the
@@ -468,6 +468,7 @@ static void build_model(void)
           L"July", L"August", L"September", L"October", L"November", L"December" }, 0, 0, L"Your birthday, celebrated in the DIVA Room", false, ID_BMONTH },
         { L"Birthday day", R_CHOICE, &s_opt.bday_day, days, 0, 0, L"Your birthday, celebrated in the DIVA Room", false, ID_BDAY },
         { L"Open the screenshots folder", R_ACTION, nullptr, {}, 0, 0, L"F12 saves a screenshot there", false, ID_SHOTSDIR },
+        { L"Open the photos folder", R_ACTION, nullptr, {}, 0, 0, L"Photos taken in the game; your pictures for the Photo Studio", false, ID_PHOTOSDIR },
         { L"Unlock everything", R_ACTION, nullptr, {}, 0, 0, kUnlockHelp, false, ID_UNLOCK },
         { L"Open the save backups folder", R_ACTION, nullptr, {}, 0, 0, L"A copy of your saves at each start (the 5 newest)", false, ID_BACKUPSDIR },
     }});
@@ -621,6 +622,7 @@ static void change(int dir)
         if (dir == 0 && r.id == ID_DLCDIR) open_folder(ini_dir() + L"\\dlc");
         if (dir == 0 && r.id == ID_EDITSDIR) open_folder(ini_dir() + L"\\edits");
         if (dir == 0 && r.id == ID_SHOTSDIR) open_folder(ini_dir() + L"\\screenshots");
+        if (dir == 0 && r.id == ID_PHOTOSDIR) open_folder(ini_dir() + L"\\photos");
         if (dir == 0 && r.id == ID_BACKUPSDIR) open_folder(backups_root());
         if (dir == 0 && r.id == ID_PICK) { s_pick_result = r.key; close_menu("row chosen"); }
         return;
