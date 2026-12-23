@@ -219,9 +219,12 @@ struct Row {
     int id;
     bool restart = false;               /* applies the next time the game starts: a RESTART tag */
 };
+void diva_unlock_all(void);     /* unlock_all.cpp */
+int  diva_unlock_state(void);
+static const wchar_t kUnlockHelp[] = L"Songs, modules, items, skins, DIVA Room. Your saves are copied first";
 enum { ID_NONE, ID_MODE, ID_SIZE, ID_VSYNC, ID_FPSC, ID_RATE, ID_PAUSE, ID_VOL, ID_MUTE, ID_RESETKEYS, ID_ANISO, ID_ASPECT,
        ID_LOGOS, ID_RUMBLE, ID_BMONTH, ID_BDAY, ID_HD, ID_HDMAKE, ID_MOD, ID_MODSDIR, ID_DLCDIR, ID_EDITSDIR,
-       ID_SHOTSDIR, ID_BACKUPSDIR, ID_RES, ID_ICONS, ID_LANG, ID_PICK };
+       ID_SHOTSDIR, ID_BACKUPSDIR, ID_RES, ID_ICONS, ID_LANG, ID_UNLOCK, ID_PICK };
 
 /* Mods tab: one row per folder of mods\ (mods.cpp), next to settings.ini. A
  * mod is turned off by a '_' in front of its folder name; the game reads the
@@ -465,6 +468,7 @@ static void build_model(void)
           L"July", L"August", L"September", L"October", L"November", L"December" }, 0, 0, L"Your birthday, celebrated in the DIVA Room", false, ID_BMONTH },
         { L"Birthday day", R_CHOICE, &s_opt.bday_day, days, 0, 0, L"Your birthday, celebrated in the DIVA Room", false, ID_BDAY },
         { L"Open the screenshots folder", R_ACTION, nullptr, {}, 0, 0, L"F12 saves a screenshot there", false, ID_SHOTSDIR },
+        { L"Unlock everything", R_ACTION, nullptr, {}, 0, 0, kUnlockHelp, false, ID_UNLOCK },
         { L"Open the save backups folder", R_ACTION, nullptr, {}, 0, 0, L"A copy of your saves at each start (the 5 newest)", false, ID_BACKUPSDIR },
     }});
     s_tabs.push_back({ L"Audio", 2, {
@@ -589,6 +593,18 @@ static void save_all(void)
     diva_options_save(s_ini, &s_opt);
 }
 
+static bool s_unlock_sure;   /* pressed once: the next press unlocks */
+static const wchar_t* unlock_help(void)
+{
+    if (s_unlock_sure) return L"Press again to unlock everything. There is no way back but the copy of your saves";
+    switch (diva_unlock_state()) {
+    case 1: case 2: return L"Unlocked. Go back to the Home menu, then save in the game to keep it";
+    case -1: return L"Load your save first, then try again (a new game: save it, then load it)";
+    case -2: return L"Nothing was changed: the saves could not be copied (see run.log)";
+    }
+    return kUnlockHelp;
+}
+
 static void change(int dir)
 {
     Row& r = s_tabs[s_tab].rows[s_sel];
@@ -597,6 +613,10 @@ static void change(int dir)
     if (r.kind == R_ACTION) {
         if (dir == 0 && r.id == ID_RESETKEYS) { for (auto& k : s_keys) k.vk = k.def; keys_save(); }
         if (dir == 0 && r.id == ID_HDMAKE) hd_start();
+        if (dir == 0 && r.id == ID_UNLOCK) {   /* asks once more, then the game's thread does it */
+            if (s_unlock_sure) diva_unlock_all();
+            s_unlock_sure = !s_unlock_sure;
+        }
         if (dir == 0 && r.id == ID_MODSDIR) open_folder(mods_root());
         if (dir == 0 && r.id == ID_DLCDIR) open_folder(ini_dir() + L"\\dlc");
         if (dir == 0 && r.id == ID_EDITSDIR) open_folder(ini_dir() + L"\\edits");
@@ -636,7 +656,7 @@ static void select_tab(int t)
     const int n = (int)s_tabs.size();
     t = (t % n + n) % n;
     if (t == s_tab) return;
-    s_tab = t; s_sel = 0; s_scroll = 0; s_capture = false;
+    s_tab = t; s_sel = 0; s_scroll = 0; s_capture = false; s_unlock_sure = false;
     s_tab_t0 = now_ms();
 }
 
@@ -644,6 +664,7 @@ static void move_sel(int d)
 {
     const int n = (int)s_tabs[s_tab].rows.size();
     s_sel = (s_sel + d + n) % n;
+    s_unlock_sure = false;
 }
 
 /* ------------------------------------------------------------------------
@@ -938,7 +959,7 @@ static void draw_menu(int W, int H, double t)
             g.DrawString(h.c_str(), -1, &f, hr, nullptr, &hb);
         } else if (r.id == ID_SIZE && r.disabled) {
             g.DrawString(L"Used in windowed mode (fullscreen fills the screen)", -1, &f, PointF(x0 + 10 * k, lbottom + 8 * k), &hb);
-        } else if (r.help) g.DrawString(r.help, -1, &f, PointF(x0 + 10 * k, lbottom + 8 * k), &hb);
+        } else if (r.help) g.DrawString(r.id == ID_UNLOCK ? unlock_help() : r.help, -1, &f, PointF(x0 + 10 * k, lbottom + 8 * k), &hb);
         Font fc(&ff, 12 * k, FontStyleRegular, UnitPixel);
         SolidBrush cb(col(255, 204, 238, 238, a));
         float x = x0 + 10 * k; const float y = H - 40 * k;

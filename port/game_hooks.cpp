@@ -874,6 +874,7 @@ static void diva_test_credits_tick(ppu_context* ctx)
 extern "C" uint32_t cellGcm_fifo_flips_behind(void);
 extern "C" void cellGcm_fifo_kick(void);
 void func_006AF174_lifted(ppu_context* ctx);
+void diva_unlock_tick(void);   /* unlock_all.cpp */
 void func_006AF174(ppu_context* ctx)
 {
     static int sync = -1;
@@ -914,6 +915,7 @@ void func_006AF174(ppu_context* ctx)
     diva_watch_tick();
     diva_altscan_tick();
     diva_test_credits_tick(ctx);
+    diva_unlock_tick();
     diva_frame_rate_tick();
     if (s_fps_now >= 120) {
         /* 120 fps: the limiter waits for no vblank (step 0); one frame every

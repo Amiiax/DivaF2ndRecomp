@@ -203,6 +203,7 @@ add_executable(${PROJECT_NAME}
     game_hooks.cpp
     mods.cpp
     save_backup.cpp
+    unlock_all.cpp
     edit_share.cpp
     diag.cpp
     ${PS3RECOMP_SCAFFOLD}

@@ -45,6 +45,7 @@ extern "C" const unsigned int g_tutorial_fr_size;
 
 namespace {
 
+std::string s_rom;                            /* the game's rom folder */
 std::string s_psarc;                          /* the archive the changes go over, empty if none */
 std::map<std::string, std::string> s_loose;   /* lower-case path under rom/ -> mod file */
 
@@ -520,10 +521,23 @@ void redirect(const char* guest, char* host, size_t cap)
 
 } // namespace
 
+/* unlock_list.ull, decrypted (unlock_all.cpp). */
+bool diva_read_ull(std::vector<uint8_t>& out)
+{
+    Psarc p;
+    std::vector<uint8_t> f;
+    bool ok = p.open(s_rom + "\\data.psarc") && p.read("unlock_list.ull", f) && f.size() > 16 && !memcmp(f.data(), "DIVAFILE", 8);
+    if (p.f) fclose(p.f);
+    if (!ok) return false;
+    out.assign(f.begin() + 16, f.end());
+    return aes_ecb(out, false);
+}
+
 /* Called once before the game runs (main.cpp), with the folder that holds
  * settings.ini and the game's rom folder. */
 extern "C" void diva_mods_init(const char* root, const char* rom)
 {
+    s_rom = rom;
     const char* e = getenv("DIVA_MODS");
     if (e && !strcmp(e, "0")) return;
     const std::string dir = std::string(root) + "\\mods";
