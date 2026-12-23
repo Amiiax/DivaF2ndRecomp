@@ -41,6 +41,10 @@ def languages():
     return {c: (ROOT / "lang" / f"{c}.txt").read_bytes().decode("utf-8") for c in codes}
 
 
+def greek(c):
+    return 0x370 <= ord(c) < 0x400
+
+
 def narrow(c):
     return ord(c) < 0x1100 or 0x1E00 <= ord(c) < 0x2000
 
@@ -77,7 +81,10 @@ def main():
     have, data, show = game_letters(), b"", []
     for code, raw in languages().items():
         text = [l.split("\t", 1)[1] for l in raw.splitlines() if re.match(r"(\d+|\S+\.\d+\.name)\t", l)]
-        new = sorted({c for c in "".join(text) if c not in have and not 0xE000 <= ord(c) < 0xF900})
+        new = {c for c in "".join(text) if c not in have and not 0xE000 <= ord(c) < 0xF900}
+        if any(map(greek, new)):                         # the game's Greek is slanted maths signs: drawn too
+            new |= set(filter(greek, "".join(text)))
+        new = sorted(new)
         raw = re.sub(r"letters\t.*\r?\n", "", raw)
         if new:
             raw = re.sub(r"(name\t.*?(\r?\n))", lambda m: f"{m[1]}letters\t{''.join(new)}{m[2]}", raw, count=1)

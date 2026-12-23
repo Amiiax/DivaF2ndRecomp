@@ -465,14 +465,23 @@ bool translate_letters(std::vector<uint8_t>& farc, const char* txt, size_t len)
     /* the rows taken: an even number, so that they are whole 4x4 blocks */
     const uint32_t rows = ((uint32_t)letters.size() + 2 * kFontCols - 1) / (2 * kFontCols) * 2;
     size_t done = 0;
+    std::map<uint32_t, uint32_t> gone;      /* letter -> the one whose place it took */
+    auto taken = [&](const uint8_t* g) { return g[5] + rows >= kFontRows && (g[5] + rows - kFontRows) * kFontCols + g[4] < letters.size(); };
     for (uint64_t i = 0; i < count; i++) {
         uint8_t* g = &d[at + 8 * i];
         const uint32_t k = (g[5] + rows - kFontRows) * kFontCols + g[4];
-        if (g[5] + rows < kFontRows || k >= letters.size()) continue;
+        if (!taken(g)) continue;
         const bool narrow = letters[k] < 0x1100 || (letters[k] >= 0x1E00 && letters[k] < 0x2000);
+        gone[letters[k]] = g[0] << 8 | g[1];
         g[0] = (uint8_t)(letters[k] >> 8); g[1] = (uint8_t)letters[k];
         g[2] = narrow; g[6] = narrow ? 1 : 2; g[7] = narrow ? 11 : 20;
         done++;
+    }
+    for (uint64_t i = 0; i < count; i++) {   /* a letter the game had (Greek) must not be there twice */
+        uint8_t* g = &d[at + 8 * i];
+        const auto it = gone.find(g[0] << 8 | g[1]);
+        if (it == gone.end() || taken(g)) continue;
+        g[0] = (uint8_t)(it->second >> 8); g[1] = (uint8_t)it->second;
     }
     farc = farc_write(files);
     return done == letters.size();

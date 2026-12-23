@@ -1,0 +1,2419 @@
+# Hatsune Miku: Project DIVA F 2nd - Vietnamese menus (Language option, F1 menu).
+# One line per string: game string id, a tab, the text. "\n" is a new line.
+# Song names, lyrics and character names are left to the game.
+# "name": as listed in the F1 menu. "menu.<English>": the F1 menu itself. "button.<English>": the pictures of tools/make_buttons.py.
+# Skins (gm_customize_skin_tbl.farc).
+name	Tiếng Việt
+letters	ăĐđĩũơƯưạẢảẤấầẨẩẫậắằẳẵẶặẹẻẽếềểễệỉỊịọỏỐốồổỗộớỜờỞởỡợụủứỪừửữựỷỹ
+100000	Chơi game nhịp điệu.
+100001	Ghé thăm phòng của nhân vật.
+100002	Mua module và vật phẩm.
+100003	Tự làm clip và bản nốt nhạc.
+100004	Xem concert AR và chụp ảnh.
+100005	Xem concert và chụp ảnh.
+100006	Tải về và chia sẻ dữ liệu.
+100007	Xem kỷ lục của bạn.
+100008	Thay đổi cài đặt game.
+100009	Chơi phần hướng dẫn.
+100010	Vào game nhịp điệu.
+100011	Vào chơi Edit.
+100012	Chọn bài hát.
+100013	Chọn bài hát.
+100014	Chọn bài hát.
+100015	Chọn kiểu kết nối.
+100019	Chọn một mục.
+100020	Chọn bài nhạc.
+100021	Chỉnh nhịp độ (BPM) và nhịp.
+100022	Chọn module cho clip.
+100023	Chọn sân khấu cho clip.
+100024	Chọn Edit.
+100025	Chọn Edit mẫu.
+100026	Chia sẻ và tải Edit.
+100030	Chia sẻ và tải Edit.
+100033	Chia sẻ và tải Edit.
+100046	Chụp ảnh với các nhân vật.
+100048	Xem concert.
+100049	Chỉnh phông nền và tư thế.
+200000	: Quay lại
+200001	: Quay lại
+200002	: OK
+200003	: Di chuyển   : OK   : Quay lại
+200004	: Di chuyển   : OK   : Quay lại
+200005	: Di chuyển   : Xoay   : Zoom   : Đặt lại góc xoay   : OK
+200006	: Di chuyển   : Xoay   : Xoay/Zoom   : Đặt lại góc xoay   : OK
+200007	: Trợ giúp   : Di chuyển   : Độ khó   : Trang   : Nghe thử   : Sắp xếp   : OK   : Quay lại   
+200008	: Di chuyển   : Độ khó   : OK   : Quay lại
+200009	: Di chuyển   : OK   : Quay lại
+200010	: OK   : Quay lại
+200011	: Di chuyển   : OK   : Đóng
+200012	: Di chuyển   : OK   : Quay lại
+200013	: Di chuyển   : Đổi   : Nghe thử   : Đóng
+200014	: Di chuyển   : OK   : Đóng
+200015	: Di chuyển   : OK
+200016	: Đóng
+200017	: Trợ giúp   : Di chuyển   : Đổi thẻ   : Trang   : OK   : Quay lại
+200018	: Di chuyển   : Yêu thích   : OK   : Quay lại
+200019	: Di chuyển   : Yêu thích   : OK   : Quay lại
+200020	: Sửa nguồn âm   : Đổi thẻ   : Di chuyển   : Trang   : Nghe thử   : OK   : Quay lại
+200021	: Sửa nguồn âm   : Đổi thẻ   : Di chuyển   : Trang   : Nghe thử   : OK   : Quay lại
+200022	: Di chuyển   : OK   : Quay lại
+200023	: Di chuyển   : Trang   : OK   : Quay lại
+200024	: Di chuyển   : Trang   : OK   : Quay lại
+200025	: Di chuyển   : OK   : Quay lại
+200026	: Di chuyển   : Di chuyển nhanh   : Xoay   : Xem trước   : OK   : Quay lại
+200027	: Di chuyển   : Di chuyển nhanh   : Xoay   : Zoom   : Xem trước   : OK   : Quay lại
+200028	: Di chuyển   : Di chuyển nhanh   : OK   : Quay lại
+200029	: Di chuyển   : Di chuyển nhanh   : Xem trước   : OK   : Quay lại
+200030	: Đổi số lượng   : Di chuyển   : OK   : Quay lại
+200031	: Di chuyển   : OK   : Quay lại
+200032	Đang lưu... Vui lòng chờ.
+200033	: Di chuyển   : OK   : Quay lại
+200034	: Di chuyển   : Loại bài   : Trang   : OK   : Quay lại
+200035	: Trợ giúp   : Đổi thẻ   : Di chuyển   : Trang   : Nghe thử   : OK   : Quay lại
+200036	: Trợ giúp   : Chế độ đánh dấu   : OK   : Quay lại
+200037	: Trợ giúp   : Di chuyển   : Zoom   : OK   : Quay lại
+200038	: Tạm dừng   : Trợ giúp   : Zoom   : Hiện khung   : Bật/tắt lời
+200039	: Quay lại
+200040	: Di chuyển   : OK   : Quay lại
+200041	: Trợ giúp   : Quay lại
+200042	: Trợ giúp   : Trợ giúp   : Đổi nhân vật   : Chụp ảnh   : Dời nhân vật   : Xoay/Zoom    : Trục/Nghiêng    : Menu   : Đặt lại vị trí   : Quay lại
+200043	: Đổi nhân vật   : Di chuyển   : Dời menu   : OK   : Đóng
+200044	: Di chuyển   : OK   : Quay lại
+200045	: Trợ giúp   : Di chuyển   : OK   : Quay lại
+200046	: Di chuyển   : Đặt lại phong cách   : OK   : Quay lại
+200047	: Di chuyển   : Đổi nhân vật   : Đặt lại phong cách   : OK   : Quay lại
+200048	: Di chuyển   : Di chuyển nhanh   : Xoay   : Zoom   : OK   : Quay lại
+200049	: Di chuyển   : Di chuyển nhanh   : Xoay   : Zoom   : Mặc   : Quay lại
+200050	: Di chuyển   : Chọn   : Quay lại
+200051	: Di chuyển   : Trang   : OK   : Quay lại
+200052	: Trợ giúp   : Tùy chọn   : Toàn màn hình   : Di chuyển nhanh   : Dời   : Chọn   : Zoom   : Xem clip   : Menu chỉnh sửa   : OK
+200053	: Trợ giúp   : Tùy chọn   : Toàn màn hình   : Di chuyển nhanh   : Dời   : Chọn   : Zoom   : Xem clip   : Menu chỉnh sửa
+200054	: Trợ giúp   : Tùy chọn   : Màn hình chính   : Bật/tắt đường kẻ   : Di chuyển nhanh   : Dời   : Chọn   : Zoom   : Xem clip   : Menu chỉnh sửa   : OK
+200055	: Trợ giúp   : Tùy chọn   : Màn hình chính   : Bật/tắt đường kẻ   : Di chuyển nhanh   : Dời   : Chọn   : Zoom   : Xem clip   : Menu chỉnh sửa
+200056	: Di chuyển   : OK   : Quay lại
+200057	: Đổi thẻ   : Di chuyển   : Trang   : Nghe thử   : OK   : Quay lại
+200058	: Trợ giúp   : Di chuyển   : BPM/Nhịp   : Nghe thử   : Máy đếm nhịp   : OK   : Quay lại
+200059	: Nghe thử   : Đo BPM   : Quay lại
+200060	: Di chuyển   : OK   : Quay lại
+200061	: Di chuyển   : OK   : Quay lại
+200062	: Chỉnh   : OK/Bàn phím   : Quay lại
+200063	: Chọn   : Di chuyển nhanh   : OK/Màu   : Quay lại
+200064	: Di chuyển   : Chỉnh   : OK   : Quay lại
+200065	: Di chuyển   : Chỉnh   : OK   : Quay lại
+200066	: Di chuyển   : Chỉnh   : OK   : Quay lại
+200067	: Di chuyển   : Danh mục   : Thêm vào bảng   : Trang   : OK   : Quay lại
+200068	: Di chuyển   : Danh mục   : Sửa bảng   : Trang   : OK   : Quay lại
+200069	: Trợ giúp   : Di chuyển   : Chỉnh   : Dời khung nhìn   : Dời nhân vật   : OK/Bàn phím   : Quay lại
+200070	: Trợ giúp   : Di chuyển   : Danh mục   : Dời khung nhìn   : Zoom   : Nghe thử   : Thêm vào bảng   : Trang   : OK   : Quay lại
+200071	: Trợ giúp   : Di chuyển   : Danh mục   : Dời khung nhìn   : Zoom   : Nghe thử   : Sửa bảng   : Trang   : OK   : Quay lại
+200072	: Di chuyển   : Chỉnh   : Tắt chuyển tiếp   : Dời khung nhìn   : Zoom   : Nghe thử   : OK/Bàn phím   : Quay lại
+200073	: Di chuyển   : Danh mục   : Dời khung nhìn   : Zoom   : Nghe thử   : Trang   : OK   : Quay lại
+200074	: Di chuyển   : Danh mục   : Thêm vào bảng   : Trang   : OK   : Quay lại
+200075	: Di chuyển   : Danh mục   : Sửa bảng   : Trang   : OK   : Quay lại
+200076	: Di chuyển   : Chỉnh   : Tắt chuyển tiếp   : Nghe thử   : OK/Bàn phím   : Quay lại
+200077	: Chọn   : Trang   : OK   : Quay lại
+200078	: Di chuyển   : Danh mục   : Thêm vào bảng   : Trang   : OK   : Quay lại
+200079	: Di chuyển   : Danh mục   : Sửa bảng   : Trang   : OK   : Quay lại
+200080	: Chỉnh   : Tắt chuyển tiếp   : Nghe thử   : OK/Bàn phím   : Quay lại
+200081	: Di chuyển   : Chỉnh   : Tắt chuyển tiếp   : Nghe thử   : OK/Bàn phím   : Quay lại
+200082	: Di chuyển   : Danh mục   : Dời khung nhìn   : Zoom   : Thêm vào bảng   : Trang   : OK   : Quay lại
+200083	: Di chuyển   : Danh mục   : Dời khung nhìn   : Zoom   : Sửa bảng   : Trang   : OK   : Quay lại
+200084	: Di chuyển   : Chỉnh   : Tắt chuyển tiếp   : Dời khung nhìn   : Zoom   : Nghe thử   : OK/Bàn phím   : Quay lại
+200085	: Di chuyển   : Danh mục   : Thêm vào bảng   : Trang   : OK   : Quay lại
+200086	: Di chuyển   : Danh mục   : Sửa bảng   : Trang   : OK   : Quay lại
+200087	: Di chuyển   : Chỉnh   : Tắt chuyển tiếp   : Nghe thử   : OK/Bàn phím   : Quay lại
+200088	: Di chuyển   : Danh mục   : Trang   : OK   : Quay lại
+200089	: Di chuyển   : Nghe thử   : Trang   : OK   : Quay lại
+200090	: Di chuyển   : Danh mục   : Nghe thử   : Thêm vào bảng   : Trang   : OK   : Quay lại
+200091	: Di chuyển   : Danh mục   : Nghe thử   : Sửa bảng   : Trang   : OK   : Quay lại
+200092	: Trợ giúp   : Di chuyển   : Chỉnh   /: Dời camera   +/: Camera và tiêu điểm   +/: Dời tiêu điểm   : Nghe thử   : OK/Bàn phím   : Quay lại
+200093	: Di chuyển   : Chỉnh   : OK   : Quay lại
+200094	: Chỉnh   : Đặt lại   : Đổi mẫu   : OK   : Quay lại
+200095	: Di chuyển   : Danh mục   : Nghe thử   : Thêm vào bảng   : Trang   : OK   : Quay lại
+200096	: Di chuyển   : Danh mục   : Nghe thử   : Sửa bảng   : Trang   : OK   : Quay lại
+200097	: Di chuyển   : Chỉnh   : Nghe thử   : OK/Bàn phím   : Quay lại
+200098	: Di chuyển   : Danh mục   : Nghe thử   : Thêm vào bảng   : Trang   : OK   : Quay lại
+200099	: Di chuyển   : Danh mục   : Nghe thử   : Sửa bảng   : Trang   : OK   : Quay lại
+200100	: Di chuyển   : Chỉnh   : Nghe thử   : OK/Bàn phím   : Quay lại
+200101	: Di chuyển   : Trang   : OK   : Quay lại
+200102	: Di chuyển   : OK   : Quay lại
+200103	: Di chuyển   : OK   : Quay lại
+200104	: Di chuyển   : OK   : Quay lại
+200105	: Di chuyển   : Chỉnh   : Nghe thử   : Máy đếm nhịp   : OK/Bàn phím   : Quay lại
+200106	: Di chuyển   : Chỉnh   : OK   : Quay lại
+200107	: Trợ giúp   : Di chuyển   : OK   : Quay lại
+200108	: Di chuyển   : OK   : Quay lại
+200109	: Di chuyển   : OK   : Quay lại
+200110	: Di chuyển   : Di chuyển nhanh   : OK   : Quay lại
+200111	: Di chuyển   : OK   : Quay lại
+200112	: Nốt   : Nốt đôi   ＋: Nốt giữ   : Scratch   : Scratch đôi   ＋: Chuỗi scratch   : Quay lại
+200113	: Nốt   : Nốt đôi   ＋: Nốt giữ   : Flick   : Flick đôi   ＋: Chuỗi flick   : Quay lại
+200114	: Nốt   +: Nốt giữ   : Scratch   ＋/: Chuỗi scratch   ＋: Xem clip   : Di chuyển   : Di chuyển nhanh   : Quay lại
+200115	: Nốt   +: Nốt giữ   : Flick   ＋/: Chuỗi flick   ＋: Xem clip   : Di chuyển   : Di chuyển nhanh   : Quay lại
+200116	: Di chuyển   : OK   : Quay lại
+200117	: Dời   : Di chuyển   : OK   : Quay lại
+200118	: Di chuyển   : Dời   : Trang   : OK   : Quay lại
+200119	: Vị trí/Đường bay   : Dời   : Di chuyển nhanh   : Menu chỉnh sửa   : Xem clip   : OK   : Quay lại
+200120	: Vị trí/Đường bay   : Dời vị trí   +: Tinh chỉnh vị trí   : OK   : Quay lại
+200121	: Vị trí/Đường bay   : Chỉnh đường bay   +: Tinh chỉnh đường bay   :Chép đường bay trước   : OK   : Quay lại
+200122	: Di chuyển   : Di chuyển nhanh   : OK   : Quay lại
+200123	: Di chuyển   : Di chuyển nhanh   : OK   : Quay lại
+200124	: Trợ giúp   : Di chuyển   : OK   : Quay lại
+200125	: Di chuyển   : Tiếng nút   : OK   : Đóng
+200126	: Di chuyển   : Tiếng scratch   : OK   : Đóng
+200127	: Di chuyển   : Tiếng flick   : OK   : Đóng
+200128	: Di chuyển   : Chỉnh   : Trang   : OK   : Đóng
+200129	: Di chuyển   : OK   : Quay lại
+200130	: Thoát   : Đặt lại vị trí
+200131	: Di chuyển   : Trang   : Nghe thử   /: Dời camera   : OK   : Quay lại
+200132	: Di chuyển   : Nghe thử   : Máy đếm nhịp   : OK   : Quay lại
+200133	: Di chuyển   : Nghe thử   : Máy đếm nhịp   : OK   : Quay lại
+200134	: Quay lại
+200135	: OK   : Quay lại
+200136	: Trợ giúp   : Trang   : Di chuyển   : OK   : Quay lại
+200137	: Trợ giúp   : OK   : Quay lại
+200138	: Di chuyển   : Trang   : OK   : Quay lại
+200139	: Di chuyển   : OK   : Quay lại
+200140	: Di chuyển   : Trang   : Bảng xếp hạng: thêm/bỏ   : Làm mới   : OK   : Quay lại
+200141	: Di chuyển   : Tuần/Tổng   : Trang   : OK   : Quay lại
+200142	: Di chuyển   : OK   : Quay lại
+200143	: Di chuyển   : Âm lượng   : Nghe thử   : Mặc định   : Quay lại
+200144	: Di chuyển   : Đổi   : Mặc định   : Quay lại
+200145	: Di chuyển   : Mặc định   : OK   : Quay lại
+200146	: Đóng   : Tiếp tục   : Quay lại
+200147	: Tiếp tục   : Quay lại
+200148	: Trợ giúp   : Dời khung nhìn   : Zoom   : Đổi camera   : Mở menu   : Chế độ tương tác   : Quay lại
+200149	: Trợ giúp   : Mở menu   : Quay lại
+200150	: Di chuyển   : OK   : Quay lại
+200151	: Di chuyển   : OK   : Quay lại
+200152	: Quay lại
+200153	: Đổi giờ   : OK   : Quay lại
+200154	: Kiểu báo thức   : Di chuyển   : Trang   : Nghe thử   : OK   : Quay lại
+200155	: Trợ giúp   : Chọn/bỏ tất cả   : Di chuyển   : Trang   : Menu lựa chọn   : Chọn/bỏ   : OK   : Quay lại
+200156	: Di chuyển   : OK   : Quay lại
+200157	: Di chuyển tự do   : Dời   : Chọn   : Zoom   : Dán   : Quay lại
+200158	: Trợ giúp   : Di chuyển   : OK   : Quay lại
+200159	: Di chuyển   : OK   : Quay lại
+200160	: Di chuyển   : OK   : Quay lại
+200161	: Đổi bài   : Quay lại
+200162	: Di chuyển   : Trang   : Quay lại
+200163	: Di chuyển   : OK   : Quay lại
+200164	: Di chuyển   : Trang   : OK   : Quay lại
+200165	: Di chuyển   : Menu hồ sơ   : OK   : Quay lại
+200166	: Đổi hồ sơ   : Đổi thông tin   : Quay lại
+200167	: Di chuyển   : Trang   : Quay lại
+200168	: Di chuyển   : OK   : Quay lại
+200169	: Trợ giúp   : Đổi thẻ   : Di chuyển   : Trang   : OK   : Quay lại
+200170	: Di chuyển   : Trang   : OK   : Quay lại
+200171	: Di chuyển   : Trang   : OK   : Quay lại
+200172	: Đổi   : Di chuyển   : Nghe thử   : OK   : Quay lại
+200173	: Di chuyển   : Trang   : Nghe thử   : OK   : Quay lại
+200174	: Di chuyển   : Trang   : OK   : Quay lại
+200175	: Di chuyển   : Trang   : OK   : Quay lại
+200176	: Di chuyển   : OK   : Quay lại
+200177	: Di chuyển   : OK   : Quay lại
+200178	: Di chuyển   : Xoay   : OK   : Quay lại
+200179	: Di chuyển   : Xoay   : OK   : Quay lại
+200180	: Di chuyển   : OK   : Quay lại
+200181	: Di chuyển   : Xoay   : OK   : Quay lại
+200182	: Di chuyển   : OK   : Quay lại
+200183	: Chọn vật phẩm   : OK   : Quay lại
+200184	: Chọn vật phẩm   : OK   : Quay lại
+200185	: Dời vị trí   : Tháo hết   : Đặt/Đổi   : Quay lại
+200186	: Dời vị trí   : Tháo hết   : Đặt/Đổi   : Quay lại
+200187	: Dời vị trí   : Tháo hết   : Đặt/Đổi   : Quay lại
+200188	: Di chuyển   : Di chuyển nhanh   : Nghe thử   : OK   : Quay lại
+200189	: Tạo ảnh thu nhỏ   : Xóa ảnh thu nhỏ   : Quay lại
+200190	: Di chuyển   : Trang   : OK   : Quay lại
+200191	: Trợ giúp   : Đổi thẻ   : Di chuyển   : Trang   : Quay lại
+200192	: Di chuyển   : Trang   : OK   : Quay lại
+200193	: Sửa nguồn âm   : Đổi thẻ   : Di chuyển   : Trang   : Nghe thử   : OK
+200194	: Sửa nguồn âm   : Đổi thẻ   : Di chuyển   : Trang   : Nghe thử   : OK
+200195	: Đổi nhân vật   : Di chuyển   : Chỉnh   : Dời menu   : Đóng
+200196	: Hiện menu   : Đổi nhân vật   : Di chuyển   : Chỉnh   : Dời menu   : Đóng
+200197	: Di chuyển   : OK   : Quay lại
+200198	: Di chuyển   : Trang   : Tìm lại   : Chi tiết   : OK   : Quay lại
+200199	: Di chuyển   : Trang   : OK   : Quay lại
+200200	: Di chuyển   : Trang   : Tìm lại   : Chọn nhân vật   : OK   : Quay lại
+200201	: Di chuyển   : Trang   : Menu hồ sơ   : OK   : Quay lại
+200202	: Di chuyển   : Đổi   : OK   : Quay lại
+200203	: Trợ giúp   : Dời khung nhìn   : Đổi camera   : Mở menu   : Chế độ tương tác   : Quay lại
+200204	: Di chuyển   : Trang   : Chi tiết   : OK   : Quay lại
+200205	: Di chuyển   : Trang   : OK   : Quay lại
+200206	: Di chuyển   : OK   : Quay lại
+200207	: Di chuyển   : Trang   : OK   : Quay lại
+300000	: Trợ giúp   : Di chuyển   : Độ khó   : Trang   : Nghe thử   : Sắp xếp   : OK   : Quay lại
+300001	: Di chuyển   : OK   /: Đóng
+300002	: Trợ giúp   : Di chuyển   : Đổi thẻ   : Trang   : OK   : Quay lại
+300003	: Sửa nguồn âm   : Đổi thẻ   : Di chuyển   : Trang   : Nghe thử   : OK   : Quay lại
+300004	: Sửa nguồn âm   : Đổi thẻ   : Di chuyển   : Trang   : Nghe thử   : OK   : Quay lại
+300005	: Sửa nguồn âm   : Đổi thẻ   : Di chuyển   : Trang   : Nghe thử   : OK
+300006	: Sửa nguồn âm   : Đổi thẻ   : Di chuyển   : Trang   : Nghe thử  : OK
+300007	: Di chuyển   : Di chuyển nhanh   : Xoay   : Xem trước   : OK   : Quay lại
+300008	: Di chuyển   : Di chuyển nhanh   : Xoay   : Zoom   : Xem trước   : OK   : Quay lại
+300009	: Di chuyển   : Di chuyển nhanh   : OK   : Quay lại
+300010	: Di chuyển   : Di chuyển nhanh   : Xem trước   : OK   : Quay lại
+300011	: Di chuyển   : Di chuyển nhanh   : Xoay   : Zoom   : OK   : Quay lại
+300012	: Di chuyển   : Di chuyển nhanh   : Xoay   : Zoom   : Mặc   : Quay lại
+300013	: Di chuyển   : Trang   : OK   : Quay lại
+300014	: Di chuyển   : Trang   : OK   : Quay lại
+300015	: Di chuyển   : Trang   : OK   : Quay lại
+300016	: Di chuyển   : Trang   : Quay lại
+300017	: Trợ giúp   : Đổi thẻ   : Di chuyển   : Trang   : OK   : Quay lại
+300018	: Kiểu báo thức   : Di chuyển   +/: Di chuyển nhanh   : Nghe thử   : OK   : Quay lại
+300019	: Trợ giúp   : Chọn/bỏ tất cả   : Di chuyển   : Trang   : Menu lựa chọn   : Chọn/bỏ   : OK   : Quay lại
+300020	: Di chuyển   : Trang   : Quay lại
+300021	: Trợ giúp   : Di chuyển   +/: Di chuyển nhanh   : OK   : Quay lại
+300022	: Di chuyển   +/: Di chuyển nhanh   : OK   : Quay lại
+300023	: Đổi   : Di chuyển   +/: Di chuyển nhanh   : Nghe thử   : OK   : Quay lại
+300024	: Đổi thẻ   : Di chuyển   ＋/: Di chuyển nhanh   : Nghe thử   : OK   : Quay lại
+300025	: Di chuyển   +/: Di chuyển nhanh   : OK   : Quay lại
+300026	: Di chuyển   +/: Di chuyển nhanh   : OK   : Quay lại
+300027	: Trợ giúp   : Trợ giúp   : Đổi nhân vật   : Chụp ảnh   : Dời nhân vật   : Xoay/Zoom   : Trục/Nghiêng   : Menu   : Đặt lại vị trí   : Quay lại
+300028	: Đổi nhân vật   : Di chuyển   : Dời menu   : OK   : Đóng
+300029	: Di chuyển   : Trang   : Nghe thử   : OK   : Quay lại
+300030	: Đổi thẻ   : Di chuyển   : Trang   : Nghe thử   : OK   : Quay lại
+300031	: Di chuyển   : Trang   : Nghe thử   /: Dời camera   : OK   : Quay lại
+300032	: Di chuyển   : OK   : Quay lại
+300033	: Chọn   : Di chuyển nhanh   : OK/Màu   : Quay lại
+300034	: Trợ giúp   : Di chuyển   : Chỉnh   : Dời khung nhìn   : Dời nhân vật   : OK/Bàn phím   : Quay lại
+300035	: Di chuyển   : Danh mục   : Dời khung nhìn   : Zoom   : Nghe thử   : Trang   : OK   : Quay lại
+300036	: Chọn   : Trang   : OK   : Quay lại
+300037	: Di chuyển   : Danh mục   : Trang   : OK   : Quay lại
+300038	: Di chuyển   : Chỉnh   : OK   : Quay lại
+300039	: Di chuyển   : OK   : Quay lại
+300040	: Di chuyển   : OK   : Quay lại
+300041	: Di chuyển   : Di chuyển nhanh   : OK   : Quay lại
+300042	: Di chuyển   : Di chuyển nhanh   : Xem clip   : OK   : Quay lại
+300043	: Di chuyển   : Di chuyển nhanh   : Xem clip   : OK   : Quay lại
+300044	: Di chuyển   : Trang   : OK   : Quay lại
+300045	: Di chuyển   : Trang   : OK   : Quay lại
+300046	: Di chuyển   : Di chuyển nhanh   : OK   : Quay lại
+300047	: Dời   : Di chuyển nhanh   : Di chuyển   : Trang   : OK   : Quay lại
+300048	: Vị trí/Đường bay   : Dời   : Di chuyển nhanh   : Menu chỉnh sửa   : Xem clip   : OK   : Quay lại
+300049	: Di chuyển   : Di chuyển nhanh   : OK   : Quay lại
+300050	: Di chuyển   : Di chuyển nhanh   : OK   : Quay lại
+300051	: Di chuyển   : Trang   : Chỉnh   : OK   : Quay lại
+300052	: Di chuyển   : Di chuyển nhanh   : OK   : Quay lại
+300053	: Trợ giúp   : Di chuyển tay   : Mặt sau   : Chạm   : Mở menu   : Quay lại
+300054	: Di chuyển   : OK   : Quay lại
+300055	: Di chuyển   : Xoay   : OK   : Quay lại
+300056	: Di chuyển   : Xoay   : OK   : Quay lại
+300057	: Di chuyển   : OK   : Quay lại
+300058	: Di chuyển   : Xoay   : OK   : Quay lại
+300059	: Đổi nhân vật   : Di chuyển   : Chỉnh   : Dời menu   : OK   : Đóng
+300060	: Hiện menu   : Đổi nhân vật   : Di chuyển   : Chỉnh   : Dời menu   : Đóng
+300061	: Trợ giúp   : Đổi thẻ   : Di chuyển   : Trang   : Menu chỉnh sửa   : OK   : Quay lại
+300062	: Di chuyển   : Trang   : OK   : Quay lại
+1000000	Về menu chính?
+1000001	Về DIVA Room?
+1000002	Chơi phần hướng dẫn?
+1000003	Chọn phần hướng\ndẫn bạn muốn chơi.
+1000004	Chơi bài này?
+1000005	Xem clip của\nbài này?
+1000006	Về phần chọn bài?
+1000007	Về màn hình tiêu đề?
+1000008	Về màn hình tiêu đề?\nDữ liệu chưa lưu sẽ mất.
+1000009	Bạn sắp thoát Edit Mode.\nThay đổi chưa lưu sẽ mất.\nTiếp tục?
+1000010	Mở menu phong cách?
+1000012	Chơi bài này?
+1000020	Thoát chế độ chân dung?
+1000021	Rời studio ảnh?
+1000022	Mở menu phong cách?
+1000023	Đặt lại vị trí?
+1000024	Xóa cài đặt này?
+1000025	Kết thúc trò chơi nhỏ?
+1000026	Chơi ván nữa nhé?
+1000027	Mua\n"%s"\nvới giá %d Diva Points?
+1000028	Cảm ơn bạn đã mua!
+1000029	Không đủ Diva Points!
+1000030	Hiện chưa có skin\nnào được bán.
+1000031	Về chế độ chân dung?
+1000032	Về studio ảnh?
+1000034	Về Live Studio?
+1000035	[Bài gợi ý]\n\nNhững bài có màu cầu vồng là bài\ngợi ý. Hoàn thành chúng, bạn sẽ\nnhận nhiều Diva Points hơn thường lệ.\nThưởng này chỉ có một lần thôi!
+1000037	Không có Edit nào. Về\nmenu game nhịp điệu.
+1000038	Không có gì để sửa.
+1000039	Thêm vào yêu thích
+1000040	Đổi tên
+1000041	Xóa mục yêu thích
+1000042	Đổi thứ tự
+1000043	Đổi tên?
+1000044	Xóa khỏi yêu thích?
+1000045	Đổi thứ tự?
+1000046	Thêm vào yêu thích?
+1000047	Đã thêm vào yêu thích.
+1000048	Không thêm được vào yêu thích.
+1000049	Đến cửa hàng?
+1000050	Module này không đeo được vật phẩm.
+1000051	Module này không dùng được trong DIVA Room.
+1000052	Tháo hết vật phẩm?
+1000053	Không nhập được chữ.
+1000054	Về menu phong cách?
+1000055	Không có gì để tải.
+1000056	Về phần chỉnh sửa?
+1000057	Tải mục yêu thích này?
+1000058	Ghi đè mục yêu thích này?
+1000059	Không tải được mục yêu\nthích của nhân vật khác.
+1000060	Đã có trong yêu thích rồi.
+1000061	Bỏ các thay đổi?
+1000062	Thêm vào bảng?
+1000063	Đặt tên bảng
+1000064	Xóa bảng
+1000065	Đổi tên bảng?
+1000066	Xóa bảng?
+1000067	Tạo dữ liệu hệ thống mới cho\n"Hatsune Miku: Project DIVA F 2nd"?
+1000068	Game có thể tự động lưu.\nBật tự động lưu?\n\n* Có thể đổi sau trong menu Khác.\n* Edit Mode không tự động lưu.
+1000071	Không đủ chỗ cho clip. Hãy đổi module.
+1000072	Dùng module trước đó?
+1000073	Dùng module gợi ý?
+1000074	Dùng module mặc định?
+1000075	Bỏ các thay đổi?
+1000076	Bạn chưa có danh hiệu này.
+1000077	Hồ sơ đang khóa, không xóa được.
+1000078	Xóa hồ sơ này?
+1000081	Một số TV cần chỉnh lại cỡ hình.\nHãy chỉnh sao cho thấy trọn\nkhung màu đỏ nhé.\nMục này cũng có trong menu Khác.
+1000082	Xem những thứ mở khóa được?
+1000085	Đã có bài mới:\n"%s".
+1000086	Giờ bạn chơi được hướng dẫn "%s".
+1000087	Module "%s"\nđã có ở cửa hàng!
+1000088	Vật phẩm "%s"\nđã có ở cửa hàng!
+1000089	Giờ bạn vào được DIVA Room: %s.
+1000090	Chủ đề phòng "%s"\nđã có ở cửa hàng.
+1000091	Nội thất "%s"\nđã có ở cửa hàng.
+1000092	Đồ bày phòng "%s"\nđã có ở cửa hàng.
+1000093	Quà "%s"\nđã có ở cửa hàng.
+1000094	Bài "%s"\nđã có trong Live Studio.
+1000096	Skin "%s"\nđã có ở cửa hàng.
+1000097	Bạn nhận được danh hiệu\n"%s".
+1000105	Đã lưu.
+1000110	Dữ liệu hệ thống đã bị xóa. Cross-Save\nvà tự động lưu đang tắt.\nĐể bật lại, hãy lưu bằng mục "Lưu"\ntrong menu "Khác".
+1000112	Không lưu được: chưa tạo được ba ô\ncần cho dữ liệu hệ thống.
+1000113	Đang kiểm tra dữ liệu lưu...
+1000114	Không tìm thấy bài. Bài sẽ bị gỡ khỏi playlist.
+1000118	Không tìm thấy dữ liệu lưu.
+1100009	Quay lại
+1100048	Dữ liệu này đã bị xóa.
+1100049	Lưu Edit
+1100050	Xóa Edit
+1100051	Xóa
+1100052	Không lấy được dữ liệu.
+1100053	(Đã xóa)
+1100064	Đang xóa Edit...
+1100065	Không xóa được Edit.
+1100067	Đã xóa\nEdit.
+1100068	Cần lưu dữ liệu hệ thống. Tiếp tục?
+1100124	Dữ liệu hệ thống sẽ được lưu. Tiếp tục?
+1100138	Xóa dữ liệu này?
+1100139	Ghi đè dữ liệu?
+1100140	Không nhập được chữ.
+1100141	Bài này quá lớn,\nkhông nhập được.
+1100142	Không đủ chỗ!
+1200000	Chép vị trí gần nhất?
+1200001	Đặt lại góc camera?
+1200002	Cài đặt động tác\ncũng sẽ đổi theo.
+1200003	Không xóa được động tác khi\nnhân vật đang cầm nhạc cụ.
+1200004	Không chép được động tác khi\nnhân vật đang cầm nhạc cụ.
+1200005	Không dời được động tác khi\nnhân vật đang cầm nhạc cụ.
+1200006	Không sửa được động tác khi\nnhân vật đang cầm nhạc cụ.
+1200007	Không chọn được động tác khi\nnhân vật đang cầm nhạc cụ.
+1200008	Chọn nơi chép Edit vào.
+1200009	Đã tải Edit.
+1200010	Chép không thành công.
+1200011	Đã hủy sao chép.
+1200012	Tải không thành công.
+1200013	Đã hủy tải.
+1200014	Xóa không thành công.
+1200015	Đã hủy xóa.
+1200016	Edit có mật khẩu.\nHãy nhập mật khẩu.\nBấm  để về\nmenu.
+1200017	Sai mật khẩu!\nBấm  để về\nmenu.
+1200018	Sai mật khẩu!\nVề menu chỉnh sửa.
+1200019	Edit có mật khẩu.\nHãy nhập mật khẩu.\nBấm  để về\ntùy chọn.
+1200020	Sai mật khẩu!\nBấm  để về\ntùy chọn.
+1200021	Sai mật khẩu!\nVề tùy chọn.
+1200022	Đúng mật khẩu
+1200023	Bấm  để phát bài hát.\nBấm  theo nhịp:\nsau 30 giây bạn sẽ thấy\nBPM trung bình.
+1200024	Các nốt sau ô nhịp này sẽ bị xóa\nvà bắt đầu nhập theo thời gian thực.\nNếu BPM chưa đúng, bài hát và nốt\ncó thể lệch nhau.\nLưu ý: thay đổi theo thời gian thực\nkhông lấy lại được bằng "Hoàn tác"\ntrong menu chỉnh sửa.
+1200025	Các nốt trong vòng lặp sẽ bị xóa\nvà bắt đầu nhập theo thời gian thực.\nNếu BPM chưa đúng, bài hát và nốt\ncó thể lệch nhau.\nLưu ý: thay đổi theo thời gian thực\nkhông lấy lại được bằng "Hoàn tác"\ntrong menu chỉnh sửa.
+1200026	Không thêm\nđược nốt nữa.
+1200027	Không thêm được Technical Zone\nnữa. Hãy xóa bớt một cái trước.
+1200028	Không đặt được Technical Zone\nở đây: quá gần cái khác.
+1200030	Một số dữ liệu đã được thay thế vì\nbạn chưa mua các món cần thiết.
+1200031	Không đủ chỗ cho clip. Hãy chọn\nmodule hoặc sân khấu khác.
+1200032	Không tìm thấy dữ liệu.
+1200033	Vòng lặp quá ngắn.
+1200034	Chọn điểm đầu.
+1200035	Chọn điểm cuối.
+1200036	Chọn đoạn.
+1200037	Đổi độ dài.
+1200038	Không thêm được lời nữa.
+1200039	Clip quá lớn. Hãy thu gọn lại.
+1200040	Mọi dữ liệu Edit chưa lưu\nsẽ bị ghi đè. Tiếp tục?
+1200041	Chỉ chèn những nốt đã có. Tiếp tục?
+1200042	Chưa đặt vòng lặp. Bấm\n rồi đặt trong menu.
+1200043	Vòng lặp quá ngắn. Cần\nít nhất một nốt đen.
+1200044	Chọn chế độ chỉnh sửa\nCả hai đều sửa được như nhau.
+1200045	Chọn đoạn rồi bấm .
+1200046	Chọn đoạn rồi bấm .
+1200052	Ảnh thu nhỏ sẽ bị\nghi đè. Tiếp tục?
+1200053	Đã tạo ảnh thu nhỏ. Xem trong\ntùy chọn, mục "Thông tin bài".
+1200054	Ảnh thu nhỏ sẽ bị\nxóa. Tiếp tục?
+1200055	Chọn đoạn cần sửa.
+1200056	Không đủ chỗ cho liên ba\nở đây. Hãy chọn chỗ khác.
+1200057	Không xóa được nốt này.\n\nHãy sửa các nốt bên cạnh sao cho\ncác nốt trong chuỗi cách nhau\ntối đa 4 phách rồi thử lại.
+1200058	Nguồn âm
+1200059	Thiếu thông tin nguồn âm. Hãy\nđiền trong tùy chọn chỉnh sửa.
+1200060	Bài trong Edit đã được\nthay vì bạn không có\nbài cần thiết.
+1200061	Chiều cao thật
+1200062	Cao bằng nhau
+1200063	: Chèn nốt
+1200064	: Quay lại
+1300002	Về danh sách mở khóa.
+1300003	Về chơi Edit.
+1300008	Về lời nhờ của nhân vật.
+1300010	Về tương tác với nhân vật.
+1300016	Về màn hình\nchỉnh sửa chính.
+1300017	Về chế độ dễ.
+1300018	Về Mikudayo.
+1300019	Về phong cách nhân vật.
+1300020	Về vị trí nhân vật.
+1300021	Về động tác.
+1300022	Về camera.
+1300023	Về nốt.
+1300024	Về tùy chọn chỉnh sửa.
+1300026	Về chân dung.
+1300027	Về studio ảnh.
+1300028	Về phần chọn bài.
+1300030	Về Live Studio.
+1400000	Bày lại phòng?
+1400001	Mở menu phong cách?
+1400002	Xem tiểu cảnh?
+1400003	Chọn quà?
+1400004	Mở bộ sưu tập tiểu cảnh?
+1400005	Đến: %s?
+1400006	Dùng: %s?
+1400007	Đến cửa hàng?
+1400008	Đến cửa hàng?
+1400009	Tặng: %s?\nCho: %s
+1400010	Thoát: %s?
+1400011	Đổi: %s?
+1400012	Chơi gì đó không?
+1400013	Bạn đang ở phòng này rồi.
+1400014	Chưa vào đây được đâu.
+1400015	Món đồ này chưa dùng được.
+1400016	Dọn hết đồ trên sàn?
+1400017	Dọn hết đồ trên kệ?
+1400018	Dọn hết đồ trên tường?
+1400019	Bạn đã có 22 món rồi.\nKhông nhét thêm được nữa.
+1400020	Đã đưa hình lên màn hình.
+1400021	Tải không thành công. Hãy chọn\nhình JPG hoặc PNG từ 256x256 đến\n1920x1080 pixel, tối đa 10 MB.
+1400022	Tải không thành công.
+1400023	Làm theo lời nhờ?
+1400024	Có vẻ giờ chưa phải lúc tặng quà...
+1400025	nhân vật
+1500000	Tắt TV?
+1500001	Xóa playlist?
+1500002	Xóa bài?
+1500003	Bắt đầu phát?
+1500006	Hủy
+1500007	Không đủ chỗ. Hãy\ndọn bớt playlist.
+1600000	Tải không thành công. Hãy chọn\nhình JPG hoặc PNG từ 256x256 đến\n1920x1080 pixel, tối đa 10 MB.
+1600001	Tải không thành công.
+1600002	Chọn phông nền mới?
+1600004	Tranh 2D
+1600005	Đặt lại phông nền
+1600006	Không lưu được hình.\nHãy dọn bớt dung lượng.
+1600007	Không lưu được hình.
+1700000	Không dùng được dữ liệu lưu của người dùng khác.
+1700001	Không đủ dung lượng trống.
+1700007	Ngừng lưu?
+1700008	Ngừng tải?
+1700009	Ngừng xóa?
+1700010	Lưu không thành công.\nNgừng lưu?
+1700011	Tải không thành công.\nNgừng tải?
+1700012	Xóa không thành công.\nNgừng xóa?
+1700013	Không lưu được\n%s.\nNgừng lưu?
+1700014	Không tải được\n%s.\nNgừng tải?
+1800000	Game sẽ được cài đặt.\nCần ít nhất %lldMB trống.\nTiếp tục?
+1800001	Hủy cài đặt?
+1800002	Đã cài đặt xong.
+1800003	Đang hủy cài đặt. Vui lòng chờ.
+1800004	Đang cài đặt. Đừng tắt PlayStation®3.
+1800005	Còn khoảng %d phút...
+1800006	Còn khoảng %d giây...
+1800007	Không cài đặt được game.
+1800008	Game đã được cài rồi.
+2000000	Âm lượng nút trong\n\ngame nhịp điệu.
+2000001	Âm lượng nhạc nền.
+2000002	Âm lượng hiệu ứng âm thanh.
+2000006	Chỉnh nốt cho khớp\n\nvới độ trễ của TV.
+2000007	Có nghe giọng hát khi bạn\n\ntrượt nốt (MISS) hay không.
+2000008	Độ nhạy của scratch.
+2000009	Độ nhạy của flick.
+2000011	Bật hoặc tắt tự động lưu.
+2000012	Lưu tiến trình của bạn.
+2000013	★Tải game
+2000014	★Xóa game
+2000015	Về màn hình tiêu đề.
+2000016	Chỉnh nốt cho khớp với\n\nđộ trễ của TV. Chỉ áp\n\ndụng khi chơi Edit.
+2000017	Chỉnh cỡ hình.
+2000018	3D trong clip\n\nvà Live Studio.
+2000019	Độ sâu của hình 3D.
+2000020	Hình 3D nổi ra bao nhiêu.
+2000021	3D trong clip và Live\n\nStudio. Cần TV 3D.
+2000022	Độ sâu của hình\n\n3D. Cần TV 3D.
+2000023	Hình 3D nổi ra bao\n\nnhiêu. Cần TV 3D.
+2000024	Cài đặt game và lời\n\nbài hát: romaji tiếng\n\nNhật hoặc tiếng Anh.
+2000025	Cài đặt âm thanh.
+2000026	Cài đặt hình ảnh.
+2000027	Chỉnh thời điểm bấm nốt\n\ntrong game nhịp điệu.
+2000028	Cài dữ liệu game\n\nvào PlayStation®3.
+2000030	Chỉnh vùng an toàn.
+2000031	Bắt đầu cân chỉnh?
+2000032	Ba nốt sẽ từ từ lướt qua màn hình.\n\nBấm  khi từng nốt chạm đích nhé.
+2000033	Đã tính xong độ trễ của game nhịp điệu. Nếu\nbạn bấm trúng cả ba nốt thì chắc là ổn rồi.
+2000034	Cân chỉnh nút
+2000035	Làm lại
+2000036	Áp dụng
+2000037	Âm lượng khi Chance\n\nTime thành công.
+2000038	Cách chơi scratch trong\n\ngame nhịp điệu. "Cần":\n\ncần trái và cần phải.
+2000041	Lời hát: bản dịch tiếng Anh\n\nhoặc tiếng Nhật viết romaji.\n\nMột số bài không có bản dịch.
+2100011	Tháo hết
+2100012	BAD/MISS được tính
+2100013	là SAFE: không mất
+2100014	năng lượng, nhưng kết
+2100015	quả là "SO CLOSE".
+2100016	Khi cạn năng lượng,
+2100017	vật phẩm này nạp đầy
+2100018	100% một lần.
+2100020	Dễ được COOL, GOOD
+2100021	và SAFE
+2100022	hơn.
+2100024	Không còn nốt đôi
+2100025	và sao đôi
+2100026	nữa.
+2100028	Không còn nốt đôi
+2100029	và sao đôi
+2100030	nữa.
+2100032	Nốt ☆ bấm được
+2100033	bằng ///.
+2100036	Nốt ☆ bấm được
+2100037	bằng /.
+2100040	Nốt hiện ra trễ hơn
+2100041	bình thường.
+2100044	GOOD và SAFE cũng mất
+2100045	năng lượng, thanh năng
+2100046	lượng chỉ đầy
+2100047	được một nửa.
+2100048	Nốt bay nhanh hơn
+2100049	bình thường.
+2100052	Nốt và đích nhỏ hơn
+2100053	bình thường.
+2100056	Nốt bay đến từ
+2100057	khắp mọi hướng.
+2100060	Tháo hết vật phẩm
+2100061	đã chọn.
+2200000	Tải Edit từ\n\nbảng xếp hạng.
+3000201	Menu này cho bạn xem các module và vật\nphẩm mở khóa được trong game nhịp điệu.
+3000202	Điều kiện "theo bài" phải đạt ở đúng bài đã chọn.\nĐiều kiện "chung" thì tính mọi bài bạn chơi.
+3000203	Tên màu trắng nghĩa là đã mở khóa. Với tên\nmàu xám, đưa con trỏ vào để xem điều kiện.
+3000204	Khi mở khóa một món, bạn sẽ thấy điều kiện của món ở\ntrên và ở dưới nó. Đạt đủ rồi thì ra cửa hàng mua thôi!
+3000301	Trong menu Edit, bạn chơi được mọi Edit đã tải về hoặc\ntự làm. Cái nào không cần thì xóa trong Edit Mode.
+3000302	Thả tim cho một Edit là nó vào mục\nyêu thích! Chọn Edit rồi bấm .
+3000303	Thẻ "Yêu thích" chỉ hiện những bài bạn đã đánh dấu.
+3000401	Ở đây bạn đổi module của nhân vật và skin của game nhịp\nđiệu. Nhớ ghé cửa hàng nữa nhé: cả đống quần áo đấy!
+3000402	Module được chọn cho từng nhân vật, còn menu\nphân vai cho bạn đổi chỗ các nhân vật. Mở khóa\nrồi thì dùng được cả module gợi ý cho bài hát!
+3000403	Một số bài có khách mời. Khi đạt điều\nkiện, bạn đổi được cả module của họ.
+3000404	Chọn module, vật phẩm rồi chơi cho đã! \nđặt lại phong cách. Trong menu module, bạn\nlưu và tải được những phong cách yêu thích.
+3000701	DIVA Room là nơi Miku và các bạn sinh sống.
+3000702	Bấm  để mở menu phòng. Trong "Bày trí", bạn\nđổi chủ đề phòng, kê nội thất và đặt đồ.
+3000703	Một vài món đồ trong phòng sẽ khiến nhân vật chú ý.\nDanh sách các cảnh đó nằm trong menu, mục "Tiểu cảnh".
+3000704	Trong "Quà tặng", bạn có thể tặng gì đó\ncho nhân vật! Phản ứng tùy vào nhân vật,\nmón quà và số lần bạn đã tặng món đó.
+3000705	"Đồ chơi" gồm các món có chức năng đặc biệt.
+3000706	Khi đang rất vui, nhân vật có thể nhờ bạn một\nviệc. Thấy biểu tượng đặc biệt trên đầu thì hãy\nvào chế độ tương tác xem bạn ấy muốn gì nhé!
+3000707	Giúp được một lời nhờ thì tình bạn càng\nkhăng khít, nên hãy lắng nghe thật kỹ!
+3000801	Khi đang rất vui, nhân vật có thể nhờ bạn\nmột việc. Thấy biểu tượng đặc biệt thì hãy\nvào chế độ tương tác xem bạn ấy muốn gì nhé!
+3000802	Giúp được một lời nhờ thì tình bạn càng\nkhăng khít, nên hãy lắng nghe thật kỹ!
+3000901	Trong "Bày trí", bạn tha hồ trang trí phòng\ntheo ý mình! Chọn một món rồi bấm  để đặt!
+3000902	"Đổi cả bộ" thay toàn bộ nội thất một lượt.\nTất nhiên không có nội thất thì chịu!
+3000903	Chọn chỗ rồi bấm . Bạn cũng có thể đổi\nhoặc gỡ đồ. Cứ thỏa sức sáng tạo nhé!
+3001101	Nghe chút nhạc nhé? Chọn một bài rồi phát thôi!
+3001102	Playlist giống như album của riêng bạn.\nChọn "Playlist mới" và nó sẽ hiện bên trái.
+3001103	Bấm  để chọn playlist: trong menu,\nbạn có thể sửa, đổi tên, dời hoặc xóa.
+3001104	Chọn phần sửa, rồi "Thêm". Bạn có thể thêm bài có\nclip trong game hoặc file MP3 trong bộ nhớ máy.
+3001105	Danh sách bên phải để đổi thứ tự và xóa bài.\nKhi "Đã dùng" lên 100% thì hết chỗ. Mọi\nplaylist dùng chung phần dung lượng này.
+3001106	Thêm bài rồi nghe thôi! Có thể trộn bài hoặc lặp lại. Nếu\nđặt "Phòng" là "ON", playlist sẽ phát trong DIVA Room.
+3001201	Muốn xem clip không? Chọn\nmột cái rồi phát thôi!
+3001202	Bạn cũng làm được playlist clip để xem\nđi xem lại những clip mình thích. Chọn\n"Playlist mới" và nó sẽ hiện bên trái.
+3001203	Bấm  để chọn playlist: trong menu,\nbạn có thể sửa, đổi tên, dời hoặc xóa.
+3001204	Chọn phần sửa, rồi "Thêm" để thêm bài trong\n"Hatsune Miku: Project DIVA F 2nd". Menu bên phải\nđể đổi phong cách, cảnh thưởng, thứ tự hoặc xóa.
+3001205	"Cảnh thưởng" quyết định có chiếu cảnh\nthưởng hay không. Tổng các playlist không\nđược vượt 100% ở góc trên bên phải.
+3001206	Phát playlist mới thôi! Có thể trộn bài hoặc\nlặp lại. Module giống như trong game nhịp\nđiệu. Phím hướng để đổi bài, START để thoát.
+3001301	Ở đây bạn xem hình và video mở đầu toàn màn hình.
+3001302	Bấm  để mở menu. Bạn có thể đưa hình lên màn\nhình trong phòng hoặc chọn hình cho màn hình tải.
+3001303	Bấm  để thêm hình vào màn hình tải hoặc bỏ ra. Bạn\ncũng đưa được hình lên màn hình trong DIVA Room.
+3001304	Bạn có thể dùng cả hình của mình: chọn từ bộ nhớ máy.
+3001305	Hình phải từ 256x256 đến 1920x1080, tối đa 10\nMB, dạng JPEG hoặc PNG. JPEG progressive và\nPNG interlaced không dùng được. Xin lỗi nhé!
+3001401	Giờ bạn sẽ tự làm Edit cho game nhịp điệu!\nBạn tự dựng clip, tự xếp nốt nút và nốt ☆.
+3001402	Bắt đầu từ cơ bản nhé. Chọn "Tạo mới",\nrồi chế độ dễ (hợp với người mới!) hoặc\nchế độ thường (cho người quen tay!).
+3001403	Nhạc thì dùng bài trong game nhịp điệu hoặc file MP3\ntrong bộ nhớ máy. Xem ở thẻ Video Track và MP3 nhé.
+3001404	Tiếp theo, chỉnh BPM và nhịp. Với bài trong game nhịp\nđiệu, giá trị đã đúng sẵn. Với MP3 thì bạn phải tự chỉnh.
+3001405	Rồi chọn sân khấu cho clip. Đừng lo! BPM, nhịp,\nmodule và sân khấu đều đổi lại được sau này.
+3001406	Giờ đến module và vật phẩm. Một Edit có tối đa\nba nhân vật. Lên đồ xong chưa? Bắt đầu thôi!
+3001407	Đây là màn hình chỉnh sửa. Nó chia thành nhiều\nhàng, mỗi hàng chỉnh một thứ. Lên và xuống để\nchọn hàng, trái và phải để dời dòng thời gian.
+3001408	Trên dòng thời gian, bạn chỉnh vị trí, động tác,\nbiểu cảm của nhân vật và điều khiển camera. Bạn\ncũng đổi được phông nền, thêm hiệu ứng và lời.
+3001409	Ở hàng "Nốt", bạn chỉnh nốt của game nhịp điệu và\nthời điểm của chúng, cùng với Chance Time và\nTechnical Zone. Ô nhịp đầu tiên không đặt nốt được.
+3001410	Trong lúc sửa, bạn có thể xem lướt clip, xem\ntrọn vẹn hoặc chơi thử. Hãy kiểm tra thường\nxuyên, làm từng bước một. Cố lên nhé!
+3001501	Chỉnh BPM và nhịp ở đây! BPM là số phách mỗi phút, tức\nlà độ nhanh chậm của bài. Tự nhập hoặc để game đo giúp.
+3001502	Để đo BPM, bấm  cho bài chạy rồi bấm  theo nhịp.
+3001601	Trong Edit Mode, bạn đặt các khối và biểu\ntượng lên dòng thời gian: clip và nốt được làm\ntừ đó. Chọn một hàng bên trái rồi bắt đầu.
+3001602	Lên và xuống để đổi hàng, trái và phải để dời\nvạch đỏ theo thời gian. Cần phải để zoom.
+3001603	Thu nhỏ thì thấy được hết. Khi đó các khối chuyển xám\nvà không chọn được. Muốn sửa tiếp thì phóng to lại.
+3001604	Clip được sửa ở các hàng nhân\nvật, sân khấu, hiệu ứng và lời.
+3001605	Chọn hàng của một nhân vật (1P, 2P...) để\nxem chi tiết như động tác và biểu cảm.
+3001606	Bấm  để mở menu của hàng đang chọn. Chọn biểu\ntượng hoặc khối rồi đổi cài đặt hay độ dài.
+3001607	Hàng "Nốt" là nơi tạo nốt cho game nhịp điệu. "Chèn nốt"\nđịnh thời điểm, còn "Xếp nốt" định chỗ trên màn hình.
+3001608	Góc trên bên phải cho biết clip và nốt chiếm\nbao nhiêu chỗ. Đừng vượt giới hạn nhé!
+3001610	Bấm  để xem lướt clip. Biểu tượng và khối\nđược xóa trong menu chỉnh sửa, mở bằng . Có\n"Hoàn tác" cứu bồ, nhưng cứ xóa cẩn thận nhé.
+3001611	Ở màn hình chính, START mở tùy chọn. Ở\nđó bạn lưu, đổi module và chơi thử Edit.
+3001701	Ở chế độ dễ, phần khung đã làm sẵn rồi! Dời vạch đỏ\nsang trái, sang phải xem. Dòng thời gian đã có khối\nvà biểu tượng, cứ thử nhiều động tác và sân khấu nhé.
+3001702	Mỗi thứ đều có menu riêng để đổi cài đặt, độ dài\nkhối và nhiều nữa. Hãy làm một clip đậm chất bạn!
+3001703	Hàng "Nốt" là nơi tạo nốt cho game nhịp điệu. "Chèn nốt"\nvà "Xếp nốt" quyết định nốt hiện ra lúc nào, ở đâu.
+3001704	Khi đã quen tay, hãy vào tùy chọn để chọn những hàng\nmuốn thấy. Còn giờ thì làm một clip thật xịn nào!
+3001801	Mikudayo là trường hợp đặc biệt. Vật phẩm của cô\nấy không đổi được và cô ấy không cầm được gì.\nMuốn module khác thì chọn trong menu phong cách.
+3001901	Ở đây bạn đeo và tháo vật phẩm như mũ, kính.\nCó vật phẩm cho đầu, mặt, ngực và lưng.
+3001902	Phong cách nhân vật được chọn trong tùy chọn, mục\n"Phong cách". Hãy đặt module ở hàng phong cách\ntrước, nếu không sẽ không thấy khi xem trước.
+3002001	Hàng này định chỗ đứng, độ cao\nvà hướng nhìn của nhân vật.
+3002002	Muốn nhân vật di chuyển, hãy đặt vị trí đầu và vị\ntrí cuối. Nếu giống nhau thì nhân vật đứng yên.
+3002101	Chọn một động tác trong danh sách là nhân vật cử động.\nBạn chỉnh được tốc độ, điểm đầu và bật tắt chuyển tiếp.
+3002201	Ở đây bạn chỉnh vị trí và tiêu điểm của camera,\ncòn đường đi thì ở "Chỉnh". Camera chạy theo các\nđiểm trong khối. Mỗi khối có tối đa sáu điểm.
+3002301	Bấm một nút hai lần để có nốt đôi. Giữ nút rồi\nbấm một hướng để có nốt giữ. Cần phải để chèn\nnốt ☆, nốt này cũng có thể là đôi hoặc chuỗi.
+3002302	"Vị trí" định chỗ của nốt. Muốn chỉnh đường bay, chọn\n"Đường bay" rồi bấm : sau đó chọn đường nào hợp.
+3002401	Trong tùy chọn, bạn chơi thử và lưu được\nEdit. Ở đó còn cả đống cài đặt khác nữa.
+3002402	"Hiển thị dòng" cho bạn ẩn những hàng không\ndùng khỏi màn hình chính. Sửa sẽ dễ hơn nhiều.
+3002403	Trong "Thông tin bài", bạn nhập tên bài,\ntác giả, lời bình và đổi độ khó. Tên tác\ngiả hiện ra khi chơi Edit và trên mạng.
+3002404	"Mật khẩu" cho xem mật khẩu của bạn. Khi chia sẻ\nEdit, không có mật khẩu thì không ai sửa được.
+3002405	Mật khẩu được đặt tự động, nhưng\nkhông có nó vẫn chơi được Edit.
+3002406	"Nhập dữ liệu nhạc" lấy nốt từ\nmột Edit khác bạn đã tải về.
+3002407	Edit KHÔNG tự lưu đâu! Hãy lưu trước khi\nthoát, không là mất sạch đấy! Nhớ nhé!
+3002701	Chụp ảnh thôi! Dời nhân vật bằng phím hướng, xoay\nbằng cần phải, zoom bằng cần trái.  để đổi nhân vật.
+3002702	Bấm  để mở menu. Ở đó bạn chọn tư thế, biểu\ncảm và nhiều thứ khác. Xong xuôi thì bấm \nđể chụp. Có thể lưu lại cài đặt yêu thích!
+3002703	Trong cài đặt hình, bạn đổi phông nền. Có thể dùng\ntranh trong game hoặc file trong bộ nhớ PlayStation®3.
+3002704	Hình phải từ 256x256 đến 1920x1080, tối đa 10\nMB, dạng JPEG hoặc PNG. JPEG progressive và\nPNG interlaced không dùng được. Xin lỗi nhé!
+3002705	Muốn tải hình thì PlayStation®3\ncần còn trống ít nhất 16 MB nhé!
+3100101	Chào mừng đến với game nhịp điệu! Cơ bản là thế này!\nChọn bài và độ khó trong danh sách. Vào "Phong cách"\nđể chọn module cho nhân vật và skin cho màn chơi!
+3100103	Xoa đầu nhân vật thì bong bóng trái tim sẽ to\ndần, nhưng đừng để nó nổ! Nếu nổ hoặc chạm\nsai chỗ, bạn ấy sẽ giận đấy. Cẩn thận nha!
+3100104	Nếu làm tốt, nhân vật có thể vào trạng thái "Fever"! Bình\nthường đừng chọc bạn ấy, nhưng trong Fever thì thoải mái!
+3100105	Trong Fever, bong bóng trái tim không nổ\nđâu, nên cứ tiếp tục đến khi hết giờ!\nLuyện tập rồi làm thân với mọi người nhé!
+3101101	Chào mừng đến với game nhịp điệu! Cơ bản là thế này!\nChọn bài và độ khó trong danh sách. Vào "Phong cách"\nđể chọn module cho nhân vật và skin cho màn chơi!
+3101102	Mẹo quan trọng! Một số TV hiện hình bị\ntrễ nên phải chỉnh thời điểm bấm nút. Nếu\nthấy cứ lệch lệch, hãy thử chỉnh nhé.
+3101103	Trong game nhịp điệu, tạm dừng rồi chọn\n"Tùy chọn", sau đó "Cân chỉnh nút". Ở menu\nchính cũng có: vào Khác, tùy chọn game.
+3101104	Trong DIVA Room, bấm  để vào chế độ tương\ntác! Bạn sẽ thấy nhân vật thật gần. Cần trái\nđể di chuyển tay,  để chạm vào nhân vật.
+3101105	Xoa đầu nhân vật thì bong bóng trái tim sẽ to\ndần, nhưng đừng để nó nổ! Nếu nổ hoặc chạm\nsai chỗ, bạn ấy sẽ giận đấy. Cẩn thận nha!
+3101106	Nếu làm tốt, nhân vật có thể vào trạng thái "Fever"! Bình\nthường đừng chọc bạn ấy, nhưng trong Fever thì thoải mái!
+3101107	Trong Fever, bong bóng trái tim không nổ\nđâu, nên cứ tiếp tục đến khi hết giờ!\nLuyện tập rồi làm thân với mọi người nhé!
+3101108	Xem concert của những người bạn yêu thích!\nChọn bài trong danh sách. Bạn cũng tự làm được\nplaylist và đổi module trong menu phong cách.
+3101109	Vẫy lightstick bằng cần phải và khuấy động khán giả nào!
+3101110	 và  để đổi camera, phím hướng để dời tiêu\nđiểm. Cần trái để dời camera,  và  để zoom.
+3101111	Khi camera ở chế độ tự động, chúng tự chuyển.\nLưu ý: lúc đó không dời được camera bằng cần\ntrái, cũng không dời được tiêu điểm bằng nút.
+3101112	Mẹo bí mật chỉ có ở đây! Flick đôi ở nốt ☆ cuối của\nChance Time, bạn sẽ xem được clip không có cảnh thưởng!
+3110101	Trong "Hatsune Miku: Project DIVA F 2nd", hầu hết\ncác bài đều có lời tiếng Anh! Bật lên dễ lắm.
+3110102	Ở menu chính, mở "Khác" rồi đặt "Lời bài hát"\nlà "English". Trong Live Studio cũng thấy luôn.
+3110106	Live Studio cũng có lời dịch đấy! Mở menu\n"Khác" rồi đặt "Lời bài hát" là "English".
+6000000	Có
+6000001	Không
+6000010	Hiện
+6000011	Ẩn
+6000012	Cài đặt
+6000013	Đổi độ dài
+6000014	Thoát
+6000015	Bằng tay
+6000016	Mẫu có sẵn
+6000017	Không có
+6000018	Độ khó
+6000020	Nhập chữ
+6000021	Chọn bảng
+6000022	Chọn cử động môi
+6000023	Chọn tay
+6000024	Chọn biểu cảm
+6000025	Đổi hiệu ứng
+6000026	Đổi hiện/mờ dần
+6000027	KHÔNG TÊN
+6000028	Viết lời bình.
+6000029	TRỐNG
+6000030	Nhập mật khẩu
+6000031	Bạn có thể viết lời bình.
+6000032	Chỉnh Chance Time
+6000033	Chỉnh Technical Zone
+6010000	Tùy chọn
+6010001	Menu khác
+6010002	Tiếng nút
+6010003	Nhạc
+6010004	Hiệu ứng âm thanh
+6010005	Cách chơi nốt sao
+6010006	Cân chỉnh nút
+6010007	Giọng khi trượt
+6010008	Tự động lưu
+6010009	Lưu
+6010010	★Tải game
+6010011	★Xóa game
+6010012	Về màn hình tiêu đề
+6010013	Tùy chọn 1
+6010014	Tùy chọn 2
+6010015	Cân chỉnh cho Edit
+6010016	Cỡ hình
+6010018	Độ sâu 3D
+6010019	Độ nổi 3D
+6010020	Cài đặt game
+6010021	Âm lượng nhạc
+6010022	Âm lượng nút
+6010023	Âm lượng hiệu ứng
+6010024	Cân chỉnh nút
+6010025	Cân chỉnh cho Edit
+6010026	Chỉnh độ sâu 3D
+6010027	Chỉnh độ nổi 3D
+6010028	Âm lượng Chance Time
+6010029	Độ nhạy scratch
+6010030	Đặt lại 3D
+6010031	Hình
+6010033	Cả hai
+6010034	Không giọng hát
+6010035	Có giọng
+6010036	Thấp
+6010037	Vừa
+6010038	Cao
+6010039	Tùy chọn game
+6010040	Tùy chọn âm thanh
+6010041	Tùy chọn TV
+6010042	Cân chỉnh dễ
+6010043	Edit của game trước
+6010047	Cân chỉnh lại
+6010048	Áp dụng
+6010049	Cần
+6010050	Auto
+6010051	Tay
+6010052	Độ nhạy flick
+6010053	Vùng an toàn
+6010054	Hướng dẫn
+6010055	Game nhịp điệu
+6010056	Menu chính
+6010057	Lời bài hát
+6010058	Romaji tiếng Nhật
+6020000	Phòng Miku
+6020001	Phòng Rin
+6020002	Phòng Len
+6020003	Phòng Luka
+6020004	Phòng Kaito
+6020005	Phòng Meiko
+6020006	Phòng khách
+6020007	(Đang ở đây)
+6020008	Bày trí
+6020009	Phong cách
+6020010	Tiểu cảnh
+6020011	Quà tặng
+6020012	Đồ chơi
+6020013	Bộ sưu tập tiểu cảnh
+6020014	Tình bạn
+6020015	Phòng khác
+6020016	Báo thức
+6020017	Hẹn giờ
+6020018	Máy hát
+6020019	TV
+6020020	Máy game
+6020021	Phòng tranh
+6020022	Chủ đề phòng
+6020023	Nội thất
+6020024	Đồ bày
+6020025	Cửa hàng
+6020026	Bàn
+6020027	Ghế
+6020028	Kệ
+6020029	Giường
+6020030	Bộ nội thất
+6020031	Màn hình
+6020032	Để sàn
+6020033	Để kệ
+6020034	Treo tường
+6020035	Đổi
+6020036	Quà - đồ ăn
+6020037	Quà - khác
+6020038	Cửa hàng
+6020039	: tình bạn đã lên cấp 1.
+6020040	: tình bạn đã lên cấp 2.
+6020041	: tình bạn đã lên cấp 3.
+6020042	: tình bạn đã lên cấp 4.
+6020043	: tình bạn đã lên cấp 5.
+6020044	: tình bạn đã đạt đỉnh!
+6020045	Bạn chưa xem\ntiểu cảnh này.
+6020046	Đổi cả bộ
+6020047	Điện tử
+6020048	Chuông
+6020049	Chim hót
+6020050	Đặt đồ
+6030000	Chọn playlist
+6030001	Playlist mới
+6030002	Thêm
+6030003	Playlist
+6030004	Tên playlist
+6030005	Đã dùng
+6030006	Thứ tự
+6030007	Cảnh thưởng
+6030008	Xóa
+6030009	Đưa lên màn hình phòng
+6030010	Gỡ khỏi phòng
+6030011	Chọn tất cả
+6030012	Đặt lại hình
+6030013	Đang tải
+6030014	Gỡ khỏi phòng
+6030015	Hình của bạn
+6030016	Đặt lại màn hình
+6030024	Chi tiết
+6030025	Xóa
+6030027	Cỡ
+6040001	Trộn bài
+6050000	Menu phong cách
+6050002	Trộn bài
+6050003	Không có
+6050004	Đổi
+6050005	Phân vai
+6050006	Clip
+6050007	Tải mục yêu thích
+6050008	Sửa mục yêu thích
+6050009	Bỏ thay đổi
+6050010	Module
+6050011	Đầu
+6050012	Mặt
+6050013	Ngực
+6050014	Quay lại
+6050015	Chọn phong cách
+6050016	Cửa hàng
+6050017	Vai
+6050018	Tháo
+6050019	Module trước
+6050020	Gợi ý
+6050021	Mặc định
+6050022	Skin
+6050023	Kiểu %02d
+6050024	Kiểu
+6050025	Đặt tên cho phong cách.
+6060000	Thống kê
+6060001	Theo bài
+6060002	Danh hiệu
+6060003	Hồ sơ của tôi
+6060005	Giới tính
+6060006	Nam
+6060007	Nữ
+6060008	Bí mật
+6060009	Menu kỷ lục
+6060011	Sinh nhật
+6060015	D.hiệu
+6060016	Nhập chữ
+6060017	Bài yêu thích
+6060018	Module
+6060019	Vai
+6060020	Khóa
+6060021	Khóa
+6060023	Xóa
+6060024	Hồ sơ
+6060025	Hồ sơ
+6060026	Viết lời bình
+6060027	Biệt danh
+6060028	Lời bình
+6060029	Chọn bài yêu thích
+6070000	Module/Vật phẩm
+6070001	Quà tặng
+6070002	Đồ trong phòng
+6070003	Cho đầu
+6070004	Cho mặt
+6070005	Cho ngực
+6070006	Cho lưng
+6080001	Tạo
+6080004	Đang chuẩn bị dữ\nliệu hệ thống.
+6080008	Độ khó:
+6080010	(Trống)
+6080011	Ô này trống, không tải được.\n Nếu bắt đầu game mới, hãy lưu vào đây.
+6080012	Dữ liệu hệ thống
+6080019	Dữ liệu hệ thống%d
+6090000	Nút
+6090001	Giữ
+6090002	Đôi
+6090005	Chuỗi
+6090007	Giống nút
+6090008	Giống scratch
+6090009	Giống flick
+6099000	Trợ giúp
+6099001	Tiếng nút
+6099002	Bắt đầu
+6100000	Về lại game
+6100001	Về lại clip
+6100002	Về phần chọn bài
+6100003	Về danh sách
+6100004	Về phần chỉnh sửa
+6100005	Làm lại
+6100006	Tùy chọn
+6100007	Cài đặt 3D
+6100008	Quay lại
+6110000	Skin
+11000000	Video mở đầu
+11001001	Video mở đầu
+11050027	Phông nền
+11050030	Phòng
+30000000	Hiện bóng
+30000001	Chọn động tác
+30000002	Chỉnh động tác
+30000003	Chọn sân khấu
+30000004	Mọi biểu cảm
+30000005	Biểu cảm 1
+30000006	Biểu cảm 2
+30000007	Chọn bảng
+30000008	Trục Z
+30000009	BPM và nhịp
+30000010	Đo BPM
+30000011	Sân khấu đầu
+30000012	Chọn tranh 2D
+30000013	Menu chỉnh sửa
+30000014	Phong cách
+30000015	Chỉnh ánh nhìn
+30000016	Hiện mô hình
+30000017	Chỉnh mí mắt
+30000018	Đổi màu
+30000019	Mọi động tác
+30000020	Đời thường
+30000021	Vật phẩm
+30000022	Hành động
+30000023	Kịch
+30000024	Nhảy A
+30000025	Nhảy B
+30000026	Điệu nhảy riêng
+30000027	Nhạc cụ
+30000028	Mọi camera
+30000029	Camera cố định
+30000030	Camera zoom
+30000031	Camera trượt
+30000032	Camera bám theo
+30000033	Camera nhân vật
+30000034	Camera xoay
+30000035	Cần cẩu
+30000036	Chỉnh camera
+30000037	Mọi phông nền
+30000038	Sân khấu 1
+30000039	Sân khấu 2
+30000040	Sân khấu 3
+30000041	Tranh 2D 1
+30000042	Tranh 2D 2
+30000043	Tranh 2D 3
+30000044	Tranh 2D 4
+30000045	Tranh 2D 5
+30000046	Chỉnh sân khấu
+30000047	Chọn hiệu ứng
+30000048	Danh mục 1
+30000049	Danh mục 2
+30000050	Danh mục 3
+30000051	Danh mục 4
+30000052	Mọi vị trí
+30000053	Vị trí cố định
+30000054	Vị trí di chuyển
+30000055	Chọn vật phẩm
+30000056	Cho tay trái
+30000057	Cho tay phải
+30000058	Cho cả hai tay
+30000059	Nhạc cụ
+30000060	Hiện mô hình
+30000061	Vị trí nhân vật
+30000062	Chỉnh biểu cảm
+30000063	Chọn hiệu ứng mặt
+30000064	Ánh nhìn
+30000065	Chỉnh chớp mắt
+30000066	Dáng tay trái
+30000067	Dáng tay phải
+30000068	Tay trái
+30000069	Tay phải
+30000070	Chọn khẩu hình
+30000071	Khẩu hình
+30000072	Chỉnh nhịp
+30000073	Chỉnh BPM
+30000074	Chỉnh nhịp
+30000075	Chỉnh nốt
+30000076	Nốt: chèn
+30000077	Cách nhập
+30000078	Menu chỉnh sửa
+30000079	Chèn dấu
+30000080	Đầu bài
+30000081	Cuối bài
+30000082	Đặt dấu
+30000083	Chỉnh Chance Time
+30000084	Chỉnh Technical Zone
+30000085	Thêm vào bảng
+30000086	Sửa bảng
+30000087	Chỉnh hiệu ứng
+30000088	Chỉnh hiện/mờ dần
+30000089	Hiện phong cách
+30000090	Mọi kiểu hiện/mờ
+30000091	Hiện dần
+30000092	Mờ dần
+30001000	Giữ và quay lại
+30001001	Đường dưới (Trái → Phải)
+30001002	Đường dưới (Phải → Trái)
+30001003	Đường trên (Trái → Phải)
+30001004	Đường trên (Phải → Trái)
+30001005	Đi và về (Từ dưới trái)
+30001006	Đi và về (Từ dưới phải)
+30001007	2x đi và về (Từ dưới trái)
+30001008	2x đi và về (Từ dưới phải)
+30001009	Đường dọc (Từ trên trái)
+30001010	Đường dọc (Từ trên phải)
+30001011	Cung lên (Trái → Phải)
+30001012	Cung lên (Phải → Trái)
+30001013	Cung xuống (Trái → Phải)
+30001014	Cung xuống (Phải → Trái)
+30001015	Hình bình hành 1 (Xuôi)
+30001016	Hình bình hành 1 (Ngược)
+30001017	Hình bình hành 2 (Xuôi)
+30001018	Hình bình hành 2 (Ngược)
+30001019	Tam giác (Xuôi)
+30001020	Tam giác (Ngược)
+30001021	Vòng nhỏ (Xuôi)
+30001022	Vòng nhỏ (Ngược)
+30001023	Vòng lớn (Xuôi)
+30001024	Vòng lớn (Ngược)
+30002001	Chèn nốt
+30002002	Xếp nốt
+30002003	Nhập thường
+30002004	Liên ba
+30002005	Thời gian thực
+30002006	Để chèn scratch,
+30002007	chạm nút này.
+30002008	Đặt nốt lên
+30002009	dòng thời gian.
+30002010	Liên ba nốt đen
+30002011	Liên ba móc đơn
+30002012	Hết chỗ cho liên ba.
+30002013	: chỉnh
+30002014	đoạn liên ba.
+30002015	Từ đầu
+30002016	Từ đây
+30002017	Chỉ trong vòng lặp
+30002018	Vị trí
+30002019	Đường bay
+30002020	Mẫu có sẵn
+30002021	Chọn mẫu
+30002022	Dùng mẫu
+30003001	Chọn đoạn cho
+30003002	Chance Time này.
+30003003	Chọn đoạn cho
+30003004	Technical Zone này.
+30003005	Chỉnh BPM
+30003006	Chỉnh nhịp
+30003008	Ô nhịp
+30003009	Hết chỗ cho BPM.
+30003010	Hết chỗ cho nhịp.
+30003011	Cuối clip
+30003012	Đầu bài
+30003013	Đặt dấu
+30003014	Đầu bài
+30003015	Hết chỗ cho dấu.
+30003016	 để đặt dấu.
+30003017	 - quay lại.
+30003018	 để tạo ảnh thu nhỏ.
+31000000	Chỉnh vòng lặp
+31000001	Dời
+31000002	Sao chép
+31000003	Tạo ảnh thu nhỏ
+31000004	Xóa
+31000005	Thêm vào bảng
+31000006	Sửa bảng
+31000007	Màu khối
+31000008	Bật/tắt lưới
+31000009	Dấu trước
+31000010	Dấu sau
+31000011	Hoàn tác
+31000012	Làm lại
+31000013	Dời
+31000014	Lật dọc
+31000015	Lật ngang
+31000016	Dời đoạn
+31000017	Chép đoạn
+31000018	Xóa đoạn
+31000101	Tạo mới
+31000102	Tải
+31000103	Xóa
+31000104	Nhân đôi
+31000105	Hướng dẫn
+31000106	Chọn chế độ chỉnh sửa
+31000107	Cả hai chế độ đều sửa được như nhau.
+31000108	Chế độ dễ
+31000109	Chế độ thường
+31000110	Tải Edit mẫu
+31000111	Edit của game trước
+32000000	Động tác
+32000001	Hiệu ứng
+32000002	Sân khấu
+32000003	Tốc độ
+32000004	Chuyển tiếp
+32000005	Thời gian chuyển
+32000006	Điểm đầu
+32000007	Vị trí nhân vật
+32000008	Chớp mắt
+32000009	Độ mở mắt
+32000010	Bật chớp mắt
+32000011	Tắt chớp mắt
+32000012	Đóng
+32000013	Khẩu hình
+32000014	Hình bàn tay
+32000015	Hướng nhìn
+32000016	Hiệu ứng mặt
+32000017	Vật phẩm
+32000018	Biểu cảm
+32000019	Ngang
+32000020	Dọc
+32000021	Độ sâu
+32000022	Xoay
+32000023	Hướng
+32000024	Vị trí camera   Vị trí X
+32000025	                Vị trí Y
+32000026	                Vị trí Z
+32000027	Hướng           Vị trí X
+32000028	                Vị trí Y
+32000029	                Vị trí Z
+32000030	Không có
+32000032	Ánh nhìn
+32000035	Vị trí động tác
+32000036	Clip
+32000037	Vị trí
+32000038	Hiện/mờ dần
+32000039	Vị trí hiện/mờ
+32000040	Chỉnh sân khấu
+33000000	Màn hình chính
+33000001	Nhân vật
+33000002	Nhân vật: Hiện mô hình
+33000003	Nhân vật: Hiện phong cách
+33000004	Nhân vật: Hiện bóng
+33000005	Nhân vật: Vị trí
+33000006	Nhân vật: Động tác
+33000007	Nhân vật: Biểu cảm
+33000008	Nhân vật: Hiệu ứng mặt
+33000009	Nhân vật: Ánh nhìn
+33000010	Nhân vật: Chớp mắt
+33000011	Nhân vật: Tay phải
+33000012	Nhân vật: Tay trái
+33000013	Nhân vật: Khẩu hình
+33000014	Nhân vật: Vật phẩm
+33000015	Sân khấu
+33000016	Camera
+33000017	Hiệu ứng
+33000018	Hiện/mờ dần
+33000019	Lời hát
+33000020	Nhịp
+33000021	Nốt
+33000022	Nốt: chèn
+33000023	Nốt: Chèn: Thường
+33000024	Nốt: Chèn: Thời gian thực
+33000025	Nốt: Chèn: Liên ba
+34000000	Từ đầu
+34000001	Chơi thử
+34000002	Từ ô nhịp trước
+34000003	Phát
+34000004	Phát từ đầu
+34000005	Từ ô nhịp trước
+34000006	Tải
+34000007	Lưu
+34000008	Nhập dữ liệu nhạc
+34000009	Hiển thị dòng
+34000010	Luôn hiện thời gian/nhịp
+34000011	Hiện thời gian
+34000012	Hiện ô nhịp
+34000013	Tên bảng của tôi
+34000014	Nhập chữ
+34000015	Tên bài
+34000016	Tác giả Edit
+34000017	Nguồn âm
+34000018	Viết lời bình
+34000019	Đổi độ khó
+34000020	Mật khẩu
+34000021	Phong cách
+34000022	Bật/tắt chiều cao
+34000023	Bật/tắt toàn màn hình
+34000024	Thông tin bài
+34000025	Chỉnh hiệu ứng
+34000026	Chỉnh lưới
+34000027	Kết thúc chỉnh sửa
+34000028	Tiếng nút
+34000029	Tiếng scratch
+34000030	Tiếng flick
+34000031	Chơi thử Edit của bạn.
+34000032	"Từ ô nhịp trước"
+34000033	bắt đầu sớm một ô nhịp.
+34000035	SELECT để hiện hoặc ẩn
+34000036	thời gian/nhịp.
+34000037	Xem Edit của bạn.
+34000038	"Từ ô nhịp trước"
+34000039	phát Edit sớm
+34000040	một ô nhịp.
+34000041	SELECT để hiện hoặc ẩn
+34000042	thời gian/nhịp.
+34000043	Chọn những gì hiện
+34000044	trên dòng thời gian.
+34000045	Ẩn các hàng đã xong
+34000046	cho dễ nhìn.
+34000047	Cài đặt hiện tại
+34000048	Tiếng nút
+34000049	Tiếng scratch
+34000050	Tiếng flick
+34000051	Nhập dữ liệu nhạc
+34000052	Lấy nốt và các thứ khác
+34000053	từ một Edit khác.
+34000054	(sau đó "Hoàn tác"
+34000055	không lấy lại được
+34000056	Edit trước)
+34000057	Mật khẩu
+34000058	Xem/đổi mật khẩu.
+34000059	Thông tin bài
+34000060	Tên
+34000061	Tác giả
+34000062	Nguồn âm
+34000063	Ghi chú
+34000064	Ảnh thu nhỏ
+34000065	Lưu Edit.
+34000066	Tải Edit.
+34000067	Thoát Edit Mode.
+34000068	Đổi mật khẩu
+34000069	Nút
+34000070	Giữ
+34000071	Đôi
+34000072	Scratch
+34000073	Chuỗi
+34000074	Sao đôi
+34000075	Không có
+34000076	Giống nút
+34000077	Giống scratch
+34000078	Có
+34000079	Flick
+34000080	Giống flick
+34000081	Chọn skin
+35000000	Dấu
+35000002	Hiện mô hình
+35000003	Hiện phong cách
+35000004	Hiện bóng
+35000005	Vị trí nhân vật
+35000006	1P Động tác
+35000007	1P Vật phẩm
+35000008	1P Biểu cảm
+35000009	1P Hiệu ứng mặt
+35000010	1P Tay trái
+35000011	1P Tay phải
+35000012	1P Ánh nhìn
+35000013	1P Chớp mắt
+35000014	1P Môi
+35000016	Hiện mô hình
+35000017	Hiện phong cách
+35000018	Hiện bóng
+35000019	Vị trí nhân vật
+35000020	2P Động tác
+35000021	2P Vật phẩm
+35000022	2P Biểu cảm
+35000023	2P Hiệu ứng mặt
+35000024	2P Tay trái
+35000025	2P Tay phải
+35000026	2P Ánh nhìn
+35000027	2P Chớp mắt
+35000028	2P Môi
+35000030	Hiện mô hình
+35000031	Hiện phong cách
+35000032	Hiện bóng
+35000033	Vị trí nhân vật
+35000034	3P Động tác
+35000035	3P Vật phẩm
+35000036	3P Biểu cảm
+35000037	3P Hiệu ứng mặt
+35000038	3P Tay trái
+35000039	3P Tay phải
+35000040	3P Ánh nhìn
+35000041	3P Chớp mắt
+35000042	3P Môi
+35000043	Sân khấu
+35000044	Camera
+35000045	Hiện/mờ dần
+35000046	Hiệu ứng
+35000047	Lời hát
+35000048	Nhịp
+35000049	Nốt
+35000052	Chớp mắt
+35000053	Hiện phong cách
+35000054	Vật phẩm
+35000055	Ánh nhìn
+35000056	Động tác
+35000057	Cử động môi
+35000058	Vị trí nhân vật
+35000059	Hiện bóng
+35000060	Hiệu ứng mặt
+35000061	Hiện mô hình
+35000062	Biểu cảm
+35000100	▼Nhân vật
+35000101	▲Nhân vật
+36000000	Hiện
+36000001	Thời gian chuyển
+36000002	Hiện mô hình
+36000003	Tốc độ
+36000004	Điểm đầu
+36000005	Chuyển tiếp
+36000006	Mở/đóng
+36000007	Chớp mắt
+36000008	Ngang
+36000009	Dọc
+36000010	Độ sâu
+36000011	Xoay
+36000012	Vòng nhân vật
+36000013	Sửa điểm
+36000014	Xóa điểm
+36000015	Thêm điểm
+36000016	Chọn chỗ cho điểm mới.
+36000017	Chọn một điểm.
+36000018	Đường đi camera
+36000019	Gia tốc
+36000020	Đều
+36000021	Mượt
+36000022	Độ nghiêng camera
+36000023	Chép vị trí trước
+36000024	Hiệu ứng hình
+36000025	Đặt lại góc
+36000026	Cung
+36000027	Thẳng
+36000028	MẶC ĐỊNH
+36000029	Mẫu A
+36000030	Mẫu B
+36000031	Mẫu C
+36000032	Mẫu D
+36000033	Camera
+36000034	Tiêu điểm
+36000035	Lấy nét nhân vật
+36000036	Nhân vật lấy nét
+36000037	Tiêu điểm
+36000101	Điểm đầu
+36000102	[Cố định] Trước/Gần
+36000103	[Cố định] Trước/Giữa
+36000104	[Cố định] Trước/Xa
+36000105	[Cố định] Phải/Gần
+36000106	[Cố định] Phải/Giữa
+36000107	[Cố định] Phải/Xa
+36000108	[Cố định] Trái/Gần
+36000109	[Cố định] Trái/Giữa
+36000110	[Cố định] Trái/Xa
+36000111	[Zoom] Trước/Xa → Gần
+36000112	[Zoom] Trước/Gần → Xa
+36000113	[Zoom] Phải/Xa → Gần
+36000114	[Zoom] Phải/Gần → Xa
+36000115	[Zoom] Trái/Xa → Gần
+36000116	[Zoom] Trái/Gần → Xa
+36000117	[Trượt] Phải → Trái / Gần
+36000118	[Trượt] Trái → Phải / Gần
+36000119	[Trượt] Phải → Trái / Xa
+36000120	[Trượt] Trái → Phải / Xa
+36000121	[Bám theo] Phải → Trái
+36000122	[Bám theo] Trái → Phải
+36000123	[Bám theo] Lên → Xuống
+36000124	[Bám theo] Xuống → Lên
+36000125	[Nhân vật] Hình phải → Nhân vật
+36000126	[Nhân vật] Hình trái → Nhân vật
+36000127	[Nhân vật] Hình trên → Nhân vật
+36000128	[Nhân vật] Nhân vật → Hình trên
+36000129	[Nhân vật] Hình phải → Mặt
+36000130	[Nhân vật] Hình trái → Mặt
+36000131	[Nhân vật] Mặt → Hình trái
+36000132	[Nhân vật] Mặt → Hình phải
+36000133	[Nhân vật] Hình dưới → Mặt
+36000134	[Nhân vật] Hình trên → Mặt
+36000135	[Nhân vật] Mặt → Hình trên
+36000136	[Nhân vật] Mặt → Hình dưới
+36000137	[Xoay] Phải → Giữa/Gần → Trái/Thấp
+36000138	[Xoay] Phải → Giữa/Gần → Trái/Giữa
+36000139	[Xoay] Phải → Giữa/Gần → Trái/Cao
+36000140	[Xoay] Trái → Giữa/Gần → Phải/Thấp
+36000141	[Xoay] Trái → Giữa/Gần → Phải/Giữa
+36000142	[Xoay] Trái → Giữa/Gần → Phải/Cao
+36000143	[Xoay] Phải → Giữa → Trái/Thấp
+36000144	[Xoay] Phải → Giữa → Trái/Giữa
+36000145	[Xoay] Phải → Giữa → Trái/Cao
+36000146	[Xoay] Trái → Giữa → Phải/Thấp
+36000147	[Xoay] Trái → Giữa → Phải/Giữa
+36000148	[Xoay] Trái → Giữa → Phải/Cao
+36000149	[Vòng quanh] Phải → Vòng quanh/Gần
+36000150	[Vòng quanh] Phải → Vòng quanh/Giữa
+36000151	[Vòng quanh] Phải → Vòng quanh/Xa
+36000152	[Vòng quanh] Trái → Vòng quanh/Gần
+36000153	[Vòng quanh] Trái → Vòng quanh/Giữa
+36000154	[Vòng quanh] Trái → Vòng quanh/Xa
+36000155	[Cần cẩu] Gần/Xuống → Lên
+36000156	[Cần cẩu] Gần/Lên → Xuống
+36000157	[Cần cẩu] Xa/Xuống → Lên
+36000158	[Cần cẩu] Xa/Lên → Xuống
+36000159	[Cần cẩu] Hình trên → Gần
+36000160	[Cần cẩu] Gần → Xa → Lên
+36000161	[Cẩu nghiêng] Dưới trái → Gần → Trên phải
+36000162	[Cẩu nghiêng] Trên phải → Gần → Dưới trái
+36000163	[Cẩu nghiêng] Dưới phải → Gần → Trên trái
+36000164	[Cẩu nghiêng] Trên trái → Gần → Dưới phải
+36000165	[Cẩu nghiêng] Dưới trái → Trên phải
+36000166	[Cẩu nghiêng] Trên phải → Dưới trái
+36000167	[Cẩu nghiêng] Dưới phải → Trên trái
+36000168	[Cẩu nghiêng] Trên trái → Dưới phải
+36000201	Đỏ mặt 1
+36000202	Đỏ mặt 2
+36000203	Đỏ mặt 3
+36000204	Đỏ mặt 4
+36000205	Nước mắt 1
+36000206	Nước mắt 2
+36000207	U ám
+36000208	Giận
+36000209	Giọt mồ hôi 1
+36000210	Giọt mồ hôi 2
+36000211	Lấp lánh (mắt trái)
+36000212	Lấp lánh (răng)
+36000213	Khóc như mưa
+36000214	Lấp lánh (mắt phải)
+36000215	Dự phòng
+36000216	Mặt
+36000217	Ngực
+36000218	Eo
+36000219	Đầu
+36000220	Quay lại
+36000222	Tốc độ
+36000223	Đặt vòng lặp
+36000224	Xóa vòng lặp
+36000225	Không thêm được lời nữa.
+36000226	Vị trí và góc
+36000227	Chỉ vị trí
+36000228	Chỉ góc
+36000229	Trắng: Hiện dần
+36000230	Trắng: Mờ dần
+36000231	Đen: Hiện dần
+36000232	Đen: Mờ dần
+36000233	Hiện dần    Trắng
+36000234	Hiện dần    Đen
+36000235	Hiện dần    Đỏ
+36000236	Hiện dần    Xanh lá
+36000237	Hiện dần    Xanh dương
+36000238	Hiện dần    Vàng
+36000239	Hiện dần    Hồng
+36000240	Hiện dần    Xanh lơ
+36000241	Hiện dần    Cam
+36000242	Hiện dần    Tím
+36000243	Mờ dần   Trắng
+36000244	Mờ dần   Đen
+36000245	Mờ dần   Đỏ
+36000246	Mờ dần   Xanh lá
+36000247	Mờ dần   Xanh dương
+36000248	Mờ dần   Vàng
+36000249	Mờ dần   Hồng
+36000250	Mờ dần   Xanh lơ
+36000251	Mờ dần   Cam
+36000252	Mờ dần   Tím
+36000253	Thời gian chơi
+36000254	Điểm đầu
+36000255	Điểm đầu
+36000256	Vị trí hiệu ứng
+36000301	Giữa
+36000302	Giữa phải
+36000303	Giữa trái
+36000304	Phải
+36000305	Trái
+36000306	Trước giữa
+36000307	Trước giữa phải
+36000308	Trước giữa trái
+36000309	Trước phải
+36000310	Trước trái
+36000311	Sau giữa
+36000312	Sau giữa phải
+36000313	Sau giữa trái
+36000314	Sau phải
+36000315	Sau trái
+36000316	Tít sau giữa
+36000317	Sát trước giữa
+36000318	Sát phải
+36000319	Sát trái
+36000320	Sau giữa → Giữa
+36000321	Sau giữa → Sát trước giữa
+36000322	Giữa → Sát trước giữa
+36000323	Sát trước giữa → Giữa
+36000324	Phải → Trái
+36000325	Trái → Phải
+36000326	Giữa phải → Giữa trái
+36000327	Giữa trái → Giữa phải
+36000328	Phải → Giữa
+36000329	Trái → Giữa
+36000330	Giữa phải → Giữa
+36000331	Giữa trái → Giữa
+36000332	Phải → Giữa phải
+36000333	Trái → Giữa trái
+36000334	Tít sau giữa → Sát phải
+36000335	Tít sau giữa → Sát trái
+36000336	Sát phải → Sát trước giữa
+36000337	Sát trái → Sát trước giữa
+36000338	Sát trước giữa → Sát phải
+36000339	Sát trước giữa → Sát trái
+36000340	Sát phải → Tít sau giữa
+36000341	Sát trái → Tít sau giữa
+36000342	Giữa → Giữa phải
+36000343	Giữa → Giữa trái
+36000344	Sau giữa → Giữa phải
+36000345	Sau giữa → Giữa trái
+36000346	Tít sau giữa → Phải
+36000347	Tít sau giữa → Trái
+36000348	Sau phải → Trước phải
+36000349	Sau trái → Trước trái
+36000350	Trước phải → Sau phải
+36000351	Trước trái → Sau trái
+36000352	Sau giữa → Phải
+36000353	Sau giữa → Trái
+36000354	Phải → Trước giữa
+36000355	Trái → Trước giữa
+36000401	Đặt điểm đầu
+36000402	Đặt điểm cuối
+36000403	Chép vị trí trước
+36000501	Hoài cổ
+36000502	Polaroid
+36000503	Dịu
+36000504	Rực rỡ
+36000505	Tương phản
+36000506	Tối
+36000507	Sáng
+36000508	Phim (đỏ)
+36000509	Phim (xanh)
+36000510	Đen trắng
+36000511	Sepia
+37000000	Không rõ tác giả
+37000001	Bài không rõ tên
+37000002	%s\nđã vào mục yêu thích.
+37000003	%s\nđã bỏ yêu thích.
+37100000	Tải bản mẫu
+37100001	Nhập mật khẩu
+37100002	Mới
+37100004	Ô nhịp
+37100011	Ô nhịp %d
+40000000	Mình bày lại phòng chút nhé?
+40000001	Cho mình thay đồ nha?
+40000002	Đổi kênh được không?
+40000003	Đổi nhạc được không?
+40000004	Này, chơi gì đó đi!
+40000005	Cảm ơn, nhưng thế này đủ rồi.
+40000006	Lại nữa à? Mình nghĩ đủ rồi đó.
+40000007	Thôi đi!
+40000008	Này, đủ rồi đó!
+40000009	Đủ rồi!
+40000010	Không! Không!
+40000011	Để lúc khác nhé?
+40000012	Ừm...
+40000013	Ừm... Chắc để sau nhé.
+40000014	Không! Không!
+40000015	Ư! Mình chịu hết nổi rồi!
+40000016	À thì, ừm...
+40000017	Cảm ơn!
+40000018	Này...
+40000019	Này, này...
+40000020	Ở bên nhau thêm chút nữa nhé!
+40000021	Nha?
+40000022	Thật hả!?
+40000023	Tuyệt!
+40000024	Hihi!
+40000025	Này nhé...
+40000026	Ừm...
+40000027	Mình chỉ muốn nói là...
+40000028	Mình mãi ở bên nhau nhé.
+40000029	Hứa nha?
+40000030	Tuyệt lắm! Cứ thế nhé!
+40000031	Hoàn hảo! Lần nữa nào!
+40000032	Cứ thế nhé! Tiến lên!
+40000033	Siêu!
+40000034	Mình làm được rồi!
+40000035	Ôi không...
+40000100	Này, bày lại phòng đi!
+40000101	Mình muốn thay đồ!
+40000102	Đổi kênh được không?
+40000103	Nghe bài khác đi!
+40000104	Này, chơi gì đó đi!
+40000105	Giờ thì chưa. Để sau nhé?
+40000106	Lại nữa à? Thôi, cảm ơn.
+40000107	Này!
+40000108	Rồi, đủ rồi nha!
+40000109	Hết giờ!
+40000110	Không, không! Thôi ngay!
+40000111	Rồi, rồi, đủ rồi mà...
+40000112	Ờ...
+40000113	Hừm... Để sau đi, nha?
+40000114	Không! Không!
+40000115	Này! ...Bị làm sao vậy!?
+40000116	Ừm...
+40000117	Cảm ơn
+40000118	Này, này...
+40000119	A lôôô?
+40000120	Chơi đi nào!
+40000121	Gì?
+40000122	Thật hả!?
+40000123	Bạn là nhất!
+40000124	Hihi!
+40000125	Này!
+40000126	Ừm...
+40000127	Thì tại vì...
+40000128	Đừng đi nhé?
+40000129	Hứa là sẽ ở lại đi!
+40000130	Đúng rồi! Cứ thế nhé!
+40000131	Đỉnh! Làm tốt lắm!
+40000132	Không tệ! Tiếp nào!
+40000133	Giỏi lắm!
+40000134	Hoan hô!
+40000135	Oa...
+40000200	Hay mình bày lại phòng nhé?
+40000201	Mình muốn mặc bộ khác.
+40000202	Mình đổi kênh nha?
+40000203	Này, đổi nhạc đi!
+40000204	Này, chơi gì đó đi!
+40000205	Cảm ơn vì mọi thứ, nhưng đủ rồi.
+40000206	Lại nữa à? Cảm ơn, nhưng mà... thôi nào.
+40000207	Này!
+40000208	Ấy, ấy. Đủ rồi.
+40000209	Giờ thì dừng được rồi đó.
+40000210	Dừng, dừng, dừng!
+40000211	Thôi mà...
+40000212	*thở dài*
+40000213	Ờ... Lát nữa quay lại nhé.
+40000214	Dừng, dừng, dừng!
+40000215	Này! ...Làm cái gì vậy!?
+40000216	Chào...
+40000217	À thì...
+40000218	Cảm ơn
+40000219	Hihi.
+40000220	Này thì!
+40000221	Thôi nào, thôi nào...
+40000222	Hứ!
+40000223	Cảm ơn! Cứ thế nhé!
+40000230	Tốt! Lần nữa nào!
+40000231	Không tệ! Cứ thế nhé!
+40000232	Không tệ! Tiến lên!
+40000233	Tuyệt vời!
+40000234	Ấn tượng thật!
+40000235	Trời ơi...
+40000300	Chắc đến lúc bày lại phòng rồi.
+40000301	Mình thay đồ được không?
+40000302	Đổi kênh được không?
+40000303	Mình muốn đổi nhạc.
+40000304	Bạn có muốn chơi gì không?
+40000305	Bạn tốt quá, nhưng thế này đủ rồi.
+40000306	Lại nữa à? Thôi bỏ đi.
+40000307	Này, bạn kia!
+40000308	Dừng! Đủ rồi đó.
+40000309	Nào nào, vừa phải thôi.
+40000310	Không được làm thế!
+40000311	Giờ không tiện lắm...
+40000312	Hừmmm...
+40000313	Hừmmm... Để sau nhé?
+40000314	Không được làm thế!
+40000315	Không! ...Không thể tin nổi!
+40000316	Chào, ừm...
+40000317	Cảm ơn bạn.
+40000318	Hihi.
+40000319	Vậy thì...
+40000320	Mình ở bên nhau một lúc nhé.
+40000321	Nha?
+40000322	Ôi, bạn này!
+40000323	Mình vui lắm luôn!
+40000324	Hihi.
+40000325	Này!
+40000326	Nghe này...
+40000327	Ừm...
+40000328	Mình sẽ mãi bên nhau, nhé?
+40000329	Hứa với mình đi!
+40000330	Tuyệt đẹp! Thêm hiệp nữa!
+40000331	Tốt! Cứ thế nhé!
+40000332	Đừng bỏ cuộc!
+40000333	Đúng!
+40000334	Bạn giỏi lắm!
+40000335	Không...
+40000400	Làm căn phòng tươi mới lên nào.
+40000401	Mình thèm mặc đồ khác quá!
+40000402	Đến lúc đổi kênh rồi.
+40000403	Đổi nhạc được không?
+40000404	Rồi, chơi gì đó đi!
+40000405	Cảm ơn, nhưng thế này đủ rồi.
+40000406	Lại nữa à? Không, cảm ơn.
+40000407	Này, bạn kia!
+40000408	Dừng! Đủ rồi.
+40000409	Đủ rồi!
+40000410	Đủ rồi! Cái gì cũng có giới hạn!
+40000411	Giờ không tiện lắm...
+40000412	Ừm...
+40000413	Ừm... Lát nữa ghé lại nhé?
+40000414	Đủ rồi! Cái gì cũng có giới hạn!
+40000415	Thôi đủ rồi. Bạn thật hết chịu nổi.
+40000416	Ch-Chào.
+40000417	Ừm...
+40000418	Cảm ơn bạn.
+40000419	He he he.
+40000420	Hứ!
+40000421	Không có gì.
+40000422	Hứ!
+40000423	Trông cậy vào bạn đó!
+40000430	Siêu! Lên nào, lên nào!
+40000431	Không tệ! Cứ thế nhé!
+40000432	Giữ nhịp nhé! Hiệp nữa!
+40000433	Tốt!
+40000434	Không tệ!
+40000435	Ái chà...
+40000500	Phòng này cần thay đổi chút.
+40000501	Mình mặc bộ khác được không?
+40000502	Mình đổi kênh nha?
+40000503	Mở bài mới được không?
+40000504	Này, chơi gì đó đi!
+40000505	Giờ thế là đủ. Để sau nhé?
+40000506	Lại nữa...? Mình không cần thêm đâu.
+40000507	Này, thôi nào!
+40000508	Rồi, đủ rồi!
+40000509	Đến đây là đủ rồi chứ nhỉ?
+40000510	Dừng! Mình chịu hết nổi rồi!
+40000511	Giờ không phải lúc.
+40000512	Thôi mà...
+40000513	Hừm... Lát nữa nhé?
+40000514	Dừng! Mình chịu hết nổi rồi!
+40000515	Ư! ...Giờ mình không có sức đâu!
+40000516	Ừmmm...
+40000517	Cảm ơn
+40000518	Này...
+40000519	Này... Nghe nè!
+40000520	Đi chơi chung đi!
+40000521	Nha?
+40000522	Hihi!
+40000523	Siêu quá!
+40000524	Hihi!
+40000525	Này!
+40000526	À thì, ừm...
+40000527	Này nhé...
+40000528	Bạn sẽ luôn bên mình chứ?
+40000529	Hứa với mình đi!
+40000530	Ngon rồi! Tiếp nào!
+40000531	Hoàn hảo! Lần nữa nào!
+40000532	Trổ tài đi! Tiến lên!
+40000533	Hoan hô!
+40000534	Siêu!
+40000535	Trời ạ...
+50000505	Phong cách
+50000510	Biểu cảm
+50000522	Động tác
+50000531	TRỐNG
+50000533	Thứ tự
+50000534	Xóa
+50000567	Không có
+51000000	Độ sáng
+51000001	Lọc màu
+51000002	Ngày
+51000003	Định dạng hình
+51000004	Ảnh XMB (TM)
+51000005	Tranh 2D
+51000006	Đặt lại phông nền
+51000007	JPEG (chất lượng cao)
+51000008	JPEG (chất lượng thấp)
+60000000	TRỐNG
+60000002	Cần lưu dữ liệu hệ thống. Tiếp tục?
+60001004	Hồ sơ
+60001018	Về menu chính?
+60001019	Về phần chọn bài?
+60002006	Hủy
+60006015	Đã xóa.
+60007004	Xóa
+60007010	Sinh nhật
+60007011	Giới tính
+60007012	D.hiệu
+60007034	Nam
+60007035	Nữ
+60007038	Nhân vật
+60008005	Độ khó:
+60008305	Bạn có thể viết lời bình.
+60008308	Xóa hồ sơ này?
+60010010	Đang lưu...
+60010011	Vui lòng chờ.
+60020044	Không có kết quả.
+60020049	Không có Edit.
+70000000	Màn ra mắt
+70000001	Chào mừng đến với DIVA!
+70000002	Xứ sở EXTREME
+70000003	Bước đầu tiên
+70000004	Lính mới
+70000005	Người chơi cứng tay
+70000006	Lão làng
+70000007	Dân chuyên
+70000008	Perfect đầu tiên
+70000009	Idol của tôi
+70000010	Idol của ta
+70000011	Idol của mọi nhà
+70000012	Idol thế giới
+70000013	Idol thiên hà
+70000014	Idol vũ trụ
+70000015	Idol đa vũ trụ
+70000016	Tổng đạo diễn
+70000017	Kỹ thuật viên
+70000018	Dưới ánh đèn sân khấu
+70000019	Dân sành phim
+70000020	Cú hụt đầu tiên
+70000021	Suýt nữa thì được
+70000027	Hội của Meiko
+70000028	Ra mắt ban nhạc
+70000029	Cuồng vật phẩm
+70000030	Game thủ đích thực
+70000031	Gần như hoàn hảo
+70000032	Trong gang tấc
+70000033	SAFE rồi, phù
+70000034	39 GET!
+70000035	Kẻ thách thức
+70000036	Nhanh như chớp
+70000037	Cái đầu lạnh
+70000038	Mắt đại bàng
+70000039	Chuẩn từng giây
+70000040	Nối các điểm
+70000041	Bậc thầy mở khóa
+70000042	Màn diễn dựng sẵn
+70000043	Biên tập kỹ tính
+70000044	Thả tim!
+70000045	Xin lỗi nha!
+70000046	Bạn thân của Miku
+70000047	Bạn thân của Rin
+70000048	Bạn thân của Len
+70000049	Bạn thân của Luka
+70000050	Bạn thân của Kaito
+70000051	Bạn thân của Meiko
+70000052	Như ở nhà
+70000053	Sau cơn mưa trời lại sáng
+70000054	Ai cũng muốn có ta
+70000055	Vỗ tay nào
+70000056	Đúng nhịp
+70000057	Bậc thầy trang trí
+70000058	Tín đồ thời trang
+70000059	Hào phóng
+70000060	Chúc ngon miệng!
+70000061	Chào buổi sáng!
+70000062	Đôi tai vàng
+70000063	Mọt phim
+70000064	Nhà phê bình
+70000065	Con mắt tinh đời
+70000066	Biên tập viên mới
+70000067	P là Producer
+70000068	Playlist
+70000069	Nhiếp ảnh gia
+70000070	Gương mặt thân quen
+70000071	Đủ cả hội
+70000072	Tủ đồ của Miku
+70000073	Rương của Rin
+70000074	Tủ khóa của Len
+70000075	Ngăn tủ của Luka
+70000076	Tủ áo của Kaito
+70000077	Bàn phấn của Meiko
+70000078	Nhà sưu tập module
+70000079	Bậc thầy phong cách
+70000080	Diện mạo mới
+70000081	Bậc thầy module
+70000082	Mọi người thay đồ nào!
+70000083	Đủ mọi skin
+70000084	Phòng có tầm nhìn đẹp
+70000085	Cuồng nội thất
+70000086	Tín đồ đồ trang trí
+70000087	Trái tim vàng
+70000088	Nhà tổ chức sự kiện
+70000089	Triển lãm lớn
+70000090	Rủng rỉnh tiền
+70000091	Triệu phú Miku
+70000092	Phá két nhà cái
+70000093	Sống sang cùng Miku
+70000094	Một ngày như mọi ngày
+70000095	Marathon DIVA!
+70000096	Trúng độc đắc!
+70000097	Danh vọng
+70000098	Bậc thầy danh hiệu
+70010000	Bắt đầu chơi.
+70010001	Xong phần hướng dẫn.
+70010002	Xong hướng dẫn EXTREME.
+70010003	Xong hướng dẫn EXTREME
+70010004	Xong hết ở EASY.
+70010005	Xong hết ở NORMAL.
+70010006	Xong hết ở HARD.
+70010007	Xong hết ở EXTREME.
+70010008	Đạt một PERFECT.
+70010009	PERFECT mọi bài ở
+70010010	PERFECT mọi bài ở
+70010011	PERFECT mọi bài ở
+70010012	PERFECT 10 bài ở
+70010013	PERFECT 20 bài ở
+70010014	PERFECT 30 bài ở
+70010015	PERFECT mọi bài ở
+70010016	Đạt mọi Chance Time ở
+70010017	Đạt mọi Technical
+70010018	Xong 10 bài gợi ý.
+70010019	Xem clip của từng
+70010020	DROP×OUT đầu tiên.
+70010021	SO CLOSE đầu tiên.
+70010022	Xong 100 bài với Hatsune
+70010023	Xong 100 bài với
+70010024	Xong 100 bài với
+70010025	Xong 100 bài với
+70010026	Xong 100 bài với Kaito.
+70010027	Xong 100 bài với Meiko.
+70010028	Dùng một lần mỗi
+70010029	Chơi với mọi module.
+70010030	Chơi 500 lần:
+70010031	Hoàn thành với 1 SAFE.
+70010032	39 lần xong với 1 SAFE.
+70010033	Hoàn thành với SAFE ở
+70010035	Chơi với ba thứ cùng lúc:
+70010036	Hoàn thành tất cả với
+70010037	Hoàn thành tất cả với
+70010038	Hoàn thành tất cả với
+70010039	Hoàn thành tất cả với
+70010040	Hoàn thành tất cả với
+70010041	Mở khóa mọi thứ trong
+70010042	Chơi Edit 10 lần.
+70010043	Xem 10 clip Edit.
+70010044	Thêm bài yêu thích trong
+70010045	Ghé thăm mọi nhân vật
+70010046	Tình bạn với Hatsune Miku
+70010047	Tình bạn với Kagamine Rin
+70010048	Tình bạn với Kagamine Len
+70010049	Tình bạn với Megurine Luka
+70010050	Tình bạn với Kaito
+70010051	Tình bạn với Meiko
+70010052	Kích hoạt Fever:
+70010053	Dỗ khi tâm trạng tệ
+70010054	Giúp 10 lời nhờ.
+70010055	Hoàn thành trò vỗ tay.
+70010056	Trò vỗ tay không một
+70010057	Bày lại phòng 50 lần.
+70010058	Đổi module 10 lần
+70010059	Tặng 50 món quà.
+70010060	Đặt hẹn giờ
+70010061	Đặt rồi tắt
+70010062	Dùng máy hát đổi
+70010063	Xem clip trên TV.
+70010064	Đưa hình trong phòng tranh
+70010065	Đạt 3.900.000 điểm:
+70010066	Tạo một Edit.
+70010067	100 giờ trong Edit Mode.
+70010070	Tải Edit từ
+70010071	Thêm 10 mục:
+70010072	Hatsune Miku: lấy
+70010073	Kagamine Rin: lấy
+70010074	Kagamine Len: lấy
+70010075	Megurine Luka: lấy
+70010076	Lấy các module của Kaito.
+70010077	Lấy các module của Meiko.
+70010078	Gom đủ 87 module.
+70010079	Gom 51 món: phong cách,
+70010080	Gom đủ 23 skin.
+70010081	Gom đủ mọi module.
+70010082	Gom đủ: phong cách,
+70010083	Gom đủ mọi skin.
+70010084	Gom đủ mọi chủ đề.
+70010085	Gom đủ mọi nội thất.
+70010086	Gom đủ mọi đồ bày.
+70010087	Gom đủ mọi món quà.
+70010088	Xem hết tiểu cảnh.
+70010089	Lấy hết trong phòng tranh
+70010090	Gom tổng cộng 100,000
+70010091	Gom tổng cộng 1,000,000
+70010092	Gom tổng cộng 10,000,000
+70010093	Gom tổng cộng 99,999,999
+70010094	Chơi tổng cộng hơn
+70010095	Chơi tổng cộng hơn
+70010096	Xem phần danh đề.
+70010097	Có 50 danh hiệu.
+70010098	Có mọi danh hiệu.
+70020003	với PERFECT.
+70020009	EASY.
+70020010	NORMAL.
+70020011	HARD.
+70020012	EXTREME.
+70020013	EXTREME.
+70020014	EXTREME.
+70020015	EXTREME.
+70020016	mọi bài hát:
+70020017	Zone ở mọi bài hát:
+70020019	bài hát.
+70020022	Miku.
+70020023	Kagamine Rin.
+70020024	Kagamine Len.
+70020025	Megurine Luka.
+70020026	
+70020027	
+70020028	game nhịp điệu.
+70020030	lần.
+70020032	
+70020033	nốt cuối.
+70020035	vật phẩm thử thách.
+70020036	Stealthy Target.
+70020037	Chaos Storm.
+70020038	Overclocker.
+70020039	Cool Perfectionist+.
+70020040	Nanotargetter.
+70020041	danh sách mở khóa.
+70020044	chơi Edit.
+70020045	trong DIVA Room.
+70020046	cao nhất.
+70020047	cao nhất.
+70020048	cao nhất.
+70020049	cao nhất.
+70020050	cao nhất.
+70020051	cao nhất.
+70020052	tương tác:
+70020053	nhất.
+70020056	lỗi.
+70020058	lần.
+70020060	ít nhất 3 phút.
+70020061	báo thức.
+70020062	nhạc trong phòng.
+70020064	lên màn hình.
+70020065	danh đề.
+70020070	bảng xếp hạng.
+70020071	hồ sơ.
+70020072	mọi module.
+70020073	mọi module.
+70020074	mọi module.
+70020075	mọi module.
+70020079	vật phẩm.
+70020082	vật phẩm.
+70020089	các hình.
+70020090	Diva Points.
+70020091	Diva Points.
+70020092	Diva Points.
+70020093	Diva Points.
+70020094	24 giờ.
+70020095	100 giờ.
+70030016	game nhịp điệu.
+70030017	game nhịp điệu.
+70030028	
+70030036	
+70030037	
+70030038	
+70030039	
+70030040	
+70030052	nhân vật.
+70030070	
+80000025	Nhân vật
+80000100	Tháo
+90000000	Hoàn thành bài một lần.
+90000003	Hoàn thành bài 5 lần.
+90000006	Hoàn thành bài 6 lần.
+90000009	Hoàn thành ở HARD.
+90000012	Xong hết ở NORMAL.
+90000015	Xong hết ở HARD.
+90000018	Xong hết ở EXTREME.
+90000021	Đạt hạng GREAT.
+90000024	Thua bài này với
+90000025	DROP×OUT.
+90000027	Hoàn thành bài bằng
+90000028	các module gợi ý.
+90000030	Hoàn thành game 393 lần
+90000031	hoặc dùng Cross-Save.
+90000033	Chơi ở mọi độ khó.
+90000036	Đạt 10 Technical Zone.
+90000039	Đạt 39 Technical Zone.
+90000042	Đạt combo 100 nốt
+90000043	trong một lượt.
+90000045	Đạt combo 85 nốt
+90000048	Hoàn thành một bài với
+90000049	"Cool Perfectionist+"
+90000050	(thử thách).
+90000052	"Stealthy Target"
+90000053	(vật phẩm).
+90000055	"Overclocker".
+90000057	Hoàn thành một bài với
+90000058	"Chaos Storm".
+90000061	"Nano-targeter"
+90000062	(vật phẩm).
+90000063	Hoàn thành một bài, mặc
+90000064	"Wind-Up Key"
+90000065	(vật phẩm).
+90000067	"Heart".
+90000070	"Mechanical Wings"
+90000071	(phụ kiện).
+90000073	"Monocle".
+90000076	"Fake Mustache"
+90000077	(vật phẩm).
+90000079	"Bird's Nest"
+90000080	(vật phẩm).
+90000082	"White Eyepatch"
+90000083	(vật phẩm).
+90000085	"White Mask"
+90000086	(vật phẩm).
+90000088	"Nekomata Tails"
+90000089	(vật phẩm).
+90000090	Hoàn thành một bài, mặc
+90000091	"Mini Silk Hat"
+90000092	(vật phẩm).
+90000094	"Black Bookbag" hoặc
+90000095	"Red Bookbag".
+90000096	Hoàn thành bài với
+90000097	vật phẩm đeo ở mặt.
+90000102	Hoàn thành với 0 lần một
+90000103	trong: COOL, GOOD,
+90000104	SAFE, BAD, MISS.
+90000105	Hoàn thành với 12 lần một
+90000108	Hoàn thành với 21 lần một
+90000111	Hoàn thành với 39 lần một
+90000114	Hoàn thành tổng cộng 30 bài:
+90000115	Hatsune Miku.
+90000117	Hoàn thành tổng cộng 35 bài:
+90000120	Hoàn thành tổng cộng 40 bài:
+90000123	Hoàn thành tổng cộng 45 bài:
+90000126	Hoàn thành tổng cộng 50 bài:
+90000130	Kagamine Rin.
+90000145	Kagamine Len.
+90000157	Megurine Luka.
+90000169	Kaito.
+90000178	Meiko.
+90000192	Hoàn thành tổng
+90000193	3 bài.
+90000196	5 bài.
+90000199	2 bài.
+90000202	9 bài.
+90000205	10 bài.
+90000208	8 bài.
+90000211	11 bài.
+90000214	14 bài.
+90000217	20 bài.
+90000220	17 bài.
+90000223	24 bài.
+90000226	25 bài.
+90000229	23 bài.
+90000232	26 bài.
+90000235	29 bài.
+90000238	35 bài.
+90000241	32 bài.
+90000244	39 bài.
+90000247	42 bài.
+90000250	38 bài.
+90000253	50 bài.
+90000256	55 bài.
+90000259	60 bài.
+90000262	65 bài.
+90000265	70 bài.
+90000268	75 bài.
+90000271	80 bài.
+90000274	85 bài.
+90000277	90 bài.
+90000280	95 bài.
+90000283	100 bài.
+90000286	105 bài.
+90000289	110 bài.
+90000292	115 bài.
+90000295	120 bài.
+90000298	125 bài.
+90000301	130 bài.
+90000304	135 bài.
+90000307	140 bài.
+90000310	145 bài.
+90000313	150 bài.
+90000316	155 bài.
+90000319	160 bài.
+90000322	165 bài.
+90000325	170 bài.
+90000328	175 bài.
+90000331	180 bài.
+90000334	185 bài.
+90000337	190 bài.
+90000340	195 bài.
+90000343	200 bài.
+90000345	Thử lại rồi hoàn thành.
+90000348	Thử lại 3 lần
+90000349	rồi hoàn thành bài.
+90000351	Thử lại 4 lần
+90000352	rồi hoàn thành bài.
+90000354	Combo 260 nốt ở bài này
+90000355	(tổng cộng).
+90000357	Combo 393 nốt ở bài này
+90000358	(tổng cộng).
+90000360	Combo 500 nốt ở bài này
+90000361	(tổng cộng).
+90000363	Combo 529 nốt ở bài này
+90000364	(tổng cộng).
+90000366	Combo 630 nốt ở bài này
+90000367	(tổng cộng).
+90000369	Combo 712 nốt ở bài này
+90000370	(tổng cộng).
+90000372	Combo 968 nốt ở bài này
+90000373	(tổng cộng).
+90000375	Combo 1000 nốt ở bài này
+90000376	(tổng cộng).
+90000378	Combo 3939 nốt ở bài này
+90000379	(tổng cộng).
+90000381	Tổng điểm ở bài này:
+90000382	1,000,000.
+90000384	Combo 696 nốt ở bài này
+90000385	(tổng cộng).
+90000388	2,000,000.
+90000391	3,000,000.
+90000394	3,930,000.
+90000397	6,300,000.
+90000400	8,150,000.
+90000402	Hoàn thành một bài HARD.
+90000405	Hoàn thành 5 bài khác nhau
+90000406	(game nhịp điệu).
+90000408	Hoàn thành 10 bài khác nhau
+90000411	Hoàn thành 15 bài khác nhau
+90000414	Hoàn thành 20 bài khác nhau
+90000417	Hoàn thành 25 bài khác nhau
+90000420	Hoàn thành 30 bài khác nhau
+90000423	Hoàn thành 35 bài khác nhau
+90000426	Hoàn thành tổng cộng 39 bài:
+90000427	Hatsune Miku.
+90000429	Combo 815 nốt ở bài này
+90000430	(tổng cộng).
+90000432	Combo 556 nốt ở bài này
+90000433	(tổng cộng).
+90000435	Combo 860 nốt ở bài này
+90000436	(tổng cộng).
+menu.Display	Hình ảnh
+menu.Game	Game
+menu.Controls	Điều khiển
+menu.Mods	Mod
+menu.Confirm	Chọn
+menu.Back	Quay lại
+menu.◀ ▶ Change	◀ ▶ Đổi
+menu.L / R Tabs	L / R Thẻ
+menu.F1 / Select Close	F1 / Select Đóng
+menu.RESTART	KHỞI ĐỘNG LẠI
+menu.SOON	SẮP CÓ
+menu.Press a key...	Bấm một phím...
+menu.Off	Tắt
+menu.On	Bật
+menu.Coming in a later version	Sẽ có trong phiên bản sau
+menu.Display mode	Chế độ hiển thị
+menu.Windowed	Cửa sổ
+menu.Fullscreen	Toàn màn hình
+menu.Window size	Kích thước cửa sổ
+menu.Size of the window when not in fullscreen	Kích thước cửa sổ khi không toàn màn hình
+menu.Used in windowed mode (fullscreen fills the screen)	Chỉ khi ở cửa sổ (toàn màn hình thì phủ kín màn hình)
+menu.Render resolution	Độ phân giải dựng hình
+menu.720p (original)	720p (gốc)
+menu.Sharper image and interface	Hình và menu nét hơn
+menu.Smooth	Mượt
+menu.Smooth: 120 fps on any screen, no tearing. Off: may tear	Mượt: 120 fps trên mọi màn hình, không xé hình. Tắt: có thể bị xé hình
+menu.FPS counter	Bộ đếm FPS
+menu.Texture filtering	Lọc texture
+menu.As the game	Như trong game
+menu.Anisotropic 2x	Anisotropic 2x
+menu.Anisotropic 4x	Anisotropic 4x
+menu.Anisotropic 8x	Anisotropic 8x
+menu.Anisotropic 16x	Anisotropic 16x
+menu.Sharper textures seen at an angle (floors, stages)	Texture nét hơn khi nhìn nghiêng (sàn, sân khấu)
+menu.HD textures	Texture HD
+menu.Make HD textures	Tạo texture HD
+menu.Button icons	Biểu tượng nút
+menu.Auto: Xbox icons while an Xbox controller is connected	Auto: biểu tượng Xbox khi cắm tay cầm Xbox
+menu.Aspect ratio	Tỉ lệ khung hình
+menu.16:9 (black bars)	16:9 (viền đen)
+menu.Stretch	Kéo giãn
+menu.On a screen that is not 16:9	Trên màn hình không phải 16:9
+menu.Frame rate	Tốc độ khung hình
+menu.30 fps (original)	30 fps (gốc)
+menu.120 fps (experimental)	120 fps (thử nghiệm)
+menu.120: a 120 Hz screen, or VSync Smooth	120: màn hình 120 Hz hoặc VSync Mượt
+menu.Language	Ngôn ngữ
+menu.The game's menus (not the songs or the lyrics). Applies the next time the game starts	Menu của game (không gồm bài hát và lời). Có hiệu lực từ lần mở sau
+menu.Pause in background	Tạm dừng khi chạy nền
+menu.Pause while another window has the focus	Tạm dừng khi bạn dùng cửa sổ khác
+menu.Skip start-up logos	Bỏ qua logo mở đầu
+menu.SEGA and Crypton logos (the opening movie: press Start). Applies the next time the game starts	Logo SEGA và Crypton (video mở đầu: bấm Start). Có hiệu lực từ lần mở sau
+menu.Live audience	Khán giả concert
+menu.Follows you	Theo bạn
+menu.Always cheers	Luôn sôi động
+menu.Live shows: the audience only waves while you move the right stick (original), or always	Concert: khán giả chỉ vẫy khi bạn gạt cần phải (gốc), hoặc vẫy suốt
+menu.Birthday month	Tháng sinh
+menu.Birthday day	Ngày sinh
+menu.Your birthday, celebrated in the DIVA Room	Sinh nhật của bạn, được chúc mừng trong DIVA Room
+menu.Not set	Chưa đặt
+menu.January	Tháng 1
+menu.February	Tháng 2
+menu.March	Tháng 3
+menu.April	Tháng 4
+menu.May	Tháng 5
+menu.June	Tháng 6
+menu.July	Tháng 7
+menu.August	Tháng 8
+menu.September	Tháng 9
+menu.October	Tháng 10
+menu.November	Tháng 11
+menu.December	Tháng 12
+menu.Open the screenshots folder	Mở thư mục ảnh màn hình
+menu.F12 saves a screenshot there	F12 lưu ảnh chụp màn hình vào đó
+menu.Open the photos folder	Mở thư mục ảnh chụp
+menu.Photos taken in the game; your pictures for the Photo Studio	Ảnh chụp trong game; hình của bạn cho studio ảnh
+menu.Unlock everything	Mở khóa tất cả
+menu.Songs, modules, items, skins, DIVA Room, gallery. Your saves are copied first	Bài hát, module, vật phẩm, skin, DIVA Room, phòng tranh. File lưu được sao lưu trước
+menu.Press again to unlock everything. There is no way back but the copy of your saves	Bấm lần nữa để mở khóa tất cả. Chỉ hoàn tác được bằng bản sao lưu
+menu.Unlocked. Go back to the Home menu, then save in the game to keep it	Đã mở khóa. Hãy về menu chính và lưu trong game để giữ lại
+menu.Load your save first, then try again (a new game: save it, then load it)	Hãy tải file lưu trước rồi thử lại (game mới: lưu lại, rồi tải)
+menu.Nothing was changed: the saves could not be copied (see run.log)	Không có gì thay đổi: không sao lưu được file lưu (xem run.log)
+menu.Open the save backups folder	Mở thư mục sao lưu
+menu.A copy of your saves at each start (the 5 newest)	Sao lưu file lưu mỗi lần mở game (5 bản mới nhất)
+menu.Restore a save backup	Khôi phục bản sao lưu
+menu.No	Không
+menu.Your saves go back to that copy the next time the game starts (today's are kept)	Bản này sẽ được khôi phục ở lần mở sau (file lưu hôm nay vẫn được giữ)
+menu.Master volume	Âm lượng chung
+menu.Mute in background	Tắt tiếng khi chạy nền
+menu.Silence while another window has the focus	Im lặng khi bạn dùng cửa sổ khác
+menu.Controller vibration	Độ rung tay cầm
+menu.0 % turns it off	0% là tắt
+menu.Triangle	Tam giác
+menu.Circle	Tròn
+menu.Cross	Chéo
+menu.Square	Vuông
+menu.Up	Lên
+menu.Down	Xuống
+menu.Left	Trái
+menu.Right	Phải
+menu.Keyboard key. Cross / Enter, then press the new key (Esc cancels)	Phím. Chéo / Enter, rồi bấm phím mới (Esc để hủy)
+menu.Reset to defaults	Về mặc định
+menu.Arrows, Z X A S, Q W 1 2, Enter, Tab	Phím mũi tên, Z X A S, Q W 1 2, Enter, Tab
+menu.Applies the next time the game starts. Mods load in name order	Có hiệu lực từ lần mở sau. Mod được nạp theo thứ tự tên
+menu.No mods yet	Chưa có mod nào
+menu.Put each mod in its own folder in mods (see the README)	Đặt mỗi mod vào thư mục riêng trong mods (xem README)
+menu.Open the mods folder	Mở thư mục mod
+menu.Open the DLC folder	Mở thư mục DLC
+menu.Put your DLC packages (.pkg) there: installed the next time the game starts	Đặt gói DLC (.pkg) vào đây: sẽ được cài ở lần mở sau
+menu.Open the Edits folder	Mở thư mục Edit
+menu.Put .divaedit files there to get them in Edit Mode; yours are in "my edits"	Đặt file .divaedit vào đây cho Edit Mode; của bạn nằm trong "my edits"
+menu.LOAD AN EDIT	TẢI EDIT
+menu.SAVE THE EDIT	LƯU EDIT
+menu.DELETE AN EDIT	XÓA EDIT
+menu.REPLACE THIS EDIT?	THAY THẾ EDIT NÀY?
+menu.DELETE THIS EDIT?	XÓA EDIT NÀY?
+menu.New Edit (slot 	Edit mới (ô 
+menu.(no name)	(chưa đặt tên)
+menu.Replace 	Thay thế 
+menu.No, go back	Không, quay lại
+menu.Yes, replace 	Có, thay thế 
+menu.Yes, delete 	Có, xóa 
+menu.CHOOSE A PICTURE	CHỌN HÌNH
+menu.No picture: put JPG or PNG files in the "photos" folder	Không có hình: hãy đặt file JPG hoặc PNG vào thư mục "photos"
+button.Yes	Có
+button.No	Không
+button.Return to Game	Về lại game
+button.Retry	Chơi lại
+button.Return to Song Select	Chọn bài
+button.Buy	Mua
+button.Cancel	Hủy
+button.Purchased	Đã mua
+button.BACK	QUAY LẠI
+button.RETRY	LẦN NỮA
+button.GRAPH	BIỂU ĐỒ
+button.WATCH VIDEO	XEM CLIP
+button.CUSTOMIZE	PHONG CÁCH
+button.UNLOCKABLES	MỞ KHÓA
+button.PLAY	CHƠI
+button.Unlockables	Mở khóa
+button.Network	Mạng
+button.Edit Mode	Edit Mode
+button.Rhythm Game	Game nhịp điệu
+button.Home	Trang chủ
+button.Customize	Phong cách
+button.Other	Khác
+button.Shop	Cửa hàng
+button.Alarm Clock	Báo thức
+button.Art Gallery	Phòng tranh
+button.Kitchen Timer	Hẹn giờ
+button.Play	Chơi
+button.Options	Tùy chọn
+button.Records	Kỷ lục

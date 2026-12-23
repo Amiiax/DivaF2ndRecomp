@@ -1,0 +1,2419 @@
+# Hatsune Miku: Project DIVA F 2nd - Romanian menus (Language option, F1 menu).
+# One line per string: game string id, a tab, the text. "\n" is a new line.
+# Song names, lyrics and character names are left to the game.
+# "name": as listed in the F1 menu. "menu.<English>": the F1 menu itself. "button.<English>": the pictures of tools/make_buttons.py.
+# Skins (gm_customize_skin_tbl.farc).
+name	Română
+letters	ĂăȘșȚț
+100000	Joacă jocul de ritm.
+100001	Vizitează camera unui personaj.
+100002	Cumpără module și obiecte.
+100003	Creează-ți clipurile și notele.
+100004	Vezi concerte AR și fă poze.
+100005	Vezi concerte și fă poze.
+100006	Descarcă și distribuie date.
+100007	Vezi-ți recordurile.
+100008	Schimbă setările jocului.
+100009	Joacă tutorialul.
+100010	La jocul de ritm.
+100011	La jocul cu Edituri.
+100012	Alege o melodie.
+100013	Alege o melodie.
+100014	Alege o melodie.
+100015	Alege tipul de conexiune.
+100019	Alege o opțiune.
+100020	Alege o piesă.
+100021	Reglează tempoul (BPM) și măsura.
+100022	Alege un modul pentru clip.
+100023	Alege o scenă pentru clip.
+100024	Alege un Edit.
+100025	Alege un Edit demonstrativ.
+100026	Distribuie și descarcă Edituri.
+100030	Distribuie și descarcă Edituri.
+100033	Distribuie și descarcă Edituri.
+100046	Fă poze cu personajele.
+100048	Urmărește concerte.
+100049	Alege fundalul și pozele.
+200000	: Înapoi
+200001	: Înapoi
+200002	: OK
+200003	: Mișcă   : OK   : Înapoi
+200004	: Mișcă   : OK   : Înapoi
+200005	: Mișcă   : Rotește   : Zoom   : Resetează rotația   : OK
+200006	: Mișcă   : Rotește   : Rotire/Zoom   : Resetează rotația   : OK
+200007	: Ajutor   : Mișcă   : Dificultate   : Pagină   : Ascultă   : Sortează   : OK   : Înapoi   
+200008	: Mișcă   : Dificultate   : OK   : Înapoi
+200009	: Mișcă   : OK   : Înapoi
+200010	: OK   : Înapoi
+200011	: Mișcă   : OK   : Închide
+200012	: Mișcă   : OK   : Înapoi
+200013	: Mișcă   : Schimbă   : Ascultă   : Închide
+200014	: Mișcă   : OK   : Închide
+200015	: Mișcă   : OK
+200016	: Închide
+200017	: Ajutor   : Mișcă   : Altă filă   : Pagină   : OK   : Înapoi
+200018	: Mișcă   : Favorite   : OK   : Înapoi
+200019	: Mișcă   : Favorite   : OK   : Înapoi
+200020	: Editează sursa audio   : Altă filă   : Mișcă   : Pagină   : Ascultă   : OK   : Înapoi
+200021	: Editează sursa audio   : Altă filă   : Mișcă   : Pagină   : Ascultă   : OK   : Înapoi
+200022	: Mișcă   : OK   : Înapoi
+200023	: Mișcă   : Pagină   : OK   : Înapoi
+200024	: Mișcă   : Pagină   : OK   : Înapoi
+200025	: Mișcă   : OK   : Înapoi
+200026	: Mișcă   : Mișcare rapidă   : Rotește   : Previzualizare   : OK   : Înapoi
+200027	: Mișcă   : Mișcare rapidă   : Rotește   : Zoom   : Previzualizare   : OK   : Înapoi
+200028	: Mișcă   : Mișcare rapidă   : OK   : Înapoi
+200029	: Mișcă   : Mișcare rapidă   : Previzualizare   : OK   : Înapoi
+200030	: Schimbă numărul   : Mișcă   : OK   : Înapoi
+200031	: Mișcă   : OK   : Înapoi
+200032	Se salvează... Așteaptă.
+200033	: Mișcă   : OK   : Înapoi
+200034	: Mișcă   : Tipul piesei   : Pagină   : OK   : Înapoi
+200035	: Ajutor   : Altă filă   : Mișcă   : Pagină   : Ascultă   : OK   : Înapoi
+200036	: Ajutor   : Mod marcaje   : OK   : Înapoi
+200037	: Ajutor   : Mișcă   : Zoom   : OK   : Înapoi
+200038	: Pauză   : Ajutor   : Zoom   : Arată cadrul   : Versuri da/nu
+200039	: Înapoi
+200040	: Mișcă   : OK   : Înapoi
+200041	: Ajutor   : Înapoi
+200042	: Ajutor   : Ajutor   : Alt personaj   : Fă o poză   : Mută personajul   : Rotire/Zoom    : Axă/Înclinare    : Meniu   : Resetează poziția   : Înapoi
+200043	: Alt personaj   : Mișcă   : Mută meniul   : OK   : Închide
+200044	: Mișcă   : OK   : Înapoi
+200045	: Ajutor   : Mișcă   : OK   : Înapoi
+200046	: Mișcă   : Resetează stilul   : OK   : Înapoi
+200047	: Mișcă   : Alt personaj   : Resetează stilul   : OK   : Înapoi
+200048	: Mișcă   : Mișcare rapidă   : Rotește   : Zoom   : OK   : Înapoi
+200049	: Mișcă   : Mișcare rapidă   : Rotește   : Zoom   : Echipează   : Înapoi
+200050	: Mișcă   : Alege   : Înapoi
+200051	: Mișcă   : Pagină   : OK   : Înapoi
+200052	: Ajutor   : Opțiuni   : Ecran complet   : Mișcare rapidă   : Mută   : Alege   : Zoom   : Vezi clipul   : Meniu editare   : OK
+200053	: Ajutor   : Opțiuni   : Ecran complet   : Mișcare rapidă   : Mută   : Alege   : Zoom   : Vezi clipul   : Meniu editare
+200054	: Ajutor   : Opțiuni   : Ecran principal   : Linii da/nu   : Mișcare rapidă   : Mută   : Alege   : Zoom   : Vezi clipul   : Meniu editare   : OK
+200055	: Ajutor   : Opțiuni   : Ecran principal   : Linii da/nu   : Mișcare rapidă   : Mută   : Alege   : Zoom   : Vezi clipul   : Meniu editare
+200056	: Mișcă   : OK   : Înapoi
+200057	: Altă filă   : Mișcă   : Pagină   : Ascultă   : OK   : Înapoi
+200058	: Ajutor   : Mișcă   : BPM/Măsură   : Ascultă   : Metronom   : OK   : Înapoi
+200059	: Ascultă   : Măsoară BPM   : Înapoi
+200060	: Mișcă   : OK   : Înapoi
+200061	: Mișcă   : OK   : Înapoi
+200062	: Reglează   : OK/Tastatură   : Înapoi
+200063	: Alege   : Mișcare rapidă   : OK/Culoare   : Înapoi
+200064	: Mișcă   : Reglează   : OK   : Înapoi
+200065	: Mișcă   : Reglează   : OK   : Înapoi
+200066	: Mișcă   : Reglează   : OK   : Înapoi
+200067	: Mișcă   : Categorie   : Pune în paletă   : Pagină   : OK   : Înapoi
+200068	: Mișcă   : Categorie   : Editează paleta   : Pagină   : OK   : Înapoi
+200069	: Ajutor   : Mișcă   : Reglează   : Mută vederea   : Mută personajul   : OK/Tastatură   : Înapoi
+200070	: Ajutor   : Mișcă   : Categorie   : Mută vederea   : Zoom   : Ascultă   : Pune în paletă   : Pagină   : OK   : Înapoi
+200071	: Ajutor   : Mișcă   : Categorie   : Mută vederea   : Zoom   : Ascultă   : Editează paleta   : Pagină   : OK   : Înapoi
+200072	: Mișcă   : Reglează   : Fără tranziții   : Mută vederea   : Zoom   : Ascultă   : OK/Tastatură   : Înapoi
+200073	: Mișcă   : Categorie   : Mută vederea   : Zoom   : Ascultă   : Pagină   : OK   : Înapoi
+200074	: Mișcă   : Categorie   : Pune în paletă   : Pagină   : OK   : Înapoi
+200075	: Mișcă   : Categorie   : Editează paleta   : Pagină   : OK   : Înapoi
+200076	: Mișcă   : Reglează   : Fără tranziții   : Ascultă   : OK/Tastatură   : Înapoi
+200077	: Alege   : Pagină   : OK   : Înapoi
+200078	: Mișcă   : Categorie   : Pune în paletă   : Pagină   : OK   : Înapoi
+200079	: Mișcă   : Categorie   : Editează paleta   : Pagină   : OK   : Înapoi
+200080	: Reglează   : Fără tranziții   : Ascultă   : OK/Tastatură   : Înapoi
+200081	: Mișcă   : Reglează   : Fără tranziții   : Ascultă   : OK/Tastatură   : Înapoi
+200082	: Mișcă   : Categorie   : Mută vederea   : Zoom   : Pune în paletă   : Pagină   : OK   : Înapoi
+200083	: Mișcă   : Categorie   : Mută vederea   : Zoom   : Editează paleta   : Pagină   : OK   : Înapoi
+200084	: Mișcă   : Reglează   : Fără tranziții   : Mută vederea   : Zoom   : Ascultă   : OK/Tastatură   : Înapoi
+200085	: Mișcă   : Categorie   : Pune în paletă   : Pagină   : OK   : Înapoi
+200086	: Mișcă   : Categorie   : Editează paleta   : Pagină   : OK   : Înapoi
+200087	: Mișcă   : Reglează   : Fără tranziții   : Ascultă   : OK/Tastatură   : Înapoi
+200088	: Mișcă   : Categorie   : Pagină   : OK   : Înapoi
+200089	: Mișcă   : Ascultă   : Pagină   : OK   : Înapoi
+200090	: Mișcă   : Categorie   : Ascultă   : Pune în paletă   : Pagină   : OK   : Înapoi
+200091	: Mișcă   : Categorie   : Ascultă   : Editează paleta   : Pagină   : OK   : Înapoi
+200092	: Ajutor   : Mișcă   : Reglează   /: Mută camera   +/: Cameră și focalizare   +/: Mută focalizarea   : Ascultă   : OK/Tastatură   : Înapoi
+200093	: Mișcă   : Reglează   : OK   : Înapoi
+200094	: Reglează   : Resetează   : Schimbă modelul   : OK   : Înapoi
+200095	: Mișcă   : Categorie   : Ascultă   : Pune în paletă   : Pagină   : OK   : Înapoi
+200096	: Mișcă   : Categorie   : Ascultă   : Editează paleta   : Pagină   : OK   : Înapoi
+200097	: Mișcă   : Reglează   : Ascultă   : OK/Tastatură   : Înapoi
+200098	: Mișcă   : Categorie   : Ascultă   : Pune în paletă   : Pagină   : OK   : Înapoi
+200099	: Mișcă   : Categorie   : Ascultă   : Editează paleta   : Pagină   : OK   : Înapoi
+200100	: Mișcă   : Reglează   : Ascultă   : OK/Tastatură   : Înapoi
+200101	: Mișcă   : Pagină   : OK   : Înapoi
+200102	: Mișcă   : OK   : Înapoi
+200103	: Mișcă   : OK   : Înapoi
+200104	: Mișcă   : OK   : Înapoi
+200105	: Mișcă   : Reglează   : Ascultă   : Metronom   : OK/Tastatură   : Înapoi
+200106	: Mișcă   : Reglează   : OK   : Înapoi
+200107	: Ajutor   : Mișcă   : OK   : Înapoi
+200108	: Mișcă   : OK   : Înapoi
+200109	: Mișcă   : OK   : Înapoi
+200110	: Mișcă   : Mișcare rapidă   : OK   : Înapoi
+200111	: Mișcă   : OK   : Înapoi
+200112	: Notă   : Notă dublă   ＋: Notă lungă   : Scratch   : Scratch dublu   ＋: Lanț de scratch   : Înapoi
+200113	: Notă   : Notă dublă   ＋: Notă lungă   : Flick   : Flick dublu   ＋: Lanț de flick   : Înapoi
+200114	: Notă   +: Notă lungă   : Scratch   ＋/: Lanț de scratch   ＋: Vezi clipul   : Mișcă   : Mișcare rapidă   : Înapoi
+200115	: Notă   +: Notă lungă   : Flick   ＋/: Lanț de flick   ＋: Vezi clipul   : Mișcă   : Mișcare rapidă   : Înapoi
+200116	: Mișcă   : OK   : Înapoi
+200117	: Mută   : Mișcă   : OK   : Înapoi
+200118	: Mișcă   : Mută   : Pagină   : OK   : Înapoi
+200119	: Poziție/Traseu   : Mută   : Mișcare rapidă   : Meniu editare   : Vezi clipul   : OK   : Înapoi
+200120	: Poziție/Traseu   : Mută poziția   +: Ajustează poziția   : OK   : Înapoi
+200121	: Poziție/Traseu   : Reglează traseul   +: Ajustează traseul   :Copiază ultimul traseu   : OK   : Înapoi
+200122	: Mișcă   : Mișcare rapidă   : OK   : Înapoi
+200123	: Mișcă   : Mișcare rapidă   : OK   : Înapoi
+200124	: Ajutor   : Mișcă   : OK   : Înapoi
+200125	: Mișcă   : Sunet buton   : OK   : Închide
+200126	: Mișcă   : Sunet scratch   : OK   : Închide
+200127	: Mișcă   : Sunet flick   : OK   : Închide
+200128	: Mișcă   : Reglează   : Pagină   : OK   : Închide
+200129	: Mișcă   : OK   : Înapoi
+200130	: Ieșire   : Resetează poziția
+200131	: Mișcă   : Pagină   : Ascultă   /: Mută camera   : OK   : Înapoi
+200132	: Mișcă   : Ascultă   : Metronom   : OK   : Înapoi
+200133	: Mișcă   : Ascultă   : Metronom   : OK   : Înapoi
+200134	: Înapoi
+200135	: OK   : Înapoi
+200136	: Ajutor   : Pagină   : Mișcă   : OK   : Înapoi
+200137	: Ajutor   : OK   : Înapoi
+200138	: Mișcă   : Pagină   : OK   : Înapoi
+200139	: Mișcă   : OK   : Înapoi
+200140	: Mișcă   : Pagină   : Clasament: da/nu   : Actualizează   : OK   : Înapoi
+200141	: Mișcă   : Săptămână/Total   : Pagină   : OK   : Înapoi
+200142	: Mișcă   : OK   : Înapoi
+200143	: Mișcă   : Volum   : Ascultă   : Implicit   : Înapoi
+200144	: Mișcă   : Schimbă   : Implicit   : Înapoi
+200145	: Mișcă   : Implicit   : OK   : Înapoi
+200146	: Închide   : Continuă   : Înapoi
+200147	: Continuă   : Înapoi
+200148	: Ajutor   : Mută vederea   : Zoom   : Schimbă camera   : Deschide meniul   : Mod interacțiune   : Înapoi
+200149	: Ajutor   : Deschide meniul   : Înapoi
+200150	: Mișcă   : OK   : Înapoi
+200151	: Mișcă   : OK   : Înapoi
+200152	: Înapoi
+200153	: Schimbă ora   : OK   : Înapoi
+200154	: Tip de alarmă   : Mișcă   : Pagină   : Ascultă   : OK   : Înapoi
+200155	: Ajutor   : Bifează tot/nimic   : Mișcă   : Pagină   : Meniu selecție   : Bifează/debifează   : OK   : Înapoi
+200156	: Mișcă   : OK   : Înapoi
+200157	: Mișcare liberă   : Mută   : Alege   : Zoom   : Lipește   : Înapoi
+200158	: Ajutor   : Mișcă   : OK   : Înapoi
+200159	: Mișcă   : OK   : Înapoi
+200160	: Mișcă   : OK   : Înapoi
+200161	: Altă piesă   : Înapoi
+200162	: Mișcă   : Pagină   : Înapoi
+200163	: Mișcă   : OK   : Înapoi
+200164	: Mișcă   : Pagină   : OK   : Înapoi
+200165	: Mișcă   : Meniu profil   : OK   : Înapoi
+200166	: Alt profil   : Schimbă datele   : Înapoi
+200167	: Mișcă   : Pagină   : Înapoi
+200168	: Mișcă   : OK   : Înapoi
+200169	: Ajutor   : Altă filă   : Mișcă   : Pagină   : OK   : Înapoi
+200170	: Mișcă   : Pagină   : OK   : Înapoi
+200171	: Mișcă   : Pagină   : OK   : Înapoi
+200172	: Schimbă   : Mișcă   : Ascultă   : OK   : Înapoi
+200173	: Mișcă   : Pagină   : Ascultă   : OK   : Înapoi
+200174	: Mișcă   : Pagină   : OK   : Înapoi
+200175	: Mișcă   : Pagină   : OK   : Înapoi
+200176	: Mișcă   : OK   : Înapoi
+200177	: Mișcă   : OK   : Înapoi
+200178	: Mișcă   : Rotește   : OK   : Înapoi
+200179	: Mișcă   : Rotește   : OK   : Înapoi
+200180	: Mișcă   : OK   : Înapoi
+200181	: Mișcă   : Rotește   : OK   : Înapoi
+200182	: Mișcă   : OK   : Înapoi
+200183	: Alege obiectul   : OK   : Înapoi
+200184	: Alege obiectul   : OK   : Înapoi
+200185	: Mută poziția   : Dă jos tot   : Pune/Schimbă   : Înapoi
+200186	: Mută poziția   : Dă jos tot   : Pune/Schimbă   : Înapoi
+200187	: Mută poziția   : Dă jos tot   : Pune/Schimbă   : Înapoi
+200188	: Mișcă   : Mișcare rapidă   : Ascultă   : OK   : Înapoi
+200189	: Creează miniatură   : Șterge miniatura   : Înapoi
+200190	: Mișcă   : Pagină   : OK   : Înapoi
+200191	: Ajutor   : Altă filă   : Mișcă   : Pagină   : Înapoi
+200192	: Mișcă   : Pagină   : OK   : Înapoi
+200193	: Editează sursa audio   : Altă filă   : Mișcă   : Pagină   : Ascultă   : OK
+200194	: Editează sursa audio   : Altă filă   : Mișcă   : Pagină   : Ascultă   : OK
+200195	: Alt personaj   : Mișcă   : Reglează   : Mută meniul   : Închide
+200196	: Arată meniul   : Alt personaj   : Mișcă   : Reglează   : Mută meniul   : Închide
+200197	: Mișcă   : OK   : Înapoi
+200198	: Mișcă   : Pagină   : Caută din nou   : Detalii   : OK   : Înapoi
+200199	: Mișcă   : Pagină   : OK   : Înapoi
+200200	: Mișcă   : Pagină   : Caută din nou   : Alege personajul   : OK   : Înapoi
+200201	: Mișcă   : Pagină   : Meniu profil   : OK   : Înapoi
+200202	: Mișcă   : Schimbă   : OK   : Înapoi
+200203	: Ajutor   : Mută vederea   : Schimbă camera   : Deschide meniul   : Mod interacțiune   : Înapoi
+200204	: Mișcă   : Pagină   : Detalii   : OK   : Înapoi
+200205	: Mișcă   : Pagină   : OK   : Înapoi
+200206	: Mișcă   : OK   : Înapoi
+200207	: Mișcă   : Pagină   : OK   : Înapoi
+300000	: Ajutor   : Mișcă   : Dificultate   : Pagină   : Ascultă   : Sortează   : OK   : Înapoi
+300001	: Mișcă   : OK   /: Închide
+300002	: Ajutor   : Mișcă   : Altă filă   : Pagină   : OK   : Înapoi
+300003	: Editează sursa audio   : Altă filă   : Mișcă   : Pagină   : Ascultă   : OK   : Înapoi
+300004	: Editează sursa audio   : Altă filă   : Mișcă   : Pagină   : Ascultă   : OK   : Înapoi
+300005	: Editează sursa audio   : Altă filă   : Mișcă   : Pagină   : Ascultă   : OK
+300006	: Editează sursa audio   : Altă filă   : Mișcă   : Pagină   : Ascultă  : OK
+300007	: Mișcă   : Mișcare rapidă   : Rotește   : Previzualizare   : OK   : Înapoi
+300008	: Mișcă   : Mișcare rapidă   : Rotește   : Zoom   : Previzualizare   : OK   : Înapoi
+300009	: Mișcă   : Mișcare rapidă   : OK   : Înapoi
+300010	: Mișcă   : Mișcare rapidă   : Previzualizare   : OK   : Înapoi
+300011	: Mișcă   : Mișcare rapidă   : Rotește   : Zoom   : OK   : Înapoi
+300012	: Mișcă   : Mișcare rapidă   : Rotește   : Zoom   : Echipează   : Înapoi
+300013	: Mișcă   : Pagină   : OK   : Înapoi
+300014	: Mișcă   : Pagină   : OK   : Înapoi
+300015	: Mișcă   : Pagină   : OK   : Înapoi
+300016	: Mișcă   : Pagină   : Înapoi
+300017	: Ajutor   : Altă filă   : Mișcă   : Pagină   : OK   : Înapoi
+300018	: Tip de alarmă   : Mișcă   +/: Mișcare rapidă   : Ascultă   : OK   : Înapoi
+300019	: Ajutor   : Bifează tot/nimic   : Mișcă   : Pagină   : Meniu selecție   : Bifează/debifează   : OK   : Înapoi
+300020	: Mișcă   : Pagină   : Înapoi
+300021	: Ajutor   : Mișcă   +/: Mișcare rapidă   : OK   : Înapoi
+300022	: Mișcă   +/: Mișcare rapidă   : OK   : Înapoi
+300023	: Schimbă   : Mișcă   +/: Mișcare rapidă   : Ascultă   : OK   : Înapoi
+300024	: Altă filă   : Mișcă   ＋/: Mișcare rapidă   : Ascultă   : OK   : Înapoi
+300025	: Mișcă   +/: Mișcare rapidă   : OK   : Înapoi
+300026	: Mișcă   +/: Mișcare rapidă   : OK   : Înapoi
+300027	: Ajutor   : Ajutor   : Alt personaj   : Fă o poză   : Mută personajul   : Rotire/Zoom   : Axă/Înclinare   : Meniu   : Resetează poziția   : Înapoi
+300028	: Alt personaj   : Mișcă   : Mută meniul   : OK   : Închide
+300029	: Mișcă   : Pagină   : Ascultă   : OK   : Înapoi
+300030	: Altă filă   : Mișcă   : Pagină   : Ascultă   : OK   : Înapoi
+300031	: Mișcă   : Pagină   : Ascultă   /: Mută camera   : OK   : Înapoi
+300032	: Mișcă   : OK   : Înapoi
+300033	: Alege   : Mișcare rapidă   : OK/Culoare   : Înapoi
+300034	: Ajutor   : Mișcă   : Reglează   : Mută vederea   : Mută personajul   : OK/Tastatură   : Înapoi
+300035	: Mișcă   : Categorie   : Mută vederea   : Zoom   : Ascultă   : Pagină   : OK   : Înapoi
+300036	: Alege   : Pagină   : OK   : Înapoi
+300037	: Mișcă   : Categorie   : Pagină   : OK   : Înapoi
+300038	: Mișcă   : Reglează   : OK   : Înapoi
+300039	: Mișcă   : OK   : Înapoi
+300040	: Mișcă   : OK   : Înapoi
+300041	: Mișcă   : Mișcare rapidă   : OK   : Înapoi
+300042	: Mișcă   : Mișcare rapidă   : Vezi clipul   : OK   : Înapoi
+300043	: Mișcă   : Mișcare rapidă   : Vezi clipul   : OK   : Înapoi
+300044	: Mișcă   : Pagină   : OK   : Înapoi
+300045	: Mișcă   : Pagină   : OK   : Înapoi
+300046	: Mișcă   : Mișcare rapidă   : OK   : Înapoi
+300047	: Mută   : Mișcare rapidă   : Mișcă   : Pagină   : OK   : Înapoi
+300048	: Poziție/Traseu   : Mută   : Mișcare rapidă   : Meniu editare   : Vezi clipul   : OK   : Înapoi
+300049	: Mișcă   : Mișcare rapidă   : OK   : Înapoi
+300050	: Mișcă   : Mișcare rapidă   : OK   : Înapoi
+300051	: Mișcă   : Pagină   : Reglează   : OK   : Înapoi
+300052	: Mișcă   : Mișcare rapidă   : OK   : Înapoi
+300053	: Ajutor   : Mișcă mâna   : Verso   : Atinge   : Deschide meniul   : Înapoi
+300054	: Mișcă   : OK   : Înapoi
+300055	: Mișcă   : Rotește   : OK   : Înapoi
+300056	: Mișcă   : Rotește   : OK   : Înapoi
+300057	: Mișcă   : OK   : Înapoi
+300058	: Mișcă   : Rotește   : OK   : Înapoi
+300059	: Alt personaj   : Mișcă   : Reglează   : Mută meniul   : OK   : Închide
+300060	: Arată meniul   : Alt personaj   : Mișcă   : Reglează   : Mută meniul   : Închide
+300061	: Ajutor   : Altă filă   : Mișcă   : Pagină   : Meniu editare   : OK   : Înapoi
+300062	: Mișcă   : Pagină   : OK   : Înapoi
+1000000	Înapoi la meniul principal?
+1000001	Înapoi la DIVA Room?
+1000002	Joci tutorialul?
+1000003	Alege tutorialul pe\ncare vrei să-l joci.
+1000004	Joci această melodie?
+1000005	Vezi clipul\nacestei melodii?
+1000006	Înapoi la alegerea melodiei?
+1000007	Înapoi la ecranul de titlu?
+1000008	Înapoi la ecranul de titlu?\nDatele nesalvate se vor pierde.
+1000009	Ieși din Edit Mode.\nModificările nesalvate se vor pierde.\nContinui?
+1000010	Mergi la meniul de stil?
+1000012	Joci această melodie?
+1000020	Ieși din modul portret?
+1000021	Ieși din studioul foto?
+1000022	Mergi la meniul de stil?
+1000023	Resetezi poziția?
+1000024	Ștergi această setare?
+1000025	Termini minijocul?
+1000026	Mai joci o dată?
+1000027	Cumperi\n"%s"\npentru %d Diva Points?
+1000028	Mulțumim pentru cumpărătură!
+1000029	Nu ai destule Diva Points!
+1000030	Momentan nu e niciun\nskin de vânzare.
+1000031	Înapoi la modul portret?
+1000032	Înapoi la studioul foto?
+1000034	Înapoi la Live Studio?
+1000035	[Melodie recomandată]\n\nMelodiile în culorile curcubeului\nsunt recomandate. Termină-le și\nprimești mai multe Diva Points.\nBonusul se dă o singură dată!
+1000037	Niciun Edit. Înapoi la\nmeniul jocului de ritm.
+1000038	Nu e nimic de editat.
+1000039	Adaugă la favorite
+1000040	Redenumește
+1000041	Șterge favoritul
+1000042	Schimbă ordinea
+1000043	Redenumești?
+1000044	Ștergi favoritul?
+1000045	Schimbi ordinea?
+1000046	Adaugi la favorite?
+1000047	Adăugat la favorite.
+1000048	Nu s-a putut adăuga la favorite.
+1000049	Mergi la magazin?
+1000050	Acest modul nu poate purta obiecte.
+1000051	Acest modul nu merge în DIVA Room.
+1000052	Dai jos toate obiectele?
+1000053	Textul nu a putut fi introdus.
+1000054	Înapoi la meniul de stil?
+1000055	Nu e nimic de încărcat.
+1000056	Înapoi la editare?
+1000057	Încarci acest favorit?
+1000058	Înlocuiești acest favorit?
+1000059	Nu poți încărca favoritele\naltor personaje.
+1000060	E deja la favorite.
+1000061	Renunți la modificări?
+1000062	Adaugi în paletă?
+1000063	Redenumește paleta
+1000064	Șterge paleta
+1000065	Redenumești paleta?
+1000066	Ștergi paleta?
+1000067	Creezi date de sistem noi pentru\n"Hatsune Miku: Project DIVA F 2nd"?
+1000068	Jocul poate salva automat.\nActivezi salvarea automată?\n\n* O poți schimba din meniul Altele.\n* Edit Mode nu se salvează automat.
+1000071	Clipul nu încape. Schimbă modulele.
+1000072	Folosești modulul anterior?
+1000073	Folosești modulul recomandat?
+1000074	Folosești modulul implicit?
+1000075	Renunți la modificări?
+1000076	Nu ai încă acest titlu.
+1000077	Profilul e blocat și nu poate fi șters.
+1000078	Ștergi acest profil?
+1000081	La unele televizoare trebuie ajustată\nmărimea imaginii. Ai grijă să se vadă\ntot chenarul roșu.\nGăsești opțiunea și în meniul Altele.
+1000082	Vezi ce poți debloca?
+1000085	Melodia nouă "%s"\ne disponibilă.
+1000086	Poți juca acum tutorialul "%s".
+1000087	Modulul "%s"\na ajuns în magazin!
+1000088	Obiectul "%s"\na ajuns în magazin!
+1000089	Poți vizita acum DIVA Room: %s.
+1000090	Tema de cameră "%s"\na ajuns în magazin.
+1000091	Mobila "%s"\na ajuns în magazin.
+1000092	Obiectul de cameră "%s"\na ajuns în magazin.
+1000093	Cadoul "%s"\na ajuns în magazin.
+1000094	Melodia "%s"\ne acum în Live Studio.
+1000096	Skinul "%s"\na ajuns în magazin.
+1000097	Ai primit titlul\n"%s".
+1000105	Salvat.
+1000110	Datele de sistem au fost șterse. Cross-Save\nși salvarea automată sunt oprite.\nPentru a le porni, salvează din "Salvează",\nîn meniul "Altele".
+1000112	Nu se poate salva: nu s-au creat cele trei\nlocuri necesare pentru datele de sistem.
+1000113	Se verifică salvarea...
+1000114	Piesa nu a fost găsită. Va fi scoasă din playlist.
+1000118	Nu există nicio salvare.
+1100009	Înapoi
+1100048	Aceste date au fost șterse.
+1100049	Salvează Editul
+1100050	Șterge Editul
+1100051	Șterge
+1100052	Datele nu au putut fi obținute.
+1100053	(Șters)
+1100064	Se șterge Editul...
+1100065	Editul nu a\nputut fi șters.
+1100067	Edit\nșters.
+1100068	Trebuie salvate datele de sistem. Continui?
+1100124	Se vor salva datele\nde sistem. Continui?
+1100138	Ștergi aceste date?
+1100139	Suprascrii datele?
+1100140	Textul nu a putut fi introdus.
+1100141	Melodia e prea mare\npentru import.
+1100142	Nu e destul spațiu!
+1200000	Copiezi ultima\npoziție?
+1200001	Resetezi unghiul camerei?
+1200002	Se schimbă și\nsetările animației.
+1200003	Nu poți șterge animații cât timp\npersonajul ține un instrument.
+1200004	Nu poți copia animații cât timp\npersonajul ține un instrument.
+1200005	Nu poți muta animații cât timp\npersonajul ține un instrument.
+1200006	Nu poți edita animații cât timp\npersonajul ține un instrument.
+1200007	Nu poți alege animații cât timp\npersonajul ține un instrument.
+1200008	Alege unde copiezi Editul.
+1200009	Edit încărcat.
+1200010	Copierea nu a reușit.
+1200011	Copiere anulată.
+1200012	Încărcarea nu a reușit.
+1200013	Încărcare anulată.
+1200014	Ștergerea nu a reușit.
+1200015	Ștergere anulată.
+1200016	Edit protejat cu parolă.\nScrie parola.\nApasă  pentru a reveni\nla meniu.
+1200017	Parolă greșită!\nApasă  pentru a reveni\nla meniu.
+1200018	Parolă greșită!\nÎnapoi la meniul de editare.
+1200019	Edit protejat cu parolă.\nScrie parola.\nApasă  pentru a reveni\nla opțiuni.
+1200020	Parolă greșită!\nApasă  pentru a reveni\nla opțiuni.
+1200021	Parolă greșită!\nÎnapoi la opțiuni.
+1200022	Parolă corectă
+1200023	 pornește melodia.\nApasă  pe ritm:\ndupă 30 de secunde vezi\nBPM-ul mediu.
+1200024	Notele de după această măsură se șterg\nși începe introducerea în timp real.\nDacă BPM-ul nu e corect, melodia și\nnotele se pot decala.\nAtenție: modificările în timp real nu pot\nfi anulate cu "Anulează"\ndin meniul de editare.
+1200025	Notele din buclă se șterg\nși începe introducerea în timp real.\nDacă BPM-ul nu e corect, melodia și\nnotele se pot decala.\nAtenție: modificările în timp real nu pot\nfi anulate cu "Anulează"\ndin meniul de editare.
+1200026	Nu mai încap note.
+1200027	Nu mai încap Technical\nZone. Șterge întâi una.
+1200028	Aici nu poți pune o Technical\nZone: e prea aproape de alta.
+1200030	Unele date au fost înlocuite, fiindcă nu\nai cumpărat încă elementele necesare.
+1200031	Clipul nu încape. Alege\nalt modul sau altă scenă.
+1200032	Nu s-au găsit date.
+1200033	Bucla e prea scurtă.
+1200034	Alege începutul.
+1200035	Alege sfârșitul.
+1200036	Alege intervalul.
+1200037	Schimbă durata.
+1200038	Nu mai încap versuri.
+1200039	Clipul e prea mare. Micșorează-l.
+1200040	Toate datele nesalvate ale Editului\nse vor suprascrie. Continui?
+1200041	Se vor insera doar notele\nexistente. Continui?
+1200042	Bucla nu e setată. Apasă\n și seteaz-o din meniu.
+1200043	Bucla e prea scurtă. Trebuie\nsă aibă cel puțin o pătrime.
+1200044	Alege modul de editare\nAmbele pot edita același lucru.
+1200045	Alege un interval și apasă .
+1200046	Alege un interval\nși apasă .
+1200052	Miniatura se va\nsuprascrie. Continui?
+1200053	Miniatura e gata. O vezi în\nopțiuni, la "Datele melodiei".
+1200054	Miniatura se va\nșterge. Continui?
+1200055	Alege intervalul de editat.
+1200056	Trioletul nu încape\naici. Alege alt loc.
+1200057	Nota nu poate fi ștearsă.\n\nSchimbă notele vecine astfel încât\nîntre notele din lanț să fie cel mult\n4 timpi, apoi încearcă din nou.
+1200058	Sursă audio
+1200059	Lipsesc datele sursei audio.\nCompletează-le în opțiunile de editare.
+1200060	Melodia Editului a fost\nînlocuită, fiindcă nu\nai piesa necesară.
+1200061	Înălțime reală
+1200062	Aceeași înălțime
+1200063	: Inserează nota
+1200064	: Înapoi
+1300002	Lista de deblocare.
+1300003	Jocul cu Edituri.
+1300008	Rugămințile personajelor.
+1300010	Interacțiunea\ncu personajele.
+1300016	Ecranul principal\nde editare.
+1300017	Modul ușor.
+1300018	Cine e Mikudayo.
+1300019	Stilul personajelor.
+1300020	Așezarea personajelor.
+1300021	Animațiile.
+1300022	Camerele.
+1300023	Notele.
+1300024	Opțiunile de editare.
+1300026	Portretele.
+1300027	Studioul foto.
+1300028	Alegerea melodiei.
+1300030	Live Studio.
+1400000	Reamenajezi camera?
+1400001	Mergi la meniul de stil?
+1400002	Vezi scenetele?
+1400003	Alegi un cadou?
+1400004	Deschizi colecția de scenete?
+1400005	Mergi la %s?
+1400006	Folosești %s?
+1400007	Mergi la magazin?
+1400008	Mergi la magazin?
+1400009	Oferi %s?\nPentru: %s
+1400010	Ieși din %s?
+1400011	Schimbi %s?
+1400012	Vrei să te joci ceva?
+1400013	Ești deja în această cameră.
+1400014	Încă nu poți intra aici.
+1400015	Încă nu poți folosi acest gadget.
+1400016	Strângi toate\nobiectele de pe podea?
+1400017	Strângi toate\nobiectele de pe raft?
+1400018	Dai jos toate obiectele\nde pe perete?
+1400019	Ai deja 22 de obiecte.\nMai multe nu încap.
+1400020	Imaginea e acum pe monitor.
+1400021	Încărcarea nu a reușit. Alege\no imagine JPG sau PNG între\n256x256 și 1920x1080 de\npixeli, de cel mult 10 MB.
+1400022	Încărcarea nu a reușit.
+1400023	Îndeplinești rugămintea?
+1400024	Parcă nu e momentul potrivit pentru un cadou...
+1400025	personajul
+1500000	Stingi televizorul?
+1500001	Ștergi playlistul?
+1500002	Ștergi piesa?
+1500003	Pornești redarea?
+1500006	Anulează
+1500007	Nu e destul spațiu. Eliberează\nspațiu în playlist.
+1600000	Încărcarea nu a reușit. Alege\no imagine JPG sau PNG între\n256x256 și 1920x1080 de\npixeli, de cel mult 10 MB.
+1600001	Încărcarea nu a reușit.
+1600002	Alegi alt fundal?
+1600004	Imagini 2D
+1600005	Resetează fundalul
+1600006	Imaginea nu a putut fi salvată.\nEliberează puțin spațiu.
+1600007	Imaginea nu a putut fi salvată.
+1700000	Nu poți folosi salvarea altui utilizator.
+1700001	Nu e destul spațiu liber.
+1700007	Oprești salvarea?
+1700008	Oprești încărcarea?
+1700009	Oprești ștergerea?
+1700010	Salvarea nu a reușit.\nOprești salvarea?
+1700011	Încărcarea nu a reușit.\nOprești încărcarea?
+1700012	Ștergerea nu a reușit.\nOprești ștergerea?
+1700013	Nu s-a putut salva\n%s.\nOprești salvarea?
+1700014	Nu s-a putut încărca\n%s.\nOprești încărcarea?
+1800000	Jocul va fi instalat.\nE nevoie de cel puțin %lldMB\nde spațiu liber. Continui?
+1800001	Anulezi instalarea?
+1800002	Instalare terminată.
+1800003	Se anulează instalarea. Așteaptă.
+1800004	Se instalează. Nu opri PlayStation®3.
+1800005	Mai sunt cam %d min...
+1800006	Mai durează cam %d s...
+1800007	Jocul nu a putut fi instalat.
+1800008	Jocul e deja instalat.
+2000000	Volumul butoanelor\n\nîn jocul de ritm.
+2000001	Volumul muzicii\n\nde fundal.
+2000002	Volumul efectelor sonore.
+2000006	Potrivește notele cu\n\nîntârzierea televizorului.
+2000007	Dacă vocea se aude când\n\nratezi o notă (MISS).
+2000008	Sensibilitatea la scratch.
+2000009	Sensibilitatea la flick.
+2000011	Pornește sau oprește\n\nsalvarea automată.
+2000012	Îți salvează progresul.
+2000013	★Încarcă jocul
+2000014	★Șterge jocul
+2000015	Înapoi la ecranul de titlu.
+2000016	Potrivește notele cu\n\nîntârzierea televizorului.\n\nDoar pentru jocul cu Edituri.
+2000017	Reglează mărimea imaginii.
+2000018	3D în clipuri și\n\nîn Live Studio.
+2000019	Adâncimea imaginii 3D.
+2000020	Cât de mult iese\n\nimaginea 3D din ecran.
+2000021	3D în clipuri și în\n\nLive Studio. Necesită\n\ntelevizor 3D.
+2000022	Adâncimea imaginii 3D.\n\nNecesită televizor 3D.
+2000023	Cât de mult iese\n\nimaginea 3D din ecran.\n\nNecesită televizor 3D.
+2000024	Setări de joc și versuri:\n\nromaji japonez sau engleză.
+2000025	Setări de sunet.
+2000026	Setări de imagine.
+2000027	Reglează momentul în\n\ncare se lovesc notele.
+2000028	Instalează datele jocului\n\npe PlayStation®3.
+2000030	Reglează zona sigură.
+2000031	Pornești calibrarea?
+2000032	Trei note vor traversa încet ecranul.\n\nApasă  când fiecare ajunge la țintă.
+2000033	Întârzierea jocului de ritm a fost\ncalculată. Dacă ai lovit toate cele\ntrei note, ar trebui să fie bine.
+2000034	Calibrarea butoanelor
+2000035	Încă o dată
+2000036	Aplică
+2000037	Volumul la un\n\nChance Time reușit.
+2000038	Comanda pentru scratch în\n\njocul de ritm. "Stick":\n\nstickul stâng și cel drept.
+2000041	Versuri: traducere în\n\nengleză sau text japonez\n\nîn romaji. Unele melodii\n\nnu au traducere.
+2100011	Dă jos tot
+2100012	BAD/MISS devin SAFE:
+2100013	nu pierzi energie,
+2100014	dar rezultatul
+2100015	e "SO CLOSE".
+2100016	Când rămâi fără
+2100017	energie, obiectul o
+2100018	umple o dată la 100%.
+2100020	COOL, GOOD și SAFE
+2100021	se obțin
+2100022	mai ușor.
+2100024	Fără note duble
+2100025	și fără stele
+2100026	duble.
+2100028	Fără note duble
+2100029	și fără stele
+2100030	duble.
+2100032	Notele ☆ se lovesc
+2100033	și cu ///.
+2100036	Notele ☆ se lovesc
+2100037	și cu /.
+2100040	Notele apar mai
+2100041	târziu ca de obicei.
+2100044	GOOD și SAFE costă
+2100045	energie, iar bara
+2100046	se umple doar
+2100047	pe jumătate.
+2100048	Notele vin mai repede
+2100049	ca de obicei.
+2100052	Notele și țintele sunt
+2100053	mai mici ca de obicei.
+2100056	Notele vin
+2100057	de oriunde.
+2100060	Dă jos toate
+2100061	obiectele alese.
+2200000	Descarcă Edituri\n\ndin clasament.
+3000201	În acest meniu vezi modulele și obiectele\npe care le poți debloca în jocul de ritm.
+3000202	Condițiile "pentru melodie" se îndeplinesc\ncu melodia aleasă. La cele "comune"\ncontează toate melodiile pe care le joci.
+3000203	Un nume alb înseamnă că obiectul e deja deblocat. La\ncele gri, pune cursorul pe ele și vezi condițiile.
+3000204	Când deblochezi un obiect, vezi condițiile\ncelor de deasupra și de dedesubt.\nÎndeplinește-le și îl cumperi din magazin!
+3000301	În meniul de Edituri le poți juca pe\ntoate cele descărcate sau create de tine.\nPe cele inutile le ștergi din Edit Mode.
+3000302	Pune o inimioară pe un Edit și ajunge\nla favorite! Alege unul și apasă .
+3000303	Fila "Favorite" arată doar melodiile marcate.
+3000401	Aici schimbi modulele personajelor și skinul jocului\nde ritm. Treci și pe la magazin: e plin de haine!
+3000402	Modulele se aleg pentru fiecare personaj, iar\ndin meniul de roluri poți schimba personajele\nîntre ele. După deblocare, poți folosi și\nmodulele recomandate pentru melodie!
+3000403	În unele melodii apar invitați. Când îndeplinești\ncondițiile, le poți schimba și lor modulele.
+3000404	Alege module și obiecte și distrează-te! \nresetează stilul. În meniul de module îți\nsalvezi și încarci stilurile favorite.
+3000701	În DIVA Room locuiesc Miku și prietenii ei.
+3000702	Apasă  și deschizi meniul camerei. La "Amenajare"\nschimbi tema camerei și așezi mobilă și obiecte.
+3000703	Unele obiecte din cameră îi trezesc\ninteresul personajului. Lista acestor\nscenete e în meniu, la "Scenete".
+3000704	La "Cadouri" îi poți oferi ceva\npersonajului! Reacția depinde de personaj,\nde cadou și de câte ori l-ai oferit deja.
+3000705	La "Gadgeturi" sunt obiecte cu funcții speciale.
+3000706	Un personaj foarte bine dispus îți poate cere ceva.\nCând îi apare deasupra capului o pictogramă specială,\nintră în modul interacțiune și află ce vrea!
+3000707	O rugăminte îndeplinită întărește\nprietenia, așa că ascultă cu atenție!
+3000801	Un personaj foarte bine dispus îți poate\ncere ceva. Când apare o pictogramă specială,\nintră în modul interacțiune și află ce vrea!
+3000802	O rugăminte îndeplinită întărește\nprietenia, așa că ascultă cu atenție!
+3000901	La "Amenajare" îți faci camera după gustul\ntău! Alege un obiect și pune-l cu !
+3000902	"Schimbă setul" înlocuiește toată mobila\ndeodată. Fără mobilă, firește, nu merge!
+3000903	Alege un loc și apasă . Obiectele se pot și\nschimba sau scoate. Dă frâu liber imaginației!
+3001101	Ascultăm puțină muzică? Alege o piesă și dă-i drumul!
+3001102	Un playlist e ca un album făcut de tine.\nAlege "Playlist nou" și îți apare în stânga.
+3001103	Cu  alegi un playlist: din meniu îl\npoți edita, redenumi, muta sau șterge.
+3001104	Alege editarea, apoi "Adaugă". Poți adăuga o melodie\ncare are clip în joc sau un MP3 din memoria sistemului.
+3001105	În lista din dreapta schimbi ordinea și ștergi\npiese. Când "Ocupat" ajunge la 100%, nu mai încape\nnimic. Spațiul e comun tuturor playlisturilor.
+3001106	Adaugă piese și ascultă! Merge și aleatoriu, și în buclă.\nCu "Cameră" pe "ON", playlistul se aude în DIVA Room.
+3001201	Vrei să vezi un clip?\nAlege unul și dă-i drumul!
+3001202	Poți face playlisturi și din clipuri și\nsă-ți vezi favoritele de câte ori vrei.\nAlege "Playlist nou" și îți apare în stânga.
+3001203	Cu  alegi un playlist: din meniu îl\npoți edita, redenumi, muta sau șterge.
+3001204	Alege editarea, apoi "Adaugă" pentru o melodie din\n"Hatsune Miku: Project DIVA F 2nd". În meniul din dreapta\nschimbi stilul, scena bonus și ordinea sau ștergi.
+3001205	"Scenă bonus" hotărăște dacă apare\nscena bonus. Toate playlisturile la un\nloc nu pot depăși 100% din dreapta sus.
+3001206	Dă drumul la playlistul nou! Merge și aleatoriu,\nși în buclă. Modulele sunt ca în jocul de ritm.\nButoanele direcționale schimbă piesa, START iese.
+3001301	Aici vezi imaginile și clipul de început pe tot ecranul.
+3001302	Apasă  și deschizi meniul. Poți pune o\nimagine pe monitorul din cameră sau alege\nimagini pentru ecranele de încărcare.
+3001303	 pune o imagine în ecranele de încărcare sau o\nscoate. O poți pune și pe monitorul din DIVA Room.
+3001304	Poți afișa și propriile imagini:\nalege-le din memoria sistemului.
+3001305	Imaginea trebuie să aibă între 256x256 și 1920x1080,\ncel mult 10 MB, în format JPEG sau PNG. JPEG\nprogresiv și PNG întrețesut nu merg. Ne pare rău!
+3001401	Acum îți faci propriul Edit pentru jocul\nde ritm! Tu creezi clipul și tu așezi\nnotele pentru butoane și notele ☆.
+3001402	Începem cu bazele. Alege "Creează unul nou",\napoi modul ușor (perfect la început!) sau\nmodul normal (pentru cei cu experiență!).
+3001403	Ca muzică, folosești o melodie din jocul\nde ritm sau un MP3 din memoria sistemului.\nUită-te în filele Video Track și MP3.
+3001404	Apoi reglează BPM-ul și măsura. La melodiile\ndin jocul de ritm valorile sunt deja bune.\nLa MP3-uri trebuie să le reglezi tu.
+3001405	După aceea alege scena clipului. Fără griji! BPM-ul,\nmăsura, modulele și scena se pot schimba și mai târziu.
+3001406	Acum modulele și obiectele. Într-un Edit pot fi cel\nmult trei personaje. Stilul e gata? Atunci începem!
+3001407	Acesta e ecranul de editare. E împărțit pe\nrânduri, fiecare cu setările lui. Sus și jos alegi\nrândul, stânga și dreapta mută linia timpului.
+3001408	Pe linia timpului reglezi pozițiile, animațiile\nși expresiile personajelor și miști camera. Poți\nși schimba fundalul sau adăuga efecte și versuri.
+3001409	Pe rândul "Note" reglezi notele jocului de ritm\nși momentul lor, plus Chance Time și Technical\nZone. În prima măsură nu pot fi note.
+3001410	Cât editezi, poți arunca un ochi pe clip, îl\npoți vedea întreg sau îl poți proba. Verifică\ndes și ia-o pas cu pas. Spor la treabă!
+3001501	Aici reglezi BPM-ul și măsura! BPM înseamnă\nbătăi pe minut, adică tempoul melodiei.\nScrie-l tu sau lasă jocul să-l măsoare.
+3001502	Ca să măsori BPM-ul, pornește\nmelodia cu  și apasă  pe ritm.
+3001601	În Edit Mode pui pe linia timpului blocuri\nși pictograme: din ele ies clipul și\nnotele. Alege un rând din stânga și începe.
+3001602	Sus și jos schimbi rândul, stânga și dreapta mută\nlinia roșie în timp. Stickul drept face zoom.
+3001603	Dacă micșorezi, vezi tot. Atunci blocurile sunt gri\nși nu pot fi alese. Ca să editezi, mărește la loc.
+3001604	Clipul se editează pe rândurile personajelor,\nscenei, efectelor și versurilor.
+3001605	Alege rândul unui personaj (1P, 2P...) și vezi\ndetaliile, de exemplu animațiile și expresiile.
+3001606	 deschide meniul rândului ales. Alege o pictogramă\nsau un bloc și schimbă-i setările sau durata.
+3001607	Pe rândul "Note" creezi notele jocului de\nritm. "Inserează note" stabilește momentul,\niar "Așază notele" locul de pe ecran.
+3001608	În dreapta sus vezi cât spațiu ocupă\nclipul și notele. Nu depăși limita!
+3001610	Apasă  ca să arunci un ochi pe clip. Pictogramele\nși blocurile se șterg din meniul de editare, deschis\ncu . "Anulează" repară, dar șterge cu grijă.
+3001611	Pe ecranul principal, START deschide opțiunile.\nAcolo salvezi, schimbi modulele și probezi Editul.
+3001701	În modul ușor, baza e deja făcută! Mută linia roșie la\nstânga și la dreapta. Pe linia timpului sunt deja blocuri\nși pictograme, așa că încearcă diverse animații și scene.
+3001702	Fiecare element are meniul lui, unde schimbi setările,\ndurata blocului și altele. Fă-ți un clip unic!
+3001703	Pe rândul "Note" creezi notele jocului de\nritm. "Inserează note" și "Așază notele"\nhotărăsc când și unde apar notele.
+3001704	Când prinzi mâna, alege din opțiuni ce rânduri\nvrei să vezi. Iar acum fă un clip de zile mari!
+3001801	Mikudayo e un caz aparte. Obiectele ei nu\nse pot schimba și nu poate ține nimic în\nmână. Alt modul alegi din meniul de stil.
+3001901	Aici pui și scoți obiecte, cum ar fi șepci și ochelari.\nSunt obiecte pentru cap, față, piept și spate.
+3001902	Stilul personajului se alege din opțiuni, la\n"Stil". Reglează întâi modulele pe rândul de\nstil, altfel nu apar în previzualizare.
+3002001	Acest rând stabilește unde stă personajul,\nla ce înălțime și încotro privește.
+3002002	Ca personajul să se miște, alege o poziție de început\nși una de sfârșit. Dacă sunt la fel, stă pe loc.
+3002101	Alege o animație din listă și personajul\nprinde viață. Poți regla viteza și începutul\nși poți porni sau opri tranzițiile.
+3002201	Aici reglezi poziția și focalizarea camerei, iar\nla "Reglează", traseul ei. Camera urmează punctele\ndin bloc. Un bloc poate avea șase puncte.
+3002301	Apasă un buton de două ori pentru o notă\ndublă. Ține-l apăsat și apasă o direcție\npentru o notă lungă. Stickul drept pune o notă\n☆, care poate fi și ea dublă sau în lanț.
+3002302	"Poziție" stabilește unde e nota. Pentru traseu, alege\n"Traseu" și apasă : apoi îl alegi pe cel potrivit.
+3002401	Din opțiuni îți poți proba și salva Editul.\nMai sunt acolo o mulțime de alte setări.
+3002402	La "Afișarea liniei" ascunzi de pe\necranul principal rândurile pe care nu\nle folosești. Se editează mai ușor așa.
+3002403	La "Datele melodiei" scrii titlul, autorul și\ncomentariul și schimbi dificultatea. Autorul\nse vede în jocul cu Edituri și în rețea.
+3002404	La "Parolă" îți vezi parola. Dacă distribui\nun Edit, nimeni nu-l poate modifica fără ea.
+3002405	Parola se pune singură, dar\nEditul se poate juca și fără ea.
+3002406	"Importă date muzicale" încarcă\nnotele din alt Edit descărcat.
+3002407	Editurile NU se salvează singure! Salvează\nînainte să ieși, altfel pierzi tot! Nu uita!
+3002701	E timpul pentru poze! Muți personajele cu butoanele\ndirecționale, le rotești cu stickul drept, iar\nzoomul e pe cel stâng.  schimbă personajul.
+3002702	Apasă  și deschizi meniul. Acolo alegi poza,\nexpresia și altele. Când totul e gata,  face\nfotografia. Setările favorite se pot salva!
+3002703	La setările de imagine schimbi fundalul.\nPoate fi o ilustrație din joc sau un\nfișier din memoria PlayStation®3.
+3002704	Imaginea trebuie să aibă între 256x256 și 1920x1080,\ncel mult 10 MB, în format JPEG sau PNG. JPEG\nprogresiv și PNG întrețesut nu merg. Ne pare rău!
+3002705	Ca să încarci o imagine, îți trebuie cel\npuțin 16 MB liberi pe PlayStation®3, da?
+3100101	Bun venit în jocul de ritm! Uite bazele! Alege din\nlistă melodia și dificultatea. La "Stil" alegi\nmodulele personajelor și skinul ecranului de joc!
+3100103	Mângâie personajul pe cap și balonul în formă de inimă\ncrește, dar nu-l lăsa să se spargă! Dacă se sparge sau\natingi unde nu trebuie, personajul se supără. Ai grijă!
+3100104	Dacă te descurci bine, personajul poate intra\nîn "Fever"! De obicei nu e o idee bună să-l\nînghiontești, dar în Fever totul e permis!
+3100105	În Fever balonul nu se sparge, așa că dă-i\nînainte până expiră timpul! Exersează și\nîmprietenește-te cu toată lumea!
+3101101	Bun venit în jocul de ritm! Uite bazele! Alege din\nlistă melodia și dificultatea. La "Stil" alegi\nmodulele personajelor și skinul ecranului de joc!
+3101102	Un sfat important! Unele televizoare afișează cu\nîntârziere, așa că trebuie potrivit momentul apăsării.\nDacă ceva nu se leagă, încearcă să-l reglezi.
+3101103	În jocul de ritm, deschide pauza, alege\n"Opțiuni", apoi "Calibrarea butoanelor". La fel\nși din meniul principal: Altele, opțiuni de joc.
+3101104	În DIVA Room, apasă  ca să intri în modul\ninteracțiune! Vezi personajul de aproape. Stickul\nstâng mișcă mâna, iar  atinge personajul.
+3101105	Mângâie personajul pe cap și balonul în formă de inimă\ncrește, dar nu-l lăsa să se spargă! Dacă se sparge sau\natingi unde nu trebuie, personajul se supără. Ai grijă!
+3101106	Dacă te descurci bine, personajul poate intra\nîn "Fever"! De obicei nu e o idee bună să-l\nînghiontești, dar în Fever totul e permis!
+3101107	În Fever balonul nu se sparge, așa că dă-i\nînainte până expiră timpul! Exersează și\nîmprietenește-te cu toată lumea!
+3101108	Vezi concertul favoriților tăi! Alege o piesă\ndin listă. Poți face și propriul playlist și\nschimba modulele din meniul de stil.
+3101109	Agită bastoanele luminoase cu\nstickul drept și încinge publicul!
+3101110	 și  schimbă camera, iar butoanele direcționale mută\nfocalizarea. Stickul stâng mișcă camera,  și  fac zoom.
+3101111	Cu camerele pe auto, se schimbă singure. Atenție:\natunci nu mai poți mișca camera cu stickul stâng,\nnici muta focalizarea cu butoanele.
+3101112	Un pont secret, doar aici! Fă un flick dublu la ultima\nnotă ☆ din Chance Time și vezi clipul fără scena bonus!
+3110101	În "Hatsune Miku: Project DIVA F 2nd",\nmajoritatea melodiilor au versuri în\nengleză! Se pornesc foarte ușor.
+3110102	În meniul principal deschide "Altele" și pune\n"Versuri" pe "English". Le vezi și în Live Studio.
+3110106	Versurile traduse sunt și în Live Studio! Deschide\nmeniul "Altele" și pune "Versuri" pe "English".
+6000000	Da
+6000001	Nu
+6000010	Arată
+6000011	Ascunde
+6000012	Setări
+6000013	Schimbă durata
+6000014	Ieșire
+6000015	Manual
+6000016	Șabloane
+6000017	Nimic
+6000018	Dificultate
+6000020	Scrie textul
+6000021	Alege paleta
+6000022	Alege mișcarea buzelor
+6000023	Alege mâna
+6000024	Alege expresia
+6000025	Schimbă efectul
+6000026	Schimbă fade-ul
+6000027	FĂRĂ TITLU
+6000028	Scrie un comentariu.
+6000029	FĂRĂ DATE
+6000030	Scrie parola
+6000031	Poți scrie un comentariu.
+6000032	Reglează Chance Time
+6000033	Reglează Technical Zone
+6010000	Opțiuni
+6010001	Alte meniuri
+6010002	Sunet butoane
+6010003	Muzică
+6010004	Efecte sonore
+6010005	Comanda stelelor
+6010006	Calibrarea butoanelor
+6010007	Voce la greșeală
+6010008	Salvare automată
+6010009	Salvează
+6010010	★Încarcă jocul
+6010011	★Șterge jocul
+6010012	La ecranul de titlu
+6010013	Opțiuni 1
+6010014	Opțiuni 2
+6010015	Calibrare Edituri
+6010016	Mărimea imaginii
+6010018	Adâncime 3D
+6010019	Relief 3D
+6010020	Instalează jocul
+6010021	Volum muzică
+6010022	Volum butoane
+6010023	Volum efecte
+6010024	Calibrarea butoanelor
+6010025	Calibrare Edituri
+6010026	Reglează adâncimea 3D
+6010027	Reglează relieful 3D
+6010028	Volum Chance Time
+6010029	Sensibilitate scratch
+6010030	Resetează 3D
+6010031	Imagine
+6010033	Ambele
+6010034	Fără voce
+6010035	Cu voce
+6010036	Mic
+6010037	Med.
+6010038	Mare
+6010039	Opțiuni de joc
+6010040	Opțiuni de sunet
+6010041	Opțiuni TV
+6010042	Calibrare ușoară
+6010043	Edituri din jocul anterior
+6010047	Calibrează din nou
+6010048	Aplică
+6010049	Stick
+6010050	Auto
+6010051	Manual
+6010052	Sensibilitate flick
+6010053	Zonă sigură
+6010054	Tutorial
+6010055	Joc de ritm
+6010056	Meniu principal
+6010057	Versuri
+6010058	Romaji japonez
+6020000	Camera lui Miku
+6020001	Camera lui Rin
+6020002	Camera lui Len
+6020003	Camera Lukăi
+6020004	Camera lui Kaito
+6020005	Camera lui Meiko
+6020006	Camera de oaspeți
+6020007	(Ești aici)
+6020008	Amenajare
+6020009	Stil
+6020010	Scenete
+6020011	Cadouri
+6020012	Gadgeturi
+6020013	Colecția de scenete
+6020014	Prietenie
+6020015	Altă cameră
+6020016	Deșteptător
+6020017	Cronometru
+6020018	Tonomat
+6020019	TV
+6020020	Consolă
+6020021	Galerie
+6020022	Teme cameră
+6020023	Mobilă
+6020024	Decorațiuni
+6020025	Magazin
+6020026	Mese
+6020027	Scaune
+6020028	Rafturi
+6020029	Paturi
+6020030	Seturi de mobilă
+6020031	Monitoare
+6020032	Pentru podea
+6020033	Pentru raft
+6020034	Pentru perete
+6020035	Schimbă
+6020036	Cadouri - mâncare
+6020037	Cadouri - altele
+6020038	Magazin
+6020039	: prietenia a ajuns la nivelul 1.
+6020040	: prietenia a ajuns la nivelul 2.
+6020041	: prietenia a ajuns la nivelul 3.
+6020042	: prietenia a ajuns la nivelul 4.
+6020043	: prietenia a ajuns la nivelul 5.
+6020044	: prietenia e la maximum!
+6020045	Nu ai văzut încă\nsceneta asta.
+6020046	Schimbă setul
+6020047	Electronic
+6020048	Clopoțel
+6020049	Ciripit
+6020050	Așază obiecte
+6030000	Alege playlistul
+6030001	Playlist nou
+6030002	Adaugă
+6030003	Playlist
+6030004	Numele playlistului
+6030005	Ocupat
+6030006	Ordine
+6030007	Scenă bonus
+6030008	Șterge
+6030009	Pe monitorul camerei
+6030010	Scoate din cameră
+6030011	Bifează tot
+6030012	Resetează imaginile
+6030013	Încărcare
+6030014	Scoate din cameră
+6030015	Imagine proprie
+6030016	Resetează monitorul
+6030024	Detalii
+6030025	Șterge
+6030027	Mărime
+6040001	Aleatoriu
+6050000	Meniu stil
+6050002	Aleatoriu
+6050003	Nimic
+6050004	Schimbă
+6050005	Alege rolurile
+6050006	Clip
+6050007	Încarcă un favorit
+6050008	Editează favoritul
+6050009	Renunță la modificări
+6050010	Modul
+6050011	Cap
+6050012	Față
+6050013	Piept
+6050014	Înapoi
+6050015	Alege stilul
+6050016	Magazin
+6050017	Erou
+6050018	Dă jos
+6050019	Modulul anterior
+6050020	Recomandat
+6050021	Implicit
+6050022	Skin
+6050023	Stil %02d
+6050024	Stil
+6050025	Dă-i un nume stilului.
+6060000	Statistici
+6060001	Pe melodii
+6060002	Titluri
+6060003	Profilul meu
+6060005	Sex
+6060006	Bărbat
+6060007	Femeie
+6060008	Secret
+6060009	Recorduri
+6060011	Zi de naștere
+6060015	Titlu
+6060016	Scrie textul
+6060017	Melodia preferată
+6060018	Modul
+6060019	Erou
+6060020	Blocat
+6060021	Blocat
+6060023	Șterge
+6060024	Profil
+6060025	Profiluri
+6060026	Scrie un comentariu
+6060027	Poreclă
+6060028	Comentariu
+6060029	Alege melodia preferată
+6070000	Module/Obiecte
+6070001	Cadouri
+6070002	Obiecte de cameră
+6070003	Pentru cap
+6070004	Pentru față
+6070005	Pentru piept
+6070006	Pentru spate
+6080001	Creează
+6080004	Se pregătesc\ndatele de sistem.
+6080008	Dificultate:
+6080010	(Gol)
+6080011	Locul acesta e gol. Nu se poate încărca.\n Dacă începi un joc nou, salvează-l aici.
+6080012	Date de sistem
+6080019	Date de sistem%d
+6090000	Buton
+6090001	Lung
+6090002	Dublu
+6090005	Lanț
+6090007	Ca un buton
+6090008	Ca un scratch
+6090009	Ca un flick
+6099000	Ajutoare
+6099001	Sunet butoane
+6099002	Start
+6100000	Înapoi la joc
+6100001	Înapoi la clip
+6100002	La alegerea melodiei
+6100003	Înapoi la listă
+6100004	Înapoi la editare
+6100005	Încă o dată
+6100006	Opțiuni
+6100007	Setări 3D
+6100008	Înapoi
+6110000	Skin
+11000000	Clipul de început
+11001001	Clipul de început
+11050027	Fundal
+11050030	Cameră
+30000000	Arată umbra
+30000001	Alege animația
+30000002	Reglează animația
+30000003	Alege scena
+30000004	Toate expresiile
+30000005	Expresii 1
+30000006	Expresii 2
+30000007	Alege paleta
+30000008	Axa Z
+30000009	BPM și măsură
+30000010	Măsoară BPM
+30000011	Prima scenă
+30000012	Alege ilustrația 2D
+30000013	Meniu editare
+30000014	Stil
+30000015	Reglează privirea
+30000016	Arată modelul
+30000017	Reglează pleoapele
+30000018	Schimbă culoarea
+30000019	Toate animațiile
+30000020	Cotidian
+30000021	Obiecte
+30000022	Acțiune
+30000023	Teatru
+30000024	Dans A
+30000025	Dans B
+30000026	Dansuri unice
+30000027	Instrumente
+30000028	Toate camerele
+30000029	Cameră fixă
+30000030	Cameră cu zoom
+30000031	Cameră glisantă
+30000032	Cameră de urmărire
+30000033	Cameră pe personaj
+30000034	Cameră rotativă
+30000035	Macara
+30000036	Reglează camera
+30000037	Toate fundalurile
+30000038	Scena 1
+30000039	Scena 2
+30000040	Scena 3
+30000041	Ilustrații 2D 1
+30000042	Ilustrații 2D 2
+30000043	Ilustrații 2D 3
+30000044	Ilustrații 2D 4
+30000045	Ilustrații 2D 5
+30000046	Reglează scena
+30000047	Alege efectul
+30000048	Categoria 1
+30000049	Categoria 2
+30000050	Categoria 3
+30000051	Categoria 4
+30000052	Toate pozițiile
+30000053	Poziții fixe
+30000054	Poziții mobile
+30000055	Alege obiectul
+30000056	În mâna stângă
+30000057	În mâna dreaptă
+30000058	În ambele mâini
+30000059	Instrumente
+30000060	Arată modelul
+30000061	Poziția personajului
+30000062	Reglează expresia
+30000063	Alege efectul facial
+30000064	Privire
+30000065	Reglează clipirea
+30000066	Poziția mâinii stângi
+30000067	Poziția mâinii drepte
+30000068	Mâna stângă
+30000069	Mâna dreaptă
+30000070	Alege forma gurii
+30000071	Forma gurii
+30000072	Reglează ritmul
+30000073	Reglează BPM
+30000074	Reglează măsura
+30000075	Reglează notele
+30000076	Note: inserează
+30000077	Mod de introducere
+30000078	Meniu editare
+30000079	Inserează marcaje
+30000080	Începutul melodiei
+30000081	Sfârșitul melodiei
+30000082	Pune marcajul
+30000083	Reglează Chance Time
+30000084	Reglează Technical Zone
+30000085	Pune în paletă
+30000086	Editează paleta
+30000087	Reglează efectul
+30000088	Reglează fade-ul
+30000089	Arată stilul
+30000090	Toate fade-urile
+30000091	Apariție
+30000092	Dispariție
+30001000	Păstrează și revino
+30001001	Linie jos (Stânga → Dreapta)
+30001002	Linie jos (Dreapta → Stânga)
+30001003	Linie sus (Stânga → Dreapta)
+30001004	Linie sus (Dreapta → Stânga)
+30001005	Dus-întors (Din stânga jos)
+30001006	Dus-întors (Din dreapta jos)
+30001007	2x dus-întors (Din stânga jos)
+30001008	2x dus-întors (Din dreapta jos)
+30001009	Verticală (Din stânga sus)
+30001010	Verticală (Din dreapta sus)
+30001011	Arc în sus (Stânga → Dreapta)
+30001012	Arc în sus (Dreapta → Stânga)
+30001013	Arc în jos (Stânga → Dreapta)
+30001014	Arc în jos (Dreapta → Stânga)
+30001015	Paralelogram 1 (Spre dreapta)
+30001016	Paralelogram 1 (Spre stânga)
+30001017	Paralelogram 2 (Spre dreapta)
+30001018	Paralelogram 2 (Spre stânga)
+30001019	Triunghi (Spre dreapta)
+30001020	Triunghi (Spre stânga)
+30001021	Cerc mic (Spre dreapta)
+30001022	Cerc mic (Spre stânga)
+30001023	Cerc mare (Spre dreapta)
+30001024	Cerc mare (Spre stânga)
+30002001	Inserează note
+30002002	Așază notele
+30002003	Introducere normală
+30002004	Triolete
+30002005	Timp real
+30002006	Pentru un scratch,
+30002007	atinge acest buton.
+30002008	Pune notele
+30002009	pe linia timpului.
+30002010	Triolet de pătrimi
+30002011	Triolet de optimi
+30002012	Nu mai încap triolete.
+30002013	: reglează
+30002014	intervalul trioletului.
+30002015	De la început
+30002016	De aici
+30002017	Doar în buclă
+30002018	Poziție
+30002019	Traseu
+30002020	Șabloane
+30002021	Alege șablonul
+30002022	Folosește șablonul
+30003001	Alege intervalul pentru
+30003002	acest Chance Time.
+30003003	Alege intervalul pentru
+30003004	Technical Zone.
+30003005	Reglează BPM
+30003006	Reglează măsura
+30003008	Măsură
+30003009	Nu mai încap BPM-uri.
+30003010	Nu mai încap măsuri.
+30003011	Sfârșitul clipului
+30003012	Începutul melodiei
+30003013	Pune marcajul
+30003014	Începutul melodiei
+30003015	Nu mai încap marcaje.
+30003016	 pune un marcaj.
+30003017	 - înapoi.
+30003018	 creează miniatura.
+31000000	Reglează bucla
+31000001	Mută
+31000002	Copiază
+31000003	Creează miniatură
+31000004	Șterge
+31000005	Pune în paletă
+31000006	Editează paleta
+31000007	Culoarea blocului
+31000008	Grilă da/nu
+31000009	Marcajul anterior
+31000010	Marcajul următor
+31000011	Anulează
+31000012	Încă o dată
+31000013	Mută
+31000014	Răstoarnă vertical
+31000015	Răstoarnă orizontal
+31000016	Mută intervalul
+31000017	Copiază intervalul
+31000018	Șterge intervalul
+31000101	Creează unul nou
+31000102	Încarcă
+31000103	Șterge
+31000104	Duplică
+31000105	Tutorial
+31000106	Alege modul de editare
+31000107	Ambele moduri pot edita același lucru.
+31000108	Mod ușor
+31000109	Mod normal
+31000110	Încarcă un Edit demo
+31000111	Edituri din jocul anterior
+32000000	Animație
+32000001	Efect
+32000002	Scenă
+32000003	Viteză
+32000004	Tranziție
+32000005	Durata tranziției
+32000006	Început
+32000007	Poziția personajului
+32000008	Clipire
+32000009	Deschiderea ochilor
+32000010	Clipire da
+32000011	Clipire nu
+32000012	Închide
+32000013	Forma gurii
+32000014	Forma mâinii
+32000015	Direcția privirii
+32000016	Efecte faciale
+32000017	Obiect
+32000018	Expresie
+32000019	Orizontal
+32000020	Vertical
+32000021	Adâncime
+32000022	Întoarcere
+32000023	Direcție
+32000024	Poziția camerei Poziție X
+32000025	                Poziție Y
+32000026	                Poziție Z
+32000027	Direcție        Poziție X
+32000028	                Poziție Y
+32000029	                Poziție Z
+32000030	Nimic
+32000032	Privire
+32000035	Poziția animației
+32000036	Clip
+32000037	Poziții
+32000038	Fade
+32000039	Poziția fade-ului
+32000040	Reglează scena
+33000000	Ecran principal
+33000001	Personaj
+33000002	Personaj: Arată modelul
+33000003	Personaj: Arată stilul
+33000004	Personaj: Arată umbra
+33000005	Personaj: Poziție
+33000006	Personaj: Animație
+33000007	Personaj: Expresie
+33000008	Personaj: Efect facial
+33000009	Personaj: Privire
+33000010	Personaj: Clipire
+33000011	Personaj: Mâna dreaptă
+33000012	Personaj: Mâna stângă
+33000013	Personaj: Forma gurii
+33000014	Personaj: Obiect
+33000015	Scenă
+33000016	Cameră
+33000017	Efect
+33000018	Fade
+33000019	Versuri
+33000020	Ritm
+33000021	Note
+33000022	Note: inserează
+33000023	Note: Inserează: Normal
+33000024	Note: Inserează: Timp real
+33000025	Note: Inserează: Triolete
+34000000	De la început
+34000001	Probează
+34000002	De la măsura anterioară
+34000003	Redă
+34000004	Redă de la început
+34000005	De la măsura anterioară
+34000006	Încarcă
+34000007	Salvează
+34000008	Importă date muzicale
+34000009	Afișarea liniei
+34000010	Arată mereu timp/măsură
+34000011	Arată timpul
+34000012	Arată măsura
+34000013	Numele paletei mele
+34000014	Scrie textul
+34000015	Titlul melodiei
+34000016	Autorul Editului
+34000017	Sursă audio
+34000018	Scrie un comentariu
+34000019	Schimbă dificultatea
+34000020	Parolă
+34000021	Stil
+34000022	Înălțime personaje da/nu
+34000023	Ecran complet da/nu
+34000024	Datele melodiei
+34000025	Reglează efectele
+34000026	Reglează grila
+34000027	Termină editarea
+34000028	Sunet butoane
+34000029	Sunet scratch
+34000030	Sunet flick
+34000031	Probează-ți Editul.
+34000032	"De la măsura anterioară"
+34000033	pornește cu o măsură înainte.
+34000035	SELECT arată sau ascunde
+34000036	timpul/măsura.
+34000037	Vezi-ți Editul.
+34000038	"De la măsura anterioară"
+34000039	pornește Editul
+34000040	cu o măsură înainte.
+34000041	SELECT arată sau ascunde
+34000042	timpul/măsura.
+34000043	Alege ce se vede
+34000044	pe linia timpului.
+34000045	Ascunde rândurile gata
+34000046	ca să fie mai clar.
+34000047	Setări actuale
+34000048	Sunet buton
+34000049	Sunet scratch
+34000050	Sunet flick
+34000051	Importă date muzicale
+34000052	Încarcă note și altele
+34000053	din alt Edit.
+34000054	(după aceea, "Anulează"
+34000055	nu mai aduce înapoi
+34000056	Editul anterior)
+34000057	Parolă
+34000058	Vezi/schimbă parola.
+34000059	Datele melodiei
+34000060	Titlu
+34000061	Autor
+34000062	Sursă audio
+34000063	Notă
+34000064	Miniatură
+34000065	Salvează Editul.
+34000066	Încarcă Editul.
+34000067	Iese din Edit Mode.
+34000068	Schimbă parola
+34000069	Buton
+34000070	Lung
+34000071	Dublu
+34000072	Scratch
+34000073	Lanț
+34000074	Stea dublă
+34000075	Nimic
+34000076	Ca un buton
+34000077	Ca un scratch
+34000078	Da
+34000079	Flick
+34000080	Ca un flick
+34000081	Alege skinul
+35000000	Marcaj
+35000002	Arată modelul
+35000003	Arată stilul
+35000004	Arată umbra
+35000005	Poziția personajului
+35000006	1P Animație
+35000007	1P Obiecte
+35000008	1P Expresie
+35000009	1P Efect facial
+35000010	1P Mâna stângă
+35000011	1P Mâna dreaptă
+35000012	1P Privire
+35000013	1P Clipire
+35000014	1P Buze
+35000016	Arată modelul
+35000017	Arată stilul
+35000018	Arată umbra
+35000019	Poziția personajului
+35000020	2P Animație
+35000021	2P Obiecte
+35000022	2P Expresie
+35000023	2P Efect facial
+35000024	2P Mâna stângă
+35000025	2P Mâna dreaptă
+35000026	2P Privire
+35000027	2P Clipire
+35000028	2P Buze
+35000030	Arată modelul
+35000031	Arată stilul
+35000032	Arată umbra
+35000033	Poziția personajului
+35000034	3P Animație
+35000035	3P Obiecte
+35000036	3P Expresie
+35000037	3P Efect facial
+35000038	3P Mâna stângă
+35000039	3P Mâna dreaptă
+35000040	3P Privire
+35000041	3P Clipire
+35000042	3P Buze
+35000043	Scenă
+35000044	Cameră
+35000045	Fade
+35000046	Efect
+35000047	Versuri
+35000048	Ritm
+35000049	Note
+35000052	Clipire
+35000053	Arată stilul
+35000054	Obiecte
+35000055	Privire
+35000056	Animație
+35000057	Mișcarea buzelor
+35000058	Poziția personajului
+35000059	Arată umbra
+35000060	Efecte faciale
+35000061	Arată modelul
+35000062	Expresie
+35000100	▼Personaj
+35000101	▲Personaj
+36000000	Arată
+36000001	Durata tranziției
+36000002	Arată modelul
+36000003	Viteză
+36000004	Început
+36000005	Tranziție
+36000006	Deschide/închide
+36000007	Clipire
+36000008	Orizontal
+36000009	Vertical
+36000010	Adâncime
+36000011	Întoarcere
+36000012	Cerc de personaje
+36000013	Editează punctul
+36000014	Șterge punctul
+36000015	Adaugă un punct
+36000016	Alege locul\nnoului punct.
+36000017	Alege un punct.
+36000018	Traseul camerei
+36000019	Accelerare
+36000020	Constant
+36000021	Lin
+36000022	Înclinarea camerei
+36000023	Copiază ultima poziție
+36000024	Efecte de imagine
+36000025	Resetează unghiul
+36000026	Arc
+36000027	Drept
+36000028	IMPLICIT
+36000029	Modelul A
+36000030	Modelul B
+36000031	Modelul C
+36000032	Modelul D
+36000033	Cameră
+36000034	Focalizare
+36000035	Focus pe personaj
+36000036	Personaj în focus
+36000037	Focalizare
+36000101	Început
+36000102	[Fixă] Față/Aproape
+36000103	[Fixă] Față/Centru
+36000104	[Fixă] Față/Departe
+36000105	[Fixă] Dreapta/Aproape
+36000106	[Fixă] Dreapta/Centru
+36000107	[Fixă] Dreapta/Departe
+36000108	[Fixă] Stânga/Aproape
+36000109	[Fixă] Stânga/Centru
+36000110	[Fixă] Stânga/Departe
+36000111	[Zoom] Față/Departe → Aproape
+36000112	[Zoom] Față/Aproape → Departe
+36000113	[Zoom] Dreapta/Departe → Aproape
+36000114	[Zoom] Dreapta/Aproape → Departe
+36000115	[Zoom] Stânga/Departe → Aproape
+36000116	[Zoom] Stânga/Aproape → Departe
+36000117	[Glisare] Dreapta → Stânga / Aproape
+36000118	[Glisare] Stânga → Dreapta / Aproape
+36000119	[Glisare] Dreapta → Stânga / Departe
+36000120	[Glisare] Stânga → Dreapta / Departe
+36000121	[Urmărire] Dreapta → Stânga
+36000122	[Urmărire] Stânga → Dreapta
+36000123	[Urmărire] Sus → Jos
+36000124	[Urmărire] Jos → Sus
+36000125	[Personaj] Imagine dr. → Personaj
+36000126	[Personaj] Imagine st. → Personaj
+36000127	[Personaj] Imagine sus → Personaj
+36000128	[Personaj] Personaj → Imagine sus
+36000129	[Personaj] Imagine dr. → Față
+36000130	[Personaj] Imagine st. → Față
+36000131	[Personaj] Față → Imagine st.
+36000132	[Personaj] Față → Imagine dr.
+36000133	[Personaj] Imagine jos → Față
+36000134	[Personaj] Imagine sus → Față
+36000135	[Personaj] Față → Imagine sus
+36000136	[Personaj] Față → Imagine jos
+36000137	[Rotire] Dreapta → Centru/Aproape → Stânga/Jos de tot
+36000138	[Rotire] Dreapta → Centru/Aproape → Stânga/Centru
+36000139	[Rotire] Dreapta → Centru/Aproape → Stânga/Sus de tot
+36000140	[Rotire] Stânga → Centru/Aproape → Dreapta/Jos de tot
+36000141	[Rotire] Stânga → Centru/Aproape → Dreapta/Centru
+36000142	[Rotire] Stânga → Centru/Aproape → Dreapta/Sus de tot
+36000143	[Rotire] Dreapta → Centru → Stânga/Jos de tot
+36000144	[Rotire] Dreapta → Centru → Stânga/Centru
+36000145	[Rotire] Dreapta → Centru → Stânga/Sus de tot
+36000146	[Rotire] Stânga → Centru → Dreapta/Jos de tot
+36000147	[Rotire] Stânga → Centru → Dreapta/Centru
+36000148	[Rotire] Stânga → Centru → Dreapta/Sus de tot
+36000149	[În jur] Dreapta → În jur/Aproape
+36000150	[În jur] Dreapta → În jur/Centru
+36000151	[În jur] Dreapta → În jur/Departe
+36000152	[În jur] Stânga → În jur/Aproape
+36000153	[În jur] Stânga → În jur/Centru
+36000154	[În jur] Stânga → În jur/Departe
+36000155	[Macara] Aproape/Jos → Sus
+36000156	[Macara] Aproape/Sus → Jos
+36000157	[Macara] Departe/Jos → Sus
+36000158	[Macara] Departe/Sus → Jos
+36000159	[Macara] Imagine sus → Aproape
+36000160	[Macara] Aproape → Departe → Sus
+36000161	[Macara oblică] Stânga jos → Aproape → Dreapta sus
+36000162	[Macara oblică] Dreapta sus → Aproape → Stânga jos
+36000163	[Macara oblică] Dreapta jos → Aproape → Stânga sus
+36000164	[Macara oblică] Stânga sus → Aproape → Dreapta jos
+36000165	[Macara oblică] Stânga jos → Dreapta sus
+36000166	[Macara oblică] Dreapta sus → Stânga jos
+36000167	[Macara oblică] Dreapta jos → Stânga sus
+36000168	[Macara oblică] Stânga sus → Dreapta jos
+36000201	Roșeață 1
+36000202	Roșeață 2
+36000203	Roșeață 3
+36000204	Roșeață 4
+36000205	Lacrimi 1
+36000206	Lacrimi 2
+36000207	Abătut
+36000208	Furie
+36000209	Strop de sudoare 1
+36000210	Strop de sudoare 2
+36000211	Sclipire (ochi stâng)
+36000212	Sclipire (dinți)
+36000213	Șiroaie de lacrimi
+36000214	Sclipire (ochi drept)
+36000215	Rezervă
+36000216	Față
+36000217	Piept
+36000218	Talie
+36000219	Cap
+36000220	Înapoi
+36000222	Viteză
+36000223	Reglează bucla
+36000224	Șterge bucla
+36000225	Nu mai încap versuri.
+36000226	Poziție și unghi
+36000227	Doar poziția
+36000228	Doar unghiul
+36000229	Alb: Apariție
+36000230	Alb: Dispariție
+36000231	Negru: Apariție
+36000232	Negru: Dispariție
+36000233	Apariție    Alb
+36000234	Apariție    Negru
+36000235	Apariție    Roșu
+36000236	Apariție    Verde
+36000237	Apariție    Albastru
+36000238	Apariție    Galben
+36000239	Apariție    Roz
+36000240	Apariție    Turcoaz
+36000241	Apariție    Portocaliu
+36000242	Apariție    Mov
+36000243	Dispariție   Alb
+36000244	Dispariție   Negru
+36000245	Dispariție   Roșu
+36000246	Dispariție   Verde
+36000247	Dispariție   Albastru
+36000248	Dispariție   Galben
+36000249	Dispariție   Roz
+36000250	Dispariție   Turcoaz
+36000251	Dispariție   Portocaliu
+36000252	Dispariție   Mov
+36000253	Timp de joc
+36000254	Început
+36000255	Început
+36000256	Poziția efectului
+36000301	Centru
+36000302	Centru dreapta
+36000303	Centru stânga
+36000304	Dreapta
+36000305	Stânga
+36000306	Față centru
+36000307	Față centru dreapta
+36000308	Față centru stânga
+36000309	Față dreapta
+36000310	Față stânga
+36000311	Spate centru
+36000312	Spate centru dreapta
+36000313	Spate centru stânga
+36000314	Spate dreapta
+36000315	Spate stânga
+36000316	Fundul scenei
+36000317	Marginea scenei
+36000318	Extrema dreaptă
+36000319	Extrema stângă
+36000320	Spate centru → Centru
+36000321	Spate centru → Marginea scenei
+36000322	Centru → Marginea scenei
+36000323	Marginea scenei → Centru
+36000324	Dreapta → Stânga
+36000325	Stânga → Dreapta
+36000326	Centru dreapta → Centru stânga
+36000327	Centru stânga → Centru dreapta
+36000328	Dreapta → Centru
+36000329	Stânga → Centru
+36000330	Centru dreapta → Centru
+36000331	Centru stânga → Centru
+36000332	Dreapta → Centru dreapta
+36000333	Stânga → Centru stânga
+36000334	Fundul scenei → Extrema dreaptă
+36000335	Fundul scenei → Extrema stângă
+36000336	Extrema dreaptă → Marginea scenei
+36000337	Extrema stângă → Marginea scenei
+36000338	Marginea scenei → Extrema dreaptă
+36000339	Marginea scenei → Extrema stângă
+36000340	Extrema dreaptă → Fundul scenei
+36000341	Extrema stângă → Fundul scenei
+36000342	Centru → Centru dreapta
+36000343	Centru → Centru stânga
+36000344	Spate centru → Centru dreapta
+36000345	Spate centru → Centru stânga
+36000346	Fundul scenei → Dreapta
+36000347	Fundul scenei → Stânga
+36000348	Spate dreapta → Față dreapta
+36000349	Spate stânga → Față stânga
+36000350	Față dreapta → Spate dreapta
+36000351	Față stânga → Spate stânga
+36000352	Spate centru → Dreapta
+36000353	Spate centru → Stânga
+36000354	Dreapta → Față centru
+36000355	Stânga → Față centru
+36000401	Alege începutul
+36000402	Alege sfârșitul
+36000403	Copiază ultima poziție
+36000501	Retro
+36000502	Polaroid
+36000503	Blând
+36000504	Viu
+36000505	Contrast
+36000506	Întunecat
+36000507	Luminos
+36000508	Film (roșu)
+36000509	Film (albastru)
+36000510	Alb-negru
+36000511	Sepia
+37000000	Autor necunoscut
+37000001	Melodie necunoscută
+37000002	%s\ne acum la favorite.
+37000003	%s\nnu mai e la favorite.
+37100000	Încarcă demo
+37100001	Scrie parola
+37100002	Nou
+37100004	Măsură
+37100011	Măsura %d
+40000000	Ce-ai zice să reamenajăm un pic?
+40000001	Pot să mă schimb?
+40000002	Pot să schimb canalul?
+40000003	Pot să schimb muzica?
+40000004	Hei, hai să ne jucăm ceva!
+40000005	Mersi, dar ajunge deocamdată.
+40000006	Iar asta? Cred că ajunge.
+40000007	Încetează!
+40000008	Gata, ajunge!
+40000009	Destul!
+40000010	Nu, nu, nu!
+40000011	Nu acum, bine?
+40000012	Ăăă...
+40000013	Ăăă... Poate mai târziu.
+40000014	Nu, nu, nu!
+40000015	Of! Nu... Nu mai pot!
+40000016	Păi, ăăă...
+40000017	Mersi!
+40000018	Hei...
+40000019	Hei, hei...
+40000020	Mai stăm un pic împreună?
+40000021	Da?
+40000022	Serios!?
+40000023	Super!
+40000024	Hi hi!
+40000025	Știi ceva...
+40000026	Ăăă...
+40000027	Voiam doar să-ți spun...
+40000028	Hai să fim mereu împreună.
+40000029	Promiți?
+40000030	Grozav! Ține-o tot așa!
+40000031	Perfect! Încă o dată!
+40000032	Ține-o tot așa! Haide!
+40000033	Super!
+40000034	Am reușit!
+40000035	Vai...
+40000100	Hei, hai să reamenajăm!
+40000101	Vreau să mă schimb!
+40000102	Pot să schimb canalul?
+40000103	Hai să punem altceva!
+40000104	Hei, hai să ne jucăm ceva!
+40000105	Nu acum. Mai târziu, da?
+40000106	Iar asta? Nu, mersi.
+40000107	Hei!
+40000108	Bine, ajunge!
+40000109	Gata!
+40000110	Nu, nu, nu! Termină!
+40000111	Da, da, ajunge acum...
+40000112	Ăă...
+40000113	Hmm... Mai bine mai târziu, da?
+40000114	Nu, nu, nu!
+40000115	Hei! ...Ce te-a apucat!?
+40000116	Ăăă...
+40000117	Ms.
+40000118	Hei, hei...
+40000119	Alooo?
+40000120	Hai la joacă!
+40000121	Ce?
+40000122	Serios!?
+40000123	Ești cel mai tare om!
+40000124	Hi hi!
+40000125	Hei!
+40000126	Ăăă...
+40000127	Păi pentru că...
+40000128	Nu pleca, da?
+40000129	Promite-mi că rămâi!
+40000130	Da! Ține-o tot așa!
+40000131	Tare! Bravo!
+40000132	Nu-i rău! Mai departe!
+40000133	Bravo!
+40000134	Ura!
+40000135	Uau...
+40000200	N-ar trebui să reamenajăm?
+40000201	Aș vrea să port altceva.
+40000202	Schimb canalul, da?
+40000203	Hei, hai să schimbăm muzica!
+40000204	Hei, hai să ne jucăm ceva!
+40000205	Mersi pentru tot, dar ajunge.
+40000206	Iar asta? Mersi, dar... hai, serios.
+40000207	Hei!
+40000208	Ho, ho. Ajunge.
+40000209	Și acum te poți opri.
+40000210	Stop, stop, stop!
+40000211	Hai, măi...
+40000212	*oftat*
+40000213	Ăă... Mai treci mai târziu.
+40000214	Stop, stop, stop!
+40000215	Hei! ...Dar ce faci!?
+40000216	Salut...
+40000217	Păi, știi...
+40000218	Ms.
+40000219	Hi hi.
+40000220	Ia de-aici!
+40000221	Hai, hai...
+40000222	Hm!
+40000223	Mersi! Tot așa!
+40000230	Bun! Încă o dată!
+40000231	Nu-i rău! Tot așa!
+40000232	Nu-i rău! Haide!
+40000233	Genial!
+40000234	Impresionant!
+40000235	Doamne...
+40000300	Cred că e timpul să reamenajăm.
+40000301	Pot să mă schimb?
+40000302	Pot să schimb canalul?
+40000303	Aș vrea să schimb muzica.
+40000304	Ai chef să ne jucăm ceva?
+40000305	Ce drăguț, dar ajunge deocamdată.
+40000306	Iar asta? Las-o baltă.
+40000307	Hei, tu!
+40000308	Stop! Ajunge acum.
+40000309	Hai, hai, cu măsură.
+40000310	Așa ceva nu se face!
+40000311	Nu e cel mai bun moment...
+40000312	Hmmm...
+40000313	Hmmm... Poate mai târziu?
+40000314	Așa ceva nu se face!
+40000315	Nu! ...Nu-mi vine să cred!
+40000316	Bună, ăăă...
+40000317	Mulțumesc.
+40000318	Hi hi.
+40000319	Așa...
+40000320	Hai să stăm puțin împreună.
+40000321	Da?
+40000322	Ah, tu!
+40000323	Mă bucură atât de mult!
+40000324	Hi hi.
+40000325	Hei!
+40000326	Ascultă...
+40000327	Ăăă...
+40000328	Vom fi mereu împreună, da?
+40000329	Promite-mi!
+40000330	Minunat! Încă o tură!
+40000331	Bun! Ține-o tot așa!
+40000332	Nu te lăsa!
+40000333	Da!
+40000334	Foarte bine!
+40000335	Nu...
+40000400	Hai să înviorăm puțin camera.
+40000401	Am chef de altă ținută!
+40000402	E timpul pentru alt canal.
+40000403	Pot să schimb muzica?
+40000404	Bine, hai să ne jucăm ceva!
+40000405	Mersi, dar ajunge deocamdată.
+40000406	Iar asta? Nu, mulțumesc.
+40000407	Hei, tu!
+40000408	Stop! Ajunge.
+40000409	Ajunge!
+40000410	Gata! Totul are o limită!
+40000411	Nu e cel mai bun moment...
+40000412	Ăăă...
+40000413	Ăăă... Treci mai târziu, da?
+40000414	Gata! Totul are o limită!
+40000415	Gata, ajunge. Ești imposibil!
+40000416	S-Salut.
+40000417	Ăăă...
+40000418	Mulțumesc.
+40000419	He he he.
+40000420	Hm!
+40000421	Cu plăcere.
+40000422	Hm!
+40000423	Mă bazez pe tine!
+40000430	Super! Haide, haide!
+40000431	Nu-i rău! Tot așa!
+40000432	Ține ritmul! Încă o tură!
+40000433	Bun!
+40000434	Nu-i rău!
+40000435	Ei, na...
+40000500	Camera asta are nevoie de o schimbare.
+40000501	Pot să port altceva?
+40000502	Schimb canalul, da?
+40000503	Pot să pun o melodie nouă?
+40000504	Hei, hai să ne jucăm ceva!
+40000505	Ajunge deocamdată. Poate mai târziu?
+40000506	Iar...? Nu-mi mai trebuie.
+40000507	Hei, hai!
+40000508	Bine, ajunge!
+40000509	Cam ajunge acum, nu crezi?
+40000510	Stop! M-am săturat!
+40000511	Nu e un moment bun.
+40000512	Haide, zău...
+40000513	Hm... Poate puțin mai târziu?
+40000514	Stop! M-am săturat!
+40000515	Of! ...N-am putere de tine acum!
+40000516	Ăăăm...
+40000517	Ms.
+40000518	Hei...
+40000519	Hei... Ascultă!
+40000520	Hai să stăm împreună!
+40000521	Da?
+40000522	Hi hi!
+40000523	Super!
+40000524	Hi hi!
+40000525	Hei!
+40000526	Păi, ăăă...
+40000527	Auzi...
+40000528	O să fii mereu cu mine, da?
+40000529	Promite-mi!
+40000530	Arată bine! Mai departe!
+40000531	Perfect! Încă o dată!
+40000532	Arată ce poți! Haide!
+40000533	Ura!
+40000534	Super!
+40000535	Vai de mine...
+50000505	Stil
+50000510	Expresie
+50000522	Animație
+50000531	FĂRĂ DATE
+50000533	Ordine
+50000534	Șterge
+50000567	Nimic
+51000000	Lumină
+51000001	Filtru color
+51000002	Dată
+51000003	Formatul imaginii
+51000004	Poze XMB (TM)
+51000005	Imagini 2D
+51000006	Resetează fundalul
+51000007	JPEG (calitate înaltă)
+51000008	JPEG (calitate redusă)
+60000000	FĂRĂ DATE
+60000002	Trebuie salvate datele\nde sistem. Continui?
+60001004	Profiluri
+60001018	Înapoi la meniul principal?
+60001019	Înapoi la alegerea melodiei?
+60002006	Anulează
+60006015	Șters.
+60007004	Șterge
+60007010	Zi de naștere
+60007011	Sex
+60007012	Titlu
+60007034	Bărbat
+60007035	Femeie
+60007038	Personaj
+60008005	Dificultate:
+60008305	Poți scrie un comentariu.
+60008308	Ștergi acest profil?
+60010010	Se salvează...
+60010011	Așteaptă.
+60020044	Niciun rezultat.
+60020049	Niciun Edit.
+70000000	Marele debut
+70000001	Bun venit în DIVA!
+70000002	Tărâmul EXTREME
+70000003	Primul pas
+70000004	La început de drum
+70000005	Jucător avansat
+70000006	Jucător versat
+70000007	Jucător profesionist
+70000008	Primul meu perfect
+70000009	Idolul meu
+70000010	Idolul nostru
+70000011	Idolul tuturor
+70000012	Idol mondial
+70000013	Idol galactic
+70000014	Idolul universului
+70000015	Idolul multiversului
+70000016	Regizor-șef
+70000017	Tehnician
+70000018	În centrul atenției
+70000019	Cinefil rafinat
+70000020	Prima gafă
+70000021	La mustață
+70000027	Gașca lui Meiko
+70000028	Prezentarea trupei
+70000029	Nebunie de obiecte
+70000030	Jucător adevărat
+70000031	Aproape perfect
+70000032	La un fir de păr
+70000033	În sfârșit SAFE
+70000034	39 GET!
+70000035	Pus pe provocări
+70000036	Reflexe fulger
+70000037	Cu sânge rece
+70000038	Ochi de vultur
+70000039	Ceas elvețian
+70000040	Unește punctele
+70000041	Maestrul deblocărilor
+70000042	Spectacol cu montaj
+70000043	Editor atent
+70000044	Like!
+70000045	Scuze!
+70000046	Prieten bun cu Miku
+70000047	Prieten bun cu Rin
+70000048	Prieten bun cu Len
+70000049	Prieten bun cu Luka
+70000050	Prieten bun cu Kaito
+70000051	Prieten bun cu Meiko
+70000052	Zonă de confort
+70000053	Liniștea de după furtună
+70000054	La mare căutare
+70000055	Bate palma
+70000056	Pe ritm
+70000057	Maestru în decorațiuni
+70000058	Pasiune pentru modă
+70000059	Suflet darnic
+70000060	Poftă bună!
+70000061	Bună dimineața!
+70000062	Ureche muzicală
+70000063	Fan de filme
+70000064	Critic de artă
+70000065	Ochi ager
+70000066	Editor nou
+70000067	P de la producător
+70000068	Playlist
+70000069	Fotograf
+70000070	Față cunoscută
+70000071	Toată gașca
+70000072	Garderoba lui Miku
+70000073	Cufărul lui Rin
+70000074	Dulapul lui Len
+70000075	Comoda Lukăi
+70000076	Șifonierul lui Kaito
+70000077	Budoarul lui Meiko
+70000078	Colecționar de module
+70000079	Maestru al stilului
+70000080	Look nou
+70000081	Maestrul modulelor
+70000082	Toată lumea se schimbă!
+70000083	Toate skinurile
+70000084	Cameră cu vedere
+70000085	Nebunie de mobilă
+70000086	Pasiune pentru decor
+70000087	Inimă de aur
+70000088	Organizator de evenimente
+70000089	Marea galerie
+70000090	Plin de bani
+70000091	Mikulionar
+70000092	Banca aruncată în aer
+70000093	Pe picior mare cu Miku
+70000094	O zi ca oricare alta
+70000095	Maraton DIVA!
+70000096	Câștig!
+70000097	Faimă
+70000098	Maestrul titlurilor
+70010000	Începe să joci.
+70010001	Termină tutorialul.
+70010002	Termină tutorialul EXTREME.
+70010003	Termină tutorialul EXTREME
+70010004	Termină tot pe EASY.
+70010005	Termină tot pe NORMAL.
+70010006	Termină tot pe HARD.
+70010007	Termină tot pe EXTREME.
+70010008	Obține un PERFECT.
+70010009	PERFECT la toate pe
+70010010	PERFECT la toate pe
+70010011	PERFECT la toate pe
+70010012	PERFECT la 10 melodii pe
+70010013	PERFECT la 20 melodii pe
+70010014	PERFECT la 30 melodii pe
+70010015	PERFECT la toate pe
+70010016	Reușește toate Chance Time
+70010017	Reușește toate Technical
+70010018	Termină 10 recomandate.
+70010019	Vezi clipul fiecărei
+70010020	Primul tău DROP×OUT.
+70010021	Primul tău SO CLOSE.
+70010022	Termină 100 melodii: Hatsune
+70010023	Termină 100 melodii cu
+70010024	Termină 100 melodii cu
+70010025	Termină 100 melodii cu
+70010026	Termină 100 melodii: Kaito.
+70010027	Termină 100 melodii: Meiko.
+70010028	Folosește o dată fiecare
+70010029	Joacă cu fiecare modul.
+70010030	Joacă de 500 de ori:
+70010031	Termină cu 1 SAFE.
+70010032	Termină de 39 de ori: 1 SAFE.
+70010033	Termină cu SAFE la
+70010035	Joacă cu trei deodată:
+70010036	Termină tot folosind
+70010037	Termină tot folosind
+70010038	Termină tot folosind
+70010039	Termină tot folosind
+70010040	Termină tot folosind
+70010041	Deblochează tot:
+70010042	Joacă de 10 ori Edituri.
+70010043	Vezi 10 clipuri de Edituri.
+70010044	Adaugă o melodie preferată:
+70010045	Vizitează fiecare personaj
+70010046	Prietenia cu Hatsune Miku
+70010047	Prietenia cu Kagamine Rin
+70010048	Prietenia cu Kagamine Len
+70010049	Prietenia cu Megurine Luka
+70010050	Prietenia cu Kaito
+70010051	Prietenia cu Meiko
+70010052	Declanșează Fever:
+70010053	Repară cea mai proastă
+70010054	Îndeplinește 10 rugăminți.
+70010055	Termină "Bate palma".
+70010056	"Bate palma" fără nicio
+70010057	Schimbă camera de 50 de ori.
+70010058	Schimbă modulul de 10 ori
+70010059	Oferă 50 de cadouri.
+70010060	Folosește cronometrul
+70010061	Pune ceasul și oprește
+70010062	Schimbă cu tonomatul
+70010063	Vezi un clip la TV.
+70010064	Pune o imagine din galerie pe
+70010065	Obține 3 900 000 de puncte:
+70010066	Creează un Edit.
+70010067	Stai 100 h în Edit Mode.
+70010070	Descarcă un Edit din
+70010071	Adaugă 10 intrări:
+70010072	Hatsune Miku: obține
+70010073	Kagamine Rin: obține
+70010074	Kagamine Len: obține
+70010075	Megurine Luka: obține
+70010076	Obține modulele lui Kaito.
+70010077	Obține modulele lui Meiko.
+70010078	Adună 87 de module.
+70010079	Adună 51: stil,
+70010080	Adună 23 skinuri.
+70010081	Obține toate modulele.
+70010082	Adună tot: stil,
+70010083	Obține toate skinurile.
+70010084	Obține toate temele.
+70010085	Obține toată mobila.
+70010086	Obține toate decorurile.
+70010087	Obține toate cadourile.
+70010088	Ai văzut toate scenetele.
+70010089	Obține în galerie toate
+70010090	Adună în total 100,000
+70010091	Adună în total 1,000,000
+70010092	Adună în total 10,000,000
+70010093	Adună în total 99,999,999
+70010094	Joacă în total peste
+70010095	Joacă în total peste
+70010096	Ai văzut genericul.
+70010097	Obține 50 de titluri.
+70010098	Obține toate titlurile.
+70020003	cu PERFECT.
+70020009	EASY.
+70020010	NORMAL.
+70020011	HARD.
+70020012	EXTREME.
+70020013	EXTREME.
+70020014	EXTREME.
+70020015	EXTREME.
+70020016	la fiecare melodie:
+70020017	Zone la fiecare melodie:
+70020019	melodii.
+70020022	Miku.
+70020023	Kagamine Rin.
+70020024	Kagamine Len.
+70020025	Megurine Luka.
+70020026	
+70020027	
+70020028	joc de ritm.
+70020030	de ori.
+70020032	
+70020033	ultima notă.
+70020035	obiecte de provocare.
+70020036	Stealthy Target.
+70020037	Chaos Storm.
+70020038	Overclocker.
+70020039	Cool Perfectionist+.
+70020040	Nanotargetter.
+70020041	lista de deblocare.
+70020044	joc cu Edituri.
+70020045	în DIVA Room.
+70020046	la maximum.
+70020047	la maximum.
+70020048	la maximum.
+70020049	la maximum.
+70020050	la maximum.
+70020051	la maximum.
+70020052	interacțiune:
+70020053	dispoziție.
+70020056	greșeală.
+70020058	de ori.
+70020060	cel puțin 3 minute.
+70020061	alarma.
+70020062	muzica din cameră.
+70020064	monitor.
+70020065	generic.
+70020070	clasament.
+70020071	profiluri.
+70020072	toate modulele.
+70020073	toate modulele.
+70020074	toate modulele.
+70020075	toate modulele.
+70020079	obiecte.
+70020082	obiecte.
+70020089	imaginile.
+70020090	Diva Points.
+70020091	Diva Points.
+70020092	Diva Points.
+70020093	Diva Points.
+70020094	24 de ore.
+70020095	100 de ore.
+70030016	joc de ritm.
+70030017	joc de ritm.
+70030028	
+70030036	
+70030037	
+70030038	
+70030039	
+70030040	
+70030052	personaj.
+70030070	
+80000025	Personaj
+80000100	Dă jos
+90000000	Termină melodia o dată.
+90000003	Termin-o de 5 ori.
+90000006	Termin-o de 6 ori.
+90000009	Termin-o pe HARD.
+90000012	Termină tot pe NORMAL.
+90000015	Termină tot pe HARD.
+90000018	Termină tot pe EXTREME.
+90000021	Obține calificativul GREAT.
+90000024	Pierde la melodie cu
+90000025	DROP×OUT.
+90000027	Termină melodia
+90000028	cu modulele recomandate.
+90000030	Termină jocul de ritm de
+90000031	393 de ori sau Cross-Save.
+90000033	Joacă la fiecare dificultate.
+90000036	Reușește 10 Technical Zone.
+90000039	Reușește 39 Technical Zone.
+90000042	Fă un combo de 100 de note
+90000043	într-un singur joc.
+90000045	Fă un combo de 85 de note
+90000048	Termină o melodie cu
+90000049	"Cool Perfectionist+"
+90000050	(provocare).
+90000052	"Stealthy Target"
+90000053	(obiect).
+90000055	"Overclocker".
+90000057	Termină o melodie cu
+90000058	"Chaos Storm".
+90000061	"Nano-targeter"
+90000062	(obiect).
+90000063	Termină o melodie purtând
+90000064	"Wind-Up Key"
+90000065	(obiect).
+90000067	"Heart".
+90000070	"Mechanical Wings"
+90000071	(accesoriu).
+90000073	"Monocle".
+90000076	"Fake Mustache"
+90000077	(obiect).
+90000079	"Bird's Nest"
+90000080	(obiect).
+90000082	"White Eyepatch"
+90000083	(obiect).
+90000085	"White Mask"
+90000086	(obiect).
+90000088	"Nekomata Tails"
+90000089	(obiect).
+90000090	Termină o melodie purtând
+90000091	"Mini Silk Hat"
+90000092	(obiect).
+90000094	"Black Bookbag" sau
+90000095	"Red Bookbag".
+90000096	Termină melodia
+90000097	cu un obiect pentru față.
+90000102	Termin-o cu 0 la unul
+90000103	dintre COOL, GOOD, SAFE,
+90000104	BAD sau MISS.
+90000105	Termin-o cu 12 la unul
+90000108	Termin-o cu 21 la unul
+90000111	Termin-o cu 39 la unul
+90000114	Termină în total 30 melodii cu
+90000115	Hatsune Miku.
+90000117	Termină în total 35 melodii cu
+90000120	Termină în total 40 melodii cu
+90000123	Termină în total 45 melodii cu
+90000126	Termină în total 50 melodii cu
+90000130	Kagamine Rin.
+90000145	Kagamine Len.
+90000157	Megurine Luka.
+90000169	Kaito.
+90000178	Meiko.
+90000192	Termină în total
+90000193	3 melodii.
+90000196	5 melodii.
+90000199	2 melodii.
+90000202	9 melodii.
+90000205	10 melodii.
+90000208	8 melodii.
+90000211	11 melodii.
+90000214	14 melodii.
+90000217	20 melodii.
+90000220	17 melodii.
+90000223	24 melodii.
+90000226	25 melodii.
+90000229	23 melodii.
+90000232	26 melodii.
+90000235	29 melodii.
+90000238	35 melodii.
+90000241	32 melodii.
+90000244	39 melodii.
+90000247	42 melodii.
+90000250	38 melodii.
+90000253	50 melodii.
+90000256	55 melodii.
+90000259	60 melodii.
+90000262	65 melodii.
+90000265	70 melodii.
+90000268	75 melodii.
+90000271	80 melodii.
+90000274	85 melodii.
+90000277	90 melodii.
+90000280	95 melodii.
+90000283	100 melodii.
+90000286	105 melodii.
+90000289	110 melodii.
+90000292	115 melodii.
+90000295	120 melodii.
+90000298	125 melodii.
+90000301	130 melodii.
+90000304	135 melodii.
+90000307	140 melodii.
+90000310	145 melodii.
+90000313	150 melodii.
+90000316	155 melodii.
+90000319	160 melodii.
+90000322	165 melodii.
+90000325	170 melodii.
+90000328	175 melodii.
+90000331	180 melodii.
+90000334	185 melodii.
+90000337	190 melodii.
+90000340	195 melodii.
+90000343	200 melodii.
+90000345	Încearcă iar și termină.
+90000348	Încearcă iar de 3 ori
+90000349	și termină melodia.
+90000351	Încearcă iar de 4 ori
+90000352	și termină melodia.
+90000354	Combo de 260 la melodia asta
+90000355	(total).
+90000357	Combo de 393 la melodia asta
+90000358	(total).
+90000360	Combo de 500 la melodia asta
+90000361	(total).
+90000363	Combo de 529 la melodia asta
+90000364	(total).
+90000366	Combo de 630 la melodia asta
+90000367	(total).
+90000369	Combo de 712 la melodia asta
+90000370	(total).
+90000372	Combo de 968 la melodia asta
+90000373	(total).
+90000375	Combo de 1000 la melodia asta
+90000376	(total).
+90000378	Combo de 3939 la melodia asta
+90000379	(total).
+90000381	Scor total la melodia asta:
+90000382	1,000,000.
+90000384	Combo de 696 la melodia asta
+90000385	(total).
+90000388	2,000,000.
+90000391	3,000,000.
+90000394	3,930,000.
+90000397	6,300,000.
+90000400	8,150,000.
+90000402	Termină o melodie pe HARD.
+90000405	Termină 5 melodii diferite
+90000406	(joc de ritm).
+90000408	Termină 10 melodii diferite
+90000411	Termină 15 melodii diferite
+90000414	Termină 20 melodii diferite
+90000417	Termină 25 melodii diferite
+90000420	Termină 30 melodii diferite
+90000423	Termină 35 melodii diferite
+90000426	Termină în total 39 melodii cu
+90000427	Hatsune Miku.
+90000429	Combo de 815 la melodia asta
+90000430	(total).
+90000432	Combo de 556 la melodia asta
+90000433	(total).
+90000435	Combo de 860 la melodia asta
+90000436	(total).
+menu.Display	Imagine
+menu.Game	Joc
+menu.Controls	Comenzi
+menu.Mods	Moduri
+menu.Confirm	Alege
+menu.Back	Înapoi
+menu.◀ ▶ Change	◀ ▶ Schimbă
+menu.L / R Tabs	L / R File
+menu.F1 / Select Close	F1 / Select Închide
+menu.RESTART	REPORNIRE
+menu.SOON	ÎN CURÂND
+menu.Press a key...	Apasă o tastă...
+menu.Off	Nu
+menu.On	Da
+menu.Coming in a later version	Vine într-o versiune viitoare
+menu.Display mode	Mod de afișare
+menu.Windowed	Fereastră
+menu.Fullscreen	Ecran complet
+menu.Window size	Mărimea ferestrei
+menu.Size of the window when not in fullscreen	Mărimea ferestrei când nu e pe ecran complet
+menu.Used in windowed mode (fullscreen fills the screen)	Doar în fereastră (pe ecran complet umple monitorul)
+menu.Render resolution	Rezoluție de randare
+menu.720p (original)	720p (original)
+menu.Sharper image and interface	Imagine și meniuri mai clare
+menu.Smooth	Fluid
+menu.Smooth: 120 fps on any screen, no tearing. Off: may tear	Fluid: 120 fps pe orice monitor, fără rupturi. Nu: imaginea se poate rupe
+menu.FPS counter	Contor FPS
+menu.Texture filtering	Filtrarea texturilor
+menu.As the game	Ca în joc
+menu.Anisotropic 2x	Anizotropic 2x
+menu.Anisotropic 4x	Anizotropic 4x
+menu.Anisotropic 8x	Anizotropic 8x
+menu.Anisotropic 16x	Anizotropic 16x
+menu.Sharper textures seen at an angle (floors, stages)	Texturi mai clare când le vezi din unghi (podele, scene)
+menu.HD textures	Texturi HD
+menu.Make HD textures	Creează texturi HD
+menu.Button icons	Pictogramele butoanelor
+menu.Auto: Xbox icons while an Xbox controller is connected	Auto: pictograme Xbox când e conectat un controler Xbox
+menu.Aspect ratio	Format imagine
+menu.16:9 (black bars)	16:9 (benzi negre)
+menu.Stretch	Întins
+menu.On a screen that is not 16:9	Pe un monitor care nu e 16:9
+menu.Frame rate	Cadre pe secundă
+menu.30 fps (original)	30 fps (original)
+menu.120 fps (experimental)	120 fps (experimental)
+menu.120: a 120 Hz screen, or VSync Smooth	120: monitor de 120 Hz sau VSync Fluid
+menu.Language	Limbă
+menu.The game's menus (not the songs or the lyrics). Applies the next time the game starts	Meniurile jocului (nu melodiile, nici versurile). Se aplică la următoarea pornire
+menu.Pause in background	Pauză în fundal
+menu.Pause while another window has the focus	Pauză când folosești altă fereastră
+menu.Skip start-up logos	Sari peste logouri
+menu.SEGA and Crypton logos (the opening movie: press Start). Applies the next time the game starts	Logourile SEGA și Crypton (clipul de început: apasă Start). Se aplică la următoarea pornire
+menu.Live audience	Publicul concertelor
+menu.Follows you	Te urmează
+menu.Always cheers	Mereu animat
+menu.Live shows: the audience only waves while you move the right stick (original), or always	Concerte: publicul se mișcă doar când miști stickul drept (original) sau tot timpul
+menu.Birthday month	Luna nașterii
+menu.Birthday day	Ziua nașterii
+menu.Your birthday, celebrated in the DIVA Room	Ziua ta de naștere, sărbătorită în DIVA Room
+menu.Not set	Nesetat
+menu.January	Ianuarie
+menu.February	Februarie
+menu.March	Martie
+menu.April	Aprilie
+menu.May	Mai
+menu.June	Iunie
+menu.July	Iulie
+menu.August	August
+menu.September	Septembrie
+menu.October	Octombrie
+menu.November	Noiembrie
+menu.December	Decembrie
+menu.Open the screenshots folder	Deschide dosarul cu capturi
+menu.F12 saves a screenshot there	F12 salvează acolo o captură de ecran
+menu.Open the photos folder	Deschide dosarul cu poze
+menu.Photos taken in the game; your pictures for the Photo Studio	Pozele făcute în joc; imaginile tale pentru studioul foto
+menu.Unlock everything	Deblochează tot
+menu.Songs, modules, items, skins, DIVA Room, gallery. Your saves are copied first	Melodii, module, obiecte, skinuri, DIVA Room, galerie. Întâi se face o copie a salvărilor
+menu.Press again to unlock everything. There is no way back but the copy of your saves	Apasă din nou ca să deblochezi tot. Se poate anula doar din copia salvărilor
+menu.Unlocked. Go back to the Home menu, then save in the game to keep it	Deblocat. Întoarce-te la meniul principal și salvează în joc ca să rămână așa
+menu.Load your save first, then try again (a new game: save it, then load it)	Încarcă întâi salvarea și încearcă din nou (joc nou: salvează, apoi încarcă)
+menu.Nothing was changed: the saves could not be copied (see run.log)	Nu s-a schimbat nimic: salvările nu au putut fi copiate (vezi run.log)
+menu.Open the save backups folder	Deschide dosarul cu copii
+menu.A copy of your saves at each start (the 5 newest)	O copie a salvărilor la fiecare pornire (ultimele 5)
+menu.Restore a save backup	Restaurează o copie
+menu.No	Nu
+menu.Your saves go back to that copy the next time the game starts (today's are kept)	Copia revine la următoarea pornire (salvările de azi se păstrează)
+menu.Master volume	Volum general
+menu.Mute in background	Fără sunet în fundal
+menu.Silence while another window has the focus	Liniște când folosești altă fereastră
+menu.Controller vibration	Vibrația controlerului
+menu.0 % turns it off	0% o oprește
+menu.Triangle	Triunghi
+menu.Circle	Cerc
+menu.Cross	Cruce
+menu.Square	Pătrat
+menu.Up	Sus
+menu.Down	Jos
+menu.Left	Stânga
+menu.Right	Dreapta
+menu.Keyboard key. Cross / Enter, then press the new key (Esc cancels)	Tastă. Cruce / Enter, apoi tasta nouă (Esc anulează)
+menu.Reset to defaults	Valori implicite
+menu.Arrows, Z X A S, Q W 1 2, Enter, Tab	Săgeți, Z X A S, Q W 1 2, Enter, Tab
+menu.Applies the next time the game starts. Mods load in name order	Se aplică la următoarea pornire. Modurile se încarcă în ordinea numelor
+menu.No mods yet	Încă niciun mod
+menu.Put each mod in its own folder in mods (see the README)	Pune fiecare mod în dosarul lui din mods (vezi README)
+menu.Open the mods folder	Deschide dosarul de moduri
+menu.Open the DLC folder	Deschide dosarul DLC
+menu.Put your DLC packages (.pkg) there: installed the next time the game starts	Pune aici pachetele DLC (.pkg): se instalează la următoarea pornire
+menu.Open the Edits folder	Deschide dosarul de Edituri
+menu.Put .divaedit files there to get them in Edit Mode; yours are in "my edits"	Pune aici fișiere .divaedit pentru Edit Mode; ale tale sunt în "my edits"
+menu.LOAD AN EDIT	ÎNCARCĂ UN EDIT
+menu.SAVE THE EDIT	SALVEAZĂ EDITUL
+menu.DELETE AN EDIT	ȘTERGE UN EDIT
+menu.REPLACE THIS EDIT?	ÎNLOCUIEȘTI ACEST EDIT?
+menu.DELETE THIS EDIT?	ȘTERGI ACEST EDIT?
+menu.New Edit (slot 	Edit nou (locul 
+menu.(no name)	(fără titlu)
+menu.Replace 	Înlocuiești 
+menu.No, go back	Nu, înapoi
+menu.Yes, replace 	Da, înlocuiește 
+menu.Yes, delete 	Da, șterge 
+menu.CHOOSE A PICTURE	ALEGE O IMAGINE
+menu.No picture: put JPG or PNG files in the "photos" folder	Nicio imagine: pune fișiere JPG sau PNG în dosarul "photos"
+button.Yes	Da
+button.No	Nu
+button.Return to Game	Înapoi la joc
+button.Retry	Încă o dată
+button.Return to Song Select	Alege melodia
+button.Buy	Cumpără
+button.Cancel	Anulează
+button.Purchased	Cumpărat
+button.BACK	ÎNAPOI
+button.RETRY	DIN NOU
+button.GRAPH	GRAFIC
+button.WATCH VIDEO	VEZI CLIPUL
+button.CUSTOMIZE	STIL
+button.UNLOCKABLES	DE DEBLOCAT
+button.PLAY	JOACĂ
+button.Unlockables	De deblocat
+button.Network	Rețea
+button.Edit Mode	Edit Mode
+button.Rhythm Game	Joc de ritm
+button.Home	Acasă
+button.Customize	Stil
+button.Other	Altele
+button.Shop	Magazin
+button.Alarm Clock	Ceas
+button.Art Gallery	Galerie
+button.Kitchen Timer	Cronometru
+button.Play	Joacă
+button.Options	Opțiuni
+button.Records	Recorduri

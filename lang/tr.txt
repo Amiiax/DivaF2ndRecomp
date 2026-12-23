@@ -1,0 +1,2419 @@
+# Hatsune Miku: Project DIVA F 2nd - Turkish menus (Language option, F1 menu).
+# One line per string: game string id, a tab, the text. "\n" is a new line.
+# Song names, lyrics and character names are left to the game.
+# "name": as listed in the F1 menu. "menu.<English>": the F1 menu itself. "button.<English>": the pictures of tools/make_buttons.py.
+# Skins (gm_customize_skin_tbl.farc).
+name	Türkçe
+letters	ĞğİıŞş
+100000	Ritim oyununu oyna.
+100001	Karakterlerin odasını ziyaret et.
+100002	Modül ve eşya satın al.
+100003	Kendi klibini ve notalarını yap.
+100004	AR konserleri izle, fotoğraf çek.
+100005	Konser izle, fotoğraf çek.
+100006	Veri indir ve paylaş.
+100007	Rekorlarına göz at.
+100008	Oyun ayarlarını değiştir.
+100009	Eğitimi oyna.
+100010	Ritim oyununa geç.
+100011	Edit oyununa geç.
+100012	Bir şarkı seç.
+100013	Bir şarkı seç.
+100014	Bir şarkı seç.
+100015	Bağlantı türünü seç.
+100019	Bir seçenek seç.
+100020	Bir parça seç.
+100021	Tempoyu (BPM) ve ölçüyü ayarla.
+100022	Klip için bir modül seç.
+100023	Klip için bir sahne seç.
+100024	Bir Edit seç.
+100025	Örnek bir Edit seç.
+100026	Edit paylaş ve indir.
+100030	Edit paylaş ve indir.
+100033	Edit paylaş ve indir.
+100046	Karakterlerle fotoğraf çek.
+100048	Konser izle.
+100049	Arka planı ve pozları ayarla.
+200000	: Geri
+200001	: Geri
+200002	: Tamam
+200003	: Hareket   : Tamam   : Geri
+200004	: Hareket   : Tamam   : Geri
+200005	: Hareket   : Döndür   : Zoom   : Dönüşü sıfırla   : Tamam
+200006	: Hareket   : Döndür   : Döndür/Zoom   : Dönüşü sıfırla   : Tamam
+200007	: Yardım   : Hareket   : Zorluk   : Sayfa   : Ön dinleme   : Sırala   : Tamam   : Geri   
+200008	: Hareket   : Zorluk   : Tamam   : Geri
+200009	: Hareket   : Tamam   : Geri
+200010	: Tamam   : Geri
+200011	: Hareket   : Tamam   : Kapat
+200012	: Hareket   : Tamam   : Geri
+200013	: Hareket   : Değiştir   : Ön dinleme   : Kapat
+200014	: Hareket   : Tamam   : Kapat
+200015	: Hareket   : Tamam
+200016	: Kapat
+200017	: Yardım   : Hareket   : Sekme   : Sayfa   : Tamam   : Geri
+200018	: Hareket   : Favori   : Tamam   : Geri
+200019	: Hareket   : Favori   : Tamam   : Geri
+200020	: Ses kaynağını düzenle   : Sekme   : Hareket   : Sayfa   : Ön dinleme   : Tamam   : Geri
+200021	: Ses kaynağını düzenle   : Sekme   : Hareket   : Sayfa   : Ön dinleme   : Tamam   : Geri
+200022	: Hareket   : Tamam   : Geri
+200023	: Hareket   : Sayfa   : Tamam   : Geri
+200024	: Hareket   : Sayfa   : Tamam   : Geri
+200025	: Hareket   : Tamam   : Geri
+200026	: Hareket   : Hızlı hareket   : Döndür   : Önizleme   : Tamam   : Geri
+200027	: Hareket   : Hızlı hareket   : Döndür   : Zoom   : Önizleme   : Tamam   : Geri
+200028	: Hareket   : Hızlı hareket   : Tamam   : Geri
+200029	: Hareket   : Hızlı hareket   : Önizleme   : Tamam   : Geri
+200030	: Adedi değiştir   : Hareket   : Tamam   : Geri
+200031	: Hareket   : Tamam   : Geri
+200032	Kaydediliyor... Lütfen bekle.
+200033	: Hareket   : Tamam   : Geri
+200034	: Hareket   : Parça türü   : Sayfa   : Tamam   : Geri
+200035	: Yardım   : Sekme   : Hareket   : Sayfa   : Ön dinleme   : Tamam   : Geri
+200036	: Yardım   : İşaret modu   : Tamam   : Geri
+200037	: Yardım   : Hareket   : Zoom   : Tamam   : Geri
+200038	: Duraklat   : Yardım   : Zoom   : Çerçeveyi göster   : Sözler aç/kapat
+200039	: Geri
+200040	: Hareket   : Tamam   : Geri
+200041	: Yardım   : Geri
+200042	: Yardım   : Yardım   : Karakter değiştir   : Fotoğraf çek   : Karakteri taşı   : Döndür/Zoom    : Eksen/Eğim    : Menü   : Konumu sıfırla   : Geri
+200043	: Karakter değiştir   : Hareket   : Menüyü taşı   : Tamam   : Kapat
+200044	: Hareket   : Tamam   : Geri
+200045	: Yardım   : Hareket   : Tamam   : Geri
+200046	: Hareket   : Stili sıfırla   : Tamam   : Geri
+200047	: Hareket   : Karakter değiştir   : Stili sıfırla   : Tamam   : Geri
+200048	: Hareket   : Hızlı hareket   : Döndür   : Zoom   : Tamam   : Geri
+200049	: Hareket   : Hızlı hareket   : Döndür   : Zoom   : Giy   : Geri
+200050	: Hareket   : Seç   : Geri
+200051	: Hareket   : Sayfa   : Tamam   : Geri
+200052	: Yardım   : Ayarlar   : Tam ekran   : Hızlı hareket   : Taşı   : Seç   : Zoom   : Klibi izle   : Düzenleme menüsü   : Tamam
+200053	: Yardım   : Ayarlar   : Tam ekran   : Hızlı hareket   : Taşı   : Seç   : Zoom   : Klibi izle   : Düzenleme menüsü
+200054	: Yardım   : Ayarlar   : Ana ekran   : Çizgiler aç/kapat   : Hızlı hareket   : Taşı   : Seç   : Zoom   : Klibi izle   : Düzenleme menüsü   : Tamam
+200055	: Yardım   : Ayarlar   : Ana ekran   : Çizgiler aç/kapat   : Hızlı hareket   : Taşı   : Seç   : Zoom   : Klibi izle   : Düzenleme menüsü
+200056	: Hareket   : Tamam   : Geri
+200057	: Sekme   : Hareket   : Sayfa   : Ön dinleme   : Tamam   : Geri
+200058	: Yardım   : Hareket   : BPM/Ölçü   : Ön dinleme   : Metronom   : Tamam   : Geri
+200059	: Ön dinleme   : BPM ölç   : Geri
+200060	: Hareket   : Tamam   : Geri
+200061	: Hareket   : Tamam   : Geri
+200062	: Ayarla   : Tamam/Klavye   : Geri
+200063	: Seç   : Hızlı hareket   : Tamam/Renk   : Geri
+200064	: Hareket   : Ayarla   : Tamam   : Geri
+200065	: Hareket   : Ayarla   : Tamam   : Geri
+200066	: Hareket   : Ayarla   : Tamam   : Geri
+200067	: Hareket   : Kategori   : Palete ekle   : Sayfa   : Tamam   : Geri
+200068	: Hareket   : Kategori   : Paleti düzenle   : Sayfa   : Tamam   : Geri
+200069	: Yardım   : Hareket   : Ayarla   : Görünümü taşı   : Karakteri taşı   : Tamam/Klavye   : Geri
+200070	: Yardım   : Hareket   : Kategori   : Görünümü taşı   : Zoom   : Ön dinleme   : Palete ekle   : Sayfa   : Tamam   : Geri
+200071	: Yardım   : Hareket   : Kategori   : Görünümü taşı   : Zoom   : Ön dinleme   : Paleti düzenle   : Sayfa   : Tamam   : Geri
+200072	: Hareket   : Ayarla   : Geçişler kapalı   : Görünümü taşı   : Zoom   : Ön dinleme   : Tamam/Klavye   : Geri
+200073	: Hareket   : Kategori   : Görünümü taşı   : Zoom   : Ön dinleme   : Sayfa   : Tamam   : Geri
+200074	: Hareket   : Kategori   : Palete ekle   : Sayfa   : Tamam   : Geri
+200075	: Hareket   : Kategori   : Paleti düzenle   : Sayfa   : Tamam   : Geri
+200076	: Hareket   : Ayarla   : Geçişler kapalı   : Ön dinleme   : Tamam/Klavye   : Geri
+200077	: Seç   : Sayfa   : Tamam   : Geri
+200078	: Hareket   : Kategori   : Palete ekle   : Sayfa   : Tamam   : Geri
+200079	: Hareket   : Kategori   : Paleti düzenle   : Sayfa   : Tamam   : Geri
+200080	: Ayarla   : Geçişler kapalı   : Ön dinleme   : Tamam/Klavye   : Geri
+200081	: Hareket   : Ayarla   : Geçişler kapalı   : Ön dinleme   : Tamam/Klavye   : Geri
+200082	: Hareket   : Kategori   : Görünümü taşı   : Zoom   : Palete ekle   : Sayfa   : Tamam   : Geri
+200083	: Hareket   : Kategori   : Görünümü taşı   : Zoom   : Paleti düzenle   : Sayfa   : Tamam   : Geri
+200084	: Hareket   : Ayarla   : Geçişler kapalı   : Görünümü taşı   : Zoom   : Ön dinleme   : Tamam/Klavye   : Geri
+200085	: Hareket   : Kategori   : Palete ekle   : Sayfa   : Tamam   : Geri
+200086	: Hareket   : Kategori   : Paleti düzenle   : Sayfa   : Tamam   : Geri
+200087	: Hareket   : Ayarla   : Geçişler kapalı   : Ön dinleme   : Tamam/Klavye   : Geri
+200088	: Hareket   : Kategori   : Sayfa   : Tamam   : Geri
+200089	: Hareket   : Ön dinleme   : Sayfa   : Tamam   : Geri
+200090	: Hareket   : Kategori   : Ön dinleme   : Palete ekle   : Sayfa   : Tamam   : Geri
+200091	: Hareket   : Kategori   : Ön dinleme   : Paleti düzenle   : Sayfa   : Tamam   : Geri
+200092	: Yardım   : Hareket   : Ayarla   /: Kamerayı taşı   +/: Kamera ve odak   +/: Odağı taşı   : Ön dinleme   : Tamam/Klavye   : Geri
+200093	: Hareket   : Ayarla   : Tamam   : Geri
+200094	: Ayarla   : Sıfırla   : Deseni değiştir   : Tamam   : Geri
+200095	: Hareket   : Kategori   : Ön dinleme   : Palete ekle   : Sayfa   : Tamam   : Geri
+200096	: Hareket   : Kategori   : Ön dinleme   : Paleti düzenle   : Sayfa   : Tamam   : Geri
+200097	: Hareket   : Ayarla   : Ön dinleme   : Tamam/Klavye   : Geri
+200098	: Hareket   : Kategori   : Ön dinleme   : Palete ekle   : Sayfa   : Tamam   : Geri
+200099	: Hareket   : Kategori   : Ön dinleme   : Paleti düzenle   : Sayfa   : Tamam   : Geri
+200100	: Hareket   : Ayarla   : Ön dinleme   : Tamam/Klavye   : Geri
+200101	: Hareket   : Sayfa   : Tamam   : Geri
+200102	: Hareket   : Tamam   : Geri
+200103	: Hareket   : Tamam   : Geri
+200104	: Hareket   : Tamam   : Geri
+200105	: Hareket   : Ayarla   : Ön dinleme   : Metronom   : Tamam/Klavye   : Geri
+200106	: Hareket   : Ayarla   : Tamam   : Geri
+200107	: Yardım   : Hareket   : Tamam   : Geri
+200108	: Hareket   : Tamam   : Geri
+200109	: Hareket   : Tamam   : Geri
+200110	: Hareket   : Hızlı hareket   : Tamam   : Geri
+200111	: Hareket   : Tamam   : Geri
+200112	: Nota   : Çift nota   ＋: Uzun nota   : Scratch   : Çift scratch   ＋: Scratch zinciri   : Geri
+200113	: Nota   : Çift nota   ＋: Uzun nota   : Flick   : Çift flick   ＋: Flick zinciri   : Geri
+200114	: Nota   +: Uzun nota   : Scratch   ＋/: Scratch zinciri   ＋: Klibi izle   : Hareket   : Hızlı hareket   : Geri
+200115	: Nota   +: Uzun nota   : Flick   ＋/: Flick zinciri   ＋: Klibi izle   : Hareket   : Hızlı hareket   : Geri
+200116	: Hareket   : Tamam   : Geri
+200117	: Taşı   : Hareket   : Tamam   : Geri
+200118	: Hareket   : Taşı   : Sayfa   : Tamam   : Geri
+200119	: Konum/Yol   : Taşı   : Hızlı hareket   : Düzenleme menüsü   : Klibi izle   : Tamam   : Geri
+200120	: Konum/Yol   : Konumu değiştir   +: Konuma ince ayar   : Tamam   : Geri
+200121	: Konum/Yol   : Yolu ayarla   +: Yola ince ayar   :Son yolu kopyala   : Tamam   : Geri
+200122	: Hareket   : Hızlı hareket   : Tamam   : Geri
+200123	: Hareket   : Hızlı hareket   : Tamam   : Geri
+200124	: Yardım   : Hareket   : Tamam   : Geri
+200125	: Hareket   : Tuş sesi   : Tamam   : Kapat
+200126	: Hareket   : Scratch sesi   : Tamam   : Kapat
+200127	: Hareket   : Flick sesi   : Tamam   : Kapat
+200128	: Hareket   : Ayarla   : Sayfa   : Tamam   : Kapat
+200129	: Hareket   : Tamam   : Geri
+200130	: Çık   : Konumu sıfırla
+200131	: Hareket   : Sayfa   : Ön dinleme   /: Kamerayı taşı   : Tamam   : Geri
+200132	: Hareket   : Ön dinleme   : Metronom   : Tamam   : Geri
+200133	: Hareket   : Ön dinleme   : Metronom   : Tamam   : Geri
+200134	: Geri
+200135	: Tamam   : Geri
+200136	: Yardım   : Sayfa   : Hareket   : Tamam   : Geri
+200137	: Yardım   : Tamam   : Geri
+200138	: Hareket   : Sayfa   : Tamam   : Geri
+200139	: Hareket   : Tamam   : Geri
+200140	: Hareket   : Sayfa   : Sıralama: göster/gizle   : Yenile   : Tamam   : Geri
+200141	: Hareket   : Haftalık/Toplam   : Sayfa   : Tamam   : Geri
+200142	: Hareket   : Tamam   : Geri
+200143	: Hareket   : Ses   : Ön dinleme   : Varsayılan   : Geri
+200144	: Hareket   : Değiştir   : Varsayılan   : Geri
+200145	: Hareket   : Varsayılan   : Tamam   : Geri
+200146	: Kapat   : Devam   : Geri
+200147	: Devam   : Geri
+200148	: Yardım   : Görünümü taşı   : Zoom   : Kamera değiştir   : Menüyü aç   : Etkileşim modu   : Geri
+200149	: Yardım   : Menüyü aç   : Geri
+200150	: Hareket   : Tamam   : Geri
+200151	: Hareket   : Tamam   : Geri
+200152	: Geri
+200153	: Saati değiştir   : Tamam   : Geri
+200154	: Alarm türü   : Hareket   : Sayfa   : Ön dinleme   : Tamam   : Geri
+200155	: Yardım   : Tümü aç/kapat   : Hareket   : Sayfa   : Seçim menüsü   : İşaretle/kaldır   : Tamam   : Geri
+200156	: Hareket   : Tamam   : Geri
+200157	: Serbest hareket   : Taşı   : Seç   : Zoom   : Yapıştır   : Geri
+200158	: Yardım   : Hareket   : Tamam   : Geri
+200159	: Hareket   : Tamam   : Geri
+200160	: Hareket   : Tamam   : Geri
+200161	: Parça değiştir   : Geri
+200162	: Hareket   : Sayfa   : Geri
+200163	: Hareket   : Tamam   : Geri
+200164	: Hareket   : Sayfa   : Tamam   : Geri
+200165	: Hareket   : Profil menüsü   : Tamam   : Geri
+200166	: Profil değiştir   : Bilgileri değiştir   : Geri
+200167	: Hareket   : Sayfa   : Geri
+200168	: Hareket   : Tamam   : Geri
+200169	: Yardım   : Sekme   : Hareket   : Sayfa   : Tamam   : Geri
+200170	: Hareket   : Sayfa   : Tamam   : Geri
+200171	: Hareket   : Sayfa   : Tamam   : Geri
+200172	: Değiştir   : Hareket   : Ön dinleme   : Tamam   : Geri
+200173	: Hareket   : Sayfa   : Ön dinleme   : Tamam   : Geri
+200174	: Hareket   : Sayfa   : Tamam   : Geri
+200175	: Hareket   : Sayfa   : Tamam   : Geri
+200176	: Hareket   : Tamam   : Geri
+200177	: Hareket   : Tamam   : Geri
+200178	: Hareket   : Döndür   : Tamam   : Geri
+200179	: Hareket   : Döndür   : Tamam   : Geri
+200180	: Hareket   : Tamam   : Geri
+200181	: Hareket   : Döndür   : Tamam   : Geri
+200182	: Hareket   : Tamam   : Geri
+200183	: Eşya seç   : Tamam   : Geri
+200184	: Eşya seç   : Tamam   : Geri
+200185	: Konumu değiştir   : Hepsini çıkar   : Koy/Değiştir   : Geri
+200186	: Konumu değiştir   : Hepsini çıkar   : Koy/Değiştir   : Geri
+200187	: Konumu değiştir   : Hepsini çıkar   : Koy/Değiştir   : Geri
+200188	: Hareket   : Hızlı hareket   : Ön dinleme   : Tamam   : Geri
+200189	: Küçük resim yap   : Küçük resmi sil   : Geri
+200190	: Hareket   : Sayfa   : Tamam   : Geri
+200191	: Yardım   : Sekme   : Hareket   : Sayfa   : Geri
+200192	: Hareket   : Sayfa   : Tamam   : Geri
+200193	: Ses kaynağını düzenle   : Sekme   : Hareket   : Sayfa   : Ön dinleme   : Tamam
+200194	: Ses kaynağını düzenle   : Sekme   : Hareket   : Sayfa   : Ön dinleme   : Tamam
+200195	: Karakter değiştir   : Hareket   : Ayarla   : Menüyü taşı   : Kapat
+200196	: Menüyü göster   : Karakter değiştir   : Hareket   : Ayarla   : Menüyü taşı   : Kapat
+200197	: Hareket   : Tamam   : Geri
+200198	: Hareket   : Sayfa   : Tekrar ara   : Ayrıntılar   : Tamam   : Geri
+200199	: Hareket   : Sayfa   : Tamam   : Geri
+200200	: Hareket   : Sayfa   : Tekrar ara   : Karakter seç   : Tamam   : Geri
+200201	: Hareket   : Sayfa   : Profil menüsü   : Tamam   : Geri
+200202	: Hareket   : Değiştir   : Tamam   : Geri
+200203	: Yardım   : Görünümü taşı   : Kamera değiştir   : Menüyü aç   : Etkileşim modu   : Geri
+200204	: Hareket   : Sayfa   : Ayrıntılar   : Tamam   : Geri
+200205	: Hareket   : Sayfa   : Tamam   : Geri
+200206	: Hareket   : Tamam   : Geri
+200207	: Hareket   : Sayfa   : Tamam   : Geri
+300000	: Yardım   : Hareket   : Zorluk   : Sayfa   : Ön dinleme   : Sırala   : Tamam   : Geri
+300001	: Hareket   : Tamam   /: Kapat
+300002	: Yardım   : Hareket   : Sekme   : Sayfa   : Tamam   : Geri
+300003	: Ses kaynağını düzenle   : Sekme   : Hareket   : Sayfa   : Ön dinleme   : Tamam   : Geri
+300004	: Ses kaynağını düzenle   : Sekme   : Hareket   : Sayfa   : Ön dinleme   : Tamam   : Geri
+300005	: Ses kaynağını düzenle   : Sekme   : Hareket   : Sayfa   : Ön dinleme   : Tamam
+300006	: Ses kaynağını düzenle   : Sekme   : Hareket   : Sayfa   : Ön dinleme  : Tamam
+300007	: Hareket   : Hızlı hareket   : Döndür   : Önizleme   : Tamam   : Geri
+300008	: Hareket   : Hızlı hareket   : Döndür   : Zoom   : Önizleme   : Tamam   : Geri
+300009	: Hareket   : Hızlı hareket   : Tamam   : Geri
+300010	: Hareket   : Hızlı hareket   : Önizleme   : Tamam   : Geri
+300011	: Hareket   : Hızlı hareket   : Döndür   : Zoom   : Tamam   : Geri
+300012	: Hareket   : Hızlı hareket   : Döndür   : Zoom   : Giy   : Geri
+300013	: Hareket   : Sayfa   : Tamam   : Geri
+300014	: Hareket   : Sayfa   : Tamam   : Geri
+300015	: Hareket   : Sayfa   : Tamam   : Geri
+300016	: Hareket   : Sayfa   : Geri
+300017	: Yardım   : Sekme   : Hareket   : Sayfa   : Tamam   : Geri
+300018	: Alarm türü   : Hareket   +/: Hızlı hareket   : Ön dinleme   : Tamam   : Geri
+300019	: Yardım   : Tümü aç/kapat   : Hareket   : Sayfa   : Seçim menüsü   : İşaretle/kaldır   : Tamam   : Geri
+300020	: Hareket   : Sayfa   : Geri
+300021	: Yardım   : Hareket   +/: Hızlı hareket   : Tamam   : Geri
+300022	: Hareket   +/: Hızlı hareket   : Tamam   : Geri
+300023	: Değiştir   : Hareket   +/: Hızlı hareket   : Ön dinleme   : Tamam   : Geri
+300024	: Sekme   : Hareket   ＋/: Hızlı hareket   : Ön dinleme   : Tamam   : Geri
+300025	: Hareket   +/: Hızlı hareket   : Tamam   : Geri
+300026	: Hareket   +/: Hızlı hareket   : Tamam   : Geri
+300027	: Yardım   : Yardım   : Karakter değiştir   : Fotoğraf çek   : Karakteri taşı   : Döndür/Zoom   : Eksen/Eğim   : Menü   : Konumu sıfırla   : Geri
+300028	: Karakter değiştir   : Hareket   : Menüyü taşı   : Tamam   : Kapat
+300029	: Hareket   : Sayfa   : Ön dinleme   : Tamam   : Geri
+300030	: Sekme   : Hareket   : Sayfa   : Ön dinleme   : Tamam   : Geri
+300031	: Hareket   : Sayfa   : Ön dinleme   /: Kamerayı taşı   : Tamam   : Geri
+300032	: Hareket   : Tamam   : Geri
+300033	: Seç   : Hızlı hareket   : Tamam/Renk   : Geri
+300034	: Yardım   : Hareket   : Ayarla   : Görünümü taşı   : Karakteri taşı   : Tamam/Klavye   : Geri
+300035	: Hareket   : Kategori   : Görünümü taşı   : Zoom   : Ön dinleme   : Sayfa   : Tamam   : Geri
+300036	: Seç   : Sayfa   : Tamam   : Geri
+300037	: Hareket   : Kategori   : Sayfa   : Tamam   : Geri
+300038	: Hareket   : Ayarla   : Tamam   : Geri
+300039	: Hareket   : Tamam   : Geri
+300040	: Hareket   : Tamam   : Geri
+300041	: Hareket   : Hızlı hareket   : Tamam   : Geri
+300042	: Hareket   : Hızlı hareket   : Klibi izle   : Tamam   : Geri
+300043	: Hareket   : Hızlı hareket   : Klibi izle   : Tamam   : Geri
+300044	: Hareket   : Sayfa   : Tamam   : Geri
+300045	: Hareket   : Sayfa   : Tamam   : Geri
+300046	: Hareket   : Hızlı hareket   : Tamam   : Geri
+300047	: Taşı   : Hızlı hareket   : Hareket   : Sayfa   : Tamam   : Geri
+300048	: Konum/Yol   : Taşı   : Hızlı hareket   : Düzenleme menüsü   : Klibi izle   : Tamam   : Geri
+300049	: Hareket   : Hızlı hareket   : Tamam   : Geri
+300050	: Hareket   : Hızlı hareket   : Tamam   : Geri
+300051	: Hareket   : Sayfa   : Ayarla   : Tamam   : Geri
+300052	: Hareket   : Hızlı hareket   : Tamam   : Geri
+300053	: Yardım   : Eli hareket ettir   : Arka yüz   : Dokun   : Menüyü aç   : Geri
+300054	: Hareket   : Tamam   : Geri
+300055	: Hareket   : Döndür   : Tamam   : Geri
+300056	: Hareket   : Döndür   : Tamam   : Geri
+300057	: Hareket   : Tamam   : Geri
+300058	: Hareket   : Döndür   : Tamam   : Geri
+300059	: Karakter değiştir   : Hareket   : Ayarla   : Menüyü taşı   : Tamam   : Kapat
+300060	: Menüyü göster   : Karakter değiştir   : Hareket   : Ayarla   : Menüyü taşı   : Kapat
+300061	: Yardım   : Sekme   : Hareket   : Sayfa   : Düzenleme menüsü   : Tamam   : Geri
+300062	: Hareket   : Sayfa   : Tamam   : Geri
+1000000	Ana menüye dönülsün mü?
+1000001	DIVA Room'a dönülsün mü?
+1000002	Eğitim oynansın mı?
+1000003	Oynamak istediğin\neğitimi seç.
+1000004	Bu şarkı oynansın mı?
+1000005	Bu şarkının klibi\nizlensin mi?
+1000006	Şarkı seçimine dönülsün mü?
+1000007	Başlık ekranına dönülsün mü?
+1000008	Başlık ekranına dönülsün mü?\nKaydedilmemiş veriler kaybolur.
+1000009	Edit Mode'dan çıkıyorsun.\nKaydedilmemiş değişiklikler kaybolur.\nDevam edilsin mi?
+1000010	Stil menüsüne gidilsin mi?
+1000012	Bu şarkı oynansın mı?
+1000020	Portre modundan çıkılsın mı?
+1000021	Fotoğraf stüdyosundan çıkılsın mı?
+1000022	Stil menüsüne gidilsin mi?
+1000023	Konum sıfırlansın mı?
+1000024	Bu ayar silinsin mi?
+1000025	Mini oyun bitirilsin mi?
+1000026	Bir el daha?
+1000027	Satın alınsın mı?\n"%s"\nFiyat: %d Diva Points
+1000028	Alışverişin için teşekkürler!
+1000029	Diva Points yetmiyor!
+1000030	Şu anda satışta skin yok.
+1000031	Portre moduna dönülsün mü?
+1000032	Fotoğraf stüdyosuna dönülsün mü?
+1000034	Live Studio'ya dönülsün mü?
+1000035	[Önerilen şarkı]\n\nGökkuşağı renkli şarkılar bizim\nönerimiz. Bunları bitirince her\nzamankinden çok Diva Points\nkazanırsın. Bonus tek seferlik!
+1000037	Hiç Edit yok. Ritim oyunu\nmenüsüne dönülüyor.
+1000038	Düzenlenecek bir şey yok.
+1000039	Favorilere ekle
+1000040	Yeniden adlandır
+1000041	Favoriyi sil
+1000042	Sırayı değiştir
+1000043	Yeniden adlandırılsın mı?
+1000044	Favori silinsin mi?
+1000045	Sıra değiştirilsin mi?
+1000046	Favorilere eklensin mi?
+1000047	Favorilere eklendi.
+1000048	Favorilere eklenemedi.
+1000049	Mağazaya gidilsin mi?
+1000050	Bu modüle eşya takılamaz.
+1000051	Bu modül DIVA Room'da kullanılamaz.
+1000052	Tüm eşyalar çıkarılsın mı?
+1000053	Metin girilemedi.
+1000054	Stil menüsüne dönülsün mü?
+1000055	Yüklenecek bir şey yok.
+1000056	Düzenlemeye dönülsün mü?
+1000057	Bu favori yüklensin mi?
+1000058	Bu favorinin üzerine yazılsın mı?
+1000059	Başka karakterlerin\nfavorileri yüklenemez.
+1000060	Zaten favorilerde.
+1000061	Değişiklikler atılsın mı?
+1000062	Palete eklensin mi?
+1000063	Paleti adlandır
+1000064	Paleti sil
+1000065	Palet yeniden adlandırılsın mı?
+1000066	Palet silinsin mi?
+1000067	Yeni sistem verisi oluşturulsun mu?\n"Hatsune Miku: Project DIVA F 2nd"
+1000068	Oyun otomatik kayıt yapabilir.\nOtomatik kayıt açılsın mı?\n\n* Sonradan Diğer menüsünden değişir.\n* Edit Mode otomatik kaydedilmez.
+1000071	Klip sığmıyor. Modülleri değiştir.
+1000072	Önceki modül kullanılsın mı?
+1000073	Önerilen modül kullanılsın mı?
+1000074	Varsayılan modül kullanılsın mı?
+1000075	Değişiklikler atılsın mı?
+1000076	Bu unvan henüz sende yok.
+1000077	Profil kilitli, silinemez.
+1000078	Bu profil silinsin mi?
+1000081	Bazı televizyonlarda ekran boyutunu\nayarlamak gerekir. Kırmızı çerçevenin\ntamamı görünmeli.\nBu ayar Diğer menüsünde de var.
+1000082	Açılabilecekler gösterilsin mi?
+1000085	Yeni şarkı "%s"\nartık oynanabilir.
+1000086	"%s" eğitimi artık oynanabilir.
+1000087	"%s" modülü\nmağazaya geldi!
+1000088	"%s" eşyası\nmağazaya geldi!
+1000089	Artık buraya da girebilirsin: DIVA Room, %s.
+1000090	"%s" oda teması\nmağazaya geldi.
+1000091	"%s" mobilyası\nmağazaya geldi.
+1000092	"%s" oda eşyası\nmağazaya geldi.
+1000093	"%s" hediyesi\nmağazaya geldi.
+1000094	"%s" şarkısı\nartık Live Studio'da.
+1000096	"%s" skini\nmağazaya geldi.
+1000097	Yeni unvanın:\n"%s".
+1000105	Kaydedildi.
+1000110	Sistem verisi silindi. Cross-Save ve\notomatik kayıt kapalı. Açmak için\n"Diğer" menüsündeki "Kaydet" ile\nkayıt yap.
+1000112	Kaydedilemiyor: sistem verisi için gereken\nüç yuva oluşturulamadı.
+1000113	Kayıt kontrol ediliyor...
+1000114	Parça bulunamadı. Listeden çıkarılacak.
+1000118	Kayıt bulunamadı.
+1100009	Geri
+1100048	Bu veriler silindi.
+1100049	Editi kaydet
+1100050	Editi sil
+1100051	Sil
+1100052	Veriler alınamadı.
+1100053	(Silindi)
+1100064	Edit siliniyor...
+1100065	Edit silinemedi.
+1100067	Edit\nsilindi.
+1100068	Sistem verisi kaydedilmeli. Devam edilsin mi?
+1100124	Sistem verisi kaydedilecek.\nDevam edilsin mi?
+1100138	Bu veriler silinsin mi?
+1100139	Üzerine yazılsın mı?
+1100140	Metin girilemedi.
+1100141	Şarkı içe aktarmak\niçin fazla büyük.
+1100142	Yeterli yer yok!
+1200000	Son konum\nkopyalansın mı?
+1200001	Kamera açısı\nsıfırlansın mı?
+1200002	Animasyon ayarları da değişir.
+1200003	Karakterde çalgı varken\nanimasyon silinemez.
+1200004	Karakterde çalgı varken\nanimasyon kopyalanamaz.
+1200005	Karakterde çalgı varken\nanimasyon taşınamaz.
+1200006	Karakterde çalgı varken\nanimasyon düzenlenemez.
+1200007	Karakterde çalgı varken\nanimasyon seçilemez.
+1200008	Editin kopyalanacağı yeri seç.
+1200009	Edit yüklendi.
+1200010	Kopyalanamadı.
+1200011	Kopyalama iptal edildi.
+1200012	Yüklenemedi.
+1200013	Yükleme iptal edildi.
+1200014	Silinemedi.
+1200015	Silme iptal edildi.
+1200016	Bu Edit şifreli.\nŞifreyi gir.\nMenüye dönmek için\n tuşuna bas.
+1200017	Şifre yanlış!\nMenüye dönmek için\n tuşuna bas.
+1200018	Şifre yanlış!\nDüzenleme menüsüne dönülüyor.
+1200019	Bu Edit şifreli.\nŞifreyi gir.\nAyarlara dönmek için\n tuşuna bas.
+1200020	Şifre yanlış!\nAyarlara dönmek için\n tuşuna bas.
+1200021	Şifre yanlış!\nAyarlara dönülüyor.
+1200022	Şifre doğru
+1200023	 şarkıyı başlatır.\nRitme uyarak  tuşuna bas:\n30 saniye sonra ortalama\nBPM görünür.
+1200024	Bu ölçüden sonraki notalar silinir ve\ngerçek zamanlı giriş başlar.\nBPM doğru değilse şarkı ile notalar\nbirbirinden kayabilir.\nDikkat: gerçek zamanlı değişiklikler\ndüzenleme menüsündeki "Geri al" ile\ngeri alınamaz.
+1200025	Döngüdeki notalar silinir ve\ngerçek zamanlı giriş başlar.\nBPM doğru değilse şarkı ile notalar\nbirbirinden kayabilir.\nDikkat: gerçek zamanlı değişiklikler\ndüzenleme menüsündeki "Geri al" ile\ngeri alınamaz.
+1200026	Daha fazla\nnota sığmıyor.
+1200027	Daha fazla Technical Zone\nsığmıyor. Önce birini sil.
+1200028	Buraya Technical Zone konamaz:\nbaşka birine çok yakın.
+1200030	Gereken parçaları henüz almadığın\niçin bazı veriler değiştirildi.
+1200031	Klip sığmıyor. Başka\nmodül veya sahne seç.
+1200032	Veri bulunamadı.
+1200033	Döngü çok kısa.
+1200034	Başlangıcı belirle.
+1200035	Bitişi belirle.
+1200036	Aralığı belirle.
+1200037	Süreyi değiştir.
+1200038	Daha fazla söz sığmıyor.
+1200039	Klip çok büyük. Biraz küçült.
+1200040	Editin kaydedilmemiş tüm verilerinin\nüzerine yazılacak. Devam edilsin mi?
+1200041	Sadece var olan notalar\neklenecek. Devam edilsin mi?
+1200042	Döngü ayarlı değil.  tuşuna\nbas ve menüden ayarla.
+1200043	Döngü çok kısa. En az\nbir dörtlük olmalı.
+1200044	Düzenleme modunu seç\nİkisinde de aynı şeyler düzenlenir.
+1200045	Aralığı seç ve  tuşuna bas.
+1200046	Aralığı seç ve\n tuşuna bas.
+1200052	Küçük resmin üzerine\nyazılacak. Devam edilsin mi?
+1200053	Küçük resim hazır.\nAyarlarda "Şarkı bilgileri"\naltında görebilirsin.
+1200054	Küçük resim silinecek.\nDevam edilsin mi?
+1200055	Düzenlenecek aralığı belirle.
+1200056	Triole buraya sığmıyor.\nBaşka yer seç.
+1200057	Nota silinemiyor.\n\nYandaki notaları, zincirdeki notalar\narasında en çok 4 vuruş olacak\nşekilde değiştirip tekrar dene.
+1200058	Ses kaynağı
+1200059	Ses kaynağı bilgisi yok.\nDüzenleme ayarlarınden gir.
+1200060	Gereken parça sende\nolmadığı için Editin\nşarkısı değiştirildi.
+1200061	Gerçek boy
+1200062	Eşit boy
+1200063	: Nota ekle
+1200064	: Geri
+1300002	Kilit listesi hakkında.
+1300003	Edit oyunu hakkında.
+1300008	Karakterlerin\nistekleri hakkında.
+1300010	Karakterlerle\netkileşim hakkında.
+1300016	Düzenleme ana\nekranı hakkında.
+1300017	Kolay mod hakkında.
+1300018	Mikudayo hakkında.
+1300019	Stiller hakkında.
+1300020	Karakterlerin yeri hakkında.
+1300021	Animasyonlar hakkında.
+1300022	Kameralar hakkında.
+1300023	Notalar hakkında.
+1300024	Düzenleme ayarları\nhakkında.
+1300026	Portreler hakkında.
+1300027	Fotoğraf stüdyosu\nhakkında.
+1300028	Şarkı seçimi hakkında.
+1300030	Live Studio hakkında.
+1400000	Oda yeniden düzenlensin mi?
+1400001	Stil menüsüne gidilsin mi?
+1400002	Skeçler izlensin mi?
+1400003	Hediye seçilsin mi?
+1400004	Skeç koleksiyonu açılsın mı?
+1400005	Gidilsin mi: %s?
+1400006	Kullanılsın mı: %s?
+1400007	Mağazaya gidilsin mi?
+1400008	Mağazaya gidilsin mi?
+1400009	Hediye edilsin mi: %s?\nKime: %s
+1400010	Çıkılsın mı: %s?
+1400011	Değiştirilsin mi: %s?
+1400012	Bir oyun oynayalım mı?
+1400013	Zaten bu odadasın.
+1400014	Buraya henüz giremezsin.
+1400015	Bu alet henüz kullanılamıyor.
+1400016	Yerdeki tüm eşyalar\nkaldırılsın mı?
+1400017	Raftaki tüm eşyalar\nkaldırılsın mı?
+1400018	Duvardaki tüm eşyalar\nkaldırılsın mı?
+1400019	Zaten 22 eşyan var.\nDaha fazlası sığmaz.
+1400020	Resim monitöre kondu.
+1400021	Yüklenemedi. 256x256 ile\n1920x1080 piksel arasında, en çok\n10 MB'lık bir JPG veya PNG seç.
+1400022	Yüklenemedi.
+1400023	İsteği yerine getirilsin mi?
+1400024	Şu an hediye için pek uygun değil gibi...
+1400025	karakter
+1500000	Televizyon kapatılsın mı?
+1500001	Çalma listesi silinsin mi?
+1500002	Parça silinsin mi?
+1500003	Çalmaya başlansın mı?
+1500006	İptal
+1500007	Yeterli yer yok.\nListede yer aç.
+1600000	Yüklenemedi. 256x256 ile\n1920x1080 piksel arasında, en çok\n10 MB'lık bir JPG veya PNG seç.
+1600001	Yüklenemedi.
+1600002	Yeni arka plan seçilsin mi?
+1600004	2D çizimler
+1600005	Arka planı sıfırla
+1600006	Resim kaydedilemedi. Biraz yer aç.
+1600007	Resim kaydedilemedi.
+1700000	Başka bir kullanıcının kaydı kullanılamaz.
+1700001	Yeterli boş alan yok.
+1700007	Kaydetme durdurulsun mu?
+1700008	Yükleme durdurulsun mu?
+1700009	Silme durdurulsun mu?
+1700010	Kaydedilemedi.\nKaydetme durdurulsun mu?
+1700011	Yüklenemedi.\nYükleme durdurulsun mu?
+1700012	Silinemedi.\nSilme durdurulsun mu?
+1700013	Kaydedilemedi:\n%s.\nKaydetme durdurulsun mu?
+1700014	Yüklenemedi:\n%s.\nYükleme durdurulsun mu?
+1800000	Oyun kurulacak.\nEn az %lldMB boş alan\ngerekli. Devam edilsin mi?
+1800001	Kurulum iptal edilsin mi?
+1800002	Kurulum tamamlandı.
+1800003	Kurulum iptal ediliyor. Lütfen bekle.
+1800004	Kuruluyor. PlayStation®3'ü kapatma.
+1800005	Yaklaşık %d dk kaldı...
+1800006	Yaklaşık %d sn kaldı...
+1800007	Oyun kurulamadı.
+1800008	Oyun zaten kurulu.
+2000000	Ritim oyunundaki\n\ntuş sesleri.
+2000001	Arka plan\n\nmüziğinin sesi.
+2000002	Ses efektlerinin sesi.
+2000006	Notaları televizyonun\n\ngecikmesine göre ayarlar.
+2000007	Nota kaçırınca (MISS)\n\nvokal duyulsun mu?
+2000008	Scratch hassasiyeti.
+2000009	Flick hassasiyeti.
+2000011	Otomatik kaydı\n\naçar veya kapatır.
+2000012	İlerlemeni kaydeder.
+2000013	★Oyunu yükle
+2000014	★Oyunu sil
+2000015	Başlık ekranına döner.
+2000016	Notaları televizyonun\n\ngecikmesine göre\n\nayarlar. Sadece Edit\n\noyunu için geçerli.
+2000017	Ekran boyutunu ayarlar.
+2000018	Kliplerde ve Live\n\nStudio'da 3D.
+2000019	3D görüntünün derinliği.
+2000020	3D görüntünün ekrandan\n\nne kadar taşacağı.
+2000021	Kliplerde ve Live Studio'da\n\n3D. 3D televizyon gerekir.
+2000022	3D görüntünün derinliği.\n\n3D televizyon gerekir.
+2000023	3D görüntünün ekrandan\n\nne kadar taşacağı. 3D\n\ntelevizyon gerekir.
+2000024	Oyun ve şarkı sözü ayarları:\n\nJaponca romaji veya İngilizce.
+2000025	Ses ayarları.
+2000026	Görüntü ayarları.
+2000027	Ritim oyununda notalara\n\nbasma zamanını ayarlar.
+2000028	Oyun verilerini\n\nPlayStation®3'e kurar.
+2000030	Güvenli alanı ayarlar.
+2000031	Kalibrasyon başlasın mı?
+2000032	Ekrandan yavaşça üç nota geçecek.\n\nHer biri hedefe varınca  tuşuna bas.
+2000033	Ritim oyununun gecikmesi hesaplandı. Üç\nnotaya da vurduysan ayar doğru demektir.
+2000034	Tuş kalibrasyonu
+2000035	Yeniden
+2000036	Uygula
+2000037	Başarılı bir Chance\n\nTime'daki ses düzeyi.
+2000038	Ritim oyununda scratch\n\nkontrolü. "Çubuk": sol\n\nve sağ çubuk.
+2000041	Sözler: İngilizce çeviri veya\n\nromaji ile Japonca. Bazı\n\nşarkıların çevirisi yok.
+2100011	Hepsini çıkar
+2100012	BAD/MISS yerine SAFE
+2100013	sayılır: enerji gitmez
+2100014	ama sonuç
+2100015	"SO CLOSE" olur.
+2100016	Enerjin bitince
+2100017	bu eşya onu bir kez
+2100018	sonuna kadar doldurur.
+2100020	COOL, GOOD ve SAFE
+2100021	almak
+2100022	kolaylaşır.
+2100024	Çift notalar ve
+2100025	çift yıldızlar
+2100026	çıkmaz.
+2100028	Çift notalar ve
+2100029	çift yıldızlar
+2100030	çıkmaz.
+2100032	☆ notalarına
+2100033	/// ile vurulur.
+2100036	☆ notalarına
+2100037	/ ile vurulur.
+2100040	Notalar her zamankinden
+2100041	daha geç belirir.
+2100044	GOOD ve SAFE enerji
+2100045	götürür, gösterge de
+2100046	ancak yarıya kadar
+2100047	dolar.
+2100048	Notalar her zamankinden
+2100049	hızlı gelir.
+2100052	Notalar ve hedefler her
+2100053	zamankinden küçüktür.
+2100056	Notalar rastgele
+2100057	yönlerden gelir.
+2100060	Seçili tüm eşyaları
+2100061	çıkarır.
+2200000	Sıralamadan\n\nEdit indirir.
+3000201	Bu menüde ritim oyununda açabileceğin\nmodülleri ve eşyaları görürsün.
+3000202	"Şarkıya özel" koşulları seçili şarkıyı\noynayarak yerine getirirsin. "Ortak"\nkoşullarda oynadığın bütün şarkılar sayılır.
+3000203	Adı beyazsa kilidi açılmış demektir. Gri\nolanların üstüne gel, koşulları görürsün.
+3000204	Bir eşyanın kilidini açınca üstündeki ve\naltındakilerin koşullarını da görürsün. Koşulları\nyerine getir, sonra mağazadan satın al!
+3000301	Edit menüsünde indirdiğin veya yaptığın bütün Editleri\noynarsın. Gereksizleri Edit Mode'dan silebilirsin.
+3000302	Bir Edite kalp koy, favorilere\ngirsin! Birini seç ve  tuşuna bas.
+3000303	"Favoriler" sekmesinde sadece\nişaretlediğin şarkılar görünür.
+3000401	Karakterlerin modüllerini ve ritim\noyununun skinini buradan değiştirirsin.\nMağazaya da uğra: bir sürü kıyafet var!
+3000402	Modüller karakter başına seçilir, rol menüsünde de\nkarakterlerin yerini değiştirebilirsin. Kilidi açınca\nşarkı için önerilen modülleri de kullanabilirsin!
+3000403	Bazı şarkılarda konuklar çıkar. Koşulları yerine\ngetirince onların modüllerini de değiştirebilirsin.
+3000404	Modülleri ve eşyaları seç, keyfine bak! \nstili sıfırlar. Modül menüsünde sevdiğin\nstilleri kaydedip yükleyebilirsin.
+3000701	DIVA Room'da Miku ve arkadaşları yaşıyor.
+3000702	 oda menüsünü açar. "Dekorasyon"da oda temasını\ndeğiştirir, mobilya ve eşya yerleştirirsin.
+3000703	Odadaki bazı eşyalar karakterin ilgisini çeker. Bu\nskeçlerin listesini menüdeki "Skeçler"de bulursun.
+3000704	"Hediyeler"de karaktere bir şey armağan\nedebilirsin! Tepkisi karaktere, hediyeye\nve onu kaç kez verdiğine göre değişir.
+3000705	"Aletler"de özel işlevli eşyalar var.
+3000706	Keyfi çok yerinde olan bir karakter senden bir şey\nisteyebilir. Başının üstünde özel bir simge belirince\netkileşim moduna geç ve ne istediğini öğren!
+3000707	İsteğini yerine getirmek dostluğu\ngüçlendirir, o yüzden kulak kesil!
+3000801	Keyfi çok yerinde olan bir karakter senden\nbir şey isteyebilir. Özel bir simge belirince\netkileşim moduna geç ve ne istediğini öğren!
+3000802	İsteğini yerine getirmek dostluğu\ngüçlendirir, o yüzden kulak kesil!
+3000901	"Dekorasyon"da odayı gönlünce düzenlersin!\nBir eşya seç ve  ile yerleştir!
+3000902	"Takımı değiştir" bütün mobilyaları bir seferde\ndeğiştirir. Tabii mobilyan yoksa olmaz!
+3000903	Bir yer seç ve  tuşuna bas. Eşyaları değiştirebilir\nveya kaldırabilirsin. Hayal gücünü serbest bırak!
+3001101	Biraz müzik dinleyelim mi? Bir parça seç ve başlat!
+3001102	Çalma listesi kendi albümün gibidir.\n"Yeni liste"yi seç, solda belirsin.
+3001103	 ile listeyi seç: menüden düzenler,\nadını değiştirir, taşır veya silersin.
+3001104	Önce düzenlemeyi, sonra "Ekle"yi seç.\nOyunda klibi olan bir şarkıyı veya sistem\nbelleğindeki bir MP3'ü ekleyebilirsin.
+3001105	Sağdaki listede sırayı değiştirir, şarkı silersin.\n"Dolu" göstergesi yüzde 100 olunca başka şey\nsığmaz. Bu alan bütün listeler için ortaktır.
+3001106	Parça ekle ve dinle! Karışık veya tekrarlı çalabilirsin.\n"Oda" ayarı "ON" ise liste DIVA Room'da çalar.
+3001201	Klip izleyelim mi?\nBirini seç ve başlat!
+3001202	Kliplerden de liste yapabilir, sevdiklerini istediğin\nkadar izleyebilirsin. "Yeni liste"yi seç, solda belirsin.
+3001203	 ile listeyi seç: menüden düzenler,\nadını değiştirir, taşır veya silersin.
+3001204	Düzenlemeyi, sonra "Ekle"yi seç ve "Hatsune Miku:\nProject DIVA F 2nd"den bir şarkı ekle. Sağdaki menüde\nstili, bonus sahneyi ve sırayı değiştirir veya silersin.
+3001205	"Bonus sahne", bonus sahnenin görünüp\ngörünmeyeceğini belirler. Bütün listeler\nbirlikte sağ üstteki yüzde 100'ü aşamaz.
+3001206	Yeni listeni başlat! Karışık veya tekrarlı\nçalabilirsin. Modüller ritim oyunundakilerle aynı.\nYön tuşları şarkıyı değiştirir, START çıkar.
+3001301	Resimlere ve açılış videosuna buradan tam ekran bakarsın.
+3001302	 menüyü açar. Bir resmi odadaki monitöre koyabilir\nveya yükleme ekranları için resim seçebilirsin.
+3001303	 resmi yükleme ekranlarına ekler veya çıkarır.\nResmi DIVA Room'daki monitöre de koyabilirsin.
+3001304	Kendi resimlerini de gösterebilirsin:\nsistem belleğinden seç.
+3001305	Resim 256x256 ile 1920x1080 arasında, en çok\n10 MB'lık JPEG veya PNG olmalı. Progresif\nJPEG ve geçişmeli PNG çalışmaz. Kusura bakma!
+3001401	Şimdi ritim oyunu için kendi Editini yapacaksın! Klibi\nsen hazırlar, tuş ve ☆ notalarını sen yerleştirirsin.
+3001402	Temellerle başlayalım. "Yeni oluştur"u,\nsonra kolay modu (başlangıç için ideal!)\nveya normal modu (deneyimliler için!) seç.
+3001403	Müzik olarak ritim oyunundaki bir şarkıyı veya\nsistem belleğindeki bir MP3'ü kullanırsın.\nVideo Track ve MP3 sekmelerine bak.
+3001404	Sonra BPM'i ve ölçüyü ayarla. Ritim oyunu\nşarkılarında değerler zaten doğrudur.\nMP3'lerde kendin ayarlaman gerekir.
+3001405	Ardından klibin sahnesini seç. Dert etme! BPM, ölçü,\nmodüller ve sahne sonradan da değiştirilebilir.
+3001406	Sıra modüllerde ve eşyalarda. Bir Editte en çok üç\nkarakter olabilir. Stil hazır mı? O zaman başlayalım!
+3001407	Bu, düzenleme ekranı. Her biri farklı şeyleri\nayarlayan satırlara ayrılır. Yukarı ve aşağı satır\nseçer, sola ve sağa zaman çizelgesini kaydırır.
+3001408	Zaman çizelgesinde karakterlerin yerini, animasyonlarını\nve ifadelerini ayarlar, kamerayı yönetirsin. Arka planı\ndeğiştirebilir, efekt ve söz ekleyebilirsin.
+3001409	"Notalar" satırında ritim oyununun notalarını ve\nzamanlarını, bir de Chance Time ile Technical\nZone'u ayarlarsın. İlk ölçüde nota olamaz.
+3001410	Düzenlerken klibe göz atabilir, baştan sona\nizleyebilir veya deneyebilirsin. Sık sık\nkontrol et, adım adım ilerle. Kolay gelsin!
+3001501	BPM'i ve ölçüyü buradan ayarlarsın! BPM\ndakikadaki vuruş sayısıdır, yani şarkının\ntemposu. Kendin yaz veya oyuna ölçtür.
+3001502	BPM'i ölçmek için şarkıyı  ile\nbaşlat ve ritme uyarak  tuşuna bas.
+3001601	Edit Mode'da zaman çizelgesine bloklar ve\nsimgeler koyarsın: klip ve notalar bunlardan\noluşur. Soldan bir satır seç ve başla.
+3001602	Yukarı ve aşağı satır değiştirir, sola ve sağa kırmızı\nçizgiyi zamanda kaydırır. Sağ çubuk zoom yapar.
+3001603	Uzaklaştırınca her şeyi görürsün. O zaman\nbloklar grileşir ve seçilemez. Düzenlemeye\ndevam etmek için tekrar yakınlaştır.
+3001604	Klip; karakter, sahne, efekt ve\nsöz satırlarında düzenlenir.
+3001605	Bir karakter satırı (1P, 2P...) seçince\nanimasyon ve ifade gibi ayrıntıları görürsün.
+3001606	 seçili satırın menüsünü açar. Bir simge veya\nblok seç, ayarlarını ya da süresini değiştir.
+3001607	Ritim oyununun notalarını "Notalar" satırında\nyaparsın. "Nota ekle" zamanı, "Notaları\nyerleştir" ekrandaki yeri belirler.
+3001608	Klibin ve notaların ne kadar yer kapladığını\nsağ üstte görürsün. Sınırı aşma!
+3001610	 ile klibe göz at. Simge ve blokları  ile\naçılan düzenleme menüsünden silersin. "Geri\nal" kurtarır ama yine de dikkatli sil.
+3001611	Ana ekranda START ayarları açar. Orada\nkaydeder, modül değiştirir ve Editini denersin.
+3001701	Kolay modda temel hazır! Kırmızı çizgiyi sağa sola\nkaydır. Zaman çizelgesinde bloklar ve simgeler\nzaten var, değişik animasyon ve sahneler dene.
+3001702	Her öğenin kendi menüsü var; orada\nayarları, blok süresini ve daha fazlasını\ndeğiştirirsin. Sana özel bir klip yap!
+3001703	Ritim oyununun notalarını "Notalar" satırında\nyaparsın. Notaların ne zaman ve nerede çıkacağını\n"Nota ekle" ve "Notaları yerleştir" belirler.
+3001704	Elin alışınca görmek istediğin satırları\nayarlardan seç. Hadi şimdi harika bir klip yap!
+3001801	Mikudayo özel bir durum. Eşyaları değiştirilemez ve eline\nbir şey alamaz. Başka modülü stil menüsünden seçersin.
+3001901	Şapka ve gözlük gibi eşyaları burada takıp\nçıkarırsın. Baş, yüz, göğüs ve sırt için eşyalar var.
+3001902	Karakterin stili ayarlardaki "Stil"den seçilir. Önce stil\nsatırında modülleri ayarla, yoksa önizlemede görünmezler.
+3002001	Bu satır karakterin nerede, ne yükseklikte\ndurduğunu ve nereye baktığını belirler.
+3002002	Karakterin hareket etmesi için bir başlangıç ve\nbir bitiş konumu ver. İkisi aynıysa yerinde durur.
+3002101	Listeden bir animasyon seç, karakter canlansın. Hızı ve\nbaşlangıcı ayarlayabilir, geçişleri açıp kapatabilirsin.
+3002201	Kameranın yerini ve odağını burada, yolunu\n"Ayarla"da belirlersin. Kamera bloktaki\nnoktaları izler. Bir blokta altı nokta olabilir.
+3002301	Bir tuşa iki kez basınca çift nota olur. Tuşu basılı\ntutup bir yöne basınca uzun nota olur. Sağ çubuk ☆\nnotası ekler; o da çift veya zincir olabilir.
+3002302	Notanın yerini "Konum" belirler. Yolu için "Yol"u\nseç ve  tuşuna bas: sonra uygun olanı seçersin.
+3002401	Ayarlarda Editini deneyip kaydedebilirsin.\nOrada daha bir sürü ayar var.
+3002402	"Çizelge görünümü"nde kullanmadığın satırları ana\nekrandan gizlersin. Böylece düzenlemek kolaylaşır.
+3002403	"Şarkı bilgileri"nde şarkı adını, yapımcıyı\nve yorumu yazar, zorluğu değiştirirsin.\nYapımcı adı Edit oyununda ve ağda görünür.
+3002404	Şifreni "Şifre"de görürsün. Bir Edit\npaylaşırsan şifre olmadan kimse değiştiremez.
+3002405	Şifre kendiliğinden konur ama Edit onsuz da oynanabilir.
+3002406	"Müzik verisini içe aktar" indirdiğin\nbaşka bir Editin notalarını yükler.
+3002407	Editler KENDİLİĞİNDEN KAYDEDİLMEZ! Çıkmadan\nkaydet, yoksa hepsi gider! Sakın unutma!
+3002701	Fotoğraf zamanı! Karakterleri yön tuşlarıyla\ntaşır, sağ çubukla döndürür, sol çubukla\nyakınlaştırırsın.  karakteri değiştirir.
+3002702	 menüyü açar. Pozu, ifadeyi ve diğerlerini\noradan seçersin. Her şey hazırsa  ile çek.\nSevdiğin ayarları kaydedebilirsin!
+3002703	Resim ayarlarında arka planı değiştirirsin. Oyundan bir\nçizim veya PlayStation®3 belleğinden bir dosya olabilir.
+3002704	Resim 256x256 ile 1920x1080 arasında, en çok\n10 MB'lık JPEG veya PNG olmalı. Progresif\nJPEG ve geçişmeli PNG çalışmaz. Kusura bakma!
+3002705	Resim yüklemek için PlayStation®3'te en\naz 16 MB boş alan gerekir, tamam mı?
+3100101	Ritim oyununa hoş geldin! İşte temeller! Listeden\nşarkıyı ve zorluğu seç. "Stil"de karakterlerin\nmodüllerini ve oyun ekranının skinini belirlersin!
+3100103	Karakterin başını okşa, kalp balonu büyüsün\nama patlatma! Patlarsa ya da yanlış yere\ndokunursan karakter kızar. Aman dikkat!
+3100104	İyi gidersen karakter "Fever"a girebilir! Onu dürtmek\ngenelde iyi fikir değildir ama Fever'da her şey serbest!
+3100105	Fever'da balon patlamaz, o yüzden süre bitene\nkadar durma! Alıştırma yap ve herkesle dost ol!
+3101101	Ritim oyununa hoş geldin! İşte temeller! Listeden\nşarkıyı ve zorluğu seç. "Stil"de karakterlerin\nmodüllerini ve oyun ekranının skinini belirlersin!
+3101102	Önemli bir ipucu! Bazı televizyonlar görüntüyü\ngeç verir, o yüzden tuş zamanlamasını ayarlamak\ngerekir. Bir terslik hissedersen bunu dene.
+3101103	Ritim oyununda duraklat, "Ayarlar"ı, sonra\n"Tuş kalibrasyonu"nu seç. Aynısı ana menüde,\nDiğer menüsünün oyun ayarlarında da var.
+3101104	DIVA Room'da  ile etkileşim moduna geç!\nKarakteri yakından görürsün. Sol çubuk\neli hareket ettirir,  karaktere dokunur.
+3101105	Karakterin başını okşa, kalp balonu büyüsün\nama patlatma! Patlarsa ya da yanlış yere\ndokunursan karakter kızar. Aman dikkat!
+3101106	İyi gidersen karakter "Fever"a girebilir! Onu dürtmek\ngenelde iyi fikir değildir ama Fever'da her şey serbest!
+3101107	Fever'da balon patlamaz, o yüzden süre bitene\nkadar durma! Alıştırma yap ve herkesle dost ol!
+3101108	Sevdiklerinin konserini izle! Listeden bir\nparça seç. Kendi listeni yapabilir, stil\nmenüsünde modülleri değiştirebilirsin.
+3101109	Işıklı çubukları sağ çubukla salla, seyirciyi coştur!
+3101110	 ve  kamerayı değiştirir, yön tuşları odağı kaydırır.\nSol çubuk kamerayı oynatır,  ve  zoom yapar.
+3101111	Kameralar otomatikteyse kendiliğinden\ndeğişir. Dikkat: o zaman kamerayı sol\nçubukla, odağı da tuşlarla oynatamazsın.
+3101112	Sadece burada, gizli bir ipucu! Chance Time'ın son ☆\nnotasında çift flick yap, klibi bonus sahnesiz gör!
+3110101	"Hatsune Miku: Project DIVA F 2nd"de çoğu\nşarkının İngilizce sözleri var! Açması çok kolay.
+3110102	Ana menüde "Diğer"i aç ve "Şarkı sözleri"ni\n"English" yap. Live Studio'da da görünürler.
+3110106	Çeviriler Live Studio'da da var! "Diğer"\nmenüsünü aç ve "Şarkı sözleri"ni "English" yap.
+6000000	Evet
+6000001	Hayır
+6000010	Göster
+6000011	Gizle
+6000012	Ayarlar
+6000013	Süreyi değiştir
+6000014	Çık
+6000015	Elle
+6000016	Şablonlar
+6000017	Yok
+6000018	Zorluk
+6000020	Metni gir
+6000021	Palet seç
+6000022	Ağız hareketi seç
+6000023	El seç
+6000024	İfade seç
+6000025	Efekti değiştir
+6000026	Geçişi değiştir
+6000027	ADSIZ
+6000028	Bir yorum yaz.
+6000029	VERİ YOK
+6000030	Şifreyi gir
+6000031	Bir yorum yazabilirsin.
+6000032	Chance Time ayarla
+6000033	Technical Zone ayarla
+6010000	Ayarlar
+6010001	Diğer menüler
+6010002	Tuş sesleri
+6010003	Müzik
+6010004	Ses efektleri
+6010005	Yıldız kontrolü
+6010006	Tuş kalibrasyonu
+6010007	Hatada vokal
+6010008	Otomatik kayıt
+6010009	Kaydet
+6010010	★Oyunu yükle
+6010011	★Oyunu sil
+6010012	Başlık ekranına dön
+6010013	Ayarlar 1
+6010014	Ayarlar 2
+6010015	Edit kalibrasyonu
+6010016	Ekran boyutu
+6010018	3D derinlik
+6010019	3D çıkıntı
+6010020	Oyunu kur
+6010021	Müzik sesi
+6010022	Tuş sesi
+6010023	Efekt sesi
+6010024	Tuş kalibrasyonu
+6010025	Edit kalibrasyonu
+6010026	3D derinliği ayarla
+6010027	3D çıkıntıyı ayarla
+6010028	Chance Time sesi
+6010029	Scratch hassasiyeti
+6010030	3D'yi sıfırla
+6010031	Resim
+6010033	İkisi de
+6010034	Vokalsiz
+6010035	Vokalli
+6010036	Az
+6010037	Orta
+6010038	Çok
+6010039	Oyun ayarları
+6010040	Ses ayarları
+6010041	TV ayarları
+6010042	Kolay kalibrasyon
+6010043	Önceki oyunun Editleri
+6010047	Yeniden kalibre et
+6010048	Uygula
+6010049	Çubuk
+6010050	Oto
+6010051	Elle
+6010052	Flick hassasiyeti
+6010053	Güvenli alan
+6010054	Eğitim
+6010055	Ritim oyunu
+6010056	Ana menü
+6010057	Şarkı sözleri
+6010058	Japonca romaji
+6020000	Miku'nun odası
+6020001	Rin'in odası
+6020002	Len'in odası
+6020003	Luka'nın odası
+6020004	Kaito'nun odası
+6020005	Meiko'nun odası
+6020006	Misafir odası
+6020007	(Buradasın)
+6020008	Dekorasyon
+6020009	Stil
+6020010	Skeçler
+6020011	Hediyeler
+6020012	Aletler
+6020013	Skeç koleksiyonu
+6020014	Dostluk
+6020015	Başka oda
+6020016	Çalar saat
+6020017	Mutfak saati
+6020018	Jukebox
+6020019	TV
+6020020	Konsol
+6020021	Galeri
+6020022	Oda temaları
+6020023	Mobilyalar
+6020024	Süs eşyaları
+6020025	Mağaza
+6020026	Masa
+6020027	Sandalye
+6020028	Raf
+6020029	Yatak
+6020030	Mobilya takımı
+6020031	Monitör
+6020032	Yere
+6020033	Rafa
+6020034	Duvara
+6020035	Değiştir
+6020036	Hediye - yiyecek
+6020037	Hediye - diğer
+6020038	Mağaza
+6020039	: dostluk artık 1. seviyede.
+6020040	: dostluk artık 2. seviyede.
+6020041	: dostluk artık 3. seviyede.
+6020042	: dostluk artık 4. seviyede.
+6020043	: dostluk artık 5. seviyede.
+6020044	: dostluk zirvede!
+6020045	Bu skeci henüz görmedin.
+6020046	Takımı değiştir
+6020047	Elektronik
+6020048	Zil
+6020049	Kuş cıvıltısı
+6020050	Eşya yerleştir
+6030000	Liste seç
+6030001	Yeni liste
+6030002	Ekle
+6030003	Liste
+6030004	Liste adı
+6030005	Dolu
+6030006	Sıra
+6030007	Bonus sahne
+6030008	Sil
+6030009	Oda monitörüne koy
+6030010	Odadan kaldır
+6030011	Hepsini işaretle
+6030012	Resimleri sıfırla
+6030013	Yükleme
+6030014	Odadan kaldır
+6030015	Kendi resmin
+6030016	Monitörü sıfırla
+6030024	Ayrıntı
+6030025	Sil
+6030027	Boyut
+6040001	Karışık
+6050000	Stil menüsü
+6050002	Karışık
+6050003	Yok
+6050004	Değiştir
+6050005	Rol dağıtımı
+6050006	Klip
+6050007	Favori yükle
+6050008	Favoriyi düzenle
+6050009	Değişiklikleri at
+6050010	Modül
+6050011	Baş
+6050012	Yüz
+6050013	Göğüs
+6050014	Geri
+6050015	Stil seç
+6050016	Mağaza
+6050017	Kişi
+6050018	Çıkar
+6050019	Önceki modül
+6050020	Önerilen
+6050021	Varsayılan
+6050022	Skin
+6050023	Stil %02d
+6050024	Stil
+6050025	Stile bir ad ver.
+6060000	İstatistikler
+6060001	Şarkılara göre
+6060002	Unvanlar
+6060003	Profilim
+6060005	Cinsiyet
+6060006	Erkek
+6060007	Kadın
+6060008	Gizli
+6060009	Rekorlar
+6060011	Doğum günü
+6060015	Unvan
+6060016	Metni gir
+6060017	Favori şarkı
+6060018	Modül
+6060019	Kişi
+6060020	Kilitli
+6060021	Kilitli
+6060023	Sil
+6060024	Profil
+6060025	Profiller
+6060026	Yorum yaz
+6060027	Takma ad
+6060028	Yorum
+6060029	Favori şarkını seç
+6070000	Modüller/Eşyalar
+6070001	Hediyeler
+6070002	Oda eşyaları
+6070003	Başa
+6070004	Yüze
+6070005	Göğse
+6070006	Sırta
+6080001	Oluştur
+6080004	Sistem verisi\nhazırlanıyor.
+6080008	Zorluk:
+6080010	(Boş)
+6080011	Bu yuva boş, yüklenemez.\n Yeni oyuna başlarsan buraya kaydet.
+6080012	Sistem verisi
+6080019	Sistem verisi%d
+6090000	Tuş
+6090001	Uzun
+6090002	Çift
+6090005	Zincir
+6090007	Tuş gibi
+6090008	Scratch gibi
+6090009	Flick gibi
+6099000	Yardımcılar
+6099001	Tuş sesleri
+6099002	Başla
+6100000	Oyuna dön
+6100001	Klibe dön
+6100002	Şarkı seçimine dön
+6100003	Listeye dön
+6100004	Düzenlemeye dön
+6100005	Yeniden
+6100006	Ayarlar
+6100007	3D ayarları
+6100008	Geri
+6110000	Skin
+11000000	Açılış videosu
+11001001	Açılış videosu
+11050027	Arka plan
+11050030	Oda
+30000000	Gölgeyi göster
+30000001	Animasyon seç
+30000002	Animasyonu ayarla
+30000003	Sahne seç
+30000004	Tüm ifadeler
+30000005	İfadeler 1
+30000006	İfadeler 2
+30000007	Palet seç
+30000008	Z ekseni
+30000009	BPM ve ölçü
+30000010	BPM ölç
+30000011	İlk sahne
+30000012	2D çizim seç
+30000013	Düzenleme menüsü
+30000014	Stil
+30000015	Bakışı ayarla
+30000016	Modeli göster
+30000017	Göz kapağını ayarla
+30000018	Rengi değiştir
+30000019	Tüm animasyonlar
+30000020	Günlük
+30000021	Eşyalar
+30000022	Aksiyon
+30000023	Drama
+30000024	Dans A
+30000025	Dans B
+30000026	Özel danslar
+30000027	Çalgılar
+30000028	Tüm kameralar
+30000029	Sabit kamera
+30000030	Zoom kamerası
+30000031	Kayan kamera
+30000032	Takip kamerası
+30000033	Karakter kamerası
+30000034	Dönen kamera
+30000035	Vinç kamerası
+30000036	Kamerayı ayarla
+30000037	Tüm arka planlar
+30000038	Sahne 1
+30000039	Sahne 2
+30000040	Sahne 3
+30000041	2D çizimler 1
+30000042	2D çizimler 2
+30000043	2D çizimler 3
+30000044	2D çizimler 4
+30000045	2D çizimler 5
+30000046	Sahneyi ayarla
+30000047	Efekt seç
+30000048	Kategori 1
+30000049	Kategori 2
+30000050	Kategori 3
+30000051	Kategori 4
+30000052	Tüm konumlar
+30000053	Sabit konumlar
+30000054	Hareketli konumlar
+30000055	Eşya seç
+30000056	Sol ele
+30000057	Sağ ele
+30000058	İki ele
+30000059	Çalgılar
+30000060	Modeli göster
+30000061	Karakterin yeri
+30000062	İfadeyi ayarla
+30000063	Yüz efekti seç
+30000064	Bakış
+30000065	Göz kırpmayı ayarla
+30000066	Sol el duruşu
+30000067	Sağ el duruşu
+30000068	Sol el
+30000069	Sağ el
+30000070	Ağız şekli seç
+30000071	Ağız şekli
+30000072	Ritmi ayarla
+30000073	BPM ayarla
+30000074	Ölçüyü ayarla
+30000075	Notaları ayarla
+30000076	Notalar: ekle
+30000077	Giriş biçimi
+30000078	Düzenleme menüsü
+30000079	İşaret ekle
+30000080	Şarkı başı
+30000081	Şarkı sonu
+30000082	İşareti koy
+30000083	Chance Time ayarla
+30000084	Technical Zone ayarla
+30000085	Palete ekle
+30000086	Paleti düzenle
+30000087	Efekti ayarla
+30000088	Kararmayı ayarla
+30000089	Stili göster
+30000090	Tüm kararmalar
+30000091	Açılma
+30000092	Kararma
+30001000	Koru ve dön
+30001001	Alt çizgi (Sol → Sağ)
+30001002	Alt çizgi (Sağ → Sol)
+30001003	Üst çizgi (Sol → Sağ)
+30001004	Üst çizgi (Sağ → Sol)
+30001005	Gidiş dönüş (Sol alttan)
+30001006	Gidiş dönüş (Sağ alttan)
+30001007	2x gidiş dönüş (Sol alttan)
+30001008	2x gidiş dönüş (Sağ alttan)
+30001009	Dikey çizgi (Sol üstten)
+30001010	Dikey çizgi (Sağ üstten)
+30001011	Yukarı yay (Sol → Sağ)
+30001012	Yukarı yay (Sağ → Sol)
+30001013	Aşağı yay (Sol → Sağ)
+30001014	Aşağı yay (Sağ → Sol)
+30001015	Paralelkenar 1 (Saat yönü)
+30001016	Paralelkenar 1 (Ters yön)
+30001017	Paralelkenar 2 (Saat yönü)
+30001018	Paralelkenar 2 (Ters yön)
+30001019	Üçgen (Saat yönü)
+30001020	Üçgen (Ters yön)
+30001021	Küçük daire (Saat yönü)
+30001022	Küçük daire (Ters yön)
+30001023	Büyük daire (Saat yönü)
+30001024	Büyük daire (Ters yön)
+30002001	Nota ekle
+30002002	Notaları yerleştir
+30002003	Normal giriş
+30002004	Triole
+30002005	Gerçek zamanlı
+30002006	Scratch eklemek için
+30002007	bu tuşa dokun.
+30002008	Notaları zaman
+30002009	çizelgesine koy.
+30002010	Dörtlük triole
+30002011	Sekizlik triole
+30002012	Başka triole sığmıyor.
+30002013	: triole
+30002014	aralığını ayarla.
+30002015	Baştan
+30002016	Buradan
+30002017	Sadece döngüde
+30002018	Konum
+30002019	Yol
+30002020	Şablonlar
+30002021	Şablon seç
+30002022	Şablonu kullan
+30003001	Aralığını belirle:
+30003002	Chance Time.
+30003003	Aralığını belirle:
+30003004	Technical Zone.
+30003005	BPM ayarla
+30003006	Ölçüyü ayarla
+30003008	Ölçü
+30003009	Başka BPM sığmıyor.
+30003010	Başka ölçü sığmıyor.
+30003011	Klip sonu
+30003012	Şarkı başı
+30003013	İşareti koy
+30003014	Şarkı başı
+30003015	Başka işaret sığmıyor.
+30003016	 işaret koyar.
+30003017	 - geri.
+30003018	 küçük resim yapar.
+31000000	Döngüyü ayarla
+31000001	Taşı
+31000002	Kopyala
+31000003	Küçük resim yap
+31000004	Sil
+31000005	Palete ekle
+31000006	Paleti düzenle
+31000007	Blok rengi
+31000008	Izgara aç/kapat
+31000009	Önceki işaret
+31000010	Sonraki işaret
+31000011	Geri al
+31000012	Yeniden
+31000013	Taşı
+31000014	Dikey çevir
+31000015	Yatay çevir
+31000016	Aralığı taşı
+31000017	Aralığı kopyala
+31000018	Aralığı sil
+31000101	Yeni oluştur
+31000102	Yükle
+31000103	Sil
+31000104	Çoğalt
+31000105	Eğitim
+31000106	Düzenleme modunu seç
+31000107	İki modda da aynı şeyler düzenlenir.
+31000108	Kolay mod
+31000109	Normal mod
+31000110	Örnek Edit yükle
+31000111	Önceki oyunun Editleri
+32000000	Animasyon
+32000001	Efekt
+32000002	Sahne
+32000003	Hız
+32000004	Geçiş
+32000005	Geçiş süresi
+32000006	Başlangıç
+32000007	Karakterin yeri
+32000008	Göz kırpma
+32000009	Göz açıklığı
+32000010	Göz kırpma açık
+32000011	Göz kırpma kapalı
+32000012	Kapat
+32000013	Ağız şekli
+32000014	El şekli
+32000015	Bakış yönü
+32000016	Yüz efektleri
+32000017	Eşya
+32000018	İfade
+32000019	Yatay
+32000020	Dikey
+32000021	Derinlik
+32000022	Dönüş
+32000023	Yön
+32000024	Kamera yeri     Konum X
+32000025	                Konum Y
+32000026	                Konum Z
+32000027	Yön             Konum X
+32000028	                Konum Y
+32000029	                Konum Z
+32000030	Yok
+32000032	Bakış
+32000035	Animasyonun yeri
+32000036	Klip
+32000037	Konumlar
+32000038	Kararma
+32000039	Kararma yeri
+32000040	Sahneyi ayarla
+33000000	Ana ekran
+33000001	Karakter
+33000002	Karakter: Modeli göster
+33000003	Karakter: Stili göster
+33000004	Karakter: Gölgeyi göster
+33000005	Karakter: Konum
+33000006	Karakter: Animasyon
+33000007	Karakter: İfade
+33000008	Karakter: Yüz efekti
+33000009	Karakter: Bakış
+33000010	Karakter: Göz kırpma
+33000011	Karakter: Sağ el
+33000012	Karakter: Sol el
+33000013	Karakter: Ağız şekli
+33000014	Karakter: Eşya
+33000015	Sahne
+33000016	Kamera
+33000017	Efekt
+33000018	Kararma
+33000019	Sözler
+33000020	Ritim
+33000021	Notalar
+33000022	Notalar: ekle
+33000023	Notalar: Ekle: Normal
+33000024	Notalar: Ekle: Gerçek zamanlı
+33000025	Notalar: Ekle: Triole
+34000000	Baştan
+34000001	Dene
+34000002	Önceki ölçüden
+34000003	İzle
+34000004	Baştan izle
+34000005	Önceki ölçüden
+34000006	Yükle
+34000007	Kaydet
+34000008	Müzik verisini içe aktar
+34000009	Çizelge görünümü
+34000010	Süre/ölçü hep görünsün
+34000011	Süreyi göster
+34000012	Ölçüyü göster
+34000013	Paletimin adı
+34000014	Metni gir
+34000015	Şarkı adı
+34000016	Edit yapımcısı
+34000017	Ses kaynağı
+34000018	Yorum yaz
+34000019	Zorluğu değiştir
+34000020	Şifre
+34000021	Stil
+34000022	Karakter boyu aç/kapat
+34000023	Tam ekran aç/kapat
+34000024	Şarkı bilgileri
+34000025	Efekt ayarları
+34000026	Izgara ayarları
+34000027	Düzenlemeyi bitir
+34000028	Tuş sesi
+34000029	Scratch sesi
+34000030	Flick sesi
+34000031	Editini dene.
+34000032	"Önceki ölçüden"
+34000033	bir ölçü geriden başlar.
+34000035	SELECT süreyi/ölçüyü
+34000036	gösterir veya gizler.
+34000037	Editini izle.
+34000038	"Önceki ölçüden"
+34000039	Editi bir ölçü
+34000040	geriden başlatır.
+34000041	SELECT süreyi/ölçüyü
+34000042	gösterir veya gizler.
+34000043	Zaman çizelgesinde
+34000044	ne görünsün, seç.
+34000045	Biten satırları gizle,
+34000046	ortalık ferahlasın.
+34000047	Geçerli ayarlar
+34000048	Tuş sesi
+34000049	Scratch sesi
+34000050	Flick sesi
+34000051	Müzik verisini içe aktar
+34000052	Başka bir Editten
+34000053	nota ve benzerlerini alır.
+34000054	("Geri al" bundan
+34000055	sonra önceki Editi
+34000056	geri getirmez)
+34000057	Şifre
+34000058	Şifreyi gör/değiştir.
+34000059	Şarkı bilgileri
+34000060	Ad
+34000061	Yapımcı
+34000062	Ses kaynağı
+34000063	Not
+34000064	Küçük resim
+34000065	Editi kaydeder.
+34000066	Editi yükler.
+34000067	Edit Mode'dan çıkar.
+34000068	Şifreyi değiştir
+34000069	Tuş
+34000070	Uzun
+34000071	Çift
+34000072	Scratch
+34000073	Zincir
+34000074	Ç-yıldız
+34000075	Yok
+34000076	Tuş gibi
+34000077	Scratch gibi
+34000078	Evet
+34000079	Flick
+34000080	Flick gibi
+34000081	Skin seç
+35000000	İşaret
+35000002	Modeli göster
+35000003	Stili göster
+35000004	Gölgeyi göster
+35000005	Karakterin yeri
+35000006	1P Animasyon
+35000007	1P Eşyalar
+35000008	1P İfade
+35000009	1P Yüz efekti
+35000010	1P Sol el
+35000011	1P Sağ el
+35000012	1P Bakış
+35000013	1P Göz kırpma
+35000014	1P Dudaklar
+35000016	Modeli göster
+35000017	Stili göster
+35000018	Gölgeyi göster
+35000019	Karakterin yeri
+35000020	2P Animasyon
+35000021	2P Eşyalar
+35000022	2P İfade
+35000023	2P Yüz efekti
+35000024	2P Sol el
+35000025	2P Sağ el
+35000026	2P Bakış
+35000027	2P Göz kırpma
+35000028	2P Dudaklar
+35000030	Modeli göster
+35000031	Stili göster
+35000032	Gölgeyi göster
+35000033	Karakterin yeri
+35000034	3P Animasyon
+35000035	3P Eşyalar
+35000036	3P İfade
+35000037	3P Yüz efekti
+35000038	3P Sol el
+35000039	3P Sağ el
+35000040	3P Bakış
+35000041	3P Göz kırpma
+35000042	3P Dudaklar
+35000043	Sahne
+35000044	Kamera
+35000045	Kararma
+35000046	Efekt
+35000047	Sözler
+35000048	Ritim
+35000049	Notalar
+35000052	Göz kırpma
+35000053	Stili göster
+35000054	Eşyalar
+35000055	Bakış
+35000056	Animasyon
+35000057	Ağız hareketi
+35000058	Karakterin yeri
+35000059	Gölgeyi göster
+35000060	Yüz efektleri
+35000061	Modeli göster
+35000062	İfade
+35000100	▼Karakter
+35000101	▲Karakter
+36000000	Göster
+36000001	Geçiş süresi
+36000002	Modeli göster
+36000003	Hız
+36000004	Başlangıç
+36000005	Geçiş
+36000006	Aç/kapat
+36000007	Göz kırpma
+36000008	Yatay
+36000009	Dikey
+36000010	Derinlik
+36000011	Dönüş
+36000012	Karakter çemberi
+36000013	Noktayı düzenle
+36000014	Noktayı sil
+36000015	Nokta ekle
+36000016	Yeni noktanın\nyerini seç.
+36000017	Bir nokta seç.
+36000018	Kamera yolu
+36000019	İvme
+36000020	Sabit
+36000021	Yumuşak
+36000022	Kamera eğimi
+36000023	Son konumu kopyala
+36000024	Görüntü efektleri
+36000025	Açıyı sıfırla
+36000026	Yay
+36000027	Düz
+36000028	VARSAYILAN
+36000029	Desen A
+36000030	Desen B
+36000031	Desen C
+36000032	Desen D
+36000033	Kamera
+36000034	Odak
+36000035	Karaktere odaklan
+36000036	Odaktaki karakter
+36000037	Odak
+36000101	Başlangıç
+36000102	[Sabit] Ön/Yakın
+36000103	[Sabit] Ön/Orta
+36000104	[Sabit] Ön/Uzak
+36000105	[Sabit] Sağ/Yakın
+36000106	[Sabit] Sağ/Orta
+36000107	[Sabit] Sağ/Uzak
+36000108	[Sabit] Sol/Yakın
+36000109	[Sabit] Sol/Orta
+36000110	[Sabit] Sol/Uzak
+36000111	[Zoom] Ön/Uzak → Yakın
+36000112	[Zoom] Ön/Yakın → Uzak
+36000113	[Zoom] Sağ/Uzak → Yakın
+36000114	[Zoom] Sağ/Yakın → Uzak
+36000115	[Zoom] Sol/Uzak → Yakın
+36000116	[Zoom] Sol/Yakın → Uzak
+36000117	[Kayan] Sağ → Sol / Yakın
+36000118	[Kayan] Sol → Sağ / Yakın
+36000119	[Kayan] Sağ → Sol / Uzak
+36000120	[Kayan] Sol → Sağ / Uzak
+36000121	[Takip] Sağ → Sol
+36000122	[Takip] Sol → Sağ
+36000123	[Takip] Yukarı → Aşağı
+36000124	[Takip] Aşağı → Yukarı
+36000125	[Karakter] Resim sağ → Karakter
+36000126	[Karakter] Resim sol → Karakter
+36000127	[Karakter] Resim üst → Karakter
+36000128	[Karakter] Karakter → Resim üst
+36000129	[Karakter] Resim sağ → Yüz
+36000130	[Karakter] Resim sol → Yüz
+36000131	[Karakter] Yüz → Resim sol
+36000132	[Karakter] Yüz → Resim sağ
+36000133	[Karakter] Resim alt → Yüz
+36000134	[Karakter] Resim üst → Yüz
+36000135	[Karakter] Yüz → Resim üst
+36000136	[Karakter] Yüz → Resim alt
+36000137	[Dönen] Sağ → Orta/Yakın → Sol/Alt
+36000138	[Dönen] Sağ → Orta/Yakın → Sol/Orta
+36000139	[Dönen] Sağ → Orta/Yakın → Sol/Üst
+36000140	[Dönen] Sol → Orta/Yakın → Sağ/Alt
+36000141	[Dönen] Sol → Orta/Yakın → Sağ/Orta
+36000142	[Dönen] Sol → Orta/Yakın → Sağ/Üst
+36000143	[Dönen] Sağ → Orta → Sol/Alt
+36000144	[Dönen] Sağ → Orta → Sol/Orta
+36000145	[Dönen] Sağ → Orta → Sol/Üst
+36000146	[Dönen] Sol → Orta → Sağ/Alt
+36000147	[Dönen] Sol → Orta → Sağ/Orta
+36000148	[Dönen] Sol → Orta → Sağ/Üst
+36000149	[Çevre] Sağ → Çevre/Yakın
+36000150	[Çevre] Sağ → Çevre/Orta
+36000151	[Çevre] Sağ → Çevre/Uzak
+36000152	[Çevre] Sol → Çevre/Yakın
+36000153	[Çevre] Sol → Çevre/Orta
+36000154	[Çevre] Sol → Çevre/Uzak
+36000155	[Vinç] Yakın/Aşağı → Yukarı
+36000156	[Vinç] Yakın/Yukarı → Aşağı
+36000157	[Vinç] Uzak/Aşağı → Yukarı
+36000158	[Vinç] Uzak/Yukarı → Aşağı
+36000159	[Vinç] Resim üst → Yakın
+36000160	[Vinç] Yakın → Uzak → Yukarı
+36000161	[Eğik vinç] Sol alt → Yakın → Sağ üst
+36000162	[Eğik vinç] Sağ üst → Yakın → Sol alt
+36000163	[Eğik vinç] Sağ alt → Yakın → Sol üst
+36000164	[Eğik vinç] Sol üst → Yakın → Sağ alt
+36000165	[Eğik vinç] Sol alt → Sağ üst
+36000166	[Eğik vinç] Sağ üst → Sol alt
+36000167	[Eğik vinç] Sağ alt → Sol üst
+36000168	[Eğik vinç] Sol üst → Sağ alt
+36000201	Kızarma 1
+36000202	Kızarma 2
+36000203	Kızarma 3
+36000204	Kızarma 4
+36000205	Gözyaşı 1
+36000206	Gözyaşı 2
+36000207	Bunalım
+36000208	Öfke
+36000209	Ter damlası 1
+36000210	Ter damlası 2
+36000211	Parıltı (sol göz)
+36000212	Parıltı (dişler)
+36000213	Sel gibi gözyaşı
+36000214	Parıltı (sağ göz)
+36000215	Yedek
+36000216	Yüz
+36000217	Göğüs
+36000218	Bel
+36000219	Baş
+36000220	Geri
+36000222	Hız
+36000223	Döngüyü ayarla
+36000224	Döngüyü sil
+36000225	Daha fazla söz sığmıyor.
+36000226	Konum ve açı
+36000227	Sadece konum
+36000228	Sadece açı
+36000229	Beyaz: Açılma
+36000230	Beyaz: Kararma
+36000231	Siyah: Açılma
+36000232	Siyah: Kararma
+36000233	Açılma    Beyaz
+36000234	Açılma    Siyah
+36000235	Açılma    Kırmızı
+36000236	Açılma    Yeşil
+36000237	Açılma    Mavi
+36000238	Açılma    Sarı
+36000239	Açılma    Pembe
+36000240	Açılma    Camgöbeği
+36000241	Açılma    Turuncu
+36000242	Açılma    Mor
+36000243	Kararma   Beyaz
+36000244	Kararma   Siyah
+36000245	Kararma   Kırmızı
+36000246	Kararma   Yeşil
+36000247	Kararma   Mavi
+36000248	Kararma   Sarı
+36000249	Kararma   Pembe
+36000250	Kararma   Camgöbeği
+36000251	Kararma   Turuncu
+36000252	Kararma   Mor
+36000253	Oyun süresi
+36000254	Başlangıç
+36000255	Başlangıç
+36000256	Efektin yeri
+36000301	Orta
+36000302	Orta sağ
+36000303	Orta sol
+36000304	Sağ
+36000305	Sol
+36000306	Ön orta
+36000307	Ön orta sağ
+36000308	Ön orta sol
+36000309	Ön sağ
+36000310	Ön sol
+36000311	Arka orta
+36000312	Arka orta sağ
+36000313	Arka orta sol
+36000314	Arka sağ
+36000315	Arka sol
+36000316	En arka orta
+36000317	En ön orta
+36000318	En sağ
+36000319	En sol
+36000320	Arka orta → Orta
+36000321	Arka orta → En ön orta
+36000322	Orta → En ön orta
+36000323	En ön orta → Orta
+36000324	Sağ → Sol
+36000325	Sol → Sağ
+36000326	Orta sağ → Orta sol
+36000327	Orta sol → Orta sağ
+36000328	Sağ → Orta
+36000329	Sol → Orta
+36000330	Orta sağ → Orta
+36000331	Orta sol → Orta
+36000332	Sağ → Orta sağ
+36000333	Sol → Orta sol
+36000334	En arka orta → En sağ
+36000335	En arka orta → En sol
+36000336	En sağ → En ön orta
+36000337	En sol → En ön orta
+36000338	En ön orta → En sağ
+36000339	En ön orta → En sol
+36000340	En sağ → En arka orta
+36000341	En sol → En arka orta
+36000342	Orta → Orta sağ
+36000343	Orta → Orta sol
+36000344	Arka orta → Orta sağ
+36000345	Arka orta → Orta sol
+36000346	En arka orta → Sağ
+36000347	En arka orta → Sol
+36000348	Arka sağ → Ön sağ
+36000349	Arka sol → Ön sol
+36000350	Ön sağ → Arka sağ
+36000351	Ön sol → Arka sol
+36000352	Arka orta → Sağ
+36000353	Arka orta → Sol
+36000354	Sağ → Ön orta
+36000355	Sol → Ön orta
+36000401	Başlangıcı ayarla
+36000402	Bitişi ayarla
+36000403	Son konumu kopyala
+36000501	Retro
+36000502	Polaroid
+36000503	Yumuşak
+36000504	Canlı
+36000505	Kontrast
+36000506	Koyu
+36000507	Parlak
+36000508	Film (kırmızı)
+36000509	Film (mavi)
+36000510	Siyah beyaz
+36000511	Sepya
+37000000	Yapımcısı bilinmiyor
+37000001	Bilinmeyen şarkı
+37000002	%s\nartık favorilerde.
+37000003	%s\nfavorilerden çıktı.
+37100000	Örnek yükle
+37100001	Şifreyi gir
+37100002	Yeni
+37100004	Ölçü
+37100011	%d. ölçü
+40000000	Odayı biraz değiştirsek mi?
+40000001	Üstümü değiştirebilir miyim?
+40000002	Kanalı değiştirebilir miyim?
+40000003	Müziği değiştirebilir miyim?
+40000004	Hey, hadi bir şeyler oynayalım!
+40000005	Sağ ol ama şimdilik bu kadar yeter.
+40000006	Yine mi bu? Bence artık yeter.
+40000007	Kes şunu!
+40000008	Hadi ama, yeter artık!
+40000009	Bu kadarı fazla!
+40000010	Yok, yok, yok!
+40000011	Şimdi olmaz, tamam mı?
+40000012	Şey...
+40000013	Şey... Belki sonra.
+40000014	Yok, yok, yok!
+40000015	Of! Ben... Dayanamıyorum artık!
+40000016	Yani, şey...
+40000017	Sağ ol!
+40000018	Hey...
+40000019	Hey, hey...
+40000020	Biraz daha birlikte kalalım!
+40000021	Olur mu?
+40000022	Gerçekten mi!?
+40000023	Süper!
+40000024	Hihi!
+40000025	Aslında...
+40000026	Şey...
+40000027	Sana şunu diyecektim...
+40000028	Hep birlikte olalım.
+40000029	Söz mü?
+40000030	Harika! Böyle devam!
+40000031	Mükemmel! Bir daha!
+40000032	Böyle devam! Hadi!
+40000033	Süper!
+40000034	Başardık!
+40000035	Eyvah...
+40000100	Hey, odayı değiştirelim!
+40000101	Üstümü değiştirmek istiyorum!
+40000102	Kanalı değiştirsem mi?
+40000103	Başka bir şey dinleyelim!
+40000104	Hey, hadi bir şeyler oynayalım!
+40000105	Şimdi olmaz. Sonra, tamam mı?
+40000106	Yine mi bu? Almayayım.
+40000107	Hey!
+40000108	Tamam, yeter artık!
+40000109	Bitti!
+40000110	Hayır, hayır! Kes şunu!
+40000111	Tamam, tamam, yeter artık...
+40000112	Iıı...
+40000113	Hmm... Sonra olsun, tamam mı?
+40000114	Yok, yok, yok!
+40000115	Hey! ...Neyin var senin!?
+40000116	Şey...
+40000117	Eyvallah.
+40000118	Hey, hey...
+40000119	Alooo?
+40000120	Hadi oynayalım!
+40000121	Ne?
+40000122	Gerçekten mi!?
+40000123	Bir tanesin!
+40000124	Hihi!
+40000125	Hey!
+40000126	Şey...
+40000127	Çünkü yani...
+40000128	Gitme, olur mu?
+40000129	Kalacağına söz ver!
+40000130	Evet! Böyle devam!
+40000131	Vay be! İyi işti!
+40000132	Fena değil! Devam!
+40000133	Aferin!
+40000134	Yaşasın!
+40000135	Vay...
+40000200	Odayı değiştirsek ya?
+40000201	Başka bir şey giymek isterim.
+40000202	Kanalı değiştiriyorum, olur mu?
+40000203	Hey, müziği değiştirelim!
+40000204	Hey, hadi bir şeyler oynayalım!
+40000205	Her şey için sağ ol ama bu kadar yeter.
+40000206	Yine mi bu? Sağ ol ama... yapma ya.
+40000207	Hey!
+40000208	Hop hop. Yeter.
+40000209	Tamam, artık durabilirsin.
+40000210	Dur, dur, dur!
+40000211	Yapma ya...
+40000212	*of*
+40000213	Iıı... Sonra yine uğra.
+40000214	Dur, dur, dur!
+40000215	Hey! ...Ne yapıyorsun sen!?
+40000216	Selam...
+40000217	Yani, hani...
+40000218	Eyvallah.
+40000219	Hihi.
+40000220	Al sana!
+40000221	Tamam, tamam...
+40000222	Hıh!
+40000223	Sağ ol! Böyle devam!
+40000230	Güzel! Bir daha!
+40000231	Fena değil! Böyle devam!
+40000232	Fena değil! Hadi!
+40000233	Müthiş!
+40000234	Etkileyici!
+40000235	Tanrım...
+40000300	Sanırım odayı değiştirme vakti geldi.
+40000301	Üstümü değiştirebilir miyim?
+40000302	Kanalı değiştirebilir miyim?
+40000303	Müziği değiştirmek isterim.
+40000304	Bir şeyler oynamak ister misin?
+40000305	Çok naziksin ama şimdilik bu kadar yeter.
+40000306	Yine mi bu? Bırakalım artık.
+40000307	Hey, sen!
+40000308	Dur! Bu kadar yeter.
+40000309	Hadi ama, abartma.
+40000310	Çok ayıp!
+40000311	Şu an pek uygun değil...
+40000312	Hmmm...
+40000313	Hmmm... Sonra olsa?
+40000314	Çok ayıp!
+40000315	Olamaz! ...İnanmıyorum!
+40000316	Selam, şey...
+40000317	Teşekkürler.
+40000318	Hihi.
+40000319	Şimdi...
+40000320	Biraz birlikte vakit geçirelim.
+40000321	Olur mu?
+40000322	Ah, seni!
+40000323	Öyle mutlu oldum ki!
+40000324	Hihi.
+40000325	Hey!
+40000326	Dinle...
+40000327	Şey...
+40000328	Hep birlikte olacağız, değil mi?
+40000329	Söz ver!
+40000330	Harika! Bir tur daha!
+40000331	Güzel! Böyle devam!
+40000332	Pes etme!
+40000333	Evet!
+40000334	Aferin sana!
+40000335	Hayır
+40000400	Şu odayı biraz renklendirelim.
+40000401	Canım başka kıyafet çekti!
+40000402	Kanal değiştirme vakti.
+40000403	Müziği değiştirebilir miyim?
+40000404	Tamam, bir şeyler oynayalım!
+40000405	Sağ ol ama şimdilik bu kadar yeter.
+40000406	Yine mi bu? Yok, sağ ol.
+40000407	Hey, sen!
+40000408	Dur! Yeter.
+40000409	Yeter!
+40000410	Bu kadar! Her şeyin bir sınırı var!
+40000411	Şu an pek uygun değil...
+40000412	Şey...
+40000413	Şey... Sonra uğra, olur mu?
+40000414	Bu kadar! Her şeyin bir sınırı var!
+40000415	Yeter artık. Sen çekilmez birisin.
+40000416	S-Selam.
+40000417	Şey...
+40000418	Teşekkürler.
+40000419	He he he.
+40000420	Hıh!
+40000421	Rica ederim.
+40000422	Hıh!
+40000423	Sana güveniyorum!
+40000430	Süper! Bastır, bastır!
+40000431	Fena değil! Devam et!
+40000432	Ritmi tut! Bir tur daha!
+40000433	Güzel!
+40000434	Fena değil!
+40000435	Bak sen şu işe...
+40000500	Bu odaya bir değişiklik lazım.
+40000501	Başka bir şey giyebilir miyim?
+40000502	Kanalı değiştiriyorum, olur mu?
+40000503	Yeni bir şarkı açabilir miyim?
+40000504	Hey, hadi bir şeyler oynayalım!
+40000505	Şimdilik bu kadar. Belki sonra?
+40000506	Yine mi...? Daha fazlasına gerek yok.
+40000507	Hey, hadi ama!
+40000508	Tamam, yeter!
+40000509	Artık yeter bence, değil mi?
+40000510	Dur! Bıktım artık!
+40000511	Şu an uygun değil.
+40000512	Hadi ama...
+40000513	Hm... Biraz sonra olur mu?
+40000514	Dur! Bıktım artık!
+40000515	Of! ...Şu an seninle uğraşamam!
+40000516	Iımm...
+40000517	Eyvallah.
+40000518	Hey...
+40000519	Hey... Dinle!
+40000520	Birlikte takılalım!
+40000521	Olur mu?
+40000522	Hihi!
+40000523	Süper!
+40000524	Hihi!
+40000525	Hey!
+40000526	Yani, şey...
+40000527	Baksana...
+40000528	Hep yanımda olacaksın, değil mi?
+40000529	Söz ver!
+40000530	İyi gidiyor! Devam!
+40000531	Mükemmel! Bir daha!
+40000532	Göster kendini! Hadi!
+40000533	Yaşasın!
+40000534	Süper!
+40000535	Ah ya...
+50000505	Stil
+50000510	İfade
+50000522	Animasyon
+50000531	VERİ YOK
+50000533	Sıra
+50000534	Sil
+50000567	Yok
+51000000	Parlaklık
+51000001	Renk filtresi
+51000002	Tarih
+51000003	Resim biçimi
+51000004	XMB (TM) fotoları
+51000005	2D çizimler
+51000006	Arka planı sıfırla
+51000007	JPEG (yüksek kalite)
+51000008	JPEG (düşük kalite)
+60000000	VERİ YOK
+60000002	Sistem verisi kaydedilmeli.\nDevam edilsin mi?
+60001004	Profiller
+60001018	Ana menüye dönülsün mü?
+60001019	Şarkı seçimine dönülsün mü?
+60002006	İptal
+60006015	Silindi.
+60007004	Sil
+60007010	Doğum günü
+60007011	Cinsiyet
+60007012	Unvan
+60007034	Erkek
+60007035	Kadın
+60007038	Karakter
+60008005	Zorluk:
+60008305	Bir yorum yazabilirsin.
+60008308	Bu profil silinsin mi?
+60010010	Kaydediliyor...
+60010011	Lütfen bekle.
+60020044	Sonuç yok.
+60020049	Edit yok.
+70000000	Büyük çıkış
+70000001	DIVA'ya hoş geldin!
+70000002	EXTREME diyarı
+70000003	İlk adım
+70000004	Çaylak
+70000005	İleri seviye oyuncu
+70000006	Deneyimli oyuncu
+70000007	Profesyonel oyuncu
+70000008	İlk perfect'im
+70000009	Benim idolüm
+70000010	Bizim idolümüz
+70000011	Herkesin idolü
+70000012	Dünya idolü
+70000013	Galaksi idolü
+70000014	Evrenin idolü
+70000015	Çoklu evrenin idolü
+70000016	Baş yönetmen
+70000017	Teknisyen
+70000018	Spot ışıkları altında
+70000019	Sinema gurmesi
+70000020	İlk çuvallama
+70000021	Kıl payı
+70000027	Meiko'nun ekibi
+70000028	Grubu tanıtalım
+70000029	Eşya delisi
+70000030	Has oyuncu
+70000031	Neredeyse kusursuz
+70000032	Ucu ucuna
+70000033	Sonunda SAFE
+70000034	39 GET!
+70000035	Meydan okuyan
+70000036	Şimşek refleksler
+70000037	Soğukkanlı
+70000038	Kartal göz
+70000039	Saat gibi
+70000040	Noktaları birleştir
+70000041	Kilit açma ustası
+70000042	Kurgulu gösteri
+70000043	Uyanık editör
+70000044	Beğendim!
+70000045	Pardon!
+70000046	Miku'nun can dostu
+70000047	Rin'in can dostu
+70000048	Len'in can dostu
+70000049	Luka'nın can dostu
+70000050	Kaito'nun can dostu
+70000051	Meiko'nun can dostu
+70000052	Konfor alanı
+70000053	Fırtına sonrası sessizlik
+70000054	Paylaşılamıyoruz
+70000055	Çak bir beşlik
+70000056	Ritme ayak uydur
+70000057	Dekorasyon ustası
+70000058	Moda tutkunu
+70000059	Eli açık
+70000060	Afiyet olsun!
+70000061	Günaydın!
+70000062	Müzik kurdu
+70000063	Film hayranı
+70000064	Sanat eleştirmeni
+70000065	Keskin göz
+70000066	Yeni editör
+70000067	P, yani prodüktör
+70000068	Çalma listesi
+70000069	Fotoğrafçı
+70000070	Tanıdık yüz
+70000071	Bütün tayfa
+70000072	Miku'nun gardırobu
+70000073	Rin'in sandığı
+70000074	Len'in dolabı
+70000075	Luka'nın şifonyeri
+70000076	Kaito'nun gardırobu
+70000077	Meiko'nun buduarı
+70000078	Modül koleksiyoncusu
+70000079	Stil ustası
+70000080	Yeni imaj
+70000081	Modül ustası
+70000082	Herkes üstünü değiştirsin!
+70000083	Tüm skinler
+70000084	Manzaralı oda
+70000085	Mobilya delisi
+70000086	Süs tutkunu
+70000087	Altın kalpli
+70000088	Etkinlik organizatörü
+70000089	Büyük galeri
+70000090	Cebi dolu
+70000091	Mikulyoner
+70000092	Kasayı patlatan
+70000093	Miku ile lüks hayat
+70000094	Sıradan bir gün
+70000095	DIVA maratonu!
+70000096	Piyango!
+70000097	Şöhret
+70000098	Unvan ustası
+70010000	Oynamaya başla.
+70010001	Eğitimi bitir.
+70010002	EXTREME eğitimini bitir.
+70010003	EXTREME eğitimi, tamamı
+70010004	EASY'de hepsini bitir.
+70010005	NORMAL'de hepsini bitir.
+70010006	HARD'da hepsini bitir.
+70010007	EXTREME'de hepsini bitir.
+70010008	Bir kez PERFECT al.
+70010009	Hepsinde PERFECT al:
+70010010	Hepsinde PERFECT al:
+70010011	Hepsinde PERFECT al:
+70010012	10 şarkıda PERFECT al:
+70010013	20 şarkıda PERFECT al:
+70010014	30 şarkıda PERFECT al:
+70010015	Hepsinde PERFECT al:
+70010016	Tüm Chance Time'lar ve
+70010017	Tüm Technical
+70010018	10 önerilen şarkı bitir.
+70010019	Her şarkının klibini
+70010020	İlk DROP×OUT.
+70010021	İlk SO CLOSE.
+70010022	100 şarkı bitir: Hatsune
+70010023	100 şarkı bitir:
+70010024	100 şarkı bitir:
+70010025	100 şarkı bitir:
+70010026	100 şarkı bitir: Kaito.
+70010027	100 şarkı bitir: Meiko.
+70010028	Herkesi bir kez kullan:
+70010029	Her modülle bir kez oyna.
+70010030	500 kez oyna:
+70010031	1 SAFE ile bitir.
+70010032	1 SAFE ile 39 kez bitir.
+70010033	SAFE ile bitir:
+70010035	Aynı anda üçüyle oyna:
+70010036	Her şeyi şununla bitir:
+70010037	Her şeyi şununla bitir:
+70010038	Her şeyi şununla bitir:
+70010039	Her şeyi şununla bitir:
+70010040	Her şeyi şununla bitir:
+70010041	Hepsinin kilidini aç:
+70010042	10 kez Edit oyna.
+70010043	10 Edit klibi izle.
+70010044	Favori şarkını ekle:
+70010045	Herkesi ziyaret et
+70010046	Hatsune Miku dostluğu
+70010047	Kagamine Rin dostluğu
+70010048	Kagamine Len dostluğu
+70010049	Megurine Luka dostluğu
+70010050	Kaito dostluğu
+70010051	Meiko dostluğu
+70010052	Fever başlat:
+70010053	En kötü ruh halini
+70010054	10 isteği yerine getir.
+70010055	El çırpma: bitir.
+70010056	El çırpma:
+70010057	Odayı 50 kez değiştir.
+70010058	Modülü 10 kez değiştir:
+70010059	50 hediye ver.
+70010060	Mutfak saatini en az
+70010061	Alarm kur ve sustur:
+70010062	Jukebox ile odanın
+70010063	TV'de klip izle.
+70010064	Galeriden bir resmi
+70010065	3.900.000 puana ulaş:
+70010066	Bir Edit yap.
+70010067	Edit Mode'da 100 saat.
+70010070	Edit indir:
+70010071	10 kayıt ekle:
+70010072	Hatsune Miku:
+70010073	Kagamine Rin:
+70010074	Kagamine Len:
+70010075	Megurine Luka:
+70010076	Kaito'nun modüllerini al.
+70010077	Meiko'nun modüllerini al.
+70010078	87 modül topla.
+70010079	51 tane topla: stil,
+70010080	23 skin topla.
+70010081	Tüm modülleri topla.
+70010082	Hepsini topla: stil,
+70010083	Tüm skinleri topla.
+70010084	Tüm temaları topla.
+70010085	Tüm mobilyaları topla.
+70010086	Tüm süsleri topla.
+70010087	Tüm hediyeleri topla.
+70010088	Tüm skeçleri gör.
+70010089	Galerideki tüm resimleri
+70010090	Toplam 100,000
+70010091	Toplam 1,000,000
+70010092	Toplam 10,000,000
+70010093	Toplam 99,999,999
+70010094	Toplam oynama süresi:
+70010095	Toplam oynama süresi:
+70010096	Jeneriği izle.
+70010097	50 unvan kazan.
+70010098	Tüm unvanları kazan.
+70020003	PERFECT ile.
+70020009	EASY.
+70020010	NORMAL.
+70020011	HARD.
+70020012	EXTREME.
+70020013	EXTREME.
+70020014	EXTREME.
+70020015	EXTREME.
+70020016	tüm şarkıları bitir.
+70020017	Zone'lar ve tüm şarkılar.
+70020019	izle.
+70020022	Miku.
+70020023	Kagamine Rin.
+70020024	Kagamine Len.
+70020025	Megurine Luka.
+70020026	
+70020027	
+70020028	ritim oyunu.
+70020030	kez.
+70020032	
+70020033	son nota.
+70020035	meydan okuma eşyaları.
+70020036	Stealthy Target.
+70020037	Chaos Storm.
+70020038	Overclocker.
+70020039	Cool Perfectionist+.
+70020040	Nanotargetter.
+70020041	kilit listesi.
+70020044	Edit oyunu.
+70020045	DIVA Room'da.
+70020046	zirvede.
+70020047	zirvede.
+70020048	zirvede.
+70020049	zirvede.
+70020050	zirvede.
+70020051	zirvede.
+70020052	etkileşim:
+70020053	düzelt.
+70020056	hatasız.
+70020058	kez.
+70020060	3 dakikaya kur.
+70020061	çalar saat.
+70020062	müziğini değiştir.
+70020064	monitöre koy.
+70020065	jenerik.
+70020070	sıralama.
+70020071	profiller.
+70020072	modülleri tamamla.
+70020073	modülleri tamamla.
+70020074	modülleri tamamla.
+70020075	modülleri tamamla.
+70020079	eşyalar.
+70020082	eşyalar.
+70020089	topla.
+70020090	Diva Points.
+70020091	Diva Points.
+70020092	Diva Points.
+70020093	Diva Points.
+70020094	24 saat.
+70020095	100 saat.
+70030016	ritim oyunu.
+70030017	ritim oyunu.
+70030028	
+70030036	
+70030037	
+70030038	
+70030039	
+70030040	
+70030052	karakter.
+70030070	
+80000025	Karakter
+80000100	Çıkar
+90000000	Şarkıyı bir kez bitir.
+90000003	Şarkıyı 5 kez bitir.
+90000006	Şarkıyı 6 kez bitir.
+90000009	HARD'da bitir.
+90000012	NORMAL'de hepsini bitir.
+90000015	HARD'da hepsini bitir.
+90000018	EXTREME'de hepsini bitir.
+90000021	GREAT sonucu al.
+90000024	Şarkıda şununla kaybet:
+90000025	DROP×OUT.
+90000027	Şarkıyı önerilen
+90000028	modüllerle bitir.
+90000030	Ritim oyununu 393 kez
+90000031	bitir veya Cross-Save yap.
+90000033	Her zorlukta oyna.
+90000036	10 Technical Zone tamamla.
+90000039	39 Technical Zone tamamla.
+90000042	Tek oyunda
+90000043	100 notalık kombo.
+90000045	85 notalık kombo yap
+90000048	Şununla bir şarkı bitir:
+90000049	"Cool Perfectionist+"
+90000050	(meydan okuma).
+90000052	"Stealthy Target"
+90000053	(eşya).
+90000055	"Overclocker".
+90000057	Şununla bir şarkı bitir:
+90000058	"Chaos Storm".
+90000061	"Nano-targeter"
+90000062	(eşya).
+90000063	Bunu giyip bir şarkı bitir:
+90000064	"Wind-Up Key"
+90000065	(eşya).
+90000067	"Heart".
+90000070	"Mechanical Wings"
+90000071	(aksesuar).
+90000073	"Monocle".
+90000076	"Fake Mustache"
+90000077	(eşya).
+90000079	"Bird's Nest"
+90000080	(eşya).
+90000082	"White Eyepatch"
+90000083	(eşya).
+90000085	"White Mask"
+90000086	(eşya).
+90000088	"Nekomata Tails"
+90000089	(eşya).
+90000090	Bunu giyip bir şarkı bitir:
+90000091	"Mini Silk Hat"
+90000092	(eşya).
+90000094	"Black Bookbag" veya
+90000095	"Red Bookbag".
+90000096	Şarkıyı yüze takılan
+90000097	bir eşyayla bitir.
+90000102	Birinden 0 alarak bitir:
+90000103	COOL, GOOD, SAFE,
+90000104	BAD veya MISS.
+90000105	Birinden 12 alarak bitir:
+90000108	Birinden 21 alarak bitir:
+90000111	Birinden 39 alarak bitir:
+90000114	Toplam 30 şarkı bitir:
+90000115	Hatsune Miku.
+90000117	Toplam 35 şarkı bitir:
+90000120	Toplam 40 şarkı bitir:
+90000123	Toplam 45 şarkı bitir:
+90000126	Toplam 50 şarkı bitir:
+90000130	Kagamine Rin.
+90000145	Kagamine Len.
+90000157	Megurine Luka.
+90000169	Kaito.
+90000178	Meiko.
+90000192	Toplam
+90000193	3 şarkı bitir.
+90000196	5 şarkı bitir.
+90000199	2 şarkı bitir.
+90000202	9 şarkı bitir.
+90000205	10 şarkı bitir.
+90000208	8 şarkı bitir.
+90000211	11 şarkı bitir.
+90000214	14 şarkı bitir.
+90000217	20 şarkı bitir.
+90000220	17 şarkı bitir.
+90000223	24 şarkı bitir.
+90000226	25 şarkı bitir.
+90000229	23 şarkı bitir.
+90000232	26 şarkı bitir.
+90000235	29 şarkı bitir.
+90000238	35 şarkı bitir.
+90000241	32 şarkı bitir.
+90000244	39 şarkı bitir.
+90000247	42 şarkı bitir.
+90000250	38 şarkı bitir.
+90000253	50 şarkı bitir.
+90000256	55 şarkı bitir.
+90000259	60 şarkı bitir.
+90000262	65 şarkı bitir.
+90000265	70 şarkı bitir.
+90000268	75 şarkı bitir.
+90000271	80 şarkı bitir.
+90000274	85 şarkı bitir.
+90000277	90 şarkı bitir.
+90000280	95 şarkı bitir.
+90000283	100 şarkı bitir.
+90000286	105 şarkı bitir.
+90000289	110 şarkı bitir.
+90000292	115 şarkı bitir.
+90000295	120 şarkı bitir.
+90000298	125 şarkı bitir.
+90000301	130 şarkı bitir.
+90000304	135 şarkı bitir.
+90000307	140 şarkı bitir.
+90000310	145 şarkı bitir.
+90000313	150 şarkı bitir.
+90000316	155 şarkı bitir.
+90000319	160 şarkı bitir.
+90000322	165 şarkı bitir.
+90000325	170 şarkı bitir.
+90000328	175 şarkı bitir.
+90000331	180 şarkı bitir.
+90000334	185 şarkı bitir.
+90000337	190 şarkı bitir.
+90000340	195 şarkı bitir.
+90000343	200 şarkı bitir.
+90000345	Yeniden dene ve bitir.
+90000348	3 kez yeniden dene
+90000349	ve şarkıyı bitir.
+90000351	4 kez yeniden dene
+90000352	ve şarkıyı bitir.
+90000354	Bu şarkıda 260 kombo yap
+90000355	(toplam).
+90000357	Bu şarkıda 393 kombo yap
+90000358	(toplam).
+90000360	Bu şarkıda 500 kombo yap
+90000361	(toplam).
+90000363	Bu şarkıda 529 kombo yap
+90000364	(toplam).
+90000366	Bu şarkıda 630 kombo yap
+90000367	(toplam).
+90000369	Bu şarkıda 712 kombo yap
+90000370	(toplam).
+90000372	Bu şarkıda 968 kombo yap
+90000373	(toplam).
+90000375	Bu şarkıda 1000 kombo yap
+90000376	(toplam).
+90000378	Bu şarkıda 3939 kombo yap
+90000379	(toplam).
+90000381	Bu şarkıda toplam puan:
+90000382	1,000,000.
+90000384	Bu şarkıda 696 kombo yap
+90000385	(toplam).
+90000388	2,000,000.
+90000391	3,000,000.
+90000394	3,930,000.
+90000397	6,300,000.
+90000400	8,150,000.
+90000402	HARD'da bir şarkı bitir.
+90000405	5 farklı şarkı bitir
+90000406	(ritim oyunu).
+90000408	10 farklı şarkı bitir
+90000411	15 farklı şarkı bitir
+90000414	20 farklı şarkı bitir
+90000417	25 farklı şarkı bitir
+90000420	30 farklı şarkı bitir
+90000423	35 farklı şarkı bitir
+90000426	Toplam 39 şarkı bitir:
+90000427	Hatsune Miku.
+90000429	Bu şarkıda 815 kombo yap
+90000430	(toplam).
+90000432	Bu şarkıda 556 kombo yap
+90000433	(toplam).
+90000435	Bu şarkıda 860 kombo yap
+90000436	(toplam).
+menu.Display	Görüntü
+menu.Game	Oyun
+menu.Controls	Kontroller
+menu.Mods	Modlar
+menu.Confirm	Seç
+menu.Back	Geri
+menu.◀ ▶ Change	◀ ▶ Değiştir
+menu.L / R Tabs	L / R Sekmeler
+menu.F1 / Select Close	F1 / Select Kapat
+menu.RESTART	YENİDEN BAŞLAT
+menu.SOON	YAKINDA
+menu.Press a key...	Bir tuşa bas...
+menu.Off	Kapalı
+menu.On	Açık
+menu.Coming in a later version	Sonraki bir sürümde gelecek
+menu.Display mode	Görüntü modu
+menu.Windowed	Pencere
+menu.Fullscreen	Tam ekran
+menu.Window size	Pencere boyutu
+menu.Size of the window when not in fullscreen	Tam ekran dışındaki pencere boyutu
+menu.Used in windowed mode (fullscreen fills the screen)	Sadece pencerede (tam ekran monitörü doldurur)
+menu.Render resolution	İşleme çözünürlüğü
+menu.720p (original)	720p (orijinal)
+menu.Sharper image and interface	Daha net görüntü ve menüler
+menu.Smooth	Akıcı
+menu.Smooth: 120 fps on any screen, no tearing. Off: may tear	Akıcı: her ekranda 120 fps, yırtılma yok. Kapalı: görüntü yırtılabilir
+menu.FPS counter	FPS sayacı
+menu.Texture filtering	Doku filtreleme
+menu.As the game	Oyundaki gibi
+menu.Anisotropic 2x	Anizotropik 2x
+menu.Anisotropic 4x	Anizotropik 4x
+menu.Anisotropic 8x	Anizotropik 8x
+menu.Anisotropic 16x	Anizotropik 16x
+menu.Sharper textures seen at an angle (floors, stages)	Eğik bakılan dokular daha net (zemin, sahne)
+menu.HD textures	HD dokular
+menu.Make HD textures	HD doku oluştur
+menu.Button icons	Tuş simgeleri
+menu.Auto: Xbox icons while an Xbox controller is connected	Oto: Xbox kolu takılıyken Xbox simgeleri
+menu.Aspect ratio	En boy oranı
+menu.16:9 (black bars)	16:9 (siyah şeritler)
+menu.Stretch	Uzat
+menu.On a screen that is not 16:9	16:9 olmayan ekranlarda
+menu.Frame rate	Kare hızı
+menu.30 fps (original)	30 fps (orijinal)
+menu.120 fps (experimental)	120 fps (deneysel)
+menu.120: a 120 Hz screen, or VSync Smooth	120: 120 Hz ekran veya VSync Akıcı
+menu.Language	Dil
+menu.The game's menus (not the songs or the lyrics). Applies the next time the game starts	Oyunun menüleri (şarkılar ve sözleri değil). Bir sonraki açılışta geçerli olur
+menu.Pause in background	Arka planda duraklat
+menu.Pause while another window has the focus	Başka bir pencere öndeyken duraklatır
+menu.Skip start-up logos	Açılış logolarını atla
+menu.SEGA and Crypton logos (the opening movie: press Start). Applies the next time the game starts	SEGA ve Crypton logoları (açılış videosu: Start'a bas). Bir sonraki açılışta geçerli olur
+menu.Live audience	Konser seyircisi
+menu.Follows you	Sana uyar
+menu.Always cheers	Hep coşkulu
+menu.Live shows: the audience only waves while you move the right stick (original), or always	Konserler: seyirci sadece sağ çubuğu oynattığında (orijinal) veya sürekli sallanır
+menu.Birthday month	Doğum ayı
+menu.Birthday day	Doğum günü
+menu.Your birthday, celebrated in the DIVA Room	DIVA Room'da kutlanan doğum günün
+menu.Not set	Ayarlı değil
+menu.January	Ocak
+menu.February	Şubat
+menu.March	Mart
+menu.April	Nisan
+menu.May	Mayıs
+menu.June	Haziran
+menu.July	Temmuz
+menu.August	Ağustos
+menu.September	Eylül
+menu.October	Ekim
+menu.November	Kasım
+menu.December	Aralık
+menu.Open the screenshots folder	Ekran görüntüsü klasörünü aç
+menu.F12 saves a screenshot there	F12 ekran görüntüsünü oraya kaydeder
+menu.Open the photos folder	Fotoğraf klasörünü aç
+menu.Photos taken in the game; your pictures for the Photo Studio	Oyunda çekilen fotoğraflar; fotoğraf stüdyosu için kendi resimlerin
+menu.Unlock everything	Hepsinin kilidini aç
+menu.Songs, modules, items, skins, DIVA Room, gallery. Your saves are copied first	Şarkılar, modüller, eşyalar, skinler, DIVA Room, galeri. Önce kayıtların yedeği alınır
+menu.Press again to unlock everything. There is no way back but the copy of your saves	Hepsini açmak için tekrar bas. Sadece kayıt yedeğinden geri alınabilir
+menu.Unlocked. Go back to the Home menu, then save in the game to keep it	Açıldı. Kalıcı olması için ana menüye dön ve oyunda kaydet
+menu.Load your save first, then try again (a new game: save it, then load it)	Önce kaydını yükle, sonra tekrar dene (yeni oyun: kaydet, sonra yükle)
+menu.Nothing was changed: the saves could not be copied (see run.log)	Hiçbir şey değişmedi: kayıtlar yedeklenemedi (bkz. run.log)
+menu.Open the save backups folder	Yedek klasörünü aç
+menu.A copy of your saves at each start (the 5 newest)	Her açılışta kayıtların yedeği alınır (son 5 yedek)
+menu.Restore a save backup	Yedeği geri yükle
+menu.No	Hayır
+menu.Your saves go back to that copy the next time the game starts (today's are kept)	Bu yedek bir sonraki açılışta geri gelir (bugünkü kayıtlar saklanır)
+menu.Master volume	Ana ses
+menu.Mute in background	Arka planda sessiz
+menu.Silence while another window has the focus	Başka bir pencere öndeyken ses kapanır
+menu.Controller vibration	Kol titreşimi
+menu.0 % turns it off	%0 kapatır
+menu.Triangle	Üçgen
+menu.Circle	Daire
+menu.Cross	Çarpı
+menu.Square	Kare
+menu.Up	Yukarı
+menu.Down	Aşağı
+menu.Left	Sol
+menu.Right	Sağ
+menu.Keyboard key. Cross / Enter, then press the new key (Esc cancels)	Tuş. Çarpı / Enter, sonra yeni tuş (Esc iptal eder)
+menu.Reset to defaults	Varsayılana dön
+menu.Arrows, Z X A S, Q W 1 2, Enter, Tab	Oklar, Z X A S, Q W 1 2, Enter, Tab
+menu.Applies the next time the game starts. Mods load in name order	Bir sonraki açılışta geçerli olur. Modlar ad sırasına göre yüklenir
+menu.No mods yet	Henüz mod yok
+menu.Put each mod in its own folder in mods (see the README)	Her modu mods içinde kendi klasörüne koy (bkz. README)
+menu.Open the mods folder	Mod klasörünü aç
+menu.Open the DLC folder	DLC klasörünü aç
+menu.Put your DLC packages (.pkg) there: installed the next time the game starts	DLC paketlerini (.pkg) buraya koy: bir sonraki açılışta kurulur
+menu.Open the Edits folder	Edit klasörünü aç
+menu.Put .divaedit files there to get them in Edit Mode; yours are in "my edits"	Edit Mode için .divaedit dosyalarını buraya koy; seninkiler "my edits" içinde
+menu.LOAD AN EDIT	EDIT YÜKLE
+menu.SAVE THE EDIT	EDİTİ KAYDET
+menu.DELETE AN EDIT	EDIT SİL
+menu.REPLACE THIS EDIT?	BU EDİTİN ÜZERİNE YAZILSIN MI?
+menu.DELETE THIS EDIT?	BU EDIT SİLİNSİN Mİ?
+menu.New Edit (slot 	Yeni Edit (yuva 
+menu.(no name)	(adsız)
+menu.Replace 	Üzerine yaz: 
+menu.No, go back	Hayır, geri
+menu.Yes, replace 	Evet, üzerine yaz: 
+menu.Yes, delete 	Evet, sil: 
+menu.CHOOSE A PICTURE	BİR RESİM SEÇ
+menu.No picture: put JPG or PNG files in the "photos" folder	Resim yok: "photos" klasörüne JPG veya PNG dosyaları koy
+button.Yes	Evet
+button.No	Hayır
+button.Return to Game	Oyuna dön
+button.Retry	Yeniden
+button.Return to Song Select	Şarkı seçimi
+button.Buy	Satın al
+button.Cancel	İptal
+button.Purchased	Alındı
+button.BACK	GERİ
+button.RETRY	YENİDEN
+button.GRAPH	GRAFİK
+button.WATCH VIDEO	KLİBİ İZLE
+button.CUSTOMIZE	STİL
+button.UNLOCKABLES	AÇILACAKLAR
+button.PLAY	OYNA
+button.Unlockables	Açılacaklar
+button.Network	Ağ
+button.Edit Mode	Edit Mode
+button.Rhythm Game	Ritim oyunu
+button.Home	Ana sayfa
+button.Customize	Stil
+button.Other	Diğer
+button.Shop	Mağaza
+button.Alarm Clock	Çalar saat
+button.Art Gallery	Galeri
+button.Kitchen Timer	Mutfak saati
+button.Play	Oyna
+button.Options	Ayarlar
+button.Records	Rekorlar

@@ -1,0 +1,2419 @@
+# Hatsune Miku: Project DIVA F 2nd - Hungarian menus (Language option, F1 menu).
+# One line per string: game string id, a tab, the text. "\n" is a new line.
+# Song names, lyrics and character names are left to the game.
+# "name": as listed in the F1 menu. "menu.<English>": the F1 menu itself. "button.<English>": the pictures of tools/make_buttons.py.
+# Skins (gm_customize_skin_tbl.farc).
+name	Magyar
+letters	őű
+100000	Játssz a ritmusjátékkal!
+100001	Tölts időt a karakter szobájában!
+100002	Vegyél modulokat és tárgyakat!
+100003	Készíts saját videókat és kottákat!
+100004	Nézz AR-koncerteket és fotózz!
+100005	Nézz koncerteket és fotózz!
+100006	Tölts le és ossz meg adatokat!
+100007	Nézd meg a rekordjaidat!
+100008	Módosítsd a játék beállításait!
+100009	Játszd az oktatót!
+100010	Irány a ritmusjáték!
+100011	Irány az Editek!
+100012	Válassz dalt!
+100013	Válassz dalt!
+100014	Válassz dalt!
+100015	Válassz kapcsolattípust!
+100019	Válassz egy lehetőséget!
+100020	Válassz számot!
+100021	Állítsd be a tempót (BPM) és az ütemet!
+100022	Válassz modult a videóhoz!
+100023	Válassz színpadot a videóhoz!
+100024	Válassz Editet!
+100025	Válassz egy minta-Editet!
+100026	Ossz meg és tölts le Editeket!
+100030	Ossz meg és tölts le Editeket!
+100033	Ossz meg és tölts le Editeket!
+100046	Fotózkodj a karakterekkel!
+100048	Nézz koncerteket!
+100049	Állítsd be a hátteret és a pózokat!
+200000	: Vissza
+200001	: Vissza
+200002	: OK
+200003	: Mozgás   : OK   : Vissza
+200004	: Mozgás   : OK   : Vissza
+200005	: Mozgás   : Forgatás   : Zoom   : Forgatás vissza   : OK
+200006	: Mozgás   : Forgatás   : Forgatás/Zoom   : Forgatás vissza   : OK
+200007	: Súgó   : Mozgás   : Nehézség   : Lapozás   : Belehallgatás   : Rendezés   : OK   : Vissza   
+200008	: Mozgás   : Nehézség   : OK   : Vissza
+200009	: Mozgás   : OK   : Vissza
+200010	: OK   : Vissza
+200011	: Mozgás   : OK   : Bezárás
+200012	: Mozgás   : OK   : Vissza
+200013	: Mozgás   : Módosítás   : Belehallgatás   : Bezárás
+200014	: Mozgás   : OK   : Bezárás
+200015	: Mozgás   : OK
+200016	: Bezárás
+200017	: Súgó   : Mozgás   : Lapváltás   : Lapozás   : OK   : Vissza
+200018	: Mozgás   : Kedvenc   : OK   : Vissza
+200019	: Mozgás   : Kedvenc   : OK   : Vissza
+200020	: Hangforrás szerk.   : Lapváltás   : Mozgás   : Lapozás   : Belehallgatás   : OK   : Vissza
+200021	: Hangforrás szerk.   : Lapváltás   : Mozgás   : Lapozás   : Belehallgatás   : OK   : Vissza
+200022	: Mozgás   : OK   : Vissza
+200023	: Mozgás   : Lapozás   : OK   : Vissza
+200024	: Mozgás   : Lapozás   : OK   : Vissza
+200025	: Mozgás   : OK   : Vissza
+200026	: Mozgás   : Gyors mozgás   : Forgatás   : Előnézet   : OK   : Vissza
+200027	: Mozgás   : Gyors mozgás   : Forgatás   : Zoom   : Előnézet   : OK   : Vissza
+200028	: Mozgás   : Gyors mozgás   : OK   : Vissza
+200029	: Mozgás   : Gyors mozgás   : Előnézet   : OK   : Vissza
+200030	: Darabszám   : Mozgás   : OK   : Vissza
+200031	: Mozgás   : OK   : Vissza
+200032	Mentés... Kérlek, várj.
+200033	: Mozgás   : OK   : Vissza
+200034	: Mozgás   : Szám típusa   : Lapozás   : OK   : Vissza
+200035	: Súgó   : Lapváltás   : Mozgás   : Lapozás   : Belehallgatás   : OK   : Vissza
+200036	: Súgó   : Jelölőmód   : OK   : Vissza
+200037	: Súgó   : Mozgás   : Zoom   : OK   : Vissza
+200038	: Szünet   : Súgó   : Zoom   : Keret mutatása   : Dalszöveg be/ki
+200039	: Vissza
+200040	: Mozgás   : OK   : Vissza
+200041	: Súgó   : Vissza
+200042	: Súgó   : Súgó   : Karakterváltás   : Fotó   : Karakter mozgatása   : Forgatás/Zoom    : Tengely/Dőlés    : Menü   : Alaphelyzet   : Vissza
+200043	: Karakterváltás   : Mozgás   : Menü áthelyezése   : OK   : Bezárás
+200044	: Mozgás   : OK   : Vissza
+200045	: Súgó   : Mozgás   : OK   : Vissza
+200046	: Mozgás   : Stílus vissza   : OK   : Vissza
+200047	: Mozgás   : Karakterváltás   : Stílus vissza   : OK   : Vissza
+200048	: Mozgás   : Gyors mozgás   : Forgatás   : Zoom   : OK   : Vissza
+200049	: Mozgás   : Gyors mozgás   : Forgatás   : Zoom   : Felvesz   : Vissza
+200050	: Mozgás   : Kiválaszt   : Vissza
+200051	: Mozgás   : Lapozás   : OK   : Vissza
+200052	: Súgó   : Beállítások   : Teljes képernyő   : Gyors mozgás   : Mozgatás   : Kiválaszt   : Zoom   : Videó megnézése   : Szerkesztőmenü   : OK
+200053	: Súgó   : Beállítások   : Teljes képernyő   : Gyors mozgás   : Mozgatás   : Kiválaszt   : Zoom   : Videó megnézése   : Szerkesztőmenü
+200054	: Súgó   : Beállítások   : Főképernyő   : Vonalak be/ki   : Gyors mozgás   : Mozgatás   : Kiválaszt   : Zoom   : Videó megnézése   : Szerkesztőmenü   : OK
+200055	: Súgó   : Beállítások   : Főképernyő   : Vonalak be/ki   : Gyors mozgás   : Mozgatás   : Kiválaszt   : Zoom   : Videó megnézése   : Szerkesztőmenü
+200056	: Mozgás   : OK   : Vissza
+200057	: Lapváltás   : Mozgás   : Lapozás   : Belehallgatás   : OK   : Vissza
+200058	: Súgó   : Mozgás   : BPM/Ütem   : Belehallgatás   : Metronóm   : OK   : Vissza
+200059	: Belehallgatás   : BPM mérése   : Vissza
+200060	: Mozgás   : OK   : Vissza
+200061	: Mozgás   : OK   : Vissza
+200062	: Beállítás   : OK/Billentyűzet   : Vissza
+200063	: Kiválaszt   : Gyors mozgás   : OK/Színváltás   : Vissza
+200064	: Mozgás   : Beállítás   : OK   : Vissza
+200065	: Mozgás   : Beállítás   : OK   : Vissza
+200066	: Mozgás   : Beállítás   : OK   : Vissza
+200067	: Mozgás   : Kategória   : Palettára   : Lapozás   : OK   : Vissza
+200068	: Mozgás   : Kategória   : Paletta szerk.   : Lapozás   : OK   : Vissza
+200069	: Súgó   : Mozgás   : Beállítás   : Nézet mozgatása   : Karakter mozgatása   : OK/Billentyűzet   : Vissza
+200070	: Súgó   : Mozgás   : Kategória   : Nézet mozgatása   : Zoom   : Belehallgatás   : Palettára   : Lapozás   : OK   : Vissza
+200071	: Súgó   : Mozgás   : Kategória   : Nézet mozgatása   : Zoom   : Belehallgatás   : Paletta szerk.   : Lapozás   : OK   : Vissza
+200072	: Mozgás   : Beállítás   : Átmenetek ki   : Nézet mozgatása   : Zoom   : Belehallgatás   : OK/Billentyűzet   : Vissza
+200073	: Mozgás   : Kategória   : Nézet mozgatása   : Zoom   : Belehallgatás   : Lapozás   : OK   : Vissza
+200074	: Mozgás   : Kategória   : Palettára   : Lapozás   : OK   : Vissza
+200075	: Mozgás   : Kategória   : Paletta szerk.   : Lapozás   : OK   : Vissza
+200076	: Mozgás   : Beállítás   : Átmenetek ki   : Belehallgatás   : OK/Billentyűzet   : Vissza
+200077	: Kiválaszt   : Lapozás   : OK   : Vissza
+200078	: Mozgás   : Kategória   : Palettára   : Lapozás   : OK   : Vissza
+200079	: Mozgás   : Kategória   : Paletta szerk.   : Lapozás   : OK   : Vissza
+200080	: Beállítás   : Átmenetek ki   : Belehallgatás   : OK/Billentyűzet   : Vissza
+200081	: Mozgás   : Beállítás   : Átmenetek ki   : Belehallgatás   : OK/Billentyűzet   : Vissza
+200082	: Mozgás   : Kategória   : Nézet mozgatása   : Zoom   : Palettára   : Lapozás   : OK   : Vissza
+200083	: Mozgás   : Kategória   : Nézet mozgatása   : Zoom   : Paletta szerk.   : Lapozás   : OK   : Vissza
+200084	: Mozgás   : Beállítás   : Átmenetek ki   : Nézet mozgatása   : Zoom   : Belehallgatás   : OK/Billentyűzet   : Vissza
+200085	: Mozgás   : Kategória   : Palettára   : Lapozás   : OK   : Vissza
+200086	: Mozgás   : Kategória   : Paletta szerk.   : Lapozás   : OK   : Vissza
+200087	: Mozgás   : Beállítás   : Átmenetek ki   : Belehallgatás   : OK/Billentyűzet   : Vissza
+200088	: Mozgás   : Kategória   : Lapozás   : OK   : Vissza
+200089	: Mozgás   : Belehallgatás   : Lapozás   : OK   : Vissza
+200090	: Mozgás   : Kategória   : Belehallgatás   : Palettára   : Lapozás   : OK   : Vissza
+200091	: Mozgás   : Kategória   : Belehallgatás   : Paletta szerk.   : Lapozás   : OK   : Vissza
+200092	: Súgó   : Mozgás   : Beállítás   /: Kamera mozgatása   +/: Kamera és fókusz   +/: Fókusz mozgatása   : Belehallgatás   : OK/Billentyűzet   : Vissza
+200093	: Mozgás   : Beállítás   : OK   : Vissza
+200094	: Beállítás   : Visszaállítás   : Mintaváltás   : OK   : Vissza
+200095	: Mozgás   : Kategória   : Belehallgatás   : Palettára   : Lapozás   : OK   : Vissza
+200096	: Mozgás   : Kategória   : Belehallgatás   : Paletta szerk.   : Lapozás   : OK   : Vissza
+200097	: Mozgás   : Beállítás   : Belehallgatás   : OK/Billentyűzet   : Vissza
+200098	: Mozgás   : Kategória   : Belehallgatás   : Palettára   : Lapozás   : OK   : Vissza
+200099	: Mozgás   : Kategória   : Belehallgatás   : Paletta szerk.   : Lapozás   : OK   : Vissza
+200100	: Mozgás   : Beállítás   : Belehallgatás   : OK/Billentyűzet   : Vissza
+200101	: Mozgás   : Lapozás   : OK   : Vissza
+200102	: Mozgás   : OK   : Vissza
+200103	: Mozgás   : OK   : Vissza
+200104	: Mozgás   : OK   : Vissza
+200105	: Mozgás   : Beállítás   : Belehallgatás   : Metronóm   : OK/Billentyűzet   : Vissza
+200106	: Mozgás   : Beállítás   : OK   : Vissza
+200107	: Súgó   : Mozgás   : OK   : Vissza
+200108	: Mozgás   : OK   : Vissza
+200109	: Mozgás   : OK   : Vissza
+200110	: Mozgás   : Gyors mozgás   : OK   : Vissza
+200111	: Mozgás   : OK   : Vissza
+200112	: Hang   : Dupla hang   ＋: Hosszú hang   : Scratch   : Dupla scratch   ＋: Scratch-lánc   : Vissza
+200113	: Hang   : Dupla hang   ＋: Hosszú hang   : Flick   : Dupla flick   ＋: Flick-lánc   : Vissza
+200114	: Hang   +: Hosszú hang   : Scratch   ＋/: Scratch-lánc   ＋: Videó megnézése   : Mozgás   : Gyors mozgás   : Vissza
+200115	: Hang   +: Hosszú hang   : Flick   ＋/: Flick-lánc   ＋: Videó megnézése   : Mozgás   : Gyors mozgás   : Vissza
+200116	: Mozgás   : OK   : Vissza
+200117	: Mozgatás   : Mozgás   : OK   : Vissza
+200118	: Mozgás   : Mozgatás   : Lapozás   : OK   : Vissza
+200119	: Hely/Pálya   : Mozgatás   : Gyors mozgás   : Szerkesztőmenü   : Videó megnézése   : OK   : Vissza
+200120	: Hely/Pálya   : Hely módosítása   +: Hely finomítása   : OK   : Vissza
+200121	: Hely/Pálya   : Pálya beállítása   +: Pálya finomítása   :Előző pálya másolása   : OK   : Vissza
+200122	: Mozgás   : Gyors mozgás   : OK   : Vissza
+200123	: Mozgás   : Gyors mozgás   : OK   : Vissza
+200124	: Súgó   : Mozgás   : OK   : Vissza
+200125	: Mozgás   : Gombhang   : OK   : Bezárás
+200126	: Mozgás   : Scratch-hang   : OK   : Bezárás
+200127	: Mozgás   : Flick-hang   : OK   : Bezárás
+200128	: Mozgás   : Beállítás   : Lapozás   : OK   : Bezárás
+200129	: Mozgás   : OK   : Vissza
+200130	: Kilépés   : Alaphelyzet
+200131	: Mozgás   : Lapozás   : Belehallgatás   /: Kamera mozgatása   : OK   : Vissza
+200132	: Mozgás   : Belehallgatás   : Metronóm   : OK   : Vissza
+200133	: Mozgás   : Belehallgatás   : Metronóm   : OK   : Vissza
+200134	: Vissza
+200135	: OK   : Vissza
+200136	: Súgó   : Lapozás   : Mozgás   : OK   : Vissza
+200137	: Súgó   : OK   : Vissza
+200138	: Mozgás   : Lapozás   : OK   : Vissza
+200139	: Mozgás   : OK   : Vissza
+200140	: Mozgás   : Lapozás   : Ranglista: be/ki   : Frissítés   : OK   : Vissza
+200141	: Mozgás   : Heti/Összes   : Lapozás   : OK   : Vissza
+200142	: Mozgás   : OK   : Vissza
+200143	: Mozgás   : Hangerő   : Belehallgatás   : Alapérték   : Vissza
+200144	: Mozgás   : Módosítás   : Alapérték   : Vissza
+200145	: Mozgás   : Alapérték   : OK   : Vissza
+200146	: Bezárás   : Tovább   : Vissza
+200147	: Tovább   : Vissza
+200148	: Súgó   : Nézet mozgatása   : Zoom   : Kameraváltás   : Menü megnyitása   : Kapcsolat mód   : Vissza
+200149	: Súgó   : Menü megnyitása   : Vissza
+200150	: Mozgás   : OK   : Vissza
+200151	: Mozgás   : OK   : Vissza
+200152	: Vissza
+200153	: Idő módosítása   : OK   : Vissza
+200154	: Ébresztő típusa   : Mozgás   : Lapozás   : Belehallgatás   : OK   : Vissza
+200155	: Súgó   : Mind ki/be   : Mozgás   : Lapozás   : Választómenü   : Kijelölés be/ki   : OK   : Vissza
+200156	: Mozgás   : OK   : Vissza
+200157	: Szabad mozgás   : Mozgatás   : Kiválaszt   : Zoom   : Felragaszt   : Vissza
+200158	: Súgó   : Mozgás   : OK   : Vissza
+200159	: Mozgás   : OK   : Vissza
+200160	: Mozgás   : OK   : Vissza
+200161	: Számváltás   : Vissza
+200162	: Mozgás   : Lapozás   : Vissza
+200163	: Mozgás   : OK   : Vissza
+200164	: Mozgás   : Lapozás   : OK   : Vissza
+200165	: Mozgás   : Profilmenü   : OK   : Vissza
+200166	: Profilváltás   : Adatok módosítása   : Vissza
+200167	: Mozgás   : Lapozás   : Vissza
+200168	: Mozgás   : OK   : Vissza
+200169	: Súgó   : Lapváltás   : Mozgás   : Lapozás   : OK   : Vissza
+200170	: Mozgás   : Lapozás   : OK   : Vissza
+200171	: Mozgás   : Lapozás   : OK   : Vissza
+200172	: Módosítás   : Mozgás   : Belehallgatás   : OK   : Vissza
+200173	: Mozgás   : Lapozás   : Belehallgatás   : OK   : Vissza
+200174	: Mozgás   : Lapozás   : OK   : Vissza
+200175	: Mozgás   : Lapozás   : OK   : Vissza
+200176	: Mozgás   : OK   : Vissza
+200177	: Mozgás   : OK   : Vissza
+200178	: Mozgás   : Forgatás   : OK   : Vissza
+200179	: Mozgás   : Forgatás   : OK   : Vissza
+200180	: Mozgás   : OK   : Vissza
+200181	: Mozgás   : Forgatás   : OK   : Vissza
+200182	: Mozgás   : OK   : Vissza
+200183	: Tárgyválasztás   : OK   : Vissza
+200184	: Tárgyválasztás   : OK   : Vissza
+200185	: Hely módosítása   : Mindent le   : Lerak/Cserél   : Vissza
+200186	: Hely módosítása   : Mindent le   : Lerak/Cserél   : Vissza
+200187	: Hely módosítása   : Mindent le   : Lerak/Cserél   : Vissza
+200188	: Mozgás   : Gyors mozgás   : Belehallgatás   : OK   : Vissza
+200189	: Bélyegkép készítése   : Bélyegkép törlése   : Vissza
+200190	: Mozgás   : Lapozás   : OK   : Vissza
+200191	: Súgó   : Lapváltás   : Mozgás   : Lapozás   : Vissza
+200192	: Mozgás   : Lapozás   : OK   : Vissza
+200193	: Hangforrás szerk.   : Lapváltás   : Mozgás   : Lapozás   : Belehallgatás   : OK
+200194	: Hangforrás szerk.   : Lapváltás   : Mozgás   : Lapozás   : Belehallgatás   : OK
+200195	: Karakterváltás   : Mozgás   : Beállítás   : Menü áthelyezése   : Bezárás
+200196	: Menü mutatása   : Karakterváltás   : Mozgás   : Beállítás   : Menü áthelyezése   : Bezárás
+200197	: Mozgás   : OK   : Vissza
+200198	: Mozgás   : Lapozás   : Új keresés   : Részletek   : OK   : Vissza
+200199	: Mozgás   : Lapozás   : OK   : Vissza
+200200	: Mozgás   : Lapozás   : Új keresés   : Karakterválasztás   : OK   : Vissza
+200201	: Mozgás   : Lapozás   : Profilmenü   : OK   : Vissza
+200202	: Mozgás   : Módosítás   : OK   : Vissza
+200203	: Súgó   : Nézet mozgatása   : Kameraváltás   : Menü megnyitása   : Kapcsolat mód   : Vissza
+200204	: Mozgás   : Lapozás   : Részletek   : OK   : Vissza
+200205	: Mozgás   : Lapozás   : OK   : Vissza
+200206	: Mozgás   : OK   : Vissza
+200207	: Mozgás   : Lapozás   : OK   : Vissza
+300000	: Súgó   : Mozgás   : Nehézség   : Lapozás   : Belehallgatás   : Rendezés   : OK   : Vissza
+300001	: Mozgás   : OK   /: Bezárás
+300002	: Súgó   : Mozgás   : Lapváltás   : Lapozás   : OK   : Vissza
+300003	: Hangforrás szerk.   : Lapváltás   : Mozgás   : Lapozás   : Belehallgatás   : OK   : Vissza
+300004	: Hangforrás szerk.   : Lapváltás   : Mozgás   : Lapozás   : Belehallgatás   : OK   : Vissza
+300005	: Hangforrás szerk.   : Lapváltás   : Mozgás   : Lapozás   : Belehallgatás   : OK
+300006	: Hangforrás szerk.   : Lapváltás   : Mozgás   : Lapozás   : Belehallgatás  : OK
+300007	: Mozgás   : Gyors mozgás   : Forgatás   : Előnézet   : OK   : Vissza
+300008	: Mozgás   : Gyors mozgás   : Forgatás   : Zoom   : Előnézet   : OK   : Vissza
+300009	: Mozgás   : Gyors mozgás   : OK   : Vissza
+300010	: Mozgás   : Gyors mozgás   : Előnézet   : OK   : Vissza
+300011	: Mozgás   : Gyors mozgás   : Forgatás   : Zoom   : OK   : Vissza
+300012	: Mozgás   : Gyors mozgás   : Forgatás   : Zoom   : Felvesz   : Vissza
+300013	: Mozgás   : Lapozás   : OK   : Vissza
+300014	: Mozgás   : Lapozás   : OK   : Vissza
+300015	: Mozgás   : Lapozás   : OK   : Vissza
+300016	: Mozgás   : Lapozás   : Vissza
+300017	: Súgó   : Lapváltás   : Mozgás   : Lapozás   : OK   : Vissza
+300018	: Ébresztő típusa   : Mozgás   +/: Gyors mozgás   : Belehallgatás   : OK   : Vissza
+300019	: Súgó   : Mind ki/be   : Mozgás   : Lapozás   : Választómenü   : Kijelölés be/ki   : OK   : Vissza
+300020	: Mozgás   : Lapozás   : Vissza
+300021	: Súgó   : Mozgás   +/: Gyors mozgás   : OK   : Vissza
+300022	: Mozgás   +/: Gyors mozgás   : OK   : Vissza
+300023	: Módosítás   : Mozgás   +/: Gyors mozgás   : Belehallgatás   : OK   : Vissza
+300024	: Lapváltás   : Mozgás   ＋/: Gyors mozgás   : Belehallgatás   : OK   : Vissza
+300025	: Mozgás   +/: Gyors mozgás   : OK   : Vissza
+300026	: Mozgás   +/: Gyors mozgás   : OK   : Vissza
+300027	: Súgó   : Súgó   : Karakterváltás   : Fotó   : Karakter mozgatása   : Forgatás/Zoom   : Tengely/Dőlés   : Menü   : Alaphelyzet   : Vissza
+300028	: Karakterváltás   : Mozgás   : Menü áthelyezése   : OK   : Bezárás
+300029	: Mozgás   : Lapozás   : Belehallgatás   : OK   : Vissza
+300030	: Lapváltás   : Mozgás   : Lapozás   : Belehallgatás   : OK   : Vissza
+300031	: Mozgás   : Lapozás   : Belehallgatás   /: Kamera mozgatása   : OK   : Vissza
+300032	: Mozgás   : OK   : Vissza
+300033	: Kiválaszt   : Gyors mozgás   : OK/Színváltás   : Vissza
+300034	: Súgó   : Mozgás   : Beállítás   : Nézet mozgatása   : Karakter mozgatása   : OK/Billentyűzet   : Vissza
+300035	: Mozgás   : Kategória   : Nézet mozgatása   : Zoom   : Belehallgatás   : Lapozás   : OK   : Vissza
+300036	: Kiválaszt   : Lapozás   : OK   : Vissza
+300037	: Mozgás   : Kategória   : Lapozás   : OK   : Vissza
+300038	: Mozgás   : Beállítás   : OK   : Vissza
+300039	: Mozgás   : OK   : Vissza
+300040	: Mozgás   : OK   : Vissza
+300041	: Mozgás   : Gyors mozgás   : OK   : Vissza
+300042	: Mozgás   : Gyors mozgás   : Videó megnézése   : OK   : Vissza
+300043	: Mozgás   : Gyors mozgás   : Videó megnézése   : OK   : Vissza
+300044	: Mozgás   : Lapozás   : OK   : Vissza
+300045	: Mozgás   : Lapozás   : OK   : Vissza
+300046	: Mozgás   : Gyors mozgás   : OK   : Vissza
+300047	: Mozgatás   : Gyors mozgás   : Mozgás   : Lapozás   : OK   : Vissza
+300048	: Hely/Pálya   : Mozgatás   : Gyors mozgás   : Szerkesztőmenü   : Videó megnézése   : OK   : Vissza
+300049	: Mozgás   : Gyors mozgás   : OK   : Vissza
+300050	: Mozgás   : Gyors mozgás   : OK   : Vissza
+300051	: Mozgás   : Lapozás   : Beállítás   : OK   : Vissza
+300052	: Mozgás   : Gyors mozgás   : OK   : Vissza
+300053	: Súgó   : Kéz mozgatása   : Hátoldal   : Érintés   : Menü megnyitása   : Vissza
+300054	: Mozgás   : OK   : Vissza
+300055	: Mozgás   : Forgatás   : OK   : Vissza
+300056	: Mozgás   : Forgatás   : OK   : Vissza
+300057	: Mozgás   : OK   : Vissza
+300058	: Mozgás   : Forgatás   : OK   : Vissza
+300059	: Karakterváltás   : Mozgás   : Beállítás   : Menü áthelyezése   : OK   : Bezárás
+300060	: Menü mutatása   : Karakterváltás   : Mozgás   : Beállítás   : Menü áthelyezése   : Bezárás
+300061	: Súgó   : Lapváltás   : Mozgás   : Lapozás   : Szerkesztőmenü   : OK   : Vissza
+300062	: Mozgás   : Lapozás   : OK   : Vissza
+1000000	Vissza a főmenübe?
+1000001	Vissza a DIVA Roomba?
+1000002	Elindítod az oktatót?
+1000003	Válaszd ki, melyik\noktatót játszod!
+1000004	Ezt a dalt játszod?
+1000005	Megnézed a\ndal videóját?
+1000006	Vissza a dalválasztáshoz?
+1000007	Vissza a címképernyőre?
+1000008	Vissza a címképernyőre?\nA nem mentett adatok elvesznek.
+1000009	Kilépsz az Edit Mode-ból.\nA nem mentett változtatások elvesznek.\nFolytatod?
+1000010	Megnyitod a stílusmenüt?
+1000012	Ezt a dalt játszod?
+1000020	Kilépsz a portré módból?
+1000021	Kilépsz a fotóstúdióból?
+1000022	Megnyitod a stílusmenüt?
+1000023	Visszaállítod a helyet?
+1000024	Törlöd ezt a beállítást?
+1000025	Befejezed a minijátékot?
+1000026	Játszol még egyet?
+1000027	Megveszed?\n"%s"\nÁra: %d Diva Points
+1000028	Köszönjük a vásárlást!
+1000029	Nincs elég Diva Points!
+1000030	Most nincs eladó skin.
+1000031	Vissza a portré módba?
+1000032	Vissza a fotóstúdióba?
+1000034	Vissza a Live Studióba?
+1000035	[Kiemelt dal]\n\nA szivárványszínű dalok kiemeltek.\nHa teljesíted őket, több Diva\nPointsot kapsz a szokásosnál.\nA bónusz csak egyszer jár!
+1000037	Nincs Edit. Vissza a\nritmusjáték menüjébe.
+1000038	Nincs mit szerkeszteni.
+1000039	Kedvencekhez
+1000040	Átnevezés
+1000041	Kedvenc törlése
+1000042	Sorrend módosítása
+1000043	Átnevezed?
+1000044	Törlöd a kedvencet?
+1000045	Módosítod a sorrendet?
+1000046	Felveszed a kedvencek közé?
+1000047	A kedvencek közé került.
+1000048	Nem sikerült felvenni a kedvencek közé.
+1000049	Irány a bolt?
+1000050	Ehhez a modulhoz nem adható tárgy.
+1000051	Ez a modul nem használható a DIVA Roomban.
+1000052	Leveszed az összes tárgyat?
+1000053	Nem sikerült beírni a szöveget.
+1000054	Vissza a stílusmenübe?
+1000055	Nincs mit betölteni.
+1000056	Vissza a szerkesztéshez?
+1000057	Betöltöd ezt a kedvencet?
+1000058	Lecseréled ezt a kedvencet?
+1000059	Más karakter kedvence\nnem tölthető be.
+1000060	Már a kedvencek között van.
+1000061	Elveted a változtatásokat?
+1000062	Felveszed a palettára?
+1000063	Paletta átnevezése
+1000064	Paletta törlése
+1000065	Átnevezed a palettát?
+1000066	Törlöd a palettát?
+1000067	Létrehozod az új rendszeradatokat?\n"Hatsune Miku: Project DIVA F 2nd"
+1000068	A játék tud automatikusan menteni.\nBekapcsolod az automatikus mentést?\n\n* Később az Egyéb menüben módosíthatod.\n* Az Edit Mode nem ment automatikusan.
+1000071	Nem fér el a videó. Válts modult!
+1000072	Az előző modult használod?
+1000073	Az ajánlott modult használod?
+1000074	Az alap modult használod?
+1000075	Elveted a változtatásokat?
+1000076	Ez a cím még nincs meg.
+1000077	A profil zárolva van, nem törölhető.
+1000078	Törlöd ezt a profilt?
+1000081	Néhány tévén állítani kell a kép méretén.\nFigyelj rá, hogy a piros keret\nteljesen látszódjon!\nEz az Egyéb menüben is megtalálható.
+1000082	Megnézed, mi oldható fel?
+1000085	Új dal játszható:\n"%s".
+1000086	Már játszhatod ezt az oktatót: "%s".
+1000087	Új modul a boltban:\n"%s"!
+1000088	Új tárgy a boltban:\n"%s"!
+1000089	Már ide is beléphetsz: DIVA Room, %s.
+1000090	Új szobatéma a boltban:\n"%s".
+1000091	Új bútor a boltban:\n"%s".
+1000092	Új szobatárgy a boltban:\n"%s".
+1000093	Új ajándék a boltban:\n"%s".
+1000094	Új dal a Live Studióban:\n"%s".
+1000096	Új skin a boltban:\n"%s".
+1000097	Új címet kaptál:\n"%s".
+1000105	Mentve.
+1000110	A rendszeradatok törlődtek. A Cross-Save\nés az automatikus mentés ki van kapcsolva.\nHa mentesz az "Egyéb" menü "Mentés"\npontjában, újra bekapcsolnak.
+1000112	Nem lehet menteni: nem jött létre a rendszeradatokhoz\nszükséges három hely.
+1000113	Mentés ellenőrzése...
+1000114	A szám nem található. Lekerül a listáról.
+1000118	Nincs mentés.
+1100009	Vissza
+1100048	Ezek az adatok törlődtek.
+1100049	Edit mentése
+1100050	Edit törlése
+1100051	Törlés
+1100052	Nem sikerült lekérni az adatokat.
+1100053	(Törölve)
+1100064	Edit törlése...
+1100065	Nem sikerült\ntörölni az Editet.
+1100067	Edit\ntörölve.
+1100068	Menteni kell a rendszeradatokat. Folytatod?
+1100124	A rendszeradatok mentése\nkövetkezik. Folytatod?
+1100138	Törlöd az adatokat?
+1100139	Felülírod az adatokat?
+1100140	Nem sikerült beírni a szöveget.
+1100141	A dal túl nagy az\nimportáláshoz.
+1100142	Nincs elég hely!
+1200000	Átmásolod a\nlegutóbbi helyet?
+1200001	Visszaállítod a\nkamera szögét?
+1200002	Az animáció beállításai\nis megváltoznak.
+1200003	Nem törölhető animáció, amíg\nhangszer van a karakternél.
+1200004	Nem másolható animáció, amíg\nhangszer van a karakternél.
+1200005	Nem mozgatható animáció, amíg\nhangszer van a karakternél.
+1200006	Nem szerkeszthető animáció, amíg\nhangszer van a karakternél.
+1200007	Nem választható animáció, amíg\nhangszer van a karakternél.
+1200008	Válaszd ki, hová\nmásolod az Editet!
+1200009	Edit betöltve.
+1200010	Nem sikerült másolni.
+1200011	Másolás megszakítva.
+1200012	Nem sikerült betölteni.
+1200013	Betöltés megszakítva.
+1200014	Nem sikerült törölni.
+1200015	Törlés megszakítva.
+1200016	Jelszóval védett.\nÍrd be a jelszót!\nVissza a menübe:\n.
+1200017	Hibás jelszó!\nVissza a menübe:\n.
+1200018	Hibás jelszó!\nVissza a szerkesztőmenübe.
+1200019	Jelszóval védett.\nÍrd be a jelszót!\nVissza az opciókhoz:\n.
+1200020	Hibás jelszó!\nVissza az opciókhoz:\n.
+1200021	Hibás jelszó!\nVissza az opciókhoz.
+1200022	Jó jelszó
+1200023	: elindul a dal.\nNyomd ütemre: .\n30 másodperc után látod\naz átlagos BPM-et.
+1200024	Az ütem utáni hangok törlődnek,\nés elindul a valós idejű bevitel.\nHa nem jó a BPM, a dal és a hangok\nelcsúszhatnak egymástól.\nFigyelem: a valós idejű változtatások\nnem vonhatók vissza a szerkesztőmenü\n"Visszavonás" pontjával.
+1200025	A hurokban lévő hangok törlődnek,\nés elindul a valós idejű bevitel.\nHa nem jó a BPM, a dal és a hangok\nelcsúszhatnak egymástól.\nFigyelem: a valós idejű változtatások\nnem vonhatók vissza a szerkesztőmenü\n"Visszavonás" pontjával.
+1200026	Nem fér el több hang.
+1200027	Nem fér el több Technical\nZone. Előbb törölj egyet!
+1200028	Ide nem tehetsz Technical Zone-t:\ntúl közel van egy másikhoz.
+1200030	Néhány adat kicserélődött, mert a\nszükséges elemeket még nem vetted meg.
+1200031	Nem fér el a videó. Válassz\nmásik modult vagy színpadot!
+1200032	Nincs adat.
+1200033	A hurok túl rövid.
+1200034	Add meg a kezdőpontot!
+1200035	Add meg a végpontot!
+1200036	Add meg a tartományt!
+1200037	Módosítsd a hosszát!
+1200038	Nem fér el több szöveg.
+1200039	Túl nagy a videó. Csökkentsd!
+1200040	Minden nem mentett Edit-adat\nfelülíródik. Folytatod?
+1200041	Csak a meglévő hangok\nkerülnek be. Folytatod?
+1200042	Nincs hurok beállítva. Nyomd\nmeg: , és állítsd be a menüben!
+1200043	A hurok túl rövid. Legalább\negy negyed legyen!
+1200044	Válassz szerkesztőmódot!\nMindkettőben ugyanaz szerkeszthető.
+1200045	Válassz tartományt,\nmajd nyomd meg: .
+1200046	Válassz tartományt,\nmajd nyomd meg: .
+1200052	A bélyegkép\nfelülíródik. Folytatod?
+1200053	Elkészült a bélyegkép. Az opciók\n"A dal adatai" pontjában látod.
+1200054	A bélyegkép\ntörlődik. Folytatod?
+1200055	Add meg a szerkesztendő részt!
+1200056	Ide nem fér el a triola.\nVálassz másik helyet!
+1200057	A hang nem törölhető.\n\nMódosítsd a szomszédos hangokat úgy,\nhogy a láncban legfeljebb 4 ütés legyen\na hangok között, majd próbáld újra!
+1200058	Hangforrás
+1200059	Nincs adat a hangforrásról. Add\nmeg a szerkesztés opcióiban!
+1200060	Az Edit dala\nkicserélődött, mert nincs\nmeg a szükséges szám.
+1200061	Valódi magasság
+1200062	Egyforma magasság
+1200063	: Hang beszúrása
+1200064	: Vissza
+1300002	A feloldási listáról.
+1300003	Az Edit-játékról.
+1300008	A karakterek kéréseiről.
+1300010	A karakterekkel\nvaló kapcsolatról.
+1300016	A szerkesztés\nfőképernyőjéről.
+1300017	A könnyű módról.
+1300018	Mikudayóról.
+1300019	A stílusokról.
+1300020	A karakterek elhelyezéséről.
+1300021	Az animációkról.
+1300022	A kamerákról.
+1300023	A hangokról.
+1300024	A szerkesztés opcióiról.
+1300026	A portrékról.
+1300027	A fotóstúdióról.
+1300028	A dalválasztásról.
+1300030	A Live Studióról.
+1400000	Átrendezed a szobát?
+1400001	Megnyitod a stílusmenüt?
+1400002	Megnézed a jeleneteket?
+1400003	Választasz ajándékot?
+1400004	Megnézed a jelenetek gyűjteményét?
+1400005	Mész ide: %s?
+1400006	Használod: %s?
+1400007	Irány a bolt?
+1400008	Irány a bolt?
+1400009	Odaadod: %s?\nNeki: %s
+1400010	Kilépsz innen: %s?
+1400011	Módosítod: %s?
+1400012	Játszanál valamit?
+1400013	Már ebben a szobában vagy.
+1400014	Ide még nem mehetsz be.
+1400015	Ez a kütyü még nem használható.
+1400016	Leszedsz minden\ntárgyat a padlóról?
+1400017	Leszedsz minden\ntárgyat a polcról?
+1400018	Leszedsz minden\ntárgyat a falról?
+1400019	Már 22 tárgyad van. Több nem fér el.
+1400020	A kép kikerült a monitorra.
+1400021	Nem sikerült betölteni.\nVálassz 256x256 és 1920x1080\npixel közötti JPG vagy PNG\nképet, legfeljebb 10 MB-osat!
+1400022	Nem sikerült betölteni.
+1400023	Teljesíted a kérést?
+1400024	Talán most nem jó az idő az ajándékozásra...
+1400025	a karakter
+1500000	Kikapcsolod a tévét?
+1500001	Törlöd a lejátszási listát?
+1500002	Törlöd a számot?
+1500003	Indulhat a lejátszás?
+1500006	Mégse
+1500007	Nincs elég hely. Szabadíts\nfel helyet a listában!
+1600000	Nem sikerült betölteni.\nVálassz 256x256 és 1920x1080\npixel közötti JPG vagy PNG\nképet, legfeljebb 10 MB-osat!
+1600001	Nem sikerült betölteni.
+1600002	Új hátteret választasz?
+1600004	2D képek
+1600005	Háttér visszaállítása
+1600006	Nem sikerült menteni a képet.\nSzabadíts fel egy kis helyet!
+1600007	Nem sikerült menteni a képet.
+1700000	Más felhasználó mentése nem használható.
+1700001	Nincs elég szabad hely.
+1700007	Leállítod a mentést?
+1700008	Leállítod a betöltést?
+1700009	Leállítod a törlést?
+1700010	Nem sikerült menteni.\nLeállítod a mentést?
+1700011	Nem sikerült betölteni.\nLeállítod a betöltést?
+1700012	Nem sikerült törölni.\nLeállítod a törlést?
+1700013	Nem sikerült menteni:\n%s.\nLeállítod a mentést?
+1700014	Nem sikerült betölteni:\n%s.\nLeállítod a betöltést?
+1800000	A játék települni fog.\nLegalább %lldMB szabad hely\nkell hozzá. Folytatod?
+1800001	Megszakítod a telepítést?
+1800002	A telepítés kész.
+1800003	Telepítés megszakítása. Kérlek, várj.
+1800004	Telepítés. Ne kapcsold ki a PlayStation®3-at!
+1800005	Még kb. %d perc...
+1800006	Még kb. %d másodperc...
+1800007	Nem sikerült telepíteni a játékot.
+1800008	A játék már telepítve van.
+2000000	A gombok hangereje\n\na ritmusjátékban.
+2000001	A háttérzene hangereje.
+2000002	A hanghatások hangereje.
+2000006	A hangokat a tévé\n\nkéséséhez igazítja.
+2000007	Szóljon-e az ének, ha\n\nelvéted a hangot (MISS).
+2000008	A scratch érzékenysége.
+2000009	A flick érzékenysége.
+2000011	Automatikus mentés\n\nbe- és kikapcsolása.
+2000012	Elmenti az állásodat.
+2000013	★Állás betöltése
+2000014	★Állás törlése
+2000015	Vissza a címképernyőre.
+2000016	A hangokat a tévé\n\nkéséséhez igazítja. Csak\n\naz Edit-játékra érvényes.
+2000017	A kép méretének beállítása.
+2000018	3D a videókban és\n\na Live Studióban.
+2000019	A 3D kép mélysége.
+2000020	Mennyire lép ki a\n\n3D kép a síkból.
+2000021	3D a videókban és a\n\nLive Studióban. 3D\n\ntévé kell hozzá.
+2000022	A 3D kép mélysége.\n\n3D tévé kell hozzá.
+2000023	Mennyire lép ki a 3D kép a\n\nsíkból. 3D tévé kell hozzá.
+2000024	Játékbeállítások és dalszöveg:\n\njapán romaji vagy angol.
+2000025	Hangbeállítások.
+2000026	Képbeállítások.
+2000027	Mikor kell eltalálni\n\na hangokat a\n\nritmusjátékban.
+2000028	A játék adatainak\n\ntelepítése a\n\nPlayStation®3-ra.
+2000030	Biztonságos terület.
+2000031	Kezdjük a kalibrálást?
+2000032	Három hang úszik át lassan a képernyőn.\n\nNyomd meg: , amikor célba érnek!
+2000033	Kész a ritmusjáték késésének\nmérése. Ha mindhárom hangot\neltaláltad, jónak kell lennie.
+2000034	Gombok kalibrálása
+2000035	Újra
+2000036	Alkalmaz
+2000037	A sikeres Chance\n\nTime hangereje.
+2000038	A scratch irányítása a\n\nritmusjátékban. "Kar":\n\nbal és jobb kar.
+2000041	Dalszöveg: angol\n\nfordítás vagy japán\n\nszöveg romajival. Néhány\n\ndalnak nincs fordítása.
+2100011	Mindent le
+2100012	A BAD/MISS SAFE-nek
+2100013	számít: nem fogy az
+2100014	energia, de az eredmény
+2100015	"SO CLOSE" lesz.
+2100016	Ha elfogy az energiád,
+2100017	a tárgy egyszer
+2100018	100%-ra tölti.
+2100020	Könnyebb COOL, GOOD
+2100021	és SAFE értékelést
+2100022	elérni.
+2100024	Nem jön több
+2100025	dupla hang és
+2100026	dupla csillag.
+2100028	Nem jön több
+2100029	dupla hang és
+2100030	dupla csillag.
+2100032	A ☆ hangok gombbal is
+2100033	mennek: ///.
+2100036	A ☆ hangok gombbal is
+2100037	mennek: /.
+2100040	A hangok a szokásosnál
+2100041	később jelennek meg.
+2100044	A GOOD és a SAFE is
+2100045	energiába kerül, és
+2100046	a mérő csak félig
+2100047	telik meg.
+2100048	A hangok gyorsabban
+2100049	jönnek, mint máskor.
+2100052	A hangok és a célok
+2100053	kisebbek a szokásosnál.
+2100056	A hangok bármerről
+2100057	jöhetnek.
+2100060	Leveszi az összes
+2100061	viselt tárgyat.
+2200000	Editek letöltése\n\na ranglistáról.
+3000201	Ebben a menüben látod a modulokat és tárgyakat,\namelyeket a ritmusjátékban feloldhatsz.
+3000202	A "dalhoz kötött" feltételeket a kiválasztott\ndallal teljesíted. A "közös" feltételekbe\nminden eljátszott dal beleszámít.
+3000203	A fehér név azt jelenti, hogy már feloldottad. A\nszürkéknél vidd rá a kurzort, és látod a feltételeket.
+3000204	Ha feloldasz egy tárgyat, láthatod a fölötte\nés alatta lévők feltételeit is. Teljesítsd\nőket, és megveheted a tárgyat a boltban!
+3000301	Az Editek menüjében minden letöltött vagy saját Editet\njátszhatsz. Amire nincs szükség, töröld az Edit Mode-ban!
+3000302	Adj szívecskét egy Editnek, és kedvenc\nlesz! Válassz egyet, és nyomd meg: .
+3000303	A "Kedvencek" lapon csak a megjelölt dalok látszanak.
+3000401	Itt cserélheted a karakterek moduljait és a ritmusjáték\nskinjét. Nézz be a boltba is: rengeteg ruha vár!
+3000402	A modulokat karakterenként választod, a szereposztás\nmenüjében pedig felcserélheted a karaktereket. Ha\nfeloldottad, a dalhoz ajánlott modulok is használhatók!
+3000403	Néhány dalban vendégek is fellépnek. Ha teljesülnek\na feltételek, az ő moduljaikat is cserélheted.
+3000404	Válassz modulokat és tárgyakat, aztán jó szórakozást!\nA stílust ez állítja vissza: . A modulmenüben\nelmentheted és betöltheted a kedvenc stílusaidat.
+3000701	A DIVA Roomban Miku és a barátai laknak.
+3000702	A szoba menüjét ez nyitja: . A\n"Berendezés" pontban témát válthatsz,\nbútorokat és tárgyakat helyezhetsz el.
+3000703	A szoba néhány tárgya felkelti a karakter érdeklődését.\nEzeket a jeleneteket a menü "Jelenetek" pontjában látod.
+3000704	Az "Ajándékok" pontban meglepheted a karaktert!\nA fogadtatás a karaktertől, az ajándéktól és\nattól is függ, hányszor adtad már oda.
+3000705	A "Kütyük" között különleges\nfunkciójú tárgyak vannak.
+3000706	Ha egy karakter nagyon jókedvű, lehet egy kérése.\nHa különleges ikon jelenik meg a feje fölött,\nválts kapcsolat módba, és nézd meg, mit szeretne!
+3000707	Ha teljesítesz egy kérést, erősödik\na barátság, úgyhogy figyelj jól!
+3000801	Ha egy karakter nagyon jókedvű, lehet egy\nkérése. Ha különleges ikon jelenik meg, válts\nkapcsolat módba, és nézd meg, mit szeretne!
+3000802	Ha teljesítesz egy kérést, erősödik\na barátság, úgyhogy figyelj jól!
+3000901	A "Berendezés" pontban olyanra alakítod a szobát,\namilyenre csak akarod! Válassz tárgyat, és tedd le: !
+3000902	A "Szett cseréje" egyszerre cseréli az\nösszes bútort. Bútor nélkül persze nem megy!
+3000903	Válassz helyet, és nyomd meg: . A tárgyakat cserélni\nés levenni is lehet. Engedd szabadjára a fantáziád!
+3001101	Hallgassunk egy kis zenét? Válassz\negy számot, és indítsd el!
+3001102	A lejátszási lista olyan, mint a saját albumod. Válaszd\naz "Új lista" pontot, és megjelenik bal oldalt.
+3001103	Listát ezzel választasz: . A menüben szerkesztheted,\nátnevezheted, átrakhatod vagy törölheted.
+3001104	Válaszd a szerkesztést, majd a "Hozzáad" pontot!\nOlyan dalt vehetsz fel, amelynek van videója a\njátékban, vagy MP3-at a rendszer tárhelyéről.
+3001105	A jobb oldali listában módosítod a sorrendet\nés törölsz. Ha a "Foglalt" eléri a 100%-ot,\nnem fér több. A hely minden listára közös.
+3001106	Vegyél fel számokat, és hallgasd őket!\nKeverve és ismételve is mehet. Ha a "Szoba"\n"ON", a lista a DIVA Roomban is szól.
+3001201	Megnézünk egy videót? Válassz\negyet, és indítsd el!
+3001202	Videókból is készíthetsz listát, és annyiszor\nnézed a kedvenceket, ahányszor akarod. Válaszd\naz "Új lista" pontot, és megjelenik bal oldalt.
+3001203	Listát ezzel választasz: . A menüben szerkesztheted,\nátnevezheted, átrakhatod vagy törölheted.
+3001204	Válaszd a szerkesztést, majd a "Hozzáad" pontot\na "Hatsune Miku: Project DIVA F 2nd" dalaihoz.\nA jobb oldali menüben stílust, bónuszjelenetet\nés sorrendet váltasz, vagy törölsz.
+3001205	A "Bónuszjelenet" dönti el, látszik-e a bónuszjelenet. Az\nösszes lista együtt sem lépheti túl a jobb felső 100%-ot.
+3001206	Indítsd el az új listádat! Keverve és ismételve is\nmehet. A modulok ugyanazok, mint a ritmusjátékban.\nAz iránygombok dalt váltanak, a START kilép.
+3001301	Itt teljes képernyőn nézheted a képeket és a nyitóvideót.
+3001302	A menüt ez nyitja: . A képet kiteheted\na szoba monitorára, vagy képeket\nválaszthatsz a töltőképernyőkhöz.
+3001303	: a kép bekerül a töltőképernyők közé, vagy\nkikerül onnan. A DIVA Room monitorára is kiteheted.
+3001304	Saját képeket is megjeleníthetsz:\nválaszd ki őket a rendszer tárhelyéről.
+3001305	A kép 256x256 és 1920x1080 közötti, legfeljebb\n10 MB-os JPEG vagy PNG lehet. A progresszív JPEG\nés a váltottsoros PNG nem működik. Sajnáljuk!
+3001401	Most saját Editet készítesz a ritmusjátékhoz!\nTe csinálod a videót, és te helyezed el a\ngombok hangjait és a ☆ hangokat.
+3001402	Kezdjük az alapokkal! Válaszd az "Új létrehozása"\npontot, majd a könnyű módot (kezdőknek ideális!)\nvagy a normál módot (haladóknak!).
+3001403	Zenének a ritmusjáték egyik dala vagy a\nrendszer tárhelyén lévő MP3 is jó. Nézd\nmeg a Video Track és az MP3 lapot!
+3001404	Ezután állítsd be a BPM-et és az ütemet!\nA ritmusjáték dalainál már jók az\nértékek. MP3-nál neked kell beállítani.
+3001405	Aztán válassz színpadot a videóhoz! Nyugi, a BPM, az\nütem, a modulok és a színpad később is módosíthatók.
+3001406	Jöhetnek a modulok és a tárgyak. Egy Editben legfeljebb\nhárom karakter lehet. Kész a stílus? Akkor kezdjük!
+3001407	Ez a szerkesztőképernyő. Sorokra oszlik,\nmindegyik mást állít. Fel és le sort választ,\nbalra és jobbra az idővonalat mozgatja.
+3001408	Az idővonalon állítod be a karakterek helyét, animációit\nés arckifejezéseit, és itt mozgatod a kamerát. Hátteret\nis válthatsz, hatásokat és szöveget is adhatsz hozzá.
+3001409	A "Hangok" sorban állítod be a ritmusjáték hangjait\nés időzítésüket, valamint a Chance Time-ot és a\nTechnical Zone-t. Az első ütemben nem lehet hang.
+3001410	Szerkesztés közben belenézhetsz a videóba,\nvégignézheted vagy kipróbálhatod. Ellenőrizz\ngyakran, haladj lépésről lépésre! Rajta!
+3001501	Itt állítod be a BPM-et és az ütemet! A BPM\na percenkénti ütések száma, vagyis a dal\ntempója. Írd be, vagy méresd meg a játékkal!
+3001502	A BPM méréséhez indítsd el a dalt ezzel:\n, majd a zene ütemére nyomogasd ezt: .
+3001601	Az Edit Mode-ban blokkokat és ikonokat teszel az\nidővonalra: ezekből lesz a videó és a hangok.\nVálassz egy sort bal oldalt, és kezdheted!
+3001602	Fel és le sort vált, balra és jobbra a piros\nvonalat mozgatja az időben. A jobb kar zoomol.
+3001603	Ha kicsinyítesz, mindent látsz. Ilyenkor\na blokkok szürkék, és nem választhatók\nki. A szerkesztéshez nagyíts vissza!
+3001604	A videót a karakterek, a színpad, a\nhatások és a szöveg soraiban szerkeszted.
+3001605	Válassz egy karaktersort (1P, 2P...),\nés látod a részleteket, például az\nanimációkat és az arckifejezéseket.
+3001606	: a kiválasztott sor menüje. Válassz ikont vagy\nblokkot, és módosítsd a beállításait vagy a hosszát!
+3001607	A "Hangok" sorban készül a ritmusjáték kottája.\nA "Hangok beszúrása" az időt, a "Hangok\nelhelyezése" a helyet adja meg a képernyőn.
+3001608	Jobbra fent látod, mennyi helyet foglal a\nvideó és a kotta. Ne lépd túl a határt!
+3001610	: belenézés a videóba. Az ikonokat és\nblokkokat a szerkesztőmenüben törlöd: . A\n"Visszavonás" segít, de azért óvatosan törölj!
+3001611	A főképernyőn a START nyitja az opciókat. Ott\nmenthetsz, modult válthatsz és próbajátékot indíthatsz.
+3001701	Könnyű módban az alapok már készen vannak! Mozgasd a piros\nvonalat balra és jobbra! Az idővonalon már vannak blokkok\nés ikonok, próbálj ki többféle animációt és színpadot!
+3001702	Minden elemnek saját menüje van, ahol a\nbeállításokat, a blokk hosszát és egyebeket\nmódosíthatsz. Készíts igazán egyedi videót!
+3001703	A "Hangok" sorban készül a ritmusjáték kottája.\nA "Hangok beszúrása" és a "Hangok elhelyezése"\ndönti el, mikor és hol jelennek meg a hangok.
+3001704	Ha már belejöttél, az opciókban\nkiválaszthatod, mely sorok látsszanak. Most\npedig készíts egy fantasztikus videót!
+3001801	A Mikudayo modul különleges eset. A tárgyai\nnem cserélhetők, és semmit sem tud megfogni.\nMásik modult a stílusmenüben választhatsz.
+3001901	Itt veszel fel és veszel le tárgyakat,\npéldául sapkát és szemüveget. Vannak\nfejre, arcra, mellkasra és hátra valók.
+3001902	A karakter stílusát az opciók "Stílus" pontjában\nválasztod ki. Előbb a stílussorban állítsd be a\nmodulokat, különben nem látszanak az előnézetben!
+3002001	Ez a sor adja meg, hol áll a karakter,\nmilyen magasan van, és merre néz.
+3002002	Ha azt akarod, hogy a karakter mozogjon, adj meg kezdő-\nés véghelyzetet! Ha a kettő ugyanaz, egy helyben marad.
+3002101	Válassz animációt a listából, és a karakter\nmegmozdul. Állítható a sebesség és a\nkezdőpont, az átmenetek ki-be kapcsolhatók.
+3002201	Itt állítod be a kamera helyét és fókuszát, a\n"Beállítás" pontban pedig a pályáját. A kamera a\nblokk pontjait követi. Egy blokkban hat pont lehet.
+3002301	Nyomj meg egy gombot kétszer: dupla hang. Tartsd\nnyomva, és nyomj egy irányt: hosszú hang. A jobb kar ☆\nhangot szúr be, amely szintén lehet dupla vagy lánc.
+3002302	A "Hely" adja meg, hol van a hang. A\npályájához válaszd a "Pálya" pontot, és nyomd\nmeg: . Ezután kiválaszthatod a megfelelőt.
+3002401	Az opciókban kipróbálhatod és elmentheted az\nEditet. Rengeteg más beállítás is van ott.
+3002402	Az "Idővonal nézete" pontban elrejtheted a főképernyőről\na nem használt sorokat. Így kényelmesebb szerkeszteni.
+3002403	"A dal adatai" pontban írod be a címet, a szerzőt\nés a megjegyzést, és itt módosítod a nehézséget. A\nszerző az Edit-játékban és a hálózaton is látszik.
+3002404	A "Jelszó" pontban látod a jelszavadat. Ha megosztasz\negy Editet, jelszó nélkül senki sem módosíthatja.
+3002405	A jelszó magától beállítódik, de\naz Edit nélküle is játszható.
+3002406	A "Zenei adatok importálása" egy másik\nletöltött Edit hangjait tölti be.
+3002407	Az Editek NEM mentődnek maguktól! Ments, mielőtt\nkilépsz, különben minden elveszik! Ne felejtsd el!
+3002701	Fotózásra fel! A karaktereket az iránygombokkal\nmozgatod, a jobb karral forgatod, a ballal\nzoomolsz. Karakterváltás: .
+3002702	A menüt ez nyitja: . Ott választasz pózt,\narckifejezést és egyebet. Ha minden kész, kattints:\n. A kedvenc beállításaidat el is mentheted!
+3002703	A képbeállításoknál hátteret váltasz. Lehet a játék\negyik képe vagy egy fájl a PlayStation®3 tárhelyéről.
+3002704	A kép 256x256 és 1920x1080 közötti, legfeljebb\n10 MB-os JPEG vagy PNG lehet. A progresszív JPEG\nés a váltottsoros PNG nem működik. Sajnáljuk!
+3002705	Kép betöltéséhez legalább 16 MB szabad\nhely kell a PlayStation®3-on, rendben?
+3100101	Üdv a ritmusjátékban! Itt vannak az alapok! Válassz dalt\nés nehézséget a listából! A "Stílus" pontban választod\nki a karakterek moduljait és a játéktér skinjét!
+3100103	Simogasd meg a karakter fejét, és nő a szívlufi, de\nne hagyd kidurranni! Ha kidurran, vagy rossz helyen\nérsz hozzá, a karakter megharagszik. Vigyázz!
+3100104	Ha ügyes vagy, a karakter "Fever"\nállapotba kerülhet! Bökdösni általában nem\njó ötlet, de Fever alatt mindent szabad!
+3100105	Fever alatt nem durran ki a szívlufi,\núgyhogy bökdösd, amíg le nem jár az idő!\nGyakorolj, és barátkozz össze mindenkivel!
+3101101	Üdv a ritmusjátékban! Itt vannak az alapok! Válassz dalt\nés nehézséget a listából! A "Stílus" pontban választod\nki a karakterek moduljait és a játéktér skinjét!
+3101102	Fontos tanács! Néhány tévé késve mutatja a\nképet, ezért igazítani kell a gombok időzítését.\nHa valami nem stimmel, próbáld meg beállítani!
+3101103	A ritmusjáték szünet menüjében válaszd az "Opciók",\nmajd a "Gombok kalibrálása" pontot! Ugyanez a\nfőmenü Egyéb menüjében, a játékopcióknál is megvan.
+3101104	A DIVA Roomban így lépsz kapcsolat módba: ! Itt\nközelről látod a karaktert. A bal kar mozgatja a\nkezet, és ezzel érsz a karakterhez: .
+3101105	Simogasd meg a karakter fejét, és nő a szívlufi, de\nne hagyd kidurranni! Ha kidurran, vagy rossz helyen\nérsz hozzá, a karakter megharagszik. Vigyázz!
+3101106	Ha ügyes vagy, a karakter "Fever"\nállapotba kerülhet! Bökdösni általában nem\njó ötlet, de Fever alatt mindent szabad!
+3101107	Fever alatt nem durran ki a szívlufi,\núgyhogy bökdösd, amíg le nem jár az idő!\nGyakorolj, és barátkozz össze mindenkivel!
+3101108	Nézd meg a kedvenceid koncertjét! Válassz egy\nszámot a listából! Saját listát is készíthetsz,\nés a stílusmenüben modult válthatsz.
+3101109	Lengesd a fényrudakat a jobb\nkarral, és hozd lázba a közönséget!
+3101110	 és : kameraváltás; az iránygombok a fókuszt\nmozgatják. A bal kar a kamerát mozgatja,  és  zoomol.
+3101111	Ha a kamera automatikus, magától vált. Figyelem:\nilyenkor a bal karral nem mozgathatod a kamerát,\nés a fókuszt sem állíthatod a gombokkal.
+3101112	Különleges tipp, amit csak itt találsz! A Chance\nTime utolsó ☆ hangjára csinálj dupla flicket, és\na bónuszjelenet nélküli videót látod!
+3110101	A "Hatsune Miku: Project DIVA F 2nd" legtöbb dalához\nvan angol szöveg! Nagyon könnyű bekapcsolni.
+3110102	A főmenüben nyisd meg az "Egyéb" pontot, és\nállítsd a "Dalszöveg" értékét "English"-re!\nA Live Studióban is látszani fog.
+3110106	A lefordított szöveg a Live Studióban is\nmegvan! Nyisd meg az "Egyéb" menüt, és\nállítsd a "Dalszöveg" értékét "English"-re!
+6000000	Igen
+6000001	Nem
+6000010	Mutat
+6000011	Elrejt
+6000012	Beállítások
+6000013	Hossz módosítása
+6000014	Kilépés
+6000015	Kézi
+6000016	Sablonok
+6000017	Nincs
+6000018	Nehézség
+6000020	Írj be szöveget!
+6000021	Paletta választása
+6000022	Szájmozgás választása
+6000023	Kéz választása
+6000024	Arc választása
+6000025	Hatás módosítása
+6000026	Úszás módosítása
+6000027	NÉVTELEN
+6000028	Írj megjegyzést!
+6000029	NINCS ADAT
+6000030	Írd be a jelszót!
+6000031	Írhatsz megjegyzést.
+6000032	Chance Time beállítása
+6000033	Technical Zone beállítása
+6010000	Opciók
+6010001	Egyéb menük
+6010002	Gombhangok
+6010003	Zene
+6010004	Hanghatások
+6010005	Csillagok irányítása
+6010006	Gombok kalibrálása
+6010007	Ének hibánál
+6010008	Autom. mentés
+6010009	Mentés
+6010010	★Állás betöltése
+6010011	★Állás törlése
+6010012	Címképernyőre
+6010013	Opciók 1
+6010014	Opciók 2
+6010015	Editek kalibrálása
+6010016	Képméret
+6010018	3D mélység
+6010019	3D kiemelés
+6010020	Játék telepítése
+6010021	Zene hangereje
+6010022	Gombok hangereje
+6010023	Hatások hangereje
+6010024	Gombok kalibrálása
+6010025	Editek kalibrálása
+6010026	3D mélység beállítása
+6010027	3D kiemelés beállítása
+6010028	Chance Time hangereje
+6010029	Scratch érzékenység
+6010030	3D visszaállítása
+6010031	Kép
+6010033	Mindkettő
+6010034	Ének nélkül
+6010035	Énekkel
+6010036	Kicsi
+6010037	Köz.
+6010038	Nagy
+6010039	Játékopciók
+6010040	Hangopciók
+6010041	Tévéopciók
+6010042	Könnyű kalibrálás
+6010043	Az előző játék Editjei
+6010047	Kalibrálás újra
+6010048	Alkalmaz
+6010049	Kar
+6010050	Auto
+6010051	Kézi
+6010052	Flick érzékenység
+6010053	Biztonságos terület
+6010054	Oktató
+6010055	Ritmusjáték
+6010056	Főmenü
+6010057	Dalszöveg
+6010058	Japán romaji
+6020000	Miku szobája
+6020001	Rin szobája
+6020002	Len szobája
+6020003	Luka szobája
+6020004	Kaito szobája
+6020005	Meiko szobája
+6020006	Vendégszoba
+6020007	(Itt vagy)
+6020008	Berendezés
+6020009	Stílus
+6020010	Jelenetek
+6020011	Ajándékok
+6020012	Kütyük
+6020013	Jelenetgyűjtemény
+6020014	Barátság
+6020015	Másik szoba
+6020016	Ébresztőóra
+6020017	Konyhai óra
+6020018	Zenegép
+6020019	Tévé
+6020020	Konzol
+6020021	Galéria
+6020022	Szobatémák
+6020023	Bútorok
+6020024	Dísztárgyak
+6020025	Bolt
+6020026	Asztal
+6020027	Székek
+6020028	Polcok
+6020029	Ágyak
+6020030	Bútorszettek
+6020031	Monitorok
+6020032	Padlóra
+6020033	Polcra
+6020034	Falra
+6020035	Módosítás
+6020036	Ajándék - étel
+6020037	Ajándék - egyéb
+6020038	Bolt
+6020039	: a barátság szintje most 1.
+6020040	: a barátság szintje most 2.
+6020041	: a barátság szintje most 3.
+6020042	: a barátság szintje most 4.
+6020043	: a barátság szintje most 5.
+6020044	: a barátság a csúcson van!
+6020045	Ezt a jelenetet\nmég nem láttad.
+6020046	Szett cseréje
+6020047	Elektronikus
+6020048	Csengő
+6020049	Madárcsicsergés
+6020050	Tárgyak elhelyezése
+6030000	Lista választása
+6030001	Új lista
+6030002	Hozzáad
+6030003	Lista
+6030004	Lista neve
+6030005	Foglalt
+6030006	Sorrend
+6030007	Bónuszjelenet
+6030008	Törlés
+6030009	A szoba monitorára
+6030010	Levétel a monitorról
+6030011	Mind kijelölése
+6030012	Képek visszaállítása
+6030013	Töltőképernyő
+6030014	Levétel a monitorról
+6030015	Saját kép
+6030016	Monitor visszaállítása
+6030024	Részletek
+6030025	Törlés
+6030027	Méret
+6040001	Keverés
+6050000	Stílusmenü
+6050002	Keverés
+6050003	Nincs
+6050004	Módosítás
+6050005	Szereposztás
+6050006	Videó
+6050007	Kedvenc betöltése
+6050008	Kedvenc szerkesztése
+6050009	Változtatások elvetése
+6050010	Modul
+6050011	Fej
+6050012	Arc
+6050013	Mell
+6050014	Vissza
+6050015	Stílus beállítása
+6050016	Bolt
+6050017	Figura
+6050018	Levesz
+6050019	Előző modul
+6050020	Ajánlott
+6050021	Alap
+6050022	Skin
+6050023	Stílus %02d
+6050024	Stílus
+6050025	Nevezd el a stílust!
+6060000	Statisztika
+6060001	Dalonként
+6060002	Címek
+6060003	Saját profil
+6060005	Nem
+6060006	Férfi
+6060007	Nő
+6060008	Titkos
+6060009	Rekordok
+6060011	Születésnap
+6060015	Cím
+6060016	Írj be szöveget!
+6060017	Kedvenc dal
+6060018	Modul
+6060019	Figura
+6060020	Zárolva
+6060021	Zárolva
+6060023	Törlés
+6060024	Profil
+6060025	Profilok
+6060026	Írj megjegyzést!
+6060027	Becenév
+6060028	Megjegyzés
+6060029	Kedvenc dal választása
+6070000	Modulok/Tárgyak
+6070001	Ajándékok
+6070002	Szobatárgyak
+6070003	Fejre
+6070004	Arcra
+6070005	Mellkasra
+6070006	Hátra
+6080001	Létrehozás
+6080004	Rendszeradatok\nelőkészítése.
+6080008	Nehézség:
+6080010	(Üres)
+6080011	Ez a hely üres, nem tölthető be.\n Ha új játékot kezdesz, ide mentsd!
+6080012	Rendszeradatok
+6080019	Rendszeradatok%d
+6090000	Gomb
+6090001	Hosszú
+6090002	Dupla
+6090005	Lánc
+6090007	Mint a gomb
+6090008	Mint a scratch
+6090009	Mint a flick
+6099000	Segítségek
+6099001	Gombhangok
+6099002	Indítás
+6100000	Vissza a játékhoz
+6100001	Vissza a videóhoz
+6100002	Dalválasztás
+6100003	Vissza a listához
+6100004	Vissza a szerkesztéshez
+6100005	Újra
+6100006	Opciók
+6100007	3D beállítások
+6100008	Vissza
+6110000	Skin
+11000000	Nyitóvideó
+11001001	Nyitóvideó
+11050027	Háttér
+11050030	Szoba
+30000000	Árnyék mutatása
+30000001	Animáció választása
+30000002	Animáció beállítása
+30000003	Színpad választása
+30000004	Minden arckifejezés
+30000005	Arckifejezések 1
+30000006	Arckifejezések 2
+30000007	Paletta választása
+30000008	Z tengely
+30000009	BPM és ütem
+30000010	BPM mérése
+30000011	Első színpad
+30000012	2D kép választása
+30000013	Szerkesztőmenü
+30000014	Stílus
+30000015	Tekintet beállítása
+30000016	Modell mutatása
+30000017	Szemhéj beállítása
+30000018	Szín módosítása
+30000019	Minden animáció
+30000020	Hétköznapi
+30000021	Tárgyak
+30000022	Mozgás
+30000023	Dráma
+30000024	Tánc A
+30000025	Tánc B
+30000026	Egyedi táncok
+30000027	Hangszerek
+30000028	Minden kamera
+30000029	Fix kamera
+30000030	Zoomoló kamera
+30000031	Csúszó kamera
+30000032	Követő kamera
+30000033	Karakterkamera
+30000034	Forgó kamera
+30000035	Darukamera
+30000036	Kamera beállítása
+30000037	Minden háttér
+30000038	Színpad 1
+30000039	Színpad 2
+30000040	Színpad 3
+30000041	2D képek 1
+30000042	2D képek 2
+30000043	2D képek 3
+30000044	2D képek 4
+30000045	2D képek 5
+30000046	Színpad beállítása
+30000047	Hatás választása
+30000048	Kategória 1
+30000049	Kategória 2
+30000050	Kategória 3
+30000051	Kategória 4
+30000052	Minden hely
+30000053	Állandó helyek
+30000054	Mozgó helyek
+30000055	Tárgy választása
+30000056	Bal kézbe
+30000057	Jobb kézbe
+30000058	Mindkét kézbe
+30000059	Hangszerek
+30000060	Modell mutatása
+30000061	Karakter helye
+30000062	Arckifejezés beállítása
+30000063	Archatás választása
+30000064	Tekintet
+30000065	Pislogás beállítása
+30000066	Bal kéz tartása
+30000067	Jobb kéz tartása
+30000068	Bal kéz
+30000069	Jobb kéz
+30000070	Szájforma választása
+30000071	Szájforma
+30000072	Ritmus beállítása
+30000073	BPM beállítása
+30000074	Ütem beállítása
+30000075	Hangok beállítása
+30000076	Hangok: beszúrás
+30000077	Bevitel módja
+30000078	Szerkesztőmenü
+30000079	Jelölők beszúrása
+30000080	Dal eleje
+30000081	Dal vége
+30000082	Jelölő elhelyezése
+30000083	Chance Time beállítása
+30000084	Technical Zone beállítása
+30000085	Palettára
+30000086	Paletta szerkesztése
+30000087	Hatás beállítása
+30000088	Úszás beállítása
+30000089	Stílus mutatása
+30000090	Minden úszás
+30000091	Beúszás
+30000092	Kiúszás
+30001000	Megtart és vissza
+30001001	Alsó vonal (Bal → Jobb)
+30001002	Alsó vonal (Jobb → Bal)
+30001003	Felső vonal (Bal → Jobb)
+30001004	Felső vonal (Jobb → Bal)
+30001005	Oda-vissza (Balról alulról)
+30001006	Oda-vissza (Jobbról alulról)
+30001007	2x oda-vissza (Balról alulról)
+30001008	2x oda-vissza (Jobbról alulról)
+30001009	Függőleges (Balról fentről)
+30001010	Függőleges (Jobbról fentről)
+30001011	Ív felfelé (Bal → Jobb)
+30001012	Ív felfelé (Jobb → Bal)
+30001013	Ív lefelé (Bal → Jobb)
+30001014	Ív lefelé (Jobb → Bal)
+30001015	Paralelogramma 1 (Jobbra)
+30001016	Paralelogramma 1 (Balra)
+30001017	Paralelogramma 2 (Jobbra)
+30001018	Paralelogramma 2 (Balra)
+30001019	Háromszög (Jobbra)
+30001020	Háromszög (Balra)
+30001021	Kis kör (Jobbra)
+30001022	Kis kör (Balra)
+30001023	Nagy kör (Jobbra)
+30001024	Nagy kör (Balra)
+30002001	Hangok beszúrása
+30002002	Hangok elhelyezése
+30002003	Normál bevitel
+30002004	Triolák
+30002005	Valós idejű
+30002006	Scratch beszúrásához
+30002007	érintsd meg ezt.
+30002008	Tedd a hangokat
+30002009	az idővonalra!
+30002010	Negyedtriola
+30002011	Nyolcadtriola
+30002012	Nem fér több triola.
+30002013	: a triola
+30002014	tartománya.
+30002015	Az elejétől
+30002016	Innen
+30002017	Csak a hurokban
+30002018	Hely
+30002019	Pálya
+30002020	Sablonok
+30002021	Sablon választása
+30002022	Sablon használata
+30003001	Add meg a tartományt:
+30003002	Chance Time.
+30003003	Add meg a tartományt:
+30003004	Technical Zone.
+30003005	BPM beállítása
+30003006	Ütem beállítása
+30003008	Ütem
+30003009	Nem fér több BPM.
+30003010	Nem fér több ütem.
+30003011	Videó vége
+30003012	Dal eleje
+30003013	Jelölő elhelyezése
+30003014	Dal eleje
+30003015	Nem fér több jelölő.
+30003016	: jelölő lerakása.
+30003017	 - vissza.
+30003018	: bélyegkép készítése.
+31000000	Hurok beállítása
+31000001	Áthelyezés
+31000002	Másolás
+31000003	Bélyegkép készítése
+31000004	Törlés
+31000005	Palettára
+31000006	Paletta szerkesztése
+31000007	Blokk színe
+31000008	Rács be/ki
+31000009	Előző jelölő
+31000010	Következő jelölő
+31000011	Visszavonás
+31000012	Újra
+31000013	Áthelyezés
+31000014	Tükrözés függőlegesen
+31000015	Tükrözés vízszintesen
+31000016	Tartomány áthelyezése
+31000017	Tartomány másolása
+31000018	Tartomány törlése
+31000101	Új létrehozása
+31000102	Betöltés
+31000103	Törlés
+31000104	Megkettőzés
+31000105	Oktató
+31000106	Válassz szerkesztőmódot!
+31000107	Mindkét módban ugyanaz szerkeszthető.
+31000108	Könnyű mód
+31000109	Normál mód
+31000110	Minta-Edit betöltése
+31000111	Az előző játék Editjei
+32000000	Animáció
+32000001	Hatás
+32000002	Színpad
+32000003	Sebesség
+32000004	Átmenet
+32000005	Átmenet ideje
+32000006	Kezdőpont
+32000007	Karakter helye
+32000008	Pislogás
+32000009	Szem nyitottsága
+32000010	Pislogás be
+32000011	Pislogás ki
+32000012	Bezárás
+32000013	Szájforma
+32000014	Kézforma
+32000015	Tekintet iránya
+32000016	Archatások
+32000017	Tárgy
+32000018	Arckifejezés
+32000019	Vízszintes
+32000020	Függőleges
+32000021	Mélység
+32000022	Fordulás
+32000023	Irány
+32000024	Kamera helye    Hely X
+32000025	                Hely Y
+32000026	                Hely Z
+32000027	Irány           Hely X
+32000028	                Hely Y
+32000029	                Hely Z
+32000030	Nincs
+32000032	Tekintet
+32000035	Animáció helye
+32000036	Videó
+32000037	Helyek
+32000038	Úszás
+32000039	Úszás helye
+32000040	Színpad beállítása
+33000000	Főképernyő
+33000001	Karakter
+33000002	Karakter: Modell
+33000003	Karakter: Stílus
+33000004	Karakter: Árnyék
+33000005	Karakter: Hely
+33000006	Karakter: Animáció
+33000007	Karakter: Arckifejezés
+33000008	Karakter: Archatás
+33000009	Karakter: Tekintet
+33000010	Karakter: Pislogás
+33000011	Karakter: Jobb kéz
+33000012	Karakter: Bal kéz
+33000013	Karakter: Szájforma
+33000014	Karakter: Tárgy
+33000015	Színpad
+33000016	Kamera
+33000017	Hatás
+33000018	Úszás
+33000019	Szöveg
+33000020	Ritmus
+33000021	Hangok
+33000022	Hangok: beszúrás
+33000023	Hangok: Beszúrás: Normál
+33000024	Hangok: Beszúrás: Valós idejű
+33000025	Hangok: Beszúrás: Triola
+34000000	Elejétől
+34000001	Próbajáték
+34000002	Az előző ütemtől
+34000003	Megnézés
+34000004	Megnézés az elejétől
+34000005	Az előző ütemtől
+34000006	Betöltés
+34000007	Mentés
+34000008	Zenei adatok importálása
+34000009	Idővonal nézete
+34000010	Idő/ütem állandóan
+34000011	Idő mutatása
+34000012	Ütem mutatása
+34000013	Saját paletta neve
+34000014	Írj be szöveget!
+34000015	Dal címe
+34000016	Edit szerzője
+34000017	Hangforrás
+34000018	Írj megjegyzést!
+34000019	Nehézség módosítása
+34000020	Jelszó
+34000021	Stílus
+34000022	Karakterek magassága be/ki
+34000023	Teljes képernyő be/ki
+34000024	A dal adatai
+34000025	Hatások beállítása
+34000026	Rács beállítása
+34000027	Szerkesztés vége
+34000028	Gombok hangja
+34000029	Scratch hangja
+34000030	Flick hangja
+34000031	Próbáld ki az Editedet!
+34000032	"Az előző ütemtől":
+34000033	egy ütemmel korábbról.
+34000035	A SELECT mutatja vagy
+34000036	elrejti az időt/ütemet.
+34000037	Nézd meg az Editedet!
+34000038	"Az előző ütemtől":
+34000039	az Edit egy ütemmel
+34000040	korábbról indul.
+34000041	A SELECT mutatja vagy
+34000042	elrejti az időt/ütemet.
+34000043	Válaszd ki, mi látsszon
+34000044	az idővonalon!
+34000045	Rejtsd el a kész sorokat,
+34000046	így átláthatóbb!
+34000047	Jelenlegi beállítások
+34000048	Gombhang
+34000049	Scratch-hang
+34000050	Flick-hang
+34000051	Zenei adatok importálása
+34000052	Hangokat és mást tölt be
+34000053	egy másik Editből.
+34000054	(Ezután a "Visszavonás"
+34000055	nem hozza vissza az
+34000056	előző Editet.)
+34000057	Jelszó
+34000058	Jelszó megnézése/módosítása.
+34000059	A dal adatai
+34000060	Cím
+34000061	Szerző
+34000062	Hangforrás
+34000063	Jegyzet
+34000064	Bélyegkép
+34000065	Elmenti az Editet.
+34000066	Betölti az Editet.
+34000067	Kilép az Edit Mode-ból.
+34000068	Jelszó módosítása
+34000069	Gomb
+34000070	Hosszú
+34000071	Dupla
+34000072	Scratch
+34000073	Lánc
+34000074	D-csillag
+34000075	Nincs
+34000076	Mint a gomb
+34000077	Mint a scratch
+34000078	Igen
+34000079	Flick
+34000080	Mint a flick
+34000081	Skin beállítása
+35000000	Jelölő
+35000002	Modell mutatása
+35000003	Stílus mutatása
+35000004	Árnyék mutatása
+35000005	Karakter helye
+35000006	1P Animáció
+35000007	1P Tárgyak
+35000008	1P Arckifejezés
+35000009	1P Archatás
+35000010	1P Bal kéz
+35000011	1P Jobb kéz
+35000012	1P Tekintet
+35000013	1P Pislogás
+35000014	1P Ajkak
+35000016	Modell mutatása
+35000017	Stílus mutatása
+35000018	Árnyék mutatása
+35000019	Karakter helye
+35000020	2P Animáció
+35000021	2P Tárgyak
+35000022	2P Arckifejezés
+35000023	2P Archatás
+35000024	2P Bal kéz
+35000025	2P Jobb kéz
+35000026	2P Tekintet
+35000027	2P Pislogás
+35000028	2P Ajkak
+35000030	Modell mutatása
+35000031	Stílus mutatása
+35000032	Árnyék mutatása
+35000033	Karakter helye
+35000034	3P Animáció
+35000035	3P Tárgyak
+35000036	3P Arckifejezés
+35000037	3P Archatás
+35000038	3P Bal kéz
+35000039	3P Jobb kéz
+35000040	3P Tekintet
+35000041	3P Pislogás
+35000042	3P Ajkak
+35000043	Színpad
+35000044	Kamera
+35000045	Úszás
+35000046	Hatás
+35000047	Szöveg
+35000048	Ritmus
+35000049	Hangok
+35000052	Pislogás
+35000053	Stílus mutatása
+35000054	Tárgyak
+35000055	Tekintet
+35000056	Animáció
+35000057	Szájmozgás
+35000058	Karakter helye
+35000059	Árnyék mutatása
+35000060	Archatások
+35000061	Modell mutatása
+35000062	Arckifejezés
+35000100	▼Karakter
+35000101	▲Karakter
+36000000	Mutat
+36000001	Átmenet ideje
+36000002	Modell mutatása
+36000003	Sebesség
+36000004	Kezdőpont
+36000005	Átmenet
+36000006	Nyitás/zárás
+36000007	Pislogás
+36000008	Vízszintes
+36000009	Függőleges
+36000010	Mélység
+36000011	Fordulás
+36000012	Karakterek köre
+36000013	Pont szerkesztése
+36000014	Pont törlése
+36000015	Pont hozzáadása
+36000016	Válaszd ki az\núj pont helyét!
+36000017	Válassz egy pontot!
+36000018	Kamera pályája
+36000019	Gyorsulás
+36000020	Állandó
+36000021	Finom
+36000022	Kamera dőlése
+36000023	Utolsó hely másolása
+36000024	Képhatások
+36000025	Szög visszaállítása
+36000026	Ív
+36000027	Egyen.
+36000028	ALAP
+36000029	Minta A
+36000030	Minta B
+36000031	Minta C
+36000032	Minta D
+36000033	Kamera
+36000034	Fókusz
+36000035	Fókusz a karakteren
+36000036	Fókuszban lévő
+36000037	Fókusz
+36000101	Kezdőpont
+36000102	[Fix] Elöl/Közel
+36000103	[Fix] Elöl/Közép
+36000104	[Fix] Elöl/Távol
+36000105	[Fix] Jobb/Közel
+36000106	[Fix] Jobb/Közép
+36000107	[Fix] Jobb/Távol
+36000108	[Fix] Bal/Közel
+36000109	[Fix] Bal/Közép
+36000110	[Fix] Bal/Távol
+36000111	[Zoom] Elöl/Távol → Közel
+36000112	[Zoom] Elöl/Közel → Távol
+36000113	[Zoom] Jobb/Távol → Közel
+36000114	[Zoom] Jobb/Közel → Távol
+36000115	[Zoom] Bal/Távol → Közel
+36000116	[Zoom] Bal/Közel → Távol
+36000117	[Csúszó] Jobb → Bal / Közel
+36000118	[Csúszó] Bal → Jobb / Közel
+36000119	[Csúszó] Jobb → Bal / Távol
+36000120	[Csúszó] Bal → Jobb / Távol
+36000121	[Követő] Jobb → Bal
+36000122	[Követő] Bal → Jobb
+36000123	[Követő] Fel → Le
+36000124	[Követő] Le → Fel
+36000125	[Karakter] Kép jobb → Karakter
+36000126	[Karakter] Kép bal → Karakter
+36000127	[Karakter] Kép felül → Karakter
+36000128	[Karakter] Karakter → Kép felül
+36000129	[Karakter] Kép jobb → Arc
+36000130	[Karakter] Kép bal → Arc
+36000131	[Karakter] Arc → Kép bal
+36000132	[Karakter] Arc → Kép jobb
+36000133	[Karakter] Kép alul → Arc
+36000134	[Karakter] Kép felül → Arc
+36000135	[Karakter] Arc → Kép felül
+36000136	[Karakter] Arc → Kép alul
+36000137	[Forgó] Jobb → Közép/Közel → Bal/Alul
+36000138	[Forgó] Jobb → Közép/Közel → Bal/Közép
+36000139	[Forgó] Jobb → Közép/Közel → Bal/Felül
+36000140	[Forgó] Bal → Közép/Közel → Jobb/Alul
+36000141	[Forgó] Bal → Közép/Közel → Jobb/Közép
+36000142	[Forgó] Bal → Közép/Közel → Jobb/Felül
+36000143	[Forgó] Jobb → Közép → Bal/Alul
+36000144	[Forgó] Jobb → Közép → Bal/Közép
+36000145	[Forgó] Jobb → Közép → Bal/Felül
+36000146	[Forgó] Bal → Közép → Jobb/Alul
+36000147	[Forgó] Bal → Közép → Jobb/Közép
+36000148	[Forgó] Bal → Közép → Jobb/Felül
+36000149	[Körbe] Jobb → Körbe/Közel
+36000150	[Körbe] Jobb → Körbe/Közép
+36000151	[Körbe] Jobb → Körbe/Távol
+36000152	[Körbe] Bal → Körbe/Közel
+36000153	[Körbe] Bal → Körbe/Közép
+36000154	[Körbe] Bal → Körbe/Távol
+36000155	[Daru] Közel/Le → Fel
+36000156	[Daru] Közel/Fel → Le
+36000157	[Daru] Távol/Le → Fel
+36000158	[Daru] Távol/Fel → Le
+36000159	[Daru] Kép felül → Közel
+36000160	[Daru] Közel → Távol → Fel
+36000161	[Ferde daru] Balra lent → Közel → Jobbra fent
+36000162	[Ferde daru] Jobbra fent → Közel → Balra lent
+36000163	[Ferde daru] Jobbra lent → Közel → Balra fent
+36000164	[Ferde daru] Balra fent → Közel → Jobbra lent
+36000165	[Ferde daru] Balra lent → Jobbra fent
+36000166	[Ferde daru] Jobbra fent → Balra lent
+36000167	[Ferde daru] Jobbra lent → Balra fent
+36000168	[Ferde daru] Balra fent → Jobbra lent
+36000201	Pirulás 1
+36000202	Pirulás 2
+36000203	Pirulás 3
+36000204	Pirulás 4
+36000205	Könnyek 1
+36000206	Könnyek 2
+36000207	Borús
+36000208	Düh
+36000209	Izzadság 1
+36000210	Izzadság 2
+36000211	Csillanás (bal szem)
+36000212	Csillanás (fogak)
+36000213	Könnyáradat
+36000214	Csillanás (jobb szem)
+36000215	Tartalék
+36000216	Arc
+36000217	Mell
+36000218	Derék
+36000219	Fej
+36000220	Vissza
+36000222	Sebesség
+36000223	Hurok beállítása
+36000224	Hurok törlése
+36000225	Nem fér el több szöveg.
+36000226	Hely és szög
+36000227	Csak a hely
+36000228	Csak a szög
+36000229	Fehér: Beúszás
+36000230	Fehér: Kiúszás
+36000231	Fekete: Beúszás
+36000232	Fekete: Kiúszás
+36000233	Beúszás    Fehér
+36000234	Beúszás    Fekete
+36000235	Beúszás    Piros
+36000236	Beúszás    Zöld
+36000237	Beúszás    Kék
+36000238	Beúszás    Sárga
+36000239	Beúszás    Rózsaszín
+36000240	Beúszás    Türkiz
+36000241	Beúszás    Narancs
+36000242	Beúszás    Lila
+36000243	Kiúszás   Fehér
+36000244	Kiúszás   Fekete
+36000245	Kiúszás   Piros
+36000246	Kiúszás   Zöld
+36000247	Kiúszás   Kék
+36000248	Kiúszás   Sárga
+36000249	Kiúszás   Rózsaszín
+36000250	Kiúszás   Türkiz
+36000251	Kiúszás   Narancs
+36000252	Kiúszás   Lila
+36000253	Játékidő
+36000254	Kezdőpont
+36000255	Kezdőpont
+36000256	Hatás helye
+36000301	Közép
+36000302	Közép jobb
+36000303	Közép bal
+36000304	Jobb
+36000305	Bal
+36000306	Elöl közép
+36000307	Elöl közép jobb
+36000308	Elöl közép bal
+36000309	Elöl jobb
+36000310	Elöl bal
+36000311	Hátul közép
+36000312	Hátul közép jobb
+36000313	Hátul közép bal
+36000314	Hátul jobb
+36000315	Hátul bal
+36000316	Leghátul közép
+36000317	Legelöl közép
+36000318	Jobb szélen
+36000319	Bal szélen
+36000320	Hátul közép → Közép
+36000321	Hátul közép → Legelöl közép
+36000322	Közép → Legelöl közép
+36000323	Legelöl közép → Közép
+36000324	Jobb → Bal
+36000325	Bal → Jobb
+36000326	Közép jobb → Közép bal
+36000327	Közép bal → Közép jobb
+36000328	Jobb → Közép
+36000329	Bal → Közép
+36000330	Közép jobb → Közép
+36000331	Közép bal → Közép
+36000332	Jobb → Közép jobb
+36000333	Bal → Közép bal
+36000334	Leghátul közép → Jobb szélen
+36000335	Leghátul közép → Bal szélen
+36000336	Jobb szélen → Legelöl közép
+36000337	Bal szélen → Legelöl közép
+36000338	Legelöl közép → Jobb szélen
+36000339	Legelöl közép → Bal szélen
+36000340	Jobb szélen → Leghátul közép
+36000341	Bal szélen → Leghátul közép
+36000342	Közép → Közép jobb
+36000343	Közép → Közép bal
+36000344	Hátul közép → Közép jobb
+36000345	Hátul közép → Közép bal
+36000346	Leghátul közép → Jobb
+36000347	Leghátul közép → Bal
+36000348	Hátul jobb → Elöl jobb
+36000349	Hátul bal → Elöl bal
+36000350	Elöl jobb → Hátul jobb
+36000351	Elöl bal → Hátul bal
+36000352	Hátul közép → Jobb
+36000353	Hátul közép → Bal
+36000354	Jobb → Elöl közép
+36000355	Bal → Elöl közép
+36000401	Eleje
+36000402	Vége
+36000403	Utolsó hely másolása
+36000501	Retró
+36000502	Polaroid
+36000503	Lágy
+36000504	Élénk
+36000505	Kontraszt
+36000506	Sötét
+36000507	Világos
+36000508	Film (piros)
+36000509	Film (kék)
+36000510	Fekete-fehér
+36000511	Szépia
+37000000	Ismeretlen szerző
+37000001	Ismeretlen dal
+37000002	%s\na kedvencek közé került.
+37000003	%s\nmár nem kedvenc.
+37100000	Minta betöltése
+37100001	Írd be a jelszót!
+37100002	Új
+37100004	Ütem
+37100011	%d. ütem
+40000000	Nem rendezzük át egy kicsit?
+40000001	Átöltözhetek?
+40000002	Elkapcsolhatok?
+40000003	Válthatok zenét?
+40000004	Hé, játsszunk valamit!
+40000005	Köszi, de most ennyi elég.
+40000006	Megint ez? Azt hiszem, már elég volt.
+40000007	Hagyd abba!
+40000008	Na de most már elég!
+40000009	Ebből elég!
+40000010	Nem, nem, nem!
+40000011	Most ne, jó?
+40000012	Öö...
+40000013	Öö... Talán később.
+40000014	Nem, nem, nem!
+40000015	Jaj! Nem... Nem bírom tovább!
+40000016	Hát, öö...
+40000017	Köszi!
+40000018	Hé...
+40000019	Hé, hé...
+40000020	Maradjunk még kicsit együtt!
+40000021	Jó?
+40000022	Tényleg!?
+40000023	Szuper!
+40000024	Hihi!
+40000025	Tudod...
+40000026	Öö...
+40000027	Csak azt akarom mondani...
+40000028	Maradjunk mindig együtt!
+40000029	Megígéred?
+40000030	Nagyszerű! Csak így tovább!
+40000031	Tökéletes! Még egyszer!
+40000032	Csak így tovább! Gyerünk!
+40000033	Szuper!
+40000034	Megcsináltuk!
+40000035	Jaj, ne...
+40000100	Hé, rendezzük át!
+40000101	Át akarok öltözni!
+40000102	Elkapcsolhatok?
+40000103	Hallgassunk valami mást!
+40000104	Hé, játsszunk valamit!
+40000105	Most ne. Majd később, jó?
+40000106	Megint ez? Köszi, nem.
+40000107	Hé!
+40000108	Na jó, elég volt!
+40000109	Vége!
+40000110	Nem, nem, nem! Elég!
+40000111	Jól van, jól van, elég...
+40000112	Öhm...
+40000113	Hm... Inkább később, oké?
+40000114	Nem, nem, nem!
+40000115	Na! ...Mi bajod van!?
+40000116	Öö...
+40000117	Kösz.
+40000118	Hé, hé...
+40000119	Hahóóó?
+40000120	Játsszunk!
+40000121	Mi az?
+40000122	Tényleg!?
+40000123	Te vagy a legjobb!
+40000124	Hihi!
+40000125	Hé!
+40000126	Öö...
+40000127	Hát mert...
+40000128	Ne menj el, jó?
+40000129	Ígérd meg, hogy maradsz!
+40000130	Ez az! Csak így tovább!
+40000131	Menő! Szép volt!
+40000132	Nem rossz! Tovább!
+40000133	Szép munka!
+40000134	Hurrá!
+40000135	Hűha...
+40000200	Nem rendezzük át?
+40000201	Mást szeretnék felvenni.
+40000202	Elkapcsolok, jó?
+40000203	Hé, váltsunk zenét!
+40000204	Hé, játsszunk valamit!
+40000205	Kösz mindent, de most ennyi elég.
+40000206	Megint ez? Kösz, de... ne már.
+40000207	Hé!
+40000208	Hóhó. Elég lesz.
+40000209	És most már abbahagyhatod.
+40000210	Állj, állj, állj!
+40000211	Na ne már...
+40000212	*sóhaj*
+40000213	Öhm... Gyere vissza később!
+40000214	Állj, állj, állj!
+40000215	Hé! ...Mégis mit művelsz!?
+40000216	Sz-Szia
+40000217	Hát, izé...
+40000218	Kösz.
+40000219	Hihi.
+40000220	Nesze!
+40000221	Jól van, na...
+40000222	Hmpf!
+40000223	Kösz! Csak így tovább!
+40000230	Jó! Még egyszer!
+40000231	Nem rossz! Csak így!
+40000232	Nem rossz! Gyerünk!
+40000233	Király!
+40000234	Lenyűgöző!
+40000235	Te jó ég...
+40000300	Azt hiszem, ideje átrendezni.
+40000301	Átöltözhetek?
+40000302	Elkapcsolhatok?
+40000303	Zenét szeretnék váltani.
+40000304	Van kedved játszani valamit?
+40000305	Kedves tőled, de most ennyi elég.
+40000306	Megint ez? Hagyjuk már.
+40000307	Hé, te ott!
+40000308	Állj! Mostanra elég.
+40000309	Na, azért csak szépen.
+40000310	Ilyet nem illik!
+40000311	Most nem a legjobb a pillanat...
+40000312	Hmmm...
+40000313	Hmmm... Talán később?
+40000314	Ilyet nem illik!
+40000315	Nem! ...Hihetetlen!
+40000316	Szia, öö...
+40000317	Köszönöm.
+40000318	Hihi.
+40000319	Szóval...
+40000320	Töltsünk együtt egy kis időt!
+40000321	Jó?
+40000322	Ó, te!
+40000323	Annyira boldoggá tesz!
+40000324	Hihi.
+40000325	Hé!
+40000326	Figyelj csak...
+40000327	Öö...
+40000328	Mindig együtt leszünk, ugye?
+40000329	Ígérd meg!
+40000330	Csodás! Még egy kört!
+40000331	Jó! Csak így tovább!
+40000332	Ne add fel!
+40000333	Igen!
+40000334	Ügyes voltál!
+40000335	Ne...
+40000400	Dobjuk fel egy kicsit a szobát!
+40000401	Kedvem lenne mást felvenni!
+40000402	Ideje elkapcsolni.
+40000403	Válthatok zenét?
+40000404	Jól van, játsszunk valamit!
+40000405	Köszi, de most ennyi elég.
+40000406	Megint ez? Köszönöm, nem.
+40000407	Hé, te ott!
+40000408	Állj! Elég lesz.
+40000409	Elég!
+40000410	Elég! Mindennek van határa!
+40000411	Most nem a legjobb a pillanat...
+40000412	Öö...
+40000413	Öö... Nézz be később, jó?
+40000414	Elég! Mindennek van határa!
+40000415	Jó, elég. Lehetetlen vagy.
+40000416	Sz-Szia.
+40000417	Öö...
+40000418	Köszönöm.
+40000419	He he he.
+40000420	Hmpf!
+40000421	Nincs mit.
+40000422	Hmpf!
+40000423	Számítok rád!
+40000430	Király! Rajta, rajta!
+40000431	Nem rossz! Csak így!
+40000432	Tartsd a ritmust! Új kör!
+40000433	Jó!
+40000434	Nem rossz!
+40000435	Nahát...
+40000500	Ráférne a szobára egy kis változás.
+40000501	Felvehetek valami mást?
+40000502	Elkapcsolok, jó?
+40000503	Berakhatok egy új dalt?
+40000504	Hé, játsszunk valamit!
+40000505	Most ennyi elég. Talán később?
+40000506	Megint...? Nem kell több.
+40000507	Hé, na!
+40000508	Jól van, elég!
+40000509	Most már elég lesz, nem?
+40000510	Állj! Elegem van!
+40000511	Most nem alkalmas.
+40000512	Na, kérlek...
+40000513	Hm... Talán egy kicsit később?
+40000514	Állj! Elegem van!
+40000515	Á! ...Most nincs erőm hozzád!
+40000516	Öhmm...
+40000517	Kösz.
+40000518	Hé...
+40000519	Hé... Ide figyelj!
+40000520	Lógjunk együtt!
+40000521	Jó?
+40000522	Hihi!
+40000523	Szuper!
+40000524	Hihi!
+40000525	Hé!
+40000526	Hát, öö...
+40000527	Figyelj...
+40000528	Mindig mellettem leszel, ugye?
+40000529	Ígérd meg!
+40000530	Jól néz ki! Tovább!
+40000531	Tökéletes! Még egyszer!
+40000532	Mutasd, mit tudsz! Gyerünk!
+40000533	Hurrá!
+40000534	Szuper!
+40000535	Jaj, istenem...
+50000505	Stílus
+50000510	Arckifejezés
+50000522	Animáció
+50000531	NINCS ADAT
+50000533	Sorrend
+50000534	Törlés
+50000567	Nincs
+51000000	Fényerő
+51000001	Színszűrő
+51000002	Dátum
+51000003	Képformátum
+51000004	XMB (TM) fotók
+51000005	2D képek
+51000006	Háttér visszaállítása
+51000007	JPEG (jó minőség)
+51000008	JPEG (gyenge minőség)
+60000000	NINCS ADAT
+60000002	Menteni kell a\nrendszeradatokat. Folytatod?
+60001004	Profilok
+60001018	Vissza a főmenübe?
+60001019	Vissza a dalválasztáshoz?
+60002006	Mégse
+60006015	Törölve.
+60007004	Törlés
+60007010	Születésnap
+60007011	Nem
+60007012	Cím
+60007034	Férfi
+60007035	Nő
+60007038	Karakter
+60008005	Nehézség:
+60008305	Írhatsz megjegyzést.
+60008308	Törlöd ezt a profilt?
+60010010	Mentés...
+60010011	Kérlek, várj.
+60020044	Nincs találat.
+60020049	Nincs Edit.
+70000000	A nagy debütálás
+70000001	Üdv a DIVA-ban!
+70000002	EXTREME-ország
+70000003	Az első lépés
+70000004	Kezdő játékos
+70000005	Haladó játékos
+70000006	Tapasztalt játékos
+70000007	Profi játékos
+70000008	Az első perfectem
+70000009	Az én idolom
+70000010	A mi idolunk
+70000011	Mindenki idolja
+70000012	A világ idolja
+70000013	A galaxis idolja
+70000014	Az univerzum idolja
+70000015	A multiverzum idolja
+70000016	Főrendező
+70000017	Technikus
+70000018	Reflektorfényben
+70000019	Filmínyenc
+70000020	Az első bakim
+70000021	Hajszál híján
+70000027	Meiko kísérete
+70000028	Együttes-bemutató
+70000029	Tárgymániás
+70000030	Igazi játékos
+70000031	Majdnem hibátlan
+70000032	Hajszálon múlt
+70000033	Végre SAFE
+70000034	39 GET!
+70000035	Kihívó
+70000036	Villámreflexek
+70000037	Hidegvér
+70000038	Sasszem
+70000039	Hajszálpontos
+70000040	Kösd össze a pontokat
+70000041	A feloldás mestere
+70000042	Megvágott műsor
+70000043	Éber szerkesztő
+70000044	Lájk!
+70000045	Bocsi!
+70000046	Miku legjobb barátja
+70000047	Rin legjobb barátja
+70000048	Len legjobb barátja
+70000049	Luka legjobb barátja
+70000050	Kaito legjobb barátja
+70000051	Meiko legjobb barátja
+70000052	Komfortzóna
+70000053	Vihar utáni csend
+70000054	Mi kellünk nekik
+70000055	Süti, süti pogácsát
+70000056	Járjuk a táncot
+70000057	Lakberendező mester
+70000058	Divatőrült
+70000059	Bőkezű
+70000060	Jó étvágyat!
+70000061	Jó reggelt!
+70000062	Hifimániás
+70000063	Filmrajongó
+70000064	Műkritikus
+70000065	Éles szem
+70000066	Új szerkesztő
+70000067	P, mint producer
+70000068	Műsorlista
+70000069	Fotós
+70000070	Ismerős arc
+70000071	A banda
+70000072	Miku gardróbja
+70000073	Rin ládája
+70000074	Len szekrénye
+70000075	Luka komódja
+70000076	Kaito gardróbja
+70000077	Meiko budoárja
+70000078	Modulgyűjtő
+70000079	A stílus mestere
+70000080	Új külső
+70000081	Modulmester
+70000082	Mindenki öltözik!
+70000083	Az összes skin
+70000084	Szoba kilátással
+70000085	Bútormániás
+70000086	Díszrajongó
+70000087	Aranyszívű
+70000088	Rendezvényszervező
+70000089	Nagy galéria
+70000090	Tele a zseb
+70000091	Mikumilliomos
+70000092	Bankrobbantó
+70000093	Nagy lábon Mikuval
+70000094	Egy átlagos nap
+70000095	DIVA-maraton!
+70000096	Nyeremény!
+70000097	Hírnév
+70000098	A címek mestere
+70010000	Kezdj el játszani!
+70010001	Teljesítsd az oktatót!
+70010002	Az EXTREME oktató is megy!
+70010003	EXTREME oktató, végig
+70010004	Minden dal EASY-n.
+70010005	Minden dal NORMAL-on.
+70010006	Minden dal HARD-on.
+70010007	Minden dal EXTREME-en.
+70010008	Egy PERFECT bármelyik dalra.
+70010009	PERFECT minden dalra:
+70010010	PERFECT minden dalra:
+70010011	PERFECT minden dalra:
+70010012	PERFECT 10 dalra:
+70010013	PERFECT 20 dalra:
+70010014	PERFECT 30 dalra:
+70010015	PERFECT minden dalra:
+70010016	Minden Chance Time és
+70010017	Minden Technical
+70010018	Teljesíts 10 kiemelt dalt!
+70010019	Nézd meg minden dal
+70010020	Az első DROP×OUT.
+70010021	Az első SO CLOSE.
+70010022	Teljesíts 100 dalt: Hatsune
+70010023	Teljesíts 100 dalt vele:
+70010024	Teljesíts 100 dalt vele:
+70010025	Teljesíts 100 dalt vele:
+70010026	Teljesíts 100 dalt: Kaito.
+70010027	Teljesíts 100 dalt: Meiko.
+70010028	Használj mindenkit egyszer:
+70010029	Játssz minden modullal!
+70010030	Játssz 500-szor:
+70010031	Teljesítsd 1 SAFE-fel!
+70010032	39-szer, 1 SAFE-fel.
+70010033	Teljesítsd SAFE-fel az
+70010035	Játssz egyszerre hárommal:
+70010036	Teljesíts mindent ezzel:
+70010037	Teljesíts mindent ezzel:
+70010038	Teljesíts mindent ezzel:
+70010039	Teljesíts mindent ezzel:
+70010040	Teljesíts mindent ezzel:
+70010041	Oldj fel mindent:
+70010042	Játssz 10-szer Editet!
+70010043	Nézz meg 10 Edit-videót!
+70010044	Legyen kedvenc dalod itt:
+70010045	Látogass meg mindenkit
+70010046	Hatsune Miku barátsága
+70010047	Kagamine Rin barátsága
+70010048	Kagamine Len barátsága
+70010049	Megurine Luka barátsága
+70010050	Kaito barátsága
+70010051	Meiko barátsága
+70010052	Indítsd be a Fevert:
+70010053	Hozd helyre a legrosszabb
+70010054	Teljesíts 10 kérést!
+70010055	Tapsolós játék kész.
+70010056	Tapsolós játék
+70010057	Rendezd át 50-szer a szobát!
+70010058	Válts 10-szer modult:
+70010059	Adj összesen 50 ajándékot!
+70010060	Konyhai óra, legalább
+70010061	Állítsd le az ébresztő
+70010062	Válts zenét a zenegéppel
+70010063	Nézz videót a tévén!
+70010064	Tegyél ki galériaképet a
+70010065	Érj el 3 900 000 pontot:
+70010066	Készíts egy Editet!
+70010067	100 óra az Edit Mode-ban.
+70010070	Tölts le Editet a
+70010071	10 új bejegyzés:
+70010072	Hatsune Miku: szerezd meg
+70010073	Kagamine Rin: szerezd meg
+70010074	Kagamine Len: szerezd meg
+70010075	Megurine Luka: szerezd meg
+70010076	Szerezd meg Kaito moduljait!
+70010077	Szerezd meg Meiko moduljait!
+70010078	Gyűjts 87 modult!
+70010079	Gyűjts 51-et: stílus,
+70010080	Gyűjts 23 skint!
+70010081	Szerezz meg minden modult!
+70010082	Gyűjtsd mind össze: stílus,
+70010083	Szerezz meg minden skint!
+70010084	Szerezz meg minden témát!
+70010085	Szerezz meg minden bútort!
+70010086	Szerezz meg minden díszt!
+70010087	Minden ajándék a tiéd!
+70010088	Láss minden jelenetet!
+70010089	Szerezd meg a galéria összes
+70010090	Gyűjts összesen: 100,000
+70010091	Gyűjts összesen: 1,000,000
+70010092	Gyűjts összesen: 10,000,000
+70010093	Gyűjts összesen: 99,999,999
+70010094	Játssz összesen ennyit:
+70010095	Játssz összesen ennyit:
+70010096	Nézd meg a stáblistát!
+70010097	Szerezz 50 címet!
+70010098	Szerezd meg az összes címet!
+70020003	PERFECT-tel.
+70020009	EASY.
+70020010	NORMAL.
+70020011	HARD.
+70020012	EXTREME.
+70020013	EXTREME.
+70020014	EXTREME.
+70020015	EXTREME.
+70020016	minden dal teljesítése:
+70020017	Zone és minden dal:
+70020019	videóját!
+70020022	Miku.
+70020023	Kagamine Rin.
+70020024	Kagamine Len.
+70020025	Megurine Luka.
+70020026	
+70020027	
+70020028	ritmusjáték.
+70020030	-szor.
+70020032	
+70020033	utolsó hangra!
+70020035	kihívástárgyak.
+70020036	Stealthy Target.
+70020037	Chaos Storm.
+70020038	Overclocker.
+70020039	Cool Perfectionist+.
+70020040	Nanotargetter.
+70020041	a feloldási lista.
+70020044	Edit-játék.
+70020045	a DIVA Roomban.
+70020046	a maximumon.
+70020047	a maximumon.
+70020048	a maximumon.
+70020049	a maximumon.
+70020050	a maximumon.
+70020051	a maximumon.
+70020052	kapcsolat vele:
+70020053	kedvét!
+70020056	hiba nélkül.
+70020058	-szor.
+70020060	3 percre.
+70020061	hangját!
+70020062	a szobában!
+70020064	monitorra!
+70020065	a stáblistán.
+70020070	ranglistáról!
+70020071	profilok.
+70020072	minden modult!
+70020073	minden modult!
+70020074	minden modult!
+70020075	minden modult!
+70020079	tárgyak.
+70020082	tárgyak.
+70020089	képét!
+70020090	Diva Points.
+70020091	Diva Points.
+70020092	Diva Points.
+70020093	Diva Points.
+70020094	24 óra.
+70020095	100 óra.
+70030016	ritmusjáték.
+70030017	ritmusjáték.
+70030028	
+70030036	
+70030037	
+70030038	
+70030039	
+70030040	
+70030052	karakter.
+70030070	
+80000025	Karakter
+80000100	Levesz
+90000000	Teljesítsd a dalt egyszer!
+90000003	Teljesítsd a dalt 5-ször!
+90000006	Teljesítsd a dalt 6-szor!
+90000009	Teljesítsd HARD-on!
+90000012	Minden dal NORMAL-on.
+90000015	Minden dal HARD-on.
+90000018	Minden dal EXTREME-en.
+90000021	Szerezz GREAT értékelést!
+90000024	Bukd el a dalt így:
+90000025	DROP×OUT.
+90000027	Teljesítsd a dalt az
+90000028	ajánlott modulokkal!
+90000030	Teljesítsd 393-szor a
+90000031	játékot, vagy Cross-Save!
+90000033	Játszd minden nehézségen!
+90000036	10 sikeres Technical Zone.
+90000039	39 sikeres Technical Zone.
+90000042	Érj el 100-as kombót
+90000043	egyetlen játékban!
+90000045	Érj el 85-ös kombót
+90000048	Teljesíts egy dalt ezzel:
+90000049	"Cool Perfectionist+"
+90000050	(kihívás).
+90000052	"Stealthy Target"
+90000053	(tárgy).
+90000055	"Overclocker".
+90000057	Teljesíts egy dalt ezzel:
+90000058	"Chaos Storm".
+90000061	"Nano-targeter"
+90000062	(tárgy).
+90000063	Teljesíts egy dalt ebben:
+90000064	"Wind-Up Key"
+90000065	(tárgy).
+90000067	"Heart".
+90000070	"Mechanical Wings"
+90000071	(kiegészítő).
+90000073	"Monocle".
+90000076	"Fake Mustache"
+90000077	(tárgy).
+90000079	"Bird's Nest"
+90000080	(tárgy).
+90000082	"White Eyepatch"
+90000083	(tárgy).
+90000085	"White Mask"
+90000086	(tárgy).
+90000088	"Nekomata Tails"
+90000089	(tárgy).
+90000090	Teljesíts egy dalt ebben:
+90000091	"Mini Silk Hat"
+90000092	(tárgy).
+90000094	"Black Bookbag" vagy
+90000095	"Red Bookbag".
+90000096	Teljesítsd a dalt
+90000097	arcra való tárggyal!
+90000102	Teljesítsd úgy, hogy 0 van
+90000103	valamelyikből: COOL, GOOD,
+90000104	SAFE, BAD, MISS.
+90000105	Teljesítsd úgy, hogy 12 van
+90000108	Teljesítsd úgy, hogy 21 van
+90000111	Teljesítsd úgy, hogy 39 van
+90000114	Összesen 30 dal vele:
+90000115	Hatsune Miku.
+90000117	Összesen 35 dal vele:
+90000120	Összesen 40 dal vele:
+90000123	Összesen 45 dal vele:
+90000126	Összesen 50 dal vele:
+90000130	Kagamine Rin.
+90000145	Kagamine Len.
+90000157	Megurine Luka.
+90000169	Kaito.
+90000178	Meiko.
+90000192	Teljesíts összesen
+90000193	3 dalt!
+90000196	5 dalt!
+90000199	2 dalt!
+90000202	9 dalt!
+90000205	10 dalt!
+90000208	8 dalt!
+90000211	11 dalt!
+90000214	14 dalt!
+90000217	20 dalt!
+90000220	17 dalt!
+90000223	24 dalt!
+90000226	25 dalt!
+90000229	23 dalt!
+90000232	26 dalt!
+90000235	29 dalt!
+90000238	35 dalt!
+90000241	32 dalt!
+90000244	39 dalt!
+90000247	42 dalt!
+90000250	38 dalt!
+90000253	50 dalt!
+90000256	55 dalt!
+90000259	60 dalt!
+90000262	65 dalt!
+90000265	70 dalt!
+90000268	75 dalt!
+90000271	80 dalt!
+90000274	85 dalt!
+90000277	90 dalt!
+90000280	95 dalt!
+90000283	100 dalt!
+90000286	105 dalt!
+90000289	110 dalt!
+90000292	115 dalt!
+90000295	120 dalt!
+90000298	125 dalt!
+90000301	130 dalt!
+90000304	135 dalt!
+90000307	140 dalt!
+90000310	145 dalt!
+90000313	150 dalt!
+90000316	155 dalt!
+90000319	160 dalt!
+90000322	165 dalt!
+90000325	170 dalt!
+90000328	175 dalt!
+90000331	180 dalt!
+90000334	185 dalt!
+90000337	190 dalt!
+90000340	195 dalt!
+90000343	200 dalt!
+90000345	Próbáld újra és teljesítsd!
+90000348	Próbáld újra 3-szor,
+90000349	és teljesítsd a dalt!
+90000351	Próbáld újra 4-szer,
+90000352	és teljesítsd a dalt!
+90000354	260-as kombó ebben a dalban
+90000355	(összesen).
+90000357	393-as kombó ebben a dalban
+90000358	(összesen).
+90000360	500-as kombó ebben a dalban
+90000361	(összesen).
+90000363	529-as kombó ebben a dalban
+90000364	(összesen).
+90000366	630-as kombó ebben a dalban
+90000367	(összesen).
+90000369	712-as kombó ebben a dalban
+90000370	(összesen).
+90000372	968-as kombó ebben a dalban
+90000373	(összesen).
+90000375	1000-as kombó ebben a dalban
+90000376	(összesen).
+90000378	3939-as kombó ebben a dalban
+90000379	(összesen).
+90000381	Összpontszám ebben a dalban:
+90000382	1,000,000.
+90000384	696-as kombó ebben a dalban
+90000385	(összesen).
+90000388	2,000,000.
+90000391	3,000,000.
+90000394	3,930,000.
+90000397	6,300,000.
+90000400	8,150,000.
+90000402	Teljesíts egy dalt HARD-on!
+90000405	Teljesíts 5 különböző dalt
+90000406	(ritmusjáték).
+90000408	Teljesíts 10 különböző dalt
+90000411	Teljesíts 15 különböző dalt
+90000414	Teljesíts 20 különböző dalt
+90000417	Teljesíts 25 különböző dalt
+90000420	Teljesíts 30 különböző dalt
+90000423	Teljesíts 35 különböző dalt
+90000426	Összesen 39 dal vele:
+90000427	Hatsune Miku.
+90000429	815-as kombó ebben a dalban
+90000430	(összesen).
+90000432	556-as kombó ebben a dalban
+90000433	(összesen).
+90000435	860-as kombó ebben a dalban
+90000436	(összesen).
+menu.Display	Kép
+menu.Game	Játék
+menu.Controls	Irányítás
+menu.Mods	Modok
+menu.Confirm	Kiválaszt
+menu.Back	Vissza
+menu.◀ ▶ Change	◀ ▶ Módosítás
+menu.L / R Tabs	L / R Lapok
+menu.F1 / Select Close	F1 / Select Bezárás
+menu.RESTART	ÚJRAINDÍTÁS
+menu.SOON	HAMAROSAN
+menu.Press a key...	Nyomj meg egy billentyűt...
+menu.Off	Ki
+menu.On	Be
+menu.Coming in a later version	Egy későbbi verzióban érkezik
+menu.Display mode	Megjelenítés
+menu.Windowed	Ablak
+menu.Fullscreen	Teljes képernyő
+menu.Window size	Ablakméret
+menu.Size of the window when not in fullscreen	Az ablak mérete, ha nem teljes képernyős
+menu.Used in windowed mode (fullscreen fills the screen)	Csak ablakban (teljes képernyőn kitölti a képernyőt)
+menu.Render resolution	Renderelési felbontás
+menu.720p (original)	720p (eredeti)
+menu.Sharper image and interface	Élesebb kép és menük
+menu.Smooth	Sima
+menu.Smooth: 120 fps on any screen, no tearing. Off: may tear	Sima: 120 fps bármilyen képernyőn, képtörés nélkül. Ki: törhet a kép
+menu.FPS counter	FPS-számláló
+menu.Texture filtering	Textúraszűrés
+menu.As the game	Mint a játékban
+menu.Anisotropic 2x	Anizotróp 2x
+menu.Anisotropic 4x	Anizotróp 4x
+menu.Anisotropic 8x	Anizotróp 8x
+menu.Anisotropic 16x	Anizotróp 16x
+menu.Sharper textures seen at an angle (floors, stages)	Ferdén nézve is éles textúrák (padló, színpad)
+menu.HD textures	HD textúrák
+menu.Make HD textures	HD textúrák készítése
+menu.Button icons	Gombikonok
+menu.Auto: Xbox icons while an Xbox controller is connected	Auto: Xbox-ikonok, ha Xbox-kontroller csatlakozik
+menu.Aspect ratio	Képarány
+menu.16:9 (black bars)	16:9 (fekete sávok)
+menu.Stretch	Nyújtás
+menu.On a screen that is not 16:9	Nem 16:9-es képernyőn
+menu.Frame rate	Képkockaszám
+menu.30 fps (original)	30 fps (eredeti)
+menu.120 fps (experimental)	120 fps (kísérleti)
+menu.120: a 120 Hz screen, or VSync Smooth	120: 120 Hz-es képernyő vagy VSync Sima
+menu.Language	Nyelv
+menu.The game's menus (not the songs or the lyrics). Applies the next time the game starts	A játék menüi (a dalok és szövegük nem). A következő indításkor lép életbe
+menu.Pause in background	Szünet a háttérben
+menu.Pause while another window has the focus	Szünet, ha másik ablak aktív
+menu.Skip start-up logos	Indító logók kihagyása
+menu.SEGA and Crypton logos (the opening movie: press Start). Applies the next time the game starts	SEGA és Crypton logó (nyitóvideó: nyomd meg a Startot). A következő indításkor lép életbe
+menu.Live audience	Koncertközönség
+menu.Follows you	Téged követ
+menu.Always cheers	Mindig éljenez
+menu.Live shows: the audience only waves while you move the right stick (original), or always	Koncertek: a közönség csak akkor integet, ha mozgatod a jobb kart (eredeti), vagy mindig
+menu.Birthday month	Születési hónap
+menu.Birthday day	Születési nap
+menu.Your birthday, celebrated in the DIVA Room	A születésnapod, amelyet a DIVA Roomban ünnepelnek
+menu.Not set	Nincs megadva
+menu.January	Január
+menu.February	Február
+menu.March	Március
+menu.April	Április
+menu.May	Május
+menu.June	Június
+menu.July	Július
+menu.August	Augusztus
+menu.September	Szeptember
+menu.October	Október
+menu.November	November
+menu.December	December
+menu.Open the screenshots folder	Képernyőképek mappája
+menu.F12 saves a screenshot there	Az F12 ide menti a képernyőképet
+menu.Open the photos folder	Fotók mappája
+menu.Photos taken in the game; your pictures for the Photo Studio	A játékban készült fotók; saját képeid a fotóstúdióhoz
+menu.Unlock everything	Minden feloldása
+menu.Songs, modules, items, skins, DIVA Room, gallery. Your saves are copied first	Dalok, modulok, tárgyak, skinek, DIVA Room, galéria. Előbb másolat készül a mentésekről
+menu.Press again to unlock everything. There is no way back but the copy of your saves	Nyomd meg újra a teljes feloldáshoz. Csak a mentések másolatából vonható vissza
+menu.Unlocked. Go back to the Home menu, then save in the game to keep it	Feloldva. Menj vissza a főmenübe, és ments a játékban, hogy megmaradjon
+menu.Load your save first, then try again (a new game: save it, then load it)	Előbb töltsd be a mentésed, aztán próbáld újra (új játék: mentsd el, majd töltsd be)
+menu.Nothing was changed: the saves could not be copied (see run.log)	Nem változott semmi: a mentéseket nem sikerült lemásolni (lásd run.log)
+menu.Open the save backups folder	Biztonsági mentések mappája
+menu.A copy of your saves at each start (the 5 newest)	Másolat a mentésekről minden indításkor (az 5 legújabb)
+menu.Restore a save backup	Biztonsági mentés visszaállítása
+menu.No	Nem
+menu.Your saves go back to that copy the next time the game starts (today's are kept)	A következő indításkor ez a másolat tér vissza (a mostani mentések is megmaradnak)
+menu.Master volume	Fő hangerő
+menu.Mute in background	Némítás a háttérben
+menu.Silence while another window has the focus	Csend, ha másik ablak aktív
+menu.Controller vibration	Kontroller rezgése
+menu.0 % turns it off	0 %: kikapcsolva
+menu.Triangle	Háromszög
+menu.Circle	Kör
+menu.Cross	Kereszt
+menu.Square	Négyzet
+menu.Up	Fel
+menu.Down	Le
+menu.Left	Balra
+menu.Right	Jobbra
+menu.Keyboard key. Cross / Enter, then press the new key (Esc cancels)	Billentyű. Kereszt / Enter, majd az új billentyű (Esc: mégse)
+menu.Reset to defaults	Alapértékek
+menu.Arrows, Z X A S, Q W 1 2, Enter, Tab	Nyilak, Z X A S, Q W 1 2, Enter, Tab
+menu.Applies the next time the game starts. Mods load in name order	A következő indításkor lép életbe. A modok név szerint töltődnek be
+menu.No mods yet	Még nincsenek modok
+menu.Put each mod in its own folder in mods (see the README)	Minden mod külön mappába kerüljön a mods mappában (lásd README)
+menu.Open the mods folder	Modok mappája
+menu.Open the DLC folder	DLC mappa
+menu.Put your DLC packages (.pkg) there: installed the next time the game starts	Ide tedd a DLC-csomagokat (.pkg): a következő indításkor települnek
+menu.Open the Edits folder	Editek mappája
+menu.Put .divaedit files there to get them in Edit Mode; yours are in "my edits"	Ide tedd a .divaedit fájlokat az Edit Mode-hoz; a tieid: "my edits"
+menu.LOAD AN EDIT	EDIT BETÖLTÉSE
+menu.SAVE THE EDIT	EDIT MENTÉSE
+menu.DELETE AN EDIT	EDIT TÖRLÉSE
+menu.REPLACE THIS EDIT?	LECSERÉLED EZT AZ EDITET?
+menu.DELETE THIS EDIT?	TÖRLÖD EZT AZ EDITET?
+menu.New Edit (slot 	Új Edit (hely 
+menu.(no name)	(névtelen)
+menu.Replace 	Csere: 
+menu.No, go back	Nem, vissza
+menu.Yes, replace 	Igen, csere: 
+menu.Yes, delete 	Igen, törlés: 
+menu.CHOOSE A PICTURE	VÁLASSZ KÉPET
+menu.No picture: put JPG or PNG files in the "photos" folder	Nincs kép: tegyél JPG vagy PNG fájlokat a "photos" mappába
+button.Yes	Igen
+button.No	Nem
+button.Return to Game	Vissza a játékhoz
+button.Retry	Újra
+button.Return to Song Select	Dalválasztás
+button.Buy	Vásárlás
+button.Cancel	Mégse
+button.Purchased	Megvéve
+button.BACK	VISSZA
+button.RETRY	ÚJRA
+button.GRAPH	GRAFIKON
+button.WATCH VIDEO	VIDEÓ
+button.CUSTOMIZE	STÍLUS
+button.UNLOCKABLES	FELOLDHATÓ
+button.PLAY	JÁTÉK
+button.Unlockables	Feloldható
+button.Network	Hálózat
+button.Edit Mode	Edit Mode
+button.Rhythm Game	Ritmusjáték
+button.Home	Főmenü
+button.Customize	Stílus
+button.Other	Egyéb
+button.Shop	Bolt
+button.Alarm Clock	Ébresztőóra
+button.Art Gallery	Galéria
+button.Kitchen Timer	Konyhai óra
+button.Play	Játék
+button.Options	Opciók
+button.Records	Rekordok

@@ -1,0 +1,2419 @@
+# Hatsune Miku: Project DIVA F 2nd - Czech menus (Language option, F1 menu).
+# One line per string: game string id, a tab, the text. "\n" is a new line.
+# Song names, lyrics and character names are left to the game.
+# "name": as listed in the F1 menu. "menu.<English>": the F1 menu itself. "button.<English>": the pictures of tools/make_buttons.py.
+# Skins (gm_customize_skin_tbl.farc).
+name	Čeština
+letters	ČčďěňŘřŠšťůŽž
+100000	Zahrajte si rytmickou hru.
+100001	Navštivte postavu v jejím pokoji.
+100002	Nakupte moduly a předměty.
+100003	Vytvářejte vlastní klipy a noty.
+100004	Sledujte AR koncerty a foťte.
+100005	Sledujte koncerty a foťte.
+100006	Stahujte a sdílejte data.
+100007	Podívejte se na své rekordy.
+100008	Změňte nastavení hry.
+100009	Zahrajte si výuku.
+100010	Do rytmické hry.
+100011	Do hry s Edity.
+100012	Vyberte skladbu.
+100013	Vyberte skladbu.
+100014	Vyberte skladbu.
+100015	Vyberte typ připojení.
+100019	Vyberte možnost.
+100020	Vyberte skladbu.
+100021	Nastavte tempo (BPM) a takt.
+100022	Vyberte modul pro klip.
+100023	Vyberte scénu pro klip.
+100024	Vyberte Edit.
+100025	Vyberte ukázkový Edit.
+100026	Sdílejte a stahujte Edity.
+100030	Sdílejte a stahujte Edity.
+100033	Sdílejte a stahujte Edity.
+100046	Foťte se s postavami.
+100048	Sledujte koncerty.
+100049	Nastavte pozadí a pózy.
+200000	: Zpět
+200001	: Zpět
+200002	: OK
+200003	: Pohyb   : OK   : Zpět
+200004	: Pohyb   : OK   : Zpět
+200005	: Pohyb   : Otočit   : Zoom   : Obnovit otočení   : OK
+200006	: Pohyb   : Otočit   : Otočit/Zoom   : Obnovit otočení   : OK
+200007	: Nápověda   : Pohyb   : Obtížnost   : Stránka   : Ukázka   : Řadit   : OK   : Zpět   
+200008	: Pohyb   : Obtížnost   : OK   : Zpět
+200009	: Pohyb   : OK   : Zpět
+200010	: OK   : Zpět
+200011	: Pohyb   : OK   : Zavřít
+200012	: Pohyb   : OK   : Zpět
+200013	: Pohyb   : Změnit   : Ukázka   : Zavřít
+200014	: Pohyb   : OK   : Zavřít
+200015	: Pohyb   : OK
+200016	: Zavřít
+200017	: Nápověda   : Pohyb   : Karta   : Stránka   : OK   : Zpět
+200018	: Pohyb   : Oblíbené   : OK   : Zpět
+200019	: Pohyb   : Oblíbené   : OK   : Zpět
+200020	: Upravit zdroj zvuku   : Karta   : Pohyb   : Stránka   : Ukázka   : OK   : Zpět
+200021	: Upravit zdroj zvuku   : Karta   : Pohyb   : Stránka   : Ukázka   : OK   : Zpět
+200022	: Pohyb   : OK   : Zpět
+200023	: Pohyb   : Stránka   : OK   : Zpět
+200024	: Pohyb   : Stránka   : OK   : Zpět
+200025	: Pohyb   : OK   : Zpět
+200026	: Pohyb   : Rychlý posun   : Otočit   : Náhled   : OK   : Zpět
+200027	: Pohyb   : Rychlý posun   : Otočit   : Zoom   : Náhled   : OK   : Zpět
+200028	: Pohyb   : Rychlý posun   : OK   : Zpět
+200029	: Pohyb   : Rychlý posun   : Náhled   : OK   : Zpět
+200030	: Změnit počet   : Pohyb   : OK   : Zpět
+200031	: Pohyb   : OK   : Zpět
+200032	Ukládání... Čekejte.
+200033	: Pohyb   : OK   : Zpět
+200034	: Pohyb   : Typ skladby   : Stránka   : OK   : Zpět
+200035	: Nápověda   : Karta   : Pohyb   : Stránka   : Ukázka   : OK   : Zpět
+200036	: Nápověda   : Režim značek   : OK   : Zpět
+200037	: Nápověda   : Pohyb   : Zoom   : OK   : Zpět
+200038	: Pauza   : Nápověda   : Zoom   : Zobrazit rámeček   : Text zap/vyp
+200039	: Zpět
+200040	: Pohyb   : OK   : Zpět
+200041	: Nápověda   : Zpět
+200042	: Nápověda   : Nápověda   : Změnit postavu   : Vyfotit   : Posunout postavu   : Otočit/Zoom    : Osa/Náklon    : Menu   : Obnovit pozici   : Zpět
+200043	: Změnit postavu   : Pohyb   : Přesunout menu   : OK   : Zavřít
+200044	: Pohyb   : OK   : Zpět
+200045	: Nápověda   : Pohyb   : OK   : Zpět
+200046	: Pohyb   : Obnovit vzhled   : OK   : Zpět
+200047	: Pohyb   : Změnit postavu   : Obnovit vzhled   : OK   : Zpět
+200048	: Pohyb   : Rychlý posun   : Otočit   : Zoom   : OK   : Zpět
+200049	: Pohyb   : Rychlý posun   : Otočit   : Zoom   : Obléct   : Zpět
+200050	: Pohyb   : Vybrat   : Zpět
+200051	: Pohyb   : Stránka   : OK   : Zpět
+200052	: Nápověda   : Možnosti   : Celá obrazovka   : Rychlý posun   : Posunout   : Vybrat   : Zoom   : Přehrát klip   : Menu úprav   : OK
+200053	: Nápověda   : Možnosti   : Celá obrazovka   : Rychlý posun   : Posunout   : Vybrat   : Zoom   : Přehrát klip   : Menu úprav
+200054	: Nápověda   : Možnosti   : Hlavní obrazovka   : Linky zap/vyp   : Rychlý posun   : Posunout   : Vybrat   : Zoom   : Přehrát klip   : Menu úprav   : OK
+200055	: Nápověda   : Možnosti   : Hlavní obrazovka   : Linky zap/vyp   : Rychlý posun   : Posunout   : Vybrat   : Zoom   : Přehrát klip   : Menu úprav
+200056	: Pohyb   : OK   : Zpět
+200057	: Karta   : Pohyb   : Stránka   : Ukázka   : OK   : Zpět
+200058	: Nápověda   : Pohyb   : BPM/Takt   : Ukázka   : Metronom   : OK   : Zpět
+200059	: Ukázka   : Změřit BPM   : Zpět
+200060	: Pohyb   : OK   : Zpět
+200061	: Pohyb   : OK   : Zpět
+200062	: Nastavit   : OK/Klávesnice   : Zpět
+200063	: Vybrat   : Rychlý posun   : OK/Barva   : Zpět
+200064	: Pohyb   : Nastavit   : OK   : Zpět
+200065	: Pohyb   : Nastavit   : OK   : Zpět
+200066	: Pohyb   : Nastavit   : OK   : Zpět
+200067	: Pohyb   : Kategorie   : Do palety   : Stránka   : OK   : Zpět
+200068	: Pohyb   : Kategorie   : Upravit paletu   : Stránka   : OK   : Zpět
+200069	: Nápověda   : Pohyb   : Nastavit   : Posunout pohled   : Posunout postavu   : OK/Klávesnice   : Zpět
+200070	: Nápověda   : Pohyb   : Kategorie   : Posunout pohled   : Zoom   : Ukázka   : Do palety   : Stránka   : OK   : Zpět
+200071	: Nápověda   : Pohyb   : Kategorie   : Posunout pohled   : Zoom   : Ukázka   : Upravit paletu   : Stránka   : OK   : Zpět
+200072	: Pohyb   : Nastavit   : Bez přechodů   : Posunout pohled   : Zoom   : Ukázka   : OK/Klávesnice   : Zpět
+200073	: Pohyb   : Kategorie   : Posunout pohled   : Zoom   : Ukázka   : Stránka   : OK   : Zpět
+200074	: Pohyb   : Kategorie   : Do palety   : Stránka   : OK   : Zpět
+200075	: Pohyb   : Kategorie   : Upravit paletu   : Stránka   : OK   : Zpět
+200076	: Pohyb   : Nastavit   : Bez přechodů   : Ukázka   : OK/Klávesnice   : Zpět
+200077	: Vybrat   : Stránka   : OK   : Zpět
+200078	: Pohyb   : Kategorie   : Do palety   : Stránka   : OK   : Zpět
+200079	: Pohyb   : Kategorie   : Upravit paletu   : Stránka   : OK   : Zpět
+200080	: Nastavit   : Bez přechodů   : Ukázka   : OK/Klávesnice   : Zpět
+200081	: Pohyb   : Nastavit   : Bez přechodů   : Ukázka   : OK/Klávesnice   : Zpět
+200082	: Pohyb   : Kategorie   : Posunout pohled   : Zoom   : Do palety   : Stránka   : OK   : Zpět
+200083	: Pohyb   : Kategorie   : Posunout pohled   : Zoom   : Upravit paletu   : Stránka   : OK   : Zpět
+200084	: Pohyb   : Nastavit   : Bez přechodů   : Posunout pohled   : Zoom   : Ukázka   : OK/Klávesnice   : Zpět
+200085	: Pohyb   : Kategorie   : Do palety   : Stránka   : OK   : Zpět
+200086	: Pohyb   : Kategorie   : Upravit paletu   : Stránka   : OK   : Zpět
+200087	: Pohyb   : Nastavit   : Bez přechodů   : Ukázka   : OK/Klávesnice   : Zpět
+200088	: Pohyb   : Kategorie   : Stránka   : OK   : Zpět
+200089	: Pohyb   : Ukázka   : Stránka   : OK   : Zpět
+200090	: Pohyb   : Kategorie   : Ukázka   : Do palety   : Stránka   : OK   : Zpět
+200091	: Pohyb   : Kategorie   : Ukázka   : Upravit paletu   : Stránka   : OK   : Zpět
+200092	: Nápověda   : Pohyb   : Nastavit   /: Posunout kameru   +/: Kamera a ostření   +/: Posunout ostření   : Ukázka   : OK/Klávesnice   : Zpět
+200093	: Pohyb   : Nastavit   : OK   : Zpět
+200094	: Nastavit   : Obnovit   : Změnit vzor   : OK   : Zpět
+200095	: Pohyb   : Kategorie   : Ukázka   : Do palety   : Stránka   : OK   : Zpět
+200096	: Pohyb   : Kategorie   : Ukázka   : Upravit paletu   : Stránka   : OK   : Zpět
+200097	: Pohyb   : Nastavit   : Ukázka   : OK/Klávesnice   : Zpět
+200098	: Pohyb   : Kategorie   : Ukázka   : Do palety   : Stránka   : OK   : Zpět
+200099	: Pohyb   : Kategorie   : Ukázka   : Upravit paletu   : Stránka   : OK   : Zpět
+200100	: Pohyb   : Nastavit   : Ukázka   : OK/Klávesnice   : Zpět
+200101	: Pohyb   : Stránka   : OK   : Zpět
+200102	: Pohyb   : OK   : Zpět
+200103	: Pohyb   : OK   : Zpět
+200104	: Pohyb   : OK   : Zpět
+200105	: Pohyb   : Nastavit   : Ukázka   : Metronom   : OK/Klávesnice   : Zpět
+200106	: Pohyb   : Nastavit   : OK   : Zpět
+200107	: Nápověda   : Pohyb   : OK   : Zpět
+200108	: Pohyb   : OK   : Zpět
+200109	: Pohyb   : OK   : Zpět
+200110	: Pohyb   : Rychlý posun   : OK   : Zpět
+200111	: Pohyb   : OK   : Zpět
+200112	: Nota   : Dvojnota   ＋: Dlouhá nota   : Scratch   : Dvojscratch   ＋: Řetěz scratchů   : Zpět
+200113	: Nota   : Dvojnota   ＋: Dlouhá nota   : Flick   : Dvojflick   ＋: Řetěz flicků   : Zpět
+200114	: Nota   +: Dlouhá nota   : Scratch   ＋/: Řetěz scratchů   ＋: Přehrát klip   : Pohyb   : Rychlý posun   : Zpět
+200115	: Nota   +: Dlouhá nota   : Flick   ＋/: Řetěz flicků   ＋: Přehrát klip   : Pohyb   : Rychlý posun   : Zpět
+200116	: Pohyb   : OK   : Zpět
+200117	: Posunout   : Pohyb   : OK   : Zpět
+200118	: Pohyb   : Posunout   : Stránka   : OK   : Zpět
+200119	: Pozice/Dráha   : Posunout   : Rychlý posun   : Menu úprav   : Přehrát klip   : OK   : Zpět
+200120	: Pozice/Dráha   : Posunout pozici   +: Doladit pozici   : OK   : Zpět
+200121	: Pozice/Dráha   : Nastavit dráhu   +: Doladit dráhu   :Kopírovat minulou dráhu   : OK   : Zpět
+200122	: Pohyb   : Rychlý posun   : OK   : Zpět
+200123	: Pohyb   : Rychlý posun   : OK   : Zpět
+200124	: Nápověda   : Pohyb   : OK   : Zpět
+200125	: Pohyb   : Poslech tlačítka   : OK   : Zavřít
+200126	: Pohyb   : Poslech scratche   : OK   : Zavřít
+200127	: Pohyb   : Poslech flicku   : OK   : Zavřít
+200128	: Pohyb   : Nastavit   : Stránka   : OK   : Zavřít
+200129	: Pohyb   : OK   : Zpět
+200130	: Konec   : Obnovit pozici
+200131	: Pohyb   : Stránka   : Ukázka   /: Posunout kameru   : OK   : Zpět
+200132	: Pohyb   : Ukázka   : Metronom   : OK   : Zpět
+200133	: Pohyb   : Ukázka   : Metronom   : OK   : Zpět
+200134	: Zpět
+200135	: OK   : Zpět
+200136	: Nápověda   : Stránka   : Pohyb   : OK   : Zpět
+200137	: Nápověda   : OK   : Zpět
+200138	: Pohyb   : Stránka   : OK   : Zpět
+200139	: Pohyb   : OK   : Zpět
+200140	: Pohyb   : Stránka   : Žebříček: přidat/odebrat   : Obnovit   : OK   : Zpět
+200141	: Pohyb   : Týden/Celkem   : Stránka   : OK   : Zpět
+200142	: Pohyb   : OK   : Zpět
+200143	: Pohyb   : Hlasitost   : Ukázka   : Výchozí   : Zpět
+200144	: Pohyb   : Změnit   : Výchozí   : Zpět
+200145	: Pohyb   : Výchozí   : OK   : Zpět
+200146	: Zavřít   : Pokračovat   : Zpět
+200147	: Pokračovat   : Zpět
+200148	: Nápověda   : Posunout pohled   : Zoom   : Změnit kameru   : Otevřít menu   : Režim kontaktu   : Zpět
+200149	: Nápověda   : Otevřít menu   : Zpět
+200150	: Pohyb   : OK   : Zpět
+200151	: Pohyb   : OK   : Zpět
+200152	: Zpět
+200153	: Změnit čas   : OK   : Zpět
+200154	: Typ budíku   : Pohyb   : Stránka   : Ukázka   : OK   : Zpět
+200155	: Nápověda   : Označit/zrušit vše   : Pohyb   : Stránka   : Menu výběru   : Označit/zrušit   : OK   : Zpět
+200156	: Pohyb   : OK   : Zpět
+200157	: Volný pohyb   : Posunout   : Vybrat   : Zoom   : Připnout   : Zpět
+200158	: Nápověda   : Pohyb   : OK   : Zpět
+200159	: Pohyb   : OK   : Zpět
+200160	: Pohyb   : OK   : Zpět
+200161	: Změnit skladbu   : Zpět
+200162	: Pohyb   : Stránka   : Zpět
+200163	: Pohyb   : OK   : Zpět
+200164	: Pohyb   : Stránka   : OK   : Zpět
+200165	: Pohyb   : Menu profilu   : OK   : Zpět
+200166	: Změnit profil   : Změnit údaje   : Zpět
+200167	: Pohyb   : Stránka   : Zpět
+200168	: Pohyb   : OK   : Zpět
+200169	: Nápověda   : Karta   : Pohyb   : Stránka   : OK   : Zpět
+200170	: Pohyb   : Stránka   : OK   : Zpět
+200171	: Pohyb   : Stránka   : OK   : Zpět
+200172	: Změnit   : Pohyb   : Ukázka   : OK   : Zpět
+200173	: Pohyb   : Stránka   : Ukázka   : OK   : Zpět
+200174	: Pohyb   : Stránka   : OK   : Zpět
+200175	: Pohyb   : Stránka   : OK   : Zpět
+200176	: Pohyb   : OK   : Zpět
+200177	: Pohyb   : OK   : Zpět
+200178	: Pohyb   : Otočit   : OK   : Zpět
+200179	: Pohyb   : Otočit   : OK   : Zpět
+200180	: Pohyb   : OK   : Zpět
+200181	: Pohyb   : Otočit   : OK   : Zpět
+200182	: Pohyb   : OK   : Zpět
+200183	: Vybrat předmět   : OK   : Zpět
+200184	: Vybrat předmět   : OK   : Zpět
+200185	: Posunout pozici   : Sundat vše   : Umístit/Vyměnit   : Zpět
+200186	: Posunout pozici   : Sundat vše   : Umístit/Vyměnit   : Zpět
+200187	: Posunout pozici   : Sundat vše   : Umístit/Vyměnit   : Zpět
+200188	: Pohyb   : Rychlý posun   : Ukázka   : OK   : Zpět
+200189	: Vytvořit miniaturu   : Smazat miniaturu   : Zpět
+200190	: Pohyb   : Stránka   : OK   : Zpět
+200191	: Nápověda   : Karta   : Pohyb   : Stránka   : Zpět
+200192	: Pohyb   : Stránka   : OK   : Zpět
+200193	: Upravit zdroj zvuku   : Karta   : Pohyb   : Stránka   : Ukázka   : OK
+200194	: Upravit zdroj zvuku   : Karta   : Pohyb   : Stránka   : Ukázka   : OK
+200195	: Změnit postavu   : Pohyb   : Nastavit   : Přesunout menu   : Zavřít
+200196	: Zobrazit menu   : Změnit postavu   : Pohyb   : Nastavit   : Přesunout menu   : Zavřít
+200197	: Pohyb   : OK   : Zpět
+200198	: Pohyb   : Stránka   : Hledat znovu   : Podrobnosti   : OK   : Zpět
+200199	: Pohyb   : Stránka   : OK   : Zpět
+200200	: Pohyb   : Stránka   : Hledat znovu   : Vybrat postavu   : OK   : Zpět
+200201	: Pohyb   : Stránka   : Menu profilu   : OK   : Zpět
+200202	: Pohyb   : Změnit   : OK   : Zpět
+200203	: Nápověda   : Posunout pohled   : Změnit kameru   : Otevřít menu   : Režim kontaktu   : Zpět
+200204	: Pohyb   : Stránka   : Podrobnosti   : OK   : Zpět
+200205	: Pohyb   : Stránka   : OK   : Zpět
+200206	: Pohyb   : OK   : Zpět
+200207	: Pohyb   : Stránka   : OK   : Zpět
+300000	: Nápověda   : Pohyb   : Obtížnost   : Stránka   : Ukázka   : Řadit   : OK   : Zpět
+300001	: Pohyb   : OK   /: Zavřít
+300002	: Nápověda   : Pohyb   : Karta   : Stránka   : OK   : Zpět
+300003	: Upravit zdroj zvuku   : Karta   : Pohyb   : Stránka   : Ukázka   : OK   : Zpět
+300004	: Upravit zdroj zvuku   : Karta   : Pohyb   : Stránka   : Ukázka   : OK   : Zpět
+300005	: Upravit zdroj zvuku   : Karta   : Pohyb   : Stránka   : Ukázka   : OK
+300006	: Upravit zdroj zvuku   : Karta   : Pohyb   : Stránka   : Ukázka  : OK
+300007	: Pohyb   : Rychlý posun   : Otočit   : Náhled   : OK   : Zpět
+300008	: Pohyb   : Rychlý posun   : Otočit   : Zoom   : Náhled   : OK   : Zpět
+300009	: Pohyb   : Rychlý posun   : OK   : Zpět
+300010	: Pohyb   : Rychlý posun   : Náhled   : OK   : Zpět
+300011	: Pohyb   : Rychlý posun   : Otočit   : Zoom   : OK   : Zpět
+300012	: Pohyb   : Rychlý posun   : Otočit   : Zoom   : Obléct   : Zpět
+300013	: Pohyb   : Stránka   : OK   : Zpět
+300014	: Pohyb   : Stránka   : OK   : Zpět
+300015	: Pohyb   : Stránka   : OK   : Zpět
+300016	: Pohyb   : Stránka   : Zpět
+300017	: Nápověda   : Karta   : Pohyb   : Stránka   : OK   : Zpět
+300018	: Typ budíku   : Pohyb   +/: Rychlý pohyb   : Ukázka   : OK   : Zpět
+300019	: Nápověda   : Označit/zrušit vše   : Pohyb   : Stránka   : Menu výběru   : Označit/zrušit   : OK   : Zpět
+300020	: Pohyb   : Stránka   : Zpět
+300021	: Nápověda   : Pohyb   +/: Rychlý pohyb   : OK   : Zpět
+300022	: Pohyb   +/: Rychlý pohyb   : OK   : Zpět
+300023	: Změnit   : Pohyb   +/: Rychlý pohyb   : Ukázka   : OK   : Zpět
+300024	: Karta   : Pohyb   ＋/: Rychlý pohyb   : Ukázka   : OK   : Zpět
+300025	: Pohyb   +/: Rychlý pohyb   : OK   : Zpět
+300026	: Pohyb   +/: Rychlý pohyb   : OK   : Zpět
+300027	: Nápověda   : Nápověda   : Změnit postavu   : Vyfotit   : Posunout postavu   : Otočit/Zoom   : Osa/Náklon   : Menu   : Obnovit pozici   : Zpět
+300028	: Změnit postavu   : Pohyb   : Přesunout menu   : OK   : Zavřít
+300029	: Pohyb   : Stránka   : Ukázka   : OK   : Zpět
+300030	: Karta   : Pohyb   : Stránka   : Ukázka   : OK   : Zpět
+300031	: Pohyb   : Stránka   : Ukázka   /: Posunout kameru   : OK   : Zpět
+300032	: Pohyb   : OK   : Zpět
+300033	: Vybrat   : Rychlý posun   : OK/Barva   : Zpět
+300034	: Nápověda   : Pohyb   : Nastavit   : Posunout pohled   : Posunout postavu   : OK/Klávesnice   : Zpět
+300035	: Pohyb   : Kategorie   : Posunout pohled   : Zoom   : Ukázka   : Stránka   : OK   : Zpět
+300036	: Vybrat   : Stránka   : OK   : Zpět
+300037	: Pohyb   : Kategorie   : Stránka   : OK   : Zpět
+300038	: Pohyb   : Nastavit   : OK   : Zpět
+300039	: Pohyb   : OK   : Zpět
+300040	: Pohyb   : OK   : Zpět
+300041	: Pohyb   : Rychlý posun   : OK   : Zpět
+300042	: Pohyb   : Rychlý posun   : Přehrát klip   : OK   : Zpět
+300043	: Pohyb   : Rychlý posun   : Přehrát klip   : OK   : Zpět
+300044	: Pohyb   : Stránka   : OK   : Zpět
+300045	: Pohyb   : Stránka   : OK   : Zpět
+300046	: Pohyb   : Rychlý posun   : OK   : Zpět
+300047	: Posunout   : Rychlý posun   : Pohyb   : Stránka   : OK   : Zpět
+300048	: Pozice/Dráha   : Posunout   : Rychlý posun   : Menu úprav   : Přehrát klip   : OK   : Zpět
+300049	: Pohyb   : Rychlý posun   : OK   : Zpět
+300050	: Pohyb   : Rychlý posun   : OK   : Zpět
+300051	: Pohyb   : Stránka   : Nastavit   : OK   : Zpět
+300052	: Pohyb   : Rychlý posun   : OK   : Zpět
+300053	: Nápověda   : Pohyb ruky   : Druhá strana   : Dotknout se   : Otevřít menu   : Zpět
+300054	: Pohyb   : OK   : Zpět
+300055	: Pohyb   : Otočit   : OK   : Zpět
+300056	: Pohyb   : Otočit   : OK   : Zpět
+300057	: Pohyb   : OK   : Zpět
+300058	: Pohyb   : Otočit   : OK   : Zpět
+300059	: Změnit postavu   : Pohyb   : Nastavit   : Přesunout menu   : OK   : Zavřít
+300060	: Zobrazit menu   : Změnit postavu   : Pohyb   : Nastavit   : Přesunout menu   : Zavřít
+300061	: Nápověda   : Karta   : Pohyb   : Stránka   : Menu úprav   : OK   : Zpět
+300062	: Pohyb   : Stránka   : OK   : Zpět
+1000000	Zpět do hlavního menu?
+1000001	Zpět do DIVA Room?
+1000002	Zahrát si výuku?
+1000003	Vyberte výuku, kterou\nsi chcete zahrát.
+1000004	Zahrát tuto skladbu?
+1000005	Přehrát klip k\ntéto skladbě?
+1000006	Zpět na výběr skladby?
+1000007	Zpět na titulní obrazovku?
+1000008	Zpět na titulní obrazovku?\nNeuložená data budou ztracena.
+1000009	Opouštíte Edit Mode.\nNeuložené změny budou ztraceny.\nPokračovat?
+1000010	Přejít do menu vzhledu?
+1000012	Zahrát tuto skladbu?
+1000020	Ukončit režim portrétu?
+1000021	Odejít z fotostudia?
+1000022	Přejít do menu vzhledu?
+1000023	Obnovit pozici?
+1000024	Smazat toto nastavení?
+1000025	Ukončit minihru?
+1000026	Zahrát si znovu?
+1000027	Koupit\n"%s"\nza %d Diva Points?
+1000028	Děkujeme za nákup!
+1000029	Nemáte dost Diva Points!
+1000030	Momentálně nejsou v\nprodeji žádné skiny.
+1000031	Zpět do režimu portrétu?
+1000032	Zpět do fotostudia?
+1000034	Zpět do Live Studia?
+1000035	[Tip na skladbu]\n\nDuhově zbarvené skladby jsou naše\ntipy. Když je dohrajete, získáte\nvíc Diva Points než obvykle.\nBonus dostanete jen jednou!
+1000037	Žádné Edity. Návrat\ndo menu rytmické hry.
+1000038	Není co upravovat.
+1000039	Přidat do oblíbených
+1000040	Přejmenovat
+1000041	Smazat oblíbené
+1000042	Změnit pořadí
+1000043	Přejmenovat?
+1000044	Smazat z oblíbených?
+1000045	Změnit pořadí?
+1000046	Přidat do oblíbených?
+1000047	Přidáno do oblíbených.
+1000048	Do oblíbených se nepodařilo přidat.
+1000049	Přejít do obchodu?
+1000050	Tento modul nemůže nosit předměty.
+1000051	Tento modul nelze použít v DIVA Room.
+1000052	Sundat všechny předměty?
+1000053	Text se nepodařilo zadat.
+1000054	Zpět do menu vzhledu?
+1000055	Není co načíst.
+1000056	Zpět k úpravám?
+1000057	Načíst tyto oblíbené?
+1000058	Přepsat tyto oblíbené?
+1000059	Oblíbené jiných\npostav nelze načíst.
+1000060	Už je v oblíbených.
+1000061	Zrušit změny?
+1000062	Přidat do palety?
+1000063	Přejmenovat paletu
+1000064	Smazat paletu
+1000065	Přejmenovat paletu?
+1000066	Smazat paletu?
+1000067	Vytvořit nová systémová data pro\n"Hatsune Miku: Project DIVA F 2nd"?
+1000068	Hra umí ukládat automaticky.\nZapnout automatické ukládání?\n\n* Později to změníte v menu Ostatní.\n* Edit Mode se automaticky neukládá.
+1000071	Pro klip není dost místa. Změňte moduly.
+1000072	Použít minulý modul?
+1000073	Použít doporučený modul?
+1000074	Použít výchozí modul?
+1000075	Zrušit změny?
+1000076	Tento titul ještě nemáte.
+1000077	Profil je zamčený a nelze ho smazat.
+1000078	Smazat tento profil?
+1000081	U některých televizí je třeba upravit\nvelikost obrazu. Zkontrolujte, že je\nčervený rámeček vidět celý.\nNajdete to i v menu Ostatní.
+1000082	Podívat se, co lze odemknout?
+1000085	Nová skladba "%s"\nje k dispozici.
+1000086	Výuku "%s" si teď můžete zahrát.
+1000087	Modul "%s"\nje už v obchodě!
+1000088	Předmět "%s"\nje už v obchodě!
+1000089	Teď můžete navštívit DIVA Room: %s.
+1000090	Motiv pokoje "%s"\nje už v obchodě.
+1000091	Nábytek "%s"\nje už v obchodě.
+1000092	Předmět do pokoje "%s"\nje už v obchodě.
+1000093	Dárek "%s"\nje už v obchodě.
+1000094	Skladba "%s"\nje už v Live Studiu.
+1000096	Skin "%s"\nje už v obchodě.
+1000097	Získali jste titul\n"%s".
+1000105	Uloženo.
+1000110	Systémová data byla smazána. Cross-Save\na automatické ukládání jsou vypnuté.\nZapnete je uložením dat přes "Uložit"\nv menu "Ostatní".
+1000112	Nelze uložit: nevytvořily se tři potřebné\npozice pro systémová data.
+1000113	Kontrola uložené hry...
+1000114	Skladba nenalezena. Bude odebrána ze seznamu.
+1000118	Uložená hra nenalezena.
+1100009	Zpět
+1100048	Tato data byla smazána.
+1100049	Uložit Edit
+1100050	Smazat Edit
+1100051	Smazat
+1100052	Data se nepodařilo získat.
+1100053	(Smazáno)
+1100064	Mazání Editu...
+1100065	Edit se nepodařilo\nsmazat.
+1100067	Edit\nsmazán.
+1100068	Je třeba uložit systémová data. Pokračovat?
+1100124	Systémová data se uloží. Pokračovat?
+1100138	Smazat tato data?
+1100139	Přepsat data?
+1100140	Text se nepodařilo zadat.
+1100141	Skladba je na import\npříliš velká.
+1100142	Není dost místa!
+1200000	Kopírovat\nposlední pozici?
+1200001	Obnovit úhel kamery?
+1200002	Změní se i nastavení animace.
+1200003	Animace nelze smazat, když\npostava drží nástroj.
+1200004	Animace nelze kopírovat,\nkdyž postava drží nástroj.
+1200005	Animace nelze přesunout,\nkdyž postava drží nástroj.
+1200006	Animace nelze upravit,\nkdyž postava drží nástroj.
+1200007	Animace nelze vybrat, když\npostava drží nástroj.
+1200008	Vyberte, kam Edit zkopírovat.
+1200009	Edit načten.
+1200010	Kopírování se nezdařilo.
+1200011	Kopírování zrušeno.
+1200012	Načtení se nezdařilo.
+1200013	Načítání zrušeno.
+1200014	Smazání se nezdařilo.
+1200015	Mazání zrušeno.
+1200016	Edit je chráněný heslem.\nZadejte heslo.\nTlačítkem  se vrátíte\ndo menu.
+1200017	Špatné heslo!\nTlačítkem  se vrátíte\ndo menu.
+1200018	Špatné heslo!\nNávrat do menu úprav.
+1200019	Edit je chráněný heslem.\nZadejte heslo.\nTlačítkem  se vrátíte\ndo možností.
+1200020	Špatné heslo!\nTlačítkem  se vrátíte\ndo možností.
+1200021	Špatné heslo!\nNávrat do možností.
+1200022	Správné heslo
+1200023	 spustí skladbu.\nMačkejte  do rytmu:\npo 30 sekundách uvidíte\nprůměrné BPM.
+1200024	Noty za tímto taktem se smažou\na začne zadávání v reálném čase.\nKdyž BPM nesedí, mohou se skladba\na noty rozejít.\nPozor: změny v reálném čase nelze\nvrátit příkazem "Zpět o krok"\nv menu úprav.
+1200025	Noty ve smyčce se smažou\na začne zadávání v reálném čase.\nKdyž BPM nesedí, mohou se skladba\na noty rozejít.\nPozor: změny v reálném čase nelze\nvrátit příkazem "Zpět o krok"\nv menu úprav.
+1200026	Pro noty už\nnení místo.
+1200027	Víc Technical Zone se nevejde.\nNejdřív jednu smažte.
+1200028	Technical Zone sem dát\nnelze: je moc blízko jiné.
+1200030	Některá data byla nahrazena, protože\npotřebné části ještě nemáte koupené.
+1200031	Klip se nevejde. Vyberte\njiný modul nebo scénu.
+1200032	Data nenalezena.
+1200033	Smyčka je moc krátká.
+1200034	Určete začátek.
+1200035	Určete konec.
+1200036	Určete rozsah.
+1200037	Změňte délku.
+1200038	Víc textu se nevejde.
+1200039	Klip je moc velký. Zmenšete ho.
+1200040	Všechna neuložená data Editu\nse přepíšou. Pokračovat?
+1200041	Vloží se jen noty, které\nuž existují. Pokračovat?
+1200042	Smyčka není nastavená. Stiskněte\n a nastavte ji v menu.
+1200043	Smyčka je moc krátká. Musí\nmít aspoň čtvrťovou notu.
+1200044	Vyberte režim úprav\nV obou lze upravovat totéž.
+1200045	Vyberte rozsah a stiskněte .
+1200046	Vyberte rozsah\na stiskněte .
+1200052	Miniatura se\npřepíše. Pokračovat?
+1200053	Miniatura je hotová.\nNajdete ji v možnostech\npod "Informace o skladbě".
+1200054	Miniatura se smaže. Pokračovat?
+1200055	Určete rozsah úprav.
+1200056	Triola se sem nevejde.\nVyberte jiné místo.
+1200057	Notu nelze smazat.\n\nUpravte okolní noty tak, aby mezi\nnotami v řetězu byly nejvýš\n4 doby, a zkuste to znovu.
+1200058	Zdroj zvuku
+1200059	Chybí údaje o zdroji zvuku.\nDoplňte je v možnostech úprav.
+1200060	Skladba v Editu byla\nnahrazena, protože\nnemáte tu potřebnou.
+1200061	Skutečná výška
+1200062	Stejná výška
+1200063	: Vložit notu
+1200064	: Zpět
+1300002	Seznam odemykání.
+1300003	Hra s Edity.
+1300008	Prosby postav.
+1300010	Kontakt s postavami.
+1300016	Hlavní obrazovka úprav.
+1300017	Snadný režim.
+1300018	Kdo je Mikudayo.
+1300019	Vzhled postav.
+1300020	Rozmístění postav.
+1300021	Animace.
+1300022	Kamery.
+1300023	Noty.
+1300024	Možnosti úprav.
+1300026	Portréty.
+1300027	Fotostudio.
+1300028	Výběr skladby.
+1300030	Live Studio.
+1400000	Předělat pokoj?
+1400001	Přejít do menu vzhledu?
+1400002	Podívat se na scénky?
+1400003	Vybrat dárek?
+1400004	Otevřít sbírku scének?
+1400005	Přejít: %s?
+1400006	Použít: %s?
+1400007	Přejít do obchodu?
+1400008	Přejít do obchodu?
+1400009	Darovat: %s?\nPro: %s
+1400010	Opustit nastavení: %s?
+1400011	Změnit nastavení: %s?
+1400012	Chcete si něco zahrát?
+1400013	V tomto pokoji už jste.
+1400014	Sem zatím nemůžete.
+1400015	Tuhle vychytávku zatím nelze použít.
+1400016	Odstranit všechny\npředměty z podlahy?
+1400017	Odstranit všechny\npředměty z police?
+1400018	Odstranit všechny\npředměty ze zdi?
+1400019	Už máte 22 předmětů.\nVíc se jich nevejde.
+1400020	Obrázek je teď na monitoru.
+1400021	Načtení se nezdařilo. Vyberte\nobrázek JPG nebo PNG od 256x256 do\n1920x1080 pixelů, nejvýš 10 MB.
+1400022	Načtení se nezdařilo.
+1400023	Splnit prosbu?
+1400024	Teď asi není na dárek vhodná chvíle...
+1400025	postava
+1500000	Vypnout televizi?
+1500001	Smazat seznam?
+1500002	Smazat skladbu?
+1500003	Spustit přehrávání?
+1500006	Zrušit
+1500007	Není dost místa.\nUvolněte ho v seznamu.
+1600000	Načtení se nezdařilo. Vyberte\nobrázek JPG nebo PNG od 256x256 do\n1920x1080 pixelů, nejvýš 10 MB.
+1600001	Načtení se nezdařilo.
+1600002	Vybrat nové pozadí?
+1600004	2D obrázky
+1600005	Obnovit pozadí
+1600006	Obrázek se nepodařilo\nuložit. Uvolněte místo.
+1600007	Obrázek se nepodařilo uložit.
+1700000	Uloženou hru jiného uživatele nelze použít.
+1700001	Není dost volného místa.
+1700007	Přestat ukládat?
+1700008	Přestat načítat?
+1700009	Přestat mazat?
+1700010	Uložení se nezdařilo.\nPřestat ukládat?
+1700011	Načtení se nezdařilo.\nPřestat načítat?
+1700012	Smazání se nezdařilo.\nPřestat mazat?
+1700013	Nepodařilo se uložit\n%s.\nPřestat ukládat?
+1700014	Nepodařilo se načíst\n%s.\nPřestat načítat?
+1800000	Hra se nainstaluje.\nJe potřeba aspoň %lldMB\nvolného místa. Pokračovat?
+1800001	Zrušit instalaci?
+1800002	Instalace dokončena.
+1800003	Instalace se ruší. Čekejte.
+1800004	Probíhá instalace. Nevypínejte PlayStation®3.
+1800005	Zbývá asi %d min...
+1800006	Zbývá asi %d s...
+1800007	Hru se nepodařilo nainstalovat.
+1800008	Hra už je nainstalovaná.
+2000000	Hlasitost tlačítek\n\nv rytmické hře.
+2000001	Hlasitost hudby\n\nna pozadí.
+2000002	Hlasitost zvukových efektů.
+2000006	Přizpůsobí noty\n\nzpoždění televize.
+2000007	Zda je slyšet zpěv, když\n\nnotu minete (MISS).
+2000008	Citlivost scratche.
+2000009	Citlivost flicku.
+2000011	Zapne nebo vypne\n\nautomatické ukládání.
+2000012	Uloží váš postup.
+2000013	★Načíst hru
+2000014	★Smazat hru
+2000015	Návrat na titulní obrazovku.
+2000016	Přizpůsobí noty zpoždění\n\ntelevize. Platí jen pro\n\nhru s Edity.
+2000017	Nastaví velikost obrazu.
+2000018	3D v klipech a Live Studiu.
+2000019	Hloubka 3D obrazu.
+2000020	Jak moc 3D obraz vystupuje.
+2000021	3D v klipech a Live Studiu.\n\nVyžaduje 3D televizi.
+2000022	Hloubka 3D obrazu.\n\nVyžaduje 3D televizi.
+2000023	Jak moc 3D obraz vystupuje.\n\nVyžaduje 3D televizi.
+2000024	Nastavení hry a textů:\n\njaponské romaji nebo\n\nangličtina.
+2000025	Nastavení zvuku.
+2000026	Nastavení obrazu.
+2000027	Upraví, kdy se noty v\n\nrytmické hře trefují.
+2000028	Nainstaluje data hry\n\nna PlayStation®3.
+2000030	Nastaví bezpečnou oblast.
+2000031	Spustit kalibraci?
+2000032	Obrazovkou pomalu proplují tři noty.\n\nStiskněte , až každá dorazí do cíle.
+2000033	Zpoždění rytmické hry je spočítané. Pokud jste\ntrefili všechny tři noty, mělo by to sedět.
+2000034	Kalibrace tlačítek
+2000035	Znovu
+2000036	Použít
+2000037	Hlasitost při\n\núspěšném Chance Time.
+2000038	Ovládání scratche v\n\nrytmické hře. "Páčka":\n\nlevá a pravá páčka.
+2000041	Texty: anglický překlad\n\nnebo japonský text v\n\nromaji. Některé skladby\n\npřeklad nemají.
+2100011	Sundat vše
+2100012	BAD/MISS se počítá
+2100013	jako SAFE: neztrácíte
+2100014	energii, ale výsledek
+2100015	je "SO CLOSE".
+2100016	Když energie klesne
+2100017	na 0, předmět ji
+2100018	jednou doplní na 100 %.
+2100020	COOL, GOOD a SAFE
+2100021	se trefují
+2100022	snadněji.
+2100024	Dvojnoty ani
+2100025	dvojhvězdy se už
+2100026	neobjeví.
+2100028	Dvojnoty ani
+2100029	dvojhvězdy se už
+2100030	neobjeví.
+2100032	Noty ☆ lze trefit
+2100033	pomocí ///.
+2100036	Noty ☆ lze trefit
+2100037	pomocí /.
+2100040	Noty se objevují
+2100041	později než jindy.
+2100044	GOOD a SAFE berou
+2100045	energii a ukazatel
+2100046	se plní jen
+2100047	do poloviny.
+2100048	Noty letí rychleji
+2100049	než obvykle.
+2100052	Noty i cíle jsou
+2100053	menší než obvykle.
+2100056	Noty přilétají
+2100057	z náhodných stran.
+2100060	Sundá všechny
+2100061	vybrané předměty.
+2200000	Stáhne Edity z žebříčku.
+3000201	V tomto menu vidíte moduly a předměty,\nkteré můžete odemknout v rytmické hře.
+3000202	Podmínky "pro skladbu" splníte hraním\nvybrané skladby. "Společné" podmínky se\npočítají ze všech skladeb, které zahrajete.
+3000203	Bílý název znamená, že je předmět už odemčený.\nU šedých najeďte kurzorem a uvidíte podmínky.
+3000204	Když předmět odemknete, uvidíte podmínky těch nad ním\na pod ním. Splňte je a předmět si koupíte v obchodě!
+3000301	V menu Editů si zahrajete všechny Edity, které jste\nstáhli nebo vytvořili. Nepotřebné smažete v Edit Mode.
+3000302	Označte Edit srdíčkem a bude v\noblíbených! Vyberte Edit a stiskněte .
+3000303	Karta "Oblíbené" ukazuje jen\nskladby, které jste označili.
+3000401	Tady změníte moduly postav a skin rytmické hry.\nMrkněte i do obchodu: je tam spousta oblečení!
+3000402	Moduly se vybírají pro každou postavu a v menu\nrolí můžete postavy prohodit. Po odemčení\npoužijete i moduly doporučené pro skladbu!
+3000403	V některých skladbách vystupují hosté. Po\nsplnění podmínek změníte moduly i jim.
+3000404	Vyberte moduly a předměty a bavte se!  obnoví vzhled.\nV menu modulů si uložíte a načtete oblíbené vzhledy.
+3000701	V DIVA Room bydlí Miku a její kamarádi.
+3000702	Stiskem  otevřete menu pokoje. V "Zařízení" změníte\nmotiv pokoje a rozmístíte nábytek a předměty.
+3000703	Některé předměty v pokoji postavu zaujmou. Seznam\ntěchto scének najdete v menu pod "Scénky".
+3000704	V "Dárky" můžete postavě něco věnovat! Reakce záleží na\npostavě, na dárku i na tom, kolikrát jste ho už dali.
+3000705	V "Vychytávky" jsou předměty se zvláštními funkcemi.
+3000706	Postava ve skvělé náladě vás může o něco poprosit.\nKdyž se jí nad hlavou objeví zvláštní ikona,\npřejděte do režimu kontaktu a zjistěte, co chce!
+3000707	Splněná prosba upevní přátelství,\ntakže dobře poslouchejte!
+3000801	Postava ve skvělé náladě vás může o něco\npoprosit. Když se objeví zvláštní ikona,\npřejděte do režimu kontaktu a zjistěte, co chce!
+3000802	Splněná prosba upevní přátelství,\ntakže dobře poslouchejte!
+3000901	V "Zařízení" si pokoj upravíte podle svého!\nVyberte předmět a tlačítkem  ho umístěte!
+3000902	"Změnit sadu" vymění všechen nábytek\nnaráz. Bez nábytku to samozřejmě nepůjde!
+3000903	Vyberte místo a stiskněte . Předměty lze i\nvyměnit nebo odebrat. Popusťte uzdu fantazii!
+3001101	Pustíme si hudbu? Vyberte skladbu a spusťte ji!
+3001102	Seznam je jako vaše vlastní album.\nVyberte "Nový seznam" a objeví se vlevo.
+3001103	Tlačítkem  vyberte seznam: v menu ho můžete\nupravit, přejmenovat, přesunout nebo smazat.
+3001104	Zvolte úpravy a pak "Přidat". Přidat lze skladbu,\nkterá má ve hře klip, nebo MP3 z úložiště systému.
+3001105	V seznamu vpravo měníte pořadí a mažete\nskladby. Když "Zaplněno" dosáhne 100 %, víc\nuž se nevejde. Místo sdílejí všechny seznamy.
+3001106	Přidejte skladby a poslouchejte! Můžete\nhrát náhodně i dokola. Když dáte "Pokoj"\nna "ON", seznam bude hrát v DIVA Room.
+3001201	Chcete se podívat na klip?\nVyberte ho a spusťte!
+3001202	Seznam si uděláte i z klipů a oblíbené si pustíte,\nkolikrát chcete. Vyberte "Nový seznam" a objeví se vlevo.
+3001203	Tlačítkem  vyberte seznam: v menu ho můžete\nupravit, přejmenovat, přesunout nebo smazat.
+3001204	Zvolte úpravy a pak "Přidat" pro skladbu z "Hatsune\nMiku: Project DIVA F 2nd". V menu vpravo změníte\nvzhled, bonusovou scénu a pořadí nebo skladbu smažete.
+3001205	"Bonusová scéna" určuje, zda se bonusová\nscéna ukáže. Všechny seznamy dohromady\nnesmí překročit 100 % vpravo nahoře.
+3001206	Pusťte si nový seznam! Můžete hrát náhodně i\ndokola. Moduly jsou stejné jako v rytmické hře.\nSměrová tlačítka mění skladbu, START končí.
+3001301	Tady si prohlédnete obrázky a\núvodní video na celou obrazovku.
+3001302	Stiskem  otevřete menu. Obrázek můžete dát na monitor\nv pokoji nebo vybrat obrázky pro načítací obrazovky.
+3001303	 přidá obrázek na načítací obrazovky nebo ho\nodebere. Můžete ho dát i na monitor v DIVA Room.
+3001304	Můžete zobrazit i vlastní obrázky:\nvyberte je z úložiště systému.
+3001305	Obrázek musí mít 256x256 až 1920x1080, nejvýš\n10 MB, formát JPEG nebo PNG. Progresivní JPEG\na prokládané PNG nefungují. Omlouváme se!
+3001401	Teď si vytvoříte vlastní Edit do rytmické hry!\nSami uděláte klip a rozmístíte noty tlačítek a ☆.
+3001402	Začneme od základů. Vyberte "Vytvořit nový"\na pak snadný režim (ideální na začátek!)\nnebo běžný režim (pro zkušenější!).
+3001403	Jako hudba poslouží skladba z rytmické hry nebo MP3 z\núložiště systému. Hledejte na kartách Video Track a MP3.
+3001404	Pak nastavte BPM a takt. U skladeb z rytmické hry\nuž hodnoty sedí. U MP3 je musíte nastavit sami.
+3001405	Potom vyberte scénu klipu. Žádný strach!\nBPM, takt, moduly i scénu změníte i později.
+3001406	A teď moduly a předměty. V jednom Editu mohou být\nnejvýš tři postavy. Vzhled hotový? Můžeme začít!
+3001407	Tohle je obrazovka úprav. Dělí se na řádky\ns různým nastavením. Nahoru a dolů vybírá\nřádek, vlevo a vpravo posouvá časovou osu.
+3001408	Na časové ose nastavíte pozice, animace\na výrazy postav a řídíte kameru. Můžete\ni měnit pozadí a přidávat efekty a text.
+3001409	Na řádku "Noty" nastavíte noty rytmické hry\na jejich čas, a také Chance Time a Technical\nZone. V prvním taktu noty být nemohou.
+3001410	Při úpravách si můžete klip zkouknout, přehrát\ncelý nebo si ho vyzkoušet. Kontrolujte často a\npostupujte krok za krokem. Tak do toho!
+3001501	Tady nastavíte BPM a takt! BPM je počet\ndob za minutu, tedy tempo skladby. Zadejte\nho sami, nebo ho nechte změřit hrou.
+3001502	BPM změříte tak, že skladbu spustíte\ntlačítkem  a budete mačkat  do rytmu.
+3001601	V Edit Mode dáváte na časovou osu bloky a ikony: z nich\nvznikne klip i noty. Vyberte řádek vlevo a začněte.
+3001602	Nahoru a dolů mění řádek, vlevo a vpravo posouvá\nčervenou čáru v čase. Pravá páčka přibližuje.
+3001603	Když pohled oddálíte, uvidíte všechno.\nBloky pak zešednou a nejdou vybrat. Pro\ndalší úpravy pohled zase přibližte.
+3001604	Klip se upravuje na řádcích\npostav, scény, efektů a textu.
+3001605	Vyberte řádek postavy (1P, 2P...) a uvidíte\npodrobnosti, třeba animace a výrazy.
+3001606	 otevře menu vybraného řádku. Vyberte ikonu\nnebo blok a změňte nastavení či délku.
+3001607	Na řádku "Noty" tvoříte noty rytmické hry. "Vložit\nnoty" určuje čas a "Rozmístit noty" místo na obrazovce.
+3001608	Vpravo nahoře vidíte, kolik místa\nzabírají klip a noty. Nepřekročte limit!
+3001610	Stiskem  si klip zkouknete. Ikony a bloky\nsmažete v menu úprav, které otevře . "Zpět\no krok" změny vrátí, ale mažte opatrně.
+3001611	Stiskem START na hlavní obrazovce otevřete možnosti.\nTam ukládáte, měníte moduly a zkoušíte Edit.
+3001701	Ve snadném režimu už je základ hotový! Posouvejte\nčervenou čáru vlevo a vpravo. Na časové ose už bloky\na ikony jsou, tak zkoušejte různé animace a scény.
+3001702	Každá část má vlastní menu, kde měníte nastavení,\ndélku bloku a další. Udělejte si klip podle svého!
+3001703	Na řádku "Noty" tvoříte noty rytmické hry. "Vložit noty"\na "Rozmístit noty" určují, kdy a kde se noty objeví.
+3001704	Až se do toho dostanete, vyberte v možnostech, které\nřádky chcete vidět. A teď udělejte parádní klip!
+3001801	Mikudayo je zvláštní případ. Její předměty nelze měnit a\nnic neudrží v ruce. Jiný modul vyberete v menu vzhledu.
+3001901	Tady nasadíte a sundáte předměty, třeba čepice a\nbrýle. Jsou předměty na hlavu, obličej, hruď a záda.
+3001902	Vzhled postavy vyberete v možnostech pod\n"Vzhled". Nejdřív nastavte moduly na řádku\nvzhledu, jinak je v náhledu neuvidíte.
+3002001	Tento řádek určuje, kde postava\nstojí, jak vysoko a kam se dívá.
+3002002	Aby se postava pohnula, určete počáteční a\nkoncovou pozici. Když jsou stejné, zůstane stát.
+3002101	Vyberte ze seznamu animaci a postava\nse rozhýbe. Nastavíte rychlost i\nzačátek a zapnete či vypnete přechody.
+3002201	Tady nastavíte pozici a ostření kamery a pod\n"Nastavit" její dráhu. Kamera jede podle\nbodů v bloku. Blok může mít šest bodů.
+3002301	Dvojím stiskem uděláte dvojnotu. Podržte tlačítko\na stiskněte směr: dlouhá nota. Pravá páčka vloží\nnotu ☆, která může být taky dvojitá nebo v řetězu.
+3002302	"Pozice" určuje, kde nota je. Dráhu\nnastavíte tak, že zvolíte "Dráha" a\nstisknete : pak vyberete tu, která se hodí.
+3002401	V možnostech si Edit vyzkoušíte a uložíte.\nNajdete tam i spoustu dalších nastavení.
+3002402	Pod "Zobrazení osy" skryjete na hlavní obrazovce\nřádky, které nepoužíváte. Líp se pak upravuje.
+3002403	V "Informace o skladbě" zadáte název,\nautora a komentář a změníte obtížnost.\nAutor je vidět ve hře s Edity i na síti.
+3002404	Pod "Heslo" uvidíte své heslo. Když Edit\nsdílíte, bez hesla ho nikdo nezmění.
+3002405	Heslo se nastaví samo, ale zahrát si Edit jde i bez něj.
+3002406	"Importovat hudební data" načte\nnoty z jiného staženého Editu.
+3002407	Edity se NEUKLÁDAJÍ samy! Uložte je, než\nskončíte, jinak je vše pryč! Nezapomeňte!
+3002701	Jde se fotit! Postavy posunete směrovými tlačítky,\notočíte pravou páčkou a zoom je na levé.  mění postavu.
+3002702	Stiskem  otevřete menu. Tam vyberete pózu,\nvýraz a další. Až bude vše hotové,  vyfotí.\nOblíbené nastavení si můžete uložit!
+3002703	V nastavení obrázku změníte pozadí. Může to být\nobrázek ze hry nebo soubor z úložiště PlayStation®3.
+3002704	Obrázek musí mít 256x256 až 1920x1080, nejvýš\n10 MB, formát JPEG nebo PNG. Progresivní JPEG\na prokládané PNG nefungují. Omlouváme se!
+3002705	K načtení obrázku je na PlayStation®3\npotřeba aspoň 16 MB volného místa, ano?
+3100101	Vítejte v rytmické hře! Tady jsou základy! Vyberte\nze seznamu skladbu a obtížnost. Pod "Vzhled"\nzvolíte moduly postav a skin hrací plochy!
+3100103	Hlaďte postavu po hlavě a balónek ve tvaru srdce\nporoste, ale nenechte ho prasknout! Když praskne nebo\nsáhnete jinam, než máte, postava se naštve. Pozor!
+3100104	Když vám to půjde, postava se může dostat\ndo "Fever"! Šťouchat do ní většinou není\ndobrý nápad, ale při Fever je dovoleno vše!
+3100105	Při Fever balónek nepraskne, takže šťouchejte, dokud\nnevyprší čas! Trénujte a spřátelte se se všemi!
+3101101	Vítejte v rytmické hře! Tady jsou základy! Vyberte\nze seznamu skladbu a obtížnost. Pod "Vzhled"\nzvolíte moduly postav a skin hrací plochy!
+3101102	Důležitá rada! Některé televize mají zpožděný\nobraz a je třeba upravit, kdy se tlačítka mačkají.\nKdyž vám něco nesedí, zkuste to nastavit.
+3101103	V rytmické hře otevřete pauzu, zvolte "Možnosti"\na pak "Kalibrace tlačítek". Totéž je v\nmožnostech hry v menu Ostatní, z hlavního menu.
+3101104	Stiskem  v DIVA Room přejdete do režimu\nkontaktu! Uvidíte postavu zblízka. Levá\npáčka hýbe rukou a  se postavy dotkne.
+3101105	Hlaďte postavu po hlavě a balónek ve tvaru srdce\nporoste, ale nenechte ho prasknout! Když praskne nebo\nsáhnete jinam, než máte, postava se naštve. Pozor!
+3101106	Když vám to půjde, postava se může dostat\ndo "Fever"! Šťouchat do ní většinou není\ndobrý nápad, ale při Fever je dovoleno vše!
+3101107	Při Fever balónek nepraskne, takže šťouchejte, dokud\nnevyprší čas! Trénujte a spřátelte se se všemi!
+3101108	Pusťte si koncert svých oblíbenců! Vyberte\nskladbu ze seznamu. Můžete si udělat i vlastní\nseznam a v menu vzhledu změnit moduly.
+3101109	Mávejte svítícími tyčkami pravou\npáčkou a rozjeďte publikum!
+3101110	 a  mění kameru a směrová tlačítka posouvají\nostření. Levá páčka hýbe kamerou,  a  přibližují.
+3101111	Když dáte kamery na auto, budou se střídat\nsamy. Pozor: pak nejde hýbat kamerou levou\npáčkou ani měnit ostření tlačítky.
+3101112	Tajný tip, který najdete jen tady! Udělejte\ndvojflick na poslední notě ☆ v Chance Time\na uvidíte klip bez bonusové scény!
+3110101	V "Hatsune Miku: Project DIVA F 2nd" může mít\nvětšina skladeb anglický text! Zapnete ho snadno.
+3110102	V hlavním menu otevřete "Ostatní" a dejte "Texty\npísní" na "English". Uvidíte je i v Live Studiu.
+3110106	Přeložené texty jsou i v Live Studiu! Otevřete\nmenu "Ostatní" a dejte "Texty písní" na "English".
+6000000	Ano
+6000001	Ne
+6000010	Zobrazit
+6000011	Skrýt
+6000012	Nastavení
+6000013	Změnit délku
+6000014	Konec
+6000015	Ručně
+6000016	Šablony
+6000017	Nic
+6000018	Obtížnost
+6000020	Zadat text
+6000021	Vybrat paletu
+6000022	Vybrat pohyb úst
+6000023	Vybrat ruku
+6000024	Vybrat výraz
+6000025	Změnit efekt
+6000026	Změnit prolínání
+6000027	BEZ NÁZVU
+6000028	Napište komentář.
+6000029	ŽÁDNÁ DATA
+6000030	Zadejte heslo
+6000031	Můžete napsat komentář.
+6000032	Nastavit Chance Time
+6000033	Nastavit Technical Zone
+6010000	Možnosti
+6010001	Ostatní menu
+6010002	Zvuky tlačítek
+6010003	Hudba
+6010004	Zvukové efekty
+6010005	Ovládání hvězd
+6010006	Kalibrace tlačítek
+6010007	Zpěv při chybě
+6010008	Autom. ukládání
+6010009	Uložit
+6010010	★Načíst hru
+6010011	★Smazat hru
+6010012	Na titulní obrazovku
+6010013	Možnosti 1
+6010014	Možnosti 2
+6010015	Kalibrace pro Edity
+6010016	Velikost obrazu
+6010018	Hloubka 3D
+6010019	Vystoupení 3D
+6010020	Nainstalovat hru
+6010021	Hlasitost hudby
+6010022	Hlasitost tlačítek
+6010023	Hlasitost efektů
+6010024	Kalibrace tlačítek
+6010025	Kalibrace pro Edity
+6010026	Nastavit hloubku 3D
+6010027	Nastavit vystoupení 3D
+6010028	Hlasitost Chance Time
+6010029	Citlivost scratche
+6010030	Obnovit 3D
+6010031	Obraz
+6010033	Obojí
+6010034	Bez zpěvu
+6010035	Se zpěvem
+6010036	Níz.
+6010037	Stř.
+6010038	Vys.
+6010039	Možnosti hry
+6010040	Možnosti zvuku
+6010041	Možnosti TV
+6010042	Snadná kalibrace
+6010043	Edity z minulé hry
+6010047	Kalibrovat znovu
+6010048	Použít
+6010049	Páčka
+6010050	Auto
+6010051	Ručně
+6010052	Citlivost flicku
+6010053	Bezpečná oblast
+6010054	Výuka
+6010055	Rytmická hra
+6010056	Hlavní menu
+6010057	Texty písní
+6010058	Japonské romaji
+6020000	Pokoj Miku
+6020001	Pokoj Rin
+6020002	Pokoj Lena
+6020003	Pokoj Luky
+6020004	Pokoj Kaita
+6020005	Pokoj Meiko
+6020006	Pokoj pro hosty
+6020007	(Tady jsem)
+6020008	Zařízení
+6020009	Vzhled
+6020010	Scénky
+6020011	Dárky
+6020012	Vychytávky
+6020013	Sbírka scének
+6020014	Přátelství
+6020015	Jiný pokoj
+6020016	Budík
+6020017	Minutka
+6020018	Jukebox
+6020019	TV
+6020020	Konzole
+6020021	Galerie
+6020022	Motivy pokoje
+6020023	Nábytek
+6020024	Doplňky
+6020025	Obchod
+6020026	Stoly
+6020027	Židle
+6020028	Police
+6020029	Postele
+6020030	Sady nábytku
+6020031	Monitory
+6020032	Na podlahu
+6020033	Na polici
+6020034	Na zeď
+6020035	Změnit
+6020036	Dárky - jídlo
+6020037	Dárky - ostatní
+6020038	Obchod
+6020039	: přátelství je na úrovni 1.
+6020040	: přátelství je na úrovni 2.
+6020041	: přátelství je na úrovni 3.
+6020042	: přátelství je na úrovni 4.
+6020043	: přátelství je na úrovni 5.
+6020044	: přátelství je na maximu!
+6020045	Tuto scénku jste\nještě neviděli.
+6020046	Změnit sadu
+6020047	Elektronický
+6020048	Zvonek
+6020049	Ptačí zpěv
+6020050	Umístit předměty
+6030000	Vybrat seznam
+6030001	Nový seznam
+6030002	Přidat
+6030003	Seznam
+6030004	Název seznamu
+6030005	Zaplněno
+6030006	Pořadí
+6030007	Bonus. scéna
+6030008	Smazat
+6030009	Na monitor v pokoji
+6030010	Odebrat z pokoje
+6030011	Označit vše
+6030012	Obnovit obrázky
+6030013	Načítání
+6030014	Odebrat z pokoje
+6030015	Vlastní obrázek
+6030016	Obnovit monitor
+6030024	Detaily
+6030025	Smazat
+6030027	Velikost
+6040001	Náhodně
+6050000	Menu vzhledu
+6050002	Náhodně
+6050003	Nic
+6050004	Změnit
+6050005	Vybrat role
+6050006	Klip
+6050007	Načíst oblíbené
+6050008	Upravit oblíbené
+6050009	Zrušit změny
+6050010	Modul
+6050011	Hlava
+6050012	Obličej
+6050013	Hruď
+6050014	Zpět
+6050015	Vybrat vzhled
+6050016	Obchod
+6050017	Postava
+6050018	Sundat
+6050019	Minulý modul
+6050020	Doporučeno
+6050021	Výchozí
+6050022	Skin
+6050023	Vzhled %02d
+6050024	Vzhled
+6050025	Pojmenujte vzhled.
+6060000	Statistiky
+6060001	Podle skladeb
+6060002	Tituly
+6060003	Můj profil
+6060005	Pohlaví
+6060006	Muž
+6060007	Žena
+6060008	Tajné
+6060009	Menu rekordů
+6060011	Narozeniny
+6060015	Titul
+6060016	Zadat text
+6060017	Oblíbená skladba
+6060018	Modul
+6060019	Postava
+6060020	Zámek
+6060021	Zámek
+6060023	Smazat
+6060024	Profil
+6060025	Profily
+6060026	Napsat komentář
+6060027	Přezdívka
+6060028	Komentář
+6060029	Vybrat oblíbenou skladbu
+6070000	Moduly/Předměty
+6070001	Dárky
+6070002	Věci do pokoje
+6070003	Na hlavu
+6070004	Na obličej
+6070005	Na hruď
+6070006	Na záda
+6080001	Vytvořit
+6080004	Příprava\nsystémových dat.
+6080008	Obtížnost:
+6080010	(Prázdné)
+6080011	Tato pozice je prázdná. Nelze načíst.\n Když začnete novou hru, uložte ji sem.
+6080012	Systémová data
+6080019	Systémová data%d
+6090000	Tlač.
+6090001	Dlouhá
+6090002	Dvojitá
+6090005	Řetěz
+6090007	Jako tlačítko
+6090008	Jako scratch
+6090009	Jako flick
+6099000	Pomůcky
+6099001	Zvuky tlačítek
+6099002	Start
+6100000	Zpět do hry
+6100001	Zpět ke klipu
+6100002	Na výběr skladby
+6100003	Na seznam
+6100004	Zpět k úpravám
+6100005	Znovu
+6100006	Možnosti
+6100007	Nastavení 3D
+6100008	Zpět
+6110000	Skin
+11000000	Úvodní video
+11001001	Úvodní video
+11050027	Pozadí
+11050030	Pokoj
+30000000	Zobrazit stín
+30000001	Vybrat animaci
+30000002	Nastavit animaci
+30000003	Vybrat scénu
+30000004	Všechny výrazy
+30000005	Výrazy 1
+30000006	Výrazy 2
+30000007	Vybrat paletu
+30000008	Osa Z
+30000009	BPM a takt
+30000010	Změřit BPM
+30000011	První scéna
+30000012	Vybrat 2D obrázek
+30000013	Menu úprav
+30000014	Vzhled
+30000015	Nastavit pohled
+30000016	Zobrazit model
+30000017	Nastavit víčka
+30000018	Změnit barvu
+30000019	Všechny animace
+30000020	Každodenní
+30000021	Předměty
+30000022	Akce
+30000023	Drama
+30000024	Tanec A
+30000025	Tanec B
+30000026	Samostatné tance
+30000027	Nástroje
+30000028	Všechny kamery
+30000029	Pevná kamera
+30000030	Kamera se zoomem
+30000031	Posuvná kamera
+30000032	Sledovací kamera
+30000033	Kamera na postavu
+30000034	Otočná kamera
+30000035	Jeřáb
+30000036	Nastavení kamery
+30000037	Všechna pozadí
+30000038	Scéna 1
+30000039	Scéna 2
+30000040	Scéna 3
+30000041	2D obrázky 1
+30000042	2D obrázky 2
+30000043	2D obrázky 3
+30000044	2D obrázky 4
+30000045	2D obrázky 5
+30000046	Nastavení scény
+30000047	Vybrat efekt
+30000048	Kategorie 1
+30000049	Kategorie 2
+30000050	Kategorie 3
+30000051	Kategorie 4
+30000052	Všechny pozice
+30000053	Pevné pozice
+30000054	Pohyblivé pozice
+30000055	Vybrat předmět
+30000056	Do levé ruky
+30000057	Do pravé ruky
+30000058	Do obou rukou
+30000059	Nástroje
+30000060	Zobrazit model
+30000061	Pozice postavy
+30000062	Nastavit výraz
+30000063	Vybrat efekt obličeje
+30000064	Pohled
+30000065	Nastavit mrkání
+30000066	Póza levé ruky
+30000067	Póza pravé ruky
+30000068	Levá ruka
+30000069	Pravá ruka
+30000070	Vybrat tvar úst
+30000071	Tvar úst
+30000072	Nastavit rytmus
+30000073	Nastavit BPM
+30000074	Nastavit takt
+30000075	Nastavit noty
+30000076	Noty: vložit
+30000077	Způsob zadávání
+30000078	Menu úprav
+30000079	Vložit značky
+30000080	Začátek skladby
+30000081	Konec skladby
+30000082	Umístit značku
+30000083	Nastavit Chance Time
+30000084	Nastavit Technical Zone
+30000085	Přidat do palety
+30000086	Upravit paletu
+30000087	Nastavit efekt
+30000088	Nastavit prolínání
+30000089	Zobrazit vzhled
+30000090	Všechna prolínání
+30000091	Zesílení
+30000092	Ztmavení
+30001000	Ponechat a zpět
+30001001	Dolní linka (Vlevo → Vpravo)
+30001002	Dolní linka (Vpravo → Vlevo)
+30001003	Horní linka (Vlevo → Vpravo)
+30001004	Horní linka (Vpravo → Vlevo)
+30001005	Tam a zpět (Zleva zdola)
+30001006	Tam a zpět (Zprava zdola)
+30001007	2x tam a zpět (Zleva zdola)
+30001008	2x tam a zpět (Zprava zdola)
+30001009	Svislá linka (Zleva shora)
+30001010	Svislá linka (Zprava shora)
+30001011	Oblouk nahoru (Vlevo → Vpravo)
+30001012	Oblouk nahoru (Vpravo → Vlevo)
+30001013	Oblouk dolů (Vlevo → Vpravo)
+30001014	Oblouk dolů (Vpravo → Vlevo)
+30001015	Rovnoběžník 1 (Doprava)
+30001016	Rovnoběžník 1 (Doleva)
+30001017	Rovnoběžník 2 (Doprava)
+30001018	Rovnoběžník 2 (Doleva)
+30001019	Trojúhelník (Doprava)
+30001020	Trojúhelník (Doleva)
+30001021	Malý kruh (Doprava)
+30001022	Malý kruh (Doleva)
+30001023	Velký kruh (Doprava)
+30001024	Velký kruh (Doleva)
+30002001	Vložit noty
+30002002	Rozmístit noty
+30002003	Běžné zadávání
+30002004	Trioly
+30002005	Reálný čas
+30002006	Scratch vložíte
+30002007	dotykem tlačítka.
+30002008	Umístěte noty
+30002009	na časovou osu.
+30002010	Čtvrťová triola
+30002011	Osminová triola
+30002012	Víc triol se nevejde.
+30002013	: nastavit
+30002014	rozsah trioly.
+30002015	Od začátku
+30002016	Odsud
+30002017	Jen ve smyčce
+30002018	Pozice
+30002019	Dráha
+30002020	Šablony
+30002021	Vybrat šablonu
+30002022	Použít šablonu
+30003001	Určete rozsah pro
+30003002	tento Chance Time.
+30003003	Určete rozsah pro
+30003004	tuto Technical Zone.
+30003005	Nastavit BPM
+30003006	Nastavit takt
+30003008	Takt
+30003009	Víc BPM se nevejde.
+30003010	Víc taktů se nevejde.
+30003011	Konec klipu
+30003012	Začátek skladby
+30003013	Umístit značku
+30003014	Začátek skladby
+30003015	Víc značek se nevejde.
+30003016	 umístí značku.
+30003017	 - zpět.
+30003018	 vytvoří miniaturu.
+31000000	Nastavit smyčku
+31000001	Přesunout
+31000002	Kopírovat
+31000003	Vytvořit miniaturu
+31000004	Smazat
+31000005	Přidat do palety
+31000006	Upravit paletu
+31000007	Barva bloku
+31000008	Mřížka zap/vyp
+31000009	Předchozí značka
+31000010	Další značka
+31000011	Zpět o krok
+31000012	Znovu
+31000013	Přesunout
+31000014	Převrátit svisle
+31000015	Převrátit vodorovně
+31000016	Přesunout rozsah
+31000017	Kopírovat rozsah
+31000018	Smazat rozsah
+31000101	Vytvořit nový
+31000102	Načíst
+31000103	Smazat
+31000104	Duplikovat
+31000105	Výuka
+31000106	Vyberte režim úprav
+31000107	V obou režimech lze upravovat totéž.
+31000108	Snadný režim
+31000109	Běžný režim
+31000110	Načíst ukázkový Edit
+31000111	Edity z minulé hry
+32000000	Animace
+32000001	Efekt
+32000002	Scéna
+32000003	Rychlost
+32000004	Přechod
+32000005	Doba přechodu
+32000006	Začátek
+32000007	Pozice postavy
+32000008	Mrkání
+32000009	Otevření očí
+32000010	Mrkání zap
+32000011	Mrkání vyp
+32000012	Zavřít
+32000013	Tvar úst
+32000014	Tvar ruky
+32000015	Směr pohledu
+32000016	Efekty obličeje
+32000017	Předmět
+32000018	Výraz
+32000019	Vodorovně
+32000020	Svisle
+32000021	Hloubka
+32000022	Natočení
+32000023	Směr
+32000024	Pozice kamery   Pozice X
+32000025	                Pozice Y
+32000026	                Pozice Z
+32000027	Směr            Pozice X
+32000028	                Pozice Y
+32000029	                Pozice Z
+32000030	Nic
+32000032	Pohled
+32000035	Pozice animace
+32000036	Klip
+32000037	Pozice
+32000038	Prolínání
+32000039	Pozice prolínání
+32000040	Nastavení scény
+33000000	Hlavní obrazovka
+33000001	Postava
+33000002	Postava: Zobrazit model
+33000003	Postava: Zobrazit vzhled
+33000004	Postava: Zobrazit stín
+33000005	Postava: Pozice
+33000006	Postava: Animace
+33000007	Postava: Výraz
+33000008	Postava: Efekt obličeje
+33000009	Postava: Pohled
+33000010	Postava: Mrkání
+33000011	Postava: Pravá ruka
+33000012	Postava: Levá ruka
+33000013	Postava: Tvar úst
+33000014	Postava: Předmět
+33000015	Scéna
+33000016	Kamera
+33000017	Efekt
+33000018	Prolínání
+33000019	Text
+33000020	Rytmus
+33000021	Noty
+33000022	Noty: vložit
+33000023	Noty: Vložit: Běžné
+33000024	Noty: Vložit: Reálný čas
+33000025	Noty: Vložit: Trioly
+34000000	Od začátku
+34000001	Vyzkoušet
+34000002	Od minulého taktu
+34000003	Přehrát
+34000004	Přehrát od začátku
+34000005	Od minulého taktu
+34000006	Načíst
+34000007	Uložit
+34000008	Importovat hudební data
+34000009	Zobrazení osy
+34000010	Vždy ukazovat čas/takt
+34000011	Zobrazit čas
+34000012	Zobrazit takt
+34000013	Název mé palety
+34000014	Zadat text
+34000015	Název skladby
+34000016	Autor Editu
+34000017	Zdroj zvuku
+34000018	Napsat komentář
+34000019	Změnit obtížnost
+34000020	Heslo
+34000021	Vzhled
+34000022	Výška postav zap/vyp
+34000023	Celá obrazovka zap/vyp
+34000024	Informace o skladbě
+34000025	Nastavení efektů
+34000026	Nastavení mřížky
+34000027	Ukončit úpravy
+34000028	Zvuk tlačítek
+34000029	Zvuk scratche
+34000030	Zvuk flicku
+34000031	Vyzkoušejte svůj Edit.
+34000032	"Od minulého taktu"
+34000033	začne o takt dřív.
+34000035	SELECT ukáže nebo skryje
+34000036	čas/takt.
+34000037	Přehrajte svůj Edit.
+34000038	"Od minulého taktu"
+34000039	přehraje Edit
+34000040	o takt dřív.
+34000041	SELECT ukáže nebo skryje
+34000042	čas/takt.
+34000043	Vyberte, co je vidět
+34000044	na časové ose.
+34000045	Hotové řádky skryjte,
+34000046	bude to přehlednější.
+34000047	Aktuální nastavení
+34000048	Zvuk tlačítka
+34000049	Zvuk scratche
+34000050	Zvuk flicku
+34000051	Importovat hudební data
+34000052	Načte noty a další
+34000053	z jiného Editu.
+34000054	("Zpět o krok" pak
+34000055	minulý Edit
+34000056	nevrátí)
+34000057	Heslo
+34000058	Zobrazit/změnit heslo.
+34000059	Informace o skladbě
+34000060	Název
+34000061	Autor
+34000062	Zdroj zvuku
+34000063	Pozn.
+34000064	Miniatura
+34000065	Uloží Edit.
+34000066	Načte Edit.
+34000067	Ukončí Edit Mode.
+34000068	Změnit heslo
+34000069	Tlač.
+34000070	Dlouhá
+34000071	Dvojitá
+34000072	Scratch
+34000073	Řetěz
+34000074	D-hvězda
+34000075	Nic
+34000076	Jako tlačítko
+34000077	Jako scratch
+34000078	Ano
+34000079	Flick
+34000080	Jako flick
+34000081	Nastavit skin
+35000000	Značka
+35000002	Zobrazit model
+35000003	Zobrazit vzhled
+35000004	Zobrazit stín
+35000005	Pozice postavy
+35000006	1P Animace
+35000007	1P Předměty
+35000008	1P Výraz
+35000009	1P Efekt obličeje
+35000010	1P Levá ruka
+35000011	1P Pravá ruka
+35000012	1P Pohled
+35000013	1P Mrkání
+35000014	1P Rty
+35000016	Zobrazit model
+35000017	Zobrazit vzhled
+35000018	Zobrazit stín
+35000019	Pozice postavy
+35000020	2P Animace
+35000021	2P Předměty
+35000022	2P Výraz
+35000023	2P Efekt obličeje
+35000024	2P Levá ruka
+35000025	2P Pravá ruka
+35000026	2P Pohled
+35000027	2P Mrkání
+35000028	2P Rty
+35000030	Zobrazit model
+35000031	Zobrazit vzhled
+35000032	Zobrazit stín
+35000033	Pozice postavy
+35000034	3P Animace
+35000035	3P Předměty
+35000036	3P Výraz
+35000037	3P Efekt obličeje
+35000038	3P Levá ruka
+35000039	3P Pravá ruka
+35000040	3P Pohled
+35000041	3P Mrkání
+35000042	3P Rty
+35000043	Scéna
+35000044	Kamera
+35000045	Prolínání
+35000046	Efekt
+35000047	Text
+35000048	Rytmus
+35000049	Noty
+35000052	Mrkání
+35000053	Zobrazit vzhled
+35000054	Předměty
+35000055	Pohled
+35000056	Animace
+35000057	Pohyb úst
+35000058	Pozice postavy
+35000059	Zobrazit stín
+35000060	Efekty obličeje
+35000061	Zobrazit model
+35000062	Výraz
+35000100	▼Postava
+35000101	▲Postava
+36000000	Zobrazit
+36000001	Doba přechodu
+36000002	Zobrazit model
+36000003	Rychlost
+36000004	Začátek
+36000005	Přechod
+36000006	Otevřít/zavřít
+36000007	Mrkání
+36000008	Vodorovně
+36000009	Svisle
+36000010	Hloubka
+36000011	Natočení
+36000012	Kruh postav
+36000013	Upravit bod
+36000014	Smazat bod
+36000015	Přidat bod
+36000016	Vyberte místo\nnového bodu.
+36000017	Vyberte bod.
+36000018	Dráha kamery
+36000019	Zrychlení
+36000020	Stálé
+36000021	Plynule
+36000022	Náklon kamery
+36000023	Kopírovat minulou pozici
+36000024	Efekty obrazu
+36000025	Obnovit úhel
+36000026	Oblouk
+36000027	Rovně
+36000028	VÝCHOZÍ
+36000029	Vzor A
+36000030	Vzor B
+36000031	Vzor C
+36000032	Vzor D
+36000033	Kamera
+36000034	Ostření
+36000035	Zaostřit na postavu
+36000036	Zaostřená postava
+36000037	Ostření
+36000101	Začátek
+36000102	[Pevná] Vpředu/Blízko
+36000103	[Pevná] Vpředu/Střed
+36000104	[Pevná] Vpředu/Daleko
+36000105	[Pevná] Vpravo/Blízko
+36000106	[Pevná] Vpravo/Střed
+36000107	[Pevná] Vpravo/Daleko
+36000108	[Pevná] Vlevo/Blízko
+36000109	[Pevná] Vlevo/Střed
+36000110	[Pevná] Vlevo/Daleko
+36000111	[Zoom] Vpředu/Daleko → Blízko
+36000112	[Zoom] Vpředu/Blízko → Daleko
+36000113	[Zoom] Vpravo/Daleko → Blízko
+36000114	[Zoom] Vpravo/Blízko → Daleko
+36000115	[Zoom] Vlevo/Daleko → Blízko
+36000116	[Zoom] Vlevo/Blízko → Daleko
+36000117	[Posun] Vpravo → Vlevo / Blízko
+36000118	[Posun] Vlevo → Vpravo / Blízko
+36000119	[Posun] Vpravo → Vlevo / Daleko
+36000120	[Posun] Vlevo → Vpravo / Daleko
+36000121	[Sleduje] Vpravo → Vlevo
+36000122	[Sleduje] Vlevo → Vpravo
+36000123	[Sleduje] Nahoru → Dolů
+36000124	[Sleduje] Dolů → Nahoru
+36000125	[Postava] Obraz vpravo → Postava
+36000126	[Postava] Obraz vlevo → Postava
+36000127	[Postava] Obraz nahoře → Postava
+36000128	[Postava] Postava → Obraz nahoře
+36000129	[Postava] Obraz vpravo → Obličej
+36000130	[Postava] Obraz vlevo → Obličej
+36000131	[Postava] Obličej → Obraz vlevo
+36000132	[Postava] Obličej → Obraz vpravo
+36000133	[Postava] Obraz dole → Obličej
+36000134	[Postava] Obraz nahoře → Obličej
+36000135	[Postava] Obličej → Obraz nahoře
+36000136	[Postava] Obličej → Obraz dole
+36000137	[Otáčení] Vpravo → Střed/Blízko → Vlevo/Nízko
+36000138	[Otáčení] Vpravo → Střed/Blízko → Vlevo/Střed
+36000139	[Otáčení] Vpravo → Střed/Blízko → Vlevo/Vysoko
+36000140	[Otáčení] Vlevo → Střed/Blízko → Vpravo/Nízko
+36000141	[Otáčení] Vlevo → Střed/Blízko → Vpravo/Střed
+36000142	[Otáčení] Vlevo → Střed/Blízko → Vpravo/Vysoko
+36000143	[Otáčení] Vpravo → Střed → Vlevo/Nízko
+36000144	[Otáčení] Vpravo → Střed → Vlevo/Střed
+36000145	[Otáčení] Vpravo → Střed → Vlevo/Vysoko
+36000146	[Otáčení] Vlevo → Střed → Vpravo/Nízko
+36000147	[Otáčení] Vlevo → Střed → Vpravo/Střed
+36000148	[Otáčení] Vlevo → Střed → Vpravo/Vysoko
+36000149	[Dokola] Vpravo → Dokola/Blízko
+36000150	[Dokola] Vpravo → Dokola/Střed
+36000151	[Dokola] Vpravo → Dokola/Daleko
+36000152	[Dokola] Vlevo → Dokola/Blízko
+36000153	[Dokola] Vlevo → Dokola/Střed
+36000154	[Dokola] Vlevo → Dokola/Daleko
+36000155	[Jeřáb] Blízko/Dolů → Nahoru
+36000156	[Jeřáb] Blízko/Nahoru → Dolů
+36000157	[Jeřáb] Daleko/Dolů → Nahoru
+36000158	[Jeřáb] Daleko/Nahoru → Dolů
+36000159	[Jeřáb] Obraz nahoře → Blízko
+36000160	[Jeřáb] Blízko → Daleko → Nahoru
+36000161	[Šikmý jeřáb] Vlevo dole → Blízko → Vpravo nahoře
+36000162	[Šikmý jeřáb] Vpravo nahoře → Blízko → Vlevo dole
+36000163	[Šikmý jeřáb] Vpravo dole → Blízko → Vlevo nahoře
+36000164	[Šikmý jeřáb] Vlevo nahoře → Blízko → Vpravo dole
+36000165	[Šikmý jeřáb] Vlevo dole → Vpravo nahoře
+36000166	[Šikmý jeřáb] Vpravo nahoře → Vlevo dole
+36000167	[Šikmý jeřáb] Vpravo dole → Vlevo nahoře
+36000168	[Šikmý jeřáb] Vlevo nahoře → Vpravo dole
+36000201	Ruměnec 1
+36000202	Ruměnec 2
+36000203	Ruměnec 3
+36000204	Ruměnec 4
+36000205	Slzy 1
+36000206	Slzy 2
+36000207	Skleslost
+36000208	Vztek
+36000209	Kapka potu 1
+36000210	Kapka potu 2
+36000211	Záblesk (levé oko)
+36000212	Záblesk (zuby)
+36000213	Potoky slz
+36000214	Záblesk (pravé oko)
+36000215	Rezerva
+36000216	Obličej
+36000217	Hruď
+36000218	Pas
+36000219	Hlava
+36000220	Zpět
+36000222	Rychlost
+36000223	Nastavit smyčku
+36000224	Smazat smyčku
+36000225	Víc textu se nevejde.
+36000226	Pozice i úhel
+36000227	Jen pozice
+36000228	Jen úhel
+36000229	Bílá: Zesílení
+36000230	Bílá: Ztmavení
+36000231	Černá: Zesílení
+36000232	Černá: Ztmavení
+36000233	Zesílení    Bílá
+36000234	Zesílení    Černá
+36000235	Zesílení    Červená
+36000236	Zesílení    Zelená
+36000237	Zesílení    Modrá
+36000238	Zesílení    Žlutá
+36000239	Zesílení    Růžová
+36000240	Zesílení    Azurová
+36000241	Zesílení    Oranžová
+36000242	Zesílení    Fialová
+36000243	Ztmavení   Bílá
+36000244	Ztmavení   Černá
+36000245	Ztmavení   Červená
+36000246	Ztmavení   Zelená
+36000247	Ztmavení   Modrá
+36000248	Ztmavení   Žlutá
+36000249	Ztmavení   Růžová
+36000250	Ztmavení   Azurová
+36000251	Ztmavení   Oranžová
+36000252	Ztmavení   Fialová
+36000253	Doba hraní
+36000254	Začátek
+36000255	Začátek
+36000256	Pozice efektu
+36000301	Střed
+36000302	Střed vpravo
+36000303	Střed vlevo
+36000304	Vpravo
+36000305	Vlevo
+36000306	Vpředu střed
+36000307	Vpředu střed vpravo
+36000308	Vpředu střed vlevo
+36000309	Vpředu vpravo
+36000310	Vpředu vlevo
+36000311	Vzadu střed
+36000312	Vzadu střed vpravo
+36000313	Vzadu střed vlevo
+36000314	Vzadu vpravo
+36000315	Vzadu vlevo
+36000316	Úplně vzadu
+36000317	Úplně vpředu
+36000318	Zcela vpravo
+36000319	Zcela vlevo
+36000320	Vzadu střed → Střed
+36000321	Vzadu střed → Úplně vpředu
+36000322	Střed → Úplně vpředu
+36000323	Úplně vpředu → Střed
+36000324	Vpravo → Vlevo
+36000325	Vlevo → Vpravo
+36000326	Střed vpravo → Střed vlevo
+36000327	Střed vlevo → Střed vpravo
+36000328	Vpravo → Střed
+36000329	Vlevo → Střed
+36000330	Střed vpravo → Střed
+36000331	Střed vlevo → Střed
+36000332	Vpravo → Střed vpravo
+36000333	Vlevo → Střed vlevo
+36000334	Úplně vzadu → Zcela vpravo
+36000335	Úplně vzadu → Zcela vlevo
+36000336	Zcela vpravo → Úplně vpředu
+36000337	Zcela vlevo → Úplně vpředu
+36000338	Úplně vpředu → Zcela vpravo
+36000339	Úplně vpředu → Zcela vlevo
+36000340	Zcela vpravo → Úplně vzadu
+36000341	Zcela vlevo → Úplně vzadu
+36000342	Střed → Střed vpravo
+36000343	Střed → Střed vlevo
+36000344	Vzadu střed → Střed vpravo
+36000345	Vzadu střed → Střed vlevo
+36000346	Úplně vzadu → Vpravo
+36000347	Úplně vzadu → Vlevo
+36000348	Vzadu vpravo → Vpředu vpravo
+36000349	Vzadu vlevo → Vpředu vlevo
+36000350	Vpředu vpravo → Vzadu vpravo
+36000351	Vpředu vlevo → Vzadu vlevo
+36000352	Vzadu střed → Vpravo
+36000353	Vzadu střed → Vlevo
+36000354	Vpravo → Vpředu střed
+36000355	Vlevo → Vpředu střed
+36000401	Určit začátek
+36000402	Určit konec
+36000403	Kopírovat minulou pozici
+36000501	Retro
+36000502	Polaroid
+36000503	Jemný
+36000504	Živý
+36000505	Kontrast
+36000506	Tmavý
+36000507	Světlý
+36000508	Film (červ.)
+36000509	Film (modrý)
+36000510	Černobílý
+36000511	Sépie
+37000000	Neznámý autor
+37000001	Neznámá skladba
+37000002	%s\nje v oblíbených.
+37000003	%s\nuž není v oblíbených.
+37100000	Načíst ukázku
+37100001	Zadejte heslo
+37100002	Nový
+37100004	Takt
+37100011	Takt %d
+40000000	Co kdybychom to tu předělali?
+40000001	Můžu se převléct?
+40000002	Můžu přepnout kanál?
+40000003	Můžu změnit hudbu?
+40000004	Hele, pojďme si něco zahrát!
+40000005	Díky, ale to už stačí.
+40000006	Zase tohle? Už toho bylo asi dost.
+40000007	Přestaň!
+40000008	No tak, to už stačí!
+40000009	A dost!
+40000010	Ne, ne, ne!
+40000011	Teď ne, dobře?
+40000012	Ehm...
+40000013	Ehm... Možná později.
+40000014	Ne, ne, ne!
+40000015	Uf! Já... já už nemůžu!
+40000016	Víš, ehm...
+40000017	Díky!
+40000018	Hele...
+40000019	Hele, hele...
+40000020	Buďme ještě chvilku spolu!
+40000021	Jo?
+40000022	Vážně!?
+40000023	Super!
+40000024	Hihi!
+40000025	Víš co...
+40000026	Ehm...
+40000027	Jen ti chci říct...
+40000028	Buďme pořád spolu.
+40000029	Slibuješ?
+40000030	Paráda! Jen tak dál!
+40000031	Skvěle! Ještě jednou!
+40000032	Jen tak dál! Jdeme na to!
+40000033	Bezva!
+40000034	Zvládli jsme to!
+40000035	Ach jo...
+40000100	Hele, předělejme to tu!
+40000101	Chci se převléct!
+40000102	Můžu přepnout kanál?
+40000103	Pusťme si něco jiného!
+40000104	Hele, pojďme si něco zahrát!
+40000105	Teď ne. Později, jo?
+40000106	Zase tohle? Ne, díky.
+40000107	Hej!
+40000108	Dobrá, a dost!
+40000109	Konec!
+40000110	Ne, ne, ne! Nech toho!
+40000111	Jo, jo, už to stačí...
+40000112	Eh...
+40000113	Hmm... Radši později, ne?
+40000114	Ne, ne, ne!
+40000115	Hele! ...Co to s tebou je!?
+40000116	Ehm...
+40000117	Dík.
+40000118	Hele, hele...
+40000119	Halóóó?
+40000120	Pojďme si hrát!
+40000121	Co?
+40000122	Vážně!?
+40000123	Jsi nej!
+40000124	Hihi!
+40000125	Hej!
+40000126	Ehm...
+40000127	No protože...
+40000128	Nechoď pryč, jo?
+40000129	Slib mi, že zůstaneš!
+40000130	Jo! Jen tak dál!
+40000131	Hustý! Dobrá práce!
+40000132	Ujde to! Jedem dál!
+40000133	Dobrá práce!
+40000134	Hurá!
+40000135	Páni...
+40000200	Nepředěláme to tu?
+40000201	Chci si vzít něco jiného.
+40000202	Přepnu kanál, jo?
+40000203	Hele, změňme hudbu!
+40000204	Hele, pojďme si něco zahrát!
+40000205	Díky za všechno, ale to už stačí.
+40000206	Zase tohle? Díky, ale... ale no tak.
+40000207	Hej!
+40000208	Pr, pr. To stačí.
+40000209	A teď už můžeš přestat.
+40000210	Stop, stop, stop!
+40000211	Ale no tak...
+40000212	*povzdech*
+40000213	Eh... Zastav se později.
+40000214	Stop, stop, stop!
+40000215	Hej! ...Co to děláš!?
+40000216	A-Ahoj...
+40000217	No, víš...
+40000218	Dík.
+40000219	Hihi.
+40000220	Tumáš!
+40000221	No tak, no tak...
+40000222	Hmf!
+40000223	Díky! Jen tak dál!
+40000230	Dobře! Ještě jednou!
+40000231	Ujde to! Jen tak dál!
+40000232	Ujde to! Jdeme na to!
+40000233	Boží!
+40000234	Klobouk dolů!
+40000235	Propána...
+40000300	Asi je čas to tu předělat.
+40000301	Můžu se převléct?
+40000302	Můžu přepnout kanál?
+40000303	Chtěla bych změnit hudbu.
+40000304	Nezahrajeme si něco?
+40000305	To je milé, ale už to stačí.
+40000306	Zase tohle? Už toho nech.
+40000307	Hej, ty!
+40000308	Stop! Už to stačí.
+40000309	No, no, všeho s mírou.
+40000310	To se nedělá!
+40000311	Teď se to moc nehodí...
+40000312	Hmmm...
+40000313	Hmmm... Třeba později?
+40000314	To se nedělá!
+40000315	Ne! ...To snad ne!
+40000316	Ahoj, ehm...
+40000317	Děkuju.
+40000318	Hihi.
+40000319	Tak...
+40000320	Buďme chvíli spolu.
+40000321	Jo?
+40000322	Ach, ty!
+40000323	Mám z toho takovou radost!
+40000324	Hihi.
+40000325	Hej!
+40000326	Poslouchej...
+40000327	Ehm...
+40000328	Vždycky budeme spolu, viď?
+40000329	Slib mi to!
+40000330	Nádhera! Ještě jedno kolo!
+40000331	Dobře! Jen tak dál!
+40000332	Nevzdávej to!
+40000333	Ano!
+40000334	Výborně!
+40000335	Ne...
+40000400	Pojďme to tu trochu oživit.
+40000401	Mám chuť na jiný ohoz!
+40000402	Čas přepnout kanál.
+40000403	Můžu změnit hudbu?
+40000404	Tak jo, něco si zahrajem!
+40000405	Díky, ale to už stačí.
+40000406	Zase tohle? Ne, děkuju.
+40000407	Hej, ty!
+40000408	Stop! To stačí.
+40000409	To stačí!
+40000410	Dost! Všeho s mírou!
+40000411	Teď se to moc nehodí...
+40000412	Ehm...
+40000413	Ehm... Stav se později, jo?
+40000414	Dost! Všeho s mírou!
+40000415	Tak dost. S tebou je to hrozný.
+40000416	A-Ahoj.
+40000417	Ehm...
+40000418	Děkuju.
+40000419	He he he.
+40000420	Hmf!
+40000421	Není zač.
+40000422	Hmf!
+40000423	Spoléhám na tebe!
+40000430	Boží! Do toho, do toho!
+40000431	Ujde to! Jen tak dál!
+40000432	Drž rytmus! Další kolo!
+40000433	Dobře!
+40000434	Ujde to!
+40000435	No nazdar...
+40000500	Tenhle pokoj chce změnu.
+40000501	Můžu si vzít něco jiného?
+40000502	Přepnu kanál, jo?
+40000503	Můžu pustit novou skladbu?
+40000504	Hele, pojďme si něco zahrát!
+40000505	Teď už stačí. Třeba později?
+40000506	Zase...? Víc jich nepotřebuju.
+40000507	No tak, hele!
+40000508	Dobrá, stačí!
+40000509	Už by to stačilo, ne?
+40000510	Stop! Mám toho dost!
+40000511	Teď se to nehodí.
+40000512	Ale no tak...
+40000513	Hmm... Třeba za chvíli?
+40000514	Stop! Mám toho dost!
+40000515	Uf! ...Teď na tebe nemám sílu!
+40000516	Ehmm...
+40000517	Dík.
+40000518	Hele...
+40000519	Hele... Poslouchej!
+40000520	Pojďme být chvíli spolu!
+40000521	Jo?
+40000522	Hihi!
+40000523	Super!
+40000524	Hihi!
+40000525	Hej!
+40000526	No, ehm...
+40000527	Poslyš...
+40000528	Vždycky budeš se mnou, viď?
+40000529	Slib mi to!
+40000530	Vypadá to dobře! Dál!
+40000531	Skvěle! Ještě jednou!
+40000532	Ukaž, co umíš! Jedem!
+40000533	Hurá!
+40000534	Bezva!
+40000535	Ach jo...
+50000505	Vzhled
+50000510	Výraz
+50000522	Animace
+50000531	ŽÁDNÁ DATA
+50000533	Pořadí
+50000534	Smazat
+50000567	Nic
+51000000	Jas
+51000001	Barevný filtr
+51000002	Datum
+51000003	Formát obrázku
+51000004	Fotky XMB (TM)
+51000005	2D obrázky
+51000006	Obnovit pozadí
+51000007	JPEG (vysoká kvalita)
+51000008	JPEG (nízká kvalita)
+60000000	ŽÁDNÁ DATA
+60000002	Je třeba uložit systémová\ndata. Pokračovat?
+60001004	Profily
+60001018	Zpět do hlavního menu?
+60001019	Zpět na výběr skladby?
+60002006	Zrušit
+60006015	Smazáno.
+60007004	Smazat
+60007010	Narozeniny
+60007011	Pohlaví
+60007012	Titul
+60007034	Muž
+60007035	Žena
+60007038	Postava
+60008005	Obtížnost:
+60008305	Můžete napsat komentář.
+60008308	Smazat tento profil?
+60010010	Ukládání...
+60010011	Čekejte.
+60020044	Nic nenalezeno.
+60020049	Žádné Edity.
+70000000	Velký debut
+70000001	Vítejte v DIVA!
+70000002	Země EXTREME
+70000003	První krok
+70000004	Začátečník
+70000005	Pokročilý
+70000006	Zkušený hráč
+70000007	Profesionál
+70000008	Můj první perfect
+70000009	Můj idol
+70000010	Náš idol
+70000011	Idol všech
+70000012	Světový idol
+70000013	Galaktický idol
+70000014	Idol vesmíru
+70000015	Idol multivesmíru
+70000016	Hlavní režisér
+70000017	Technik
+70000018	V záři reflektorů
+70000019	Filmový fajnšmekr
+70000020	První průšvih
+70000021	Těsně vedle
+70000027	Družina Meiko
+70000028	Představení kapely
+70000029	Blázen do předmětů
+70000030	Pravý hráč
+70000031	Skoro bezchybně
+70000032	O vlásek
+70000033	Konečně SAFE
+70000034	39 GET!
+70000035	Vyzyvatel
+70000036	Bleskové reflexy
+70000037	Chladná hlava
+70000038	Ostříží zrak
+70000039	Švýcarské hodinky
+70000040	Spoj body
+70000041	Mistr odemykání
+70000042	Sestříhané vystoupení
+70000043	Pozorný editor
+70000044	Palec nahoru!
+70000045	Promiň!
+70000046	Nejlepší kámoš Miku
+70000047	Nejlepší kámoš Rin
+70000048	Nejlepší kámoš Lena
+70000049	Nejlepší kámoš Luky
+70000050	Nejlepší kámoš Kaita
+70000051	Nejlepší kámoš Meiko
+70000052	Komfortní zóna
+70000053	Klid po bouři
+70000054	Jdeme na dračku
+70000055	Paci paci pacičky
+70000056	Do rytmu
+70000057	Mistr interiérů
+70000058	Posedlý módou
+70000059	Štědrá duše
+70000060	Dobrou chuť!
+70000061	Dobré ráno!
+70000062	Audiofil
+70000063	Filmový fanda
+70000064	Umělecký kritik
+70000065	Bystré oko
+70000066	Nový editor
+70000067	P jako producent
+70000068	Playlist
+70000069	Fotograf
+70000070	Známá tvář
+70000071	Celá parta
+70000072	Skříň Miku
+70000073	Truhla Rin
+70000074	Skříňka Lena
+70000075	Komoda Luky
+70000076	Šatna Kaita
+70000077	Budoár Meiko
+70000078	Sběratel modulů
+70000079	Mistr stylu
+70000080	Nová image
+70000081	Mistr modulů
+70000082	Všichni se převlékají!
+70000083	Všechny skiny
+70000084	Pokoj s vyhlídkou
+70000085	Blázen do nábytku
+70000086	Milovník doplňků
+70000087	Zlaté srdce
+70000088	Organizátor akcí
+70000089	Velká galerie
+70000090	Ve vatě
+70000091	Mikumilionář
+70000092	Rozbitá banka
+70000093	Na vysoké noze s Miku
+70000094	Den jako každý jiný
+70000095	DIVA maraton!
+70000096	Výhra!
+70000097	Sláva
+70000098	Mistr titulů
+70010000	Začněte hrát.
+70010001	Dokončete výuku.
+70010002	Dokončete výuku EXTREME.
+70010003	Dokončete výuku EXTREME
+70010004	Vše dohrát na EASY.
+70010005	Vše dohrát na NORMAL.
+70010006	Vše dohrát na HARD.
+70010007	Vše dohrát na EXTREME.
+70010008	Získejte jeden PERFECT.
+70010009	PERFECT ve všech na
+70010010	PERFECT ve všech na
+70010011	PERFECT ve všech na
+70010012	PERFECT v 10 skladbách:
+70010013	PERFECT v 20 skladbách:
+70010014	PERFECT v 30 skladbách:
+70010015	PERFECT ve všech na
+70010016	Splňte každý Chance Time
+70010017	Splňte všechny Technical
+70010018	Dohrajte 10 tipů.
+70010019	Přehrajte klip každé
+70010020	První DROP×OUT.
+70010021	První SO CLOSE.
+70010022	Dohrajte 100 skladeb: Hatsune
+70010023	Dohrajte 100 skladeb:
+70010024	Dohrajte 100 skladeb:
+70010025	Dohrajte 100 skladeb:
+70010026	Dohrajte 100 skladeb: Kaito.
+70010027	Dohrajte 100 skladeb: Meiko.
+70010028	Použijte jednou každou
+70010029	Hrajte s každým modulem.
+70010030	Hrajte 500krát:
+70010031	Dohrajte s 1 SAFE.
+70010032	Dohrajte 39krát s 1 SAFE.
+70010033	Dohrajte skladbu se SAFE na
+70010035	Hrajte se třemi naráz:
+70010036	Dohrajte vše s pomocí
+70010037	Dohrajte vše s pomocí
+70010038	Dohrajte vše s pomocí
+70010039	Dohrajte vše s pomocí
+70010040	Dohrajte vše s pomocí
+70010041	Odemkněte vše:
+70010042	Hrajte 10krát Edity.
+70010043	Přehrajte 10 klipů Editů.
+70010044	Přidejte oblíbenou skladbu:
+70010045	Navštivte každou postavu
+70010046	Přátelství Hatsune Miku
+70010047	Přátelství Kagamine Rin
+70010048	Přátelství Kagamine Len
+70010049	Přátelství Megurine Luka
+70010050	Přátelství Kaita
+70010051	Přátelství Meiko
+70010052	Spusťte Fever:
+70010053	Napravte nejhorší
+70010054	Splňte 10 proseb.
+70010055	Dohrajte "Paci paci".
+70010056	"Paci paci" bez jediné
+70010057	Předělejte pokoj 50krát.
+70010058	Změňte modul 10krát
+70010059	Rozdejte 50 dárků.
+70010060	Použijte minutku aspoň na
+70010061	Použijte budík a vypněte
+70010062	Změňte jukeboxem
+70010063	Pusťte si klip v TV.
+70010064	Dejte obrázek z galerie na
+70010065	Získejte 3 900 000 bodů:
+70010066	Vytvořte Edit.
+70010067	Strávte 100 h v Edit Mode.
+70010070	Stáhněte Edit z
+70010071	Přidejte 10 záznamů:
+70010072	Hatsune Miku: získejte
+70010073	Kagamine Rin: získejte
+70010074	Kagamine Len: získejte
+70010075	Megurine Luka: získejte
+70010076	Získejte moduly Kaita.
+70010077	Získejte moduly Meiko.
+70010078	Nasbírejte 87 modulů.
+70010079	Nasbírejte 51: vzhled,
+70010080	Nasbírejte 23 skiny.
+70010081	Získejte všechny moduly.
+70010082	Nasbírejte vše: vzhled,
+70010083	Získejte všechny skiny.
+70010084	Získejte všechny motivy.
+70010085	Získejte všechen nábytek.
+70010086	Získejte všechny doplňky.
+70010087	Získejte všechny dárky.
+70010088	Viděli jste každou scénku.
+70010089	Získejte v galerii všechny
+70010090	Nasbírejte celkem 100,000
+70010091	Nasbírejte celkem 1,000,000
+70010092	Nasbírejte celkem 10,000,000
+70010093	Nasbírejte celkem 99,999,999
+70010094	Hrajte celkem přes
+70010095	Hrajte celkem přes
+70010096	Viděli jste titulky.
+70010097	Získejte 50 titulů.
+70010098	Získejte všechny tituly.
+70020003	s PERFECT.
+70020009	EASY.
+70020010	NORMAL.
+70020011	HARD.
+70020012	EXTREME.
+70020013	EXTREME.
+70020014	EXTREME.
+70020015	EXTREME.
+70020016	každé skladby:
+70020017	Zone každé skladby:
+70020019	skladby.
+70020022	Miku.
+70020023	Kagamine Rin.
+70020024	Kagamine Len.
+70020025	Megurine Luka.
+70020026	
+70020027	
+70020028	rytmická hra.
+70020030	krát.
+70020032	
+70020033	poslední notě.
+70020035	předmětů výzev.
+70020036	Stealthy Target.
+70020037	Chaos Storm.
+70020038	Overclocker.
+70020039	Cool Perfectionist+.
+70020040	Nanotargetter.
+70020041	seznam odemykání.
+70020044	hra s Edity.
+70020045	v DIVA Room.
+70020046	na maximum.
+70020047	na maximum.
+70020048	na maximum.
+70020049	na maximum.
+70020050	na maximum.
+70020051	na maximum.
+70020052	kontakt:
+70020053	náladu.
+70020056	chyby.
+70020058	krát.
+70020060	3 minuty.
+70020061	zvonění.
+70020062	hudbu v pokoji.
+70020064	monitor.
+70020065	titulky.
+70020070	žebříčku.
+70020071	profily.
+70020072	všechny moduly.
+70020073	všechny moduly.
+70020074	všechny moduly.
+70020075	všechny moduly.
+70020079	předměty.
+70020082	předměty.
+70020089	obrázky.
+70020090	Diva Points.
+70020091	Diva Points.
+70020092	Diva Points.
+70020093	Diva Points.
+70020094	24 hodin.
+70020095	100 hodin.
+70030016	rytmická hra.
+70030017	rytmická hra.
+70030028	
+70030036	
+70030037	
+70030038	
+70030039	
+70030040	
+70030052	postavu.
+70030070	
+80000025	Postava
+80000100	Sundat
+90000000	Dohrajte skladbu jednou.
+90000003	Dohrajte ji 5krát.
+90000006	Dohrajte ji 6krát.
+90000009	Dohrajte ji na HARD.
+90000012	Vše dohrát na NORMAL.
+90000015	Vše dohrát na HARD.
+90000018	Vše dohrát na EXTREME.
+90000021	Získejte hodnocení GREAT.
+90000024	Prohrajte tuto skladbu:
+90000025	DROP×OUT.
+90000027	Dohrajte skladbu
+90000028	s doporučenými moduly.
+90000030	Dohrajte rytmickou hru
+90000031	393krát, nebo Cross-Save.
+90000033	Hrajte na každé obtížnosti.
+90000036	Splňte 10 Technical Zone.
+90000039	Splňte 39 Technical Zone.
+90000042	Udělejte kombo 100 not
+90000043	v jedné hře.
+90000045	Udělejte kombo 85 not
+90000048	Dohrajte skladbu, zapnuto
+90000049	"Cool Perfectionist+"
+90000050	(výzva).
+90000052	"Stealthy Target"
+90000053	(předmět).
+90000055	"Overclocker".
+90000057	Dohrajte skladbu, zapnuto
+90000058	"Chaos Storm".
+90000061	"Nano-targeter"
+90000062	(předmět).
+90000063	Dohrajte skladbu, nasazeno
+90000064	"Wind-Up Key"
+90000065	(předmět).
+90000067	"Heart".
+90000070	"Mechanical Wings"
+90000071	(doplněk).
+90000073	"Monocle".
+90000076	"Fake Mustache"
+90000077	(předmět).
+90000079	"Bird's Nest"
+90000080	(předmět).
+90000082	"White Eyepatch"
+90000083	(předmět).
+90000085	"White Mask"
+90000086	(předmět).
+90000088	"Nekomata Tails"
+90000089	(předmět).
+90000090	Dohrajte skladbu, nasazeno
+90000091	"Mini Silk Hat"
+90000092	(předmět).
+90000094	"Black Bookbag" nebo
+90000095	"Red Bookbag".
+90000096	Dohrajte skladbu
+90000097	s předmětem na obličeji.
+90000102	Dohrajte ji s 0krát jedním
+90000103	z: COOL, GOOD, SAFE,
+90000104	BAD nebo MISS.
+90000105	Dohrajte ji s 12krát jedním
+90000108	Dohrajte ji s 21krát jedním
+90000111	Dohrajte ji s 39krát jedním
+90000114	Dohrajte celkem 30 skladeb:
+90000115	Hatsune Miku.
+90000117	Dohrajte celkem 35 skladeb:
+90000120	Dohrajte celkem 40 skladeb:
+90000123	Dohrajte celkem 45 skladeb:
+90000126	Dohrajte celkem 50 skladeb:
+90000130	Kagamine Rin.
+90000145	Kagamine Len.
+90000157	Megurine Luka.
+90000169	Kaito.
+90000178	Meiko.
+90000192	Dohrajte celkem
+90000193	3 skladeb.
+90000196	5 skladeb.
+90000199	2 skladeb.
+90000202	9 skladeb.
+90000205	10 skladeb.
+90000208	8 skladeb.
+90000211	11 skladeb.
+90000214	14 skladeb.
+90000217	20 skladeb.
+90000220	17 skladeb.
+90000223	24 skladeb.
+90000226	25 skladeb.
+90000229	23 skladeb.
+90000232	26 skladeb.
+90000235	29 skladeb.
+90000238	35 skladeb.
+90000241	32 skladeb.
+90000244	39 skladeb.
+90000247	42 skladeb.
+90000250	38 skladeb.
+90000253	50 skladeb.
+90000256	55 skladeb.
+90000259	60 skladeb.
+90000262	65 skladeb.
+90000265	70 skladeb.
+90000268	75 skladeb.
+90000271	80 skladeb.
+90000274	85 skladeb.
+90000277	90 skladeb.
+90000280	95 skladeb.
+90000283	100 skladeb.
+90000286	105 skladeb.
+90000289	110 skladeb.
+90000292	115 skladeb.
+90000295	120 skladeb.
+90000298	125 skladeb.
+90000301	130 skladeb.
+90000304	135 skladeb.
+90000307	140 skladeb.
+90000310	145 skladeb.
+90000313	150 skladeb.
+90000316	155 skladeb.
+90000319	160 skladeb.
+90000322	165 skladeb.
+90000325	170 skladeb.
+90000328	175 skladeb.
+90000331	180 skladeb.
+90000334	185 skladeb.
+90000337	190 skladeb.
+90000340	195 skladeb.
+90000343	200 skladeb.
+90000345	Zkuste ji znovu a dohrajte.
+90000348	Zkuste to znovu 3krát
+90000349	a skladbu dohrajte.
+90000351	Zkuste to znovu 4krát
+90000352	a skladbu dohrajte.
+90000354	Kombo 260 not v této skladbě
+90000355	(celkem).
+90000357	Kombo 393 not v této skladbě
+90000358	(celkem).
+90000360	Kombo 500 not v této skladbě
+90000361	(celkem).
+90000363	Kombo 529 not v této skladbě
+90000364	(celkem).
+90000366	Kombo 630 not v této skladbě
+90000367	(celkem).
+90000369	Kombo 712 not v této skladbě
+90000370	(celkem).
+90000372	Kombo 968 not v této skladbě
+90000373	(celkem).
+90000375	Kombo 1000 not v této skladbě
+90000376	(celkem).
+90000378	Kombo 3939 not v této skladbě
+90000379	(celkem).
+90000381	Celkové skóre této skladby:
+90000382	1,000,000.
+90000384	Kombo 696 not v této skladbě
+90000385	(celkem).
+90000388	2,000,000.
+90000391	3,000,000.
+90000394	3,930,000.
+90000397	6,300,000.
+90000400	8,150,000.
+90000402	Dohrajte skladbu na HARD.
+90000405	Dohrajte 5 různých skladeb
+90000406	(rytmická hra).
+90000408	Dohrajte 10 různých skladeb
+90000411	Dohrajte 15 různých skladeb
+90000414	Dohrajte 20 různých skladeb
+90000417	Dohrajte 25 různých skladeb
+90000420	Dohrajte 30 různých skladeb
+90000423	Dohrajte 35 různých skladeb
+90000426	Dohrajte celkem 39 skladeb:
+90000427	Hatsune Miku.
+90000429	Kombo 815 not v této skladbě
+90000430	(celkem).
+90000432	Kombo 556 not v této skladbě
+90000433	(celkem).
+90000435	Kombo 860 not v této skladbě
+90000436	(celkem).
+menu.Display	Obraz
+menu.Game	Hra
+menu.Controls	Ovládání
+menu.Mods	Mody
+menu.Confirm	Vybrat
+menu.Back	Zpět
+menu.◀ ▶ Change	◀ ▶ Změnit
+menu.L / R Tabs	L / R Karty
+menu.F1 / Select Close	F1 / Select Zavřít
+menu.RESTART	RESTART
+menu.SOON	BRZY
+menu.Press a key...	Stiskněte klávesu...
+menu.Off	Vyp
+menu.On	Zap
+menu.Coming in a later version	Přibude v některé z dalších verzí
+menu.Display mode	Režim zobrazení
+menu.Windowed	Okno
+menu.Fullscreen	Celá obrazovka
+menu.Window size	Velikost okna
+menu.Size of the window when not in fullscreen	Velikost okna mimo celou obrazovku
+menu.Used in windowed mode (fullscreen fills the screen)	Jen v okně (celá obrazovka vyplní monitor)
+menu.Render resolution	Rozlišení vykreslování
+menu.720p (original)	720p (původní)
+menu.Sharper image and interface	Ostřejší obraz i menu
+menu.Smooth	Plynule
+menu.Smooth: 120 fps on any screen, no tearing. Off: may tear	Plynule: 120 fps na každém monitoru, bez trhání. Vyp: obraz se může trhat
+menu.FPS counter	Počítadlo FPS
+menu.Texture filtering	Filtrování textur
+menu.As the game	Jako ve hře
+menu.Anisotropic 2x	Anizotropní 2x
+menu.Anisotropic 4x	Anizotropní 4x
+menu.Anisotropic 8x	Anizotropní 8x
+menu.Anisotropic 16x	Anizotropní 16x
+menu.Sharper textures seen at an angle (floors, stages)	Ostřejší textury při pohledu zešikma (podlahy, scény)
+menu.HD textures	HD textury
+menu.Make HD textures	Vytvořit HD textury
+menu.Button icons	Ikony tlačítek
+menu.Auto: Xbox icons while an Xbox controller is connected	Auto: ikony Xbox, když je připojený ovladač Xbox
+menu.Aspect ratio	Poměr stran
+menu.16:9 (black bars)	16:9 (černé pruhy)
+menu.Stretch	Roztáhnout
+menu.On a screen that is not 16:9	Na monitoru, který není 16:9
+menu.Frame rate	Snímková frekvence
+menu.30 fps (original)	30 fps (původní)
+menu.120 fps (experimental)	120 fps (experimentální)
+menu.120: a 120 Hz screen, or VSync Smooth	120: monitor 120 Hz nebo VSync Plynule
+menu.Language	Jazyk
+menu.The game's menus (not the songs or the lyrics). Applies the next time the game starts	Menu hry (ne skladby ani jejich texty). Projeví se po příštím spuštění
+menu.Pause in background	Pauza na pozadí
+menu.Pause while another window has the focus	Pauza, když je aktivní jiné okno
+menu.Skip start-up logos	Přeskočit úvodní loga
+menu.SEGA and Crypton logos (the opening movie: press Start). Applies the next time the game starts	Loga SEGA a Crypton (úvodní video: stiskněte Start). Projeví se po příštím spuštění
+menu.Live audience	Publikum na koncertě
+menu.Follows you	Podle vás
+menu.Always cheers	Mává pořád
+menu.Live shows: the audience only waves while you move the right stick (original), or always	Koncerty: publikum mává, jen když hýbete pravou páčkou (původní), nebo pořád
+menu.Birthday month	Měsíc narození
+menu.Birthday day	Den narození
+menu.Your birthday, celebrated in the DIVA Room	Vaše narozeniny, které se slaví v DIVA Room
+menu.Not set	Nenastaveno
+menu.January	Leden
+menu.February	Únor
+menu.March	Březen
+menu.April	Duben
+menu.May	Květen
+menu.June	Červen
+menu.July	Červenec
+menu.August	Srpen
+menu.September	Září
+menu.October	Říjen
+menu.November	Listopad
+menu.December	Prosinec
+menu.Open the screenshots folder	Otevřít složku snímků obrazovky
+menu.F12 saves a screenshot there	F12 tam uloží snímek obrazovky
+menu.Open the photos folder	Otevřít složku fotek
+menu.Photos taken in the game; your pictures for the Photo Studio	Fotky ze hry; vaše obrázky pro fotostudio
+menu.Unlock everything	Odemknout vše
+menu.Songs, modules, items, skins, DIVA Room, gallery. Your saves are copied first	Skladby, moduly, předměty, skiny, DIVA Room, galerie. Nejdřív se zálohují uložené hry
+menu.Press again to unlock everything. There is no way back but the copy of your saves	Stiskněte znovu a odemkne se vše. Vrátit to lze jen ze zálohy uložených her
+menu.Unlocked. Go back to the Home menu, then save in the game to keep it	Odemčeno. Vraťte se do hlavního menu a uložte ve hře, ať vám to zůstane
+menu.Load your save first, then try again (a new game: save it, then load it)	Nejdřív načtěte uloženou hru a zkuste to znovu (nová hra: uložte a načtěte)
+menu.Nothing was changed: the saves could not be copied (see run.log)	Nic se nezměnilo: uložené hry nešlo zálohovat (viz run.log)
+menu.Open the save backups folder	Otevřít složku záloh
+menu.A copy of your saves at each start (the 5 newest)	Záloha uložených her při každém spuštění (5 nejnovějších)
+menu.Restore a save backup	Obnovit zálohu
+menu.No	Ne
+menu.Your saves go back to that copy the next time the game starts (today's are kept)	Záloha se obnoví při příštím spuštění (dnešní data zůstanou uložená)
+menu.Master volume	Celková hlasitost
+menu.Mute in background	Ztlumit na pozadí
+menu.Silence while another window has the focus	Ticho, když je aktivní jiné okno
+menu.Controller vibration	Vibrace ovladače
+menu.0 % turns it off	0 % je vypne
+menu.Triangle	Trojúhelník
+menu.Circle	Kolečko
+menu.Cross	Křížek
+menu.Square	Čtverec
+menu.Up	Nahoru
+menu.Down	Dolů
+menu.Left	Vlevo
+menu.Right	Vpravo
+menu.Keyboard key. Cross / Enter, then press the new key (Esc cancels)	Klávesa. Křížek / Enter a pak nová klávesa (Esc zruší)
+menu.Reset to defaults	Obnovit výchozí
+menu.Arrows, Z X A S, Q W 1 2, Enter, Tab	Šipky, Z X A S, Q W 1 2, Enter, Tab
+menu.Applies the next time the game starts. Mods load in name order	Projeví se po příštím spuštění. Mody se načítají podle názvu
+menu.No mods yet	Zatím žádné mody
+menu.Put each mod in its own folder in mods (see the README)	Každý mod dejte do vlastní složky v mods (viz README)
+menu.Open the mods folder	Otevřít složku modů
+menu.Open the DLC folder	Otevřít složku DLC
+menu.Put your DLC packages (.pkg) there: installed the next time the game starts	Dejte sem balíčky DLC (.pkg): nainstalují se při příštím spuštění
+menu.Open the Edits folder	Otevřít složku Editů
+menu.Put .divaedit files there to get them in Edit Mode; yours are in "my edits"	Dejte sem soubory .divaedit pro Edit Mode; vaše jsou v "my edits"
+menu.LOAD AN EDIT	NAČÍST EDIT
+menu.SAVE THE EDIT	ULOŽIT EDIT
+menu.DELETE AN EDIT	SMAZAT EDIT
+menu.REPLACE THIS EDIT?	PŘEPSAT TENTO EDIT?
+menu.DELETE THIS EDIT?	SMAZAT TENTO EDIT?
+menu.New Edit (slot 	Nový Edit (pozice 
+menu.(no name)	(bez názvu)
+menu.Replace 	Přepsat 
+menu.No, go back	Ne, zpět
+menu.Yes, replace 	Ano, přepsat 
+menu.Yes, delete 	Ano, smazat 
+menu.CHOOSE A PICTURE	VYBERTE OBRÁZEK
+menu.No picture: put JPG or PNG files in the "photos" folder	Žádné obrázky: dejte soubory JPG nebo PNG do složky "photos"
+button.Yes	Ano
+button.No	Ne
+button.Return to Game	Zpět do hry
+button.Retry	Znovu
+button.Return to Song Select	Na výběr skladby
+button.Buy	Koupit
+button.Cancel	Zrušit
+button.Purchased	Koupeno
+button.BACK	ZPĚT
+button.RETRY	ZNOVU
+button.GRAPH	GRAF
+button.WATCH VIDEO	PŘEHRÁT KLIP
+button.CUSTOMIZE	VZHLED
+button.UNLOCKABLES	K ODEMČENÍ
+button.PLAY	HRÁT
+button.Unlockables	K odemčení
+button.Network	Síť
+button.Edit Mode	Edit Mode
+button.Rhythm Game	Rytmická hra
+button.Home	Domů
+button.Customize	Vzhled
+button.Other	Ostatní
+button.Shop	Obchod
+button.Alarm Clock	Budík
+button.Art Gallery	Galerie
+button.Kitchen Timer	Minutka
+button.Play	Hrát
+button.Options	Možnosti
+button.Records	Rekordy
