@@ -1,6 +1,8 @@
 # Hatsune Miku: Project DIVA F 2nd - Japanese menus (Language option, F1 menu).
 # One line per string: game string id, a tab, the text. "\n" is a new line.
 # A string that is not here stays in English. Song names, lyrics and character names are left to the game.
+# "name": as listed in the F1 menu. "menu.<English>": the F1 menu itself. "button.<English>": the pictures of tools/make_buttons.py.
+name	日本語
 100000	リズムゲームをプレイします。
 100001	キャラクターの部屋で過ごします。
 100002	モジュールやアイテムを購入します。
@@ -2260,3 +2262,154 @@
 90000433	(累計)
 90000435	この曲で合計860コンボ
 90000436	(累計)
+menu.Display	表示
+menu.Game	ゲーム
+menu.Controls	操作
+menu.Mods	MOD
+menu.Confirm	決定
+menu.Back	戻る
+menu.◀ ▶ Change	◀ ▶ 変更
+menu.L / R Tabs	L / R タブ
+menu.F1 / Select Close	F1 / Select 閉じる
+menu.RESTART	再起動
+menu.SOON	近日対応
+menu.Press a key...	キーを押してください...
+menu.Off	オフ
+menu.On	オン
+menu.Coming in a later version	今後のバージョンで対応予定
+menu.Display mode	画面モード
+menu.Windowed	ウィンドウ
+menu.Fullscreen	全画面
+menu.Window size	ウィンドウサイズ
+menu.Size of the window when not in fullscreen	全画面でないときのウィンドウの大きさ
+menu.Used in windowed mode (fullscreen fills the screen)	ウィンドウ表示のときに使います(全画面は画面いっぱい)
+menu.Render resolution	描画解像度
+menu.720p (original)	720p (オリジナル)
+menu.Sharper image and interface	映像とメニューがくっきりします
+menu.Smooth	なめらか
+menu.Smooth: 120 fps on any screen, no tearing. Off: may tear	なめらか：どの画面でも120 fps、ちらつきなし。オフ：画面がずれることがあります
+menu.FPS counter	FPS表示
+menu.Texture filtering	テクスチャフィルタ
+menu.As the game	ゲームのまま
+menu.Anisotropic 2x	異方性 2x
+menu.Anisotropic 4x	異方性 4x
+menu.Anisotropic 8x	異方性 8x
+menu.Anisotropic 16x	異方性 16x
+menu.Sharper textures seen at an angle (floors, stages)	斜めから見た床やステージがくっきりします
+menu.HD textures	HDテクスチャ
+menu.Make HD textures	HDテクスチャを作成
+menu.Button icons	ボタンアイコン
+menu.Auto: Xbox icons while an Xbox controller is connected	Auto：Xboxコントローラー接続中はXboxのアイコン
+menu.Aspect ratio	画面比率
+menu.16:9 (black bars)	16:9 (黒帯)
+menu.Stretch	引き伸ばす
+menu.On a screen that is not 16:9	16:9でない画面での表示
+menu.Frame rate	フレームレート
+menu.30 fps (original)	30 fps (オリジナル)
+menu.120 fps (experimental)	120 fps (試験的)
+menu.120: a 120 Hz screen, or VSync Smooth	120：120 Hzの画面、またはVSync「なめらか」
+menu.Language	言語
+menu.The game's menus (not the songs or the lyrics). Applies the next time the game starts	ゲームのメニュー(曲と歌詞は除く)。次回の起動時に反映されます
+menu.Pause in background	非アクティブ時に一時停止
+menu.Pause while another window has the focus	ほかのウィンドウを使用中は一時停止します
+menu.Skip start-up logos	起動時のロゴを省略
+menu.SEGA and Crypton logos (the opening movie: press Start). Applies the next time the game starts	SEGAとCryptonのロゴ(オープニングはStartで省略)。次回の起動時に反映されます
+menu.Live audience	ライブの観客
+menu.Follows you	操作に合わせる
+menu.Always cheers	いつも盛り上がる
+menu.Live shows: the audience only waves while you move the right stick (original), or always	ライブの観客が、右スティックを動かす間だけ(オリジナル)、または常に手を振ります
+menu.Birthday month	誕生月
+menu.Birthday day	誕生日
+menu.Your birthday, celebrated in the DIVA Room	DIVAルームでお祝いしてもらえます
+menu.Not set	未設定
+menu.January	1月
+menu.February	2月
+menu.March	3月
+menu.April	4月
+menu.May	5月
+menu.June	6月
+menu.July	7月
+menu.August	8月
+menu.September	9月
+menu.October	10月
+menu.November	11月
+menu.December	12月
+menu.Open the screenshots folder	スクリーンショットのフォルダを開く
+menu.F12 saves a screenshot there	F12でスクリーンショットを保存します
+menu.Open the photos folder	写真のフォルダを開く
+menu.Photos taken in the game; your pictures for the Photo Studio	ゲームで撮った写真と、フォトスタジオ用の自分の画像
+menu.Unlock everything	すべて解放
+menu.Songs, modules, items, skins, DIVA Room, gallery. Your saves are copied first	曲、モジュール、アイテム、スキン、DIVAルーム、ギャラリー。先にセーブデータをコピーします
+menu.Press again to unlock everything. There is no way back but the copy of your saves	もう一度押すとすべて解放します。元に戻すにはセーブデータのコピーが必要です
+menu.Unlocked. Go back to the Home menu, then save in the game to keep it	解放しました。ホームメニューに戻り、ゲーム内でセーブしてください
+menu.Load your save first, then try again (a new game: save it, then load it)	先にセーブデータをロードしてください(新規の場合は、セーブしてからロード)
+menu.Nothing was changed: the saves could not be copied (see run.log)	変更していません：セーブデータをコピーできませんでした(run.logを参照)
+menu.Open the save backups folder	セーブのバックアップフォルダを開く
+menu.A copy of your saves at each start (the 5 newest)	起動ごとのセーブデータのコピー(最新の5つ)
+menu.Restore a save backup	セーブのバックアップを復元
+menu.No	いいえ
+menu.Your saves go back to that copy the next time the game starts (today's are kept)	次回の起動時にそのコピーに戻します(今のデータも残します)
+menu.Master volume	全体の音量
+menu.Mute in background	非アクティブ時に消音
+menu.Silence while another window has the focus	ほかのウィンドウを使用中は音を消します
+menu.Controller vibration	コントローラーの振動
+menu.0 % turns it off	0 %でオフ
+menu.Triangle	三角
+menu.Circle	丸
+menu.Cross	バツ
+menu.Square	四角
+menu.Up	上
+menu.Down	下
+menu.Left	左
+menu.Right	右
+menu.Keyboard key. Cross / Enter, then press the new key (Esc cancels)	キーボードのキー。バツ / Enterのあと新しいキーを押します(Escで中止)
+menu.Reset to defaults	初期設定に戻す
+menu.Arrows, Z X A S, Q W 1 2, Enter, Tab	矢印、Z X A S、Q W 1 2、Enter、Tab
+menu.Applies the next time the game starts. Mods load in name order	次回の起動時に反映。MODは名前順に読み込みます
+menu.No mods yet	MODはまだありません
+menu.Put each mod in its own folder in mods (see the README)	modsの中に、MODごとのフォルダを作って入れてください(README参照)
+menu.Open the mods folder	MODフォルダを開く
+menu.Open the DLC folder	DLCフォルダを開く
+menu.Put your DLC packages (.pkg) there: installed the next time the game starts	DLCのパッケージ(.pkg)を入れると、次回の起動時にインストールします
+menu.Open the Edits folder	エディットのフォルダを開く
+menu.Put .divaedit files there to get them in Edit Mode; yours are in "my edits"	.divaeditファイルを入れるとエディットモードで使えます。自分のものは"my edits"にあります
+menu.LOAD AN EDIT	エディットをロード
+menu.SAVE THE EDIT	エディットをセーブ
+menu.DELETE AN EDIT	エディットを削除
+menu.REPLACE THIS EDIT?	このエディットを上書きしますか？
+menu.DELETE THIS EDIT?	このエディットを削除しますか？
+menu.New Edit (slot 	新規エディット (スロット 
+menu.(no name)	(名前なし)
+menu.Replace 	上書き: 
+menu.No, go back	いいえ、戻る
+menu.Yes, replace 	はい、上書き: 
+menu.Yes, delete 	はい、削除: 
+menu.CHOOSE A PICTURE	画像を選択
+menu.No picture: put JPG or PNG files in the "photos" folder	画像がありません："photos"フォルダにJPGかPNGを入れてください
+button.Return to Game	ゲームに戻る
+button.Retry	リトライ
+button.Return to Song Select	選曲に戻る
+button.Buy	購入
+button.Cancel	やめる
+button.Purchased	購入済み
+button.BACK	戻る
+button.RETRY	リトライ
+button.GRAPH	グラフ
+button.WATCH VIDEO	PV鑑賞
+button.CUSTOMIZE	カスタマイズ
+button.UNLOCKABLES	解放条件
+button.PLAY	プレイ
+button.Unlockables	解放条件
+button.Network	ネットワーク
+button.Edit Mode	エディットモード
+button.Rhythm Game	リズムゲーム
+button.Home	ホーム
+button.Customize	カスタマイズ
+button.Other	その他
+button.Options	オプション
+button.Records	記録
+button.Shop	ショップ
+button.Alarm Clock	目覚まし時計
+button.Art Gallery	ギャラリー
+button.Kitchen Timer	キッチンタイマー
+button.Play	プレイ

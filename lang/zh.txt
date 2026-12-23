@@ -1,6 +1,8 @@
 # Hatsune Miku: Project DIVA F 2nd - Traditional Chinese menus (Language option, F1 menu).
 # One line per string: game string id, a tab, the text. "\n" is a new line.
 # A string that is not here stays in English. Song names, lyrics and character names are left to the game.
+# "name": as listed in the F1 menu. "menu.<English>": the F1 menu itself. "button.<English>": the pictures of tools/make_buttons.py.
+name	繁體中文
 100000	遊玩節奏遊戲。
 100001	到角色的房間玩。
 100002	購買模組和道具。
@@ -2260,3 +2262,156 @@
 90000433	(總計)
 90000435	這首歌累計860連擊
 90000436	(總計)
+menu.Display	顯示
+menu.Game	遊戲
+menu.Controls	操作
+menu.Mods	模組檔
+menu.Confirm	確定
+menu.Back	返回
+menu.◀ ▶ Change	◀ ▶ 變更
+menu.L / R Tabs	L / R 分頁
+menu.F1 / Select Close	F1 / Select 關閉
+menu.RESTART	需重啟
+menu.SOON	即將推出
+menu.Press a key...	請按一個按鍵...
+menu.Off	關
+menu.On	開
+menu.Coming in a later version	將在之後的版本推出
+menu.Display mode	顯示模式
+menu.Windowed	視窗
+menu.Fullscreen	全螢幕
+menu.Window size	視窗大小
+menu.Size of the window when not in fullscreen	非全螢幕時的視窗大小
+menu.Used in windowed mode (fullscreen fills the screen)	用於視窗模式(全螢幕會填滿畫面)
+menu.Render resolution	算繪解析度
+menu.720p (original)	720p (原版)
+menu.Sharper image and interface	畫面和介面更清晰
+menu.Smooth	流暢
+menu.Smooth: 120 fps on any screen, no tearing. Off: may tear	流暢：任何螢幕皆為120 fps，無撕裂。關：可能有撕裂
+menu.FPS counter	FPS計數器
+menu.Texture filtering	材質過濾
+menu.As the game	同遊戲
+menu.Anisotropic 2x	各向異性 2x
+menu.Anisotropic 4x	各向異性 4x
+menu.Anisotropic 8x	各向異性 8x
+menu.Anisotropic 16x	各向異性 16x
+menu.Sharper textures seen at an angle (floors, stages)	斜視角的材質更清晰(地板、舞台)
+menu.HD textures	HD材質
+menu.Make HD textures	製作HD材質
+menu.Button icons	按鍵圖示
+menu.Auto: Xbox icons while an Xbox controller is connected	Auto：連接Xbox控制器時使用Xbox圖示
+menu.Aspect ratio	畫面比例
+menu.16:9 (black bars)	16:9 (黑邊)
+menu.Stretch	延展
+menu.On a screen that is not 16:9	用於非16:9的螢幕
+menu.Frame rate	影格率
+menu.30 fps (original)	30 fps (原版)
+menu.120 fps (experimental)	120 fps (實驗性)
+menu.120: a 120 Hz screen, or VSync Smooth	120：120 Hz螢幕，或VSync「流暢」
+menu.Language	語言
+menu.The game's menus (not the songs or the lyrics). Applies the next time the game starts	遊戲選單(不含歌曲和歌詞)。下次啟動遊戲時套用
+menu.Pause in background	在背景時暫停
+menu.Pause while another window has the focus	使用其他視窗時暫停
+menu.Skip start-up logos	略過啟動標誌
+menu.SEGA and Crypton logos (the opening movie: press Start). Applies the next time the game starts	SEGA和Crypton的標誌(開場動畫請按Start)。下次啟動遊戲時套用
+menu.Live audience	演唱會觀眾
+menu.Follows you	跟隨操作
+menu.Always cheers	持續歡呼
+menu.Live shows: the audience only waves while you move the right stick (original), or always	演唱會：觀眾只在移動右搖桿時揮舞(原版)，或持續揮舞
+menu.Birthday month	生日月份
+menu.Birthday day	生日日期
+menu.Your birthday, celebrated in the DIVA Room	會在DIVA房間慶祝您的生日
+menu.Not set	未設定
+menu.January	1月
+menu.February	2月
+menu.March	3月
+menu.April	4月
+menu.May	5月
+menu.June	6月
+menu.July	7月
+menu.August	8月
+menu.September	9月
+menu.October	10月
+menu.November	11月
+menu.December	12月
+menu.Open the screenshots folder	開啟螢幕截圖資料夾
+menu.F12 saves a screenshot there	按F12會將截圖存在那裡
+menu.Open the photos folder	開啟相片資料夾
+menu.Photos taken in the game; your pictures for the Photo Studio	遊戲中拍的相片，以及攝影棚用的自訂圖片
+menu.Unlock everything	全部解鎖
+menu.Songs, modules, items, skins, DIVA Room, gallery. Your saves are copied first	歌曲、模組、道具、面板、DIVA房間、畫廊。會先備份存檔
+menu.Press again to unlock everything. There is no way back but the copy of your saves	再按一次即可全部解鎖。只能用存檔備份還原
+menu.Unlocked. Go back to the Home menu, then save in the game to keep it	已解鎖。請返回主選單，並在遊戲中儲存
+menu.Load your save first, then try again (a new game: save it, then load it)	請先載入存檔再試一次(新遊戲：先儲存再載入)
+menu.Nothing was changed: the saves could not be copied (see run.log)	未做任何變更：無法備份存檔(請見run.log)
+menu.Open the save backups folder	開啟存檔備份資料夾
+menu.A copy of your saves at each start (the 5 newest)	每次啟動時備份存檔(保留最新5份)
+menu.Restore a save backup	還原存檔備份
+menu.No	否
+menu.Your saves go back to that copy the next time the game starts (today's are kept)	下次啟動遊戲時還原為該備份(目前的存檔會保留)
+menu.Master volume	主音量
+menu.Mute in background	在背景時靜音
+menu.Silence while another window has the focus	使用其他視窗時靜音
+menu.Controller vibration	控制器震動
+menu.0 % turns it off	0 %為關閉
+menu.Triangle	三角
+menu.Circle	圓圈
+menu.Cross	叉叉
+menu.Square	方塊
+menu.Up	上
+menu.Down	下
+menu.Left	左
+menu.Right	右
+menu.Keyboard key. Cross / Enter, then press the new key (Esc cancels)	鍵盤按鍵。按叉叉 / Enter，再按新的按鍵(Esc取消)
+menu.Reset to defaults	恢復預設值
+menu.Arrows, Z X A S, Q W 1 2, Enter, Tab	方向鍵、Z X A S、Q W 1 2、Enter、Tab
+menu.Applies the next time the game starts. Mods load in name order	下次啟動遊戲時套用。依名稱順序載入
+menu.No mods yet	尚無模組檔
+menu.Put each mod in its own folder in mods (see the README)	請將每個模組檔放在mods中各自的資料夾(請見README)
+menu.Open the mods folder	開啟mods資料夾
+menu.Open the DLC folder	開啟DLC資料夾
+menu.Put your DLC packages (.pkg) there: installed the next time the game starts	請將DLC套件(.pkg)放在那裡：下次啟動遊戲時安裝
+menu.Open the Edits folder	開啟Edit資料夾
+menu.Put .divaedit files there to get them in Edit Mode; yours are in "my edits"	放入.divaedit檔即可在Edit模式使用；您自己的在"my edits"
+menu.LOAD AN EDIT	載入EDIT
+menu.SAVE THE EDIT	儲存EDIT
+menu.DELETE AN EDIT	刪除EDIT
+menu.REPLACE THIS EDIT?	要取代這個EDIT嗎？
+menu.DELETE THIS EDIT?	要刪除這個EDIT嗎？
+menu.New Edit (slot 	新的Edit (欄位 
+menu.(no name)	(無名稱)
+menu.Replace 	取代：
+menu.No, go back	不，返回
+menu.Yes, replace 	是，取代：
+menu.Yes, delete 	是，刪除：
+menu.CHOOSE A PICTURE	選擇圖片
+menu.No picture: put JPG or PNG files in the "photos" folder	沒有圖片：請將JPG或PNG檔放入"photos"資料夾
+button.Yes	是
+button.No	否
+button.Return to Game	返回遊戲
+button.Retry	重試
+button.Return to Song Select	返回選曲
+button.Buy	購買
+button.Cancel	取消
+button.Purchased	已購買
+button.BACK	返回
+button.RETRY	重試
+button.GRAPH	圖表
+button.WATCH VIDEO	觀賞影片
+button.CUSTOMIZE	造型
+button.UNLOCKABLES	解鎖清單
+button.PLAY	開始
+button.Unlockables	解鎖清單
+button.Network	網路
+button.Edit Mode	Edit模式
+button.Rhythm Game	節奏遊戲
+button.Home	主選單
+button.Customize	造型
+button.Other	其他
+button.Options	選項
+button.Records	紀錄
+button.Shop	商店
+button.Alarm Clock	鬧鐘
+button.Art Gallery	畫廊
+button.Kitchen Timer	計時器
+button.Play	遊玩

@@ -1,6 +1,8 @@
 # Hatsune Miku: Project DIVA F 2nd - Dutch menus (Language option, F1 menu).
 # One line per string: game string id, a tab, the text. "\n" is a new line.
 # A string that is not here stays in English. Song names, lyrics and character names are left to the game.
+# "name": as listed in the F1 menu. "menu.<English>": the F1 menu itself. "button.<English>": the pictures of tools/make_buttons.py.
+name	Nederlands
 100000	Speel het ritmespel.
 100001	Bezoek de kamer van een personage.
 100002	Koop modules en items.
@@ -2260,3 +2262,156 @@
 90000433	nummer in totaal.
 90000435	Combo van 860 noten bij dit
 90000436	nummer in totaal.
+menu.Display	Beeld
+menu.Game	Spel
+menu.Controls	Besturing
+menu.Mods	Mods
+menu.Confirm	Bevestigen
+menu.Back	Terug
+menu.◀ ▶ Change	◀ ▶ Wijzigen
+menu.L / R Tabs	L / R Tabbladen
+menu.F1 / Select Close	F1 / Select Sluiten
+menu.RESTART	HERSTART
+menu.SOON	BINNENKORT
+menu.Press a key...	Druk op een toets...
+menu.Off	Uit
+menu.On	Aan
+menu.Coming in a later version	Komt in een latere versie
+menu.Display mode	Weergave
+menu.Windowed	Venster
+menu.Fullscreen	Volledig scherm
+menu.Window size	Venstergrootte
+menu.Size of the window when not in fullscreen	Grootte van het venster buiten volledig scherm
+menu.Used in windowed mode (fullscreen fills the screen)	Alleen in een venster (volledig scherm vult het beeld)
+menu.Render resolution	Renderresolutie
+menu.720p (original)	720p (origineel)
+menu.Sharper image and interface	Scherper beeld en scherpere menu's
+menu.Smooth	Vloeiend
+menu.Smooth: 120 fps on any screen, no tearing. Off: may tear	Vloeiend: 120 fps op elk scherm, zonder tearing. Uit: tearing mogelijk
+menu.FPS counter	FPS-teller
+menu.Texture filtering	Textuurfiltering
+menu.As the game	Zoals het spel
+menu.Anisotropic 2x	Anisotroop 2x
+menu.Anisotropic 4x	Anisotroop 4x
+menu.Anisotropic 8x	Anisotroop 8x
+menu.Anisotropic 16x	Anisotroop 16x
+menu.Sharper textures seen at an angle (floors, stages)	Scherpere texturen onder een hoek (vloeren, podia)
+menu.HD textures	HD-texturen
+menu.Make HD textures	HD-texturen maken
+menu.Button icons	Knopiconen
+menu.Auto: Xbox icons while an Xbox controller is connected	Auto: Xbox-iconen zolang er een Xbox-controller is aangesloten
+menu.Aspect ratio	Beeldverhouding
+menu.16:9 (black bars)	16:9 (zwarte balken)
+menu.Stretch	Uitrekken
+menu.On a screen that is not 16:9	Op een scherm dat niet 16:9 is
+menu.Frame rate	Beeldsnelheid
+menu.30 fps (original)	30 fps (origineel)
+menu.120 fps (experimental)	120 fps (experimenteel)
+menu.120: a 120 Hz screen, or VSync Smooth	120: een scherm van 120 Hz, of VSync Vloeiend
+menu.Language	Taal
+menu.The game's menus (not the songs or the lyrics). Applies the next time the game starts	De menu's van het spel (niet de nummers of songteksten). Vanaf de volgende start
+menu.Pause in background	Pauze op de achtergrond
+menu.Pause while another window has the focus	Pauzeert zolang een ander venster actief is
+menu.Skip start-up logos	Logo's overslaan
+menu.SEGA and Crypton logos (the opening movie: press Start). Applies the next time the game starts	Logo's van SEGA en Crypton (openingsfilm: druk op Start). Vanaf de volgende start
+menu.Live audience	Livepubliek
+menu.Follows you	Volgt jou
+menu.Always cheers	Juicht altijd
+menu.Live shows: the audience only waves while you move the right stick (original), or always	Concerten: het publiek zwaait alleen als je de rechter stick beweegt (origineel), of altijd
+menu.Birthday month	Geboortemaand
+menu.Birthday day	Geboortedag
+menu.Your birthday, celebrated in the DIVA Room	Je verjaardag, gevierd in de DIVA Room
+menu.Not set	Niet ingesteld
+menu.January	Januari
+menu.February	Februari
+menu.March	Maart
+menu.April	April
+menu.May	Mei
+menu.June	Juni
+menu.July	Juli
+menu.August	Augustus
+menu.September	September
+menu.October	Oktober
+menu.November	November
+menu.December	December
+menu.Open the screenshots folder	Map met schermafbeeldingen openen
+menu.F12 saves a screenshot there	F12 slaat daar een schermafbeelding op
+menu.Open the photos folder	Map met foto's openen
+menu.Photos taken in the game; your pictures for the Photo Studio	Foto's uit het spel; je eigen afbeeldingen voor de fotostudio
+menu.Unlock everything	Alles ontgrendelen
+menu.Songs, modules, items, skins, DIVA Room, gallery. Your saves are copied first	Nummers, modules, items, skins, DIVA Room, galerie. Eerst wordt je opslag gekopieerd
+menu.Press again to unlock everything. There is no way back but the copy of your saves	Druk nog eens om alles te ontgrendelen. Terug kan alleen met de kopie van je opslag
+menu.Unlocked. Go back to the Home menu, then save in the game to keep it	Ontgrendeld. Ga naar het hoofdmenu en sla op in het spel om het te bewaren
+menu.Load your save first, then try again (a new game: save it, then load it)	Laad eerst je opslag en probeer opnieuw (nieuw spel: opslaan en dan laden)
+menu.Nothing was changed: the saves could not be copied (see run.log)	Er is niets gewijzigd: de opslag kon niet worden gekopieerd (zie run.log)
+menu.Open the save backups folder	Map met reservekopieën openen
+menu.A copy of your saves at each start (the 5 newest)	Een kopie van je opslag bij elke start (de 5 nieuwste)
+menu.Restore a save backup	Reservekopie terugzetten
+menu.No	Nee
+menu.Your saves go back to that copy the next time the game starts (today's are kept)	Bij de volgende start wordt die kopie teruggezet (je huidige opslag blijft bewaard)
+menu.Master volume	Hoofdvolume
+menu.Mute in background	Stil op de achtergrond
+menu.Silence while another window has the focus	Geen geluid zolang een ander venster actief is
+menu.Controller vibration	Trilling controller
+menu.0 % turns it off	0 % schakelt het uit
+menu.Triangle	Driehoek
+menu.Circle	Cirkel
+menu.Cross	Kruis
+menu.Square	Vierkant
+menu.Up	Omhoog
+menu.Down	Omlaag
+menu.Left	Links
+menu.Right	Rechts
+menu.Keyboard key. Cross / Enter, then press the new key (Esc cancels)	Toets op het toetsenbord. Kruis / Enter, dan de nieuwe toets (Esc annuleert)
+menu.Reset to defaults	Standaard herstellen
+menu.Arrows, Z X A S, Q W 1 2, Enter, Tab	Pijltjes, Z X A S, Q W 1 2, Enter, Tab
+menu.Applies the next time the game starts. Mods load in name order	Vanaf de volgende start. Mods laden op volgorde van naam
+menu.No mods yet	Nog geen mods
+menu.Put each mod in its own folder in mods (see the README)	Zet elke mod in een eigen map in mods (zie de README)
+menu.Open the mods folder	Map met mods openen
+menu.Open the DLC folder	Map met DLC openen
+menu.Put your DLC packages (.pkg) there: installed the next time the game starts	Zet je DLC-pakketten (.pkg) daar: ze worden bij de volgende start geïnstalleerd
+menu.Open the Edits folder	Map met Edits openen
+menu.Put .divaedit files there to get them in Edit Mode; yours are in "my edits"	Zet daar .divaedit-bestanden voor de Edit-modus; die van jou staan in "my edits"
+menu.LOAD AN EDIT	EDIT LADEN
+menu.SAVE THE EDIT	EDIT OPSLAAN
+menu.DELETE AN EDIT	EDIT WISSEN
+menu.REPLACE THIS EDIT?	DEZE EDIT VERVANGEN?
+menu.DELETE THIS EDIT?	DEZE EDIT WISSEN?
+menu.New Edit (slot 	Nieuwe Edit (plaats 
+menu.(no name)	(geen naam)
+menu.Replace 	Vervangen: 
+menu.No, go back	Nee, terug
+menu.Yes, replace 	Ja, vervang 
+menu.Yes, delete 	Ja, wis 
+menu.CHOOSE A PICTURE	KIES EEN AFBEELDING
+menu.No picture: put JPG or PNG files in the "photos" folder	Geen afbeelding: zet JPG- of PNG-bestanden in de map "photos"
+button.Yes	Ja
+button.No	Nee
+button.Return to Game	Terug naar spel
+button.Retry	Opnieuw
+button.Return to Song Select	Nummerkeuze
+button.Buy	Koop
+button.Cancel	Annuleer
+button.Purchased	Gekocht
+button.BACK	TERUG
+button.RETRY	OPNIEUW
+button.GRAPH	GRAFIEK
+button.WATCH VIDEO	BEKIJK VIDEO
+button.CUSTOMIZE	AANPASSEN
+button.UNLOCKABLES	TE ONTGRENDELEN
+button.PLAY	SPELEN
+button.Unlockables	Te ontgrendelen
+button.Network	Netwerk
+button.Edit Mode	Edit-modus
+button.Rhythm Game	Ritmespel
+button.Home	Start
+button.Customize	Aanpassen
+button.Other	Overige
+button.Options	Opties
+button.Records	Records
+button.Shop	Winkel
+button.Alarm Clock	Wekker
+button.Art Gallery	Galerie
+button.Kitchen Timer	Kookwekker
+button.Play	Spelen

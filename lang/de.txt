@@ -1,6 +1,8 @@
 # Hatsune Miku: Project DIVA F 2nd - German menus (Language option, F1 menu).
 # One line per string: game string id, a tab, the text. "\n" is a new line.
 # A string that is not here stays in English. Song names, lyrics and character names are left to the game.
+# "name": as listed in the F1 menu. "menu.<English>": the F1 menu itself. "button.<English>": the pictures of tools/make_buttons.py.
+name	Deutsch
 100000	Spiele das Rhythmusspiel.
 100001	Besuche die Charaktere in ihrem Zimmer.
 100002	Kaufe Module und Gegenstände.
@@ -2634,3 +2636,154 @@ cstm_skin.26.name	Pierretta (Zirkus)
 51000004	Meine Bilder (Ordner photos)
 51000007	JPEG (hohe Qualität)
 51000008	JPEG (niedrige Qualität)
+menu.Display	Anzeige
+menu.Game	Spiel
+menu.Controls	Steuerung
+menu.Mods	Mods
+menu.Confirm	OK
+menu.Back	Zurück
+menu.◀ ▶ Change	◀ ▶ Ändern
+menu.L / R Tabs	L / R Reiter
+menu.F1 / Select Close	F1 / Select Schließen
+menu.RESTART	NEUSTART
+menu.SOON	BALD
+menu.Press a key...	Taste drücken...
+menu.Off	Aus
+menu.On	Ein
+menu.Coming in a later version	In einer späteren Version
+menu.Display mode	Anzeigemodus
+menu.Windowed	Fenster
+menu.Fullscreen	Vollbild
+menu.Window size	Fenstergröße
+menu.Size of the window when not in fullscreen	Größe des Fensters ohne Vollbild
+menu.Used in windowed mode (fullscreen fills the screen)	Nur im Fenstermodus (Vollbild füllt den Bildschirm)
+menu.Render resolution	Renderauflösung
+menu.720p (original)	720p (Original)
+menu.Sharper image and interface	Schärferes Bild und Menü
+menu.Smooth	Flüssig
+menu.Smooth: 120 fps on any screen, no tearing. Off: may tear	Flüssig: 120 fps auf jedem Bildschirm, kein Tearing. Aus: Tearing möglich
+menu.FPS counter	FPS-Anzeige
+menu.Texture filtering	Texturfilterung
+menu.As the game	Wie im Spiel
+menu.Anisotropic 2x	Anisotrop 2x
+menu.Anisotropic 4x	Anisotrop 4x
+menu.Anisotropic 8x	Anisotrop 8x
+menu.Anisotropic 16x	Anisotrop 16x
+menu.Sharper textures seen at an angle (floors, stages)	Schärfere Texturen im schrägen Blick (Böden, Bühnen)
+menu.HD textures	HD-Texturen
+menu.Make HD textures	HD-Texturen erstellen
+menu.Button icons	Tastensymbole
+menu.Auto: Xbox icons while an Xbox controller is connected	Auto: Xbox-Symbole, solange ein Xbox-Controller verbunden ist
+menu.Aspect ratio	Seitenverhältnis
+menu.16:9 (black bars)	16:9 (schwarze Balken)
+menu.Stretch	Strecken
+menu.On a screen that is not 16:9	Auf einem Bildschirm, der nicht 16:9 ist
+menu.Frame rate	Bildrate
+menu.30 fps (original)	30 fps (Original)
+menu.120 fps (experimental)	120 fps (experimentell)
+menu.120: a 120 Hz screen, or VSync Smooth	120: 120-Hz-Bildschirm oder VSync Flüssig
+menu.Language	Sprache
+menu.The game's menus (not the songs or the lyrics). Applies the next time the game starts	Die Menüs (nicht die Lieder und Texte). Ab dem nächsten Start
+menu.Pause in background	Pause im Hintergrund
+menu.Pause while another window has the focus	Pause, wenn ein anderes Fenster aktiv ist
+menu.Skip start-up logos	Start-Logos überspringen
+menu.SEGA and Crypton logos (the opening movie: press Start). Applies the next time the game starts	SEGA- und Crypton-Logos (Intro-Video: Start). Ab dem nächsten Start
+menu.Live audience	Live-Publikum
+menu.Follows you	Folgt dir
+menu.Always cheers	Jubelt immer
+menu.Live shows: the audience only waves while you move the right stick (original), or always	Das Publikum winkt nur, wenn du den rechten Stick bewegst (Original), oder immer
+menu.Birthday month	Geburtstag: Monat
+menu.Birthday day	Geburtstag: Tag
+menu.Your birthday, celebrated in the DIVA Room	Dein Geburtstag, im DIVA Room gefeiert
+menu.Not set	Nicht gesetzt
+menu.January	Januar
+menu.February	Februar
+menu.March	März
+menu.April	April
+menu.May	Mai
+menu.June	Juni
+menu.July	Juli
+menu.August	August
+menu.September	September
+menu.October	Oktober
+menu.November	November
+menu.December	Dezember
+menu.Open the screenshots folder	Screenshot-Ordner öffnen
+menu.F12 saves a screenshot there	F12 speichert dort einen Screenshot
+menu.Open the photos folder	Foto-Ordner öffnen
+menu.Photos taken in the game; your pictures for the Photo Studio	Im Spiel gemachte Fotos; deine Bilder für das Fotostudio
+menu.Unlock everything	Alles freischalten
+menu.Songs, modules, items, skins, DIVA Room, gallery. Your saves are copied first	Lieder, Module, Items, Skins, DIVA Room, Galerie. Spielstände werden vorher kopiert
+menu.Press again to unlock everything. There is no way back but the copy of your saves	Nochmal drücken, um alles freizuschalten. Zurück nur mit der Kopie der Spielstände
+menu.Unlocked. Go back to the Home menu, then save in the game to keep it	Freigeschaltet. Geh zum Hauptmenü und speichere im Spiel
+menu.Load your save first, then try again (a new game: save it, then load it)	Lade zuerst deinen Spielstand (neues Spiel: speichern, dann laden)
+menu.Nothing was changed: the saves could not be copied (see run.log)	Nichts geändert: Spielstände konnten nicht kopiert werden (siehe run.log)
+menu.Open the save backups folder	Ordner der Spielstand-Kopien öffnen
+menu.A copy of your saves at each start (the 5 newest)	Eine Kopie der Spielstände bei jedem Start (die 5 neuesten)
+menu.Restore a save backup	Spielstand wiederherstellen
+menu.No	Nein
+menu.Your saves go back to that copy the next time the game starts (today's are kept)	Beim nächsten Start gilt diese Kopie (die jetzigen Spielstände bleiben erhalten)
+menu.Master volume	Gesamtlautstärke
+menu.Mute in background	Stumm im Hintergrund
+menu.Silence while another window has the focus	Kein Ton, wenn ein anderes Fenster aktiv ist
+menu.Controller vibration	Controller-Vibration
+menu.0 % turns it off	0 % schaltet sie aus
+menu.Triangle	Dreieck
+menu.Circle	Kreis
+menu.Cross	Kreuz
+menu.Square	Quadrat
+menu.Up	Oben
+menu.Down	Unten
+menu.Left	Links
+menu.Right	Rechts
+menu.Keyboard key. Cross / Enter, then press the new key (Esc cancels)	Taste. Kreuz / Enter, dann die neue Taste drücken (Esc bricht ab)
+menu.Reset to defaults	Zurücksetzen
+menu.Arrows, Z X A S, Q W 1 2, Enter, Tab	Pfeile, Z X A S, Q W 1 2, Enter, Tab
+menu.Applies the next time the game starts. Mods load in name order	Ab dem nächsten Start. Mods laden in der Reihenfolge der Namen
+menu.No mods yet	Noch keine Mods
+menu.Put each mod in its own folder in mods (see the README)	Jeden Mod in einen eigenen Ordner in mods legen (siehe README)
+menu.Open the mods folder	Mods-Ordner öffnen
+menu.Open the DLC folder	DLC-Ordner öffnen
+menu.Put your DLC packages (.pkg) there: installed the next time the game starts	Lege deine DLCs (.pkg) dort ab: Installation beim nächsten Start
+menu.Open the Edits folder	Edits-Ordner öffnen
+menu.Put .divaedit files there to get them in Edit Mode; yours are in "my edits"	Lege .divaedit-Dateien für den Edit-Modus dort ab; deine: "my edits"
+menu.LOAD AN EDIT	EDIT LADEN
+menu.SAVE THE EDIT	EDIT SPEICHERN
+menu.DELETE AN EDIT	EDIT LÖSCHEN
+menu.REPLACE THIS EDIT?	EDIT ERSETZEN?
+menu.DELETE THIS EDIT?	EDIT LÖSCHEN?
+menu.New Edit (slot 	Neuer Edit (Platz 
+menu.(no name)	(ohne Namen)
+menu.Replace 	Ersetzen: 
+menu.No, go back	Nein, zurück
+menu.Yes, replace 	Ja, ersetzen: 
+menu.Yes, delete 	Ja, löschen: 
+menu.CHOOSE A PICTURE	BILD WÄHLEN
+menu.No picture: put JPG or PNG files in the "photos" folder	Kein Bild: lege JPG oder PNG in den Ordner "photos"
+button.Yes	Ja
+button.No	Nein
+button.Return to Game	Zurück zum Spiel
+button.Retry	Nochmal
+button.Return to Song Select	Zurück zur Songauswahl
+button.Buy	Kauf
+button.Cancel	Abbruch
+button.Purchased	Gekauft
+button.BACK	ZURÜCK
+button.RETRY	NOCHMAL
+button.GRAPH	GRAFIK
+button.WATCH VIDEO	VIDEO ANSEHEN
+button.CUSTOMIZE	ANPASSEN
+button.UNLOCKABLES	FREISCHALTBAR
+button.Unlockables	Freischaltbar
+button.Network	Netzwerk
+button.Edit Mode	Edit-Modus
+button.Rhythm Game	Rhythmusspiel
+button.Home	Start
+button.Customize	Anpassen
+button.Other	Andere
+button.Options	Optionen
+button.Records	Rekorde
+button.Alarm Clock	Wecker
+button.Art Gallery	Kunstgalerie
+button.Kitchen Timer	Küchenuhr
+button.Play	Spielen

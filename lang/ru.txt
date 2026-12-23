@@ -1,6 +1,8 @@
 # Hatsune Miku: Project DIVA F 2nd - Russian menus (Language option, F1 menu).
 # One line per string: game string id, a tab, the text. "\n" is a new line.
 # A string that is not here stays in English. Song names, lyrics and character names are left to the game.
+# "name": as listed in the F1 menu. "menu.<English>": the F1 menu itself. "button.<English>": the pictures of tools/make_buttons.py.
+name	Русский
 100000	Играйте в ритм-игру.
 100001	Побывайте в комнате персонажа.
 100002	Покупайте модули и предметы.
@@ -2260,3 +2262,156 @@
 90000433	(всего нот).
 90000435	Комбо в этой песне: 860
 90000436	(всего нот).
+menu.Display	Экран
+menu.Game	Игра
+menu.Controls	Управление
+menu.Mods	Моды
+menu.Confirm	Выбрать
+menu.Back	Назад
+menu.◀ ▶ Change	◀ ▶ Изменить
+menu.L / R Tabs	L / R Вкладки
+menu.F1 / Select Close	F1 / Select Закрыть
+menu.RESTART	ПЕРЕЗАПУСК
+menu.SOON	СКОРО
+menu.Press a key...	Нажмите клавишу...
+menu.Off	Выкл.
+menu.On	Вкл.
+menu.Coming in a later version	Появится в следующей версии
+menu.Display mode	Режим экрана
+menu.Windowed	Окно
+menu.Fullscreen	Полный экран
+menu.Window size	Размер окна
+menu.Size of the window when not in fullscreen	Размер окна вне полноэкранного режима
+menu.Used in windowed mode (fullscreen fills the screen)	Только для окна (полный экран занимает всё)
+menu.Render resolution	Разрешение рендера
+menu.720p (original)	720p (оригинал)
+menu.Sharper image and interface	Более чёткая картинка и меню
+menu.Smooth	Плавно
+menu.Smooth: 120 fps on any screen, no tearing. Off: may tear	Плавно: 120 к/с на любом экране, без разрывов. Выкл.: возможны разрывы
+menu.FPS counter	Счётчик FPS
+menu.Texture filtering	Фильтрация текстур
+menu.As the game	Как в игре
+menu.Anisotropic 2x	Анизотропная 2x
+menu.Anisotropic 4x	Анизотропная 4x
+menu.Anisotropic 8x	Анизотропная 8x
+menu.Anisotropic 16x	Анизотропная 16x
+menu.Sharper textures seen at an angle (floors, stages)	Чётче текстуры под углом (пол, сцены)
+menu.HD textures	HD-текстуры
+menu.Make HD textures	Создать HD-текстуры
+menu.Button icons	Значки кнопок
+menu.Auto: Xbox icons while an Xbox controller is connected	Auto: значки Xbox, пока подключён геймпад Xbox
+menu.Aspect ratio	Формат экрана
+menu.16:9 (black bars)	16:9 (чёрные полосы)
+menu.Stretch	Растянуть
+menu.On a screen that is not 16:9	На экране не 16:9
+menu.Frame rate	Частота кадров
+menu.30 fps (original)	30 к/с (оригинал)
+menu.120 fps (experimental)	120 к/с (эксперимент)
+menu.120: a 120 Hz screen, or VSync Smooth	120: экран 120 Гц или VSync «Плавно»
+menu.Language	Язык
+menu.The game's menus (not the songs or the lyrics). Applies the next time the game starts	Меню игры (не песни и не тексты песен). Вступит в силу при следующем запуске
+menu.Pause in background	Пауза в фоне
+menu.Pause while another window has the focus	Пауза, пока активно другое окно
+menu.Skip start-up logos	Пропускать логотипы
+menu.SEGA and Crypton logos (the opening movie: press Start). Applies the next time the game starts	Логотипы SEGA и Crypton (заставка: нажмите Start). При следующем запуске
+menu.Live audience	Публика на концерте
+menu.Follows you	Следует за вами
+menu.Always cheers	Всегда машет
+menu.Live shows: the audience only waves while you move the right stick (original), or always	Концерты: публика машет, только пока вы двигаете правый стик (оригинал), или всегда
+menu.Birthday month	Месяц рождения
+menu.Birthday day	День рождения
+menu.Your birthday, celebrated in the DIVA Room	Ваш день рождения отметят в DIVA Room
+menu.Not set	Не задано
+menu.January	Январь
+menu.February	Февраль
+menu.March	Март
+menu.April	Апрель
+menu.May	Май
+menu.June	Июнь
+menu.July	Июль
+menu.August	Август
+menu.September	Сентябрь
+menu.October	Октябрь
+menu.November	Ноябрь
+menu.December	Декабрь
+menu.Open the screenshots folder	Открыть папку снимков экрана
+menu.F12 saves a screenshot there	F12 сохраняет туда снимок экрана
+menu.Open the photos folder	Открыть папку фото
+menu.Photos taken in the game; your pictures for the Photo Studio	Фото из игры; ваши картинки для фотостудии
+menu.Unlock everything	Открыть всё
+menu.Songs, modules, items, skins, DIVA Room, gallery. Your saves are copied first	Песни, модули, предметы, облики, DIVA Room, галерея. Сначала сохранения копируются
+menu.Press again to unlock everything. There is no way back but the copy of your saves	Нажмите ещё раз, чтобы открыть всё. Вернуть можно только из копии сохранений
+menu.Unlocked. Go back to the Home menu, then save in the game to keep it	Открыто. Вернитесь в главное меню и сохранитесь в игре
+menu.Load your save first, then try again (a new game: save it, then load it)	Сначала загрузите сохранение и повторите (новая игра: сохраните и загрузите)
+menu.Nothing was changed: the saves could not be copied (see run.log)	Ничего не изменено: не удалось скопировать сохранения (см. run.log)
+menu.Open the save backups folder	Открыть папку копий сохранений
+menu.A copy of your saves at each start (the 5 newest)	Копия сохранений при каждом запуске (5 последних)
+menu.Restore a save backup	Вернуть копию сохранений
+menu.No	Нет
+menu.Your saves go back to that copy the next time the game starts (today's are kept)	При следующем запуске вернётся эта копия (текущие сохранения останутся рядом)
+menu.Master volume	Общая громкость
+menu.Mute in background	Без звука в фоне
+menu.Silence while another window has the focus	Тишина, пока активно другое окно
+menu.Controller vibration	Вибрация геймпада
+menu.0 % turns it off	0 % отключает её
+menu.Triangle	Треугольник
+menu.Circle	Круг
+menu.Cross	Крест
+menu.Square	Квадрат
+menu.Up	Вверх
+menu.Down	Вниз
+menu.Left	Влево
+menu.Right	Вправо
+menu.Keyboard key. Cross / Enter, then press the new key (Esc cancels)	Клавиша. Крест / Enter, затем новая клавиша (Esc отменяет)
+menu.Reset to defaults	Сбросить настройки
+menu.Arrows, Z X A S, Q W 1 2, Enter, Tab	Стрелки, Z X A S, Q W 1 2, Enter, Tab
+menu.Applies the next time the game starts. Mods load in name order	При следующем запуске. Моды загружаются по алфавиту
+menu.No mods yet	Модов пока нет
+menu.Put each mod in its own folder in mods (see the README)	Положите каждый мод в свою папку внутри mods (см. README)
+menu.Open the mods folder	Открыть папку модов
+menu.Open the DLC folder	Открыть папку DLC
+menu.Put your DLC packages (.pkg) there: installed the next time the game starts	Положите туда пакеты DLC (.pkg): они установятся при следующем запуске
+menu.Open the Edits folder	Открыть папку Edit
+menu.Put .divaedit files there to get them in Edit Mode; yours are in "my edits"	Положите туда файлы .divaedit для режима Edit; ваши лежат в "my edits"
+menu.LOAD AN EDIT	ЗАГРУЗИТЬ EDIT
+menu.SAVE THE EDIT	СОХРАНИТЬ EDIT
+menu.DELETE AN EDIT	УДАЛИТЬ EDIT
+menu.REPLACE THIS EDIT?	ЗАМЕНИТЬ ЭТОТ EDIT?
+menu.DELETE THIS EDIT?	УДАЛИТЬ ЭТОТ EDIT?
+menu.New Edit (slot 	Новый Edit (ячейка 
+menu.(no name)	(без имени)
+menu.Replace 	Заменить: 
+menu.No, go back	Нет, назад
+menu.Yes, replace 	Да, заменить: 
+menu.Yes, delete 	Да, удалить: 
+menu.CHOOSE A PICTURE	ВЫБЕРИТЕ КАРТИНКУ
+menu.No picture: put JPG or PNG files in the "photos" folder	Нет картинок: положите файлы JPG или PNG в папку "photos"
+button.Yes	Да
+button.No	Нет
+button.Return to Game	Вернуться в игру
+button.Retry	Заново
+button.Return to Song Select	К выбору песни
+button.Buy	Да
+button.Cancel	Отмена
+button.Purchased	Куплено
+button.BACK	НАЗАД
+button.RETRY	ЗАНОВО
+button.GRAPH	ГРАФИК
+button.WATCH VIDEO	СМОТРЕТЬ КЛИП
+button.CUSTOMIZE	НАРЯД
+button.UNLOCKABLES	ОТКРЫТИЯ
+button.PLAY	ИГРАТЬ
+button.Unlockables	Открытия
+button.Network	Сеть
+button.Edit Mode	Режим Edit
+button.Rhythm Game	Ритм-игра
+button.Home	Главная
+button.Customize	Наряд
+button.Other	Прочее
+button.Options	Параметры
+button.Records	Рекорды
+button.Shop	Магазин
+button.Alarm Clock	Будильник
+button.Art Gallery	Галерея
+button.Kitchen Timer	Таймер
+button.Play	Играть

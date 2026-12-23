@@ -252,21 +252,25 @@ if(WIN32)
     file(WRITE "${_icons_c}" "const unsigned char g_button_icons_png[] = {${_icons_hex}};\nconst unsigned int g_button_icons_png_size = sizeof g_button_icons_png;\n")
     target_sources(${PROJECT_NAME} PRIVATE button_icons.cpp "${_icons_c}")
     # Translated menus (mods.cpp, Language option): lang/<code>.txt, embedded.
-    # Same order as kLangs in mods.cpp.
+    # The order is settings.ini's Language: add new ones at the end.
     set(_lang_c "${CMAKE_CURRENT_BINARY_DIR}/lang_txt.c")
     set(_lang_src "")
-    foreach(_code fr es de it pt nl ru ja zh)
+    set(_lang_tab "")
+    foreach(_code fr es de it pt nl ru ja zh zhs)
         set(_txt "${CMAKE_CURRENT_SOURCE_DIR}/../lang/${_code}.txt")
         set_property(DIRECTORY APPEND PROPERTY CMAKE_CONFIGURE_DEPENDS "${_txt}")
         file(READ "${_txt}" _hex HEX)
         string(REGEX REPLACE "([0-9a-f][0-9a-f])" "0x\\1," _hex "${_hex}")
-        string(APPEND _lang_src "const unsigned char g_lang_${_code}_txt[] = {${_hex}0};\nconst unsigned int g_lang_${_code}_txt_size = sizeof g_lang_${_code}_txt - 1;\n")
+        string(APPEND _lang_src "const unsigned char g_lang_${_code}_txt[] = {${_hex}0};\n")
+        string(APPEND _lang_tab "{\"${_code}\", g_lang_${_code}_txt, sizeof g_lang_${_code}_txt - 1},\n")
     endforeach()
+    string(APPEND _lang_src "const struct DivaLang { const char* code; const unsigned char* txt; unsigned int size; } g_langs[] = {\n${_lang_tab}};\nconst unsigned int g_lang_count = sizeof g_langs / sizeof g_langs[0];\n")
     file(CONFIGURE OUTPUT "${_lang_c}" CONTENT "${_lang_src}" @ONLY)
     target_sources(${PROJECT_NAME} PRIVATE "${_lang_c}")
     # Pictures of words, embedded: the French tutorial blackboard (tools/make_tutorial_fr.py),
-    # the buttons and titles in every language (tools/make_buttons.py).
-    foreach(_pic tutorial_fr buttons)
+    # the buttons and titles in every language (tools/make_buttons.py), the letters
+    # the game's font lacks (tools/make_font.py).
+    foreach(_pic tutorial_fr buttons font)
         set(_pic_bin "${CMAKE_CURRENT_SOURCE_DIR}/../lang/${_pic}.bin")
         set(_pic_c "${CMAKE_CURRENT_BINARY_DIR}/${_pic}_bin.c")
         set_property(DIRECTORY APPEND PROPERTY CMAKE_CONFIGURE_DEPENDS "${_pic_bin}")

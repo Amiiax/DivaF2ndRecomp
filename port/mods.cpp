@@ -13,9 +13,9 @@
  *  - Any other file replaces the loose file at that path under rom\
  *    (sound\bgm\*.ogg, movie\*.avc...).
  *
- * Language (settings.ini Language=1..9, F1 menu): the menus of lang/<code>.txt
- * go in like a first mod: the text table and, in French only, the names and the
- * tutorials' blackboard.
+ * Language (settings.ini Language=1.., F1 menu): the menus of lang/<code>.txt
+ * go in like a first mod: the text table, the names and the buttons, in French
+ * the tutorials' blackboard, and the letters the game's font lacks.
  *
  * DIVA_MODS=0 turns mods off. The F1 menu (Mods tab) turns each one on or off by
  * renaming its folder. */
@@ -31,17 +31,17 @@
 #include <mutex>
 #include <string>
 #include <vector>
+#include "lang.h"
 
 extern "C" void (*g_ps3_fs_redirect)(const char* guest, char* host, size_t cap);   /* sys_fs.c */
 extern "C" const char* g_ps3_fs_overlay_path;  /* ppu_fs.cpp: a file changed as it is read */
 extern "C" uint64_t    g_ps3_fs_overlay_size;
 extern "C" size_t    (*g_ps3_fs_overlay_read)(uint64_t off, uint8_t* dst, size_t want, size_t got);
 extern "C" char* stbi_zlib_decode_malloc(const char* buffer, int len, int* outlen);    /* stb_image */
-#define LANG(c) extern "C" const unsigned char g_lang_##c##_txt[]; extern "C" const unsigned int g_lang_##c##_txt_size;
-LANG(fr) LANG(es) LANG(de) LANG(it) LANG(pt) LANG(nl) LANG(ru) LANG(ja) LANG(zh)          /* lang/<code>.txt, embedded (CMakeLists.txt) */
-#undef LANG
 extern "C" const unsigned char g_buttons[];           /* lang/buttons.bin, embedded */
 extern "C" const unsigned int g_buttons_size;
+extern "C" const unsigned char g_font[];              /* lang/font.bin, embedded */
+extern "C" const unsigned int g_font_size;
 extern "C" const unsigned char g_tutorial_fr[];       /* lang/tutorial_fr.bin, embedded */
 extern "C" const unsigned int g_tutorial_fr_size;
 
@@ -423,6 +423,61 @@ bool translate_buttons(std::vector<uint8_t>& farc, const char*, size_t)
     return translate_pictures(farc, g_buttons, g_buttons_size, std::string(s_lang_code) + ":");
 }
 
+/* The value of "key<TAB>value" in a lang/<code>.txt, empty if there is none. */
+std::string lang_line(const char* txt, size_t len, const char* key)
+{
+    const std::string all(txt, len), k = std::string("\n") + key + "\t";
+    const size_t at = all.find(k);
+    if (at == std::string::npos) return "";
+    const size_t a = at + k.size();
+    return all.substr(a, all.find_first_of("\r\n", a) - a);
+}
+
+/* Letters the game's 24 px font lacks (lang/font.bin, see tools/make_font.py):
+ * drawn over its last rows, rare Chinese characters no menu uses. */
+constexpr uint32_t kFontCols = 157, kFontRows = 78;
+bool translate_font(std::vector<uint8_t>& farc, const char*, size_t)
+{
+    return translate_pictures(farc, g_font, g_font_size, std::string(s_lang_code) + ":");
+}
+
+/* ... and the font's table told that those places are ours. FONM: font 0's
+ * header at 0x80, its glyph count at +20 and their offset at +24; a glyph:
+ * BE u16 character, u8 narrow, 0, column, row, left, width. */
+bool translate_letters(std::vector<uint8_t>& farc, const char* txt, size_t len)
+{
+    std::vector<uint32_t> letters;
+    const std::string s = lang_line(txt, len, "letters");
+    for (size_t i = 0; i < s.size();) {
+        const uint8_t c = (uint8_t)s[i];
+        const size_t n = c < 0x80 ? 1 : c < 0xE0 ? 2 : 3;
+        if (i + n > s.size()) return false;
+        letters.push_back(n == 1 ? c : n == 2 ? (c & 31u) << 6 | (s[i + 1] & 63u)
+                                              : (c & 15u) << 12 | (s[i + 1] & 63u) << 6 | (s[i + 2] & 63u));
+        i += n;
+    }
+    std::vector<FarcFile> files;
+    if (!farc_read(farc, files) || files.size() != 1) return false;
+    std::vector<uint8_t>& d = files[0].data;
+    if (d.size() < 0xA0 || memcmp(d.data(), "FONM", 4)) return false;
+    const uint64_t count = be(&d[0x94], 4), at = be(&d[0x98], 4);
+    if (at + 8 * count > d.size()) return false;
+    /* the rows taken: an even number, so that they are whole 4x4 blocks */
+    const uint32_t rows = ((uint32_t)letters.size() + 2 * kFontCols - 1) / (2 * kFontCols) * 2;
+    size_t done = 0;
+    for (uint64_t i = 0; i < count; i++) {
+        uint8_t* g = &d[at + 8 * i];
+        const uint32_t k = (g[5] + rows - kFontRows) * kFontCols + g[4];
+        if (g[5] + rows < kFontRows || k >= letters.size()) continue;
+        const bool narrow = letters[k] < 0x1100 || (letters[k] >= 0x1E00 && letters[k] < 0x2000);
+        g[0] = (uint8_t)(letters[k] >> 8); g[1] = (uint8_t)letters[k];
+        g[2] = narrow; g[6] = narrow ? 1 : 2; g[7] = narrow ? 11 : 20;
+        done++;
+    }
+    farc = farc_write(files);
+    return done == letters.size();
+}
+
 /* The archive as the game sees it: the original file, read where it is, with the
  * table of contents replaced and new data after its end. Nothing is written. */
 struct Segment { uint64_t off, len; std::vector<uint8_t> mem; FILE* f; uint64_t at; };   /* mem, or f from `at` */
@@ -573,19 +628,11 @@ extern "C" void diva_mods_init(const char* root, const char* rom)
     /* Language (F1 menu, settings.ini): the menus' text, built into the cache
      * from the game's own table, before the mods so that a mod still wins. */
     const int lang = (int)GetPrivateProfileIntA("Options", "Language", 0, (std::string(root) + "\\settings.ini").c_str());
-    struct Lang { const char* code; const unsigned char* txt; unsigned size; };
-    const Lang kLangs[] = {                  /* from Language=1 on (options_menu.cpp) */
-        { "fr", g_lang_fr_txt, g_lang_fr_txt_size }, { "es", g_lang_es_txt, g_lang_es_txt_size },
-        { "de", g_lang_de_txt, g_lang_de_txt_size }, { "it", g_lang_it_txt, g_lang_it_txt_size },
-        { "pt", g_lang_pt_txt, g_lang_pt_txt_size }, { "nl", g_lang_nl_txt, g_lang_nl_txt_size },
-        { "ru", g_lang_ru_txt, g_lang_ru_txt_size }, { "ja", g_lang_ja_txt, g_lang_ja_txt_size },
-        { "zh", g_lang_zh_txt, g_lang_zh_txt_size },
-    };
-    if (lang >= 1 && lang <= (int)(sizeof kLangs / sizeof kLangs[0])) {
-        const Lang& lg = kLangs[lang - 1];
+    if (lang >= 1 && lang <= (int)g_lang_count) {
+        const DivaLang& lg = g_langs[lang - 1];
         /* Each file of the game the translation changes, and how. */
         struct LangFile { const char* entry; bool (*make)(std::vector<uint8_t>&, const char*, size_t); };
-        static const LangFile kFiles[] = {   /* the last two: French only (pictures) */
+        std::vector<LangFile> kFiles = {
             { "str_array_en.str", translate_strings },   /* menus */
             { "gm_module_tbl.farc", translate_names },   /* module names */
             { "gm_customize_item_tbl.farc", translate_names },
@@ -595,16 +642,23 @@ extern "C" void diva_mods_init(const char* root, const char* rom)
             { "spr_rslt_menu.farc", translate_buttons },
             { "spr_sel_pv.farc", translate_buttons },
             { "spr_cmn_info.farc", translate_buttons },  /* screen titles */
-            { "spr_gam_pv700.farc", translate_board },   /* tutorial blackboard */
-            { "spr_gam_pv741.farc", translate_board },   /* ... and the EXTREME one */
         };
-        const size_t kAll = sizeof kFiles / sizeof kFiles[0], nfiles = lang == 1 ? kAll : kAll - 2;
+        if (lang == 1) {
+            kFiles.push_back({ "spr_gam_pv700.farc", translate_board });   /* tutorial blackboard */
+            kFiles.push_back({ "spr_gam_pv741.farc", translate_board });   /* ... and the EXTREME one */
+        }
+        if (!lang_line((const char*)lg.txt, lg.size, "letters").empty()) {
+            kFiles.push_back({ "spr_fnt_24.farc", translate_font });
+            kFiles.push_back({ "fontmap_fnm.farc", translate_letters });
+        }
+        const size_t nfiles = kFiles.size();
         s_lang_code = lg.code;
         const std::string cache = dir + "\\.cache", sigf = cache + "\\lang_" + lg.code + ".sig";
         auto out_of = [&](const LangFile& lf) { return cache + "\\" + lg.code + "_" + lf.entry; };
         uint32_t hash = 2166136261u;   /* FNV-1a of the translation: rebuilt when it changes */
         for (unsigned i = 0; i < lg.size; i++) hash = (hash ^ lg.txt[i]) * 16777619u;
         for (unsigned i = 0; i < g_buttons_size; i++) hash = (hash ^ g_buttons[i]) * 16777619u;
+        for (unsigned i = 0; i < g_font_size; i++) hash = (hash ^ g_font[i]) * 16777619u;
         if (lang == 1) for (unsigned i = 0; i < g_tutorial_fr_size; i++) hash = (hash ^ g_tutorial_fr[i]) * 16777619u;
         WIN32_FILE_ATTRIBUTE_DATA a;
         char key[64];
@@ -615,9 +669,8 @@ extern "C" void diva_mods_init(const char* root, const char* rom)
         if (FILE* f = fopen(sigf.c_str(), "rb")) { char b[64] = {}; old.assign(b, fread(b, 1, sizeof b - 1, f)); fclose(f); }
         bool fresh = old == key;
         for (size_t i = 0; i < nfiles; i++) fresh = fresh && is_file(out_of(kFiles[i]));
-        bool built[kAll] = {};
-        if (fresh) for (bool& x : built) x = true;
-        else {
+        std::vector<char> built(nfiles, fresh);
+        if (!fresh) {
             Psarc p;
             CreateDirectoryA(dir.c_str(), nullptr);
             CreateDirectoryA(cache.c_str(), nullptr);

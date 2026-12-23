@@ -21,6 +21,7 @@
 #include <stdlib.h>
 #include <string.h>
 #include <wchar.h>
+#include <map>
 #include <string>
 #include <vector>
 #include <algorithm>
@@ -208,13 +209,48 @@ static void apply_display(HWND game)
  * Menu model
  * ---------------------------------------------------------------------- */
 
-#include "menu_lang.h"
+#include "lang.h"
+static std::wstring lang_wide(const char* s, size_t n)
+{
+    std::wstring w(MultiByteToWideChar(CP_UTF8, 0, s, (int)n, nullptr, 0), 0);
+    MultiByteToWideChar(CP_UTF8, 0, s, (int)n, w.data(), (int)w.size());
+    return w;
+}
+/* The "<prefix><key><TAB>text" lines of language n (1..), key -> text. */
+static std::map<std::wstring, std::wstring> lang_lines(int n, const std::string& prefix)
+{
+    std::map<std::wstring, std::wstring> m;
+    if (n < 1 || n > (int)g_lang_count) return m;
+    const std::string all((const char*)g_langs[n - 1].txt, g_langs[n - 1].size);
+    for (size_t a = 0; a < all.size();) {
+        size_t b = all.find('\n', a);
+        if (b == std::string::npos) b = all.size();
+        const size_t e = b > a && all[b - 1] == '\r' ? b - 1 : b, tab = all.find('\t', a);
+        if (tab < e && !all.compare(a, prefix.size(), prefix))
+            m[lang_wide(&all[a + prefix.size()], tab - a - prefix.size())] = lang_wide(all.data() + tab + 1, e - tab - 1);
+        a = b + 1;
+    }
+    return m;
+}
 /* A text of this menu in the player's language (settings.ini Language). */
 const wchar_t* diva_tr(const wchar_t* en)
 {
-    if (en && s_opt.language >= 1 && s_opt.language <= 9)
-        for (auto& e : k_menu_lang) if (!wcscmp(e.en, en)) return e.tr[s_opt.language - 1];
-    return en;
+    /* all read once: the game's threads ask too, and keep what they get */
+    static const auto s_tr = [] {
+        std::vector<std::map<std::wstring, std::wstring>> v(1);
+        for (int n = 1; n <= (int)g_lang_count; n++) v.push_back(lang_lines(n, "menu."));
+        return v;
+    }();
+    if (!en || s_opt.language < 1 || s_opt.language >= (int)s_tr.size()) return en;
+    const auto& m = s_tr[s_opt.language];
+    const auto t = m.find(en);
+    return t == m.end() ? en : t->second.c_str();
+}
+static std::vector<std::wstring> lang_names()
+{
+    std::vector<std::wstring> v = { L"English" };
+    for (int n = 1; n <= (int)g_lang_count; n++) v.push_back(lang_lines(n, "name")[L""]);
+    return v;
 }
 
 enum RowKind { R_CHOICE, R_KEY, R_ACTION };
@@ -497,7 +533,7 @@ static void build_model(void)
     }});
     s_tabs.push_back({ L"Game", 1, {
         { L"Frame rate", R_CHOICE, &s_opt.fps60, { L"30 fps (original)", L"60 fps", L"120 fps (experimental)" }, 0, 0, L"120: a 120 Hz screen, or VSync Smooth", false, ID_RATE },
-        { L"Language", R_CHOICE, &s_opt.language, { L"English", L"Français", L"Español", L"Deutsch", L"Italiano", L"Português", L"Nederlands", L"Русский", L"日本語", L"繁體中文" }, 0, 0,
+        { L"Language", R_CHOICE, &s_opt.language, lang_names(), 0, 0,
           L"The game's menus (not the songs or the lyrics). Applies the next time the game starts", false, ID_LANG, true },
         { L"Pause in background", R_CHOICE, &s_opt.pause_bg, { L"Off", L"On" }, 0, 0, L"Pause while another window has the focus", false, ID_PAUSE },
         { L"Skip start-up logos", R_CHOICE, &s_opt.skip_logos, { L"Off", L"On" }, 0, 0, L"SEGA and Crypton logos (the opening movie: press Start). Applies the next time the game starts", false, ID_LOGOS, true },
@@ -1503,6 +1539,7 @@ extern "C" void diva_options_menu_init(void)
     if (vs && *vs == '0') s_opt.vsync = 0;
     else if (vs && *vs == '2') s_opt.vsync = 2;
     apply_runtime();
+    if (s_opt.language > (int)g_lang_count) s_opt.language = 0;   /* a newer version's settings.ini */
     build_model();
 
     g_rsx_key_hook = key_hook;
