@@ -1,0 +1,2418 @@
+# Hatsune Miku: Project DIVA F 2nd - Norwegian menus (Language option, F1 menu).
+# One line per string: game string id, a tab, the text. "\n" is a new line.
+# Song names, lyrics and character names are left to the game.
+# "name": as listed in the F1 menu. "menu.<English>": the F1 menu itself. "button.<English>": the pictures of tools/make_buttons.py.
+# Skins (gm_customize_skin_tbl.farc).
+name	Norsk
+100000	Spill rytmespillet.
+100001	Vær sammen med figuren på rommet.
+100002	Kjøp moduler og gjenstander.
+100003	Lag dine egne videoer og notebaner.
+100004	Se AR-konserter og ta bilder.
+100005	Se konserter og ta bilder.
+100006	Last ned og del data.
+100007	Se rekordene dine.
+100008	Endre innstillingene i spillet.
+100009	Spill opplæringen.
+100010	Til rytmespillet.
+100011	Til spillet med Edits.
+100012	Velg en sang.
+100013	Velg en sang.
+100014	Velg en sang.
+100015	Velg type tilkobling.
+100019	Velg et alternativ.
+100020	Velg et spor.
+100021	Still inn tempo (BPM) og taktart.
+100022	Velg en modul til videoen.
+100023	Velg en scene til videoen.
+100024	Velg en Edit.
+100025	Velg en eksempel-Edit.
+100026	Del og last ned Edits.
+100030	Del og last ned Edits.
+100033	Del og last ned Edits.
+100046	Ta bilder med figurene.
+100048	Se konserter.
+100049	Still inn bakgrunn og positurer.
+200000	: Tilbake
+200001	: Tilbake
+200002	: OK
+200003	: Flytt   : OK   : Tilbake
+200004	: Flytt   : OK   : Tilbake
+200005	: Flytt   : Roter   : Zoom   : Nullstill rotasjon   : OK
+200006	: Flytt   : Roter   : Roter/Zoom   : Nullstill rotasjon   : OK
+200007	: Hjelp   : Flytt   : Nivå   : Bytt side   : Lytt   : Sorter   : OK   : Tilbake   
+200008	: Flytt   : Nivå   : OK   : Tilbake
+200009	: Flytt   : OK   : Tilbake
+200010	: OK   : Tilbake
+200011	: Flytt   : OK   : Lukk
+200012	: Flytt   : OK   : Tilbake
+200013	: Flytt   : Endre   : Lytt   : Lukk
+200014	: Flytt   : OK   : Lukk
+200015	: Flytt   : OK
+200016	: Lukk
+200017	: Hjelp   : Flytt   : Bytt fane   : Bytt side   : OK   : Tilbake
+200018	: Flytt   : Favoritt   : OK   : Tilbake
+200019	: Flytt   : Favoritt   : OK   : Tilbake
+200020	: Rediger lydkilde   : Bytt fane   : Flytt   : Bytt side   : Lytt   : OK   : Tilbake
+200021	: Rediger lydkilde   : Bytt fane   : Flytt   : Bytt side   : Lytt   : OK   : Tilbake
+200022	: Flytt   : OK   : Tilbake
+200023	: Flytt   : Bytt side   : OK   : Tilbake
+200024	: Flytt   : Bytt side   : OK   : Tilbake
+200025	: Flytt   : OK   : Tilbake
+200026	: Flytt   : Hurtigflytting   : Roter   : Forhåndsvis   : OK   : Tilbake
+200027	: Flytt   : Hurtigflytting   : Roter   : Zoom   : Forhåndsvis   : OK   : Tilbake
+200028	: Flytt   : Hurtigflytting   : OK   : Tilbake
+200029	: Flytt   : Hurtigflytting   : Forhåndsvis   : OK   : Tilbake
+200030	: Endre antall   : Flytt   : OK   : Tilbake
+200031	: Flytt   : OK   : Tilbake
+200032	Lagrer... Vent litt.
+200033	: Flytt   : OK   : Tilbake
+200034	: Flytt   : Sportype   : Bytt side   : OK   : Tilbake
+200035	: Hjelp   : Bytt fane   : Flytt   : Bytt side   : Lytt   : OK   : Tilbake
+200036	: Hjelp   : Markørmodus   : OK   : Tilbake
+200037	: Hjelp   : Flytt   : Zoom   : OK   : Tilbake
+200038	: Pause   : Vis hjelp   : Zoom   : Vis ramme   : Tekst av/på
+200039	: Tilbake
+200040	: Flytt   : OK   : Tilbake
+200041	: Vis hjelp   : Tilbake
+200042	: Hjelp   : Vis hjelp   : Bytt figur   : Ta bilde   : Flytt figur   : Roter/Zoom    : Akse/Helling    : Meny   : Nullstill posisjon   : Tilbake
+200043	: Bytt figur   : Flytt   : Flytt menyen   : OK   : Lukk
+200044	: Flytt   : OK   : Tilbake
+200045	: Hjelp   : Flytt   : OK   : Tilbake
+200046	: Flytt   : Nullstill stil   : OK   : Tilbake
+200047	: Flytt   : Bytt figur   : Nullstill stil   : OK   : Tilbake
+200048	: Flytt   : Hurtigflytting   : Roter   : Zoom   : OK   : Tilbake
+200049	: Flytt   : Hurtigflytting   : Roter   : Zoom   : Ta på   : Tilbake
+200050	: Flytt   : Velg   : Tilbake
+200051	: Flytt   : Bytt side   : OK   : Tilbake
+200052	: Hjelp   : Alternativer   : Fullskjerm   : Hurtigflytting   : Flytt   : Velg   : Zoom   : Vis video   : Redigeringsmeny   : OK
+200053	: Hjelp   : Alternativer   : Fullskjerm   : Hurtigflytting   : Flytt   : Velg   : Zoom   : Vis video   : Redigeringsmeny
+200054	: Hjelp   : Alternativer   : Hovedskjerm   : Linjer av/på   : Hurtigflytting   : Flytt   : Velg   : Zoom   : Vis video   : Redigeringsmeny   : OK
+200055	: Hjelp   : Alternativer   : Hovedskjerm   : Linjer av/på   : Hurtigflytting   : Flytt   : Velg   : Zoom   : Vis video   : Redigeringsmeny
+200056	: Flytt   : OK   : Tilbake
+200057	: Bytt fane   : Flytt   : Bytt side   : Lytt   : OK   : Tilbake
+200058	: Hjelp   : Flytt   : BPM/Taktart   : Lytt   : Metronom   : OK   : Tilbake
+200059	: Lytt   : Mål BPM   : Tilbake
+200060	: Flytt   : OK   : Tilbake
+200061	: Flytt   : OK   : Tilbake
+200062	: Still inn   : OK/Tastatur   : Tilbake
+200063	: Velg   : Hurtigflytting   : OK/Bytt farge   : Tilbake
+200064	: Flytt   : Still inn   : OK   : Tilbake
+200065	: Flytt   : Still inn   : OK   : Tilbake
+200066	: Flytt   : Still inn   : OK   : Tilbake
+200067	: Flytt   : Bytt kategori   : Til paletten   : Bytt side   : OK   : Tilbake
+200068	: Flytt   : Bytt kategori   : Rediger palett   : Bytt side   : OK   : Tilbake
+200069	: Hjelp   : Flytt   : Still inn   : Flytt utsikten   : Flytt figur   : OK/Tastatur   : Tilbake
+200070	: Hjelp   : Flytt   : Bytt kategori   : Flytt utsikten   : Zoom   : Lytt   : Til paletten   : Bytt side   : OK   : Tilbake
+200071	: Hjelp   : Flytt   : Bytt kategori   : Flytt utsikten   : Zoom   : Lytt   : Rediger palett   : Bytt side   : OK   : Tilbake
+200072	: Flytt   : Still inn   : Overganger av   : Flytt utsikten   : Zoom   : Lytt   : OK/Tastatur   : Tilbake
+200073	: Flytt   : Bytt kategori   : Flytt utsikten   : Zoom   : Lytt   : Bytt side   : OK   : Tilbake
+200074	: Flytt   : Bytt kategori   : Til paletten   : Bytt side   : OK   : Tilbake
+200075	: Flytt   : Bytt kategori   : Rediger palett   : Bytt side   : OK   : Tilbake
+200076	: Flytt   : Still inn   : Overganger av   : Lytt   : OK/Tastatur   : Tilbake
+200077	: Velg   : Bytt side   : OK   : Tilbake
+200078	: Flytt   : Bytt kategori   : Til paletten   : Bytt side   : OK   : Tilbake
+200079	: Flytt   : Bytt kategori   : Rediger palett   : Bytt side   : OK   : Tilbake
+200080	: Still inn   : Overganger av   : Lytt   : OK/Tastatur   : Tilbake
+200081	: Flytt   : Still inn   : Overganger av   : Lytt   : OK/Tastatur   : Tilbake
+200082	: Flytt   : Bytt kategori   : Flytt utsikten   : Zoom   : Til paletten   : Bytt side   : OK   : Tilbake
+200083	: Flytt   : Bytt kategori   : Flytt utsikten   : Zoom   : Rediger palett   : Bytt side   : OK   : Tilbake
+200084	: Flytt   : Still inn   : Overganger av   : Flytt utsikten   : Zoom   : Lytt   : OK/Tastatur   : Tilbake
+200085	: Flytt   : Bytt kategori   : Til paletten   : Bytt side   : OK   : Tilbake
+200086	: Flytt   : Bytt kategori   : Rediger palett   : Bytt side   : OK   : Tilbake
+200087	: Flytt   : Still inn   : Overganger av   : Lytt   : OK/Tastatur   : Tilbake
+200088	: Flytt   : Bytt kategori   : Bytt side   : OK   : Tilbake
+200089	: Flytt   : Lytt   : Bytt side   : OK   : Tilbake
+200090	: Flytt   : Bytt kategori   : Lytt   : Til paletten   : Bytt side   : OK   : Tilbake
+200091	: Flytt   : Bytt kategori   : Lytt   : Rediger palett   : Bytt side   : OK   : Tilbake
+200092	: Hjelp   : Flytt   : Still inn   /: Flytt kamera   +/: Kamera og fokus   +/: Flytt fokus   : Lytt   : OK/Tastatur   : Tilbake
+200093	: Flytt   : Still inn   : OK   : Tilbake
+200094	: Still inn   : Nullstill   : Bytt mønster   : OK   : Tilbake
+200095	: Flytt   : Bytt kategori   : Lytt   : Til paletten   : Bytt side   : OK   : Tilbake
+200096	: Flytt   : Bytt kategori   : Lytt   : Rediger palett   : Bytt side   : OK   : Tilbake
+200097	: Flytt   : Still inn   : Lytt   : OK/Tastatur   : Tilbake
+200098	: Flytt   : Bytt kategori   : Lytt   : Til paletten   : Bytt side   : OK   : Tilbake
+200099	: Flytt   : Bytt kategori   : Lytt   : Rediger palett   : Bytt side   : OK   : Tilbake
+200100	: Flytt   : Still inn   : Lytt   : OK/Tastatur   : Tilbake
+200101	: Flytt   : Bytt side   : OK   : Tilbake
+200102	: Flytt   : OK   : Tilbake
+200103	: Flytt   : OK   : Tilbake
+200104	: Flytt   : OK   : Tilbake
+200105	: Flytt   : Still inn   : Lytt   : Metronom   : OK/Tastatur   : Tilbake
+200106	: Flytt   : Still inn   : OK   : Tilbake
+200107	: Hjelp   : Flytt   : OK   : Tilbake
+200108	: Flytt   : OK   : Tilbake
+200109	: Flytt   : OK   : Tilbake
+200110	: Flytt   : Hurtigflytting   : OK   : Tilbake
+200111	: Flytt   : OK   : Tilbake
+200112	: Note   : Dobbeltnote   ＋: Lang note   : Scratch   : Dobbeltscratch   ＋: Lenket scratch   : Tilbake
+200113	: Note   : Dobbeltnote   ＋: Lang note   : Flick   : Dobbeltflick   ＋: Lenket flick   : Tilbake
+200114	: Note   +: Lang note   : Scratch   ＋/: Lenket scratch   ＋: Vis video   : Flytt   : Hurtigflytting   : Tilbake
+200115	: Note   +: Lang note   : Flick   ＋/: Lenket flick   ＋: Vis video   : Flytt   : Hurtigflytting   : Tilbake
+200116	: Flytt   : OK   : Tilbake
+200117	: Flytt   : Flytt   : OK   : Tilbake
+200118	: Flytt   : Flytt   : Bytt side   : OK   : Tilbake
+200119	: Posisjon/Bane   : Flytt   : Hurtigflytting   : Redigeringsmeny   : Vis video   : OK   : Tilbake
+200120	: Posisjon/Bane   : Flytt posisjon   +: Finjuster posisjon   : OK   : Tilbake
+200121	: Posisjon/Bane   : Still inn bane   +: Finjuster bane   :Kopier forrige bane   : OK   : Tilbake
+200122	: Flytt   : Hurtigflytting   : OK   : Tilbake
+200123	: Flytt   : Hurtigflytting   : OK   : Tilbake
+200124	: Hjelp   : Flytt   : OK   : Tilbake
+200125	: Flytt   : Hør knappelyd   : OK   : Lukk
+200126	: Flytt   : Hør scratchlyd   : OK   : Lukk
+200127	: Flytt   : Hør flicklyd   : OK   : Lukk
+200128	: Flytt   : Still inn   : Bytt side   : OK   : Lukk
+200129	: Flytt   : OK   : Tilbake
+200130	: Avslutt   : Nullstill posisjon
+200131	: Flytt   : Bytt side   : Lytt   /: Flytt kamera   : OK   : Tilbake
+200132	: Flytt   : Lytt   : Metronom   : OK   : Tilbake
+200133	: Flytt   : Lytt   : Metronom   : OK   : Tilbake
+200134	: Tilbake
+200135	: OK   : Tilbake
+200136	: Hjelp   : Bytt side   : Flytt   : OK   : Tilbake
+200137	: Hjelp   : OK   : Tilbake
+200138	: Flytt   : Bytt side   : OK   : Tilbake
+200139	: Flytt   : OK   : Tilbake
+200140	: Flytt   : Bytt side   : Legg til/Fjern fra rangering   : Last på nytt   : OK   : Tilbake
+200141	: Flytt   : Uke/Totalt   : Bytt side   : OK   : Tilbake
+200142	: Flytt   : OK   : Tilbake
+200143	: Flytt   : Volum   : Lytt   : Standard   : Tilbake
+200144	: Flytt   : Endre   : Standard   : Tilbake
+200145	: Flytt   : Standard   : OK   : Tilbake
+200146	: Lukk   : Fortsett   : Tilbake
+200147	: Fortsett   : Tilbake
+200148	: Hjelp   : Flytt utsikten   : Zoom   : Bytt kamera   : Åpne meny   : Kontaktmodus   : Tilbake
+200149	: Hjelp   : Åpne meny   : Tilbake
+200150	: Flytt   : OK   : Tilbake
+200151	: Flytt   : OK   : Tilbake
+200152	: Tilbake
+200153	: Endre tid   : OK   : Tilbake
+200154	: Alarmtype   : Flytt   : Bytt side   : Lytt   : OK   : Tilbake
+200155	: Hjelp   : Velg/velg bort alle   : Flytt   : Bytt side   : Valgmeny   : Velg/velg bort   : OK   : Tilbake
+200156	: Flytt   : OK   : Tilbake
+200157	: Flytt fritt   : Flytt   : Velg   : Zoom   : Fest   : Tilbake
+200158	: Hjelp   : Flytt   : OK   : Tilbake
+200159	: Flytt   : OK   : Tilbake
+200160	: Flytt   : OK   : Tilbake
+200161	: Bytt spor   : Tilbake
+200162	: Flytt   : Bytt side   : Tilbake
+200163	: Flytt   : OK   : Tilbake
+200164	: Flytt   : Bytt side   : OK   : Tilbake
+200165	: Flytt   : Profilmeny   : OK   : Tilbake
+200166	: Bytt profil   : Endre info   : Tilbake
+200167	: Flytt   : Bytt side   : Tilbake
+200168	: Flytt   : OK   : Tilbake
+200169	: Hjelp   : Bytt fane   : Flytt   : Bytt side   : OK   : Tilbake
+200170	: Flytt   : Bytt side   : OK   : Tilbake
+200171	: Flytt   : Bytt side   : OK   : Tilbake
+200172	: Endre   : Flytt   : Lytt   : OK   : Tilbake
+200173	: Flytt   : Bytt side   : Lytt   : OK   : Tilbake
+200174	: Flytt   : Bytt side   : OK   : Tilbake
+200175	: Flytt   : Bytt side   : OK   : Tilbake
+200176	: Flytt   : OK   : Tilbake
+200177	: Flytt   : OK   : Tilbake
+200178	: Flytt   : Roter   : OK   : Tilbake
+200179	: Flytt   : Roter   : OK   : Tilbake
+200180	: Flytt   : OK   : Tilbake
+200181	: Flytt   : Roter   : OK   : Tilbake
+200182	: Flytt   : OK   : Tilbake
+200183	: Velg gjenstand   : OK   : Tilbake
+200184	: Velg gjenstand   : OK   : Tilbake
+200185	: Flytt posisjon   : Fjern alle   : Plasser/Bytt   : Tilbake
+200186	: Flytt posisjon   : Fjern alle   : Plasser/Bytt   : Tilbake
+200187	: Flytt posisjon   : Fjern alle   : Plasser/Bytt   : Tilbake
+200188	: Flytt   : Hurtigflytting   : Lytt   : OK   : Tilbake
+200189	: Lag miniatyr   : Slett miniatyr   : Tilbake
+200190	: Flytt   : Bytt side   : OK   : Tilbake
+200191	: Hjelp   : Bytt fane   : Flytt   : Bytt side   : Tilbake
+200192	: Flytt   : Bytt side   : OK   : Tilbake
+200193	: Rediger lydkilde   : Bytt fane   : Flytt   : Bytt side   : Lytt   : OK
+200194	: Rediger lydkilde   : Bytt fane   : Flytt   : Bytt side   : Lytt   : OK
+200195	: Bytt figur   : Flytt   : Still inn   : Flytt menyen   : Lukk
+200196	: Vis meny   : Bytt figur   : Flytt   : Still inn   : Flytt menyen   : Lukk
+200197	: Flytt   : OK   : Tilbake
+200198	: Flytt   : Bytt side   : Søk igjen   : Vis detaljer   : OK   : Tilbake
+200199	: Flytt   : Bytt side   : OK   : Tilbake
+200200	: Flytt   : Bytt side   : Søk igjen   : Velg figur   : OK   : Tilbake
+200201	: Flytt   : Bytt side   : Profilmeny   : OK   : Tilbake
+200202	: Flytt   : Endre   : OK   : Tilbake
+200203	: Hjelp   : Flytt utsikten   : Bytt kamera   : Åpne meny   : Kontaktmodus   : Tilbake
+200204	: Flytt   : Bytt side   : Vis detaljer   : OK   : Tilbake
+200205	: Flytt   : Bytt side   : OK   : Tilbake
+200206	: Flytt   : OK   : Tilbake
+200207	: Flytt   : Bytt side   : OK   : Tilbake
+300000	: Hjelp   : Flytt   : Nivå   : Bytt side   : Lytt   : Sorter   : OK   : Tilbake
+300001	: Flytt   : OK   /: Lukk
+300002	: Hjelp   : Flytt   : Bytt fane   : Bytt side   : OK   : Tilbake
+300003	: Rediger lydkilde   : Bytt fane   : Flytt   : Bytt side   : Lytt   : OK   : Tilbake
+300004	: Rediger lydkilde   : Bytt fane   : Flytt   : Bytt side   : Lytt   : OK   : Tilbake
+300005	: Rediger lydkilde   : Bytt fane   : Flytt   : Bytt side   : Lytt   : OK
+300006	: Rediger lydkilde   : Bytt fane   : Flytt   : Bytt side   : Lytt  : OK
+300007	: Flytt   : Hurtigflytting   : Roter   : Forhåndsvis   : OK   : Tilbake
+300008	: Flytt   : Hurtigflytting   : Roter   : Zoom   : Forhåndsvis   : OK   : Tilbake
+300009	: Flytt   : Hurtigflytting   : OK   : Tilbake
+300010	: Flytt   : Hurtigflytting   : Forhåndsvis   : OK   : Tilbake
+300011	: Flytt   : Hurtigflytting   : Roter   : Zoom   : OK   : Tilbake
+300012	: Flytt   : Hurtigflytting   : Roter   : Zoom   : Ta på   : Tilbake
+300013	: Flytt   : Bytt side   : OK   : Tilbake
+300014	: Flytt   : Bytt side   : OK   : Tilbake
+300015	: Flytt   : Bytt side   : OK   : Tilbake
+300016	: Flytt   : Bytt side   : Tilbake
+300017	: Hjelp   : Bytt fane   : Flytt   : Bytt side   : OK   : Tilbake
+300018	: Alarmtype   : Flytt   +/: Flytt raskt   : Lytt   : OK   : Tilbake
+300019	: Hjelp   : Velg/velg bort alle   : Flytt   : Bytt side   : Valgmeny   : Velg/velg bort   : OK   : Tilbake
+300020	: Flytt   : Bytt side   : Tilbake
+300021	: Hjelp   : Flytt   +/: Flytt raskt   : OK   : Tilbake
+300022	: Flytt   +/: Flytt raskt   : OK   : Tilbake
+300023	: Endre   : Flytt   +/: Flytt raskt   : Lytt   : OK   : Tilbake
+300024	: Bytt fane   : Flytt   ＋/: Flytt raskt   : Lytt   : OK   : Tilbake
+300025	: Flytt   +/: Flytt raskt   : OK   : Tilbake
+300026	: Flytt   +/: Flytt raskt   : OK   : Tilbake
+300027	: Vis hjelp   : Hjelp   : Bytt figur   : Ta bilde   : Flytt figur   : Roter/Zoom   : Akse/Helling   : Meny   : Nullstill posisjon   : Tilbake
+300028	: Bytt figur   : Flytt   : Flytt menyen   : OK   : Lukk
+300029	: Flytt   : Bytt side   : Lytt   : OK   : Tilbake
+300030	: Bytt fane   : Flytt   : Bytt side   : Lytt   : OK   : Tilbake
+300031	: Flytt   : Bytt side   : Lytt   /: Flytt kamera   : OK   : Tilbake
+300032	: Flytt   : OK   : Tilbake
+300033	: Velg   : Hurtigflytting   : OK/Bytt farge   : Tilbake
+300034	: Hjelp   : Flytt   : Still inn   : Flytt utsikten   : Flytt figur   : OK/Tastatur   : Tilbake
+300035	: Flytt   : Bytt kategori   : Flytt utsikten   : Zoom   : Lytt   : Bytt side   : OK   : Tilbake
+300036	: Velg   : Bytt side   : OK   : Tilbake
+300037	: Flytt   : Bytt kategori   : Bytt side   : OK   : Tilbake
+300038	: Flytt   : Still inn   : OK   : Tilbake
+300039	: Flytt   : OK   : Tilbake
+300040	: Flytt   : OK   : Tilbake
+300041	: Flytt   : Hurtigflytting   : OK   : Tilbake
+300042	: Flytt   : Hurtigflytting   : Vis video   : OK   : Tilbake
+300043	: Flytt   : Hurtigflytting   : Vis video   : OK   : Tilbake
+300044	: Flytt   : Bytt side   : OK   : Tilbake
+300045	: Flytt   : Bytt side   : OK   : Tilbake
+300046	: Flytt   : Hurtigflytting   : OK   : Tilbake
+300047	: Flytt   : Hurtigflytting   : Flytt   : Bytt side   : OK   : Tilbake
+300048	: Posisjon/Bane   : Flytt   : Hurtigflytting   : Redigeringsmeny   : Vis video   : OK   : Tilbake
+300049	: Flytt   : Hurtigflytting   : OK   : Tilbake
+300050	: Flytt   : Hurtigflytting   : OK   : Tilbake
+300051	: Flytt   : Bytt side   : Still inn   : OK   : Tilbake
+300052	: Flytt   : Hurtigflytting   : OK   : Tilbake
+300053	: Hjelp   : Flytt hånden   : Bakside   : Berør   : Åpne meny   : Tilbake
+300054	: Flytt   : OK   : Tilbake
+300055	: Flytt   : Roter   : OK   : Tilbake
+300056	: Flytt   : Roter   : OK   : Tilbake
+300057	: Flytt   : OK   : Tilbake
+300058	: Flytt   : Roter   : OK   : Tilbake
+300059	: Bytt figur   : Flytt   : Still inn   : Flytt menyen   : OK   : Lukk
+300060	: Vis meny   : Bytt figur   : Flytt   : Still inn   : Flytt menyen   : Lukk
+300061	: Hjelp   : Bytt fane   : Flytt   : Bytt side   : Redigeringsmeny   : OK   : Tilbake
+300062	: Flytt   : Bytt side   : OK   : Tilbake
+1000000	Tilbake til hovedmenyen?
+1000001	Tilbake til DIVA Room?
+1000002	Spille opplæringen?
+1000003	Velg opplæringen\ndu vil spille.
+1000004	Spille denne sangen?
+1000005	Se videoen til\ndenne sangen?
+1000006	Tilbake til sangvalget?
+1000007	Tilbake til tittelskjermen?
+1000008	Tilbake til tittelskjermen?\nData som ikke er lagret, går tapt.
+1000009	Du forlater Edit Mode.\nEndringer som ikke er lagret, går tapt.\nFortsette?
+1000010	Gå til stilmenyen?
+1000012	Spille denne sangen?
+1000020	Avslutte portrettmodus?
+1000021	Forlate fotostudioet?
+1000022	Gå til stilmenyen?
+1000023	Nullstille posisjonen?
+1000024	Slette denne innstillingen?
+1000025	Avslutte minispillet?
+1000026	Spille en gang til?
+1000027	Kjøpe\n"%s"\nfor %d Diva Points?
+1000028	Takk for kjøpet!
+1000029	Du har for få Diva Points!
+1000030	Det er ingen skins\ntil salgs akkurat nå.
+1000031	Tilbake til portrettmodus?
+1000032	Tilbake til fotostudioet?
+1000034	Tilbake til Live Studio?
+1000035	[Utvalgt sang]\n\nSanger i regnbuefarger er\n"utvalgte". Klar dem for å få\nflere Diva Points enn vanlig.\nBonusen gis bare én gang!
+1000037	Ingen Edits. Går tilbake\ntil rytmespillets meny.
+1000038	Det er ingen data å redigere.
+1000039	Legg til som favoritt
+1000040	Gi nytt navn
+1000041	Slett favoritt
+1000042	Endre rekkefølge
+1000043	Endre navn?
+1000044	Slette favoritten?
+1000045	Endre rekkefølge?
+1000046	Legge til som favoritt?
+1000047	Lagt til som favoritt.
+1000048	Favoritten kunne ikke legges til.
+1000049	Gå til butikken?
+1000050	Denne modulen kan ikke bære gjenstander.
+1000051	Modulen kan ikke brukes i DIVA Room.
+1000052	Fjerne alle gjenstander?
+1000053	Teksten kunne ikke skrives inn.
+1000054	Tilbake til stilmenyen?
+1000055	Det er ingen data å laste inn.
+1000056	Tilbake til redigeringen?
+1000057	Laste inn denne favoritten?
+1000058	Erstatte denne favoritten?
+1000059	Andre figurers favoritter\nkan ikke lastes inn.
+1000060	Er allerede favoritt.
+1000061	Angre endringene?
+1000062	Legge til i paletten?
+1000063	Gi palett nytt navn
+1000064	Slett palett
+1000065	Gi paletten nytt navn?
+1000066	Slette paletten?
+1000067	Opprette nye systemdata for\n"Hatsune Miku: Project DIVA F 2nd"?
+1000068	Spillet kan lagre automatisk.\nVil du slå det på?\n\n* Du kan endre dette senere i menyen Annet.\n* Edit Mode lagrer ikke automatisk.
+1000071	For lite plass til videoen. Bytt moduler.
+1000072	Bruke den forrige modulen?
+1000073	Bruke den anbefalte modulen?
+1000074	Bruke standardmodulen?
+1000075	Angre endringene?
+1000076	Du har ikke denne tittelen ennå.
+1000077	Profilen er låst og kan ikke slettes.
+1000078	Slette denne profilen?
+1000081	På noen tv-er må bildets størrelse\njusteres. Pass på at hele den røde\nrammen er synlig på skjermen.\nInnstillingen finnes også i menyen Annet.
+1000082	Se hva som kan låses opp?
+1000085	Den nye sangen "%s"\ner nå klar.
+1000086	Du kan nå spille opplæringen "%s".
+1000087	Modulen "%s"\ner nå i butikken!
+1000088	Gjenstanden "%s"\ner nå i butikken!
+1000089	Du kan nå besøke DIVA Room: %s.
+1000090	Romtemaet "%s"\ner nå i butikken.
+1000091	Møbelet "%s"\ner nå i butikken.
+1000092	Romgjenstanden "%s"\ner nå i butikken.
+1000093	Gaven "%s"\ner nå i butikken.
+1000094	Sangen "%s"\ner nå i Live Studio.
+1000096	Skinnet "%s"\ner nå i butikken.
+1000097	Du har fått tittelen\n"%s".
+1000105	Lagret.
+1000110	Systemdata er slettet. Cross-Save og\nautolagring er slått av. Lagre dataene under\n"Lagre" i menyen "Annet"\nfor å slå dem på igjen.
+1000112	Kan ikke lagre: de tre nødvendige plassene\ntil systemdata ble ikke opprettet.
+1000113	Sjekker lagrede data...
+1000114	Sporet ble ikke funnet. Det fjernes fra listen.
+1000118	Ingen lagrede data funnet.
+1100009	Tilbake
+1100048	Disse dataene er slettet.
+1100049	Lagre Edit
+1100050	Slett Edit
+1100051	Slett
+1100052	Data kunne ikke hentes.
+1100053	(Slettet)
+1100064	Sletter Edit...
+1100065	Editen kunne\nikke slettes.
+1100067	Editen er\nslettet.
+1100068	Systemdata må lagres. Fortsette?
+1100124	Systemdata lagres. Fortsette?
+1100138	Slette disse dataene?
+1100139	Overskrive data?
+1100140	Teksten kunne ikke skrives inn.
+1100141	Sangen er for stor\ntil å importeres.
+1100142	For lite plass!
+1200000	Kopiere den siste\nposisjonen?
+1200001	Nullstille\nkameraets vinkel?
+1200002	Animasjonens innstillinger\nendres også.
+1200003	Animasjoner kan ikke slettes når\nfiguren holder et instrument.
+1200004	Animasjoner kan ikke kopieres når\nfiguren holder et instrument.
+1200005	Animasjoner kan ikke flyttes når\nfiguren holder et instrument.
+1200006	Animasjoner kan ikke redigeres\nnår figuren holder et instrument.
+1200007	Animasjoner kan ikke velges når\nfiguren holder et instrument.
+1200008	Velg hvor Editen skal kopieres.
+1200009	Editen er lastet inn.
+1200010	Kunne ikke kopieres.
+1200011	Kopiering avbrutt.
+1200012	Kunne ikke lastes inn.
+1200013	Innlasting avbrutt.
+1200014	Kunne ikke slettes.
+1200015	Sletting avbrutt.
+1200016	Det er satt et passord.\nSkriv passordet.\nTrykk på  for å avbryte\nog gå til menyen.
+1200017	Feil passord!\nTrykk på  for å avbryte\nog gå til menyen.
+1200018	Feil passord!\nGår til redigeringsmenyen.
+1200019	Det er satt et passord.\nSkriv passordet.\nTrykk på  for å avbryte\nog gå til innstillingene.
+1200020	Feil passord!\nTrykk på  for å avbryte\nog gå til innstillingene.
+1200021	Feil passord!\nGår til innstillingene.
+1200022	Riktig passord
+1200023	 starter sangen.\nTrykk på  i takt:\netter 30 sekunder vises\ngjennomsnittlig BPM.
+1200024	Notene etter denne takten slettes,\nog inntasting i sanntid starter.\nHvis BPM er feil, kan sangen og\nnotene komme i utakt.\nMerk: endringer i sanntid kan ikke\nangres med "Angre"\ni redigeringsmenyen.
+1200025	Notene i sløyfen slettes,\nog inntasting i sanntid starter.\nHvis BPM er feil, kan sangen og\nnotene komme i utakt.\nMerk: endringer i sanntid kan ikke\nangres med "Angre"\ni redigeringsmenyen.
+1200026	Ikke plass til\nflere noter.
+1200027	Det er ikke plass til flere\nTechnical Zones. Slett en først.
+1200028	En Technical Zone kan ikke plasseres\nher: den er for nær en annen.
+1200030	Noen data er erstattet fordi de\nnødvendige delene ikke er kjøpt ennå.
+1200031	Det er ikke plass til videoen.\nVelg en annen modul eller scene.
+1200032	Ingen data funnet.
+1200033	Sløyfen er for kort.
+1200034	Angi startpunktet.
+1200035	Angi sluttpunktet.
+1200036	Angi området.
+1200037	Endre lengden.
+1200038	Ikke plass til mer sangtekst.
+1200039	Videoen er for stor. Gjør den mindre.
+1200040	Alle Edit-data som ikke er\nlagret, overskrives. Fortsette?
+1200041	Bare eksisterende noter\nsettes inn. Fortsette?
+1200042	Det er ingen sløyfe. Trykk på \nfor å stille den inn i menyen.
+1200043	Sløyfen er for kort. Den må\nvære minst en fjerdedelsnote.
+1200044	Velg redigeringsmodus\nDu kan redigere det samme i begge modusene.
+1200045	Velg et område og trykk på .
+1200046	Velg et område\nog trykk på .
+1200052	Miniatyren overskrives.\nFortsette?
+1200053	Miniatyren er laget. Du ser\nden under "Sanginformasjon"\ni innstillingene.
+1200054	Miniatyren slettes. Fortsette?
+1200055	Angi området som skal endres.
+1200056	Det er ikke plass til triolen\nher. Velg et annet sted.
+1200057	Noten kan ikke slettes.\n\nEndre notene rundt slik at det er\nhøyst 4 slag mellom notene\npå lenkelinjen, og prøv igjen.
+1200058	Lydkilde
+1200059	Ingen informasjon om lydkilden. Skriv\nden inn i redigeringens innstillinger.
+1200060	Sangen i Editen er\nerstattet fordi du ikke\nhar sporet som trengs.
+1200061	Ekte høyde
+1200062	Samme høyde
+1200063	: Sett inn note
+1200064	: Tilbake
+1300002	Om opplåsingslisten.
+1300003	Om spillet med Edits.
+1300008	Om figurenes ønsker.
+1300010	Om kontakten med figurene.
+1300016	Om redigeringens\nhovedskjerm.
+1300017	Om enkel modus.
+1300018	Om Mikudayo.
+1300019	Om stiler.
+1300020	Om å plassere figurer.
+1300021	Om animasjoner.
+1300022	Om kameraer.
+1300023	Om noter.
+1300024	Om redigeringens\ninnstillinger.
+1300026	Om portretter.
+1300027	Om fotostudioet.
+1300028	Om sangvalget.
+1300030	Om Live Studio.
+1400000	Innrede rommet på nytt?
+1400001	Gå til stilmenyen?
+1400002	Se hendelser?
+1400003	Velge en gave?
+1400004	Se listen over hendelser?
+1400005	Gå til %s?
+1400006	Bruke %s?
+1400007	Gå til butikken?
+1400008	Gå til butikken?
+1400009	Gi bort %s?\nTil: %s
+1400010	Forlate innstillingene for %s?
+1400011	Endre innstillingene for %s?
+1400012	Vil du spille et spill?
+1400013	Du er allerede på dette rommet.
+1400014	Du kan ikke gå inn her ennå.
+1400015	Du kan ikke bruke denne duppeditten ennå.
+1400016	Fjerne alle gjenstander\nfra gulvet?
+1400017	Fjerne alle gjenstander\nfra hyllen?
+1400018	Fjerne alle gjenstander\nfra veggen?
+1400019	Du har allerede 22 gjenstander.\nDet er ikke plass til flere.
+1400020	Bildet vises nå på skjermen.
+1400021	Kunne ikke lastes inn. Velg et JPG-\neller PNG-bilde på 256x256 til\n1920x1080 piksler, høyst 10 MB.
+1400022	Kunne ikke lastes inn.
+1400023	Oppfylle ønsket?
+1400024	Det er kanskje ikke rett tidspunkt for en gave...
+1400025	figuren
+1500000	Slå av tv-en?
+1500001	Slette spillelisten?
+1500002	Slette sporet?
+1500003	Starte avspilling?
+1500006	Avbryt
+1500007	For lite plass. Gjør\nplass i spillelisten.
+1600000	Kunne ikke lastes inn. Velg et JPG-\neller PNG-bilde på 256x256 til\n1920x1080 piksler, høyst 10 MB.
+1600001	Kunne ikke lastes inn.
+1600002	Velge en ny bakgrunn?
+1600004	2D-bilder
+1600005	Nullstill bakgrunn
+1600006	Bildet kunne ikke lagres.\nFrigjør litt plass.
+1600007	Bildet kunne ikke lagres.
+1700000	En annen brukers lagrede data kan ikke brukes.
+1700001	For lite ledig plass.
+1700007	Slutte å lagre?
+1700008	Slutte å laste inn?
+1700009	Slutte å slette?
+1700010	Kunne ikke lagres.\nSlutte å lagre?
+1700011	Kunne ikke lastes inn.\nSlutte å laste inn?
+1700012	Kunne ikke slettes.\nSlutte å slette?
+1700013	%s\nkunne ikke lagres.\nSlutte å lagre?
+1700014	%s\nkunne ikke lastes inn.\nSlutte å laste inn?
+1800000	Spillet blir installert.\nDet kreves minst %lldMB\nledig plass. Fortsette?
+1800001	Avbryte installasjonen?
+1800002	Installasjonen er ferdig.
+1800003	Avbryter installasjonen. Vent litt.
+1800004	Installerer. Ikke slå av PlayStation®3.
+1800005	Ca. %d minutter igjen...
+1800006	Ca. %d sekunder igjen...
+1800007	Spillet kunne ikke installeres.
+1800008	Spillet er allerede installert.
+2000000	Volum for knappelyder\n\ni rytmespillet.
+2000001	Volum for\n\nbakgrunnsmusikk.
+2000002	Volum for lydeffekter.
+2000006	Tilpass notene til\n\ntv-ens forsinkelse.
+2000007	Om sangen skal høres når du\n\nbommer på en note (MISS).
+2000008	Hvor følsom scratch er.
+2000009	Hvor følsom flick er.
+2000011	Slå automatisk\n\nlagring av eller på.
+2000012	Lagre fremgangen din.
+2000013	★Last inn lagring
+2000014	★Slett lagring
+2000015	Til tittelskjermen.
+2000016	Tilpass notene til tv-ens\n\nforsinkelse. Gjelder bare\n\nspillet med Edits.
+2000017	Still inn bildets størrelse.
+2000018	3D i videoer og\n\nLive Studio.
+2000019	Dybden i 3D-bildet.
+2000020	Hvor langt 3D-bildet\n\nstikker ut.
+2000021	3D i videoer og Live\n\nStudio. Krever en 3D-tv.
+2000022	Dybden i 3D-bildet.\n\nKrever en 3D-tv.
+2000023	Hvor langt 3D-bildet stikker\n\nut. Krever en 3D-tv.
+2000024	Spillinnstillinger og\n\nsangtekst: japansk\n\nromaji eller engelsk.
+2000025	Lydinnstillinger.
+2000026	Skjerminnstillinger.
+2000027	Juster når notene skal\n\ntreffes i rytmespillet.
+2000028	Installer spilldata\n\npå PlayStation®3.
+2000030	Still inn det sikre området.
+2000031	Starte justeringen?
+2000032	Tre noter glir sakte over skjermen.\n\nTrykk på  når hver av dem når målet.
+2000033	Rytmespillets forsinkelse er beregnet. Hvis\ndu traff alle tre notene, bør det stemme.
+2000034	Juster knappene
+2000035	Prøv igjen
+2000036	Bruk
+2000037	Volum når Chance\n\nTime lykkes.
+2000038	Styring av scratch i\n\nrytmespillet. "Spak":\n\nvenstre og høyre spak.
+2000041	Sangtekst: engelsk\n\noversettelse eller japansk\n\ntekst i romaji. Noen sanger\n\nhar ingen oversettelse.
+2100011	Fjern alle
+2100012	BAD/MISS teller som
+2100013	SAFE: du mister ingen
+2100014	energi, men får
+2100015	"SO CLOSE".
+2100016	Når energien når 0,
+2100017	fyller gjenstanden den
+2100018	til 100 % én gang.
+2100020	Det blir lettere å
+2100021	treffe COOL, GOOD
+2100022	og SAFE.
+2100024	Dobbeltnoter og
+2100025	dobbeltstjerner
+2100026	vises ikke lenger.
+2100028	Dobbeltnoter og
+2100029	dobbeltstjerner
+2100030	vises ikke lenger.
+2100032	☆-noter kan treffes
+2100033	med ///.
+2100036	☆-noter kan treffes
+2100037	med /.
+2100040	Notene dukker opp
+2100041	senere enn vanlig.
+2100044	GOOD og SAFE koster
+2100045	energi, og måleren
+2100046	fylles bare til
+2100047	halvparten.
+2100048	Notene beveger seg
+2100049	raskere enn vanlig.
+2100052	Noter og mål er
+2100053	mindre enn vanlig.
+2100056	Notene kommer fra
+2100057	tilfeldige sider.
+2100060	Fjerner alle valgte
+2100061	gjenstander.
+2200000	Last ned Edits\n\nfra rangeringen.
+3000201	Denne menyen viser moduler og gjenstander\ndu kan låse opp i rytmespillet.
+3000202	Betingelser "per sang" oppfylles ved å\nspille den valgte sangen. "Felles"\nbetingelser teller i alle sanger du spiller.
+3000203	Et hvitt navn betyr at gjenstanden er låst opp.\nFor grå navn vises betingelsene når du merker dem.
+3000204	Når du låser opp en gjenstand, ser du\nbetingelsene for dem over og under. Oppfyll\ndem for å kunne kjøpe gjenstanden i butikken!
+3000301	I menyen for Edits kan du spille alle Edits du har lastet\nned eller laget. Slett dem du ikke trenger, i Edit Mode.
+3000302	Gi en Edit et hjerte for å gjøre den til\nfavoritt! Velg en Edit og trykk på .
+3000303	Fanen "Favoritter" viser bare sangene du har merket.
+3000401	Her kan du bytte figurenes moduler og\nrytmespillets skin. Ta en tur innom\nbutikken også: der er det massevis av klær!
+3000402	Moduler velges for hver figur, og i rollemenyen kan\ndu bytte om på figurene. Når de er låst opp, kan du\nogså bruke modulene som anbefales til sangen!
+3000403	I noen sanger opptrer det gjester. Når betingelsene\ner oppfylt, kan du bytte moduler på dem også.
+3000404	Velg moduler og gjenstander og ha det gøy!\n nullstiller stilen. I modulmenyen kan du\nlagre og laste inn favorittstilene dine.
+3000701	I DIVA Room bor Miku og vennene hennes.
+3000702	Trykk på  for å åpne rommets meny.\nUnder "Innredning" kan du bytte romtema\nog plassere møbler og gjenstander.
+3000703	Noen gjenstander på rommet vekker figurens\ninteresse. Listen over slike hendelser\nfinnes i menyen under "Hendelser".
+3000704	Under "Gaver" kan du gi figuren noe! Reaksjonen\navhenger av figuren, hva du gir og hvor mange ganger.
+3000705	Under "Duppeditter" finnes\ngjenstander med spesielle funksjoner.
+3000706	En figur i riktig godt humør kan ha et ønske.\nHvis det er et spesielt ikon over hodet, går\ndu til kontaktmodus for å se hva det er!
+3000707	Når du oppfyller et ønske, vokser\nvennskapet, så lytt godt etter!
+3000801	En figur i riktig godt humør kan ha et\nønske. Hvis det vises et spesielt ikon, går\ndu til kontaktmodus for å se hva det er!
+3000802	Når du oppfyller et ønske, vokser\nvennskapet, så lytt godt etter!
+3000901	Under "Innredning" kan du gjøre rommet akkurat slik du\nvil! Velg en gjenstand og trykk på  for å plassere den!
+3000902	"Bytt sett" bytter alle møblene på en gang.\nUten møbler virker det selvsagt ikke!
+3000903	Velg et sted og trykk på . Du kan også bytte\nut og fjerne gjenstander. Slipp fantasien løs!
+3001101	Skal vi høre på litt musikk?\nVelg et spor og spill det!
+3001102	En spilleliste er ditt eget album. Velg "Ny\nspilleliste" for å legge den til i listen til venstre.
+3001103	Velg en spilleliste med : i menyen\nkan du redigere den, gi den nytt navn,\nendre rekkefølge eller slette den.
+3001104	Velg å redigere og så "Legg til" for å legge\ntil en sang. Det kan være en sang med video\ni spillet eller en MP3 fra systemets lager.
+3001105	I listen til høyre endrer du rekkefølge og sletter\nspor. Når "Brukt" når 100 %, er det ikke plass til\nmer. Plassen deles av alle spillelistene.
+3001106	Legg til spor og lytt! Du kan blande og gjenta.\nSett "Rom" til "ON", så spilles listen i DIVA Room.
+3001201	Vil du se en video? Velg\nen og spill den av!
+3001202	Du kan også lage spillelister med videoer og\nse favorittene om og om igjen. Velg "Ny\nspilleliste" for å legge den til til venstre.
+3001203	Velg en spilleliste med : i menyen\nkan du redigere den, gi den nytt navn,\nendre rekkefølge eller slette den.
+3001204	Velg å redigere og så "Legg til" for å legge\ntil en sang fra "Hatsune Miku: Project DIVA F\n2nd". I menyen til høyre endrer du stil,\nbonusscene og rekkefølge eller sletter sangen.
+3001205	"Bonusscene" bestemmer om bonusscenen\nvises. Alle spillelistene kan til sammen\nikke overstige 100 % øverst til høyre.
+3001206	Spill av den nye spillelisten! Du kan blande og\ngjenta. Modulene er de samme som i rytmespillet.\nRetningsknappene bytter sang, og START avslutter.
+3001301	Her kan du se bilder og introfilmen i fullskjerm.
+3001302	Trykk på  for å åpne menyen. Du kan\nvise bildet på skjermen på rommet eller\nvelge bilder til innlastingsskjermene.
+3001303	 legger bildet til på innlastingsskjermene eller fjerner\ndet. Du kan også vise det på skjermen i DIVA Room.
+3001304	Du kan også vise egne bilder:\nvelg dem fra systemets lager.
+3001305	Bildet må være 256x256 til 1920x1080, høyst\n10 MB, i JPEG eller PNG. Progressiv JPEG og\nlinjeflettet PNG virker ikke. Beklager!
+3001401	Nå skal du lage din egen Edit til rytmespillet! Du\nlager videoen selv og plasserer knappenoter og ☆.
+3001402	Først det grunnleggende. Velg "Lag ny" og så\nenkel modus (perfekt for nybegynnere!) eller\nnormal modus (for dem med mer erfaring!).
+3001403	Som musikk kan du bruke en sang fra\nrytmespillet eller en MP3 fra systemets\nlager. Se under fanene Video Track og MP3.
+3001404	Still så inn BPM og taktart. For\nrytmespillets sanger stemmer verdiene\nallerede. For MP3 må du stille dem inn selv.
+3001405	Velg så en scene til videoen. Ta det\nmed ro! BPM, taktart, moduler og scene\nkan endres senere under redigeringen.
+3001406	Nå moduler og gjenstander. En Edit kan ha høyst\ntre figurer. Er stilen klar? Da kan vi begynne!
+3001407	Dette er redigeringsskjermen. Den er delt i\nlinjer med ulike innstillinger. Opp og ned velger\nlinje, venstre og høyre flytter tidslinjen.
+3001408	På tidslinjen stiller du inn figurenes plassering,\nanimasjoner og mimikk og styrer kameraet. Du kan\nogså bytte bakgrunn og legge til effekter og tekst.
+3001409	På linjen "Noter" stiller du inn rytmespillets noter\nog tidspunktet deres, samt Chance Time og Technical\nZone. Det kan ikke være noter i første takt.
+3001410	Under redigeringen kan du forhåndsvise videoen,\nse hele eller prøvespille. Sjekk ofte, og ta\ndet skritt for skritt. Sett i gang!
+3001501	Her stiller du inn BPM og taktart! BPM er\nantall slag i minuttet, altså sangens tempo.\nSkriv det inn selv, eller la spillet måle det.
+3001502	For å måle BPM starter du sangen med \nog trykker på  i takt med musikken.
+3001601	I Edit Mode plasserer du blokker og ikoner\npå tidslinjen: de blir til videoen og\nnotene. Velg en linje til venstre og begynn.
+3001602	Opp og ned bytter linje, venstre og høyre flytter\nden røde streken i tid. Høyre spak zoomer.
+3001603	Zoom ut for å se alt. Da blir blokkene grå og kan\nikke velges. Zoom inn igjen for å redigere videre.
+3001604	Videoen redigeres på linjene for\nfigurer, scene, effekter og sangtekst.
+3001605	Velg en figurlinje (1P, 2P...) for å se\ndetaljene, for eksempel animasjoner og mimikk.
+3001606	 åpner menyen for den valgte linjen. Velg et ikon\neller en blokk for å endre innstillinger eller lengde.
+3001607	På linjen "Noter" lager du rytmespillets\nbane. "Sett inn noter" bestemmer tiden\nog "Plasser noter" stedet på skjermen.
+3001608	Øverst til høyre ser du hvor mye plass\nvideoen og notene tar. Ikke gå over grensen!
+3001610	Trykk på  for å forhåndsvise videoen. Ikoner og blokker\nslettes i redigeringsmenyen, som åpnes med . "Angre"\ntar tilbake endringer, men vær forsiktig når du sletter.
+3001611	Trykk på START på hovedskjermen for\nå åpne innstillingene. Der kan du\nlagre, bytte moduler og prøvespille.
+3001701	I enkel modus er det grunnleggende allerede\npå plass! Flytt den røde streken til venstre\nog høyre. Tidslinjen har allerede blokker og\nikoner, så prøv ulike animasjoner og scener.
+3001702	Hver del har sin egen meny der du endrer innstillinger,\nblokkens lengde og mer. Lag videoen på din egen måte!
+3001703	På linjen "Noter" lager du rytmespillets\nbane. "Sett inn noter" og "Plasser noter"\nbestemmer når og hvor notene vises.
+3001704	Når du har blitt vant til det, kan du\nvelge i innstillingene hvilke linjer\nsom vises. Lag nå en fantastisk video!
+3001801	Modulen Mikudayo er spesiell. Gjenstandene\nhennes kan ikke endres, og hun kan ikke\nholde noe. Velg en annen modul i stilmenyen.
+3001901	Her tar du av og på gjenstander som hatter og briller.\nDet finnes gjenstander til hode, ansikt, bryst og rygg.
+3001902	Figurens stil velges under "Stil" i innstillingene.\nStill først inn modulene på stillinjen, ellers\nvises de ikke i forhåndsvisningen.
+3002001	Denne linjen bestemmer hvor figuren står,\nhvor høyt oppe og hvilken vei den ser.
+3002002	Angi en start- og en sluttposisjon for å flytte\nfiguren. Hvis de er like, blir figuren stående.
+3002101	Velg en animasjon i listen for å bevege\nfiguren. Du kan stille inn hastighet og\nstartpunkt og slå overganger av eller på.
+3002201	Her stiller du inn kameraets posisjon og fokus,\nog under "Still inn" banen. Kameraet følger\npunktene i blokken. En blokk kan ha seks punkter.
+3002301	Trykk to ganger på en knapp for en dobbeltnote. Hold den\nog trykk en retning for en lang note. Høyre spak setter\ninn en ☆-note, som også kan være dobbel eller lenket.
+3002302	"Posisjon" bestemmer hvor noten er. For å\nstille inn banen velger du "Bane" og trykker\npå : da kan du velge en som passer.
+3002401	I innstillingene kan du prøvespille og lagre Editen\ndin. Der er det mange andre innstillinger også.
+3002402	Under "Vis tidslinje" kan du skjule linjer du ikke\nbruker, på hovedskjermen. Da blir det lettere å redigere.
+3002403	Under "Sanginformasjon" skriver du tittel,\nskaper og kommentar og endrer nivå. Skaperen\nvises i spillet med Edits og på nettet.
+3002404	Under "Passord" ser du passordet ditt. Når du\ndeler en Edit, kan ingen endre den uten passordet.
+3002405	Passordet settes automatisk, men det\ngår an å spille Editen uten det.
+3002406	"Importer musikkdata" henter notene fra\nen annen Edit som du har lastet ned.
+3002407	Edits lagres IKKE automatisk! Lagre før du\navslutter, ellers forsvinner alt! Husk det!
+3002701	Klar for fotografering! Flytt figurene\nmed retningsknappene, roter med høyre\nspak og zoom med venstre.  bytter figur.
+3002702	Trykk på  for å åpne menyen. Her velger du\npositur, mimikk og mer. Når alt er klart, tar\n bildet. Favorittinnstillinger kan lagres!
+3002703	I bildeinnstillingene bytter du bakgrunn.\nDet kan være et bilde fra spillet eller\nen fil fra lageret på PlayStation®3.
+3002704	Bildet må være 256x256 til 1920x1080, høyst\n10 MB, i JPEG eller PNG. Progressiv JPEG og\nlinjeflettet PNG virker ikke. Beklager!
+3002705	For å laste inn et bilde kreves det minst\n16 MB ledig plass på PlayStation®3, ok?
+3100101	Velkommen til rytmespillet! Her er det grunnleggende!\nVelg en sang og et nivå i listen. Under "Stil" velger\ndu figurenes moduler og spillebanens skin!
+3100103	Klapp figuren på hodet, så vokser hjerteballongen, men\nikke la den sprekke! Hvis den sprekker, eller hvis du\nberører feil sted, blir figuren sint. Pass på!
+3100104	Hvis du gjør det bra, kan figuren gå inn i "Fever"! Det\ner sjelden lurt å prikke, men under Fever er alt lov!
+3100105	Under Fever sprekker ikke hjerteballongen, så prikk i vei\ntil tiden er ute! Øv på kontakten og bli venn med alle!
+3101101	Velkommen til rytmespillet! Her er det grunnleggende!\nVelg en sang og et nivå i listen. Under "Stil" velger\ndu figurenes moduler og spillebanens skin!
+3101102	Et viktig tips! Noen tv-er viser bildet med\nforsinkelse, og da må knappenes tidspunkt justeres.\nHvis noe føles feil, prøv å stille det inn.
+3101103	Åpne pausemenyen i rytmespillet, velg "Valg"\nog så "Juster knappene". Det samme finnes i\nspillvalgene i menyen Annet, fra hovedmenyen.
+3101104	Trykk på  i DIVA Room for å gå til kontaktmodus!\nDer ser du figuren på nært hold. Venstre spak\nflytter hånden, og  berører figuren.
+3101105	Klapp figuren på hodet, så vokser hjerteballongen, men\nikke la den sprekke! Hvis den sprekker, eller hvis du\nberører feil sted, blir figuren sint. Pass på!
+3101106	Hvis du gjør det bra, kan figuren gå inn i "Fever"! Det\ner sjelden lurt å prikke, men under Fever er alt lov!
+3101107	Under Fever sprekker ikke hjerteballongen, så prikk i vei\ntil tiden er ute! Øv på kontakten og bli venn med alle!
+3101108	Se favorittene dine på konsert! Velg et spor\ni listen. Du kan også lage en spilleliste og\nbytte figurenes moduler i stilmenyen.
+3101109	Sving lysstavene med høyre spak og få fart på publikum!
+3101110	 og  bytter kamera, og retningsknappene flytter\nfokus. Venstre spak flytter kameraet, og  og  zoomer.
+3101111	Sett kameraene på auto, så bytter de av seg\nselv. Merk: da kan du ikke flytte kameraet med\nvenstre spak eller endre fokus med knappene.
+3101112	Et spesielt tips som du bare finner her! Gjør\net dobbeltflick på den siste ☆-noten i Chance\nTime for å se videoen uten bonusscenen!
+3110101	I "Hatsune Miku: Project DIVA F 2nd" kan de fleste\nsangene ha engelsk tekst! Den er lett å slå på.
+3110102	Åpne "Annet" i hovedmenyen og sett "Sangtekst"\ntil "English". Teksten vises også i Live Studio.
+3110106	Den oversatte teksten finnes også i Live Studio! Åpne\nmenyen "Annet" og sett "Sangtekst" til "English".
+6000000	Ja
+6000001	Nei
+6000010	Vis
+6000011	Skjul
+6000012	Innstillinger
+6000013	Endre lengde
+6000014	Avslutt
+6000015	Manuelt
+6000016	Maler
+6000017	Ingen
+6000018	Nivå
+6000020	Skriv tekst
+6000021	Velg palett
+6000022	Velg munnbevegelse
+6000023	Velg hånd
+6000024	Velg mimikk
+6000025	Bytt effekt
+6000026	Bytt toning
+6000027	INTET NAVN
+6000028	Skriv en kommentar.
+6000029	INGEN DATA
+6000030	Skriv passord
+6000031	Du kan skrive en kommentar.
+6000032	Still inn Chance Time
+6000033	Still inn Technical Zone
+6010000	Valg
+6010001	Andre menyer
+6010002	Knappelyder
+6010003	Musikk
+6010004	Lydeffekter
+6010005	Stjernestyring
+6010006	Juster knappene
+6010007	Sang ved bom
+6010008	Autolagring
+6010009	Lagre
+6010010	★Last inn lagring
+6010011	★Slett lagring
+6010012	Til tittelskjermen
+6010013	Valg 1
+6010014	Valg 2
+6010015	Justering for Edits
+6010016	Skjermstørrelse
+6010018	3D-dybde
+6010019	3D-fremspring
+6010020	Installer spillet
+6010021	Musikkvolum
+6010022	Knappevolum
+6010023	Effektvolum
+6010024	Juster knappene
+6010025	Justering for Edits
+6010026	Still inn 3D-dybde
+6010027	Still inn 3D-fremspring
+6010028	Volum i Chance Time
+6010029	Scratchfølsomhet
+6010030	Nullstill 3D
+6010031	Skjerm
+6010033	Begge
+6010034	Uten sang
+6010035	Med sang
+6010036	Lav
+6010037	Mid.
+6010038	Høy
+6010039	Spillvalg
+6010040	Lydvalg
+6010041	Tv-valg
+6010042	Enkel justering
+6010043	Edits fra forrige spill
+6010047	Juster igjen
+6010048	Bruk
+6010049	Spak
+6010050	Auto
+6010051	Manuelt
+6010052	Flickfølsomhet
+6010053	Sikkert område
+6010054	Guide
+6010055	Rytmespill
+6010056	Hovedmeny
+6010057	Sangtekst
+6010058	Japansk romaji
+6020000	Mikus rom
+6020001	Rins rom
+6020002	Lens rom
+6020003	Lukas rom
+6020004	Kaitos rom
+6020005	Meikos rom
+6020006	Gjesterom
+6020007	(Du er her)
+6020008	Innredning
+6020009	Stil
+6020010	Hendelser
+6020011	Gaver
+6020012	Duppeditter
+6020013	Hendelsesliste
+6020014	Vennskap
+6020015	Bytt rom
+6020016	Vekkerklokke
+6020017	Eggeklokke
+6020018	Jukeboks
+6020019	Tv
+6020020	Konsoll
+6020021	Galleri
+6020022	Romtemaer
+6020023	Møbler
+6020024	Tilbehør
+6020025	Butikk
+6020026	Bord
+6020027	Stoler
+6020028	Hyller
+6020029	Senger
+6020030	Møbelsett
+6020031	Skjermer
+6020032	Til gulvet
+6020033	Til hyllen
+6020034	Til veggen
+6020035	Endre
+6020036	Gaver - mat
+6020037	Gaver - annet
+6020038	Butikk
+6020039	: vennskapet er nå nivå 1.
+6020040	: vennskapet er nå nivå 2.
+6020041	: vennskapet er nå nivå 3.
+6020042	: vennskapet er nå nivå 4.
+6020043	: vennskapet er nå nivå 5.
+6020044	: vennskapet er på topp!
+6020045	Du har ikke sett\ndenne hendelsen ennå.
+6020046	Bytt sett
+6020047	Elektronisk
+6020048	Klokke
+6020049	Fuglesang
+6020050	Plasser gjenstander
+6030000	Velg spilleliste
+6030001	Ny spilleliste
+6030002	Legg til
+6030003	Liste
+6030004	Spillelistens navn
+6030005	Brukt
+6030006	Rekkefølge
+6030007	Bonusscene
+6030008	Slett
+6030009	På skjermen på rommet
+6030010	Fjern fra rommet
+6030011	Velg alle
+6030012	Nullstill bilder
+6030013	Innlasting
+6030014	Fjern fra rommet
+6030015	Eget bilde
+6030016	Nullstill skjermen
+6030024	Detaljer
+6030025	Slett
+6030027	Størrelse
+6040001	Bland
+6050000	Stilmeny
+6050002	Bland
+6050003	Ingen
+6050004	Endre
+6050005	Velg roller
+6050006	Video
+6050007	Last inn favoritt
+6050008	Rediger favoritt
+6050009	Angre endringer
+6050010	Modul
+6050011	Hode
+6050012	Ansikt
+6050013	Bryst
+6050014	Tilbake
+6050015	Velg stil
+6050016	Butikk
+6050017	Figur
+6050018	Ta av
+6050019	Forrige modul
+6050020	Anbefalt
+6050021	Standard
+6050022	Skin
+6050023	Stil %02d
+6050024	Stil
+6050025	Gi stilen et navn.
+6060000	Statistikk
+6060001	Per sang
+6060002	Titler
+6060003	Min profil
+6060005	Kjønn
+6060006	Mann
+6060007	Kvinne
+6060008	Hemmelig
+6060009	Rekordmeny
+6060011	Bursdag
+6060015	Tittel
+6060016	Skriv tekst
+6060017	Favorittsang
+6060018	Modul
+6060019	Figur
+6060020	Låst
+6060021	Låst
+6060023	Slett
+6060024	Profil
+6060025	Profilliste
+6060026	Skriv kommentar
+6060027	Kallenavn
+6060028	Kommentar
+6060029	Velg favorittsang
+6070000	Moduler/Gjenstander
+6070001	Gaver
+6070002	Romgjenstander
+6070003	Til hodet
+6070004	Til ansiktet
+6070005	Til brystet
+6070006	Til ryggen
+6080001	Lag
+6080004	Klargjør\nsystemdata.
+6080008	Nivå:
+6080010	(Tom)
+6080011	Plassen er tom. Den kan ikke lastes inn.\n Lagre her hvis du starter et nytt spill.
+6080012	Systemdata
+6080019	Systemdata%d
+6090000	Knapp
+6090001	Lang
+6090002	Dobbel
+6090005	Lenket
+6090007	Som knapp
+6090008	Som scratch
+6090009	Som flick
+6099000	Hjelp
+6099001	Knappelyder
+6099002	Start
+6100000	Til spillet
+6100001	Til videoen
+6100002	Til sangvalget
+6100003	Til spillelisten
+6100004	Til redigeringen
+6100005	Prøv igjen
+6100006	Valg
+6100007	3D-innstillinger
+6100008	Tilbake
+6110000	Skin
+11000000	Introfilm
+11001001	Introfilm
+11050027	Bakgrunn
+11050030	Rom
+30000000	Vis skygge
+30000001	Velg animasjon
+30000002	Still inn animasjon
+30000003	Velg scene
+30000004	All mimikk
+30000005	Mimikk 1
+30000006	Mimikk 2
+30000007	Velg palett
+30000008	Z-akse
+30000009	BPM og taktart
+30000010	Mål BPM
+30000011	Første scene
+30000012	Velg 2D-bilde
+30000013	Redigeringsmeny
+30000014	Stil
+30000015	Still inn blikk
+30000016	Vis modell
+30000017	Still inn øyelokk
+30000018	Bytt farge
+30000019	Alle animasjoner
+30000020	Hverdag
+30000021	Gjenstander
+30000022	Handling
+30000023	Drama
+30000024	Dans A
+30000025	Dans B
+30000026	Enkeltdanser
+30000027	Instrumenter
+30000028	Alle kameraer
+30000029	Fast kamera
+30000030	Zoomkamera
+30000031	Glidende kamera
+30000032	Følgende kamera
+30000033	Figurkamera
+30000034	Roterende kamera
+30000035	Krankamera
+30000036	Kamerainnstillinger
+30000037	Alle bakgrunner
+30000038	Scene 1
+30000039	Scene 2
+30000040	Scene 3
+30000041	2D-bilder 1
+30000042	2D-bilder 2
+30000043	2D-bilder 3
+30000044	2D-bilder 4
+30000045	2D-bilder 5
+30000046	Sceneinnstillinger
+30000047	Velg effekt
+30000048	Kategori 1
+30000049	Kategori 2
+30000050	Kategori 3
+30000051	Kategori 4
+30000052	Alle posisjoner
+30000053	Faste posisjoner
+30000054	I bevegelse
+30000055	Velg gjenstand
+30000056	Til venstre hånd
+30000057	Til høyre hånd
+30000058	Til begge hender
+30000059	Instrumenter
+30000060	Vis modell
+30000061	Figurens posisjon
+30000062	Still inn mimikk
+30000063	Velg ansiktseffekt
+30000064	Blikk
+30000065	Still inn blunking
+30000066	Venstre hånds positur
+30000067	Høyre hånds positur
+30000068	Venstre hånd
+30000069	Høyre hånd
+30000070	Velg munnform
+30000071	Munnform
+30000072	Still inn rytme
+30000073	Still inn BPM
+30000074	Still inn taktart
+30000075	Still inn noter
+30000076	Noter: sett inn
+30000077	Inntastingsmåte
+30000078	Redigeringsmeny
+30000079	Sett inn markører
+30000080	Sangens start
+30000081	Sangens slutt
+30000082	Plasser markør
+30000083	Still inn Chance Time
+30000084	Still inn Technical Zone
+30000085	Legg til i palett
+30000086	Rediger palett
+30000087	Still inn effekt
+30000088	Still inn toning
+30000089	Vis stil
+30000090	Alle toninger
+30000091	Ton inn
+30000092	Ton ut
+30001000	Behold og gå tilbake
+30001001	Nedre linje (Venstre → Høyre)
+30001002	Nedre linje (Høyre → Venstre)
+30001003	Øvre linje (Venstre → Høyre)
+30001004	Øvre linje (Høyre → Venstre)
+30001005	Frem og tilbake (Fra nede venstre)
+30001006	Frem og tilbake (Fra nede høyre)
+30001007	2x frem og tilbake (Fra nede venstre)
+30001008	2x frem og tilbake (Fra nede høyre)
+30001009	Loddrett linje (Fra oppe venstre)
+30001010	Loddrett linje (Fra oppe høyre)
+30001011	Bue oppover (Venstre → Høyre)
+30001012	Bue oppover (Høyre → Venstre)
+30001013	Bue nedover (Venstre → Høyre)
+30001014	Bue nedover (Høyre → Venstre)
+30001015	Parallellogram 1 (Med klokken)
+30001016	Parallellogram 1 (Mot klokken)
+30001017	Parallellogram 2 (Med klokken)
+30001018	Parallellogram 2 (Mot klokken)
+30001019	Trekant (Med klokken)
+30001020	Trekant (Mot klokken)
+30001021	Liten sirkel (Med klokken)
+30001022	Liten sirkel (Mot klokken)
+30001023	Stor sirkel (Med klokken)
+30001024	Stor sirkel (Mot klokken)
+30002001	Sett inn noter
+30002002	Plasser noter
+30002003	Normal inntasting
+30002004	Trioler
+30002005	Sanntid
+30002006	For å sette inn en scratch
+30002007	berører du denne.
+30002008	Plasser noter
+30002009	på tidslinjen.
+30002010	Fjerdedelstriol
+30002011	Åttedelstriol
+30002012	Grensen for\ntrioler er nådd.
+30002013	: angi
+30002014	triolens område.
+30002015	Fra starten
+30002016	Herfra
+30002017	Bare i sløyfen
+30002018	Posisjon
+30002019	Bane
+30002020	Maler
+30002021	Velg mal
+30002022	Bruk mal
+30003001	Angi området for
+30003002	denne Chance Time.
+30003003	Angi området for
+30003004	denne Technical Zone.
+30003005	Still inn BPM
+30003006	Still inn taktart
+30003008	Taktart
+30003009	Grensen for BPM er nådd.
+30003010	Grensen for taktart er nådd.
+30003011	Videoens slutt
+30003012	Sangens start
+30003013	Plasser markør
+30003014	Sangens start
+30003015	Grensen for\nmarkører er nådd.
+30003016	 plasserer en markør.
+30003017	 - tilbake.
+30003018	 lager miniatyren.
+31000000	Still inn sløyfe
+31000001	Flytt
+31000002	Kopier
+31000003	Lag miniatyr
+31000004	Slett
+31000005	Legg til i palett
+31000006	Rediger palett
+31000007	Blokkfarge
+31000008	Rutenett av/på
+31000009	Forrige markør
+31000010	Neste markør
+31000011	Angre
+31000012	Prøv igjen
+31000013	Flytt
+31000014	Vend loddrett
+31000015	Vend vannrett
+31000016	Flytt område
+31000017	Kopier område
+31000018	Slett område
+31000101	Lag ny
+31000102	Last inn
+31000103	Slett
+31000104	Dupliser
+31000105	Guide
+31000106	Velg redigeringsmodus
+31000107	Du kan redigere det samme i begge modusene.
+31000108	Enkel modus
+31000109	Normal modus
+31000110	Last inn eksempel-Edit
+31000111	Edits fra forrige spill
+32000000	Animasjon
+32000001	Effekt
+32000002	Scene
+32000003	Hastighet
+32000004	Overgang
+32000005	Overgangstid
+32000006	Startpunkt
+32000007	Figurens posisjon
+32000008	Blunking
+32000009	Øyeåpning
+32000010	Blunking på
+32000011	Blunking av
+32000012	Lukk
+32000013	Munnform
+32000014	Håndform
+32000015	Blikkretning
+32000016	Ansiktseffekter
+32000017	Gjenstand
+32000018	Mimikk
+32000019	Vannrett
+32000020	Loddrett
+32000021	Dybde
+32000022	Dreining
+32000023	Retning
+32000024	Kameraposisjon  Posisjon X
+32000025	                Posisjon Y
+32000026	                Posisjon Z
+32000027	Retning         Posisjon X
+32000028	                Posisjon Y
+32000029	                Posisjon Z
+32000030	Ingen
+32000032	Blikk
+32000035	Animasjonsposisjon
+32000036	Video
+32000037	Posisjoner
+32000038	Toning
+32000039	Toningsposisjon
+32000040	Sceneinnstillinger
+33000000	Hovedskjerm
+33000001	Figur
+33000002	Figur: Vis modell
+33000003	Figur: Vis stil
+33000004	Figur: Vis skygge
+33000005	Figur: Plassering
+33000006	Figur: Animasjon
+33000007	Figur: Mimikk
+33000008	Figur: Ansiktseffekt
+33000009	Figur: Blikk
+33000010	Figur: Blunking
+33000011	Figur: Høyre hånd
+33000012	Figur: Venstre hånd
+33000013	Figur: Munnform
+33000014	Figur: Gjenstand
+33000015	Scene
+33000016	Kamera
+33000017	Effekt
+33000018	Toning
+33000019	Sangtekst
+33000020	Rytme
+33000021	Noter
+33000022	Noter: sett inn
+33000023	Noter: Sett inn: Normal
+33000024	Noter: Sett inn: Sanntid
+33000025	Noter: Sett inn: Trioler
+34000000	Fra starten
+34000001	Prøvespill
+34000002	Fra forrige takt
+34000003	Se
+34000004	Se fra starten
+34000005	Fra forrige takt
+34000006	Last inn
+34000007	Lagre
+34000008	Importer musikkdata
+34000009	Vis tidslinje
+34000010	Vis tid/takt automatisk
+34000011	Vis tid
+34000012	Vis takt
+34000013	Navn på min palett
+34000014	Skriv tekst
+34000015	Sangtittel
+34000016	Laget av
+34000017	Lydkilde
+34000018	Skriv kommentar
+34000019	Endre nivå
+34000020	Passord
+34000021	Stil
+34000022	Figurenes høyde av/på
+34000023	Fullskjerm av/på
+34000024	Sanginformasjon
+34000025	Effektinnstillinger
+34000026	Rutenettinnstillinger
+34000027	Avslutt redigering
+34000028	Knappelyd
+34000029	Scratchlyd
+34000030	Flicklyd
+34000031	Prøvespill Editen din.
+34000032	"Fra forrige takt"
+34000033	starter fra forrige takt.
+34000035	SELECT slår visningen
+34000036	av tid/takt av og på.
+34000037	Se Editen din.
+34000038	"Fra forrige takt"
+34000039	spiller av Editen
+34000040	fra forrige takt.
+34000041	SELECT slår visningen
+34000042	av tid/takt av og på.
+34000043	Velg hva som vises
+34000044	på tidslinjen.
+34000045	Skjul ferdige linjer
+34000046	for å få oversikt.
+34000047	Nåværende innstillinger
+34000048	Knappelyd
+34000049	Scratchlyd
+34000050	Flicklyd
+34000051	Importer musikkdata
+34000052	Henter noter og annet
+34000053	fra en annen Edit.
+34000054	("Angre" bringer da
+34000055	ikke den forrige
+34000056	Editen tilbake)
+34000057	Passord
+34000058	Se/endre passord.
+34000059	Sanginformasjon
+34000060	Tittel
+34000061	Skaper
+34000062	Lydkilde
+34000063	Notat
+34000064	Miniatyr
+34000065	Lagrer en Edit.
+34000066	Laster en Edit.
+34000067	Avslutter Edit Mode.
+34000068	Endre passord
+34000069	Knapp
+34000070	Lang
+34000071	Dobbel
+34000072	Scratch
+34000073	Lenket
+34000074	D-stjerne
+34000075	Ingen
+34000076	Som knapp
+34000077	Som scratch
+34000078	Ja
+34000079	Flick
+34000080	Som flick
+34000081	Still inn skin
+35000000	Markør
+35000002	Vis modell
+35000003	Vis stil
+35000004	Vis skygge
+35000005	Figurens posisjon
+35000006	1P Animasjon
+35000007	1P Tilbehør
+35000008	1P Mimikk
+35000009	1P Ansiktseffekt
+35000010	1P Venstre hånd
+35000011	1P Høyre hånd
+35000012	1P Blikk
+35000013	1P Blunking
+35000014	1P Lepper
+35000016	Vis modell
+35000017	Vis stil
+35000018	Vis skygge
+35000019	Figurens posisjon
+35000020	2P Animasjon
+35000021	2P Tilbehør
+35000022	2P Mimikk
+35000023	2P Ansiktseffekt
+35000024	2P Venstre hånd
+35000025	2P Høyre hånd
+35000026	2P Blikk
+35000027	2P Blunking
+35000028	2P Lepper
+35000030	Vis modell
+35000031	Vis stil
+35000032	Vis skygge
+35000033	Figurens posisjon
+35000034	3P Animasjon
+35000035	3P Tilbehør
+35000036	3P Mimikk
+35000037	3P Ansiktseffekt
+35000038	3P Venstre hånd
+35000039	3P Høyre hånd
+35000040	3P Blikk
+35000041	3P Blunking
+35000042	3P Lepper
+35000043	Scene
+35000044	Kamera
+35000045	Toning
+35000046	Effekt
+35000047	Sangtekst
+35000048	Rytme
+35000049	Noter
+35000052	Blunking
+35000053	Vis stil
+35000054	Gjenstander
+35000055	Blikk
+35000056	Animasjon
+35000057	Munnbevegelse
+35000058	Figurens posisjon
+35000059	Vis skygge
+35000060	Ansiktseffekter
+35000061	Vis modell
+35000062	Mimikk
+35000100	▼Figur
+35000101	▲Figur
+36000000	Vis
+36000001	Overgangstid
+36000002	Vis modell
+36000003	Hastighet
+36000004	Startpunkt
+36000005	Overgang
+36000006	Åpne/lukk
+36000007	Blunking
+36000008	Vannrett
+36000009	Loddrett
+36000010	Dybde
+36000011	Dreining
+36000012	Figurenes sirkel
+36000013	Rediger punkt
+36000014	Slett punkt
+36000015	Legg til punkt
+36000016	Velg sted for\ndet nye punktet.
+36000017	Velg et punkt.
+36000018	Kameraets bane
+36000019	Akselerasjon
+36000020	Jevn
+36000021	Myk
+36000022	Kameraets helling
+36000023	Kopier siste posisjon
+36000024	Bildeeffekter
+36000025	Nullstill vinkel
+36000026	Kurve
+36000027	Rett
+36000028	STANDARD
+36000029	Mønster A
+36000030	Mønster B
+36000031	Mønster C
+36000032	Mønster D
+36000033	Kamera
+36000034	Fokus
+36000035	Fokus på figur
+36000036	Figur i fokus
+36000037	Fokus
+36000101	Startpunkt
+36000102	[Fast] Foran/Nær
+36000103	[Fast] Foran/Middels
+36000104	[Fast] Foran/Langt
+36000105	[Fast] Høyre/Nær
+36000106	[Fast] Høyre/Middels
+36000107	[Fast] Høyre/Langt
+36000108	[Fast] Venstre/Nær
+36000109	[Fast] Venstre/Middels
+36000110	[Fast] Venstre/Langt
+36000111	[Zoom] Foran/Langt → Nær
+36000112	[Zoom] Foran/Nær → Langt
+36000113	[Zoom] Høyre/Langt → Nær
+36000114	[Zoom] Høyre/Nær → Langt
+36000115	[Zoom] Venstre/Langt → Nær
+36000116	[Zoom] Venstre/Nær → Langt
+36000117	[Gli] Høyre → Venstre / Nær
+36000118	[Gli] Venstre → Høyre / Nær
+36000119	[Gli] Høyre → Venstre / Langt
+36000120	[Gli] Venstre → Høyre / Langt
+36000121	[Følg] Høyre → Venstre
+36000122	[Følg] Venstre → Høyre
+36000123	[Følg] Opp → Ned
+36000124	[Følg] Ned → Opp
+36000125	[Figur] Skjerm høyre → Figur
+36000126	[Figur] Skjerm venstre → Figur
+36000127	[Figur] Skjerm øverst → Figur
+36000128	[Figur] Figur → Skjerm øverst
+36000129	[Figur] Skjerm høyre → Ansikt
+36000130	[Figur] Skjerm venstre → Ansikt
+36000131	[Figur] Ansikt → Skjerm venstre
+36000132	[Figur] Ansikt → Skjerm høyre
+36000133	[Figur] Skjerm nederst → Ansikt
+36000134	[Figur] Skjerm øverst → Ansikt
+36000135	[Figur] Ansikt → Skjerm øverst
+36000136	[Figur] Ansikt → Skjerm nederst
+36000137	[Roter] Høyre → Midten/Nær → Venstre/Lav
+36000138	[Roter] Høyre → Midten/Nær → Venstre/Middels
+36000139	[Roter] Høyre → Midten/Nær → Venstre/Høy
+36000140	[Roter] Venstre → Midten/Nær → Høyre/Lav
+36000141	[Roter] Venstre → Midten/Nær → Høyre/Middels
+36000142	[Roter] Venstre → Midten/Nær → Høyre/Høy
+36000143	[Roter] Høyre → Midten → Venstre/Lav
+36000144	[Roter] Høyre → Midten → Venstre/Middels
+36000145	[Roter] Høyre → Midten → Venstre/Høy
+36000146	[Roter] Venstre → Midten → Høyre/Lav
+36000147	[Roter] Venstre → Midten → Høyre/Middels
+36000148	[Roter] Venstre → Midten → Høyre/Høy
+36000149	[Runde] Høyre → Runde/Nær
+36000150	[Runde] Høyre → Runde/Middels
+36000151	[Runde] Høyre → Runde/Langt
+36000152	[Runde] Venstre → Runde/Nær
+36000153	[Runde] Venstre → Runde/Middels
+36000154	[Runde] Venstre → Runde/Langt
+36000155	[Kran] Nær/Ned → Opp
+36000156	[Kran] Nær/Opp → Ned
+36000157	[Kran] Langt/Ned → Opp
+36000158	[Kran] Langt/Opp → Ned
+36000159	[Kran] Skjerm øverst → Nær
+36000160	[Kran] Nær → Langt → Opp
+36000161	[Skrå kran] Nede venstre → Nær → Oppe høyre
+36000162	[Skrå kran] Oppe høyre → Nær → Nede venstre
+36000163	[Skrå kran] Nede høyre → Nær → Oppe venstre
+36000164	[Skrå kran] Oppe venstre → Nær → Nede høyre
+36000165	[Skrå kran] Nede venstre → Oppe høyre
+36000166	[Skrå kran] Oppe høyre → Nede venstre
+36000167	[Skrå kran] Nede høyre → Oppe venstre
+36000168	[Skrå kran] Oppe venstre → Nede høyre
+36000201	Rødme 1
+36000202	Rødme 2
+36000203	Rødme 3
+36000204	Rødme 4
+36000205	Tårer 1
+36000206	Tårer 2
+36000207	Dyster
+36000208	Sinne
+36000209	Svettedråpe 1
+36000210	Svettedråpe 2
+36000211	Glimt (venstre øye)
+36000212	Glimt (tenner)
+36000213	Elv av tårer
+36000214	Glimt (høyre øye)
+36000215	Reserve
+36000216	Ansikt
+36000217	Bryst
+36000218	Midje
+36000219	Hode
+36000220	Tilbake
+36000222	Hastighet
+36000223	Still inn sløyfe
+36000224	Slett sløyfe
+36000225	Ikke plass til mer sangtekst.
+36000226	Posisjon og vinkel
+36000227	Bare posisjon
+36000228	Bare vinkel
+36000229	Hvit: Ton inn
+36000230	Hvit: Ton ut
+36000231	Svart: Ton inn
+36000232	Svart: Ton ut
+36000233	Ton inn    Hvit
+36000234	Ton inn    Svart
+36000235	Ton inn    Rød
+36000236	Ton inn    Grønn
+36000237	Ton inn    Blå
+36000238	Ton inn    Gul
+36000239	Ton inn    Rosa
+36000240	Ton inn    Turkis
+36000241	Ton inn    Oransje
+36000242	Ton inn    Lilla
+36000243	Ton ut   Hvit
+36000244	Ton ut   Svart
+36000245	Ton ut   Rød
+36000246	Ton ut   Grønn
+36000247	Ton ut   Blå
+36000248	Ton ut   Gul
+36000249	Ton ut   Rosa
+36000250	Ton ut   Turkis
+36000251	Ton ut   Oransje
+36000252	Ton ut   Lilla
+36000253	Spilletid
+36000254	Startpunkt
+36000255	Startpunkt
+36000256	Effektens posisjon
+36000301	Midten
+36000302	Midt høyre
+36000303	Midt venstre
+36000304	Høyre
+36000305	Venstre
+36000306	Foran midt
+36000307	Foran midt høyre
+36000308	Foran midt venstre
+36000309	Foran høyre
+36000310	Foran venstre
+36000311	Bak midt
+36000312	Bak midt høyre
+36000313	Bak midt venstre
+36000314	Bak høyre
+36000315	Bak venstre
+36000316	Helt bak midt
+36000317	Helt foran midt
+36000318	Helt til høyre
+36000319	Helt til venstre
+36000320	Bak midt → Midten
+36000321	Bak midt → Helt foran midt
+36000322	Midten → Helt foran midt
+36000323	Helt foran midt → Midten
+36000324	Høyre → Venstre
+36000325	Venstre → Høyre
+36000326	Midt høyre → Midt venstre
+36000327	Midt venstre → Midt høyre
+36000328	Høyre → Midten
+36000329	Venstre → Midten
+36000330	Midt høyre → Midten
+36000331	Midt venstre → Midten
+36000332	Høyre → Midt høyre
+36000333	Venstre → Midt venstre
+36000334	Helt bak midt → Helt til høyre
+36000335	Helt bak midt → Helt til venstre
+36000336	Helt til høyre → Helt foran midt
+36000337	Helt til venstre → Helt foran midt
+36000338	Helt foran midt → Helt til høyre
+36000339	Helt foran midt → Helt til venstre
+36000340	Helt til høyre → Helt bak midt
+36000341	Helt til venstre → Helt bak midt
+36000342	Midten → Midt høyre
+36000343	Midten → Midt venstre
+36000344	Bak midt → Midt høyre
+36000345	Bak midt → Midt venstre
+36000346	Helt bak midt → Høyre
+36000347	Helt bak midt → Venstre
+36000348	Bak høyre → Foran høyre
+36000349	Bak venstre → Foran venstre
+36000350	Foran høyre → Bak høyre
+36000351	Foran venstre → Bak venstre
+36000352	Bak midt → Høyre
+36000353	Bak midt → Venstre
+36000354	Høyre → Foran midt
+36000355	Venstre → Foran midt
+36000401	Angi start
+36000402	Angi slutt
+36000403	Kopier siste posisjon
+36000501	Retro
+36000502	Polaroid
+36000503	Myk
+36000504	Livlig
+36000505	Kontrast
+36000506	Mørk
+36000507	Lys
+36000508	Film (rød)
+36000509	Film (blå)
+36000510	Svart-hvitt
+36000511	Sepia
+37000000	Ukjent skaper
+37000001	Ukjent sang
+37000002	%s\ner nå favoritt.
+37000003	%s\ner ikke favoritt nå.
+37100000	Last inn eksempel
+37100001	Skriv passord
+37100002	Ny
+37100004	Takt
+37100011	Takt %d
+40000000	Skal vi ikke innrede på nytt?
+40000001	Får jeg skifte klær?
+40000002	Får jeg bytte kanal?
+40000003	Får jeg bytte musikk?
+40000004	Hei, la oss spille noe!
+40000005	Takk, men det holder for nå.
+40000006	Den igjen? Jeg tror det holder nå.
+40000007	Slutt!
+40000008	Du, nå holder det!
+40000009	Nå får det være nok!
+40000010	Nei, nei, nei!
+40000011	Ikke akkurat nå, ok?
+40000012	Øh...
+40000013	Øh... Kanskje senere.
+40000014	Nei, nei, nei!
+40000015	Åh! Jeg... Jeg har fått nok!
+40000016	Altså, øh...
+40000017	Takk!
+40000018	Hei...
+40000019	Du, du...
+40000020	La oss bli her litt til!
+40000021	Ok?
+40000022	Er det sant!?
+40000023	Supert!
+40000024	Hihi!
+40000025	Vet du...
+40000026	Øh...
+40000027	Jeg vil bare si...
+40000028	La oss alltid være sammen.
+40000029	Lover du?
+40000030	Flott! Fortsett sånn!
+40000031	Perfekt! En gang til!
+40000032	Fortsett sånn! Nå kjører vi!
+40000033	Supert!
+40000034	Vi klarte det!
+40000035	Å nei...
+40000100	Du, la oss innrede på nytt!
+40000101	Jeg vil skifte klær!
+40000102	Kan jeg bytte kanal?
+40000103	La oss høre på noe annet!
+40000104	Hei, la oss spille noe!
+40000105	Ikke nå. Senere, ok?
+40000106	Den igjen? Nei takk.
+40000107	Hallo!
+40000108	Ok, nå holder det!
+40000109	Nå er det slutt!
+40000110	Nei, nei, nei! Stopp!
+40000111	Ok, ok, det holder...
+40000112	Eh...
+40000113	Hm... Kanskje senere, hva?
+40000114	Nei, nei, nei!
+40000115	Altså! ...Hva er det med deg!?
+40000116	Øh...
+40000117	Takk.
+40000118	Hei, hei...
+40000119	Hallooo?
+40000120	La oss leke!
+40000121	Hva?
+40000122	Er det sant!?
+40000123	Du er best!
+40000124	Hihi!
+40000125	Hallo!
+40000126	Øh...
+40000127	Jo...
+40000128	Ikke gå, ok?
+40000129	Lov at du blir!
+40000130	Ja! Fortsett sånn!
+40000131	Kult! Bra jobbet!
+40000132	Ikke verst! Videre!
+40000133	Bra jobbet!
+40000134	Hurra!
+40000135	Oi sann...
+40000200	Skal vi innrede på nytt?
+40000201	Jeg vil ha på meg noe annet.
+40000202	Jeg bytter kanal, ok?
+40000203	Du, la oss bytte musikk!
+40000204	Hei, la oss spille noe!
+40000205	Takk for alt, men det holder for nå.
+40000206	Den igjen? Takk, men... gi deg.
+40000207	Hallo!
+40000208	Oi, oi. Det holder.
+40000209	Og nå kan du slutte.
+40000210	Stopp, stopp, stopp!
+40000211	Ærlig talt...
+40000212	*sukk*
+40000213	Eh... Kom igjen senere.
+40000214	Stopp, stopp, stopp!
+40000215	Hei! ...Hva er det du driver med!?
+40000216	H-Hei...
+40000217	Altså, eh...
+40000218	Takk.
+40000219	Hihi.
+40000220	Der fikk du den!
+40000221	Så, så...
+40000222	Hmf!
+40000223	Takk! Fortsett sånn!
+40000230	Bra! En gang til!
+40000231	Ikke verst! Mer!
+40000232	Ikke verst! Kom igjen!
+40000233	Rått!
+40000234	Imponerende!
+40000235	Du store...
+40000300	Det er nok på tide å innrede på nytt.
+40000301	Får jeg kle om?
+40000302	Får jeg bytte kanal?
+40000303	Jeg vil bytte musikk.
+40000304	Har du lyst til å spille noe?
+40000305	Det var snilt, men det holder for nå.
+40000306	Den igjen? Nå får det holde.
+40000307	Hei, du der!
+40000308	Stopp! Nå holder det.
+40000309	Så, så, ikke for mye.
+40000310	Sånn gjør man ikke!
+40000311	Det er ikke rett tidspunkt...
+40000312	Hmmm...
+40000313	Hmmm... Kanskje senere?
+40000314	Sånn gjør man ikke!
+40000315	Nei! ...Utrolig!
+40000316	Hei, øh...
+40000317	Tusen takk.
+40000318	Hihi.
+40000319	Så...
+40000320	La oss være litt sammen.
+40000321	Ok?
+40000322	Å, du!
+40000323	Det gjør meg så glad!
+40000324	Hihi.
+40000325	Hallo!
+40000326	Hør her...
+40000327	Øh...
+40000328	Vi skal alltid være sammen, ikke sant?
+40000329	Lov meg det!
+40000330	Nydelig! En runde til!
+40000331	Bra! Fortsett sånn!
+40000332	Ikke gi opp!
+40000333	Ja!
+40000334	Godt gjort!
+40000335	Nei...
+40000400	La oss gjøre om litt her inne.
+40000401	Jeg har lyst på andre klær!
+40000402	På tide å bytte kanal.
+40000403	Kan jeg bytte musikk?
+40000404	Ok, la oss spille noe!
+40000405	Takk, men det holder for nå.
+40000406	Den igjen? Takk, men nei takk.
+40000407	Hei, du der!
+40000408	Stopp! Det holder.
+40000409	Det holder!
+40000410	Nok! Alt med måte!
+40000411	Det er ikke rett tidspunkt...
+40000412	Øh...
+40000413	Øh... Stikk innom senere, ok?
+40000414	Nok! Alt med måte!
+40000415	Ok, nok nå. Du er umulig.
+40000416	H-Hei.
+40000417	Øh...
+40000418	Tusen takk.
+40000419	He he he.
+40000420	Hmf!
+40000421	Vær så god.
+40000422	Hmf!
+40000423	Jeg regner med deg!
+40000430	Rått! Kom igjen!
+40000431	Ikke verst! Mer!
+40000432	Hold rytmen! Neste runde!
+40000433	Bra!
+40000434	Ikke verst!
+40000435	Jøss...
+40000500	Rommet trenger noe nytt.
+40000501	Får jeg ta på meg noe annet?
+40000502	Jeg bytter kanal, ok?
+40000503	Får jeg spille en ny sang?
+40000504	Hei, la oss spille noe!
+40000505	Det holder for nå. Kanskje senere?
+40000506	Igjen...? Jeg trenger ikke flere.
+40000507	Hei, da!
+40000508	Ok, det holder!
+40000509	Nå holder det vel?
+40000510	Stopp! Jeg har fått nok!
+40000511	Det passer ikke nå.
+40000512	Gi deg, da...
+40000513	Hm... Kanskje litt senere?
+40000514	Stopp! Jeg har fått nok!
+40000515	Æsj! ...Jeg orker deg ikke nå!
+40000516	Øhm...
+40000517	Takk.
+40000518	Hei...
+40000519	Du... Hør her!
+40000520	La oss kose oss litt!
+40000521	Ok?
+40000522	Hihi!
+40000523	Supert!
+40000524	Hihi!
+40000525	Hallo!
+40000526	Altså, øh...
+40000527	Hør her...
+40000528	Du er alltid ved min side, ikke sant?
+40000529	Lov meg det!
+40000530	Det ser bra ut! Videre!
+40000531	Perfekt! En gang til!
+40000532	Vis hva du kan! Kom igjen!
+40000533	Hurra!
+40000534	Supert!
+40000535	Å jøye meg...
+50000505	Stil
+50000510	Mimikk
+50000522	Animasjon
+50000531	INGEN DATA
+50000533	Rekkefølge
+50000534	Slett
+50000567	Ingen
+51000000	Lysstyrke
+51000001	Fargefilter
+51000002	Vis dato
+51000003	Bildeformat
+51000004	XMB (TM)-bilder
+51000005	2D-bilder
+51000006	Nullstill bakgrunn
+51000007	JPEG (høy kvalitet)
+51000008	JPEG (lav kvalitet)
+60000000	INGEN DATA
+60000002	Systemdata må lagres. Fortsette?
+60001004	Profilliste
+60001018	Tilbake til hovedmenyen?
+60001019	Tilbake til sangvalget?
+60002006	Avbryt
+60006015	Slettet.
+60007004	Slett
+60007010	Bursdag
+60007011	Kjønn
+60007012	Tittel
+60007034	Mann
+60007035	Kvinne
+60007038	Figur
+60008005	Nivå:
+60008305	Du kan skrive en kommentar.
+60008308	Slette denne profilen?
+60010010	Lagrer...
+60010011	Vent litt.
+60020044	Ingenting funnet.
+60020049	Ingen Edits.
+70000000	Stor debut
+70000001	Velkommen til DIVA!
+70000002	Landet EXTREME
+70000003	Første skritt
+70000004	Nybegynner
+70000005	Middels spiller
+70000006	Øvet spiller
+70000007	Proffspiller
+70000008	Min første perfect
+70000009	Mitt idol
+70000010	Vårt idol
+70000011	Alles idol
+70000012	Verdens idol
+70000013	Galaksens idol
+70000014	Universets idol
+70000015	Multiversets idol
+70000016	Regissøren
+70000017	Teknikeren
+70000018	I rampelyset
+70000019	Filmsnobb
+70000020	Første tabbe
+70000021	Så nære på
+70000027	Meikos følge
+70000028	Gruppen presenteres
+70000029	Gal etter gjenstander
+70000030	Ekte spiller
+70000031	Nesten feilfri
+70000032	På hengende håret
+70000033	Endelig SAFE
+70000034	39 GET!
+70000035	Utfordreren
+70000036	Raske reflekser
+70000037	Is i magen
+70000038	Falkeblikk
+70000039	Presisjonsinstrument
+70000040	Prikk til prikk
+70000041	Mester i å låse opp
+70000042	Redigert opptreden
+70000043	Våken redaktør
+70000044	Tommel opp!
+70000045	Unnskyld!
+70000046	Mikus beste venn
+70000047	Rins beste venn
+70000048	Lens beste venn
+70000049	Lukas beste venn
+70000050	Kaitos beste venn
+70000051	Meikos beste venn
+70000052	Komfortsonen
+70000053	Stille etter stormen
+70000054	Alle vil ha oss
+70000055	Klappe kake
+70000056	Musikk og rytme
+70000057	Innredningsmester
+70000058	Lidenskap for mote
+70000059	Gavmild sjel
+70000060	Vel bekomme!
+70000061	God morgen!
+70000062	Lydnerd
+70000063	Filmelsker
+70000064	Kunstkritiker
+70000065	Skarpt blikk
+70000066	Ny redaktør
+70000067	P som i produsent
+70000068	Settliste
+70000069	Fotograf
+70000070	Kjent ansikt
+70000071	Gjengen
+70000072	Mikus garderobe
+70000073	Rins kiste
+70000074	Lens skap
+70000075	Lukas kommode
+70000076	Kaitos klesskap
+70000077	Meikos budoar
+70000078	Modulsamler
+70000079	Stilmester
+70000080	Ny look
+70000081	Modulmester
+70000082	Klesbytte for alle
+70000083	Alle skins
+70000084	Rom med utsikt
+70000085	Møbelelsker
+70000086	Tilbehørsfan
+70000087	Hjerte av gull
+70000088	Arrangør
+70000089	Stort galleri
+70000090	Godt med penger
+70000091	Mikumillionær
+70000092	Spreng banken
+70000093	Luksusliv med Miku
+70000094	En dag i livet
+70000095	DIVA-maraton!
+70000096	Gevinst!
+70000097	Berømt
+70000098	Tittelmester
+70010000	Start spillet.
+70010001	Klar opplæringen.
+70010002	Klar EXTREME-opplæringen.
+70010003	Klar EXTREME-opplæringen
+70010004	Klar alle sanger på EASY.
+70010005	Klar alle på NORMAL.
+70010006	Klar alle sanger på HARD.
+70010007	Klar alle på EXTREME.
+70010008	Klar en sang med PERFECT.
+70010009	PERFECT i alle sanger på
+70010010	PERFECT i alle sanger på
+70010011	PERFECT i alle sanger på
+70010012	PERFECT i 10 sanger på
+70010013	PERFECT i 20 sanger på
+70010014	PERFECT i 30 sanger på
+70010015	PERFECT i alle sanger på
+70010016	Klar hver Chance Time og
+70010017	Klar alle Technical Zones
+70010018	Klar 10 utvalgte sanger.
+70010019	Se videoen til hver sang.
+70010020	Første DROP×OUT.
+70010021	Første SO CLOSE.
+70010022	Klar 100 sanger: Hatsune
+70010023	Klar 100 sanger med
+70010024	Klar 100 sanger med
+70010025	Klar 100 sanger med
+70010026	Klar 100 sanger med Kaito.
+70010027	Klar 100 sanger med Meiko.
+70010028	Bruk hver figur én gang:
+70010029	Spill med hver modul.
+70010030	Spill 500 ganger:
+70010031	Klar med 1 SAFE.
+70010032	Klar 39 ganger med 1 SAFE.
+70010033	Klar en sang med SAFE på
+70010035	Spill med tre på en gang:
+70010036	Klar alt ved hjelp av
+70010037	Klar alt ved hjelp av
+70010038	Klar alt ved hjelp av
+70010039	Klar alt ved hjelp av
+70010040	Klar alt ved hjelp av
+70010041	Lås opp alt i
+70010042	Spill 10 ganger med Edits.
+70010043	Se 10 Edit-videoer.
+70010044	Gjør en sang til favoritt i
+70010045	Besøk alle figurene
+70010046	Få Hatsune Mikus vennskap
+70010047	Få Kagamine Rins vennskap
+70010048	Få Kagamine Lens vennskap
+70010049	Få Megurine Lukas vennskap
+70010050	Få Kaitos vennskap
+70010051	Få Meikos vennskap
+70010052	Start Fever under
+70010053	Snu det dårligste
+70010054	Oppfyll 10 ønsker.
+70010055	Klar "Klappe kake".
+70010056	Klar "Klappe kake" uten
+70010057	Innred på nytt 50 ganger.
+70010058	Bytt modul 10 ganger
+70010059	Gi 50 gaver totalt.
+70010060	Bruk eggeklokken i minst
+70010061	Bruk vekkerklokken og slå av
+70010062	Bruk jukeboksen til ny
+70010063	Se en video på tv-en.
+70010064	Vis et galleribilde på
+70010065	Få 3 900 000 poeng i
+70010066	Lag en Edit.
+70010067	Vær 100 timer i Edit Mode.
+70010070	Last ned en Edit fra
+70010071	Legg til 10 oppføringer i
+70010072	Hatsune Miku: få
+70010073	Kagamine Rin: få
+70010074	Kagamine Len: få
+70010075	Megurine Luka: få
+70010076	Få Kaitos moduler.
+70010077	Få Meikos moduler.
+70010078	Samle 87 moduler.
+70010079	Samle 51: stil,
+70010080	Samle 23 skins.
+70010081	Samle alle moduler.
+70010082	Samle alt: stil,
+70010083	Samle alle skins.
+70010084	Samle alle romtemaer.
+70010085	Samle alle møbler.
+70010086	Samle alt tilbehør.
+70010087	Samle alle gaver.
+70010088	Se alle hendelser.
+70010089	Samle alle galleriets
+70010090	Samle totalt 100,000
+70010091	Samle totalt 1,000,000
+70010092	Samle totalt 10,000,000
+70010093	Samle totalt 99,999,999
+70010094	Spill totalt over
+70010095	Spill totalt over
+70010096	Se rulleteksten.
+70010097	Få 50 titler.
+70010098	Få alle titler.
+70020003	med PERFECT.
+70020009	EASY.
+70020010	NORMAL.
+70020011	HARD.
+70020012	EXTREME.
+70020013	EXTREME.
+70020014	EXTREME.
+70020015	EXTREME.
+70020016	hver sang:
+70020017	Zone og hver sang:
+70020019	hver sang.
+70020022	Miku.
+70020023	Kagamine Rin.
+70020024	Kagamine Len.
+70020025	Megurine Luka.
+70020026	
+70020027	
+70020028	rytmespillet.
+70020030	ganger.
+70020032	
+70020033	siste note.
+70020035	utfordringer.
+70020036	Stealthy Target.
+70020037	Chaos Storm.
+70020038	Overclocker.
+70020039	Cool Perfectionist+.
+70020040	Nanotargetter.
+70020041	opplåsingslisten.
+70020044	spillet med Edits.
+70020045	i DIVA Room.
+70020046	til maks.
+70020047	til maks.
+70020048	til maks.
+70020049	til maks.
+70020050	til maks.
+70020051	til maks.
+70020052	kontakt med
+70020053	humøret.
+70020056	bom.
+70020058	ganger.
+70020060	3 minutter.
+70020061	alarmen.
+70020062	musikk på rommet.
+70020064	skjermen.
+70020065	rulleteksten.
+70020070	rangeringen.
+70020071	profillisten.
+70020072	alle moduler.
+70020073	alle moduler.
+70020074	alle moduler.
+70020075	alle moduler.
+70020079	gjenstander.
+70020082	gjenstander.
+70020089	bilder.
+70020090	Diva Points.
+70020091	Diva Points.
+70020092	Diva Points.
+70020093	Diva Points.
+70020094	24 timer.
+70020095	100 timer.
+70030016	rytmespillet.
+70030017	rytmespillet.
+70030028	
+70030036	
+70030037	
+70030038	
+70030039	
+70030040	
+70030052	figuren.
+70030070	
+80000025	Figur
+80000100	Ta av
+90000000	Klar sangen én gang.
+90000003	Klar sangen 5 ganger.
+90000006	Klar sangen 6 ganger.
+90000009	Klar sangen på HARD.
+90000012	Klar alle på NORMAL.
+90000015	Klar alle sanger på HARD.
+90000018	Klar alle på EXTREME.
+90000021	Få vurderingen GREAT.
+90000024	Tap sangen med
+90000025	DROP×OUT.
+90000027	Klar sangen med de
+90000028	anbefalte modulene.
+90000030	Klar rytmespillet 393
+90000031	ganger, eller Cross-Save.
+90000033	Spill på alle nivåer.
+90000036	Klar 10 Technical Zones.
+90000039	Klar 39 Technical Zones.
+90000042	Få en combo på 100 noter
+90000043	i ett spill.
+90000045	Få en combo på 85 noter
+90000048	Klar en sang med
+90000049	"Cool Perfectionist+"
+90000050	(utfordring).
+90000052	"Stealthy Target"
+90000053	(gjenstand).
+90000055	"Overclocker".
+90000057	Klar en sang med
+90000058	"Chaos Storm".
+90000061	"Nano-targeter"
+90000062	(gjenstand).
+90000063	Klar en sang med
+90000064	"Wind-Up Key"
+90000065	(gjenstand).
+90000067	"Heart".
+90000070	"Mechanical Wings"
+90000071	(stilgjenstand).
+90000073	"Monocle".
+90000076	"Fake Mustache"
+90000077	(gjenstand).
+90000079	"Bird's Nest"
+90000080	(gjenstand).
+90000082	"White Eyepatch"
+90000083	(gjenstand).
+90000085	"White Mask"
+90000086	(gjenstand).
+90000088	"Nekomata Tails"
+90000089	(gjenstand).
+90000090	Klar en sang med
+90000091	"Mini Silk Hat"
+90000092	(gjenstand).
+90000094	"Black Bookbag" eller
+90000095	"Red Bookbag".
+90000096	Klar sangen med en
+90000097	gjenstand til ansiktet.
+90000102	Klar sangen med 0 av enten
+90000103	COOL, GOOD, SAFE,
+90000104	BAD eller MISS.
+90000105	Klar sangen med 12 av enten
+90000108	Klar sangen med 21 av enten
+90000111	Klar sangen med 39 av enten
+90000114	Klar totalt 30 sanger
+90000115	med Hatsune Miku.
+90000117	Klar totalt 35 sanger
+90000120	Klar totalt 40 sanger
+90000123	Klar totalt 45 sanger
+90000126	Klar totalt 50 sanger
+90000130	med Kagamine Rin.
+90000145	med Kagamine Len.
+90000157	med Megurine Luka.
+90000169	med Kaito.
+90000178	med Meiko.
+90000192	Klar totalt
+90000193	3 sanger.
+90000196	5 sanger.
+90000199	2 sanger.
+90000202	9 sanger.
+90000205	10 sanger.
+90000208	8 sanger.
+90000211	11 sanger.
+90000214	14 sanger.
+90000217	20 sanger.
+90000220	17 sanger.
+90000223	24 sanger.
+90000226	25 sanger.
+90000229	23 sanger.
+90000232	26 sanger.
+90000235	29 sanger.
+90000238	35 sanger.
+90000241	32 sanger.
+90000244	39 sanger.
+90000247	42 sanger.
+90000250	38 sanger.
+90000253	50 sanger.
+90000256	55 sanger.
+90000259	60 sanger.
+90000262	65 sanger.
+90000265	70 sanger.
+90000268	75 sanger.
+90000271	80 sanger.
+90000274	85 sanger.
+90000277	90 sanger.
+90000280	95 sanger.
+90000283	100 sanger.
+90000286	105 sanger.
+90000289	110 sanger.
+90000292	115 sanger.
+90000295	120 sanger.
+90000298	125 sanger.
+90000301	130 sanger.
+90000304	135 sanger.
+90000307	140 sanger.
+90000310	145 sanger.
+90000313	150 sanger.
+90000316	155 sanger.
+90000319	160 sanger.
+90000322	165 sanger.
+90000325	170 sanger.
+90000328	175 sanger.
+90000331	180 sanger.
+90000334	185 sanger.
+90000337	190 sanger.
+90000340	195 sanger.
+90000343	200 sanger.
+90000345	Prøv igjen og klar sangen.
+90000348	Prøv igjen 3 ganger
+90000349	og klar sangen.
+90000351	Prøv igjen 4 ganger
+90000352	og klar sangen.
+90000354	Combo på 260 noter i sangen
+90000355	(totalt).
+90000357	Combo på 393 noter i sangen
+90000358	(totalt).
+90000360	Combo på 500 noter i sangen
+90000361	(totalt).
+90000363	Combo på 529 noter i sangen
+90000364	(totalt).
+90000366	Combo på 630 noter i sangen
+90000367	(totalt).
+90000369	Combo på 712 noter i sangen
+90000370	(totalt).
+90000372	Combo på 968 noter i sangen
+90000373	(totalt).
+90000375	Combo på 1000 noter i sangen
+90000376	(totalt).
+90000378	Combo på 3939 noter i sangen
+90000379	(totalt).
+90000381	Nå en samlet poengsum på
+90000382	1,000,000 i denne sangen.
+90000384	Combo på 696 noter i sangen
+90000385	(totalt).
+90000388	2,000,000 i denne sangen.
+90000391	3,000,000 i denne sangen.
+90000394	3,930,000 i denne sangen.
+90000397	6,300,000 i denne sangen.
+90000400	8,150,000 i denne sangen.
+90000402	Klar en sang på HARD.
+90000405	Klar 5 ulike sanger
+90000406	(rytmespillet).
+90000408	Klar 10 ulike sanger
+90000411	Klar 15 ulike sanger
+90000414	Klar 20 ulike sanger
+90000417	Klar 25 ulike sanger
+90000420	Klar 30 ulike sanger
+90000423	Klar 35 ulike sanger
+90000426	Klar totalt 39 sanger
+90000427	med Hatsune Miku.
+90000429	Combo på 815 noter i sangen
+90000430	(totalt).
+90000432	Combo på 556 noter i sangen
+90000433	(totalt).
+90000435	Combo på 860 noter i sangen
+90000436	(totalt).
+menu.Display	Bilde
+menu.Game	Spill
+menu.Controls	Kontroller
+menu.Mods	Modder
+menu.Confirm	Velg
+menu.Back	Tilbake
+menu.◀ ▶ Change	◀ ▶ Endre
+menu.L / R Tabs	L / R Faner
+menu.F1 / Select Close	F1 / Select Lukk
+menu.RESTART	OMSTART
+menu.SOON	SNART
+menu.Press a key...	Trykk på en tast...
+menu.Off	Av
+menu.On	På
+menu.Coming in a later version	Kommer i en senere versjon
+menu.Display mode	Visning
+menu.Windowed	Vindu
+menu.Fullscreen	Fullskjerm
+menu.Window size	Vindusstørrelse
+menu.Size of the window when not in fullscreen	Vinduets størrelse når det ikke er fullskjerm
+menu.Used in windowed mode (fullscreen fills the screen)	Brukes i vindu (fullskjerm fyller skjermen)
+menu.Render resolution	Oppløsning
+menu.720p (original)	720p (original)
+menu.Sharper image and interface	Skarpere bilde og menyer
+menu.Smooth	Jevn
+menu.Smooth: 120 fps on any screen, no tearing. Off: may tear	Jevn: 120 fps på alle skjermer uten rifter. Av: bildet kan få rifter
+menu.FPS counter	FPS-teller
+menu.Texture filtering	Teksturfiltrering
+menu.As the game	Som spillet
+menu.Anisotropic 2x	Anisotropisk 2x
+menu.Anisotropic 4x	Anisotropisk 4x
+menu.Anisotropic 8x	Anisotropisk 8x
+menu.Anisotropic 16x	Anisotropisk 16x
+menu.Sharper textures seen at an angle (floors, stages)	Skarpere teksturer sett på skrå (gulv, scener)
+menu.HD textures	HD-teksturer
+menu.Make HD textures	Lag HD-teksturer
+menu.Button icons	Knappeikoner
+menu.Auto: Xbox icons while an Xbox controller is connected	Auto: Xbox-ikoner når en Xbox-kontroller er tilkoblet
+menu.Aspect ratio	Bildeformat
+menu.16:9 (black bars)	16:9 (svarte felt)
+menu.Stretch	Strekk
+menu.On a screen that is not 16:9	På en skjerm som ikke er 16:9
+menu.Frame rate	Bildefrekvens
+menu.30 fps (original)	30 fps (original)
+menu.120 fps (experimental)	120 fps (eksperimentell)
+menu.120: a 120 Hz screen, or VSync Smooth	120: en 120 Hz-skjerm eller VSync Jevn
+menu.Language	Språk
+menu.The game's menus (not the songs or the lyrics). Applies the next time the game starts	Spillets menyer (ikke sanger og sangtekster). Gjelder neste gang spillet startes
+menu.Pause in background	Pause i bakgrunnen
+menu.Pause while another window has the focus	Pause når et annet vindu er aktivt
+menu.Skip start-up logos	Hopp over startlogoer
+menu.SEGA and Crypton logos (the opening movie: press Start). Applies the next time the game starts	SEGA og Crypton (introfilmen: trykk Start). Gjelder neste gang spillet startes
+menu.Live audience	Konsertpublikum
+menu.Follows you	Følger deg
+menu.Always cheers	Jubler alltid
+menu.Live shows: the audience only waves while you move the right stick (original), or always	Konserter: publikum vinker bare når du beveger høyre spak (original), eller alltid
+menu.Birthday month	Fødselsmåned
+menu.Birthday day	Fødselsdag
+menu.Your birthday, celebrated in the DIVA Room	Bursdagen din, som feires i DIVA Room
+menu.Not set	Ikke angitt
+menu.January	Januar
+menu.February	Februar
+menu.March	Mars
+menu.April	April
+menu.May	Mai
+menu.June	Juni
+menu.July	Juli
+menu.August	August
+menu.September	September
+menu.October	Oktober
+menu.November	November
+menu.December	Desember
+menu.Open the screenshots folder	Åpne mappen med skjermbilder
+menu.F12 saves a screenshot there	F12 lagrer et skjermbilde der
+menu.Open the photos folder	Åpne bildemappen
+menu.Photos taken in the game; your pictures for the Photo Studio	Bilder tatt i spillet; dine egne bilder til fotostudioet
+menu.Unlock everything	Lås opp alt
+menu.Songs, modules, items, skins, DIVA Room, gallery. Your saves are copied first	Sanger, moduler, gjenstander, skins, DIVA Room, galleri. Lagrede data kopieres først
+menu.Press again to unlock everything. There is no way back but the copy of your saves	Trykk igjen for å låse opp alt. Kan bare angres med kopien av de lagrede dataene
+menu.Unlocked. Go back to the Home menu, then save in the game to keep it	Låst opp. Gå til hovedmenyen og lagre i spillet for å beholde det
+menu.Load your save first, then try again (a new game: save it, then load it)	Last inn lagringen din først og prøv igjen (nytt spill: lagre og last inn)
+menu.Nothing was changed: the saves could not be copied (see run.log)	Ingenting ble endret: de lagrede dataene kunne ikke kopieres (se run.log)
+menu.Open the save backups folder	Åpne mappen med sikkerhetskopier
+menu.A copy of your saves at each start (the 5 newest)	En kopi av de lagrede dataene ved hver start (de 5 nyeste)
+menu.Restore a save backup	Gjenopprett en sikkerhetskopi
+menu.No	Nei
+menu.Your saves go back to that copy the next time the game starts (today's are kept)	Kopien gjenopprettes neste gang spillet startes (dagens data beholdes)
+menu.Master volume	Hovedvolum
+menu.Mute in background	Lydløs i bakgrunnen
+menu.Silence while another window has the focus	Ingen lyd når et annet vindu er aktivt
+menu.Controller vibration	Vibrasjon
+menu.0 % turns it off	0 % slår den av
+menu.Triangle	Trekant
+menu.Circle	Sirkel
+menu.Cross	Kryss
+menu.Square	Firkant
+menu.Up	Opp
+menu.Down	Ned
+menu.Left	Venstre
+menu.Right	Høyre
+menu.Keyboard key. Cross / Enter, then press the new key (Esc cancels)	Tast. Kryss / Enter og så den nye tasten (Esc avbryter)
+menu.Reset to defaults	Gjenopprett standard
+menu.Arrows, Z X A S, Q W 1 2, Enter, Tab	Piltaster, Z X A S, Q W 1 2, Enter, Tab
+menu.Applies the next time the game starts. Mods load in name order	Gjelder neste gang spillet startes. Modder lastes etter navn
+menu.No mods yet	Ingen modder ennå
+menu.Put each mod in its own folder in mods (see the README)	Legg hver modd i sin egen mappe i mods (se README)
+menu.Open the mods folder	Åpne moddmappen
+menu.Open the DLC folder	Åpne DLC-mappen
+menu.Put your DLC packages (.pkg) there: installed the next time the game starts	Legg DLC-pakkene (.pkg) der: de installeres neste gang spillet startes
+menu.Open the Edits folder	Åpne Edits-mappen
+menu.Put .divaedit files there to get them in Edit Mode; yours are in "my edits"	Legg .divaedit-filer der for Edit Mode; dine egne er i "my edits"
+menu.LOAD AN EDIT	LAST INN EN EDIT
+menu.SAVE THE EDIT	LAGRE EDITEN
+menu.DELETE AN EDIT	SLETT EN EDIT
+menu.REPLACE THIS EDIT?	ERSTATTE DENNE EDITEN?
+menu.DELETE THIS EDIT?	SLETTE DENNE EDITEN?
+menu.New Edit (slot 	Ny Edit (plass 
+menu.(no name)	(intet navn)
+menu.Replace 	Erstatt 
+menu.No, go back	Nei, gå tilbake
+menu.Yes, replace 	Ja, erstatt 
+menu.Yes, delete 	Ja, slett 
+menu.CHOOSE A PICTURE	VELG ET BILDE
+menu.No picture: put JPG or PNG files in the "photos" folder	Ingen bilder: legg JPG- eller PNG-filer i mappen "photos"
+button.Yes	Ja
+button.No	Nei
+button.Return to Game	Til spillet
+button.Retry	Prøv igjen
+button.Return to Song Select	Til sangvalget
+button.Buy	Kjøp
+button.Cancel	Avbryt
+button.Purchased	Kjøpt
+button.BACK	TILBAKE
+button.RETRY	IGJEN
+button.GRAPH	GRAF
+button.WATCH VIDEO	SE VIDEO
+button.CUSTOMIZE	STIL
+button.UNLOCKABLES	LÅS OPP
+button.PLAY	SPILL
+button.Unlockables	Lås opp
+button.Network	Nettverk
+button.Edit Mode	Edit Mode
+button.Rhythm Game	Rytmespill
+button.Home	Hjem
+button.Customize	Stil
+button.Other	Annet
+button.Shop	Butikk
+button.Alarm Clock	Vekkerklokke
+button.Art Gallery	Galleri
+button.Kitchen Timer	Eggeklokke
+button.Play	Spill
+button.Options	Valg
+button.Records	Rekorder

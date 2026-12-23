@@ -1,0 +1,2418 @@
+# Hatsune Miku: Project DIVA F 2nd - Catalan menus (Language option, F1 menu).
+# One line per string: game string id, a tab, the text. "\n" is a new line.
+# Song names, lyrics and character names are left to the game.
+# "name": as listed in the F1 menu. "menu.<English>": the F1 menu itself. "button.<English>": the pictures of tools/make_buttons.py.
+# Skins (gm_customize_skin_tbl.farc).
+name	Català
+100000	Juga al joc de ritme.
+100001	Passa una estona a l'habitació del personatge.
+100002	Compra mòduls i objectes.
+100003	Crea els teus vídeos i partitures.
+100004	Mira concerts en RA i fes fotos.
+100005	Mira concerts i fes fotos.
+100006	Baixa i comparteix dades.
+100007	Consulta els teus rècords.
+100008	Canvia els ajustos del joc.
+100009	Juga al tutorial.
+100010	Vés al joc de ritme.
+100011	Vés a jugar Edits.
+100012	Tria una cançó.
+100013	Tria una cançó.
+100014	Tria una cançó.
+100015	Tria el tipus de connexió.
+100019	Tria una opció.
+100020	Tria una pista.
+100021	Ajusta el tempo (BPM) i el compàs.
+100022	Tria un mòdul per al vídeo.
+100023	Tria un escenari per al vídeo.
+100024	Tria un Edit.
+100025	Tria un Edit d'exemple.
+100026	Comparteix i baixa Edits.
+100030	Comparteix i baixa Edits.
+100033	Comparteix i baixa Edits.
+100046	Fes fotos amb els personatges.
+100048	Mira concerts.
+100049	Tria el fons i les poses de les fotos.
+200000	: Enrere
+200001	: Enrere
+200002	: D'acord
+200003	: Mou   : D'acord   : Enrere
+200004	: Mou   : D'acord   : Enrere
+200005	: Mou   : Gira   : Zoom   : Reinicia gir   : D'acord
+200006	: Mou   : Gira   : Gira/Zoom   : Reinicia gir   : D'acord
+200007	: Ajuda   : Mou   : Dificultat   : Pàgina   : Escolta   : Ordena   : D'acord   : Enrere   
+200008	: Mou   : Dificultat   : D'acord   : Enrere
+200009	: Mou   : D'acord   : Enrere
+200010	: D'acord   : Enrere
+200011	: Mou   : D'acord   : Tanca
+200012	: Mou   : D'acord   : Enrere
+200013	: Mou   : Canvia   : Escolta   : Tanca
+200014	: Mou   : D'acord   : Tanca
+200015	: Mou   : D'acord
+200016	: Tanca
+200017	: Ajuda   : Mou   : Pestanya   : Pàgina   : D'acord   : Enrere
+200018	: Mou   : Preferit   : D'acord   : Enrere
+200019	: Mou   : Preferit   : D'acord   : Enrere
+200020	: Edita font d'àudio   : Pestanya   : Mou   : Pàgina   : Escolta   : D'acord   : Enrere
+200021	: Edita font d'àudio   : Pestanya   : Mou   : Pàgina   : Escolta   : D'acord   : Enrere
+200022	: Mou   : D'acord   : Enrere
+200023	: Mou   : Pàgina   : D'acord   : Enrere
+200024	: Mou   : Pàgina   : D'acord   : Enrere
+200025	: Mou   : D'acord   : Enrere
+200026	: Mou   : Moviment ràpid   : Gira   : Vista prèvia   : D'acord   : Enrere
+200027	: Mou   : Moviment ràpid   : Gira   : Zoom   : Vista prèvia   : D'acord   : Enrere
+200028	: Mou   : Moviment ràpid   : D'acord   : Enrere
+200029	: Mou   : Moviment ràpid   : Vista prèvia   : D'acord   : Enrere
+200030	: Canvia quantitat   : Mou   : D'acord   : Enrere
+200031	: Mou   : D'acord   : Enrere
+200032	S'està desant... Espera.
+200033	: Mou   : D'acord   : Enrere
+200034	: Mou   : Tipus de pista   : Pàgina   : D'acord   : Enrere
+200035	: Ajuda   : Pestanya   : Mou   : Pàgina   : Escolta   : D'acord   : Enrere
+200036	: Ajuda   : Mode de marcador   : D'acord   : Enrere
+200037	: Ajuda   : Mou   : Zoom   : D'acord   : Enrere
+200038	: Pausa   : Mostra ajuda   : Zoom   : Mostra marc   : Lletra sí/no
+200039	: Enrere
+200040	: Mou   : D'acord   : Enrere
+200041	: Mostra ajuda   : Enrere
+200042	: Ajuda   : Mostra ajuda   : Canvia personatge   : Fes foto   : Mou personatge   : Gira/Zoom    : Eix/Inclinació    : Menú   : Reinicia posició   : Enrere
+200043	: Canvia personatge   : Mou   : Mou el menú   : D'acord   : Tanca
+200044	: Mou   : D'acord   : Enrere
+200045	: Ajuda   : Mou   : D'acord   : Enrere
+200046	: Mou   : Reinicia estil   : D'acord   : Enrere
+200047	: Mou   : Canvia personatge   : Reinicia estil   : D'acord   : Enrere
+200048	: Mou   : Moviment ràpid   : Gira   : Zoom   : D'acord   : Enrere
+200049	: Mou   : Moviment ràpid   : Gira   : Zoom   : Posa   : Enrere
+200050	: Mou   : Tria   : Enrere
+200051	: Mou   : Pàgina   : D'acord   : Enrere
+200052	: Ajuda   : Opcions   : Pantalla completa   : Moviment ràpid   : Mou   : Tria   : Zoom   : Mira vídeo   : Menú d'edició   : D'acord
+200053	: Ajuda   : Opcions   : Pantalla completa   : Moviment ràpid   : Mou   : Tria   : Zoom   : Mira vídeo   : Menú d'edició
+200054	: Ajuda   : Opcions   : Pantalla principal   : Línies sí/no   : Moviment ràpid   : Mou   : Tria   : Zoom   : Mira vídeo   : Menú d'edició   : D'acord
+200055	: Ajuda   : Opcions   : Pantalla principal   : Línies sí/no   : Moviment ràpid   : Mou   : Tria   : Zoom   : Mira vídeo   : Menú d'edició
+200056	: Mou   : D'acord   : Enrere
+200057	: Pestanya   : Mou   : Pàgina   : Escolta   : D'acord   : Enrere
+200058	: Ajuda   : Mou   : BPM/Compàs   : Escolta   : Metrònom   : D'acord   : Enrere
+200059	: Escolta   : Mesura BPM   : Enrere
+200060	: Mou   : D'acord   : Enrere
+200061	: Mou   : D'acord   : Enrere
+200062	: Ajusta   : D'acord/Teclat   : Enrere
+200063	: Tria   : Moviment ràpid   : D'acord/Color   : Enrere
+200064	: Mou   : Ajusta   : D'acord   : Enrere
+200065	: Mou   : Ajusta   : D'acord   : Enrere
+200066	: Mou   : Ajusta   : D'acord   : Enrere
+200067	: Mou   : Categoria   : Desa a la paleta   : Pàgina   : D'acord   : Enrere
+200068	: Mou   : Categoria   : Edita paleta   : Pàgina   : D'acord   : Enrere
+200069	: Ajuda   : Mou   : Ajusta   : Mou la vista   : Mou personatge   : D'acord/Teclat   : Enrere
+200070	: Ajuda   : Mou   : Categoria   : Mou la vista   : Zoom   : Escolta   : Desa a la paleta   : Pàgina   : D'acord   : Enrere
+200071	: Ajuda   : Mou   : Categoria   : Mou la vista   : Zoom   : Escolta   : Edita paleta   : Pàgina   : D'acord   : Enrere
+200072	: Mou   : Ajusta   : Sense transicions   : Mou la vista   : Zoom   : Escolta   : D'acord/Teclat   : Enrere
+200073	: Mou   : Categoria   : Mou la vista   : Zoom   : Escolta   : Pàgina   : D'acord   : Enrere
+200074	: Mou   : Categoria   : Desa a la paleta   : Pàgina   : D'acord   : Enrere
+200075	: Mou   : Categoria   : Edita paleta   : Pàgina   : D'acord   : Enrere
+200076	: Mou   : Ajusta   : Sense transicions   : Escolta   : D'acord/Teclat   : Enrere
+200077	: Tria   : Pàgina   : D'acord   : Enrere
+200078	: Mou   : Categoria   : Desa a la paleta   : Pàgina   : D'acord   : Enrere
+200079	: Mou   : Categoria   : Edita paleta   : Pàgina   : D'acord   : Enrere
+200080	: Ajusta   : Sense transicions   : Escolta   : D'acord/Teclat   : Enrere
+200081	: Mou   : Ajusta   : Sense transicions   : Escolta   : D'acord/Teclat   : Enrere
+200082	: Mou   : Categoria   : Mou la vista   : Zoom   : Desa a la paleta   : Pàgina   : D'acord   : Enrere
+200083	: Mou   : Categoria   : Mou la vista   : Zoom   : Edita paleta   : Pàgina   : D'acord   : Enrere
+200084	: Mou   : Ajusta   : Sense transicions   : Mou la vista   : Zoom   : Escolta   : D'acord/Teclat   : Enrere
+200085	: Mou   : Categoria   : Desa a la paleta   : Pàgina   : D'acord   : Enrere
+200086	: Mou   : Categoria   : Edita paleta   : Pàgina   : D'acord   : Enrere
+200087	: Mou   : Ajusta   : Sense transicions   : Escolta   : D'acord/Teclat   : Enrere
+200088	: Mou   : Categoria   : Pàgina   : D'acord   : Enrere
+200089	: Mou   : Escolta   : Pàgina   : D'acord   : Enrere
+200090	: Mou   : Categoria   : Escolta   : Desa a la paleta   : Pàgina   : D'acord   : Enrere
+200091	: Mou   : Categoria   : Escolta   : Edita paleta   : Pàgina   : D'acord   : Enrere
+200092	: Ajuda   : Mou   : Ajusta   /: Mou càmera   +/: Càmera i focus   +/: Mou focus   : Escolta   : D'acord/Teclat   : Enrere
+200093	: Mou   : Ajusta   : D'acord   : Enrere
+200094	: Ajusta   : Reinicia   : Canvia patró   : D'acord   : Enrere
+200095	: Mou   : Categoria   : Escolta   : Desa a la paleta   : Pàgina   : D'acord   : Enrere
+200096	: Mou   : Categoria   : Escolta   : Edita paleta   : Pàgina   : D'acord   : Enrere
+200097	: Mou   : Ajusta   : Escolta   : D'acord/Teclat   : Enrere
+200098	: Mou   : Categoria   : Escolta   : Desa a la paleta   : Pàgina   : D'acord   : Enrere
+200099	: Mou   : Categoria   : Escolta   : Edita paleta   : Pàgina   : D'acord   : Enrere
+200100	: Mou   : Ajusta   : Escolta   : D'acord/Teclat   : Enrere
+200101	: Mou   : Pàgina   : D'acord   : Enrere
+200102	: Mou   : D'acord   : Enrere
+200103	: Mou   : D'acord   : Enrere
+200104	: Mou   : D'acord   : Enrere
+200105	: Mou   : Ajusta   : Escolta   : Metrònom   : D'acord/Teclat   : Enrere
+200106	: Mou   : Ajusta   : D'acord   : Enrere
+200107	: Ajuda   : Mou   : D'acord   : Enrere
+200108	: Mou   : D'acord   : Enrere
+200109	: Mou   : D'acord   : Enrere
+200110	: Mou   : Moviment ràpid   : D'acord   : Enrere
+200111	: Mou   : D'acord   : Enrere
+200112	: Nota   : Nota doble   ＋: Nota llarga   : Scratch   : Scratch doble   ＋: Scratch enllaçat   : Enrere
+200113	: Nota   : Nota doble   ＋: Nota llarga   : Flick   : Flick doble   ＋: Flick enllaçat   : Enrere
+200114	: Nota   +: Nota llarga   : Scratch   ＋/: Scratch enllaçat   ＋: Mira vídeo   : Mou   : Moviment ràpid   : Enrere
+200115	: Nota   +: Nota llarga   : Flick   ＋/: Flick enllaçat   ＋: Mira vídeo   : Mou   : Moviment ràpid   : Enrere
+200116	: Mou   : D'acord   : Enrere
+200117	: Mou   : Mou   : D'acord   : Enrere
+200118	: Mou   : Mou   : Pàgina   : D'acord   : Enrere
+200119	: Posició/Trajectòria   : Mou   : Moviment ràpid   : Menú d'edició   : Mira vídeo   : D'acord   : Enrere
+200120	: Posició/Trajectòria   : Mou posició   +: Afina posició   : D'acord   : Enrere
+200121	: Posició/Trajectòria   : Ajusta trajectòria   +: Afina trajectòria   :Copia trajectòria anterior   : D'acord   : Enrere
+200122	: Mou   : Moviment ràpid   : D'acord   : Enrere
+200123	: Mou   : Moviment ràpid   : D'acord   : Enrere
+200124	: Ajuda   : Mou   : D'acord   : Enrere
+200125	: Mou   : Escolta botó   : D'acord   : Tanca
+200126	: Mou   : Escolta scratch   : D'acord   : Tanca
+200127	: Mou   : Escolta flick   : D'acord   : Tanca
+200128	: Mou   : Ajusta   : Pàgina   : D'acord   : Tanca
+200129	: Mou   : D'acord   : Enrere
+200130	: Surt   : Reinicia posició
+200131	: Mou   : Pàgina   : Escolta   /: Mou càmera   : D'acord   : Enrere
+200132	: Mou   : Escolta   : Metrònom   : D'acord   : Enrere
+200133	: Mou   : Escolta   : Metrònom   : D'acord   : Enrere
+200134	: Enrere
+200135	: D'acord   : Enrere
+200136	: Ajuda   : Pàgina   : Mou   : D'acord   : Enrere
+200137	: Ajuda   : D'acord   : Enrere
+200138	: Mou   : Pàgina   : D'acord   : Enrere
+200139	: Mou   : D'acord   : Enrere
+200140	: Mou   : Pàgina   : Afegeix/treu del rànquing   : Recarrega   : D'acord   : Enrere
+200141	: Mou   : Setmana/Total   : Pàgina   : D'acord   : Enrere
+200142	: Mou   : D'acord   : Enrere
+200143	: Mou   : Volum   : Escolta   : Per defecte   : Enrere
+200144	: Mou   : Canvia   : Per defecte   : Enrere
+200145	: Mou   : Per defecte   : D'acord   : Enrere
+200146	: Tanca   : Continua   : Enrere
+200147	: Continua   : Enrere
+200148	: Ajuda   : Mou la vista   : Zoom   : Canvia càmera   : Obre menú   : Mode contacte   : Enrere
+200149	: Ajuda   : Obre menú   : Enrere
+200150	: Mou   : D'acord   : Enrere
+200151	: Mou   : D'acord   : Enrere
+200152	: Enrere
+200153	: Canvia hora   : D'acord   : Enrere
+200154	: Tipus d'alarma   : Mou   : Pàgina   : Escolta   : D'acord   : Enrere
+200155	: Ajuda   : Marca/desmarca tot   : Mou   : Pàgina   : Menú de selecció   : Marca/desmarca   : D'acord   : Enrere
+200156	: Mou   : D'acord   : Enrere
+200157	: Mou lliurement   : Mou   : Tria   : Zoom   : Enganxa   : Enrere
+200158	: Ajuda   : Mou   : D'acord   : Enrere
+200159	: Mou   : D'acord   : Enrere
+200160	: Mou   : D'acord   : Enrere
+200161	: Canvia pista   : Enrere
+200162	: Mou   : Pàgina   : Enrere
+200163	: Mou   : D'acord   : Enrere
+200164	: Mou   : Pàgina   : D'acord   : Enrere
+200165	: Mou   : Menú de perfil   : D'acord   : Enrere
+200166	: Canvia perfil   : Canvia dades   : Enrere
+200167	: Mou   : Pàgina   : Enrere
+200168	: Mou   : D'acord   : Enrere
+200169	: Ajuda   : Pestanya   : Mou   : Pàgina   : D'acord   : Enrere
+200170	: Mou   : Pàgina   : D'acord   : Enrere
+200171	: Mou   : Pàgina   : D'acord   : Enrere
+200172	: Canvia   : Mou   : Escolta   : D'acord   : Enrere
+200173	: Mou   : Pàgina   : Escolta   : D'acord   : Enrere
+200174	: Mou   : Pàgina   : D'acord   : Enrere
+200175	: Mou   : Pàgina   : D'acord   : Enrere
+200176	: Mou   : D'acord   : Enrere
+200177	: Mou   : D'acord   : Enrere
+200178	: Mou   : Gira   : D'acord   : Enrere
+200179	: Mou   : Gira   : D'acord   : Enrere
+200180	: Mou   : D'acord   : Enrere
+200181	: Mou   : Gira   : D'acord   : Enrere
+200182	: Mou   : D'acord   : Enrere
+200183	: Tria objecte   : D'acord   : Enrere
+200184	: Tria objecte   : D'acord   : Enrere
+200185	: Mou posició   : Treu-ho tot   : Col·loca/Canvia   : Enrere
+200186	: Mou posició   : Treu-ho tot   : Col·loca/Canvia   : Enrere
+200187	: Mou posició   : Treu-ho tot   : Col·loca/Canvia   : Enrere
+200188	: Mou   : Moviment ràpid   : Escolta   : D'acord   : Enrere
+200189	: Crea miniatura   : Esborra miniatura   : Enrere
+200190	: Mou   : Pàgina   : D'acord   : Enrere
+200191	: Ajuda   : Pestanya   : Mou   : Pàgina   : Enrere
+200192	: Mou   : Pàgina   : D'acord   : Enrere
+200193	: Edita font d'àudio   : Pestanya   : Mou   : Pàgina   : Escolta   : D'acord
+200194	: Edita font d'àudio   : Pestanya   : Mou   : Pàgina   : Escolta   : D'acord
+200195	: Canvia personatge   : Mou   : Ajusta   : Mou el menú   : Tanca
+200196	: Mostra menú   : Canvia personatge   : Mou   : Ajusta   : Mou el menú   : Tanca
+200197	: Mou   : D'acord   : Enrere
+200198	: Mou   : Pàgina   : Torna a cercar   : Mostra detalls   : D'acord   : Enrere
+200199	: Mou   : Pàgina   : D'acord   : Enrere
+200200	: Mou   : Pàgina   : Torna a cercar   : Tria personatge   : D'acord   : Enrere
+200201	: Mou   : Pàgina   : Menú de perfil   : D'acord   : Enrere
+200202	: Mou   : Canvia   : D'acord   : Enrere
+200203	: Ajuda   : Mou la vista   : Canvia càmera   : Obre menú   : Mode contacte   : Enrere
+200204	: Mou   : Pàgina   : Mostra detalls   : D'acord   : Enrere
+200205	: Mou   : Pàgina   : D'acord   : Enrere
+200206	: Mou   : D'acord   : Enrere
+200207	: Mou   : Pàgina   : D'acord   : Enrere
+300000	: Ajuda   : Mou   : Dificultat   : Pàgina   : Escolta   : Ordena   : D'acord   : Enrere
+300001	: Mou   : D'acord   /: Tanca
+300002	: Ajuda   : Mou   : Pestanya   : Pàgina   : D'acord   : Enrere
+300003	: Edita font d'àudio   : Pestanya   : Mou   : Pàgina   : Escolta   : D'acord   : Enrere
+300004	: Edita font d'àudio   : Pestanya   : Mou   : Pàgina   : Escolta   : D'acord   : Enrere
+300005	: Edita font d'àudio   : Pestanya   : Mou   : Pàgina   : Escolta   : D'acord
+300006	: Edita font d'àudio   : Pestanya   : Mou   : Pàgina   : Escolta  : D'acord
+300007	: Mou   : Moviment ràpid   : Gira   : Vista prèvia   : D'acord   : Enrere
+300008	: Mou   : Moviment ràpid   : Gira   : Zoom   : Vista prèvia   : D'acord   : Enrere
+300009	: Mou   : Moviment ràpid   : D'acord   : Enrere
+300010	: Mou   : Moviment ràpid   : Vista prèvia   : D'acord   : Enrere
+300011	: Mou   : Moviment ràpid   : Gira   : Zoom   : D'acord   : Enrere
+300012	: Mou   : Moviment ràpid   : Gira   : Zoom   : Posa   : Enrere
+300013	: Mou   : Pàgina   : D'acord   : Enrere
+300014	: Mou   : Pàgina   : D'acord   : Enrere
+300015	: Mou   : Pàgina   : D'acord   : Enrere
+300016	: Mou   : Pàgina   : Enrere
+300017	: Ajuda   : Pestanya   : Mou   : Pàgina   : D'acord   : Enrere
+300018	: Tipus d'alarma   : Mou   +/: Mou ràpid   : Escolta   : D'acord   : Enrere
+300019	: Ajuda   : Marca/desmarca tot   : Mou   : Pàgina   : Menú de selecció   : Marca/desmarca   : D'acord   : Enrere
+300020	: Mou   : Pàgina   : Enrere
+300021	: Ajuda   : Mou   +/: Mou ràpid   : D'acord   : Enrere
+300022	: Mou   +/: Mou ràpid   : D'acord   : Enrere
+300023	: Canvia   : Mou   +/: Mou ràpid   : Escolta   : D'acord   : Enrere
+300024	: Pestanya   : Mou   ＋/: Mou ràpid   : Escolta   : D'acord   : Enrere
+300025	: Mou   +/: Mou ràpid   : D'acord   : Enrere
+300026	: Mou   +/: Mou ràpid   : D'acord   : Enrere
+300027	: Mostra ajuda   : Ajuda   : Canvia personatge   : Fes foto   : Mou personatge   : Gira/Zoom   : Eix/Inclinació   : Menú   : Reinicia posició   : Enrere
+300028	: Canvia personatge   : Mou   : Mou el menú   : D'acord   : Tanca
+300029	: Mou   : Pàgina   : Escolta   : D'acord   : Enrere
+300030	: Pestanya   : Mou   : Pàgina   : Escolta   : D'acord   : Enrere
+300031	: Mou   : Pàgina   : Escolta   /: Mou càmera   : D'acord   : Enrere
+300032	: Mou   : D'acord   : Enrere
+300033	: Tria   : Moviment ràpid   : D'acord/Color   : Enrere
+300034	: Ajuda   : Mou   : Ajusta   : Mou la vista   : Mou personatge   : D'acord/Teclat   : Enrere
+300035	: Mou   : Categoria   : Mou la vista   : Zoom   : Escolta   : Pàgina   : D'acord   : Enrere
+300036	: Tria   : Pàgina   : D'acord   : Enrere
+300037	: Mou   : Categoria   : Pàgina   : D'acord   : Enrere
+300038	: Mou   : Ajusta   : D'acord   : Enrere
+300039	: Mou   : D'acord   : Enrere
+300040	: Mou   : D'acord   : Enrere
+300041	: Mou   : Moviment ràpid   : D'acord   : Enrere
+300042	: Mou   : Moviment ràpid   : Mira vídeo   : D'acord   : Enrere
+300043	: Mou   : Moviment ràpid   : Mira vídeo   : D'acord   : Enrere
+300044	: Mou   : Pàgina   : D'acord   : Enrere
+300045	: Mou   : Pàgina   : D'acord   : Enrere
+300046	: Mou   : Moviment ràpid   : D'acord   : Enrere
+300047	: Mou   : Moviment ràpid   : Mou   : Pàgina   : D'acord   : Enrere
+300048	: Posició/Trajectòria   : Mou   : Moviment ràpid   : Menú d'edició   : Mira vídeo   : D'acord   : Enrere
+300049	: Mou   : Moviment ràpid   : D'acord   : Enrere
+300050	: Mou   : Moviment ràpid   : D'acord   : Enrere
+300051	: Mou   : Pàgina   : Ajusta   : D'acord   : Enrere
+300052	: Mou   : Moviment ràpid   : D'acord   : Enrere
+300053	: Ajuda   : Mou la mà   : Revers   : Toca   : Obre menú   : Enrere
+300054	: Mou   : D'acord   : Enrere
+300055	: Mou   : Gira   : D'acord   : Enrere
+300056	: Mou   : Gira   : D'acord   : Enrere
+300057	: Mou   : D'acord   : Enrere
+300058	: Mou   : Gira   : D'acord   : Enrere
+300059	: Canvia personatge   : Mou   : Ajusta   : Mou el menú   : D'acord   : Tanca
+300060	: Mostra menú   : Canvia personatge   : Mou   : Ajusta   : Mou el menú   : Tanca
+300061	: Ajuda   : Pestanya   : Mou   : Pàgina   : Menú d'edició   : D'acord   : Enrere
+300062	: Mou   : Pàgina   : D'acord   : Enrere
+1000000	Tornar al menú principal?
+1000001	Vols tornar a la DIVA Room?
+1000002	Vols jugar al tutorial?
+1000003	Tria el tutorial\nque vulguis jugar.
+1000004	Vols jugar aquesta cançó?
+1000005	Vols veure el vídeo\nd'aquesta cançó?
+1000006	Vols tornar a triar cançó?
+1000007	Vols tornar a la pantalla de títol?
+1000008	Vols tornar a la pantalla de títol?\nEs perdran les dades no desades.
+1000009	Estàs a punt de sortir de l'Edit Mode.\nEs perdran els canvis no desats.\nVols continuar?
+1000010	Vols anar al menú d'estil?
+1000012	Vols jugar aquesta cançó?
+1000020	Vols sortir del mode retrat?
+1000021	Sortir de l'estudi fotogràfic?
+1000022	Vols anar al menú d'estil?
+1000023	Vols reiniciar la posició?
+1000024	Vols esborrar aquest ajust?
+1000025	Vols acabar el minijoc?
+1000026	Vols tornar a jugar?
+1000027	Vols comprar\n"%s"\nper %d Diva Points?
+1000028	Gràcies per la compra!
+1000029	No tens prou Diva Points!
+1000030	Ara no hi ha\nskins a la venda.
+1000031	Vols tornar al mode retrat?
+1000032	Vols tornar a l'estudi fotogràfic?
+1000034	Vols tornar al Live Studio?
+1000035	[Cançó destacada]\n\nLes cançons amb els colors de\nl'arc de Sant Martí són destacades.\nSupera-les i guanyaràs més Diva\nPoints. Només un cop per cançó!
+1000037	No hi ha cap Edit. Es torna\nal menú del joc de ritme.
+1000038	No hi ha dades per editar.
+1000039	Afegeix a preferits
+1000040	Canvia el nom
+1000041	Esborra el preferit
+1000042	Canvia l'ordre
+1000043	Vols canviar el nom?
+1000044	Vols esborrar el preferit?
+1000045	Vols canviar l'ordre?
+1000046	Vols afegir-ho a preferits?
+1000047	S'ha afegit a preferits.
+1000048	No s'ha pogut afegir a preferits.
+1000049	Vols anar a la botiga?
+1000050	Aquest mòdul no admet objectes.
+1000051	Aquest mòdul no es pot fer servir a la DIVA Room.
+1000052	Vols treure tots els objectes?
+1000053	No s'ha pogut introduir el text.
+1000054	Vols tornar al menú d'estil?
+1000055	No hi ha dades per carregar.
+1000056	Vols tornar a l'edició?
+1000057	Carregar aquest preferit?
+1000058	Vols substituir aquest preferit?
+1000059	No pots carregar els preferits\nd'altres personatges.
+1000060	Ja és a preferits.
+1000061	Vols desfer els canvis?
+1000062	Vols afegir-ho a la paleta?
+1000063	Canvia el nom de la paleta
+1000064	Esborra la paleta
+1000065	Vols canviar el nom de la paleta?
+1000066	Vols esborrar la paleta?
+1000067	Vols crear dades del sistema noves per a\n"Hatsune Miku: Project DIVA F 2nd"?
+1000068	El joc pot desar automàticament.\nVols activar el desament automàtic?\n\n* Ho pots canviar més tard al menú Altres.\n* L'Edit Mode no desa automàticament.
+1000071	El vídeo no hi cap. Canvia els mòduls.
+1000072	Vols fer servir el mòdul anterior?
+1000073	Usar el mòdul recomanat?
+1000074	Usar el mòdul per defecte?
+1000075	Vols desfer els canvis?
+1000076	Encara no tens aquest títol.
+1000077	El perfil està bloquejat i no es pot esborrar.
+1000078	Esborrar aquest perfil?
+1000081	En alguns televisors cal ajustar la mida\nde la imatge. Comprova que el marc\nvermell es vegi sencer.\nTambé ho trobaràs al menú Altres.
+1000082	Vols veure què pots desbloquejar?
+1000085	Ja tens disponible la cançó\n"%s".
+1000086	Ja pots jugar al tutorial "%s".
+1000087	El mòdul "%s"\nja és a la botiga!
+1000088	L'objecte "%s"\nja és a la botiga!
+1000089	Ja pots visitar la DIVA Room: %s.
+1000090	El tema d'habitació "%s"\nja és a la botiga.
+1000091	El moble "%s"\nja és a la botiga.
+1000092	L'objecte d'habitació "%s"\nja és a la botiga.
+1000093	El regal "%s"\nja és a la botiga.
+1000094	La cançó "%s"\nja és al Live Studio.
+1000096	L'skin "%s"\nja és a la botiga.
+1000097	Has guanyat el títol\n"%s".
+1000105	S'ha desat.
+1000110	S'han esborrat les dades del sistema.\nCross-Save i el desament automàtic són\ndesactivats. Per tornar-los a activar, desa\nles dades a "Desa", al menú "Altres".
+1000112	No es pot desar: no s'han creat els tres espais\nnecessaris per a les dades del sistema.
+1000113	S'està comprovant la partida...
+1000114	No s'ha trobat la pista. Es traurà de la llista.
+1000118	No s'ha trobat cap partida.
+1100009	Enrere
+1100048	Aquestes dades s'han esborrat.
+1100049	Desa l'Edit
+1100050	Esborra l'Edit
+1100051	Esborra
+1100052	No s'han pogut obtenir les dades.
+1100053	(Esborrat)
+1100064	S'està esborrant l'Edit...
+1100065	No s'ha pogut\nesborrar l'Edit.
+1100067	Edit\nesborrat.
+1100068	Cal desar les dades del\nsistema. Vols continuar?
+1100124	Es desaran les dades del\nsistema. Vols continuar?
+1100138	Esborrar aquestes dades?
+1100139	Sobreescriure les dades?
+1100140	No s'ha pogut introduir el text.
+1100141	La cançó és massa\ngran per importar-la.
+1100142	No hi ha prou espai!
+1200000	Vols copiar\nl'última posició?
+1200001	Vols reiniciar\nl'angle de la càmera?
+1200002	També canviaran els\najustos de l'animació.
+1200003	No es poden esborrar animacions si\nel personatge té un instrument.
+1200004	No es poden copiar animacions si\nel personatge té un instrument.
+1200005	No es poden moure animacions si\nel personatge té un instrument.
+1200006	No es poden editar animacions si\nel personatge té un instrument.
+1200007	No es poden triar animacions si\nel personatge té un instrument.
+1200008	Tria on vols copiar l'Edit.
+1200009	Edit carregat.
+1200010	No s'ha pogut copiar.
+1200011	Còpia cancel·lada.
+1200012	No s'ha pogut carregar.
+1200013	Càrrega cancel·lada.
+1200014	No s'ha pogut esborrar.
+1200015	Esborrat cancel·lat.
+1200016	Hi ha una contrasenya.\nEscriu-la.\nPrem  per cancel·lar\ni tornar al menú.
+1200017	Contrasenya incorrecta!\nPrem  per cancel·lar\ni tornar al menú.
+1200018	Contrasenya incorrecta!\nEs torna al menú d'edició.
+1200019	Hi ha una contrasenya.\nEscriu-la.\nPrem  per cancel·lar\ni tornar a les opcions.
+1200020	Contrasenya incorrecta!\nPrem  per cancel·lar\ni tornar a les opcions.
+1200021	Contrasenya incorrecta!\nEs torna a les opcions.
+1200022	Contrasenya correcta
+1200023	 engega la cançó.\nPrem  seguint el ritme:\nal cap de 30 segons\nveuràs el BPM mitjà.
+1200024	S'esborraran les notes a partir d'aquest\ncompàs i començarà l'entrada en temps real.\nSi el BPM no és correcte, la cançó i les\nnotes poden anar desquadrades.\nAtenció: els canvis en temps real no es\npoden desfer amb "Desfés"\nal menú d'edició.
+1200025	S'esborraran les notes del bucle\ni començarà l'entrada en temps real.\nSi el BPM no és correcte, la cançó i les\nnotes poden anar desquadrades.\nAtenció: els canvis en temps real no es\npoden desfer amb "Desfés"\nal menú d'edició.
+1200026	No hi caben més notes.
+1200027	No hi caben més Technical\nZones. Esborra'n una abans.
+1200028	Aquí no hi pot anar una Technical\nZone: és massa a prop d'una altra.
+1200030	S'han substituït algunes dades\nperquè encara no has comprat\nels elements necessaris.
+1200031	El vídeo no hi cap. Tria\nun altre mòdul o escenari.
+1200032	No s'han trobat dades.
+1200033	El bucle és massa curt.
+1200034	Marca el punt inicial.
+1200035	Marca el punt final.
+1200036	Marca l'interval.
+1200037	Canvia la durada.
+1200038	No hi cap més lletra.
+1200039	El vídeo és massa gran. Redueix-lo.
+1200040	Se sobreescriuran totes les dades no\ndesades de l'Edit. Vols continuar?
+1200041	Només s'introduiran les notes que\nja existeixen. Vols continuar?
+1200042	No hi ha cap bucle. Prem\n per ajustar-lo al menú.
+1200043	El bucle és massa curt. Com a\nmínim ha de durar una negra.
+1200044	Tria el mode d'edició\nPots editar el mateix en tots dos modes.
+1200045	Tria un interval i prem .
+1200046	Tria un interval\ni prem .
+1200052	Se sobreescriurà la\nminiatura. Vols continuar?
+1200053	S'ha creat la miniatura. La\ntrobaràs a "Dades de la cançó",\na les opcions d'edició.
+1200054	S'esborrarà la miniatura.\nVols continuar?
+1200055	Marca l'interval per editar.
+1200056	El treset no hi cap.\nTria un altre lloc.
+1200057	No es pot esborrar la nota.\n\nCanvia les notes del voltant:\nhi pot haver 4 temps com a màxim\nentre les notes enllaçades.
+1200058	Font d'àudio
+1200059	No hi ha dades de la font d'àudio.\nEscriu-les a les opcions d'edició.
+1200060	S'ha substituït la cançó\nde l'Edit perquè no tens\nla pista necessària.
+1200061	Alçada real
+1200062	Mateixa alçada
+1200063	: Insereix nota
+1200064	: Enrere
+1300002	La llista de desbloqueig.
+1300003	Com es juguen els Edits.
+1300008	Les peticions\ndels personatges.
+1300010	El contacte amb\nels personatges.
+1300016	La pantalla\nprincipal d'edició.
+1300017	El mode fàcil.
+1300018	Qui és Mikudayo.
+1300019	Els estils.
+1300020	Com col·locar els personatges.
+1300021	Les animacions.
+1300022	Les càmeres.
+1300023	Les notes.
+1300024	Les opcions d'edició.
+1300026	Els retrats.
+1300027	L'estudi fotogràfic.
+1300028	Com triar una cançó.
+1300030	El Live Studio.
+1400000	Vols redecorar l'habitació?
+1400001	Vols anar al menú d'estil?
+1400002	Vols veure escenes?
+1400003	Vols triar un regal?
+1400004	Vols veure la col·lecció d'escenes?
+1400005	Anar a: %s?
+1400006	Usar: %s?
+1400007	Vols anar a la botiga?
+1400008	Vols anar a la botiga?
+1400009	Vols regalar: %s?\nPer a: %s
+1400010	Vols sortir dels ajustos: %s?
+1400011	Vols canviar els ajustos: %s?
+1400012	Vols jugar a alguna cosa?
+1400013	Ja ets en aquesta habitació.
+1400014	Encara no pots entrar aquí.
+1400015	Encara no pots fer servir aquest estri.
+1400016	Vols treure tots els\nobjectes del terra?
+1400017	Vols treure tots els\nobjectes del prestatge?
+1400018	Vols treure tots els\nobjectes de la paret?
+1400019	Ja tens 22 objectes.\nNo n'hi caben més.
+1400020	La imatge ja es veu a la pantalla.
+1400021	No s'ha pogut carregar. Tria\nuna imatge JPG o PNG de\n256x256 a 1920x1080 píxels,\nde 10 MB com a màxim.
+1400022	No s'ha pogut carregar.
+1400023	Vols complir la petició?
+1400024	Potser no és un bon moment per a un regal...
+1400025	el personatge
+1500000	Vols apagar la tele?
+1500001	Vols esborrar la llista?
+1500002	Vols esborrar la pista?
+1500003	Començar la reproducció?
+1500006	Cancel·la
+1500007	No hi ha prou espai.\nFes lloc a la llista.
+1600000	No s'ha pogut carregar. Tria\nuna imatge JPG o PNG de\n256x256 a 1920x1080 píxels,\nde 10 MB com a màxim.
+1600001	No s'ha pogut carregar.
+1600002	Vols triar un altre fons?
+1600004	Imatges 2D
+1600005	Reinicia el fons
+1600006	No s'ha pogut desar la imatge.\nAllibera una mica d'espai.
+1600007	No s'ha pogut desar la imatge.
+1700000	No es pot fer servir la partida d'un altre usuari.
+1700001	No hi ha prou espai lliure.
+1700007	Vols deixar de desar?
+1700008	Vols deixar de carregar?
+1700009	Vols deixar d'esborrar?
+1700010	No s'ha pogut desar.\nVols deixar de desar?
+1700011	No s'ha pogut carregar.\nVols deixar de carregar?
+1700012	No s'ha pogut esborrar.\nVols deixar d'esborrar?
+1700013	No s'ha pogut desar\n%s.\nVols deixar de desar?
+1700014	No s'ha pogut carregar\n%s.\nVols deixar de carregar?
+1800000	S'instal·larà el joc.\nCalen com a mínim %lldMB\nlliures. Vols continuar?
+1800001	Cancel·lar la instal·lació?
+1800002	Instal·lació acabada.
+1800003	S'està cancel·lant la instal·lació. Espera.
+1800004	S'està instal·lant. No apaguis la PlayStation®3.
+1800005	Falten uns %d minuts...
+1800006	Falten uns %d segons...
+1800007	No s'ha pogut instal·lar el joc.
+1800008	El joc ja està instal·lat.
+2000000	Volum dels botons\n\nen el joc de ritme.
+2000001	Volum de la\n\nmúsica de fons.
+2000002	Volum dels efectes de so.
+2000006	Adapta les notes al\n\nretard del televisor.
+2000007	Si se sent la veu quan\n\nfalles una nota (MISS).
+2000008	Sensibilitat de l'scratch.
+2000009	Sensibilitat del flick.
+2000011	Activa o desactiva el\n\ndesament automàtic.
+2000012	Desa els teus progressos.
+2000013	★Carrega partida
+2000014	★Esborra partida
+2000015	Torna a la pantalla de títol.
+2000016	Adapta les notes al retard\n\ndel televisor. Només per\n\nal joc amb Edits.
+2000017	Ajusta la mida de la imatge.
+2000018	3D als vídeos i\n\nal Live Studio.
+2000019	Profunditat de\n\nla imatge 3D.
+2000020	Quant sobresurt la imatge 3D.
+2000021	3D als vídeos i al\n\nLive Studio. Cal\n\nun televisor 3D.
+2000022	Profunditat de la imatge\n\n3D. Cal un televisor 3D.
+2000023	Quant sobresurt la imatge\n\n3D. Cal un televisor 3D.
+2000024	Ajustos del joc i lletres:\n\nromaji japonès o anglès.
+2000025	Ajustos de so.
+2000026	Ajustos de pantalla.
+2000027	Ajusta el moment\n\nd'encertar les notes\n\nen el joc de ritme.
+2000028	Instal·la les dades del\n\njoc a la PlayStation®3.
+2000030	Ajusta l'àrea segura.
+2000031	Començar el calibratge?
+2000032	Tres notes travessaran la pantalla a poc a poc.\n\nPrem  quan cadascuna arribi a l'objectiu.
+2000033	S'ha calculat el retard del joc de\nritme. Si has encertat les tres notes,\nl'ajust hauria de ser correcte.
+2000034	Calibra els botons
+2000035	Repeteix
+2000036	Aplica
+2000037	Volum del Chance\n\nTime aconseguit.
+2000038	Control de l'scratch en el\n\njoc de ritme. "Palanca":\n\nesquerra i dreta.
+2000041	Lletres: traducció\n\nanglesa o text japonès en\n\nromaji. Algunes cançons\n\nno tenen traducció.
+2100011	Treu-ho tot
+2100012	Els BAD/MISS compten
+2100013	com a SAFE: no perds
+2100014	energia, però treus
+2100015	"SO CLOSE".
+2100016	Quan et quedes sense
+2100017	energia, l'omple al
+2100018	100 % un sol cop.
+2100020	És més fàcil
+2100021	aconseguir COOL,
+2100022	GOOD i SAFE.
+2100024	Ja no surten notes
+2100025	dobles ni estrelles
+2100026	dobles.
+2100028	Ja no surten notes
+2100029	dobles ni estrelles
+2100030	dobles.
+2100032	Les notes ☆ es toquen
+2100033	amb ///.
+2100036	Les notes ☆ es toquen
+2100037	amb /.
+2100040	Les notes surten més
+2100041	tard del normal.
+2100044	GOOD i SAFE resten
+2100045	energia, i la barra
+2100046	només s'omple fins
+2100047	a la meitat.
+2100048	Les notes van més
+2100049	ràpid del normal.
+2100052	Notes i objectius més
+2100053	petits del normal.
+2100056	Les notes venen de
+2100057	qualsevol costat.
+2100060	Treu tots els objectes
+2100061	que has triat.
+2200000	Baixa Edits\n\ndel rànquing.
+3000201	En aquest menú veuràs els mòduls i objectes\nque pots desbloquejar amb el joc de ritme.
+3000202	Les condicions "per cançó" es compleixen jugant\nla cançó triada. Les condicions "comunes"\ncompten en totes les cançons que juguis.
+3000203	Un nom en blanc vol dir que l'objecte ja\nestà desbloquejat. En els grisos, posa-hi\nel cursor a sobre per veure les condicions.
+3000204	Quan desbloqueges un objecte, veus les\ncondicions dels de dalt i de baix. Compleix-les\ni podràs comprar l'objecte a la botiga!
+3000301	Al menú d'Edits pots jugar tots els que hagis baixat o\ncreat. Els que no necessitis, esborra'ls a l'Edit Mode.
+3000302	Marca un Edit amb un cor i serà un dels\nteus preferits! Tria'n un i prem .
+3000303	La pestanya "Preferits" només\nmostra les cançons que has marcat.
+3000401	Aquí pots canviar els mòduls dels\npersonatges i l'skin del joc de ritme. Passa\ntambé per la botiga: hi ha un munt de roba!
+3000402	Cada personatge té el seu mòdul, i al menú de papers\nels pots intercanviar. Un cop desbloquejats, també\npots fer servir els mòduls recomanats per a la cançó!
+3000403	En algunes cançons hi ha convidats. Quan compleixis\nles condicions, també els podràs canviar el mòdul.
+3000404	Tria mòduls i objectes i passa-t'ho bé! \nreinicia l'estil. Al menú de mòduls pots\ndesar i carregar els teus estils preferits.
+3000701	A la DIVA Room hi viuen Miku i els seus amics.
+3000702	Prem  per obrir el menú de l'habitació. A "Decoració"\npots canviar el tema i col·locar mobles i objectes.
+3000703	Alguns objectes de l'habitació cridaran\nl'atenció del personatge. Trobaràs la llista\nd'aquestes escenes a "Escenes", al menú.
+3000704	A "Regals" pots regalar alguna cosa al\npersonatge! La reacció depèn de qui és, del\nque li regales i de quants cops ho has fet.
+3000705	A "Estris" hi ha objectes amb funcions especials.
+3000706	Quan un personatge està de molt bon humor, potser et\ndemanarà una cosa. Si veus una icona especial sobre\nel seu cap, entra al mode contacte i mira què vol!
+3000707	Complir una petició enforteix\nl'amistat, així que para bé l'orella!
+3000801	Quan un personatge està de molt bon humor,\npotser et demanarà una cosa. Si veus una icona\nespecial, entra al mode contacte i mira què vol!
+3000802	Complir una petició enforteix\nl'amistat, així que para bé l'orella!
+3000901	A "Decoració" pots deixar l'habitació al teu\ngust! Tria un objecte i prem  per col·locar-lo!
+3000902	"Canvia el conjunt" canvia tots els mobles\nde cop. Sense mobles, és clar, no funciona!
+3000903	Tria un lloc i prem . També pots canviar i\ntreure objectes. Deixa volar la imaginació!
+3001101	Escoltem una mica de música? Tria\nuna pista i dona-li al play!
+3001102	Una llista és com el teu propi àlbum. Tria\n"Llista nova" i apareixerà a l'esquerra.
+3001103	Tria una llista amb : al menú la pots editar,\ncanviar-li el nom o l'ordre, o esborrar-la.
+3001104	Entra a editar i tria "Afegeix" per posar-hi\nuna cançó. Pot ser una cançó amb vídeo del\njoc o un MP3 de l'emmagatzematge del sistema.
+3001105	A la llista de la dreta canvies l'ordre i esborres\npistes. Quan "Ocupat" arriba al 100 %, no hi cap res\nmés. L'espai és compartit per totes les llistes.
+3001106	Afegeix pistes i escolta! Pots reproduir en\nordre aleatori i repetir. Si poses "Casa"\nen "ON", la llista sonarà a la DIVA Room.
+3001201	Vols veure un vídeo? Tria'n\nun i dona-li al play!
+3001202	També pots fer llistes de vídeos i veure els\nteus preferits tants cops com vulguis. Tria\n"Llista nova" i apareixerà a l'esquerra.
+3001203	Tria una llista amb : al menú la pots editar,\ncanviar-li el nom o l'ordre, o esborrar-la.
+3001204	Entra a editar i tria "Afegeix" per posar-hi\nuna cançó de "Hatsune Miku: Project DIVA F\n2nd". Al menú de la dreta canvies l'estil,\nl'escena extra o l'ordre, o esborres la cançó.
+3001205	"Escena extra" decideix si es veu l'escena\nextra. Totes les llistes juntes no poden\npassar del 100 % de dalt a la dreta.
+3001206	Reprodueix la llista nova! Pots fer-ho en ordre aleatori\ni repetir. Els mòduls són els del joc de ritme. Els\nbotons de direcció canvien de cançó i START acaba.
+3001301	Aquí pots veure imatges i el vídeo\nd'obertura a pantalla completa.
+3001302	Prem  per obrir el menú. Pots posar la\nimatge a la pantalla de l'habitació o triar\nimatges per a les pantalles de càrrega.
+3001303	 afegeix la imatge a les pantalles de càrrega o la'n\ntreu. També la pots posar a la pantalla de la DIVA Room.
+3001304	També pots mostrar les teves imatges:\ntria-les a l'emmagatzematge del sistema.
+3001305	La imatge ha de fer de 256x256 a 1920x1080, 10 MB\ncom a màxim, en JPEG o PNG. El JPEG progressiu i\nel PNG entrellaçat no funcionen. Ho sentim!
+3001401	Ara crearàs el teu propi Edit per al joc de ritme!\nFaràs el vídeo i col·locaràs les notes de botó i les ☆.
+3001402	Comencem pel principi. Tria "Crea nou" i\ndesprés el mode fàcil (ideal per començar!)\no el mode normal (si ja en saps!).
+3001403	Com a música pots fer servir una cançó del joc\nde ritme o un MP3 de l'emmagatzematge del\nsistema. Mira les pestanyes Video Track i MP3.
+3001404	Després ajusta el BPM i el compàs. En les cançons del joc\nde ritme ja són correctes. Per als MP3, ho has de fer tu.
+3001405	Tot seguit tria un escenari per al vídeo.\nTranquil·litat! El BPM, el compàs, els mòduls\ni l'escenari es poden canviar després.
+3001406	Ara, mòduls i objectes. Un Edit pot\ntenir tres personatges com a màxim.\nEls tens a punt? Doncs comencem!
+3001407	Aquesta és la pantalla d'edició. Es divideix en\nlínies amb ajustos diferents. Amunt i avall trien\nla línia; esquerra i dreta mouen la línia de temps.
+3001408	A la línia de temps ajustes la posició, les animacions\ni les expressions dels personatges i mous la càmera.\nTambé pots canviar el fons i afegir efectes i lletra.
+3001409	A la línia "Notes" poses les notes del joc de ritme\ni quan surten, i també el Chance Time i la Technical\nZone. El primer compàs no pot tenir notes.
+3001410	Mentre edites pots fer un cop d'ull al\nvídeo, veure'l sencer o provar-lo.\nComprova-ho sovint i ves pas a pas. Som-hi!
+3001501	Aquí ajustes el BPM i el compàs! El BPM són els\ntemps per minut, és a dir, la velocitat de la\ncançó. Escriu-lo o deixa que el joc el mesuri.
+3001502	Per mesurar el BPM, engega la cançó\namb  i prem  seguint la música.
+3001601	A l'Edit Mode col·loques blocs i icones a la\nlínia de temps: d'aquí surten el vídeo i les\nnotes. Tria una línia a l'esquerra i comença.
+3001602	Amunt i avall canvien de línia; esquerra i dreta mouen\nla barra vermella en el temps. La palanca dreta fa zoom.
+3001603	Allunya la vista per veure-ho tot. Els\nblocs es tornen grisos i no es poden\ntriar. Acosta-la per continuar editant.
+3001604	El vídeo s'edita a les línies de\npersonatges, escenari, efectes i lletra.
+3001605	Tria la línia d'un personatge (1P, 2P...) per veure'n\nels detalls, com ara animacions i expressions.
+3001606	 obre el menú de la línia triada. Tria una icona\no un bloc per canviar-ne els ajustos o la durada.
+3001607	A la línia "Notes" crees la partitura del\njoc de ritme. "Insereix notes" decideix\nquan surten i "Col·loca notes", on.
+3001608	A dalt a la dreta veus quant espai ocupen\nel vídeo i les notes. No passis del límit!
+3001610	Prem  per fer un cop d'ull al vídeo. Les icones i els\nblocs s'esborren al menú d'edició, que s'obre amb .\n"Desfés" recupera els canvis, però vigila què esborres.
+3001611	Prem START a la pantalla principal per obrir les opcions.\nAllà pots desar, canviar els mòduls i provar l'Edit.
+3001701	En el mode fàcil ja ho tens tot començat! Mou la barra\nvermella a esquerra i dreta. La línia de temps ja té\nblocs i icones: prova animacions i escenaris diferents.
+3001702	Cada element té el seu menú, on canvies\nels ajustos, la durada del bloc i més\ncoses. Fes un vídeo amb el teu estil!
+3001703	A la línia "Notes" crees la partitura del\njoc de ritme. "Insereix notes" i "Col·loca\nnotes" decideixen quan i on surten.
+3001704	Quan li hagis agafat el truc, tria a les opcions quines\nlínies vols veure. I ara, fes un vídeo espectacular!
+3001801	El mòdul Mikudayo és un cas a part. No se li\npoden canviar els objectes i no pot agafar\nres. Tria un altre mòdul al menú d'estil.
+3001901	Aquí poses i treus objectes com ara barrets i ulleres.\nN'hi ha per al cap, la cara, el pit i l'esquena.
+3001902	L'estil del personatge es tria a "Estil", a\nles opcions. Primer posa els mòduls a la línia\nd'estil; si no, no sortiran a la vista prèvia.
+3002001	Aquesta línia decideix on és el\npersonatge, a quina alçada i cap on mira.
+3002002	Perquè el personatge es mogui, marca una posició inicial\ni una de final. Si són iguals, es quedarà quiet.
+3002101	Tria una animació de la llista perquè el personatge\nes mogui. Pots ajustar la velocitat i el punt\ninicial, i activar o treure les transicions.
+3002201	Aquí ajustes la posició i el focus de la càmera i,\na "Ajusta", la trajectòria. La càmera segueix els\npunts del bloc. Cada bloc pot tenir sis punts.
+3002301	Prem un botó dos cops per fer una nota doble.\nMantén-lo i prem una direcció per fer-ne una\nde llarga. La palanca dreta posa una nota ☆,\nque també pot ser doble o enllaçada.
+3002302	"Posició" decideix on és la nota. Per\najustar-ne la trajectòria, tria "Trajectòria"\ni prem : podràs escollir la que vagi millor.
+3002401	A les opcions pots provar i desar l'Edit.\nTambé hi trobaràs molts altres ajustos.
+3002402	A "Vista de la línia de temps" pots amagar les\nlínies que no fas servir. Així és més còmode editar.
+3002403	A "Dades de la cançó" poses el títol, l'autor i\nun comentari i canvies la dificultat. L'autor\nes veu en el joc amb Edits i a la xarxa.
+3002404	A "Contrasenya" veus la teva contrasenya.\nQuan comparteixes un Edit, ningú no el\npot modificar sense saber-la.
+3002405	La contrasenya es posa sola,\nperò per jugar l'Edit no cal.
+3002406	"Importa dades musicals" agafa les\nnotes d'un altre Edit que hagis baixat.
+3002407	Els Edits NO es desen sols! Desa abans\nde sortir o ho perdràs tot! Recorda-ho!
+3002701	Sessió de fotos! Mou els personatges amb els\nbotons de direcció, gira amb la palanca dreta i\nfes zoom amb l'esquerra.  canvia de personatge.
+3002702	Prem  per obrir el menú. Allà tries la pose,\nl'expressió i més coses. Quan ho tinguis a punt, \nfa la foto. Pots desar els teus ajustos preferits!
+3002703	Als ajustos d'imatge canvies el fons.\nPot ser una imatge del joc o un fitxer\nde l'emmagatzematge de la PlayStation®3.
+3002704	La imatge ha de fer de 256x256 a 1920x1080, 10 MB\ncom a màxim, en JPEG o PNG. El JPEG progressiu i\nel PNG entrellaçat no funcionen. Ho sentim!
+3002705	Per carregar una imatge calen com a mínim\n16 MB lliures a la PlayStation®3, d'acord?
+3100101	Et donem la benvinguda al joc de ritme! Comencem pel\nprincipi! Tria una cançó i la dificultat a la llista.\nA "Estil" tries els mòduls dels personatges i l'skin!
+3100103	Acaricia el cap del personatge i el globus de cor\ncreixerà, però que no exploti! Si explota, o si\ntoques on no toca, el personatge s'enfadarà. Compte!
+3100104	Si ho fas bé, el personatge pot entrar en\n"Fever"! Punxar amb el dit no sol ser bona\nidea, però durant el Fever s'hi val tot!
+3100105	Durant el Fever el globus no explota, així\nque punxa tant com vulguis fins que s'acabi\nel temps! Practica i fes-te amic de tothom!
+3101101	Et donem la benvinguda al joc de ritme! Comencem pel\nprincipi! Tria una cançó i la dificultat a la llista.\nA "Estil" tries els mòduls dels personatges i l'skin!
+3101102	Un consell important! Alguns televisors mostren la\nimatge amb retard i cal ajustar el moment de prémer els\nbotons. Si notes que alguna cosa no quadra, prova-ho.
+3101103	Obre la pausa del joc de ritme, tria "Opcions" i\ndesprés "Calibra els botons". També ho trobaràs a les\nopcions de joc, al menú Altres del menú principal.
+3101104	Prem  a la DIVA Room per entrar al mode contacte!\nVeuràs el personatge de prop. La palanca esquerra\nmou la mà i  toca el personatge.
+3101105	Acaricia el cap del personatge i el globus de cor\ncreixerà, però que no exploti! Si explota, o si\ntoques on no toca, el personatge s'enfadarà. Compte!
+3101106	Si ho fas bé, el personatge pot entrar en\n"Fever"! Punxar amb el dit no sol ser bona\nidea, però durant el Fever s'hi val tot!
+3101107	Durant el Fever el globus no explota, així\nque punxa tant com vulguis fins que s'acabi\nel temps! Practica i fes-te amic de tothom!
+3101108	Mira els teus preferits en concert! Tria una\npista de la llista. També pots fer una llista\npròpia i canviar els mòduls al menú d'estil.
+3101109	Mou les barres de llum amb la\npalanca dreta i anima el públic!
+3101110	 i  canvien de càmera i els botons de\ndirecció mouen el focus. La palanca\nesquerra mou la càmera, i  i  fan zoom.
+3101111	Si poses les càmeres en automàtic, canviaran soles.\nAtenció: llavors no pots moure la càmera amb la\npalanca esquerra ni canviar el focus amb els botons.
+3101112	Un truc que només trobaràs aquí! Fes un flick\ndoble a l'última nota ☆ del Chance Time per\nveure el vídeo sense l'escena extra!
+3110101	A "Hatsune Miku: Project DIVA F 2nd" la\nmajoria de cançons poden tenir la lletra\nen anglès! Activar-la és molt fàcil.
+3110102	Al menú principal, obre "Altres" i posa "Lletres"\nen "English". També es veuran al Live Studio.
+3110106	Les lletres traduïdes també són al Live Studio! Obre\nel menú "Altres" i posa "Lletres" en "English".
+6000000	Sí
+6000001	No
+6000010	Mostra
+6000011	Amaga
+6000012	Ajustos
+6000013	Canvia la durada
+6000014	Surt
+6000015	Manual
+6000016	Plantilles
+6000017	Cap
+6000018	Dificultat
+6000020	Escriu el text
+6000021	Tria paleta
+6000022	Tria moviment de boca
+6000023	Tria mà
+6000024	Tria expressió
+6000025	Canvia l'efecte
+6000026	Canvia la fosa
+6000027	SENSE NOM
+6000028	Escriu un comentari.
+6000029	SENSE DADES
+6000030	Contrasenya
+6000031	Pots escriure un comentari.
+6000032	Ajusta el Chance Time
+6000033	Ajusta la Technical Zone
+6010000	Opcions
+6010001	Altres menús
+6010002	Sons dels botons
+6010003	Música
+6010004	Efectes de so
+6010005	Control d'estrelles
+6010006	Calibra els botons
+6010007	Veu en fallar
+6010008	Desament auto.
+6010009	Desa
+6010010	★Carrega partida
+6010011	★Esborra partida
+6010012	A la pantalla de títol
+6010013	Opcions 1
+6010014	Opcions 2
+6010015	Calibratge d'Edits
+6010016	Mida de la imatge
+6010018	Profunditat 3D
+6010019	Relleu 3D
+6010020	Instal·la el joc
+6010021	Volum de la música
+6010022	Volum dels botons
+6010023	Volum dels efectes
+6010024	Calibra els botons
+6010025	Calibratge d'Edits
+6010026	Ajusta la profunditat 3D
+6010027	Ajusta el relleu 3D
+6010028	Volum del Chance Time
+6010029	Sensibilitat scratch
+6010030	Reinicia el 3D
+6010031	Pantalla
+6010033	Tots dos
+6010034	Sense veu
+6010035	Amb veu
+6010036	Baix
+6010037	Mitjà
+6010038	Alt
+6010039	Opcions de joc
+6010040	Opcions de so
+6010041	Opcions de TV
+6010042	Calibratge fàcil
+6010043	Edits del joc anterior
+6010047	Torna a calibrar
+6010048	Aplica
+6010049	Stick
+6010050	Auto
+6010051	Manual
+6010052	Sensibilitat flick
+6010053	Àrea segura
+6010054	Tutorial
+6010055	Joc de ritme
+6010056	Menú principal
+6010057	Lletres
+6010058	Romaji japonès
+6020000	Habitació de Miku
+6020001	Habitació de Rin
+6020002	Habitació de Len
+6020003	Habitació de Luka
+6020004	Habitació de Kaito
+6020005	Habitació de Meiko
+6020006	Hab. de convidats
+6020007	(Ets aquí)
+6020008	Decoració
+6020009	Estil
+6020010	Escenes
+6020011	Regals
+6020012	Estris
+6020013	Col·lecció d'escenes
+6020014	Amistat
+6020015	Canvia d'habitació
+6020016	Despertador
+6020017	Temporitzador
+6020018	Gramola
+6020019	Tele
+6020020	Consola
+6020021	Galeria
+6020022	Temes
+6020023	Mobles
+6020024	Accessoris
+6020025	Botiga
+6020026	Taules
+6020027	Cadires
+6020028	Lleixes
+6020029	Llits
+6020030	Conjunts de mobles
+6020031	Pantalles
+6020032	Per al terra
+6020033	Per al prestatge
+6020034	Per a la paret
+6020035	Canvia
+6020036	Regals - menjar
+6020037	Regals - altres
+6020038	Botiga
+6020039	: l'amistat arriba al nivell 1.
+6020040	: l'amistat arriba al nivell 2.
+6020041	: l'amistat arriba al nivell 3.
+6020042	: l'amistat arriba al nivell 4.
+6020043	: l'amistat arriba al nivell 5.
+6020044	: l'amistat és al màxim!
+6020045	Encara no has vist\naquesta escena.
+6020046	Canvia el conjunt
+6020047	Electrònic
+6020048	Campana
+6020049	Ocells
+6020050	Col·loca objectes
+6030000	Tria llista
+6030001	Llista nova
+6030002	Afegeix
+6030003	Llista
+6030004	Nom de la llista
+6030005	Ocupat
+6030006	Ordre
+6030007	Escena extra
+6030008	Esborra
+6030009	A la pantalla de casa
+6030010	Treu de l'habitació
+6030011	Marca-ho tot
+6030012	Reinicia imatges
+6030013	Càrrega
+6030014	Treu de l'habitació
+6030015	Imatge pròpia
+6030016	Reinicia la pantalla
+6030024	Detalls
+6030025	Esborra
+6030027	Mida
+6040001	Aleatori
+6050000	Menú d'estil
+6050002	Aleatori
+6050003	Cap
+6050004	Canvia
+6050005	Tria els papers
+6050006	Vídeo
+6050007	Carrega preferit
+6050008	Edita preferit
+6050009	Desfés canvis
+6050010	Mòdul
+6050011	Cap
+6050012	Cara
+6050013	Pit
+6050014	Enrere
+6050015	Tria l'estil
+6050016	Botiga
+6050017	Figura
+6050018	Treu
+6050019	Mòdul anterior
+6050020	Recomanat
+6050021	Per defecte
+6050022	Skin
+6050023	Estil %02d
+6050024	Estil
+6050025	Posa nom a l'estil.
+6060000	Estadístiques
+6060001	Per cançó
+6060002	Títols
+6060003	El meu perfil
+6060005	Sexe
+6060006	Home
+6060007	Dona
+6060008	Secret
+6060009	Menú de rècords
+6060011	Aniversari
+6060015	Títol
+6060016	Escriu el text
+6060017	Cançó preferida
+6060018	Mòdul
+6060019	Figura
+6060020	Bloquejat
+6060021	Bloquejat
+6060023	Esborra
+6060024	Perfil
+6060025	Perfils
+6060026	Escriu comentari
+6060027	Sobrenom
+6060028	Comentari
+6060029	Tria cançó preferida
+6070000	Mòduls/Objectes
+6070001	Regals
+6070002	Objectes de casa
+6070003	Per al cap
+6070004	Per a la cara
+6070005	Per al pit
+6070006	Per a l'esquena
+6080001	Crea
+6080004	S'estan preparant\nles dades.
+6080008	Dificultat:
+6080010	(Buit)
+6080011	Aquest espai és buit. No es pot carregar.\n Si comences una partida nova, desa-la aquí.
+6080012	Dades del sistema
+6080019	Dades del sistema%d
+6090000	Botó
+6090001	Llarga
+6090002	Doble
+6090005	Enllaç
+6090007	Com un botó
+6090008	Com l'scratch
+6090009	Com el flick
+6099000	Ajudes
+6099001	Sons dels botons
+6099002	Comença
+6100000	Torna al joc
+6100001	Torna al vídeo
+6100002	Tria una altra cançó
+6100003	Torna a la llista
+6100004	Torna a l'edició
+6100005	Repeteix
+6100006	Opcions
+6100007	Ajustos 3D
+6100008	Enrere
+6110000	Skin
+11000000	Vídeo d'obertura
+11001001	Vídeo d'obertura
+11050027	Fons
+11050030	Casa
+30000000	Mostra l'ombra
+30000001	Tria animació
+30000002	Ajusta l'animació
+30000003	Tria escenari
+30000004	Totes les expressions
+30000005	Expressions 1
+30000006	Expressions 2
+30000007	Tria paleta
+30000008	Eix Z
+30000009	BPM i compàs
+30000010	Mesura el BPM
+30000011	Primer escenari
+30000012	Tria imatge 2D
+30000013	Menú d'edició
+30000014	Estil
+30000015	Ajusta la mirada
+30000016	Mostra el model
+30000017	Ajusta les parpelles
+30000018	Canvia el color
+30000019	Totes les animacions
+30000020	Dia a dia
+30000021	Objectes
+30000022	Accions
+30000023	Drama
+30000024	Ball A
+30000025	Ball B
+30000026	Passos solts
+30000027	Instruments
+30000028	Totes les càmeres
+30000029	Càmera fixa
+30000030	Càmera amb zoom
+30000031	Càmera lateral
+30000032	Càmera seguidora
+30000033	Càmera personatge
+30000034	Càmera giratòria
+30000035	Càmera grua
+30000036	Ajustos de càmera
+30000037	Tots els fons
+30000038	Escenari 1
+30000039	Escenari 2
+30000040	Escenari 3
+30000041	Imatges 2D 1
+30000042	Imatges 2D 2
+30000043	Imatges 2D 3
+30000044	Imatges 2D 4
+30000045	Imatges 2D 5
+30000046	Ajustos de l'escenari
+30000047	Tria efecte
+30000048	Categoria 1
+30000049	Categoria 2
+30000050	Categoria 3
+30000051	Categoria 4
+30000052	Totes les posicions
+30000053	Posicions fixes
+30000054	En moviment
+30000055	Tria objecte
+30000056	Per a la mà esquerra
+30000057	Per a la mà dreta
+30000058	Per a totes dues
+30000059	Instruments
+30000060	Mostra el model
+30000061	Posició del personatge
+30000062	Ajusta l'expressió
+30000063	Tria efecte facial
+30000064	Mirada
+30000065	Ajusta el parpelleig
+30000066	Pose de la mà esquerra
+30000067	Pose de la mà dreta
+30000068	Mà esquerra
+30000069	Mà dreta
+30000070	Tria la forma de la boca
+30000071	Forma de la boca
+30000072	Ajusta el ritme
+30000073	Ajusta el BPM
+30000074	Ajusta el compàs
+30000075	Ajusta les notes
+30000076	Notes: insereix
+30000077	Tipus d'entrada
+30000078	Menú d'edició
+30000079	Insereix marcadors
+30000080	Inici de la cançó
+30000081	Final de la cançó
+30000082	Posa marcador
+30000083	Ajusta el Chance Time
+30000084	Ajusta la Technical Zone
+30000085	Desa a la paleta
+30000086	Edita la paleta
+30000087	Ajusta l'efecte
+30000088	Ajusta la fosa
+30000089	Mostra l'estil
+30000090	Totes les foses
+30000091	Fosa d'entrada
+30000092	Fosa de sortida
+30001000	Conserva i torna
+30001001	Línia de baix (Esq. → Dreta)
+30001002	Línia de baix (Dreta → Esq.)
+30001003	Línia de dalt (Esq. → Dreta)
+30001004	Línia de dalt (Dreta → Esq.)
+30001005	Anada i tornada (Des de baix-esq.)
+30001006	Anada i tornada (Des de baix-dreta)
+30001007	2x anada i tornada (Des de baix-esq.)
+30001008	2x anada i tornada (Des de baix-dreta)
+30001009	Línia vertical (Des de dalt-esq.)
+30001010	Línia vertical (Des de dalt-dreta)
+30001011	Arc amunt (Esq. → Dreta)
+30001012	Arc amunt (Dreta → Esq.)
+30001013	Arc avall (Esq. → Dreta)
+30001014	Arc avall (Dreta → Esq.)
+30001015	Paral·lelogram 1 (Horari)
+30001016	Paral·lelogram 1 (Antihorari)
+30001017	Paral·lelogram 2 (Horari)
+30001018	Paral·lelogram 2 (Antihorari)
+30001019	Triangle (Horari)
+30001020	Triangle (Antihorari)
+30001021	Cercle petit (Horari)
+30001022	Cercle petit (Antihorari)
+30001023	Cercle gran (Horari)
+30001024	Cercle gran (Antihorari)
+30002001	Insereix notes
+30002002	Col·loca notes
+30002003	Entrada normal
+30002004	Tresets
+30002005	Temps real
+30002006	Per posar un scratch,
+30002007	toca aquest botó.
+30002008	Posa les notes a la
+30002009	línia de temps.
+30002010	Treset de negres
+30002011	Treset de corxeres
+30002012	No hi caben\nmés tresets.
+30002013	: marca
+30002014	l'interval del treset.
+30002015	Des del principi
+30002016	Des d'aquí
+30002017	Només al bucle
+30002018	Posició
+30002019	Trajectòria
+30002020	Plantilles
+30002021	Tria plantilla
+30002022	Aplica plantilla
+30003001	Marca l'interval d'
+30003002	aquest Chance Time.
+30003003	Marca l'interval d'
+30003004	aquesta Technical Zone.
+30003005	Ajusta el BPM
+30003006	Ajusta el compàs
+30003008	Compàs
+30003009	No hi caben més BPM.
+30003010	No hi caben més compassos.
+30003011	Final del vídeo
+30003012	Inici de la cançó
+30003013	Posa marcador
+30003014	Inici de la cançó
+30003015	No hi caben\nmés marcadors.
+30003016	 posa un marcador.
+30003017	 - enrere.
+30003018	 crea la miniatura.
+31000000	Ajusta el bucle
+31000001	Mou
+31000002	Copia
+31000003	Crea miniatura
+31000004	Esborra
+31000005	Desa a la paleta
+31000006	Edita la paleta
+31000007	Color del bloc
+31000008	Quadrícula sí/no
+31000009	Marcador anterior
+31000010	Marcador següent
+31000011	Desfés
+31000012	Repeteix
+31000013	Mou
+31000014	Gira en vertical
+31000015	Gira en horitzontal
+31000016	Mou l'interval
+31000017	Copia l'interval
+31000018	Esborra l'interval
+31000101	Crea nou
+31000102	Carrega
+31000103	Esborra
+31000104	Duplica
+31000105	Tutorial
+31000106	Tria el mode d'edició
+31000107	Pots editar el mateix en tots dos modes.
+31000108	Mode fàcil
+31000109	Mode normal
+31000110	Carrega un Edit d'exemple
+31000111	Edits del joc anterior
+32000000	Animació
+32000001	Efecte
+32000002	Escenari
+32000003	Velocitat
+32000004	Transició
+32000005	Temps de transició
+32000006	Punt inicial
+32000007	Posició del personatge
+32000008	Parpelleig
+32000009	Obertura dels ulls
+32000010	Parpelleig sí
+32000011	Parpelleig no
+32000012	Tanca
+32000013	Forma de la boca
+32000014	Forma de la mà
+32000015	Direcció de la mirada
+32000016	Efectes facials
+32000017	Objecte
+32000018	Expressió
+32000019	Horitzontal
+32000020	Vertical
+32000021	Profunditat
+32000022	Gir
+32000023	Direcció
+32000024	Posició càmera  Posició X
+32000025	                Posició Y
+32000026	                Posició Z
+32000027	Direcció        Posició X
+32000028	                Posició Y
+32000029	                Posició Z
+32000030	Cap
+32000032	Mirada
+32000035	Posició de l'animació
+32000036	Vídeo
+32000037	Posicions
+32000038	Fosa
+32000039	Posició de la fosa
+32000040	Ajustos de l'escenari
+33000000	Pantalla principal
+33000001	Personatge
+33000002	Personatge: Mostra model
+33000003	Personatge: Mostra estil
+33000004	Personatge: Mostra ombra
+33000005	Personatge: Posició
+33000006	Personatge: Animació
+33000007	Personatge: Expressió
+33000008	Personatge: Efecte facial
+33000009	Personatge: Mirada
+33000010	Personatge: Parpelleig
+33000011	Personatge: Mà dreta
+33000012	Personatge: Mà esquerra
+33000013	Personatge: Forma boca
+33000014	Personatge: Objecte
+33000015	Escenari
+33000016	Càmera
+33000017	Efecte
+33000018	Fosa
+33000019	Lletra
+33000020	Ritme
+33000021	Notes
+33000022	Notes: insereix
+33000023	Notes: Insereix: Normal
+33000024	Notes: Insereix: Temps real
+33000025	Notes: Insereix: Tresets
+34000000	Des del principi
+34000001	Prova-ho
+34000002	Des del compàs anterior
+34000003	Mira
+34000004	Mira des del principi
+34000005	Des del compàs anterior
+34000006	Carrega
+34000007	Desa
+34000008	Importa dades musicals
+34000009	Vista de la línia de temps
+34000010	Mostra temps/compàs sempre
+34000011	Mostra el temps
+34000012	Mostra el compàs
+34000013	Nom de la meva paleta
+34000014	Escriu el text
+34000015	Títol de la cançó
+34000016	Autor de l'Edit
+34000017	Font d'àudio
+34000018	Escriu comentari
+34000019	Canvia la dificultat
+34000020	Contrasenya
+34000021	Estil
+34000022	Alçada dels personatges sí/no
+34000023	Pantalla completa sí/no
+34000024	Dades de la cançó
+34000025	Ajustos d'efectes
+34000026	Ajustos de quadrícula
+34000027	Acaba l'edició
+34000028	So dels botons
+34000029	So de l'scratch
+34000030	So del flick
+34000031	Prova el teu Edit.
+34000032	"Des del compàs anterior"
+34000033	comença un compàs abans.
+34000035	SELECT mostra o amaga
+34000036	el temps/compàs.
+34000037	Mira el teu Edit.
+34000038	"Des del compàs anterior"
+34000039	reprodueix l'Edit
+34000040	un compàs abans.
+34000041	SELECT mostra o amaga
+34000042	el temps/compàs.
+34000043	Tria què es veu a la
+34000044	línia de temps.
+34000045	Amaga les línies acabades
+34000046	i ho veuràs més clar.
+34000047	Ajustos actuals
+34000048	So del botó
+34000049	So de l'scratch
+34000050	So del flick
+34000051	Importa dades musicals
+34000052	Agafa les notes i altres
+34000053	dades d'un altre Edit.
+34000054	(Després "Desfés" no
+34000055	recuperarà l'Edit
+34000056	anterior)
+34000057	Contrasenya
+34000058	Mira/canvia la contrasenya.
+34000059	Dades de la cançó
+34000060	Títol
+34000061	Autor
+34000062	Font d'àudio
+34000063	Nota
+34000064	Miniatura
+34000065	Desa un Edit.
+34000066	Carrega un Edit.
+34000067	Surt de l'Edit Mode.
+34000068	Canvia la contrasenya
+34000069	Botó
+34000070	Llarga
+34000071	Doble
+34000072	Scratch
+34000073	Enllaç
+34000074	D-estrella
+34000075	Cap
+34000076	Com un botó
+34000077	Com l'scratch
+34000078	Sí
+34000079	Flick
+34000080	Com el flick
+34000081	Ajusta l'skin
+35000000	Marcador
+35000002	Mostra model
+35000003	Mostra estil
+35000004	Mostra ombra
+35000005	Posició del personatge
+35000006	1P Animació
+35000007	1P Objectes
+35000008	1P Expressió
+35000009	1P Efecte facial
+35000010	1P Mà esquerra
+35000011	1P Mà dreta
+35000012	1P Mirada
+35000013	1P Parpelleig
+35000014	1P Llavis
+35000016	Mostra model
+35000017	Mostra estil
+35000018	Mostra ombra
+35000019	Posició del personatge
+35000020	2P Animació
+35000021	2P Objectes
+35000022	2P Expressió
+35000023	2P Efecte facial
+35000024	2P Mà esquerra
+35000025	2P Mà dreta
+35000026	2P Mirada
+35000027	2P Parpelleig
+35000028	2P Llavis
+35000030	Mostra model
+35000031	Mostra estil
+35000032	Mostra ombra
+35000033	Posició del personatge
+35000034	3P Animació
+35000035	3P Objectes
+35000036	3P Expressió
+35000037	3P Efecte facial
+35000038	3P Mà esquerra
+35000039	3P Mà dreta
+35000040	3P Mirada
+35000041	3P Parpelleig
+35000042	3P Llavis
+35000043	Escenari
+35000044	Càmera
+35000045	Fosa
+35000046	Efecte
+35000047	Lletra
+35000048	Ritme
+35000049	Notes
+35000052	Parpelleig
+35000053	Mostra estil
+35000054	Objectes
+35000055	Mirada
+35000056	Animació
+35000057	Moviment de boca
+35000058	Posició del personatge
+35000059	Mostra ombra
+35000060	Efectes facials
+35000061	Mostra model
+35000062	Expressió
+35000100	▼Personatge
+35000101	▲Personatge
+36000000	Mostra
+36000001	Temps de transició
+36000002	Mostra model
+36000003	Velocitat
+36000004	Punt inicial
+36000005	Transició
+36000006	Obre/tanca
+36000007	Parpelleig
+36000008	Horitzontal
+36000009	Vertical
+36000010	Profunditat
+36000011	Gir
+36000012	Cercle de personatges
+36000013	Edita punt
+36000014	Esborra punt
+36000015	Afegeix punt
+36000016	Tria on va el punt nou.
+36000017	Tria un punt.
+36000018	Trajectòria de càmera
+36000019	Acceleració
+36000020	Constant
+36000021	Suau
+36000022	Inclinació de càmera
+36000023	Copia l'última posició
+36000024	Efectes d'imatge
+36000025	Reinicia l'angle
+36000026	Corba
+36000027	Recta
+36000028	PER DEFECTE
+36000029	Patró A
+36000030	Patró B
+36000031	Patró C
+36000032	Patró D
+36000033	Càmera
+36000034	Focus
+36000035	Focus al personatge
+36000036	Personatge enfocat
+36000037	Focus
+36000101	Punt inicial
+36000102	[Fixa] Davant/A prop
+36000103	[Fixa] Davant/Mig
+36000104	[Fixa] Davant/Lluny
+36000105	[Fixa] Dreta/A prop
+36000106	[Fixa] Dreta/Mig
+36000107	[Fixa] Dreta/Lluny
+36000108	[Fixa] Esquerra/A prop
+36000109	[Fixa] Esquerra/Mig
+36000110	[Fixa] Esquerra/Lluny
+36000111	[Zoom] Davant/Lluny → A prop
+36000112	[Zoom] Davant/A prop → Lluny
+36000113	[Zoom] Dreta/Lluny → A prop
+36000114	[Zoom] Dreta/A prop → Lluny
+36000115	[Zoom] Esquerra/Lluny → A prop
+36000116	[Zoom] Esquerra/A prop → Lluny
+36000117	[Desplaça] Dreta → Esquerra / A prop
+36000118	[Desplaça] Esquerra → Dreta / A prop
+36000119	[Desplaça] Dreta → Esquerra / Lluny
+36000120	[Desplaça] Esquerra → Dreta / Lluny
+36000121	[Segueix] Dreta → Esquerra
+36000122	[Segueix] Esquerra → Dreta
+36000123	[Segueix] Amunt → Avall
+36000124	[Segueix] Avall → Amunt
+36000125	[Personatge] Pantalla dreta → Personatge
+36000126	[Personatge] Pantalla esq. → Personatge
+36000127	[Personatge] Pantalla dalt → Personatge
+36000128	[Personatge] Personatge → Pantalla dalt
+36000129	[Personatge] Pantalla dreta → Cara
+36000130	[Personatge] Pantalla esq. → Cara
+36000131	[Personatge] Cara → Pantalla esq.
+36000132	[Personatge] Cara → Pantalla dreta
+36000133	[Personatge] Pantalla baix → Cara
+36000134	[Personatge] Pantalla dalt → Cara
+36000135	[Personatge] Cara → Pantalla dalt
+36000136	[Personatge] Cara → Pantalla baix
+36000137	[Gira] Dreta → Centre/A prop → Esquerra/Baix
+36000138	[Gira] Dreta → Centre/A prop → Esquerra/Mig
+36000139	[Gira] Dreta → Centre/A prop → Esquerra/Alt
+36000140	[Gira] Esquerra → Centre/A prop → Dreta/Baix
+36000141	[Gira] Esquerra → Centre/A prop → Dreta/Mig
+36000142	[Gira] Esquerra → Centre/A prop → Dreta/Alt
+36000143	[Gira] Dreta → Centre → Esquerra/Baix
+36000144	[Gira] Dreta → Centre → Esquerra/Mig
+36000145	[Gira] Dreta → Centre → Esquerra/Alt
+36000146	[Gira] Esquerra → Centre → Dreta/Baix
+36000147	[Gira] Esquerra → Centre → Dreta/Mig
+36000148	[Gira] Esquerra → Centre → Dreta/Alt
+36000149	[Volta] Dreta → Volta/A prop
+36000150	[Volta] Dreta → Volta/Mig
+36000151	[Volta] Dreta → Volta/Lluny
+36000152	[Volta] Esquerra → Volta/A prop
+36000153	[Volta] Esquerra → Volta/Mig
+36000154	[Volta] Esquerra → Volta/Lluny
+36000155	[Grua] A prop/Avall → Amunt
+36000156	[Grua] A prop/Amunt → Avall
+36000157	[Grua] Lluny/Avall → Amunt
+36000158	[Grua] Lluny/Amunt → Avall
+36000159	[Grua] Pantalla dalt → A prop
+36000160	[Grua] A prop → Lluny → Amunt
+36000161	[Grua diagonal] Baix-esq. → A prop → Dalt-dreta
+36000162	[Grua diagonal] Dalt-dreta → A prop → Baix-esq.
+36000163	[Grua diagonal] Baix-dreta → A prop → Dalt-esq.
+36000164	[Grua diagonal] Dalt-esq. → A prop → Baix-dreta
+36000165	[Grua diagonal] Baix-esq. → Dalt-dreta
+36000166	[Grua diagonal] Dalt-dreta → Baix-esq.
+36000167	[Grua diagonal] Baix-dreta → Dalt-esq.
+36000168	[Grua diagonal] Dalt-esq. → Baix-dreta
+36000201	Rubor 1
+36000202	Rubor 2
+36000203	Rubor 3
+36000204	Rubor 4
+36000205	Llàgrimes 1
+36000206	Llàgrimes 2
+36000207	Abatiment
+36000208	Ràbia
+36000209	Gota de suor 1
+36000210	Gota de suor 2
+36000211	Brillantor (ull esquerre)
+36000212	Brillantor (dents)
+36000213	Riu de llàgrimes
+36000214	Brillantor (ull dret)
+36000215	Reserva
+36000216	Cara
+36000217	Pit
+36000218	Cintura
+36000219	Cap
+36000220	Enrere
+36000222	Velocitat
+36000223	Marca el bucle
+36000224	Esborra el bucle
+36000225	No hi cap més lletra.
+36000226	Posició i angle
+36000227	Només la posició
+36000228	Només l'angle
+36000229	Blanc: Entrada
+36000230	Blanc: Sortida
+36000231	Negre: Entrada
+36000232	Negre: Sortida
+36000233	Entrada    Blanc
+36000234	Entrada    Negre
+36000235	Entrada    Vermell
+36000236	Entrada    Verd
+36000237	Entrada    Blau
+36000238	Entrada    Groc
+36000239	Entrada    Rosa
+36000240	Entrada    Turquesa
+36000241	Entrada    Taronja
+36000242	Entrada    Lila
+36000243	Sortida   Blanc
+36000244	Sortida   Negre
+36000245	Sortida   Vermell
+36000246	Sortida   Verd
+36000247	Sortida   Blau
+36000248	Sortida   Groc
+36000249	Sortida   Rosa
+36000250	Sortida   Turquesa
+36000251	Sortida   Taronja
+36000252	Sortida   Lila
+36000253	Temps de joc
+36000254	Punt inicial
+36000255	Punt inicial
+36000256	Posició de l'efecte
+36000301	Centre
+36000302	Centre-dreta
+36000303	Centre-esq.
+36000304	Dreta
+36000305	Esquerra
+36000306	Davant centre
+36000307	Davant centre-dreta
+36000308	Davant centre-esq.
+36000309	Davant dreta
+36000310	Davant esq.
+36000311	Fons centre
+36000312	Fons centre-dreta
+36000313	Fons centre-esq.
+36000314	Fons dreta
+36000315	Fons esq.
+36000316	Molt al fons
+36000317	Molt endavant
+36000318	Extrem dret
+36000319	Extrem esq.
+36000320	Fons centre → Centre
+36000321	Fons centre → Molt endavant
+36000322	Centre → Molt endavant
+36000323	Molt endavant → Centre
+36000324	Dreta → Esquerra
+36000325	Esquerra → Dreta
+36000326	Centre-dreta → Centre-esq.
+36000327	Centre-esq. → Centre-dreta
+36000328	Dreta → Centre
+36000329	Esquerra → Centre
+36000330	Centre-dreta → Centre
+36000331	Centre-esq. → Centre
+36000332	Dreta → Centre-dreta
+36000333	Esquerra → Centre-esq.
+36000334	Molt al fons → Extrem dret
+36000335	Molt al fons → Extrem esq.
+36000336	Extrem dret → Molt endavant
+36000337	Extrem esq. → Molt endavant
+36000338	Molt endavant → Extrem dret
+36000339	Molt endavant → Extrem esq.
+36000340	Extrem dret → Molt al fons
+36000341	Extrem esq. → Molt al fons
+36000342	Centre → Centre-dreta
+36000343	Centre → Centre-esq.
+36000344	Fons centre → Centre-dreta
+36000345	Fons centre → Centre-esq.
+36000346	Molt al fons → Dreta
+36000347	Molt al fons → Esquerra
+36000348	Fons dreta → Davant dreta
+36000349	Fons esq. → Davant esq.
+36000350	Davant dreta → Fons dreta
+36000351	Davant esq. → Fons esq.
+36000352	Fons centre → Dreta
+36000353	Fons centre → Esquerra
+36000354	Dreta → Davant centre
+36000355	Esquerra → Davant centre
+36000401	Marca l'inici
+36000402	Marca el final
+36000403	Copia l'última posició
+36000501	Retro
+36000502	Polaroid
+36000503	Suau
+36000504	Viu
+36000505	Contrast
+36000506	Fosc
+36000507	Clar
+36000508	Cine (vermell)
+36000509	Cine (blau)
+36000510	Blanc i negre
+36000511	Sèpia
+37000000	Autor desconegut
+37000001	Cançó desconeguda
+37000002	%s\nja és a preferits.
+37000003	%s\nja no és a preferits.
+37100000	Carrega exemple
+37100001	Contrasenya
+37100002	Nou
+37100004	Compàs
+37100011	Compàs %d
+40000000	Per què no canviem la decoració?
+40000001	Em puc canviar de roba?
+40000002	Puc canviar de canal?
+40000003	Puc canviar la música?
+40000004	Ei, juguem a alguna cosa!
+40000005	Gràcies, però ja n'hi ha prou.
+40000006	Un altre cop? Em sembla que ja n'hi ha prou.
+40000007	Para!
+40000008	Ei, que ja n'hi ha prou!
+40000009	S'ha acabat!
+40000010	No, no, no!
+40000011	Ara no, d'acord?
+40000012	Eh...
+40000013	Eh... Potser més tard.
+40000014	No, no, no!
+40000015	Ai! Ja... Ja no puc més!
+40000016	Doncs, eh...
+40000017	Gràcies!
+40000018	Hola...
+40000019	Ei, ei...
+40000020	Quedem-nos una mica més junts!
+40000021	D'acord?
+40000022	De debò!?
+40000023	Genial!
+40000024	Ji, ji!
+40000025	Saps...
+40000026	Eh...
+40000027	Només et volia dir...
+40000028	Estiguem sempre junts.
+40000029	M'ho promets?
+40000030	Molt bé! Continua així!
+40000031	Perfecte! Un altre cop!
+40000032	Continua així! Som-hi!
+40000033	Genial!
+40000034	Ho hem aconseguit!
+40000035	Oh, no...
+40000100	Ei, canviem la decoració!
+40000101	Em vull canviar de roba!
+40000102	Puc canviar de canal?
+40000103	Escoltem una altra cosa!
+40000104	Ei, juguem a alguna cosa!
+40000105	Ara no. Després, d'acord?
+40000106	Un altre cop? No, gràcies.
+40000107	Ei!
+40000108	Vinga, ja n'hi ha prou!
+40000109	S'ha acabat!
+40000110	No, no, no! Para!
+40000111	D'acord, d'acord, ja està bé...
+40000112	Ehm...
+40000113	Mmm... Potser després, eh?
+40000114	No, no, no!
+40000115	Va, home! ...Què et passa!?
+40000116	Eh...
+40000117	Gràcies.
+40000118	Ei, ei...
+40000119	Holaaa?
+40000120	Juguem!
+40000121	Què?
+40000122	De debò!?
+40000123	Ets la bomba!
+40000124	Ji, ji!
+40000125	Ei!
+40000126	Eh...
+40000127	És que...
+40000128	No te'n vagis, d'acord?
+40000129	Promet-me que et quedes!
+40000130	Bé! Continua així!
+40000131	Que guai! Ben fet!
+40000132	No està malament! Més!
+40000133	Bona feina!
+40000134	Visca!
+40000135	Carai...
+40000200	Canviem la decoració?
+40000201	Em vull posar una altra cosa.
+40000202	Canvio de canal, d'acord?
+40000203	Ei, canviem la música!
+40000204	Ei, juguem a alguna cosa!
+40000205	Gràcies per tot, però ja n'hi ha prou.
+40000206	Això un altre cop? Gràcies, però... vinga, va.
+40000207	Ei!
+40000208	Ep, ep. Ja està bé.
+40000209	I ara ja pots parar.
+40000210	Para, para, para!
+40000211	Va, home...
+40000212	*sospir*
+40000213	Ehm... Torna més tard.
+40000214	Para, para, para!
+40000215	Ei! ...Què et penses que fas!?
+40000216	H-Hola...
+40000217	Doncs, ehm...
+40000218	Gràcies.
+40000219	Ji, ji.
+40000220	Té, pren!
+40000221	Vinga, vinga...
+40000222	Hum!
+40000223	Gràcies! Continua així!
+40000230	Bé! Un altre cop!
+40000231	No està malament! Més!
+40000232	No està malament! Som-hi!
+40000233	Brutal!
+40000234	Impressionant!
+40000235	Mare meva...
+40000300	Potser ja toca redecorar.
+40000301	Em puc canviar?
+40000302	Puc canviar de canal?
+40000303	M'agradaria canviar la música.
+40000304	Vols jugar a alguna cosa?
+40000305	Quin detall, però ja n'hi ha prou.
+40000306	Això un altre cop? Deixa-ho estar.
+40000307	Ei, tu!
+40000308	Para! Ja n'hi ha prou.
+40000309	A poc a poc, no ens passem.
+40000310	Això no es fa!
+40000311	Ara no és el millor moment...
+40000312	Mmm...
+40000313	Mmm... Potser més tard?
+40000314	Això no es fa!
+40000315	No! ...Increïble!
+40000316	Hola, eh...
+40000317	Mil gràcies.
+40000318	Ji, ji.
+40000319	Doncs...
+40000320	Passem una estona junts.
+40000321	D'acord?
+40000322	Ai, tu!
+40000323	Em fas tan feliç!
+40000324	Ji, ji.
+40000325	Ei!
+40000326	Escolta...
+40000327	Eh...
+40000328	Sempre estarem junts, oi?
+40000329	Promet-m'ho!
+40000330	Meravellós! Una ronda més!
+40000331	Bé! Continua així!
+40000332	No et rendeixis!
+40000333	Sí!
+40000334	Ben fet!
+40000335	No...
+40000400	Donem un aire nou a l'habitació.
+40000401	Tinc ganes d'un altre conjunt!
+40000402	Toca canviar de canal.
+40000403	Puc canviar la música?
+40000404	Vinga, juguem a alguna cosa!
+40000405	Gràcies, però ja n'hi ha prou.
+40000406	Això un altre cop? Gràcies, però no.
+40000407	Ei, tu!
+40000408	Para! Ja està bé.
+40000409	Ja n'hi ha prou!
+40000410	Prou! Tot té un límit!
+40000411	Ara no és el millor moment...
+40000412	Eh...
+40000413	Eh... Passa més tard, d'acord?
+40000414	Prou! Tot té un límit!
+40000415	Prou, va. Ets impossible.
+40000416	H-Hola.
+40000417	Eh...
+40000418	Mil gràcies.
+40000419	He, he, he.
+40000420	Hum!
+40000421	De res.
+40000422	Hum!
+40000423	Compto amb tu!
+40000430	Brutal! Vinga, vinga!
+40000431	No està malament! Més!
+40000432	Segueix el ritme! Una altra!
+40000433	Bé!
+40000434	No està malament!
+40000435	Ostres...
+40000500	Aquesta habitació necessita un canvi.
+40000501	Em puc posar una altra cosa?
+40000502	Canvio de canal, d'acord?
+40000503	Puc posar una cançó nova?
+40000504	Ei, juguem a alguna cosa!
+40000505	Ja n'hi ha prou. Potser després?
+40000506	Un altre cop...? No en necessito més.
+40000507	Ei, tu!
+40000508	Vinga, ja està bé!
+40000509	Ja n'hi ha prou, no?
+40000510	Para! Estic fins al capdamunt!
+40000511	Ara no em va bé.
+40000512	Va, vinga...
+40000513	Mmm... Potser d'aquí a una estona?
+40000514	Para! Estic fins al capdamunt!
+40000515	Ai! ...Ara no et puc aguantar!
+40000516	Ehm...
+40000517	Gràcies.
+40000518	Hola...
+40000519	Ei... Escolta!
+40000520	Passem una estona junts!
+40000521	D'acord?
+40000522	Ji, ji!
+40000523	Genial!
+40000524	Ji, ji!
+40000525	Ei!
+40000526	Doncs, eh...
+40000527	Escolta...
+40000528	Sempre seràs al meu costat, oi?
+40000529	Promet-m'ho!
+40000530	Això pinta bé! Seguim!
+40000531	Perfecte! Un altre cop!
+40000532	Demostra què saps fer! Som-hi!
+40000533	Visca!
+40000534	Genial!
+40000535	Mare de Déu...
+50000505	Estil
+50000510	Expressió
+50000522	Animació
+50000531	SENSE DADES
+50000533	Ordre
+50000534	Esborra
+50000567	Cap
+51000000	Brillantor
+51000001	Filtre color
+51000002	Data visible
+51000003	Format d'imatge
+51000004	Fotos de l'XMB (TM)
+51000005	Imatges 2D
+51000006	Reinicia el fons
+51000007	JPEG (qualitat alta)
+51000008	JPEG (qualitat baixa)
+60000000	SENSE DADES
+60000002	Cal desar les dades del\nsistema. Vols continuar?
+60001004	Perfils
+60001018	Tornar al menú principal?
+60001019	Vols tornar a triar cançó?
+60002006	Cancel·la
+60006015	Esborrat.
+60007004	Esborra
+60007010	Aniversari
+60007011	Sexe
+60007012	Títol
+60007034	Home
+60007035	Dona
+60007038	Personatge
+60008005	Dificultat:
+60008305	Pots escriure un comentari.
+60008308	Esborrar aquest perfil?
+60010010	S'està desant...
+60010011	Espera.
+60020044	No s'ha trobat res.
+60020049	No hi ha Edits.
+70000000	El gran debut
+70000001	Hola, DIVA!
+70000002	El país EXTREME
+70000003	El primer pas
+70000004	Principiant
+70000005	Aficionat
+70000006	Jugador avançat
+70000007	Jugador professional
+70000008	El meu primer perfect
+70000009	El meu ídol
+70000010	El nostre ídol
+70000011	L'ídol de tothom
+70000012	Ídol mundial
+70000013	Ídol galàctic
+70000014	Ídol de l'univers
+70000015	Ídol del multivers
+70000016	Director en cap
+70000017	Tècnic
+70000018	Sota els focus
+70000019	Cinèfil refinat
+70000020	La primera pífia
+70000021	Per ben poc
+70000027	El seguici de Meiko
+70000028	Presentació del grup
+70000029	Boig pels objectes
+70000030	Jugador de debò
+70000031	Gairebé impecable
+70000032	Pels pèls
+70000033	SAFE, per fi
+70000034	39 GET!
+70000035	Aspirant
+70000036	Bons reflexos
+70000037	Sang freda
+70000038	Ull de falcó
+70000039	Precisió de rellotger
+70000040	Uneix els punts
+70000041	Mestre desbloquejador
+70000042	Actuació muntada
+70000043	Editor amb bon ull
+70000044	M'agrada!
+70000045	Perdó!
+70000046	El millor amic de Miku
+70000047	El millor amic de Rin
+70000048	El millor amic de Len
+70000049	El millor amic de Luka
+70000050	El millor amic de Kaito
+70000051	El millor amic de Meiko
+70000052	Zona de confort
+70000053	Després de la tempesta
+70000054	Tothom ens vol
+70000055	Ballmanetes
+70000056	A ballar!
+70000057	Mestre decorador
+70000058	Passió per la moda
+70000059	Mà foradada
+70000060	Bon profit!
+70000061	Bon dia!
+70000062	Melòman
+70000063	Cinèfil
+70000064	Crític d'art
+70000065	Ull clínic
+70000066	Editor novell
+70000067	P de productor
+70000068	Repertori
+70000069	Fotògraf
+70000070	Cara coneguda
+70000071	La colla
+70000072	L'armari de Miku
+70000073	El bagul de Rin
+70000074	La taquilla de Len
+70000075	La calaixera de Luka
+70000076	El vestidor de Kaito
+70000077	El tocador de Meiko
+70000078	Col·leccionista de mòduls
+70000079	Mestre de l'estil
+70000080	Canvi de look
+70000081	Mestre dels mòduls
+70000082	Tothom a canviar-se!
+70000083	Totes les skins
+70000084	Habitació amb vistes
+70000085	Boig pels mobles
+70000086	Fan dels accessoris
+70000087	Cor d'or
+70000088	Organitzador
+70000089	Gran galeria
+70000090	Butxaca plena
+70000091	Mikumilionari
+70000092	Fer saltar la banca
+70000093	La gran vida amb Miku
+70000094	Un dia qualsevol
+70000095	Marató DIVA!
+70000096	Premi!
+70000097	Fama
+70000098	Mestre dels títols
+70010000	Comença el joc.
+70010001	Supera el tutorial.
+70010002	Supera el tutorial EXTREME.
+70010003	Supera el tutorial EXTREME
+70010004	Totes les cançons en EASY.
+70010005	Totes en NORMAL.
+70010006	Totes les cançons en HARD.
+70010007	Totes en EXTREME.
+70010008	Un PERFECT en una cançó.
+70010009	PERFECT en totes les de
+70010010	PERFECT en totes les de
+70010011	PERFECT en totes les de
+70010012	PERFECT en 10 cançons de
+70010013	PERFECT en 20 cançons de
+70010014	PERFECT en 30 cançons de
+70010015	PERFECT en totes les de
+70010016	Supera cada Chance Time i
+70010017	Supera totes les Technical
+70010018	Supera 10 destacades.
+70010019	Mira el vídeo de totes.
+70010020	El primer DROP×OUT.
+70010021	El primer SO CLOSE.
+70010022	Supera 100 cançons: Hatsune
+70010023	Supera 100 cançons amb
+70010024	Supera 100 cançons amb
+70010025	Supera 100 cançons amb
+70010026	Supera 100 cançons: Kaito.
+70010027	Supera 100 cançons: Meiko.
+70010028	Fes servir un cop cada
+70010029	Juga amb cada mòdul.
+70010030	Juga 500 cops:
+70010031	Supera-la amb 1 SAFE.
+70010032	Fes-ho 39 cops amb 1 SAFE.
+70010033	Supera una cançó amb SAFE a
+70010035	Juga amb tres alhora:
+70010036	Supera-ho tot fent servir
+70010037	Supera-ho tot fent servir
+70010038	Supera-ho tot fent servir
+70010039	Supera-ho tot fent servir
+70010040	Supera-ho tot fent servir
+70010041	Desbloqueja-ho tot:
+70010042	Juga 10 cops amb Edits.
+70010043	Mira 10 vídeos d'Edits.
+70010044	Marca una cançó preferida:
+70010045	Visita cada personatge
+70010046	Amistat de Hatsune Miku
+70010047	Amistat de Kagamine Rin
+70010048	Amistat de Kagamine Len
+70010049	Amistat de Megurine Luka
+70010050	Amistat de Kaito
+70010051	Amistat de Meiko
+70010052	Activa el Fever en
+70010053	Capgira el pitjor
+70010054	Compleix 10 peticions.
+70010055	Supera el ballmanetes.
+70010056	Supera el ballmanetes sense
+70010057	Redecora 50 cops.
+70010058	Canvia de mòdul 10 cops
+70010059	Fes 50 regals en total.
+70010060	Fes servir el temporitzador
+70010061	Posa el despertador i apaga
+70010062	Canvia amb la gramola la
+70010063	Mira un vídeo a la tele.
+70010064	Mostra una imatge de la
+70010065	Fes 3.900.000 punts en el
+70010066	Crea un Edit.
+70010067	Passa 100 h a l'Edit Mode.
+70010070	Baixa un Edit del
+70010071	Afegeix 10 entrades a
+70010072	Hatsune Miku: aconsegueix
+70010073	Kagamine Rin: aconsegueix
+70010074	Kagamine Len: aconsegueix
+70010075	Megurine Luka: aconsegueix
+70010076	Tingues els mòduls de Kaito.
+70010077	Tingues els mòduls de Meiko.
+70010078	Reuneix 87 mòduls.
+70010079	Reuneix-ne 51: estil,
+70010080	Reuneix 23 skins.
+70010081	Reuneix tots els mòduls.
+70010082	Reuneix-ho tot: estil,
+70010083	Reuneix totes les skins.
+70010084	Reuneix tots els temes.
+70010085	Reuneix tots els mobles.
+70010086	Reuneix els accessoris.
+70010087	Reuneix tots els regals.
+70010088	Mira totes les escenes.
+70010089	Reuneix a la galeria totes
+70010090	Reuneix en total 100,000
+70010091	Reuneix en total 1,000,000
+70010092	Reuneix en total 10,000,000
+70010093	Reuneix en total 99,999,999
+70010094	Juga en total més de
+70010095	Juga en total més de
+70010096	Mira els crèdits finals.
+70010097	Aconsegueix 50 títols.
+70010098	Aconsegueix-los tots.
+70020003	amb PERFECT.
+70020009	EASY.
+70020010	NORMAL.
+70020011	HARD.
+70020012	EXTREME.
+70020013	EXTREME.
+70020014	EXTREME.
+70020015	EXTREME.
+70020016	cada cançó:
+70020017	Zones i cada cançó:
+70020019	cada cançó.
+70020022	Miku.
+70020023	Kagamine Rin.
+70020024	Kagamine Len.
+70020025	Megurine Luka.
+70020026	
+70020027	
+70020028	joc de ritme.
+70020030	cops.
+70020032	
+70020033	l'última nota.
+70020035	els objectes de repte.
+70020036	Stealthy Target.
+70020037	Chaos Storm.
+70020038	Overclocker.
+70020039	Cool Perfectionist+.
+70020040	Nanotargetter.
+70020041	llista de desbloqueig.
+70020044	joc amb Edits.
+70020045	a la DIVA Room.
+70020046	al màxim.
+70020047	al màxim.
+70020048	al màxim.
+70020049	al màxim.
+70020050	al màxim.
+70020051	al màxim.
+70020052	contacte amb
+70020053	humor.
+70020056	errors.
+70020058	cops.
+70020060	almenys 3 minuts.
+70020061	l'alarma.
+70020062	la música de casa.
+70020064	galeria a la pantalla.
+70020065	crèdits finals.
+70020070	rànquing.
+70020071	els perfils.
+70020072	els mòduls.
+70020073	els mòduls.
+70020074	els mòduls.
+70020075	els mòduls.
+70020079	objectes.
+70020082	objectes.
+70020089	les imatges.
+70020090	Diva Points.
+70020091	Diva Points.
+70020092	Diva Points.
+70020093	Diva Points.
+70020094	24 hores.
+70020095	100 hores.
+70030016	joc de ritme.
+70030017	joc de ritme.
+70030028	
+70030036	
+70030037	
+70030038	
+70030039	
+70030040	
+70030052	personatge.
+70030070	
+80000025	Personatge
+80000100	Treu
+90000000	Supera la cançó un cop.
+90000003	Supera-la 5 cops.
+90000006	Supera-la 6 cops.
+90000009	Supera-la en HARD.
+90000012	Totes en NORMAL.
+90000015	Totes les cançons en HARD.
+90000018	Totes en EXTREME.
+90000021	Treu la nota GREAT.
+90000024	Falla la cançó amb un
+90000025	DROP×OUT.
+90000027	Supera la cançó amb els
+90000028	mòduls recomanats.
+90000030	Supera el joc de ritme 393
+90000031	cops o fes un Cross-Save.
+90000033	Juga a cada dificultat.
+90000036	Supera 10 Technical Zones.
+90000039	Supera 39 Technical Zones.
+90000042	Fes un combo de 100 notes
+90000043	en una partida.
+90000045	Fes un combo de 85 notes
+90000048	Supera una cançó amb
+90000049	"Cool Perfectionist+"
+90000050	(repte).
+90000052	"Stealthy Target"
+90000053	(objecte).
+90000055	"Overclocker".
+90000057	Supera una cançó amb
+90000058	"Chaos Storm".
+90000061	"Nano-targeter"
+90000062	(objecte).
+90000063	Supera una cançó amb
+90000064	"Wind-Up Key"
+90000065	(objecte).
+90000067	"Heart".
+90000070	"Mechanical Wings"
+90000071	(complement).
+90000073	"Monocle".
+90000076	"Fake Mustache"
+90000077	(objecte).
+90000079	"Bird's Nest"
+90000080	(objecte).
+90000082	"White Eyepatch"
+90000083	(objecte).
+90000085	"White Mask"
+90000086	(objecte).
+90000088	"Nekomata Tails"
+90000089	(objecte).
+90000090	Supera una cançó amb
+90000091	"Mini Silk Hat"
+90000092	(objecte).
+90000094	"Black Bookbag" o
+90000095	"Red Bookbag".
+90000096	Supera la cançó amb un
+90000097	objecte a la cara.
+90000102	Supera la cançó amb 0 d'un
+90000103	d'aquests: COOL, GOOD,
+90000104	SAFE, BAD o MISS.
+90000105	Supera la cançó amb 12 d'un
+90000108	Supera la cançó amb 21 d'un
+90000111	Supera la cançó amb 39 d'un
+90000114	Supera 30 cançons en total
+90000115	amb Hatsune Miku.
+90000117	Supera 35 cançons en total
+90000120	Supera 40 cançons en total
+90000123	Supera 45 cançons en total
+90000126	Supera 50 cançons en total
+90000130	amb Kagamine Rin.
+90000145	amb Kagamine Len.
+90000157	amb Megurine Luka.
+90000169	amb Kaito.
+90000178	amb Meiko.
+90000192	Supera un total de
+90000193	3 cançons.
+90000196	5 cançons.
+90000199	2 cançons.
+90000202	9 cançons.
+90000205	10 cançons.
+90000208	8 cançons.
+90000211	11 cançons.
+90000214	14 cançons.
+90000217	20 cançons.
+90000220	17 cançons.
+90000223	24 cançons.
+90000226	25 cançons.
+90000229	23 cançons.
+90000232	26 cançons.
+90000235	29 cançons.
+90000238	35 cançons.
+90000241	32 cançons.
+90000244	39 cançons.
+90000247	42 cançons.
+90000250	38 cançons.
+90000253	50 cançons.
+90000256	55 cançons.
+90000259	60 cançons.
+90000262	65 cançons.
+90000265	70 cançons.
+90000268	75 cançons.
+90000271	80 cançons.
+90000274	85 cançons.
+90000277	90 cançons.
+90000280	95 cançons.
+90000283	100 cançons.
+90000286	105 cançons.
+90000289	110 cançons.
+90000292	115 cançons.
+90000295	120 cançons.
+90000298	125 cançons.
+90000301	130 cançons.
+90000304	135 cançons.
+90000307	140 cançons.
+90000310	145 cançons.
+90000313	150 cançons.
+90000316	155 cançons.
+90000319	160 cançons.
+90000322	165 cançons.
+90000325	170 cançons.
+90000328	175 cançons.
+90000331	180 cançons.
+90000334	185 cançons.
+90000337	190 cançons.
+90000340	195 cançons.
+90000343	200 cançons.
+90000345	Torna-hi i supera-la.
+90000348	Torna-hi 3 cops
+90000349	i supera la cançó.
+90000351	Torna-hi 4 cops
+90000352	i supera la cançó.
+90000354	Combo de 260 en la cançó
+90000355	(en total).
+90000357	Combo de 393 en la cançó
+90000358	(en total).
+90000360	Combo de 500 en la cançó
+90000361	(en total).
+90000363	Combo de 529 en la cançó
+90000364	(en total).
+90000366	Combo de 630 en la cançó
+90000367	(en total).
+90000369	Combo de 712 en la cançó
+90000370	(en total).
+90000372	Combo de 968 en la cançó
+90000373	(en total).
+90000375	Combo de 1000 en la cançó
+90000376	(en total).
+90000378	Combo de 3939 en la cançó
+90000379	(en total).
+90000381	Suma en aquesta cançó
+90000382	1,000,000 punts.
+90000384	Combo de 696 en la cançó
+90000385	(en total).
+90000388	2,000,000 punts.
+90000391	3,000,000 punts.
+90000394	3,930,000 punts.
+90000397	6,300,000 punts.
+90000400	8,150,000 punts.
+90000402	Supera una cançó en HARD.
+90000405	Supera 5 cançons diferents
+90000406	(joc de ritme).
+90000408	Supera 10 cançons diferents
+90000411	Supera 15 cançons diferents
+90000414	Supera 20 cançons diferents
+90000417	Supera 25 cançons diferents
+90000420	Supera 30 cançons diferents
+90000423	Supera 35 cançons diferents
+90000426	Supera 39 cançons en total
+90000427	amb Hatsune Miku.
+90000429	Combo de 815 en la cançó
+90000430	(en total).
+90000432	Combo de 556 en la cançó
+90000433	(en total).
+90000435	Combo de 860 en la cançó
+90000436	(en total).
+menu.Display	Pantalla
+menu.Game	Joc
+menu.Controls	Controls
+menu.Mods	Mods
+menu.Confirm	Tria
+menu.Back	Enrere
+menu.◀ ▶ Change	◀ ▶ Canvia
+menu.L / R Tabs	L / R Pestanyes
+menu.F1 / Select Close	F1 / Select Tanca
+menu.RESTART	REINICIA
+menu.SOON	AVIAT
+menu.Press a key...	Prem una tecla...
+menu.Off	No
+menu.On	Sí
+menu.Coming in a later version	Arribarà en una versió posterior
+menu.Display mode	Mode de pantalla
+menu.Windowed	Finestra
+menu.Fullscreen	Pantalla completa
+menu.Window size	Mida de la finestra
+menu.Size of the window when not in fullscreen	Mida de la finestra quan no és a pantalla completa
+menu.Used in windowed mode (fullscreen fills the screen)	En mode finestra (a pantalla completa s'omple tota)
+menu.Render resolution	Resolució de renderitzat
+menu.720p (original)	720p (original)
+menu.Sharper image and interface	Imatge i menús més nítids
+menu.Smooth	Fluid
+menu.Smooth: 120 fps on any screen, no tearing. Off: may tear	Fluid: 120 fps en qualsevol pantalla, sense talls. No: la imatge es pot tallar
+menu.FPS counter	Comptador d'FPS
+menu.Texture filtering	Filtratge de textures
+menu.As the game	Com el joc
+menu.Anisotropic 2x	Anisòtrop 2x
+menu.Anisotropic 4x	Anisòtrop 4x
+menu.Anisotropic 8x	Anisòtrop 8x
+menu.Anisotropic 16x	Anisòtrop 16x
+menu.Sharper textures seen at an angle (floors, stages)	Textures més nítides vistes de biaix (terres, escenaris)
+menu.HD textures	Textures HD
+menu.Make HD textures	Crea textures HD
+menu.Button icons	Icones dels botons
+menu.Auto: Xbox icons while an Xbox controller is connected	Auto: icones d'Xbox si hi ha un comandament d'Xbox connectat
+menu.Aspect ratio	Proporció de la imatge
+menu.16:9 (black bars)	16:9 (bandes negres)
+menu.Stretch	Estira
+menu.On a screen that is not 16:9	En una pantalla que no és 16:9
+menu.Frame rate	Fotogrames
+menu.30 fps (original)	30 fps (original)
+menu.120 fps (experimental)	120 fps (experimental)
+menu.120: a 120 Hz screen, or VSync Smooth	120: una pantalla de 120 Hz o VSync Fluid
+menu.Language	Idioma
+menu.The game's menus (not the songs or the lyrics). Applies the next time the game starts	Els menús del joc (no les cançons ni les lletres). S'aplica el proper cop que obris el joc
+menu.Pause in background	Pausa en segon pla
+menu.Pause while another window has the focus	Pausa si una altra finestra és activa
+menu.Skip start-up logos	Omet els logotips inicials
+menu.SEGA and Crypton logos (the opening movie: press Start). Applies the next time the game starts	SEGA i Crypton (vídeo d'obertura: prem Start). S'aplica el proper cop que obris el joc
+menu.Live audience	Públic dels concerts
+menu.Follows you	Et segueix
+menu.Always cheers	Sempre anima
+menu.Live shows: the audience only waves while you move the right stick (original), or always	Concerts: el públic només es mou si mous la palanca dreta (original), o sempre
+menu.Birthday month	Mes de naixement
+menu.Birthday day	Dia de naixement
+menu.Your birthday, celebrated in the DIVA Room	El teu aniversari, que se celebra a la DIVA Room
+menu.Not set	Sense definir
+menu.January	Gener
+menu.February	Febrer
+menu.March	Març
+menu.April	Abril
+menu.May	Maig
+menu.June	Juny
+menu.July	Juliol
+menu.August	Agost
+menu.September	Setembre
+menu.October	Octubre
+menu.November	Novembre
+menu.December	Desembre
+menu.Open the screenshots folder	Obre la carpeta de captures
+menu.F12 saves a screenshot there	F12 hi desa una captura de pantalla
+menu.Open the photos folder	Obre la carpeta de fotos
+menu.Photos taken in the game; your pictures for the Photo Studio	Fotos fetes al joc; les teves imatges per a l'estudi fotogràfic
+menu.Unlock everything	Desbloqueja-ho tot
+menu.Songs, modules, items, skins, DIVA Room, gallery. Your saves are copied first	Cançons, mòduls, objectes, skins, DIVA Room, galeria. Abans es copien les partides
+menu.Press again to unlock everything. There is no way back but the copy of your saves	Prem un altre cop per desbloquejar-ho tot. Només es desfà amb la còpia de les partides
+menu.Unlocked. Go back to the Home menu, then save in the game to keep it	Desbloquejat. Torna al menú principal i desa al joc per conservar-ho
+menu.Load your save first, then try again (a new game: save it, then load it)	Carrega primer la partida i torna-ho a provar (partida nova: desa-la i carrega-la)
+menu.Nothing was changed: the saves could not be copied (see run.log)	No s'ha canviat res: no s'han pogut copiar les partides (mira run.log)
+menu.Open the save backups folder	Obre la carpeta de còpies de seguretat
+menu.A copy of your saves at each start (the 5 newest)	Una còpia de les partides cada cop que obres el joc (les 5 últimes)
+menu.Restore a save backup	Restaura una còpia de seguretat
+menu.No	No
+menu.Your saves go back to that copy the next time the game starts (today's are kept)	Es recuperarà aquesta còpia el proper cop que obris el joc (les d'ara es conserven)
+menu.Master volume	Volum general
+menu.Mute in background	Silenci en segon pla
+menu.Silence while another window has the focus	Sense so si una altra finestra és activa
+menu.Controller vibration	Vibració del comandament
+menu.0 % turns it off	0 % la desactiva
+menu.Triangle	Triangle
+menu.Circle	Cercle
+menu.Cross	Creu
+menu.Square	Quadrat
+menu.Up	Amunt
+menu.Down	Avall
+menu.Left	Esquerra
+menu.Right	Dreta
+menu.Keyboard key. Cross / Enter, then press the new key (Esc cancels)	Tecla. Creu / Retorn i després la tecla nova (Esc cancel·la)
+menu.Reset to defaults	Valors per defecte
+menu.Arrows, Z X A S, Q W 1 2, Enter, Tab	Fletxes, Z X A S, Q W 1 2, Retorn, Tab
+menu.Applies the next time the game starts. Mods load in name order	S'aplica el proper cop que obris el joc. Els mods es carreguen per ordre alfabètic
+menu.No mods yet	Encara no hi ha mods
+menu.Put each mod in its own folder in mods (see the README)	Posa cada mod en una carpeta pròpia dins de mods (mira el README)
+menu.Open the mods folder	Obre la carpeta de mods
+menu.Open the DLC folder	Obre la carpeta de DLC
+menu.Put your DLC packages (.pkg) there: installed the next time the game starts	Posa-hi els paquets de DLC (.pkg): s'instal·laran el proper cop que obris el joc
+menu.Open the Edits folder	Obre la carpeta d'Edits
+menu.Put .divaedit files there to get them in Edit Mode; yours are in "my edits"	Posa-hi fitxers .divaedit per a l'Edit Mode; els teus són a "my edits"
+menu.LOAD AN EDIT	CARREGA UN EDIT
+menu.SAVE THE EDIT	DESA L'EDIT
+menu.DELETE AN EDIT	ESBORRA UN EDIT
+menu.REPLACE THIS EDIT?	SUBSTITUIR AQUEST EDIT?
+menu.DELETE THIS EDIT?	ESBORRAR AQUEST EDIT?
+menu.New Edit (slot 	Edit nou (espai 
+menu.(no name)	(sense nom)
+menu.Replace 	Substitueix: 
+menu.No, go back	No, torna enrere
+menu.Yes, replace 	Sí, substitueix: 
+menu.Yes, delete 	Sí, esborra: 
+menu.CHOOSE A PICTURE	TRIA UNA IMATGE
+menu.No picture: put JPG or PNG files in the "photos" folder	Cap imatge: posa fitxers JPG o PNG a la carpeta "photos"
+button.Yes	Sí
+button.No	No
+button.Return to Game	Torna al joc
+button.Retry	Repeteix
+button.Return to Song Select	Tria una altra cançó
+button.Buy	Compra
+button.Cancel	Cancel·la
+button.Purchased	Comprat
+button.BACK	ENRERE
+button.RETRY	REPETEIX
+button.GRAPH	GRÀFIC
+button.WATCH VIDEO	MIRA EL VÍDEO
+button.CUSTOMIZE	ESTIL
+button.UNLOCKABLES	DESBLOQUEIG
+button.PLAY	JUGA
+button.Unlockables	Desbloqueig
+button.Network	Xarxa
+button.Edit Mode	Edit Mode
+button.Rhythm Game	Joc de ritme
+button.Home	Inici
+button.Customize	Estil
+button.Other	Altres
+button.Shop	Botiga
+button.Alarm Clock	Despertador
+button.Art Gallery	Galeria
+button.Kitchen Timer	Temporitzador
+button.Play	Juga
+button.Options	Opcions
+button.Records	Rècords

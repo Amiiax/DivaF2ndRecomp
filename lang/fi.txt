@@ -1,0 +1,2418 @@
+# Hatsune Miku: Project DIVA F 2nd - Finnish menus (Language option, F1 menu).
+# One line per string: game string id, a tab, the text. "\n" is a new line.
+# Song names, lyrics and character names are left to the game.
+# "name": as listed in the F1 menu. "menu.<English>": the F1 menu itself. "button.<English>": the pictures of tools/make_buttons.py.
+# Skins (gm_customize_skin_tbl.farc).
+name	Suomi
+100000	Pelaa rytmipeliä.
+100001	Vietä aikaa hahmon huoneessa.
+100002	Osta moduuleja ja esineitä.
+100003	Tee omia videoita ja nuottikarttoja.
+100004	Katso AR-konsertteja ja ota kuvia.
+100005	Katso konsertteja ja ota kuvia.
+100006	Lataa ja jaa dataa.
+100007	Katso ennätyksiäsi.
+100008	Muuta pelin asetuksia.
+100009	Pelaa opastus.
+100010	Siirry rytmipeliin.
+100011	Siirry Edit-peliin.
+100012	Valitse kappale.
+100013	Valitse kappale.
+100014	Valitse kappale.
+100015	Valitse yhteyden tyyppi.
+100019	Valitse vaihtoehto.
+100020	Valitse kappale.
+100021	Aseta tempo (BPM) ja tahtilaji.
+100022	Valitse videon moduuli.
+100023	Valitse videon lava.
+100024	Valitse Edit.
+100025	Valitse esimerkki-Edit.
+100026	Jaa ja lataa Editejä.
+100030	Jaa ja lataa Editejä.
+100033	Jaa ja lataa Editejä.
+100046	Ota kuvia hahmoista.
+100048	Katso konsertteja.
+100049	Aseta kuvien tausta ja asennot.
+200000	: Takaisin
+200001	: Takaisin
+200002	: OK
+200003	: Siirry   : OK   : Takaisin
+200004	: Siirry   : OK   : Takaisin
+200005	: Siirry   : Käännä   : Zoomaa   : Palauta kulma   : OK
+200006	: Siirry   : Käännä   : Käännä/Zoomaa   : Palauta kulma   : OK
+200007	: Ohje   : Siirry   : Vaikeustaso   : Vaihda sivua   : Kuuntele   : Lajittele   : OK   : Takaisin   
+200008	: Siirry   : Vaikeustaso   : OK   : Takaisin
+200009	: Siirry   : OK   : Takaisin
+200010	: OK   : Takaisin
+200011	: Siirry   : OK   : Sulje
+200012	: Siirry   : OK   : Takaisin
+200013	: Siirry   : Vaihda   : Kuuntele   : Sulje
+200014	: Siirry   : OK   : Sulje
+200015	: Siirry   : OK
+200016	: Sulje
+200017	: Ohje   : Siirry   : Välilehti   : Vaihda sivua   : OK   : Takaisin
+200018	: Siirry   : Suosikki   : OK   : Takaisin
+200019	: Siirry   : Suosikki   : OK   : Takaisin
+200020	: Muokkaa äänilähdettä   : Välilehti   : Siirry   : Vaihda sivua   : Kuuntele   : OK   : Takaisin
+200021	: Muokkaa äänilähdettä   : Välilehti   : Siirry   : Vaihda sivua   : Kuuntele   : OK   : Takaisin
+200022	: Siirry   : OK   : Takaisin
+200023	: Siirry   : Vaihda sivua   : OK   : Takaisin
+200024	: Siirry   : Vaihda sivua   : OK   : Takaisin
+200025	: Siirry   : OK   : Takaisin
+200026	: Siirry   : Pikasiirto   : Käännä   : Esikatselu   : OK   : Takaisin
+200027	: Siirry   : Pikasiirto   : Käännä   : Zoomaa   : Esikatselu   : OK   : Takaisin
+200028	: Siirry   : Pikasiirto   : OK   : Takaisin
+200029	: Siirry   : Pikasiirto   : Esikatselu   : OK   : Takaisin
+200030	: Muuta määrää   : Siirry   : OK   : Takaisin
+200031	: Siirry   : OK   : Takaisin
+200032	Tallennetaan... Odota hetki.
+200033	: Siirry   : OK   : Takaisin
+200034	: Siirry   : Kappaletyyppi   : Vaihda sivua   : OK   : Takaisin
+200035	: Ohje   : Välilehti   : Siirry   : Vaihda sivua   : Kuuntele   : OK   : Takaisin
+200036	: Ohje   : Merkkitila   : OK   : Takaisin
+200037	: Ohje   : Siirry   : Zoomaa   : OK   : Takaisin
+200038	: Tauko   : Näytä ohje   : Zoomaa   : Näytä kehys   : Sanat päälle/pois
+200039	: Takaisin
+200040	: Siirry   : OK   : Takaisin
+200041	: Näytä ohje   : Takaisin
+200042	: Ohje   : Näytä ohje   : Vaihda hahmoa   : Ota kuva   : Siirrä hahmoa   : Käännä/Zoomaa    : Akseli/Kallistus    : Valikko   : Palauta paikka   : Takaisin
+200043	: Vaihda hahmoa   : Siirry   : Siirrä valikkoa   : OK   : Sulje
+200044	: Siirry   : OK   : Takaisin
+200045	: Ohje   : Siirry   : OK   : Takaisin
+200046	: Siirry   : Palauta asu   : OK   : Takaisin
+200047	: Siirry   : Vaihda hahmoa   : Palauta asu   : OK   : Takaisin
+200048	: Siirry   : Pikasiirto   : Käännä   : Zoomaa   : OK   : Takaisin
+200049	: Siirry   : Pikasiirto   : Käännä   : Zoomaa   : Pue   : Takaisin
+200050	: Siirry   : Valitse   : Takaisin
+200051	: Siirry   : Vaihda sivua   : OK   : Takaisin
+200052	: Ohje   : Asetukset   : Koko näyttö   : Pikasiirto   : Siirrä   : Valitse   : Zoomaa   : Katso video   : Muokkausvalikko   : OK
+200053	: Ohje   : Asetukset   : Koko näyttö   : Pikasiirto   : Siirrä   : Valitse   : Zoomaa   : Katso video   : Muokkausvalikko
+200054	: Ohje   : Asetukset   : Päänäyttö   : Viivat päälle/pois   : Pikasiirto   : Siirrä   : Valitse   : Zoomaa   : Katso video   : Muokkausvalikko   : OK
+200055	: Ohje   : Asetukset   : Päänäyttö   : Viivat päälle/pois   : Pikasiirto   : Siirrä   : Valitse   : Zoomaa   : Katso video   : Muokkausvalikko
+200056	: Siirry   : OK   : Takaisin
+200057	: Välilehti   : Siirry   : Vaihda sivua   : Kuuntele   : OK   : Takaisin
+200058	: Ohje   : Siirry   : BPM/Tahtilaji   : Kuuntele   : Metronomi   : OK   : Takaisin
+200059	: Kuuntele   : Mittaa BPM   : Takaisin
+200060	: Siirry   : OK   : Takaisin
+200061	: Siirry   : OK   : Takaisin
+200062	: Säädä   : OK/Näppäimistö   : Takaisin
+200063	: Valitse   : Pikasiirto   : OK/Vaihda väri   : Takaisin
+200064	: Siirry   : Säädä   : OK   : Takaisin
+200065	: Siirry   : Säädä   : OK   : Takaisin
+200066	: Siirry   : Säädä   : OK   : Takaisin
+200067	: Siirry   : Vaihda luokkaa   : Lisää palettiin   : Vaihda sivua   : OK   : Takaisin
+200068	: Siirry   : Vaihda luokkaa   : Muokkaa palettia   : Vaihda sivua   : OK   : Takaisin
+200069	: Ohje   : Siirry   : Säädä   : Siirrä näkymää   : Siirrä hahmoa   : OK/Näppäimistö   : Takaisin
+200070	: Ohje   : Siirry   : Vaihda luokkaa   : Siirrä näkymää   : Zoomaa   : Kuuntele   : Lisää palettiin   : Vaihda sivua   : OK   : Takaisin
+200071	: Ohje   : Siirry   : Vaihda luokkaa   : Siirrä näkymää   : Zoomaa   : Kuuntele   : Muokkaa palettia   : Vaihda sivua   : OK   : Takaisin
+200072	: Siirry   : Säädä   : Siirtymät pois   : Siirrä näkymää   : Zoomaa   : Kuuntele   : OK/Näppäimistö   : Takaisin
+200073	: Siirry   : Vaihda luokkaa   : Siirrä näkymää   : Zoomaa   : Kuuntele   : Vaihda sivua   : OK   : Takaisin
+200074	: Siirry   : Vaihda luokkaa   : Lisää palettiin   : Vaihda sivua   : OK   : Takaisin
+200075	: Siirry   : Vaihda luokkaa   : Muokkaa palettia   : Vaihda sivua   : OK   : Takaisin
+200076	: Siirry   : Säädä   : Siirtymät pois   : Kuuntele   : OK/Näppäimistö   : Takaisin
+200077	: Valitse   : Vaihda sivua   : OK   : Takaisin
+200078	: Siirry   : Vaihda luokkaa   : Lisää palettiin   : Vaihda sivua   : OK   : Takaisin
+200079	: Siirry   : Vaihda luokkaa   : Muokkaa palettia   : Vaihda sivua   : OK   : Takaisin
+200080	: Säädä   : Siirtymät pois   : Kuuntele   : OK/Näppäimistö   : Takaisin
+200081	: Siirry   : Säädä   : Siirtymät pois   : Kuuntele   : OK/Näppäimistö   : Takaisin
+200082	: Siirry   : Vaihda luokkaa   : Siirrä näkymää   : Zoomaa   : Lisää palettiin   : Vaihda sivua   : OK   : Takaisin
+200083	: Siirry   : Vaihda luokkaa   : Siirrä näkymää   : Zoomaa   : Muokkaa palettia   : Vaihda sivua   : OK   : Takaisin
+200084	: Siirry   : Säädä   : Siirtymät pois   : Siirrä näkymää   : Zoomaa   : Kuuntele   : OK/Näppäimistö   : Takaisin
+200085	: Siirry   : Vaihda luokkaa   : Lisää palettiin   : Vaihda sivua   : OK   : Takaisin
+200086	: Siirry   : Vaihda luokkaa   : Muokkaa palettia   : Vaihda sivua   : OK   : Takaisin
+200087	: Siirry   : Säädä   : Siirtymät pois   : Kuuntele   : OK/Näppäimistö   : Takaisin
+200088	: Siirry   : Vaihda luokkaa   : Vaihda sivua   : OK   : Takaisin
+200089	: Siirry   : Kuuntele   : Vaihda sivua   : OK   : Takaisin
+200090	: Siirry   : Vaihda luokkaa   : Kuuntele   : Lisää palettiin   : Vaihda sivua   : OK   : Takaisin
+200091	: Siirry   : Vaihda luokkaa   : Kuuntele   : Muokkaa palettia   : Vaihda sivua   : OK   : Takaisin
+200092	: Ohje   : Siirry   : Säädä   /: Siirrä kameraa   +/: Kamera ja tarkennus   +/: Siirrä tarkennusta   : Kuuntele   : OK/Näppäimistö   : Takaisin
+200093	: Siirry   : Säädä   : OK   : Takaisin
+200094	: Säädä   : Palauta   : Vaihda kuviota   : OK   : Takaisin
+200095	: Siirry   : Vaihda luokkaa   : Kuuntele   : Lisää palettiin   : Vaihda sivua   : OK   : Takaisin
+200096	: Siirry   : Vaihda luokkaa   : Kuuntele   : Muokkaa palettia   : Vaihda sivua   : OK   : Takaisin
+200097	: Siirry   : Säädä   : Kuuntele   : OK/Näppäimistö   : Takaisin
+200098	: Siirry   : Vaihda luokkaa   : Kuuntele   : Lisää palettiin   : Vaihda sivua   : OK   : Takaisin
+200099	: Siirry   : Vaihda luokkaa   : Kuuntele   : Muokkaa palettia   : Vaihda sivua   : OK   : Takaisin
+200100	: Siirry   : Säädä   : Kuuntele   : OK/Näppäimistö   : Takaisin
+200101	: Siirry   : Vaihda sivua   : OK   : Takaisin
+200102	: Siirry   : OK   : Takaisin
+200103	: Siirry   : OK   : Takaisin
+200104	: Siirry   : OK   : Takaisin
+200105	: Siirry   : Säädä   : Kuuntele   : Metronomi   : OK/Näppäimistö   : Takaisin
+200106	: Siirry   : Säädä   : OK   : Takaisin
+200107	: Ohje   : Siirry   : OK   : Takaisin
+200108	: Siirry   : OK   : Takaisin
+200109	: Siirry   : OK   : Takaisin
+200110	: Siirry   : Pikasiirto   : OK   : Takaisin
+200111	: Siirry   : OK   : Takaisin
+200112	: Nuotti   : Tuplanuotti   ＋: Pitkä nuotti   : Scratch   : Tuplascratch   ＋: Ketjuscratch   : Takaisin
+200113	: Nuotti   : Tuplanuotti   ＋: Pitkä nuotti   : Flick   : Tuplaflick   ＋: Ketjuflick   : Takaisin
+200114	: Nuotti   +: Pitkä nuotti   : Scratch   ＋/: Ketjuscratch   ＋: Katso video   : Siirry   : Pikasiirto   : Takaisin
+200115	: Nuotti   +: Pitkä nuotti   : Flick   ＋/: Ketjuflick   ＋: Katso video   : Siirry   : Pikasiirto   : Takaisin
+200116	: Siirry   : OK   : Takaisin
+200117	: Siirrä   : Siirry   : OK   : Takaisin
+200118	: Siirry   : Siirrä   : Vaihda sivua   : OK   : Takaisin
+200119	: Paikka/Rata   : Siirrä   : Pikasiirto   : Muokkausvalikko   : Katso video   : OK   : Takaisin
+200120	: Paikka/Rata   : Siirrä paikkaa   +: Hienosäädä paikkaa   : OK   : Takaisin
+200121	: Paikka/Rata   : Säädä rataa   +: Hienosäädä rataa   :Kopioi edellinen rata   : OK   : Takaisin
+200122	: Siirry   : Pikasiirto   : OK   : Takaisin
+200123	: Siirry   : Pikasiirto   : OK   : Takaisin
+200124	: Ohje   : Siirry   : OK   : Takaisin
+200125	: Siirry   : Kuuntele nappi   : OK   : Sulje
+200126	: Siirry   : Kuuntele scratch   : OK   : Sulje
+200127	: Siirry   : Kuuntele flick   : OK   : Sulje
+200128	: Siirry   : Säädä   : Vaihda sivua   : OK   : Sulje
+200129	: Siirry   : OK   : Takaisin
+200130	: Lopeta   : Palauta paikka
+200131	: Siirry   : Vaihda sivua   : Kuuntele   /: Siirrä kameraa   : OK   : Takaisin
+200132	: Siirry   : Kuuntele   : Metronomi   : OK   : Takaisin
+200133	: Siirry   : Kuuntele   : Metronomi   : OK   : Takaisin
+200134	: Takaisin
+200135	: OK   : Takaisin
+200136	: Ohje   : Vaihda sivua   : Siirry   : OK   : Takaisin
+200137	: Ohje   : OK   : Takaisin
+200138	: Siirry   : Vaihda sivua   : OK   : Takaisin
+200139	: Siirry   : OK   : Takaisin
+200140	: Siirry   : Vaihda sivua   : Lisää/poista listalta   : Päivitä   : OK   : Takaisin
+200141	: Siirry   : Viikko/Yhteensä   : Vaihda sivua   : OK   : Takaisin
+200142	: Siirry   : OK   : Takaisin
+200143	: Siirry   : Äänenvoimakkuus   : Kuuntele   : Oletus   : Takaisin
+200144	: Siirry   : Vaihda   : Oletus   : Takaisin
+200145	: Siirry   : Oletus   : OK   : Takaisin
+200146	: Sulje   : Jatka   : Takaisin
+200147	: Jatka   : Takaisin
+200148	: Ohje   : Siirrä näkymää   : Zoomaa   : Vaihda kameraa   : Avaa valikko   : Seurustelutila   : Takaisin
+200149	: Ohje   : Avaa valikko   : Takaisin
+200150	: Siirry   : OK   : Takaisin
+200151	: Siirry   : OK   : Takaisin
+200152	: Takaisin
+200153	: Muuta aikaa   : OK   : Takaisin
+200154	: Herätysääni   : Siirry   : Vaihda sivua   : Kuuntele   : OK   : Takaisin
+200155	: Ohje   : Valitse/poista kaikki   : Siirry   : Vaihda sivua   : Valintavalikko   : Valitse/poista   : OK   : Takaisin
+200156	: Siirry   : OK   : Takaisin
+200157	: Siirrä vapaasti   : Siirrä   : Valitse   : Zoomaa   : Kiinnitä   : Takaisin
+200158	: Ohje   : Siirry   : OK   : Takaisin
+200159	: Siirry   : OK   : Takaisin
+200160	: Siirry   : OK   : Takaisin
+200161	: Vaihda kappaletta   : Takaisin
+200162	: Siirry   : Vaihda sivua   : Takaisin
+200163	: Siirry   : OK   : Takaisin
+200164	: Siirry   : Vaihda sivua   : OK   : Takaisin
+200165	: Siirry   : Profiilivalikko   : OK   : Takaisin
+200166	: Vaihda profiilia   : Muuta tietoja   : Takaisin
+200167	: Siirry   : Vaihda sivua   : Takaisin
+200168	: Siirry   : OK   : Takaisin
+200169	: Ohje   : Välilehti   : Siirry   : Vaihda sivua   : OK   : Takaisin
+200170	: Siirry   : Vaihda sivua   : OK   : Takaisin
+200171	: Siirry   : Vaihda sivua   : OK   : Takaisin
+200172	: Vaihda   : Siirry   : Kuuntele   : OK   : Takaisin
+200173	: Siirry   : Vaihda sivua   : Kuuntele   : OK   : Takaisin
+200174	: Siirry   : Vaihda sivua   : OK   : Takaisin
+200175	: Siirry   : Vaihda sivua   : OK   : Takaisin
+200176	: Siirry   : OK   : Takaisin
+200177	: Siirry   : OK   : Takaisin
+200178	: Siirry   : Käännä   : OK   : Takaisin
+200179	: Siirry   : Käännä   : OK   : Takaisin
+200180	: Siirry   : OK   : Takaisin
+200181	: Siirry   : Käännä   : OK   : Takaisin
+200182	: Siirry   : OK   : Takaisin
+200183	: Valitse esine   : OK   : Takaisin
+200184	: Valitse esine   : OK   : Takaisin
+200185	: Siirrä paikkaa   : Poista kaikki   : Aseta/Vaihda   : Takaisin
+200186	: Siirrä paikkaa   : Poista kaikki   : Aseta/Vaihda   : Takaisin
+200187	: Siirrä paikkaa   : Poista kaikki   : Aseta/Vaihda   : Takaisin
+200188	: Siirry   : Pikasiirto   : Kuuntele   : OK   : Takaisin
+200189	: Tee pikkukuva   : Poista pikkukuva   : Takaisin
+200190	: Siirry   : Vaihda sivua   : OK   : Takaisin
+200191	: Ohje   : Välilehti   : Siirry   : Vaihda sivua   : Takaisin
+200192	: Siirry   : Vaihda sivua   : OK   : Takaisin
+200193	: Muokkaa äänilähdettä   : Välilehti   : Siirry   : Vaihda sivua   : Kuuntele   : OK
+200194	: Muokkaa äänilähdettä   : Välilehti   : Siirry   : Vaihda sivua   : Kuuntele   : OK
+200195	: Vaihda hahmoa   : Siirry   : Säädä   : Siirrä valikkoa   : Sulje
+200196	: Näytä valikko   : Vaihda hahmoa   : Siirry   : Säädä   : Siirrä valikkoa   : Sulje
+200197	: Siirry   : OK   : Takaisin
+200198	: Siirry   : Vaihda sivua   : Hae uudelleen   : Näytä tiedot   : OK   : Takaisin
+200199	: Siirry   : Vaihda sivua   : OK   : Takaisin
+200200	: Siirry   : Vaihda sivua   : Hae uudelleen   : Valitse hahmo   : OK   : Takaisin
+200201	: Siirry   : Vaihda sivua   : Profiilivalikko   : OK   : Takaisin
+200202	: Siirry   : Vaihda   : OK   : Takaisin
+200203	: Ohje   : Siirrä näkymää   : Vaihda kameraa   : Avaa valikko   : Seurustelutila   : Takaisin
+200204	: Siirry   : Vaihda sivua   : Näytä tiedot   : OK   : Takaisin
+200205	: Siirry   : Vaihda sivua   : OK   : Takaisin
+200206	: Siirry   : OK   : Takaisin
+200207	: Siirry   : Vaihda sivua   : OK   : Takaisin
+300000	: Ohje   : Siirry   : Vaikeustaso   : Vaihda sivua   : Kuuntele   : Lajittele   : OK   : Takaisin
+300001	: Siirry   : OK   /: Sulje
+300002	: Ohje   : Siirry   : Välilehti   : Vaihda sivua   : OK   : Takaisin
+300003	: Muokkaa äänilähdettä   : Välilehti   : Siirry   : Vaihda sivua   : Kuuntele   : OK   : Takaisin
+300004	: Muokkaa äänilähdettä   : Välilehti   : Siirry   : Vaihda sivua   : Kuuntele   : OK   : Takaisin
+300005	: Muokkaa äänilähdettä   : Välilehti   : Siirry   : Vaihda sivua   : Kuuntele   : OK
+300006	: Muokkaa äänilähdettä   : Välilehti   : Siirry   : Vaihda sivua   : Kuuntele  : OK
+300007	: Siirry   : Pikasiirto   : Käännä   : Esikatselu   : OK   : Takaisin
+300008	: Siirry   : Pikasiirto   : Käännä   : Zoomaa   : Esikatselu   : OK   : Takaisin
+300009	: Siirry   : Pikasiirto   : OK   : Takaisin
+300010	: Siirry   : Pikasiirto   : Esikatselu   : OK   : Takaisin
+300011	: Siirry   : Pikasiirto   : Käännä   : Zoomaa   : OK   : Takaisin
+300012	: Siirry   : Pikasiirto   : Käännä   : Zoomaa   : Pue   : Takaisin
+300013	: Siirry   : Vaihda sivua   : OK   : Takaisin
+300014	: Siirry   : Vaihda sivua   : OK   : Takaisin
+300015	: Siirry   : Vaihda sivua   : OK   : Takaisin
+300016	: Siirry   : Vaihda sivua   : Takaisin
+300017	: Ohje   : Välilehti   : Siirry   : Vaihda sivua   : OK   : Takaisin
+300018	: Herätysääni   : Siirry   +/: Siirry nopeasti   : Kuuntele   : OK   : Takaisin
+300019	: Ohje   : Valitse/poista kaikki   : Siirry   : Vaihda sivua   : Valintavalikko   : Valitse/poista   : OK   : Takaisin
+300020	: Siirry   : Vaihda sivua   : Takaisin
+300021	: Ohje   : Siirry   +/: Siirry nopeasti   : OK   : Takaisin
+300022	: Siirry   +/: Siirry nopeasti   : OK   : Takaisin
+300023	: Vaihda   : Siirry   +/: Siirry nopeasti   : Kuuntele   : OK   : Takaisin
+300024	: Välilehti   : Siirry   ＋/: Siirry nopeasti   : Kuuntele   : OK   : Takaisin
+300025	: Siirry   +/: Siirry nopeasti   : OK   : Takaisin
+300026	: Siirry   +/: Siirry nopeasti   : OK   : Takaisin
+300027	: Näytä ohje   : Ohje   : Vaihda hahmoa   : Ota kuva   : Siirrä hahmoa   : Käännä/Zoomaa   : Akseli/Kallistus   : Valikko   : Palauta paikka   : Takaisin
+300028	: Vaihda hahmoa   : Siirry   : Siirrä valikkoa   : OK   : Sulje
+300029	: Siirry   : Vaihda sivua   : Kuuntele   : OK   : Takaisin
+300030	: Välilehti   : Siirry   : Vaihda sivua   : Kuuntele   : OK   : Takaisin
+300031	: Siirry   : Vaihda sivua   : Kuuntele   /: Siirrä kameraa   : OK   : Takaisin
+300032	: Siirry   : OK   : Takaisin
+300033	: Valitse   : Pikasiirto   : OK/Vaihda väri   : Takaisin
+300034	: Ohje   : Siirry   : Säädä   : Siirrä näkymää   : Siirrä hahmoa   : OK/Näppäimistö   : Takaisin
+300035	: Siirry   : Vaihda luokkaa   : Siirrä näkymää   : Zoomaa   : Kuuntele   : Vaihda sivua   : OK   : Takaisin
+300036	: Valitse   : Vaihda sivua   : OK   : Takaisin
+300037	: Siirry   : Vaihda luokkaa   : Vaihda sivua   : OK   : Takaisin
+300038	: Siirry   : Säädä   : OK   : Takaisin
+300039	: Siirry   : OK   : Takaisin
+300040	: Siirry   : OK   : Takaisin
+300041	: Siirry   : Pikasiirto   : OK   : Takaisin
+300042	: Siirry   : Pikasiirto   : Katso video   : OK   : Takaisin
+300043	: Siirry   : Pikasiirto   : Katso video   : OK   : Takaisin
+300044	: Siirry   : Vaihda sivua   : OK   : Takaisin
+300045	: Siirry   : Vaihda sivua   : OK   : Takaisin
+300046	: Siirry   : Pikasiirto   : OK   : Takaisin
+300047	: Siirrä   : Pikasiirto   : Siirry   : Vaihda sivua   : OK   : Takaisin
+300048	: Paikka/Rata   : Siirrä   : Pikasiirto   : Muokkausvalikko   : Katso video   : OK   : Takaisin
+300049	: Siirry   : Pikasiirto   : OK   : Takaisin
+300050	: Siirry   : Pikasiirto   : OK   : Takaisin
+300051	: Siirry   : Vaihda sivua   : Säädä   : OK   : Takaisin
+300052	: Siirry   : Pikasiirto   : OK   : Takaisin
+300053	: Ohje   : Siirrä kättä   : Kääntöpuoli   : Kosketa   : Avaa valikko   : Takaisin
+300054	: Siirry   : OK   : Takaisin
+300055	: Siirry   : Käännä   : OK   : Takaisin
+300056	: Siirry   : Käännä   : OK   : Takaisin
+300057	: Siirry   : OK   : Takaisin
+300058	: Siirry   : Käännä   : OK   : Takaisin
+300059	: Vaihda hahmoa   : Siirry   : Säädä   : Siirrä valikkoa   : OK   : Sulje
+300060	: Näytä valikko   : Vaihda hahmoa   : Siirry   : Säädä   : Siirrä valikkoa   : Sulje
+300061	: Ohje   : Välilehti   : Siirry   : Vaihda sivua   : Muokkausvalikko   : OK   : Takaisin
+300062	: Siirry   : Vaihda sivua   : OK   : Takaisin
+1000000	Palataanko päävalikkoon?
+1000001	Palataanko DIVA Roomiin?
+1000002	Pelataanko opastus?
+1000003	Minkä opastuksen\nhaluat pelata?
+1000004	Pelataanko tämä kappale?
+1000005	Katsotaanko\nkappaleen video?
+1000006	Palataanko kappalevalintaan?
+1000007	Palataanko aloitusnäyttöön?
+1000008	Palataanko aloitusnäyttöön?\nTallentamattomat tiedot katoavat.
+1000009	Olet poistumassa Edit Modesta.\nTallentamattomat muutokset katoavat.\nJatketaanko?
+1000010	Siirrytäänkö asuvalikkoon?
+1000012	Pelataanko tämä kappale?
+1000020	Suljetaanko muotokuvatila?
+1000021	Poistutaanko kuvausstudiosta?
+1000022	Siirrytäänkö asuvalikkoon?
+1000023	Palautetaanko paikka?
+1000024	Poistetaanko tämä asetus?
+1000025	Lopetetaanko minipeli?
+1000026	Pelataanko uudelleen?
+1000027	Ostetaanko\n"%s"\nhintaan %d Diva Points?
+1000028	Kiitos ostoksesta!
+1000029	Diva Points eivät riitä!
+1000030	Skinejä ei ole nyt myynnissä.
+1000031	Palataanko muotokuvatilaan?
+1000032	Palataanko kuvausstudioon?
+1000034	Palataanko Live Studioon?
+1000035	[Nostokappale]\n\nSateenkaaren väreissä näkyvät\nkappaleet ovat nostoja. Läpäise ne,\nniin saat tavallista enemmän\nDiva Pointseja. Bonuksen saa kerran!
+1000037	Ei Editejä. Palataan\nrytmipelin valikkoon.
+1000038	Muokattavaa dataa ei ole.
+1000039	Lisää suosikiksi
+1000040	Nimeä uudelleen
+1000041	Poista suosikki
+1000042	Muuta järjestystä
+1000043	Vaihdetaanko nimi?
+1000044	Poistetaanko suosikki?
+1000045	Muutetaanko järjestystä?
+1000046	Lisätäänkö suosikiksi?
+1000047	Lisätty suosikiksi.
+1000048	Suosikin lisääminen ei onnistunut.
+1000049	Siirrytäänkö kauppaan?
+1000050	Tälle moduulille ei voi pukea esineitä.
+1000051	Moduulia ei voi käyttää DIVA Roomissa.
+1000052	Poistetaanko kaikki esineet?
+1000053	Tekstin syöttö ei onnistunut.
+1000054	Palataanko asuvalikkoon?
+1000055	Ladattavaa dataa ei ole.
+1000056	Palataanko muokkaukseen?
+1000057	Ladataanko tämä suosikki?
+1000058	Korvataanko tämä suosikki?
+1000059	Muiden hahmojen\nsuosikkeja ei voi ladata.
+1000060	On jo suosikeissa.
+1000061	Perutaanko muutokset?
+1000062	Lisätäänkö palettiin?
+1000063	Nimeä paletti uudelleen
+1000064	Poista paletti
+1000065	Nimetäänkö paletti uudelleen?
+1000066	Poistetaanko paletti?
+1000067	Luodaanko uudet järjestelmätiedot peliin\n"Hatsune Miku: Project DIVA F 2nd"?
+1000068	Peli osaa tallentaa automaattisesti.\nOtetaanko automaattitallennus käyttöön?\n\n* Voit muuttaa tätä myöhemmin valikossa Muut.\n* Edit Mode ei tallenna automaattisesti.
+1000071	Tila ei riitä videolle. Vaihda moduuleja.
+1000072	Käytetäänkö edellistä moduulia?
+1000073	Käytetäänkö suositeltua moduulia?
+1000074	Käytetäänkö oletusmoduulia?
+1000075	Perutaanko muutokset?
+1000076	Sinulla ei ole vielä tätä arvonimeä.
+1000077	Profiili on lukittu, eikä sitä voi poistaa.
+1000078	Poistetaanko tämä profiili?
+1000081	Joissakin televisioissa kuvan kokoa pitää\nsäätää. Varmista, että punainen kehys\nnäkyy ruudulla kokonaan.\nAsetus löytyy myös valikosta Muut.
+1000082	Katsotaanko, mitä voi avata?
+1000085	Uusi kappale "%s"\non nyt pelattavissa.
+1000086	Voit nyt pelata opastuksen "%s".
+1000087	Moduuli "%s"\non nyt kaupassa!
+1000088	Esine "%s"\non nyt kaupassa!
+1000089	Pääset nyt käymään täällä: %s.
+1000090	Huoneteema "%s"\non nyt kaupassa.
+1000091	Huonekalu "%s"\non nyt kaupassa.
+1000092	Huone-esine "%s"\non nyt kaupassa.
+1000093	Lahja "%s"\non nyt kaupassa.
+1000094	Kappale "%s"\non nyt Live Studiossa.
+1000096	Skini "%s"\non nyt kaupassa.
+1000097	Sait arvonimen\n"%s".
+1000105	Tallennettu.
+1000110	Järjestelmätiedot on poistettu. Cross-Save\nja autotallennus ovat pois päältä.\nNe palaavat, kun tallennat tiedot\nvalikossa "Muut" kohdassa "Tallenna".
+1000112	Ei voi tallentaa: kolmea tarvittavaa paikkaa\njärjestelmätiedoille ei luotu.
+1000113	Tarkistetaan tallennusta...
+1000114	Kappaletta ei löytynyt. Se poistetaan listalta.
+1000118	Tallennusta ei löytynyt.
+1100009	Takaisin
+1100048	Nämä tiedot on poistettu.
+1100049	Tallenna Edit
+1100050	Poista Edit
+1100051	Poista
+1100052	Tietoja ei saatu haettua.
+1100053	(Poistettu)
+1100064	Poistetaan Edit...
+1100065	Editiä ei\nvoitu poistaa.
+1100067	Edit\npoistettu.
+1100068	Järjestelmätiedot pitää\ntallentaa. Jatketaanko?
+1100124	Järjestelmätiedot\ntallennetaan. Jatketaanko?
+1100138	Poistetaanko nämä tiedot?
+1100139	Korvataanko tiedot?
+1100140	Tekstin syöttö ei onnistunut.
+1100141	Kappale on liian\nsuuri tuotavaksi.
+1100142	Tila ei riitä!
+1200000	Kopioidaanko\nviimeisin paikka?
+1200001	Palautetaanko\nkameran kulma?
+1200002	Myös animaation\nasetukset muuttuvat.
+1200003	Animaatioita ei voi poistaa,\nkun hahmolla on soitin.
+1200004	Animaatioita ei voi kopioida,\nkun hahmolla on soitin.
+1200005	Animaatioita ei voi siirtää,\nkun hahmolla on soitin.
+1200006	Animaatioita ei voi muokata,\nkun hahmolla on soitin.
+1200007	Animaatioita ei voi valita,\nkun hahmolla on soitin.
+1200008	Valitse, minne Edit kopioidaan.
+1200009	Edit ladattu.
+1200010	Kopiointi epäonnistui.
+1200011	Kopiointi peruttu.
+1200012	Lataus epäonnistui.
+1200013	Lataus peruttu.
+1200014	Poisto epäonnistui.
+1200015	Poisto peruttu.
+1200016	Tässä on salasana.\nKirjoita se.\nPaina , jos haluat\npalata valikkoon.
+1200017	Väärä salasana!\nPaina , jos haluat\npalata valikkoon.
+1200018	Väärä salasana!\nPalataan muokkausvalikkoon.
+1200019	Tässä on salasana.\nKirjoita se.\nPaina , jos haluat\npalata asetuksiin.
+1200020	Väärä salasana!\nPaina , jos haluat\npalata asetuksiin.
+1200021	Väärä salasana!\nPalataan asetuksiin.
+1200022	Salasana oikein
+1200023	 käynnistää kappaleen.\nPaina  tahdissa:\n30 sekunnin päästä näet\nkeskimääräisen BPM:n.
+1200024	Tämän tahdin jälkeiset nuotit poistetaan\nja reaaliaikainen syöttö alkaa.\nJos BPM on väärin, kappale ja nuotit\nvoivat olla eri tahdissa.\nHuom! Reaaliajassa tehtyjä muutoksia\nei voi perua muokkausvalikon\nkohdalla "Kumoa".
+1200025	Silmukan nuotit poistetaan\nja reaaliaikainen syöttö alkaa.\nJos BPM on väärin, kappale ja nuotit\nvoivat olla eri tahdissa.\nHuom! Reaaliajassa tehtyjä muutoksia\nei voi perua muokkausvalikon\nkohdalla "Kumoa".
+1200026	Nuoteille ei\nole enää tilaa.
+1200027	Technical Zoneja ei mahdu\nenempää. Poista ensin yksi.
+1200028	Technical Zone ei sovi tähän:\nse on liian lähellä toista.
+1200030	Osa tiedoista korvattiin, koska\ntarvittavia osia ei ole vielä ostettu.
+1200031	Video ei mahdu. Valitse\ntoinen moduuli tai lava.
+1200032	Tietoja ei löytynyt.
+1200033	Silmukka on liian lyhyt.
+1200034	Aseta alkukohta.
+1200035	Aseta loppukohta.
+1200036	Aseta alue.
+1200037	Muuta pituutta.
+1200038	Sanoille ei ole enää tilaa.
+1200039	Video on liian suuri. Pienennä sitä.
+1200040	Kaikki tallentamaton Edit-data\nkorvataan. Jatketaanko?
+1200041	Vain olemassa olevat nuotit\nsyötetään. Jatketaanko?
+1200042	Silmukkaa ei ole. Paina\n ja aseta se valikossa.
+1200043	Silmukka on liian lyhyt.\nVähintään neljäsosanuotti.
+1200044	Valitse muokkaustila\nMolemmissa voi muokata samoja asioita.
+1200045	Valitse alue ja paina .
+1200046	Valitse alue\nja paina .
+1200052	Pikkukuva korvataan.\nJatketaanko?
+1200053	Pikkukuva on valmis. Näet\nsen asetusten kohdassa\n"Kappaleen tiedot".
+1200054	Pikkukuva poistetaan.\nJatketaanko?
+1200055	Aseta muokattava alue.
+1200056	Trioli ei mahdu tähän.\nValitse toinen paikka.
+1200057	Nuottia ei voi poistaa.\n\nMuuta viereisiä nuotteja niin, että\nketjun nuottien väli on enintään\n4 iskua, ja yritä sitten uudelleen.
+1200058	Äänilähde
+1200059	Äänilähteen tietoja ei ole. Kirjoita\nne muokkauksen asetuksissa.
+1200060	Editin kappale vaihdettiin,\nkoska sinulla ei ole\ntarvittavaa kappaletta.
+1200061	Oikea pituus
+1200062	Sama pituus
+1200063	: Lisää nuotti
+1200064	: Takaisin
+1300002	Mikä on avattavien lista.
+1300003	Mikä on Edit-peli.
+1300008	Hahmojen toiveet.
+1300010	Seurustelu\nhahmojen kanssa.
+1300016	Muokkauksen päänäyttö.
+1300017	Helppo tila.
+1300018	Kuka on Mikudayo.
+1300019	Hahmojen asut.
+1300020	Hahmojen sijoittelu.
+1300021	Animaatiot.
+1300022	Kamerat.
+1300023	Nuotit.
+1300024	Muokkauksen asetukset.
+1300026	Muotokuvat.
+1300027	Kuvausstudio.
+1300028	Kappalevalinta.
+1300030	Live Studio.
+1400000	Sisustetaanko uudelleen?
+1400001	Siirrytäänkö asuvalikkoon?
+1400002	Katsotaanko tapahtumia?
+1400003	Valitaanko lahja?
+1400004	Katsotaanko tapahtumakokoelma?
+1400005	Siirrytäänkö: %s?
+1400006	Käytetäänkö: %s?
+1400007	Siirrytäänkö kauppaan?
+1400008	Siirrytäänkö kauppaan?
+1400009	Annetaanko lahja: %s?\nSaaja: %s
+1400010	Poistutaanko asetuksista: %s?
+1400011	Muutetaanko asetuksia: %s?
+1400012	Pelattaisiinko jotain?
+1400013	Olet jo tässä huoneessa.
+1400014	Tänne ei pääse vielä.
+1400015	Tätä vempainta ei voi vielä käyttää.
+1400016	Poistetaanko kaikki\nesineet lattialta?
+1400017	Poistetaanko kaikki\nesineet hyllyltä?
+1400018	Poistetaanko kaikki\nesineet seinältä?
+1400019	Sinulla on jo 22 esinettä.\nEnempää ei mahdu.
+1400020	Kuva näkyy nyt huoneen näytöllä.
+1400021	Lataus epäonnistui. Valitse JPG-\ntai PNG-kuva, koko 256x256 -\n1920x1080 pikseliä, enintään 10 MB.
+1400022	Lataus epäonnistui.
+1400023	Toteutetaanko toive?
+1400024	Ehkä nyt ei ole hyvä hetki lahjalle...
+1400025	hahmo
+1500000	Sammutetaanko tv?
+1500001	Poistetaanko soittolista?
+1500002	Poistetaanko kappale?
+1500003	Aloitetaanko toisto?
+1500006	Peruuta
+1500007	Tila ei riitä. Tee\ntilaa soittolistalle.
+1600000	Lataus epäonnistui. Valitse JPG-\ntai PNG-kuva, koko 256x256 -\n1920x1080 pikseliä, enintään 10 MB.
+1600001	Lataus epäonnistui.
+1600002	Valitaanko uusi tausta?
+1600004	2D-kuvat
+1600005	Palauta tausta
+1600006	Kuvaa ei voitu tallentaa.\nVapauta tilaa.
+1600007	Kuvaa ei voitu tallentaa.
+1700000	Toisen käyttäjän tallennusta ei voi käyttää.
+1700001	Vapaa tila ei riitä.
+1700007	Keskeytetäänkö tallennus?
+1700008	Keskeytetäänkö lataus?
+1700009	Keskeytetäänkö poisto?
+1700010	Tallennus epäonnistui.\nKeskeytetäänkö tallennus?
+1700011	Lataus epäonnistui.\nKeskeytetäänkö lataus?
+1700012	Poisto epäonnistui.\nKeskeytetäänkö poisto?
+1700013	Ei voitu tallentaa:\n%s.\nKeskeytetäänkö tallennus?
+1700014	Ei voitu ladata:\n%s.\nKeskeytetäänkö lataus?
+1800000	Peli asennetaan.\nVapaata tilaa tarvitaan\nvähintään %lldMB. Jatketaanko?
+1800001	Perutaanko asennus?
+1800002	Asennus on valmis.
+1800003	Asennusta perutaan. Odota hetki.
+1800004	Asennetaan. Älä sammuta PlayStation®3:a.
+1800005	Noin %d min jäljellä...
+1800006	Noin %d s jäljellä...
+1800007	Peliä ei voitu asentaa.
+1800008	Peli on jo asennettu.
+2000000	Nappien äänet\n\nrytmipelissä.
+2000001	Taustamusiikin\n\nvoimakkuus.
+2000002	Äänitehosteiden voimakkuus.
+2000006	Sovita nuotit\n\ntelevision viiveeseen.
+2000007	Kuuluuko laulu, kun\n\nnuotti menee ohi (MISS).
+2000008	Scratchin herkkyys.
+2000009	Flickin herkkyys.
+2000011	Automaattitallennus\n\npäälle tai pois.
+2000012	Tallenna edistymisesi.
+2000013	★Lataa tallennus
+2000014	★Poista tallennus
+2000015	Palaa aloitusnäyttöön.
+2000016	Sovita nuotit\n\ntelevision viiveeseen.\n\nKoskee vain Edit-peliä.
+2000017	Säädä kuvan kokoa.
+2000018	3D videoissa ja\n\nLive Studiossa.
+2000019	3D-kuvan syvyys.
+2000020	Kuinka paljon 3D-kuva\n\ntulee ulos ruudusta.
+2000021	3D videoissa ja Live\n\nStudiossa. Vaatii 3D-tv:n.
+2000022	3D-kuvan syvyys.\n\nVaatii 3D-tv:n.
+2000023	Kuinka paljon 3D-kuva\n\ntulee ulos ruudusta.\n\nVaatii 3D-tv:n.
+2000024	Peliasetukset ja sanoitukset:\n\njapani (romaji) tai englanti.
+2000025	Ääniasetukset.
+2000026	Näyttöasetukset.
+2000027	Säädä, milloin nuotteihin\n\nosutaan rytmipelissä.
+2000028	Asenna pelin tiedot\n\nPlayStation®3:lle.
+2000030	Aseta turva-alue.
+2000031	Aloitetaanko säätö?
+2000032	Kolme nuottia liukuu hitaasti ruudun poikki.\n\nPaina , kun kukin osuu maaliin.
+2000033	Rytmipelin viive on laskettu.\nJos osuit kaikkiin kolmeen\nnuottiin, asetus on kohdallaan.
+2000034	Nappien ajoitus
+2000035	Uudelleen
+2000036	Käytä
+2000037	Onnistuneen Chance\n\nTimen voimakkuus.
+2000038	Scratchin ohjaus\n\nrytmipelissä. "Sauva":\n\nvasen ja oikea sauva.
+2000041	Sanoitukset:\n\nenglanninkielinen käännös\n\ntai japani romaji-kirjaimin.\n\nJoistakin kappaleista ei ole\n\nkäännöstä.
+2100011	Poista kaikki
+2100012	BAD/MISS muuttuu
+2100013	SAFEksi: energiaa ei
+2100014	kulu, mutta tulos on
+2100015	"SO CLOSE".
+2100016	Kun energia loppuu,
+2100017	esine täyttää sen
+2100018	kerran 100 %:iin.
+2100020	COOL, GOOD ja SAFE
+2100021	onnistuvat
+2100022	helpommin.
+2100024	Tuplanuotteja ja
+2100025	tuplatähtiä ei enää
+2100026	tule.
+2100028	Tuplanuotteja ja
+2100029	tuplatähtiä ei enää
+2100030	tule.
+2100032	☆-nuotteihin voi osua
+2100033	napeilla ///.
+2100036	☆-nuotteihin voi osua
+2100037	napeilla /.
+2100040	Nuotit ilmestyvät
+2100041	tavallista myöhemmin.
+2100044	GOOD ja SAFE syövät
+2100045	energiaa, ja mittari
+2100046	täyttyy vain
+2100047	puoliväliin.
+2100048	Nuotit liikkuvat
+2100049	tavallista nopeammin.
+2100052	Nuotit ja maalit ovat
+2100053	tavallista pienempiä.
+2100056	Nuotit tulevat
+2100057	satunnaisista suunnista.
+2100060	Poistaa kaikki
+2100061	valitut esineet.
+2200000	Lataa Editejä listalta.
+3000201	Tästä valikosta näet moduulit ja esineet,\njotka voit avata pelaamalla rytmipeliä.
+3000202	Kappalekohtaiset ehdot täytät pelaamalla\nvalittua kappaletta. Yhteiset ehdot\nkarttuvat kaikista pelaamistasi kappaleista.
+3000203	Valkoinen nimi tarkoittaa, että esine\non jo avattu. Harmaan esineen ehdot\nnäet, kun viet kohdistimen sen päälle.
+3000204	Kun avaat esineen, näet sen ylä- ja alapuolella olevien\nehdot. Täytä ehdot, niin voit ostaa esineen kaupasta!
+3000301	Editien valikossa voit pelata kaikkia lataamiasi ja\ntekemiäsi Editejä. Turhat voit poistaa Edit Modessa.
+3000302	Lisää Edit suosikiksi sydämellä!\nValitse Edit ja paina .
+3000303	Välilehti "Suosikit" näyttää vain merkitsemäsi kappaleet.
+3000401	Täällä voit vaihtaa hahmojen moduulit ja\nrytmipelin skinin. Käy myös kaupassa:\nsiellä on vaikka mitä päällepantavaa!
+3000402	Moduulit valitaan joka hahmolle erikseen, ja\nroolivalikossa voit vaihtaa hahmoja. Kun ne on avattu,\nvoit käyttää myös kappaleeseen suositeltuja moduuleja!
+3000403	Joissakin kappaleissa esiintyy vieraita. Kun ehdot\ntäyttyvät, voit vaihtaa heidänkin moduulinsa.
+3000404	Valitse moduulit ja esineet ja pidä\nhauskaa!  palauttaa asun. Moduulivalikossa\nvoit tallentaa ja ladata lempiasujasi.
+3000701	DIVA Roomissa asuvat Miku ja ystävät.
+3000702	Avaa huoneen valikko painamalla . Kohdassa\n"Sisustus" voit vaihtaa huoneen teeman ja\nsijoittaa huonekaluja ja esineitä.
+3000703	Jotkin huoneen esineet kiinnostavat hahmoa. Näet\nnämä tapahtumat valikon kohdasta "Tapahtumat".
+3000704	Kohdassa "Lahjat" voit antaa hahmolle\njotain! Reaktio riippuu hahmosta, lahjasta\nja siitä, montako kertaa olet sen antanut.
+3000705	Kohdassa "Vempaimet" on esineitä,\njoilla on erikoistoimintoja.
+3000706	Oikein hyväntuulisella hahmolla voi olla toive.\nJos pään päällä näkyy erikoiskuvake, siirry\nseurustelutilaan ja katso, mitä hän haluaa!
+3000707	Toiveen täyttäminen syventää\nystävyyttä, joten kuuntele tarkkaan!
+3000801	Oikein hyväntuulisella hahmolla voi olla\ntoive. Jos näet erikoiskuvakkeen, siirry\nseurustelutilaan ja katso, mitä hän haluaa!
+3000802	Toiveen täyttäminen syventää\nystävyyttä, joten kuuntele tarkkaan!
+3000901	Kohdassa "Sisustus" voit laittaa huoneen mieleiseksesi!\nValitse esine ja aseta se paikalleen painamalla !
+3000902	"Vaihda sarja" vaihtaa kaikki huonekalut kerralla.\nIlman huonekaluja se ei tietenkään onnistu!
+3000903	Valitse paikka ja paina . Voit myös vaihtaa ja\npoistaa esineitä. Anna mielikuvituksen lentää!
+3001101	Kuunneltaisiinko musiikkia?\nValitse kappale ja laita soimaan!
+3001102	Soittolista on kuin oma albumisi.\nValitse "Uusi soittolista", niin se\nilmestyy vasemmalla olevaan luetteloon.
+3001103	Valitse soittolista painamalla : valikossa\nvoit muokata sitä, nimetä sen uudelleen,\nmuuttaa järjestystä tai poistaa sen.
+3001104	Valitse muokkaus ja sitten "Lisää". Voit\nlisätä pelin kappaleita, joissa on video,\ntai MP3-tiedostoja järjestelmän muistista.
+3001105	Oikeanpuoleisessa luettelossa muutat järjestystä ja\npoistat kappaleita. Kun "Käytetty" on 100 %, lisää\nei mahdu. Tila on yhteinen kaikille soittolistoille.
+3001106	Lisää kappaleita ja kuuntele! Voit sekoittaa ja toistaa\nuudelleen. Kun "Huone" on "ON", lista soi DIVA Roomissa.
+3001201	Katsottaisiinko video?\nValitse ja paina toistoa!
+3001202	Videoistakin voi tehdä soittolistan ja\nkatsoa suosikit yhä uudelleen. Valitse "Uusi\nsoittolista", niin se ilmestyy vasemmalle.
+3001203	Valitse soittolista painamalla : valikossa\nvoit muokata sitä, nimetä sen uudelleen,\nmuuttaa järjestystä tai poistaa sen.
+3001204	Valitse muokkaus ja sitten "Lisää", niin voit lisätä\nkappaleen pelistä "Hatsune Miku: Project DIVA F 2nd".\nOikean valikon kautta vaihdat asun, bonuskohtauksen\nja järjestyksen tai poistat kappaleen.
+3001205	"Bonuskohtaus" määrää, näytetäänkö\nbonuskohtaus. Kaikki soittolistat yhdessä\neivät saa ylittää oikean yläkulman 100 %:a.
+3001206	Toista uusi soittolistasi! Voit sekoittaa ja toistaa\nuudelleen. Moduulit ovat samat kuin rytmipelissä.\nSuuntanapit vaihtavat kappaletta ja START lopettaa.
+3001301	Täällä voit katsella kuvia ja alkuvideon koko ruudulla.
+3001302	Avaa valikko painamalla . Voit laittaa kuvan\nhuoneen näytölle tai valita kuvia latausruutuihin.
+3001303	 lisää kuvan latausruutuihin tai poistaa sen.\nVoit myös näyttää sen DIVA Roomin näytöllä.
+3001304	Voit näyttää myös omia kuviasi:\nvalitse ne järjestelmän muistista.
+3001305	Kuvan koon pitää olla 256x256 - 1920x1080, enintään\n10 MB, muoto JPEG tai PNG. Progressiivinen JPEG ja\nlomitettu PNG eivät toimi. Pahoittelut!
+3001401	Nyt pääset tekemään oman Editin rytmipeliin!\nTeet videon itse ja sijoitat nappinuotit ja ☆:t.
+3001402	Aloitetaan perusteista. Valitse "Luo uusi" ja\nsitten helppo tila (sopii aloittelijalle!)\ntai tavallinen tila (kokeneemmille!).
+3001403	Musiikiksi käy rytmipelin kappale tai MP3 järjestelmän\nmuistista. Katso välilehdet Video Track ja MP3.
+3001404	Aseta sitten BPM ja tahtilaji. Rytmipelin kappaleissa\narvot ovat valmiina. MP3:lle ne pitää asettaa itse.
+3001405	Valitse sitten videon lava. Ei huolta! BPM:ää,\ntahtilajia, moduuleja ja lavaa voi muuttaa myöhemminkin.
+3001406	Nyt moduulit ja esineet. Editissä voi olla enintään\nkolme hahmoa. Asut kunnossa? Sitten aloitetaan!
+3001407	Tämä on muokkausnäyttö. Se jakautuu riveihin,\njoilla on eri asetukset. Ylös ja alas valitsee\nrivin, vasen ja oikea siirtää aikajanaa.
+3001408	Aikajanalla asetat hahmojen paikat, animaatiot\nja ilmeet ja ohjaat kameraa. Voit myös vaihtaa\ntaustoja ja lisätä tehosteita ja sanoja.
+3001409	Rivillä "Nuotit" asetat rytmipelin nuotit ja\najoituksen sekä Chance Timen ja Technical Zonen.\nEnsimmäisessä tahdissa ei voi olla nuotteja.
+3001410	Muokatessa voit esikatsella videota, katsoa\nsen kokonaan tai koepelata. Tarkista usein ja\netene askel kerrallaan. Ei muuta kuin töihin!
+3001501	Täällä asetat BPM:n ja tahtilajin! BPM on\niskujen määrä minuutissa eli kappaleen tempo.\nKirjoita se itse tai anna pelin mitata se.
+3001502	Mittaa BPM näin: käynnistä kappale\npainamalla  ja paina  musiikin tahdissa.
+3001601	Edit Modessa sijoitat aikajanalle lohkoja\nja kuvakkeita: niistä syntyvät video ja\nnuotit. Valitse rivi vasemmalta ja aloita.
+3001602	Ylös ja alas vaihtaa riviä, vasen ja oikea siirtää\npunaista viivaa ajassa. Oikea sauva zoomaa.
+3001603	Loitonna, niin näet kaiken. Silloin lohkot\novat harmaita, eikä niitä voi valita.\nLähennä taas, kun haluat jatkaa muokkausta.
+3001604	Videota muokataan hahmojen, lavan,\ntehosteiden ja sanojen riveillä.
+3001605	Valitse hahmorivi (1P, 2P...), niin näet\ntarkemmat asetukset, kuten animaatiot ja ilmeet.
+3001606	 avaa valitun rivin valikon. Valitse kuvake tai\nlohko, niin voit muuttaa sen asetuksia tai pituutta.
+3001607	Rivillä "Nuotit" teet rytmipelin kartan. "Lisää nuotteja"\nmäärää ajan ja "Sijoita nuotit" paikan ruudulla.
+3001608	Oikeasta yläkulmasta näet, paljonko tilaa\nvideo ja nuotit vievät. Älä ylitä rajaa!
+3001610	Esikatsele videota painamalla . Kuvakkeet ja lohkot\npoistat muokkausvalikossa, jonka avaa . "Kumoa"\npalauttaa muutokset, mutta poista silti harkiten.
+3001611	Avaa asetukset painamalla START päänäytössä. Siellä\nvoit tallentaa, vaihtaa moduuleja ja koepelata.
+3001701	Helpossa tilassa perusasiat ovat jo valmiina!\nSiirrä punaista viivaa vasemmalle ja oikealle.\nAikajanalla on jo lohkoja ja kuvakkeita, joten\nkokeile eri animaatioita ja lavoja.
+3001702	Joka osalla on oma valikko, jossa muutat asetuksia,\nlohkon pituutta ja muuta. Tee oman näköisesi video!
+3001703	Rivillä "Nuotit" teet rytmipelin kartan.\n"Lisää nuotteja" ja "Sijoita nuotit"\nmääräävät, milloin ja missä nuotit näkyvät.
+3001704	Kun homma alkaa sujua, voit valita asetuksista,\nmitkä rivit näkyvät. Ja nyt tekemään huikea video!
+3001801	Mikudayo on erikoistapaus. Hänen esineitään ei\nvoi vaihtaa, eikä hän voi pitää mitään kädessä.\nToisen moduulin valitset asuvalikossa.
+3001901	Täällä puet ja riisut esineitä, kuten hattuja ja laseja.\nEsineitä on päähän, kasvoille, rintaan ja selkään.
+3001902	Hahmon asun valitset asetusten kohdassa\n"Asu". Aseta ensin moduulit asurivillä,\nmuuten ne eivät näy esikatselussa.
+3002001	Tämä rivi määrää, missä hahmo seisoo, millä\nkorkeudella ja mihin suuntaan hän katsoo.
+3002002	Hahmo liikkuu, kun asetat alku- ja loppupaikan.\nJos ne ovat samat, hahmo pysyy paikallaan.
+3002101	Valitse luettelosta animaatio, niin hahmo alkaa\nliikkua. Voit säätää nopeutta ja alkukohtaa ja\nlaittaa siirtymät päälle tai pois.
+3002201	Täällä asetat kameran paikan ja tarkennuksen, ja\nkohdassa "Säädä" sen radan. Kamera kulkee lohkon\npisteiden mukaan. Lohkossa voi olla kuusi pistettä.
+3002301	Kaksi painallusta tekee tuplanuotin. Pidä nappi pohjassa\nja paina suuntaa, niin saat pitkän nuotin. Oikea sauva\nlisää ☆-nuotin, joka voi olla myös tupla tai ketju.
+3002302	"Paikka" määrää nuotin sijainnin. Rata\nsäädetään valitsemalla "Rata" ja\npainamalla : sitten voit valita sopivan.
+3002401	Asetuksista voit koepelata ja tallentaa\nEditin. Siellä on paljon muutakin säädettävää.
+3002402	Kohdassa "Aikajanan näkymä" voit piilottaa päänäytöstä\nrivit, joita et käytä. Muokkaus helpottuu.
+3002403	Kohdassa "Kappaleen tiedot" kirjoitat nimen,\ntekijän ja kommentin ja muutat vaikeustasoa.\nTekijä näkyy Edit-pelissä ja verkossa.
+3002404	Kohdassa "Salasana" näet salasanasi. Kun jaat\nEditin, kukaan ei voi muokata sitä ilman salasanaa.
+3002405	Salasana tulee automaattisesti,\nmutta Editiä voi pelata ilmankin.
+3002406	"Tuo musiikkidata" hakee nuotit\ntoisesta lataamastasi Editistä.
+3002407	Editit EIVÄT tallennu itsestään! Tallenna ennen\nkuin lopetat, muuten kaikki katoaa! Muista!
+3002701	Aika kuvata! Siirrä hahmoja suuntanapeilla, käännä\noikealla sauvalla ja zoomaa vasemmalla.  vaihtaa hahmoa.
+3002702	Avaa valikko painamalla . Siellä valitset\nasennon, ilmeen ja muuta. Kun kaikki on valmista,\n ottaa kuvan. Suosikkiasetukset voi tallentaa!
+3002703	Kuva-asetuksissa vaihdat taustan. Se voi olla\npelin kuva tai tiedosto PlayStation®3:n muistista.
+3002704	Kuvan koon pitää olla 256x256 - 1920x1080, enintään\n10 MB, muoto JPEG tai PNG. Progressiivinen JPEG ja\nlomitettu PNG eivät toimi. Pahoittelut!
+3002705	Kuvan lataamiseen tarvitaan vähintään 16\nMB vapaata tilaa PlayStation®3:lla, ok?
+3100101	Tervetuloa rytmipeliin! Tässä perusteet! Valitse\nluettelosta kappale ja vaikeustaso. Kohdassa "Asu"\nvalitset hahmojen moduulit ja pelikentän skinin!
+3100103	Silitä hahmon päätä, niin sydänpallo kasvaa, mutta\nälä anna sen poksahtaa! Jos se poksahtaa tai\nkosket väärään paikkaan, hahmo suuttuu. Varovasti!
+3100104	Jos teet sen hyvin, hahmo voi päästä\n"Fever"-tilaan! Tökkiminen ei yleensä kannata,\nmutta Feverin aikana kaikki on sallittua!
+3100105	Feverin aikana sydänpallo ei poksahda,\njoten töki menemään, kunnes aika loppuu!\nHarjoittele ja ystävysty kaikkien kanssa!
+3101101	Tervetuloa rytmipeliin! Tässä perusteet! Valitse\nluettelosta kappale ja vaikeustaso. Kohdassa "Asu"\nvalitset hahmojen moduulit ja pelikentän skinin!
+3101102	Tärkeä vinkki! Joissakin televisioissa kuva tulee\nviiveellä, ja nappien ajoitusta pitää säätää. Jos\njokin tuntuu olevan pielessä, kokeile sitä.
+3101103	Avaa rytmipelissä taukovalikko, valitse\n"Asetukset" ja sitten "Nappien ajoitus". Sama\nlöytyy peliasetuksista päävalikon kohdasta "Muut".
+3101104	Siirry seurustelutilaan painamalla  DIVA\nRoomissa! Näet hahmon läheltä. Vasen sauva\nliikuttaa kättä ja  koskettaa hahmoa.
+3101105	Silitä hahmon päätä, niin sydänpallo kasvaa, mutta\nälä anna sen poksahtaa! Jos se poksahtaa tai\nkosket väärään paikkaan, hahmo suuttuu. Varovasti!
+3101106	Jos teet sen hyvin, hahmo voi päästä\n"Fever"-tilaan! Tökkiminen ei yleensä kannata,\nmutta Feverin aikana kaikki on sallittua!
+3101107	Feverin aikana sydänpallo ei poksahda,\njoten töki menemään, kunnes aika loppuu!\nHarjoittele ja ystävysty kaikkien kanssa!
+3101108	Katso suosikkisi keikalla! Valitse kappale\nluettelosta. Voit myös tehdä soittolistan\nja vaihtaa hahmojen moduulit asuvalikossa.
+3101109	Heiluta valotikkuja oikealla sauvalla ja villitse yleisö!
+3101110	 ja  vaihtavat kameraa, ja suuntanapit\nsiirtävät tarkennusta. Vasen sauva\nliikuttaa kameraa, ja  ja  zoomaavat.
+3101111	Kun kamerat ovat automaatilla, ne vaihtuvat itsestään.\nHuom! Silloin et voi liikuttaa kameraa vasemmalla\nsauvalla etkä siirtää tarkennusta napeilla.
+3101112	Erikoisvinkki, jonka saat vain täältä! Tee\ntuplaflick Chance Timen viimeisellä ☆-nuotilla,\nniin näet videon ilman bonuskohtausta!
+3110101	Pelissä "Hatsune Miku: Project DIVA F\n2nd" useimpiin kappaleisiin saa\nenglanninkieliset sanat! Se on helppoa.
+3110102	Avaa päävalikosta "Muut" ja laita "Sanoitukset"\nasentoon "English". Sanat näkyvät myös Live Studiossa.
+3110106	Käännetyt sanat ovat myös Live Studiossa! Avaa valikko\n"Muut" ja laita "Sanoitukset" asentoon "English".
+6000000	Kyllä
+6000001	Ei
+6000010	Näytä
+6000011	Piilota
+6000012	Asetukset
+6000013	Muuta pituutta
+6000014	Poistu
+6000015	Käsin
+6000016	Mallipohjat
+6000017	Ei ole
+6000018	Vaikeustaso
+6000020	Kirjoita teksti
+6000021	Valitse paletti
+6000022	Valitse suun liike
+6000023	Valitse käsi
+6000024	Valitse ilme
+6000025	Vaihda tehoste
+6000026	Vaihda häivytys
+6000027	EI NIMEÄ
+6000028	Kirjoita kommentti.
+6000029	EI DATAA
+6000030	Kirjoita salasana
+6000031	Voit kirjoittaa kommentin.
+6000032	Aseta Chance Time
+6000033	Aseta Technical Zone
+6010000	Asetukset
+6010001	Muut valikot
+6010002	Nappien äänet
+6010003	Musiikki
+6010004	Äänitehosteet
+6010005	Tähtien ohjaus
+6010006	Nappien ajoitus
+6010007	Laulu ohilyönnillä
+6010008	Autotallennus
+6010009	Tallenna
+6010010	★Lataa tallennus
+6010011	★Poista tallennus
+6010012	Aloitusnäyttöön
+6010013	Asetus 1
+6010014	Asetus 2
+6010015	Editien ajoitus
+6010016	Kuvan koko
+6010018	3D-syvyys
+6010019	3D-ulostulo
+6010020	Asenna peli
+6010021	Musiikin taso
+6010022	Nappien taso
+6010023	Tehosteiden taso
+6010024	Nappien ajoitus
+6010025	Editien ajoitus
+6010026	Säädä 3D-syvyyttä
+6010027	Säädä 3D-ulostuloa
+6010028	Chance Timen taso
+6010029	Scratchin herkkyys
+6010030	Palauta 3D
+6010031	Näyttö
+6010033	Molemmat
+6010034	Ei laulua
+6010035	Laululla
+6010036	Pieni
+6010037	Kesk.
+6010038	Suuri
+6010039	Peliasetukset
+6010040	Ääniasetukset
+6010041	Tv-asetukset
+6010042	Helppo säätö
+6010043	Edellisen pelin Editit
+6010047	Säädä uudelleen
+6010048	Käytä
+6010049	Sauva
+6010050	Auto
+6010051	Käsin
+6010052	Flickin herkkyys
+6010053	Turva-alue
+6010054	Opastus
+6010055	Rytmipeli
+6010056	Päävalikko
+6010057	Sanoitukset
+6010058	Japani (romaji)
+6020000	Mikun huone
+6020001	Rinin huone
+6020002	Lenin huone
+6020003	Lukan huone
+6020004	Kaiton huone
+6020005	Meikon huone
+6020006	Vierashuone
+6020007	(Olet täällä)
+6020008	Sisustus
+6020009	Asu
+6020010	Tapahtumat
+6020011	Lahjat
+6020012	Vempaimet
+6020013	Tapahtumakokoelma
+6020014	Ystävyys
+6020015	Vaihda huonetta
+6020016	Herätyskello
+6020017	Munakello
+6020018	Jukeboksi
+6020019	Tv
+6020020	Konsoli
+6020021	Galleria
+6020022	Huoneteemat
+6020023	Huonekalut
+6020024	Koristeet
+6020025	Kauppa
+6020026	Pöydät
+6020027	Tuolit
+6020028	Hyllyt
+6020029	Sängyt
+6020030	Kalustesarjat
+6020031	Näytöt
+6020032	Lattialle
+6020033	Hyllylle
+6020034	Seinälle
+6020035	Vaihda
+6020036	Lahjat - ruoka
+6020037	Lahjat - muut
+6020038	Kauppa
+6020039	: ystävyys on nyt tasolla 1.
+6020040	: ystävyys on nyt tasolla 2.
+6020041	: ystävyys on nyt tasolla 3.
+6020042	: ystävyys on nyt tasolla 4.
+6020043	: ystävyys on nyt tasolla 5.
+6020044	: ystävyys on huipussaan!
+6020045	Et ole vielä nähnyt\ntätä tapahtumaa.
+6020046	Vaihda sarja
+6020047	Elektroninen
+6020048	Kello
+6020049	Linnunlaulu
+6020050	Aseta esineitä
+6030000	Valitse soittolista
+6030001	Uusi soittolista
+6030002	Lisää
+6030003	Lista
+6030004	Soittolistan nimi
+6030005	Käytetty
+6030006	Järjestys
+6030007	Bonuskohtaus
+6030008	Poista
+6030009	Huoneen näytölle
+6030010	Poista huoneesta
+6030011	Valitse kaikki
+6030012	Palauta kuvat
+6030013	Latausruutu
+6030014	Poista huoneesta
+6030015	Oma kuva
+6030016	Palauta näyttö
+6030024	Tiedot
+6030025	Poista
+6030027	Koko
+6040001	Sekoita
+6050000	Asuvalikko
+6050002	Sekoita
+6050003	Ei
+6050004	Vaihda
+6050005	Valitse roolit
+6050006	Video
+6050007	Lataa suosikki
+6050008	Muokkaa suosikkia
+6050009	Peru muutokset
+6050010	Moduuli
+6050011	Pää
+6050012	Kasvot
+6050013	Rinta
+6050014	Takaisin
+6050015	Valitse asu
+6050016	Kauppa
+6050017	Hahmo
+6050018	Riisu
+6050019	Edellinen moduuli
+6050020	Suositus
+6050021	Oletus
+6050022	Skini
+6050023	Asu %02d
+6050024	Asu
+6050025	Anna asulle nimi.
+6060000	Tilastot
+6060001	Kappaleittain
+6060002	Arvonimet
+6060003	Oma profiili
+6060005	Sukupuoli
+6060006	Mies
+6060007	Nainen
+6060008	Salainen
+6060009	Ennätykset
+6060011	Syntymäpäivä
+6060015	Nimike
+6060016	Kirjoita teksti
+6060017	Lempikappale
+6060018	Moduuli
+6060019	Hahmo
+6060020	Lukittu
+6060021	Lukittu
+6060023	Poista
+6060024	Profiili
+6060025	Profiilit
+6060026	Kirjoita kommentti
+6060027	Lempinimi
+6060028	Kommentti
+6060029	Valitse lempikappale
+6070000	Moduulit/Esineet
+6070001	Lahjat
+6070002	Huone-esineet
+6070003	Päähän
+6070004	Kasvoille
+6070005	Rintaan
+6070006	Selkään
+6080001	Luo
+6080004	Valmistellaan\ntietoja.
+6080008	Vaikeustaso:
+6080010	(Tyhjä)
+6080011	Paikka on tyhjä. Sitä ei voi ladata.\n Tallenna tähän, jos aloitat uuden pelin.
+6080012	Järjestelmätiedot
+6080019	Järjestelmätiedot%d
+6090000	Nappi
+6090001	Pitkä
+6090002	Tupla
+6090005	Ketju
+6090007	Kuin nappi
+6090008	Kuin scratch
+6090009	Kuin flick
+6099000	Apuvälineet
+6099001	Nappien äänet
+6099002	Aloita
+6100000	Jatka peliä
+6100001	Jatka videota
+6100002	Kappalevalintaan
+6100003	Soittolistaan
+6100004	Muokkaukseen
+6100005	Uudelleen
+6100006	Asetukset
+6100007	3D-asetukset
+6100008	Takaisin
+6110000	Skini
+11000000	Alkuvideo
+11001001	Alkuvideo
+11050027	Tausta
+11050030	Huone
+30000000	Näytä varjo
+30000001	Valitse animaatio
+30000002	Säädä animaatiota
+30000003	Valitse lava
+30000004	Kaikki ilmeet
+30000005	Ilmeet 1
+30000006	Ilmeet 2
+30000007	Valitse paletti
+30000008	Z-akseli
+30000009	BPM ja tahtilaji
+30000010	Mittaa BPM
+30000011	Ensimmäinen lava
+30000012	Valitse 2D-kuva
+30000013	Muokkausvalikko
+30000014	Asu
+30000015	Katseen asetukset
+30000016	Näytä malli
+30000017	Luomien asetukset
+30000018	Vaihda väri
+30000019	Kaikki animaatiot
+30000020	Arki
+30000021	Esineet
+30000022	Toiminta
+30000023	Draama
+30000024	Tanssi A
+30000025	Tanssi B
+30000026	Soolotanssit
+30000027	Soittimet
+30000028	Kaikki kamerat
+30000029	Kiinteä kamera
+30000030	Zoomkamera
+30000031	Liukuva kamera
+30000032	Seuraava kamera
+30000033	Hahmokamera
+30000034	Kiertävä kamera
+30000035	Nosturikamera
+30000036	Kamera-asetukset
+30000037	Kaikki taustat
+30000038	Lava 1
+30000039	Lava 2
+30000040	Lava 3
+30000041	2D-kuvat 1
+30000042	2D-kuvat 2
+30000043	2D-kuvat 3
+30000044	2D-kuvat 4
+30000045	2D-kuvat 5
+30000046	Lavan asetukset
+30000047	Valitse tehoste
+30000048	Luokka 1
+30000049	Luokka 2
+30000050	Luokka 3
+30000051	Luokka 4
+30000052	Kaikki paikat
+30000053	Paikallaan
+30000054	Liikkuvat
+30000055	Valitse esine
+30000056	Vasempaan käteen
+30000057	Oikeaan käteen
+30000058	Molempiin käsiin
+30000059	Soittimet
+30000060	Näytä malli
+30000061	Hahmon paikka
+30000062	Säädä ilmettä
+30000063	Valitse kasvotehoste
+30000064	Katse
+30000065	Räpäytyksen asetukset
+30000066	Vasemman käden asento
+30000067	Oikean käden asento
+30000068	Vasen käsi
+30000069	Oikea käsi
+30000070	Valitse suun muoto
+30000071	Suun muoto
+30000072	Rytmin asetukset
+30000073	Aseta BPM
+30000074	Aseta tahtilaji
+30000075	Nuottien asetukset
+30000076	Nuotit: lisää
+30000077	Syöttötapa
+30000078	Muokkausvalikko
+30000079	Lisää merkkejä
+30000080	Kappaleen alku
+30000081	Kappaleen loppu
+30000082	Aseta merkki
+30000083	Aseta Chance Time
+30000084	Aseta Technical Zone
+30000085	Lisää palettiin
+30000086	Muokkaa palettia
+30000087	Säädä tehostetta
+30000088	Häivytyksen asetukset
+30000089	Näytä asu
+30000090	Kaikki häivytykset
+30000091	Ilmestyminen
+30000092	Häipyminen
+30001000	Säilytä ja palaa
+30001001	Alaviiva (Vasen → Oikea)
+30001002	Alaviiva (Oikea → Vasen)
+30001003	Yläviiva (Vasen → Oikea)
+30001004	Yläviiva (Oikea → Vasen)
+30001005	Edestakaisin (Vasemmalta alhaalta)
+30001006	Edestakaisin (Oikealta alhaalta)
+30001007	2x edestakaisin (Vasemmalta alhaalta)
+30001008	2x edestakaisin (Oikealta alhaalta)
+30001009	Pystyviiva (Vasemmalta ylhäältä)
+30001010	Pystyviiva (Oikealta ylhäältä)
+30001011	Kaari ylös (Vasen → Oikea)
+30001012	Kaari ylös (Oikea → Vasen)
+30001013	Kaari alas (Vasen → Oikea)
+30001014	Kaari alas (Oikea → Vasen)
+30001015	Suunnikas 1 (Myötäpäivään)
+30001016	Suunnikas 1 (Vastapäivään)
+30001017	Suunnikas 2 (Myötäpäivään)
+30001018	Suunnikas 2 (Vastapäivään)
+30001019	Kolmio (Myötäpäivään)
+30001020	Kolmio (Vastapäivään)
+30001021	Pieni ympyrä (Myötäpäivään)
+30001022	Pieni ympyrä (Vastapäivään)
+30001023	Iso ympyrä (Myötäpäivään)
+30001024	Iso ympyrä (Vastapäivään)
+30002001	Lisää nuotteja
+30002002	Sijoita nuotit
+30002003	Tavallinen syöttö
+30002004	Triolit
+30002005	Reaaliaikainen
+30002006	Scratch lisätään
+30002007	koskettamalla tätä.
+30002008	Aseta nuotit
+30002009	aikajanalle.
+30002010	Neljäsosatrioli
+30002011	Kahdeksasosatrioli
+30002012	Triolien raja\non täynnä.
+30002013	: aseta
+30002014	triolin alue.
+30002015	Alusta
+30002016	Tästä eteenpäin
+30002017	Vain silmukassa
+30002018	Paikka
+30002019	Rata
+30002020	Mallipohjat
+30002021	Valitse pohja
+30002022	Käytä pohjaa
+30003001	Aseta alue tälle:
+30003002	Chance Time.
+30003003	Aseta alue tälle:
+30003004	Technical Zone.
+30003005	Aseta BPM
+30003006	Aseta tahtilaji
+30003008	Tahtilaji
+30003009	BPM-raja on täynnä.
+30003010	Tahtilajien raja on täynnä.
+30003011	Videon loppu
+30003012	Kappaleen alku
+30003013	Aseta merkki
+30003014	Kappaleen alku
+30003015	Merkkien raja\non täynnä.
+30003016	 asettaa merkin.
+30003017	 - takaisin.
+30003018	 tekee pikkukuvan.
+31000000	Aseta silmukka
+31000001	Siirrä
+31000002	Kopioi
+31000003	Tee pikkukuva
+31000004	Poista
+31000005	Lisää palettiin
+31000006	Muokkaa palettia
+31000007	Lohkon väri
+31000008	Ruudukko
+31000009	Edellinen merkki
+31000010	Seuraava merkki
+31000011	Kumoa
+31000012	Uudelleen
+31000013	Siirrä
+31000014	Käännä pystysuunnassa
+31000015	Käännä vaakasuunnassa
+31000016	Siirrä alue
+31000017	Kopioi alue
+31000018	Poista alue
+31000101	Luo uusi
+31000102	Lataa
+31000103	Poista
+31000104	Monista
+31000105	Opastus
+31000106	Valitse muokkaustila
+31000107	Molemmissa tiloissa voi muokata samoja asioita.
+31000108	Helppo tila
+31000109	Tavallinen tila
+31000110	Lataa esimerkki-Edit
+31000111	Edellisen pelin Editit
+32000000	Animaatio
+32000001	Tehoste
+32000002	Lava
+32000003	Nopeus
+32000004	Siirtymä
+32000005	Siirtymäaika
+32000006	Alkukohta
+32000007	Hahmon paikka
+32000008	Räpäytys
+32000009	Silmien avaus
+32000010	Räpäytys päällä
+32000011	Räpäytys pois
+32000012	Sulje
+32000013	Suun muoto
+32000014	Käden muoto
+32000015	Katseen suunta
+32000016	Kasvotehosteet
+32000017	Esine
+32000018	Ilme
+32000019	Vaaka
+32000020	Pysty
+32000021	Syvyys
+32000022	Kierto
+32000023	Suunta
+32000024	Kameran paikka  Paikka X
+32000025	                Paikka Y
+32000026	                Paikka Z
+32000027	Suunta          Paikka X
+32000028	                Paikka Y
+32000029	                Paikka Z
+32000030	Ei ole
+32000032	Katse
+32000035	Animaation paikka
+32000036	Video
+32000037	Paikat
+32000038	Häivytys
+32000039	Häivytyksen paikka
+32000040	Lavan asetukset
+33000000	Päänäyttö
+33000001	Hahmo
+33000002	Hahmo: Näytä malli
+33000003	Hahmo: Näytä asu
+33000004	Hahmo: Näytä varjo
+33000005	Hahmo: Sijainti
+33000006	Hahmo: Animaatio
+33000007	Hahmo: Ilme
+33000008	Hahmo: Kasvotehoste
+33000009	Hahmo: Katse
+33000010	Hahmo: Räpäytys
+33000011	Hahmo: Oikea käsi
+33000012	Hahmo: Vasen käsi
+33000013	Hahmo: Suun muoto
+33000014	Hahmo: Esine
+33000015	Lava
+33000016	Kamera
+33000017	Tehoste
+33000018	Häivytys
+33000019	Sanat
+33000020	Rytmi
+33000021	Nuotit
+33000022	Nuotit: lisää
+33000023	Nuotit: Lisää: Tavallinen
+33000024	Nuotit: Lisää: Reaaliaika
+33000025	Nuotit: Lisää: Triolit
+34000000	Alusta
+34000001	Koepelaa
+34000002	Edellisestä tahdista
+34000003	Katso
+34000004	Katso alusta
+34000005	Edellisestä tahdista
+34000006	Lataa
+34000007	Tallenna
+34000008	Tuo musiikkidata
+34000009	Aikajanan näkymä
+34000010	Näytä aika/tahti aina
+34000011	Näytä aika
+34000012	Näytä tahti
+34000013	Oman paletin nimi
+34000014	Kirjoita teksti
+34000015	Kappaleen nimi
+34000016	Editin tekijä
+34000017	Äänilähde
+34000018	Kirjoita kommentti
+34000019	Muuta vaikeustasoa
+34000020	Salasana
+34000021	Asu
+34000022	Hahmojen pituus päälle/pois
+34000023	Koko näyttö päälle/pois
+34000024	Kappaleen tiedot
+34000025	Tehosteiden asetukset
+34000026	Ruudukon asetukset
+34000027	Lopeta muokkaus
+34000028	Nappien ääni
+34000029	Scratchin ääni
+34000030	Flickin ääni
+34000031	Koepelaa Editiäsi.
+34000032	"Edellisestä tahdista"
+34000033	aloittaa tahtia aiemmin.
+34000035	SELECT näyttää tai
+34000036	piilottaa ajan/tahdin.
+34000037	Katso Editisi.
+34000038	"Edellisestä tahdista"
+34000039	toistaa Editin
+34000040	tahtia aiemmin.
+34000041	SELECT näyttää tai
+34000042	piilottaa ajan/tahdin.
+34000043	Valitse, mitä
+34000044	aikajanalla näkyy.
+34000045	Piilota valmiit rivit,
+34000046	niin näkymä selkenee.
+34000047	Nykyiset asetukset
+34000048	Napin ääni
+34000049	Scratch-ääni
+34000050	Flick-ääni
+34000051	Tuo musiikkidata
+34000052	Hakee nuotit ja muut
+34000053	toisesta Editistä.
+34000054	("Kumoa" ei enää
+34000055	palauta edellistä
+34000056	Editiä)
+34000057	Salasana
+34000058	Näytä/vaihda salasana.
+34000059	Kappaleen tiedot
+34000060	Nimi
+34000061	Tekijä
+34000062	Äänilähde
+34000063	Muistio
+34000064	Pikkukuva
+34000065	Tallentaa Editin.
+34000066	Lataa Editin.
+34000067	Sulkee Edit Moden.
+34000068	Vaihda salasana
+34000069	Nappi
+34000070	Pitkä
+34000071	Tupla
+34000072	Scratch
+34000073	Ketju
+34000074	D-tähti
+34000075	Ei ole
+34000076	Kuin nappi
+34000077	Kuin scratch
+34000078	Kyllä
+34000079	Flick
+34000080	Kuin flick
+34000081	Skinin asetukset
+35000000	Merkki
+35000002	Näytä malli
+35000003	Näytä asu
+35000004	Näytä varjo
+35000005	Hahmon paikka
+35000006	1P Animaatio
+35000007	1P Esineet
+35000008	1P Ilme
+35000009	1P Kasvotehoste
+35000010	1P Vasen käsi
+35000011	1P Oikea käsi
+35000012	1P Katse
+35000013	1P Räpäytys
+35000014	1P Huulet
+35000016	Näytä malli
+35000017	Näytä asu
+35000018	Näytä varjo
+35000019	Hahmon paikka
+35000020	2P Animaatio
+35000021	2P Esineet
+35000022	2P Ilme
+35000023	2P Kasvotehoste
+35000024	2P Vasen käsi
+35000025	2P Oikea käsi
+35000026	2P Katse
+35000027	2P Räpäytys
+35000028	2P Huulet
+35000030	Näytä malli
+35000031	Näytä asu
+35000032	Näytä varjo
+35000033	Hahmon paikka
+35000034	3P Animaatio
+35000035	3P Esineet
+35000036	3P Ilme
+35000037	3P Kasvotehoste
+35000038	3P Vasen käsi
+35000039	3P Oikea käsi
+35000040	3P Katse
+35000041	3P Räpäytys
+35000042	3P Huulet
+35000043	Lava
+35000044	Kamera
+35000045	Häivytys
+35000046	Tehoste
+35000047	Sanat
+35000048	Rytmi
+35000049	Nuotit
+35000052	Räpäytys
+35000053	Näytä asu
+35000054	Esineet
+35000055	Katse
+35000056	Animaatio
+35000057	Suun liike
+35000058	Hahmon paikka
+35000059	Näytä varjo
+35000060	Kasvotehosteet
+35000061	Näytä malli
+35000062	Ilme
+35000100	▼Hahmo
+35000101	▲Hahmo
+36000000	Näytä
+36000001	Siirtymäaika
+36000002	Näytä malli
+36000003	Nopeus
+36000004	Alkukohta
+36000005	Siirtymä
+36000006	Avaa/sulje
+36000007	Räpäytys
+36000008	Vaaka
+36000009	Pysty
+36000010	Syvyys
+36000011	Kierto
+36000012	Hahmojen piiri
+36000013	Muokkaa pistettä
+36000014	Poista piste
+36000015	Lisää piste
+36000016	Valitse uuden\npisteen paikka.
+36000017	Valitse piste.
+36000018	Kameran rata
+36000019	Kiihtyvyys
+36000020	Tasainen
+36000021	Pehmeä
+36000022	Kameran kallistus
+36000023	Kopioi viimeisin paikka
+36000024	Kuvatehosteet
+36000025	Palauta kulma
+36000026	Kaari
+36000027	Suora
+36000028	OLETUS
+36000029	Kuvio A
+36000030	Kuvio B
+36000031	Kuvio C
+36000032	Kuvio D
+36000033	Kamera
+36000034	Tarkennus
+36000035	Tarkenna hahmoon
+36000036	Tarkennettu hahmo
+36000037	Tarkennus
+36000101	Alkukohta
+36000102	[Kiinteä] Edessä/Lähellä
+36000103	[Kiinteä] Edessä/Keski
+36000104	[Kiinteä] Edessä/Kaukana
+36000105	[Kiinteä] Oikea/Lähellä
+36000106	[Kiinteä] Oikea/Keski
+36000107	[Kiinteä] Oikea/Kaukana
+36000108	[Kiinteä] Vasen/Lähellä
+36000109	[Kiinteä] Vasen/Keski
+36000110	[Kiinteä] Vasen/Kaukana
+36000111	[Zoom] Edessä/Kaukana → Lähellä
+36000112	[Zoom] Edessä/Lähellä → Kaukana
+36000113	[Zoom] Oikea/Kaukana → Lähellä
+36000114	[Zoom] Oikea/Lähellä → Kaukana
+36000115	[Zoom] Vasen/Kaukana → Lähellä
+36000116	[Zoom] Vasen/Lähellä → Kaukana
+36000117	[Liuku] Oikea → Vasen / Lähellä
+36000118	[Liuku] Vasen → Oikea / Lähellä
+36000119	[Liuku] Oikea → Vasen / Kaukana
+36000120	[Liuku] Vasen → Oikea / Kaukana
+36000121	[Seuraa] Oikea → Vasen
+36000122	[Seuraa] Vasen → Oikea
+36000123	[Seuraa] Ylös → Alas
+36000124	[Seuraa] Alas → Ylös
+36000125	[Hahmo] Ruutu oikea → Hahmo
+36000126	[Hahmo] Ruutu vasen → Hahmo
+36000127	[Hahmo] Ruutu ylä → Hahmo
+36000128	[Hahmo] Hahmo → Ruutu ylä
+36000129	[Hahmo] Ruutu oikea → Kasvot
+36000130	[Hahmo] Ruutu vasen → Kasvot
+36000131	[Hahmo] Kasvot → Ruutu vasen
+36000132	[Hahmo] Kasvot → Ruutu oikea
+36000133	[Hahmo] Ruutu ala → Kasvot
+36000134	[Hahmo] Ruutu ylä → Kasvot
+36000135	[Hahmo] Kasvot → Ruutu ylä
+36000136	[Hahmo] Kasvot → Ruutu ala
+36000137	[Kierto] Oikea → Keski/Lähellä → Vasen/Matala
+36000138	[Kierto] Oikea → Keski/Lähellä → Vasen/Keski
+36000139	[Kierto] Oikea → Keski/Lähellä → Vasen/Korkea
+36000140	[Kierto] Vasen → Keski/Lähellä → Oikea/Matala
+36000141	[Kierto] Vasen → Keski/Lähellä → Oikea/Keski
+36000142	[Kierto] Vasen → Keski/Lähellä → Oikea/Korkea
+36000143	[Kierto] Oikea → Keski → Vasen/Matala
+36000144	[Kierto] Oikea → Keski → Vasen/Keski
+36000145	[Kierto] Oikea → Keski → Vasen/Korkea
+36000146	[Kierto] Vasen → Keski → Oikea/Matala
+36000147	[Kierto] Vasen → Keski → Oikea/Keski
+36000148	[Kierto] Vasen → Keski → Oikea/Korkea
+36000149	[Kierros] Oikea → Kierros/Lähellä
+36000150	[Kierros] Oikea → Kierros/Keski
+36000151	[Kierros] Oikea → Kierros/Kaukana
+36000152	[Kierros] Vasen → Kierros/Lähellä
+36000153	[Kierros] Vasen → Kierros/Keski
+36000154	[Kierros] Vasen → Kierros/Kaukana
+36000155	[Nosturi] Lähellä/Alas → Ylös
+36000156	[Nosturi] Lähellä/Ylös → Alas
+36000157	[Nosturi] Kaukana/Alas → Ylös
+36000158	[Nosturi] Kaukana/Ylös → Alas
+36000159	[Nosturi] Ruutu ylä → Lähellä
+36000160	[Nosturi] Lähellä → Kaukana → Ylös
+36000161	[Vino nosturi] Alavasen → Lähellä → Yläoikea
+36000162	[Vino nosturi] Yläoikea → Lähellä → Alavasen
+36000163	[Vino nosturi] Alaoikea → Lähellä → Ylävasen
+36000164	[Vino nosturi] Ylävasen → Lähellä → Alaoikea
+36000165	[Vino nosturi] Alavasen → Yläoikea
+36000166	[Vino nosturi] Yläoikea → Alavasen
+36000167	[Vino nosturi] Alaoikea → Ylävasen
+36000168	[Vino nosturi] Ylävasen → Alaoikea
+36000201	Puna 1
+36000202	Puna 2
+36000203	Puna 3
+36000204	Puna 4
+36000205	Kyyneleet 1
+36000206	Kyyneleet 2
+36000207	Synkkä
+36000208	Raivo
+36000209	Hikipisara 1
+36000210	Hikipisara 2
+36000211	Välähdys (vasen silmä)
+36000212	Välähdys (hampaat)
+36000213	Kyynelvirta
+36000214	Välähdys (oikea silmä)
+36000215	Vara
+36000216	Kasvot
+36000217	Rinta
+36000218	Vyötärö
+36000219	Pää
+36000220	Takaisin
+36000222	Nopeus
+36000223	Aseta silmukka
+36000224	Poista silmukka
+36000225	Sanoille ei ole enää tilaa.
+36000226	Paikka ja kulma
+36000227	Vain paikka
+36000228	Vain kulma
+36000229	Valkoinen: Esiin
+36000230	Valkoinen: Häivy
+36000231	Musta: Esiin
+36000232	Musta: Häivy
+36000233	Esiin    Valkoinen
+36000234	Esiin    Musta
+36000235	Esiin    Punainen
+36000236	Esiin    Vihreä
+36000237	Esiin    Sininen
+36000238	Esiin    Keltainen
+36000239	Esiin    Pinkki
+36000240	Esiin    Turkoosi
+36000241	Esiin    Oranssi
+36000242	Esiin    Violetti
+36000243	Häivy   Valkoinen
+36000244	Häivy   Musta
+36000245	Häivy   Punainen
+36000246	Häivy   Vihreä
+36000247	Häivy   Sininen
+36000248	Häivy   Keltainen
+36000249	Häivy   Pinkki
+36000250	Häivy   Turkoosi
+36000251	Häivy   Oranssi
+36000252	Häivy   Violetti
+36000253	Peliaika
+36000254	Alkukohta
+36000255	Alkukohta
+36000256	Tehosteen paikka
+36000301	Keski
+36000302	Keski oikea
+36000303	Keski vasen
+36000304	Oikea
+36000305	Vasen
+36000306	Etukeski
+36000307	Etukeski oikea
+36000308	Etukeski vasen
+36000309	Etuoikea
+36000310	Etuvasen
+36000311	Takakeski
+36000312	Takakeski oikea
+36000313	Takakeski vasen
+36000314	Takaoikea
+36000315	Takavasen
+36000316	Takana keskellä
+36000317	Edessä keskellä
+36000318	Ihan oikealla
+36000319	Ihan vasemmalla
+36000320	Takakeski → Keski
+36000321	Takakeski → Edessä keskellä
+36000322	Keski → Edessä keskellä
+36000323	Edessä keskellä → Keski
+36000324	Oikea → Vasen
+36000325	Vasen → Oikea
+36000326	Keski oikea → Keski vasen
+36000327	Keski vasen → Keski oikea
+36000328	Oikea → Keski
+36000329	Vasen → Keski
+36000330	Keski oikea → Keski
+36000331	Keski vasen → Keski
+36000332	Oikea → Keski oikea
+36000333	Vasen → Keski vasen
+36000334	Takana keskellä → Ihan oikealla
+36000335	Takana keskellä → Ihan vasemmalla
+36000336	Ihan oikealla → Edessä keskellä
+36000337	Ihan vasemmalla → Edessä keskellä
+36000338	Edessä keskellä → Ihan oikealla
+36000339	Edessä keskellä → Ihan vasemmalla
+36000340	Ihan oikealla → Takana keskellä
+36000341	Ihan vasemmalla → Takana keskellä
+36000342	Keski → Keski oikea
+36000343	Keski → Keski vasen
+36000344	Takakeski → Keski oikea
+36000345	Takakeski → Keski vasen
+36000346	Takana keskellä → Oikea
+36000347	Takana keskellä → Vasen
+36000348	Takaoikea → Etuoikea
+36000349	Takavasen → Etuvasen
+36000350	Etuoikea → Takaoikea
+36000351	Etuvasen → Takavasen
+36000352	Takakeski → Oikea
+36000353	Takakeski → Vasen
+36000354	Oikea → Etukeski
+36000355	Vasen → Etukeski
+36000401	Aseta alku
+36000402	Aseta loppu
+36000403	Kopioi viimeisin paikka
+36000501	Retro
+36000502	Pikakuva
+36000503	Pehmeä
+36000504	Eloisa
+36000505	Kontrasti
+36000506	Tumma
+36000507	Kirkas
+36000508	Filmi (pun.)
+36000509	Filmi (sin.)
+36000510	Mustavalko
+36000511	Seepia
+37000000	Tuntematon tekijä
+37000001	Tuntematon kappale
+37000002	%s\non nyt suosikki.
+37000003	%s\nei ole enää suosikki.
+37100000	Lataa esimerkki
+37100001	Kirjoita salasana
+37100002	Uusi
+37100004	Tahti
+37100011	Tahti %d
+40000000	Pitäisikö täällä vähän sisustaa?
+40000001	Saanko vaihtaa vaatteet?
+40000002	Saanko vaihtaa kanavaa?
+40000003	Saanko vaihtaa musiikkia?
+40000004	Hei, pelataan jotain!
+40000005	Kiitos, mutta tämä riittää nyt.
+40000006	Taasko tuo? Eiköhän se jo riitä.
+40000007	Lopeta!
+40000008	Hei nyt, riittää jo!
+40000009	Nyt loppu!
+40000010	Ei, ei, ei!
+40000011	Ei juuri nyt, jooko?
+40000012	Öö...
+40000013	Öö... Ehkä myöhemmin.
+40000014	Ei, ei, ei!
+40000015	Äh! Mä... Mä en jaksa enää!
+40000016	No siis, öö...
+40000017	Kiitti!
+40000018	Hei...
+40000019	Hei, hei...
+40000020	Ollaan vielä hetki yhdessä!
+40000021	Jooko?
+40000022	Ihanko totta!?
+40000023	Mahtavaa!
+40000024	Hihi!
+40000025	Tiedätkö...
+40000026	Öö...
+40000027	Haluan vain sanoa...
+40000028	Ollaan aina yhdessä.
+40000029	Lupaatko?
+40000030	Hienoa! Jatka samaan tapaan!
+40000031	Täydellistä! Uudestaan!
+40000032	Jatka näin! Nyt mennään!
+40000033	Upeaa!
+40000034	Me onnistuttiin!
+40000035	Voi ei...
+40000100	Hei, sisustetaan tää uusiks!
+40000101	Haluan vaihtaa vaatteet!
+40000102	Voinko vaihtaa kanavaa?
+40000103	Kuunnellaan jotain muuta!
+40000104	Hei, pelataan jotain!
+40000105	Ei nyt. Myöhemmin, jooko?
+40000106	Taasko tuo? Ei kiitos.
+40000107	Hei!
+40000108	No niin, riittää!
+40000109	Nyt loppui!
+40000110	Ei, ei, ei! Lopeta!
+40000111	Joo joo, riittää jo...
+40000112	Öh...
+40000113	Hmm... Ehkä myöhemmin?
+40000114	Ei, ei, ei!
+40000115	Hei nyt! ...Mikä sua vaivaa!?
+40000116	Öö...
+40000117	Kiitti.
+40000118	Hei, hei...
+40000119	Haloo?
+40000120	Leikitään!
+40000121	Häh?
+40000122	Ihanko totta!?
+40000123	Sä oot paras!
+40000124	Hihi!
+40000125	Hei!
+40000126	Öö...
+40000127	No kun...
+40000128	Älä lähde, jooko?
+40000129	Lupaa, että jäät!
+40000130	Jee! Jatka noin!
+40000131	Siistiä! Hyvin meni!
+40000132	Ei hassumpaa! Lisää!
+40000133	Hyvin tehty!
+40000134	Hurraa!
+40000135	Huh huh...
+40000200	Sisustettaisiinko vähän?
+40000201	Haluan jotain muuta päälle.
+40000202	Vaihdan kanavaa, ok?
+40000203	Hei, vaihdetaan musiikkia!
+40000204	Hei, pelataan jotain!
+40000205	Kiitos kaikesta, mutta tämä riittää nyt.
+40000206	Taasko tuo? Kiitti, mutta... älä viitsi.
+40000207	Hei!
+40000208	Hei hei. Riittää.
+40000209	Ja nyt voit jo lopettaa.
+40000210	Seis, seis, seis!
+40000211	Älä viitsi...
+40000212	*huokaus*
+40000213	Öh... Tule myöhemmin.
+40000214	Seis, seis, seis!
+40000215	Hei! ...Mitä sä oikein teet!?
+40000216	M-Moi...
+40000217	No siis, öh...
+40000218	Kiitti.
+40000219	Hihi.
+40000220	Siitäs sait!
+40000221	No niin, no niin...
+40000222	Hmph!
+40000223	Kiitti! Jatka noin!
+40000230	Hyvä! Vielä kerran!
+40000231	Ei paha! Jatka vaan!
+40000232	Ei paha! Nyt mennään!
+40000233	Mahtavaa!
+40000234	Vaikuttavaa!
+40000235	Herranen aika...
+40000300	Olisi varmaan aika sisustaa.
+40000301	Saanko vaihtaa asua?
+40000302	Saanko vaihtaa kanavaa?
+40000303	Haluaisin vaihtaa musiikkia.
+40000304	Tekisikö mieli pelata jotain?
+40000305	Kiltti ajatus, mutta tämä riittää nyt.
+40000306	Taasko tuo? Eiköhän se jo riitä.
+40000307	Hei, sinä siellä!
+40000308	Seis! Nyt riittää.
+40000309	No no, ei liioitella.
+40000310	Tuo ei käy!
+40000311	Nyt ei ole oikein hyvä hetki...
+40000312	Hmmm...
+40000313	Hmmm... Ehkä myöhemmin?
+40000314	Tuo ei käy!
+40000315	Ei! ...Uskomatonta!
+40000316	Hei, öö...
+40000317	Kiitos.
+40000318	Hihi.
+40000319	No...
+40000320	Vietetään hetki yhdessä.
+40000321	Jooko?
+40000322	Voi sinua!
+40000323	Tulen tästä niin iloiseksi!
+40000324	Hihi.
+40000325	Hei!
+40000326	Kuule...
+40000327	Öö...
+40000328	Ollaanhan me aina yhdessä?
+40000329	Lupaa se!
+40000330	Ihanaa! Vielä yksi kierros!
+40000331	Hyvä! Jatka näin!
+40000332	Älä luovuta!
+40000333	Kyllä!
+40000334	Hienosti tehty!
+40000335	Ei...
+40000400	Muutetaan täällä vähän jotain.
+40000401	Tekisi mieli vaihtaa asua!
+40000402	Aika vaihtaa kanavaa.
+40000403	Voinko vaihtaa musiikkia?
+40000404	No niin, pelataan jotain!
+40000405	Kiitos, mutta tämä riittää nyt.
+40000406	Taasko tuo? Kiitos, mutta ei.
+40000407	Hei, sinä siellä!
+40000408	Seis! Riittää.
+40000409	Nyt riittää!
+40000410	Kohtuus kaikessa!
+40000411	Nyt ei ole oikein hyvä hetki...
+40000412	Öö...
+40000413	Öö... Pistäydy myöhemmin, jooko?
+40000414	Kohtuus kaikessa!
+40000415	No niin, riittää. Olet mahdoton.
+40000416	H-Hei.
+40000417	Öö...
+40000418	Kiitos.
+40000419	Heh heh.
+40000420	Hmph!
+40000421	Ole hyvä.
+40000422	Hmph!
+40000423	Luotan sinuun!
+40000430	Upeaa! Anna mennä!
+40000431	Ei paha! Jatka vaan!
+40000432	Pidä rytmi! Uusi kierros!
+40000433	Hyvä!
+40000434	Ei paha!
+40000435	Voi veljet...
+40000500	Tämä huone kaipaa piristystä.
+40000501	Saanko pukea jotain muuta?
+40000502	Vaihdan kanavaa, sopiiko?
+40000503	Saanko laittaa uuden kappaleen?
+40000504	Hei, pelataan jotain!
+40000505	Tämä riittää nyt. Ehkä myöhemmin?
+40000506	Taasko...? En tarvitse enempää.
+40000507	Hei nyt!
+40000508	No niin, riittää!
+40000509	Eiköhän se ollut siinä?
+40000510	Seis! Mitta on täynnä!
+40000511	Nyt ei ole hyvä hetki.
+40000512	Älä nyt...
+40000513	Hmm... Ehkä vähän myöhemmin?
+40000514	Seis! Mitta on täynnä!
+40000515	Argh! ...En jaksa sinua nyt!
+40000516	Ööm...
+40000517	Kiitti.
+40000518	Hei...
+40000519	Hei... Kuuntele!
+40000520	Hengaillaan yhdessä!
+40000521	Jooko?
+40000522	Hihi!
+40000523	Mahtavaa!
+40000524	Hihi!
+40000525	Hei!
+40000526	No siis, öö...
+40000527	Kuule...
+40000528	Pysythän aina rinnallani?
+40000529	Lupaa se!
+40000530	Hyvältä näyttää! Jatketaan!
+40000531	Täydellistä! Vielä kerran!
+40000532	Näytä mihin pystyt! Nyt!
+40000533	Hurraa!
+40000534	Upeaa!
+40000535	Voi hyvänen aika...
+50000505	Asu
+50000510	Ilme
+50000522	Animaatio
+50000531	EI DATAA
+50000533	Järjestys
+50000534	Poista
+50000567	Ei ole
+51000000	Kirkkaus
+51000001	Värisuodin
+51000002	Näytä päiväys
+51000003	Kuvamuoto
+51000004	XMB (TM) -kuvat
+51000005	2D-kuvat
+51000006	Palauta tausta
+51000007	JPEG (hyvä laatu)
+51000008	JPEG (heikko laatu)
+60000000	EI DATAA
+60000002	Järjestelmätiedot pitää\ntallentaa. Jatketaanko?
+60001004	Profiilit
+60001018	Palataanko päävalikkoon?
+60001019	Palataanko kappalevalintaan?
+60002006	Peruuta
+60006015	Poistettu.
+60007004	Poista
+60007010	Syntymäpäivä
+60007011	Sukupuoli
+60007012	Nimike
+60007034	Mies
+60007035	Nainen
+60007038	Hahmo
+60008005	Vaikeustaso:
+60008305	Voit kirjoittaa kommentin.
+60008308	Poistetaanko tämä profiili?
+60010010	Tallennetaan...
+60010011	Odota hetki.
+60020044	Mitään ei löytynyt.
+60020049	Ei Editejä.
+70000000	Suuri debyytti
+70000001	Tervetuloa DIVAan!
+70000002	EXTREME-maa
+70000003	Ensiaskel
+70000004	Aloittelija
+70000005	Harrastaja
+70000006	Kokenut pelaaja
+70000007	Ammattilainen
+70000008	Eka perfect
+70000009	Minun idolini
+70000010	Meidän idolimme
+70000011	Kaikkien idoli
+70000012	Maailman idoli
+70000013	Galaksin idoli
+70000014	Universumin idoli
+70000015	Multiversumin idoli
+70000016	Pääohjaaja
+70000017	Teknikko
+70000018	Parrasvaloissa
+70000019	Leffafriikki
+70000020	Eka moka
+70000021	Niin lähellä
+70000027	Meikon seurue
+70000028	Bändin esittely
+70000029	Esinehullu
+70000030	Tosipelaaja
+70000031	Lähes virheetön
+70000032	Hiuskarvan varassa
+70000033	Vihdoin SAFE
+70000034	39 GET!
+70000035	Haastaja
+70000036	Nopeat refleksit
+70000037	Hermot terästä
+70000038	Haukansilmä
+70000039	Tarkkuusinstrumentti
+70000040	Yhdistä pisteet
+70000041	Avaamisen mestari
+70000042	Koottu esitys
+70000043	Tarkka editoija
+70000044	Peukku ylös!
+70000045	Anteeksi!
+70000046	Mikun paras kaveri
+70000047	Rinin paras kaveri
+70000048	Lenin paras kaveri
+70000049	Lukan paras kaveri
+70000050	Kaiton paras kaveri
+70000051	Meikon paras kaveri
+70000052	Mukavuusalue
+70000053	Poutaa sateen jälkeen
+70000054	Kysyttyä seuraa
+70000055	Taputusleikki
+70000056	Tanssijalka vipattaa
+70000057	Sisustusguru
+70000058	Muotihullu
+70000059	Avokätinen
+70000060	Hyvää ruokahalua!
+70000061	Hyvää huomenta!
+70000062	Hifisti
+70000063	Leffafani
+70000064	Taidekriitikko
+70000065	Tarkka silmä
+70000066	Uusi editoija
+70000067	P niin kuin producer
+70000068	Settilista
+70000069	Valokuvaaja
+70000070	Tuttu naama
+70000071	Koko poppoo
+70000072	Mikun vaatekaappi
+70000073	Rinin arkku
+70000074	Lenin kaappi
+70000075	Lukan lipasto
+70000076	Kaiton vaatehuone
+70000077	Meikon buduaari
+70000078	Moduulien keräilijä
+70000079	Tyylitaituri
+70000080	Uusi look
+70000081	Moduulimestari
+70000082	Kaikki uusiksi!
+70000083	Kaikki skinit
+70000084	Huone näköalalla
+70000085	Huonekaluhullu
+70000086	Koristefani
+70000087	Kultainen sydän
+70000088	Tapahtumajärjestäjä
+70000089	Suuri galleria
+70000090	Rahoissaan
+70000091	Mikumiljonääri
+70000092	Pankki räjäytetty
+70000093	Mikun kanssa leveästi
+70000094	Päivä elämästä
+70000095	DIVA-maraton!
+70000096	Voitto!
+70000097	Kuuluisa
+70000098	Arvonimien mestari
+70010000	Aloita peli.
+70010001	Läpäise opastus.
+70010002	Läpäise EXTREME-opastus.
+70010003	Läpäise EXTREME-opastus
+70010004	Kaikki kappaleet: EASY.
+70010005	Kaikki tasolla NORMAL.
+70010006	Kaikki kappaleet: HARD.
+70010007	Kaikki tasolla EXTREME.
+70010008	Saa kappaleesta PERFECT.
+70010009	PERFECT kaikista tasolla
+70010010	PERFECT kaikista tasolla
+70010011	PERFECT kaikista tasolla
+70010012	PERFECT 10 kappaleesta:
+70010013	PERFECT 20 kappaleesta:
+70010014	PERFECT 30 kappaleesta:
+70010015	PERFECT kaikista tasolla
+70010016	Läpäise joka Chance Time ja
+70010017	Läpäise Technical Zonet
+70010018	Läpäise 10 nostokappaletta.
+70010019	Katso joka kappaleen video.
+70010020	Ensimmäinen DROP×OUT.
+70010021	Ensimmäinen SO CLOSE.
+70010022	Läpäise 100 kpl: Hatsune
+70010023	Läpäise 100 kappaletta:
+70010024	Läpäise 100 kappaletta:
+70010025	Läpäise 100 kappaletta:
+70010026	Läpäise 100 kpl: Kaito.
+70010027	Läpäise 100 kpl: Meiko.
+70010028	Käytä jokaista kerran:
+70010029	Pelaa kaikilla moduuleilla.
+70010030	Pelaa 500 kertaa:
+70010031	Läpäise, 1 SAFE.
+70010032	Läpäise 39 kertaa, 1 SAFE.
+70010033	Läpäise niin, että SAFE on
+70010035	Pelaa kolmella yhtä aikaa:
+70010036	Läpäise kaikki, apuna
+70010037	Läpäise kaikki, apuna
+70010038	Läpäise kaikki, apuna
+70010039	Läpäise kaikki, apuna
+70010040	Läpäise kaikki, apuna
+70010041	Avaa kaikki:
+70010042	Pelaa Editejä 10 kertaa.
+70010043	Katso 10 Edit-videota.
+70010044	Lisää kappale suosikiksi:
+70010045	Käy jokaisen hahmon luona
+70010046	Hatsune Mikun ystävyys
+70010047	Kagamine Rinin ystävyys
+70010048	Kagamine Lenin ystävyys
+70010049	Megurine Lukan ystävyys
+70010050	Kaiton ystävyys
+70010051	Meikon ystävyys
+70010052	Saa Fever käyntiin:
+70010053	Käännä huonoin
+70010054	Toteuta 10 toivetta.
+70010055	Läpäise taputusleikki.
+70010056	Taputusleikki ilman
+70010057	Sisusta 50 kertaa.
+70010058	Vaihda moduulia 10 kertaa
+70010059	Anna yhteensä 50 lahjaa.
+70010060	Käytä munakelloa vähintään
+70010061	Käytä herätyskelloa, sammuta
+70010062	Vaihda jukeboksilla
+70010063	Katso video tv:stä.
+70010064	Näytä gallerian kuva
+70010065	Kerää 3 900 000 pistettä:
+70010066	Tee Edit.
+70010067	Vietä Edit Modessa 100 h.
+70010070	Lataa Edit
+70010071	Lisää 10 merkintää:
+70010072	Hatsune Miku: hanki
+70010073	Kagamine Rin: hanki
+70010074	Kagamine Len: hanki
+70010075	Megurine Luka: hanki
+70010076	Hanki Kaiton moduulit.
+70010077	Hanki Meikon moduulit.
+70010078	Kerää 87 moduulia.
+70010079	Kerää 51: asu,
+70010080	Kerää 23 skiniä.
+70010081	Kerää kaikki moduulit.
+70010082	Kerää kaikki: asu,
+70010083	Kerää kaikki skinit.
+70010084	Kerää kaikki huoneteemat.
+70010085	Kerää kaikki huonekalut.
+70010086	Kerää kaikki koristeet.
+70010087	Kerää kaikki lahjat.
+70010088	Näe kaikki tapahtumat.
+70010089	Kerää kaikki gallerian
+70010090	Kerää yhteensä 100,000
+70010091	Kerää yhteensä 1,000,000
+70010092	Kerää yhteensä 10,000,000
+70010093	Kerää yhteensä 99,999,999
+70010094	Pelaa yhteensä yli
+70010095	Pelaa yhteensä yli
+70010096	Katso lopputekstit.
+70010097	Hanki 50 arvonimeä.
+70010098	Hanki kaikki arvonimet.
+70020003	tuloksella PERFECT.
+70020009	EASY.
+70020010	NORMAL.
+70020011	HARD.
+70020012	EXTREME.
+70020013	EXTREME.
+70020014	EXTREME.
+70020015	EXTREME.
+70020016	joka kappale:
+70020017	Zone, joka kappale:
+70020019	joka kappale.
+70020022	Miku.
+70020023	Kagamine Rin.
+70020024	Kagamine Len.
+70020025	Megurine Luka.
+70020026	
+70020027	
+70020028	rytmipeli.
+70020030	kertaa.
+70020032	
+70020033	viimeisellä nuotilla.
+70020035	haaste-esineet.
+70020036	Stealthy Target.
+70020037	Chaos Storm.
+70020038	Overclocker.
+70020039	Cool Perfectionist+.
+70020040	Nanotargetter.
+70020041	avattavien lista.
+70020044	Edit-peli.
+70020045	DIVA Roomissa.
+70020046	huippuun.
+70020047	huippuun.
+70020048	huippuun.
+70020049	huippuun.
+70020050	huippuun.
+70020051	huippuun.
+70020052	seurustelutila:
+70020053	mieliala.
+70020056	virheitä.
+70020058	kertaa.
+70020060	3 minuuttia.
+70020061	hälytys.
+70020062	huoneen musiikki.
+70020064	näytöllä.
+70020065	lopputekstit.
+70020070	listalta.
+70020071	profiilit.
+70020072	moduulit.
+70020073	moduulit.
+70020074	moduulit.
+70020075	moduulit.
+70020079	esineet.
+70020082	esineet.
+70020089	kuvat.
+70020090	Diva Points.
+70020091	Diva Points.
+70020092	Diva Points.
+70020093	Diva Points.
+70020094	24 tuntia.
+70020095	100 tuntia.
+70030016	rytmipeli.
+70030017	rytmipeli.
+70030028	
+70030036	
+70030037	
+70030038	
+70030039	
+70030040	
+70030052	hahmoa.
+70030070	
+80000025	Hahmo
+80000100	Riisu
+90000000	Läpäise kappale kerran.
+90000003	Läpäise se 5 kertaa.
+90000006	Läpäise se 6 kertaa.
+90000009	Läpäise se tasolla HARD.
+90000012	Kaikki tasolla NORMAL.
+90000015	Kaikki kappaleet: HARD.
+90000018	Kaikki tasolla EXTREME.
+90000021	Saa arvosana GREAT.
+90000024	Epäonnistu kappaleessa:
+90000025	DROP×OUT.
+90000027	Läpäise kappale
+90000028	suositusmoduuleilla.
+90000030	Läpäise rytmipeli 393
+90000031	kertaa tai käytä Cross-Savea.
+90000033	Pelaa joka vaikeustasolla.
+90000036	Läpäise 10 Technical Zonea.
+90000039	Läpäise 39 Technical Zonea.
+90000042	Tee 100 nuotin combo
+90000043	yhdessä pelissä.
+90000045	Tee 85 nuotin combo
+90000048	Läpäise kappale, käytössä
+90000049	"Cool Perfectionist+"
+90000050	(haaste).
+90000052	"Stealthy Target"
+90000053	(esine).
+90000055	"Overclocker".
+90000057	Läpäise kappale, käytössä
+90000058	"Chaos Storm".
+90000061	"Nano-targeter"
+90000062	(esine).
+90000063	Läpäise kappale, yllä
+90000064	"Wind-Up Key"
+90000065	(esine).
+90000067	"Heart".
+90000070	"Mechanical Wings"
+90000071	(asuste).
+90000073	"Monocle".
+90000076	"Fake Mustache"
+90000077	(esine).
+90000079	"Bird's Nest"
+90000080	(esine).
+90000082	"White Eyepatch"
+90000083	(esine).
+90000085	"White Mask"
+90000086	(esine).
+90000088	"Nekomata Tails"
+90000089	(esine).
+90000090	Läpäise kappale, yllä
+90000091	"Mini Silk Hat"
+90000092	(esine).
+90000094	"Black Bookbag" tai
+90000095	"Red Bookbag".
+90000096	Läpäise kappale niin, että
+90000097	hahmolla on kasvoesine.
+90000102	Läpäise kappale: 0 kertaa
+90000103	jokin näistä: COOL, GOOD,
+90000104	SAFE, BAD tai MISS.
+90000105	Läpäise kappale: 12 kertaa
+90000108	Läpäise kappale: 21 kertaa
+90000111	Läpäise kappale: 39 kertaa
+90000114	Läpäise yhteensä 30 kpl:
+90000115	Hatsune Miku.
+90000117	Läpäise yhteensä 35 kpl:
+90000120	Läpäise yhteensä 40 kpl:
+90000123	Läpäise yhteensä 45 kpl:
+90000126	Läpäise yhteensä 50 kpl:
+90000130	Kagamine Rin.
+90000145	Kagamine Len.
+90000157	Megurine Luka.
+90000169	Kaito.
+90000178	Meiko.
+90000192	Läpäise yhteensä
+90000193	3 kappaletta.
+90000196	5 kappaletta.
+90000199	2 kappaletta.
+90000202	9 kappaletta.
+90000205	10 kappaletta.
+90000208	8 kappaletta.
+90000211	11 kappaletta.
+90000214	14 kappaletta.
+90000217	20 kappaletta.
+90000220	17 kappaletta.
+90000223	24 kappaletta.
+90000226	25 kappaletta.
+90000229	23 kappaletta.
+90000232	26 kappaletta.
+90000235	29 kappaletta.
+90000238	35 kappaletta.
+90000241	32 kappaletta.
+90000244	39 kappaletta.
+90000247	42 kappaletta.
+90000250	38 kappaletta.
+90000253	50 kappaletta.
+90000256	55 kappaletta.
+90000259	60 kappaletta.
+90000262	65 kappaletta.
+90000265	70 kappaletta.
+90000268	75 kappaletta.
+90000271	80 kappaletta.
+90000274	85 kappaletta.
+90000277	90 kappaletta.
+90000280	95 kappaletta.
+90000283	100 kappaletta.
+90000286	105 kappaletta.
+90000289	110 kappaletta.
+90000292	115 kappaletta.
+90000295	120 kappaletta.
+90000298	125 kappaletta.
+90000301	130 kappaletta.
+90000304	135 kappaletta.
+90000307	140 kappaletta.
+90000310	145 kappaletta.
+90000313	150 kappaletta.
+90000316	155 kappaletta.
+90000319	160 kappaletta.
+90000322	165 kappaletta.
+90000325	170 kappaletta.
+90000328	175 kappaletta.
+90000331	180 kappaletta.
+90000334	185 kappaletta.
+90000337	190 kappaletta.
+90000340	195 kappaletta.
+90000343	200 kappaletta.
+90000345	Yritä uudelleen ja läpäise.
+90000348	Yritä uudelleen 3 kertaa
+90000349	ja läpäise kappale.
+90000351	Yritä uudelleen 4 kertaa
+90000352	ja läpäise kappale.
+90000354	Tee 260 nuotin combo
+90000355	(yhteensä).
+90000357	Tee 393 nuotin combo
+90000358	(yhteensä).
+90000360	Tee 500 nuotin combo
+90000361	(yhteensä).
+90000363	Tee 529 nuotin combo
+90000364	(yhteensä).
+90000366	Tee 630 nuotin combo
+90000367	(yhteensä).
+90000369	Tee 712 nuotin combo
+90000370	(yhteensä).
+90000372	Tee 968 nuotin combo
+90000373	(yhteensä).
+90000375	Tee 1000 nuotin combo
+90000376	(yhteensä).
+90000378	Tee 3939 nuotin combo
+90000379	(yhteensä).
+90000381	Kerää kappaleesta yhteensä
+90000382	1,000,000 pistettä.
+90000384	Tee 696 nuotin combo
+90000385	(yhteensä).
+90000388	2,000,000 pistettä.
+90000391	3,000,000 pistettä.
+90000394	3,930,000 pistettä.
+90000397	6,300,000 pistettä.
+90000400	8,150,000 pistettä.
+90000402	Läpäise kappale: HARD.
+90000405	Läpäise 5 eri kappaletta
+90000406	(rytmipeli).
+90000408	Läpäise 10 eri kappaletta
+90000411	Läpäise 15 eri kappaletta
+90000414	Läpäise 20 eri kappaletta
+90000417	Läpäise 25 eri kappaletta
+90000420	Läpäise 30 eri kappaletta
+90000423	Läpäise 35 eri kappaletta
+90000426	Läpäise yhteensä 39 kpl:
+90000427	Hatsune Miku.
+90000429	Tee 815 nuotin combo
+90000430	(yhteensä).
+90000432	Tee 556 nuotin combo
+90000433	(yhteensä).
+90000435	Tee 860 nuotin combo
+90000436	(yhteensä).
+menu.Display	Kuva
+menu.Game	Peli
+menu.Controls	Ohjaimet
+menu.Mods	Modit
+menu.Confirm	Valitse
+menu.Back	Takaisin
+menu.◀ ▶ Change	◀ ▶ Muuta
+menu.L / R Tabs	L / R Välilehdet
+menu.F1 / Select Close	F1 / Select Sulje
+menu.RESTART	KÄYNNISTÄ UUDELLEEN
+menu.SOON	TULOSSA
+menu.Press a key...	Paina näppäintä...
+menu.Off	Pois
+menu.On	Päällä
+menu.Coming in a later version	Tulossa myöhemmässä versiossa
+menu.Display mode	Näyttötila
+menu.Windowed	Ikkuna
+menu.Fullscreen	Koko näyttö
+menu.Window size	Ikkunan koko
+menu.Size of the window when not in fullscreen	Ikkunan koko, kun peli ei ole koko näytöllä
+menu.Used in windowed mode (fullscreen fills the screen)	Käytössä ikkunatilassa (koko näyttö täyttää ruudun)
+menu.Render resolution	Piirtotarkkuus
+menu.720p (original)	720p (alkuperäinen)
+menu.Sharper image and interface	Terävämpi kuva ja valikot
+menu.Smooth	Sulava
+menu.Smooth: 120 fps on any screen, no tearing. Off: may tear	Sulava: 120 fps kaikilla näytöillä, ei repeilyä. Pois: kuva voi repeillä
+menu.FPS counter	FPS-laskuri
+menu.Texture filtering	Tekstuurien suodatus
+menu.As the game	Kuten pelissä
+menu.Anisotropic 2x	Anisotrooppinen 2x
+menu.Anisotropic 4x	Anisotrooppinen 4x
+menu.Anisotropic 8x	Anisotrooppinen 8x
+menu.Anisotropic 16x	Anisotrooppinen 16x
+menu.Sharper textures seen at an angle (floors, stages)	Terävämmät pinnat viistosta katsottuna (lattiat, lavat)
+menu.HD textures	HD-tekstuurit
+menu.Make HD textures	Tee HD-tekstuurit
+menu.Button icons	Nappien kuvakkeet
+menu.Auto: Xbox icons while an Xbox controller is connected	Auto: Xbox-kuvakkeet, kun Xbox-ohjain on kytketty
+menu.Aspect ratio	Kuvasuhde
+menu.16:9 (black bars)	16:9 (mustat palkit)
+menu.Stretch	Venytä
+menu.On a screen that is not 16:9	Näytöllä, joka ei ole 16:9
+menu.Frame rate	Kuvataajuus
+menu.30 fps (original)	30 fps (alkuperäinen)
+menu.120 fps (experimental)	120 fps (kokeellinen)
+menu.120: a 120 Hz screen, or VSync Smooth	120: 120 Hz:n näyttö tai VSync Sulava
+menu.Language	Kieli
+menu.The game's menus (not the songs or the lyrics). Applies the next time the game starts	Pelin valikot (ei kappaleita eikä sanoituksia). Tulee voimaan, kun peli käynnistetään uudelleen
+menu.Pause in background	Tauko taustalla
+menu.Pause while another window has the focus	Tauko, kun toinen ikkuna on aktiivinen
+menu.Skip start-up logos	Ohita aloituslogot
+menu.SEGA and Crypton logos (the opening movie: press Start). Applies the next time the game starts	SEGA ja Crypton (alkuvideo: paina Start). Voimaan seuraavassa käynnistyksessä
+menu.Live audience	Konserttiyleisö
+menu.Follows you	Seuraa sinua
+menu.Always cheers	Hurraa aina
+menu.Live shows: the audience only waves while you move the right stick (original), or always	Konsertit: yleisö heiluttaa vain, kun liikutat oikeaa sauvaa (alkuperäinen), tai aina
+menu.Birthday month	Syntymäkuukausi
+menu.Birthday day	Syntymäpäivä
+menu.Your birthday, celebrated in the DIVA Room	Syntymäpäiväsi, jota juhlitaan DIVA Roomissa
+menu.Not set	Ei asetettu
+menu.January	Tammikuu
+menu.February	Helmikuu
+menu.March	Maaliskuu
+menu.April	Huhtikuu
+menu.May	Toukokuu
+menu.June	Kesäkuu
+menu.July	Heinäkuu
+menu.August	Elokuu
+menu.September	Syyskuu
+menu.October	Lokakuu
+menu.November	Marraskuu
+menu.December	Joulukuu
+menu.Open the screenshots folder	Avaa kuvakaappausten kansio
+menu.F12 saves a screenshot there	F12 tallentaa kuvakaappauksen sinne
+menu.Open the photos folder	Avaa valokuvakansio
+menu.Photos taken in the game; your pictures for the Photo Studio	Pelissä otetut kuvat ja omat kuvasi kuvausstudioon
+menu.Unlock everything	Avaa kaikki
+menu.Songs, modules, items, skins, DIVA Room, gallery. Your saves are copied first	Kappaleet, moduulit, esineet, skinit, DIVA Room, galleria. Tallennuksista otetaan ensin kopio
+menu.Press again to unlock everything. There is no way back but the copy of your saves	Paina uudelleen, niin kaikki avataan. Vain tallennusten kopio palauttaa entisen
+menu.Unlocked. Go back to the Home menu, then save in the game to keep it	Avattu. Palaa päävalikkoon ja tallenna pelissä, niin muutos säilyy
+menu.Load your save first, then try again (a new game: save it, then load it)	Lataa ensin tallennuksesi ja yritä uudelleen (uusi peli: tallenna ja lataa)
+menu.Nothing was changed: the saves could not be copied (see run.log)	Mitään ei muutettu: tallennuksia ei voitu kopioida (katso run.log)
+menu.Open the save backups folder	Avaa varmuuskopioiden kansio
+menu.A copy of your saves at each start (the 5 newest)	Kopio tallennuksista joka käynnistyksessä (5 uusinta)
+menu.Restore a save backup	Palauta varmuuskopio
+menu.No	Ei
+menu.Your saves go back to that copy the next time the game starts (today's are kept)	Kopio palautetaan seuraavassa käynnistyksessä (nykyiset tallennukset säilytetään)
+menu.Master volume	Pää-äänenvoimakkuus
+menu.Mute in background	Mykistä taustalla
+menu.Silence while another window has the focus	Hiljaa, kun toinen ikkuna on aktiivinen
+menu.Controller vibration	Ohjaimen tärinä
+menu.0 % turns it off	0 % kytkee sen pois
+menu.Triangle	Kolmio
+menu.Circle	Ympyrä
+menu.Cross	Risti
+menu.Square	Neliö
+menu.Up	Ylös
+menu.Down	Alas
+menu.Left	Vasen
+menu.Right	Oikea
+menu.Keyboard key. Cross / Enter, then press the new key (Esc cancels)	Näppäin. Risti / Enter ja sitten uusi näppäin (Esc peruuttaa)
+menu.Reset to defaults	Palauta oletukset
+menu.Arrows, Z X A S, Q W 1 2, Enter, Tab	Nuolet, Z X A S, Q W 1 2, Enter, Tab
+menu.Applies the next time the game starts. Mods load in name order	Voimaan seuraavassa käynnistyksessä. Modit ladataan nimijärjestyksessä
+menu.No mods yet	Ei vielä modeja
+menu.Put each mod in its own folder in mods (see the README)	Laita jokainen modi omaan kansioonsa mods-kansiossa (katso README)
+menu.Open the mods folder	Avaa modikansio
+menu.Open the DLC folder	Avaa DLC-kansio
+menu.Put your DLC packages (.pkg) there: installed the next time the game starts	Laita DLC-paketit (.pkg) sinne: ne asennetaan seuraavassa käynnistyksessä
+menu.Open the Edits folder	Avaa Edit-kansio
+menu.Put .divaedit files there to get them in Edit Mode; yours are in "my edits"	Laita .divaedit-tiedostot sinne Edit Modea varten; omasi ovat kansiossa "my edits"
+menu.LOAD AN EDIT	LATAA EDIT
+menu.SAVE THE EDIT	TALLENNA EDIT
+menu.DELETE AN EDIT	POISTA EDIT
+menu.REPLACE THIS EDIT?	KORVATAANKO TÄMÄ EDIT?
+menu.DELETE THIS EDIT?	POISTETAANKO TÄMÄ EDIT?
+menu.New Edit (slot 	Uusi Edit (paikka 
+menu.(no name)	(ei nimeä)
+menu.Replace 	Korvaa: 
+menu.No, go back	Ei, takaisin
+menu.Yes, replace 	Kyllä, korvaa: 
+menu.Yes, delete 	Kyllä, poista: 
+menu.CHOOSE A PICTURE	VALITSE KUVA
+menu.No picture: put JPG or PNG files in the "photos" folder	Ei kuvia: laita JPG- tai PNG-tiedostoja kansioon "photos"
+button.Yes	Kyllä
+button.No	Ei
+button.Return to Game	Jatka peliä
+button.Retry	Uudelleen
+button.Return to Song Select	Kappalevalintaan
+button.Buy	Osta
+button.Cancel	Peruuta
+button.Purchased	Ostettu
+button.BACK	TAKAISIN
+button.RETRY	UUDELLEEN
+button.GRAPH	KAAVIO
+button.WATCH VIDEO	KATSO VIDEO
+button.CUSTOMIZE	ASU
+button.UNLOCKABLES	AVATTAVAT
+button.PLAY	PELAA
+button.Unlockables	Avattavat
+button.Network	Verkko
+button.Edit Mode	Edit Mode
+button.Rhythm Game	Rytmipeli
+button.Home	Alkuun
+button.Customize	Asu
+button.Other	Muut
+button.Shop	Kauppa
+button.Alarm Clock	Herätyskello
+button.Art Gallery	Galleria
+button.Kitchen Timer	Munakello
+button.Play	Pelaa
+button.Options	Asetukset
+button.Records	Ennätykset

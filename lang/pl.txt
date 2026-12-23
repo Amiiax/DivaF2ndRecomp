@@ -4,6 +4,7 @@
 # "name": as listed in the F1 menu. "menu.<English>": the F1 menu itself. "button.<English>": the pictures of tools/make_buttons.py.
 # Skins (gm_customize_skin_tbl.farc).
 name	Polski
+letters	ąĆćęŁłńŚśŹźŻż
 100000	Zagraj w grę rytmiczną.
 100001	Spędź czas w pokoju postaci.
 100002	Kupuj moduły i przedmioty.
@@ -816,7 +817,7 @@ name	Polski
 6020015	Zmień pokój
 6020016	Budzik
 6020017	Minutnik
-6020018	Szafa graj.
+6020018	Jukebox
 6020019	TV
 6020020	Konsola
 6020021	Galeria
@@ -891,7 +892,7 @@ name	Polski
 6050019	Poprzedni moduł
 6050020	Polecany zestaw
 6050021	Domyślne
-6050022	Skóra
+6050022	Skórka
 6050023	Strój %02d
 6050024	Strój
 6050025	Wpisz nazwę stroju.
@@ -952,7 +953,7 @@ name	Polski
 6100006	Opcje
 6100007	Ustawienia 3D
 6100008	Wróć
-6110000	Skóra
+6110000	Skórka
 11000000	Intro
 11001001	Intro
 11050027	Tło
@@ -1455,10 +1456,10 @@ name	Polski
 36000166	[Dźwig skośnie] Prawa góra → Lewy dół
 36000167	[Dźwig skośnie] Prawy dół → Lewa góra
 36000168	[Dźwig skośnie] Lewa góra → Prawy dół
-36000201	Rumiany 1
-36000202	Rumiany 2
-36000203	Rumiany 3
-36000204	Rumiany 4
+36000201	Rumieniec 1
+36000202	Rumieniec 2
+36000203	Rumieniec 3
+36000204	Rumieniec 4
 36000205	Łzy 1
 36000206	Łzy 2
 36000207	Ponuro
@@ -1844,11 +1845,11 @@ name	Polski
 70000012	Światowy idol
 70000013	Galaktyczny idol
 70000014	Idol wszechświata
-70000015	Idol multiświata
+70000015	Idol multiwersum
 70000016	Główny reżyser
 70000017	Technik
-70000018	Życie w świetle
-70000019	Kinoman snob
+70000018	W blasku fleszy
+70000019	Kinomaniak
 70000020	Moja pierwsza porażka
 70000021	Ach, tak blisko
 70000027	Świta Meiko
@@ -1856,7 +1857,7 @@ name	Polski
 70000029	Maniak dodatków
 70000030	Prawdziwy gracz
 70000031	Prawie bez skazy
-70000032	Na cienkiej linie
+70000032	O włos
 70000033	Nareszcie SAFE
 70000034	39 GET!
 70000035	Pretendent
@@ -1868,7 +1869,7 @@ name	Polski
 70000041	Mistrz odblokowywania
 70000042	Zmontowany występ
 70000043	Czujny edytor
-70000044	Kciuk w górę!
+70000044	Łapka w górę!
 70000045	Przepraszam!
 70000046	Najlepszy kumpel Miku
 70000047	Najlepszy kumpel Rin
@@ -1878,12 +1879,12 @@ name	Polski
 70000051	Najlepszy kumpel Meiko
 70000052	Strefa komfortu
 70000053	Cisza po burzy
-70000054	Rozchwytywani
+70000054	Wszędzie nas chcą
 70000055	Kosi kosi łapci
-70000056	Muzyka i krok
+70000056	Taneczny krok
 70000057	Mistrz wystroju
 70000058	Pasja do mody
-70000059	Kapitan Hojny
+70000059	Hojna ręka
 70000060	Smacznego!
 70000061	Dzień dobry!
 70000062	Audiofil
@@ -1904,23 +1905,23 @@ name	Polski
 70000077	Buduar Meiko
 70000078	Kolekcjoner modułów
 70000079	Mistrz stylizacji
-70000080	W nowej skórce
+70000080	Nowy wygląd
 70000081	Mistrz modułów
-70000082	Przebierz wszystko!
-70000083	W każdej skórce
+70000082	Wielka przebieranka
+70000083	Każda skórka
 70000084	Pokój z widokiem
 70000085	Maniak mebli
 70000086	Fan dodatków
-70000087	Hojny darczyńca
+70000087	Złote serce
 70000088	Organizator
 70000089	Wielka galeria
-70000090	Bogacz
+70000090	Przy kasie
 70000091	Miku milioner
 70000092	Rozbić bank
 70000093	Bogate życie z Miku
 70000094	Dzień z życia
 70000095	Maraton DIVA!
-70000096	Hej, wygrana!
+70000096	Wygrana!
 70000097	Sława
 70000098	Mistrz tytułów
 70010000	Rozpocznij grę.

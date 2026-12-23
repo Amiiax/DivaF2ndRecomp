@@ -1,0 +1,2418 @@
+# Hatsune Miku: Project DIVA F 2nd - Indonesian menus (Language option, F1 menu).
+# One line per string: game string id, a tab, the text. "\n" is a new line.
+# Song names, lyrics and character names are left to the game.
+# "name": as listed in the F1 menu. "menu.<English>": the F1 menu itself. "button.<English>": the pictures of tools/make_buttons.py.
+# Skins (gm_customize_skin_tbl.farc).
+name	Bahasa Indonesia
+100000	Main game ritme.
+100001	Santai di kamar karakter.
+100002	Beli modul dan item.
+100003	Buat video dan chart sendiri.
+100004	Tonton konser AR dan ambil foto.
+100005	Tonton konser dan ambil foto.
+100006	Unduh dan bagikan data.
+100007	Lihat rekor permainanmu.
+100008	Ubah pengaturan game.
+100009	Mainkan tutorial.
+100010	Ke game ritme.
+100011	Ke permainan Edit.
+100012	Pilih lagu.
+100013	Pilih lagu.
+100014	Pilih lagu.
+100015	Pilih jenis koneksi.
+100019	Pilih opsi.
+100020	Pilih trek.
+100021	Atur tempo (BPM) dan birama.
+100022	Pilih modul untuk video.
+100023	Pilih panggung untuk video.
+100024	Pilih Edit.
+100025	Pilih contoh Edit.
+100026	Bagikan dan unduh Edit.
+100030	Bagikan dan unduh Edit.
+100033	Bagikan dan unduh Edit.
+100046	Berfoto dengan karakter.
+100048	Tonton konser.
+100049	Atur latar dan pose untuk foto.
+200000	: Kembali
+200001	: Kembali
+200002	: OK
+200003	: Gerak   : OK   : Kembali
+200004	: Gerak   : OK   : Kembali
+200005	: Gerak   : Putar   : Zoom   : Reset putaran   : OK
+200006	: Gerak   : Putar   : Putar/Zoom   : Reset putaran   : OK
+200007	: Bantuan   : Gerak   : Kesulitan   : Ganti halaman   : Cuplikan   : Urutkan   : OK   : Kembali   
+200008	: Gerak   : Kesulitan   : OK   : Kembali
+200009	: Gerak   : OK   : Kembali
+200010	: OK   : Kembali
+200011	: Gerak   : OK   : Tutup
+200012	: Gerak   : OK   : Kembali
+200013	: Gerak   : Ubah   : Cuplikan   : Tutup
+200014	: Gerak   : OK   : Tutup
+200015	: Gerak   : OK
+200016	: Tutup
+200017	: Bantuan   : Gerak   : Ganti tab   : Ganti halaman   : OK   : Kembali
+200018	: Gerak   : Favorit   : OK   : Kembali
+200019	: Gerak   : Favorit   : OK   : Kembali
+200020	: Edit sumber audio   : Ganti tab   : Gerak   : Ganti halaman   : Cuplikan   : OK   : Kembali
+200021	: Edit sumber audio   : Ganti tab   : Gerak   : Ganti halaman   : Cuplikan   : OK   : Kembali
+200022	: Gerak   : OK   : Kembali
+200023	: Gerak   : Ganti halaman   : OK   : Kembali
+200024	: Gerak   : Ganti halaman   : OK   : Kembali
+200025	: Gerak   : OK   : Kembali
+200026	: Gerak   : Gerak cepat   : Putar   : Pratinjau   : OK   : Kembali
+200027	: Gerak   : Gerak cepat   : Putar   : Zoom   : Pratinjau   : OK   : Kembali
+200028	: Gerak   : Gerak cepat   : OK   : Kembali
+200029	: Gerak   : Gerak cepat   : Pratinjau   : OK   : Kembali
+200030	: Ubah jumlah   : Gerak   : OK   : Kembali
+200031	: Gerak   : OK   : Kembali
+200032	Menyimpan... Mohon tunggu.
+200033	: Gerak   : OK   : Kembali
+200034	: Gerak   : Jenis trek   : Ganti halaman   : OK   : Kembali
+200035	: Bantuan   : Ganti tab   : Gerak   : Ganti halaman   : Cuplikan   : OK   : Kembali
+200036	: Bantuan   : Mode penanda   : OK   : Kembali
+200037	: Bantuan   : Gerak   : Zoom   : OK   : Kembali
+200038	: Jeda   : Tampilkan panduan   : Zoom   : Tampilkan bingkai   : Lirik on/off
+200039	: Kembali
+200040	: Gerak   : OK   : Kembali
+200041	: Tampilkan panduan   : Kembali
+200042	: Bantuan   : Tampilkan panduan   : Ganti karakter   : Foto   : Geser karakter   : Putar/Zoom    : Sumbu/Miring    : Menu   : Reset posisi   : Kembali
+200043	: Ganti karakter   : Gerak   : Pindah menu   : OK   : Tutup
+200044	: Gerak   : OK   : Kembali
+200045	: Bantuan   : Gerak   : OK   : Kembali
+200046	: Gerak   : Reset gaya   : OK   : Kembali
+200047	: Gerak   : Ganti karakter   : Reset gaya   : OK   : Kembali
+200048	: Gerak   : Gerak cepat   : Putar   : Zoom   : OK   : Kembali
+200049	: Gerak   : Gerak cepat   : Putar   : Zoom   : Pakai   : Kembali
+200050	: Gerak   : Pilih   : Kembali
+200051	: Gerak   : Ganti halaman   : OK   : Kembali
+200052	: Bantuan   : Opsi   : Layar penuh   : Gerak cepat   : Geser   : Pilih   : Zoom   : Putar video   : Menu edit   : OK
+200053	: Bantuan   : Opsi   : Layar penuh   : Gerak cepat   : Geser   : Pilih   : Zoom   : Putar video   : Menu edit
+200054	: Bantuan   : Opsi   : Layar utama   : Garis on/off   : Gerak cepat   : Geser   : Pilih   : Zoom   : Putar video   : Menu edit   : OK
+200055	: Bantuan   : Opsi   : Layar utama   : Garis on/off   : Gerak cepat   : Geser   : Pilih   : Zoom   : Putar video   : Menu edit
+200056	: Gerak   : OK   : Kembali
+200057	: Ganti tab   : Gerak   : Ganti halaman   : Cuplikan   : OK   : Kembali
+200058	: Bantuan   : Gerak   : BPM/Birama   : Cuplikan   : Metronom   : OK   : Kembali
+200059	: Cuplikan   : Ukur BPM   : Kembali
+200060	: Gerak   : OK   : Kembali
+200061	: Gerak   : OK   : Kembali
+200062	: Atur   : OK/Keyboard   : Kembali
+200063	: Pilih   : Gerak cepat   : OK/Ganti warna   : Kembali
+200064	: Gerak   : Atur   : OK   : Kembali
+200065	: Gerak   : Atur   : OK   : Kembali
+200066	: Gerak   : Atur   : OK   : Kembali
+200067	: Gerak   : Ganti kategori   : Simpan ke palet   : Ganti halaman   : OK   : Kembali
+200068	: Gerak   : Ganti kategori   : Edit palet   : Ganti halaman   : OK   : Kembali
+200069	: Bantuan   : Gerak   : Atur   : Geser tampilan   : Geser karakter   : OK/Keyboard   : Kembali
+200070	: Bantuan   : Gerak   : Ganti kategori   : Geser tampilan   : Zoom   : Cuplikan   : Simpan ke palet   : Ganti halaman   : OK   : Kembali
+200071	: Bantuan   : Gerak   : Ganti kategori   : Geser tampilan   : Zoom   : Cuplikan   : Edit palet   : Ganti halaman   : OK   : Kembali
+200072	: Gerak   : Atur   : Tanpa transisi   : Geser tampilan   : Zoom   : Cuplikan   : OK/Keyboard   : Kembali
+200073	: Gerak   : Ganti kategori   : Geser tampilan   : Zoom   : Cuplikan   : Ganti halaman   : OK   : Kembali
+200074	: Gerak   : Ganti kategori   : Simpan ke palet   : Ganti halaman   : OK   : Kembali
+200075	: Gerak   : Ganti kategori   : Edit palet   : Ganti halaman   : OK   : Kembali
+200076	: Gerak   : Atur   : Tanpa transisi   : Cuplikan   : OK/Keyboard   : Kembali
+200077	: Pilih   : Ganti halaman   : OK   : Kembali
+200078	: Gerak   : Ganti kategori   : Simpan ke palet   : Ganti halaman   : OK   : Kembali
+200079	: Gerak   : Ganti kategori   : Edit palet   : Ganti halaman   : OK   : Kembali
+200080	: Atur   : Tanpa transisi   : Cuplikan   : OK/Keyboard   : Kembali
+200081	: Gerak   : Atur   : Tanpa transisi   : Cuplikan   : OK/Keyboard   : Kembali
+200082	: Gerak   : Ganti kategori   : Geser tampilan   : Zoom   : Simpan ke palet   : Ganti halaman   : OK   : Kembali
+200083	: Gerak   : Ganti kategori   : Geser tampilan   : Zoom   : Edit palet   : Ganti halaman   : OK   : Kembali
+200084	: Gerak   : Atur   : Tanpa transisi   : Geser tampilan   : Zoom   : Cuplikan   : OK/Keyboard   : Kembali
+200085	: Gerak   : Ganti kategori   : Simpan ke palet   : Ganti halaman   : OK   : Kembali
+200086	: Gerak   : Ganti kategori   : Edit palet   : Ganti halaman   : OK   : Kembali
+200087	: Gerak   : Atur   : Tanpa transisi   : Cuplikan   : OK/Keyboard   : Kembali
+200088	: Gerak   : Ganti kategori   : Ganti halaman   : OK   : Kembali
+200089	: Gerak   : Cuplikan   : Ganti halaman   : OK   : Kembali
+200090	: Gerak   : Ganti kategori   : Cuplikan   : Simpan ke palet   : Ganti halaman   : OK   : Kembali
+200091	: Gerak   : Ganti kategori   : Cuplikan   : Edit palet   : Ganti halaman   : OK   : Kembali
+200092	: Bantuan   : Gerak   : Atur   /: Geser kamera   +/: Kamera & fokus   +/: Geser fokus   : Cuplikan   : OK/Keyboard   : Kembali
+200093	: Gerak   : Atur   : OK   : Kembali
+200094	: Atur   : Reset   : Ganti pola   : OK   : Kembali
+200095	: Gerak   : Ganti kategori   : Cuplikan   : Simpan ke palet   : Ganti halaman   : OK   : Kembali
+200096	: Gerak   : Ganti kategori   : Cuplikan   : Edit palet   : Ganti halaman   : OK   : Kembali
+200097	: Gerak   : Atur   : Cuplikan   : OK/Keyboard   : Kembali
+200098	: Gerak   : Ganti kategori   : Cuplikan   : Simpan ke palet   : Ganti halaman   : OK   : Kembali
+200099	: Gerak   : Ganti kategori   : Cuplikan   : Edit palet   : Ganti halaman   : OK   : Kembali
+200100	: Gerak   : Atur   : Cuplikan   : OK/Keyboard   : Kembali
+200101	: Gerak   : Ganti halaman   : OK   : Kembali
+200102	: Gerak   : OK   : Kembali
+200103	: Gerak   : OK   : Kembali
+200104	: Gerak   : OK   : Kembali
+200105	: Gerak   : Atur   : Cuplikan   : Metronom   : OK/Keyboard   : Kembali
+200106	: Gerak   : Atur   : OK   : Kembali
+200107	: Bantuan   : Gerak   : OK   : Kembali
+200108	: Gerak   : OK   : Kembali
+200109	: Gerak   : OK   : Kembali
+200110	: Gerak   : Gerak cepat   : OK   : Kembali
+200111	: Gerak   : OK   : Kembali
+200112	: Not   : Not ganda   ＋: Not panjang   : Scratch   : Scratch ganda   ＋: Scratch rantai   : Kembali
+200113	: Not   : Not ganda   ＋: Not panjang   : Flick   : Flick ganda   ＋: Flick rantai   : Kembali
+200114	: Not   +: Not panjang   : Scratch   ＋/: Scratch rantai   ＋: Putar video   : Gerak   : Gerak cepat   : Kembali
+200115	: Not   +: Not panjang   : Flick   ＋/: Flick rantai   ＋: Putar video   : Gerak   : Gerak cepat   : Kembali
+200116	: Gerak   : OK   : Kembali
+200117	: Geser   : Gerak   : OK   : Kembali
+200118	: Gerak   : Geser   : Ganti halaman   : OK   : Kembali
+200119	: Posisi/Lintasan   : Geser   : Gerak cepat   : Menu edit   : Putar video   : OK   : Kembali
+200120	: Posisi/Lintasan   : Geser posisi   +: Atur posisi halus   : OK   : Kembali
+200121	: Posisi/Lintasan   : Atur lintasan   +: Atur lintasan halus   :Salin lintasan tadi   : OK   : Kembali
+200122	: Gerak   : Gerak cepat   : OK   : Kembali
+200123	: Gerak   : Gerak cepat   : OK   : Kembali
+200124	: Bantuan   : Gerak   : OK   : Kembali
+200125	: Gerak   : Dengar tombol   : OK   : Tutup
+200126	: Gerak   : Dengar scratch   : OK   : Tutup
+200127	: Gerak   : Dengar flick   : OK   : Tutup
+200128	: Gerak   : Atur   : Ganti halaman   : OK   : Tutup
+200129	: Gerak   : OK   : Kembali
+200130	: Keluar   : Reset posisi
+200131	: Gerak   : Ganti halaman   : Cuplikan   /: Geser kamera   : OK   : Kembali
+200132	: Gerak   : Cuplikan   : Metronom   : OK   : Kembali
+200133	: Gerak   : Cuplikan   : Metronom   : OK   : Kembali
+200134	: Kembali
+200135	: OK   : Kembali
+200136	: Bantuan   : Ganti halaman   : Gerak   : OK   : Kembali
+200137	: Bantuan   : OK   : Kembali
+200138	: Gerak   : Ganti halaman   : OK   : Kembali
+200139	: Gerak   : OK   : Kembali
+200140	: Gerak   : Ganti halaman   : Tambah/hapus peringkat   : Muat ulang   : OK   : Kembali
+200141	: Gerak   : Minggu/Total   : Ganti halaman   : OK   : Kembali
+200142	: Gerak   : OK   : Kembali
+200143	: Gerak   : Volume   : Cuplikan   : Default   : Kembali
+200144	: Gerak   : Ubah   : Default   : Kembali
+200145	: Gerak   : Default   : OK   : Kembali
+200146	: Tutup   : Lanjut   : Kembali
+200147	: Lanjut   : Kembali
+200148	: Bantuan   : Geser tampilan   : Zoom   : Ganti kamera   : Buka menu   : Mode interaksi   : Kembali
+200149	: Bantuan   : Buka menu   : Kembali
+200150	: Gerak   : OK   : Kembali
+200151	: Gerak   : OK   : Kembali
+200152	: Kembali
+200153	: Ubah waktu   : OK   : Kembali
+200154	: Jenis alarm   : Gerak   : Ganti halaman   : Cuplikan   : OK   : Kembali
+200155	: Bantuan   : Pilih/batal semua   : Gerak   : Ganti halaman   : Menu pilihan   : Pilih/batal   : OK   : Kembali
+200156	: Gerak   : OK   : Kembali
+200157	: Gerak bebas   : Geser   : Pilih   : Zoom   : Tempel   : Kembali
+200158	: Bantuan   : Gerak   : OK   : Kembali
+200159	: Gerak   : OK   : Kembali
+200160	: Gerak   : OK   : Kembali
+200161	: Ganti trek   : Kembali
+200162	: Gerak   : Ganti halaman   : Kembali
+200163	: Gerak   : OK   : Kembali
+200164	: Gerak   : Ganti halaman   : OK   : Kembali
+200165	: Gerak   : Menu profil   : OK   : Kembali
+200166	: Ganti profil   : Ubah info   : Kembali
+200167	: Gerak   : Ganti halaman   : Kembali
+200168	: Gerak   : OK   : Kembali
+200169	: Bantuan   : Ganti tab   : Gerak   : Ganti halaman   : OK   : Kembali
+200170	: Gerak   : Ganti halaman   : OK   : Kembali
+200171	: Gerak   : Ganti halaman   : OK   : Kembali
+200172	: Ubah   : Gerak   : Cuplikan   : OK   : Kembali
+200173	: Gerak   : Ganti halaman   : Cuplikan   : OK   : Kembali
+200174	: Gerak   : Ganti halaman   : OK   : Kembali
+200175	: Gerak   : Ganti halaman   : OK   : Kembali
+200176	: Gerak   : OK   : Kembali
+200177	: Gerak   : OK   : Kembali
+200178	: Gerak   : Putar   : OK   : Kembali
+200179	: Gerak   : Putar   : OK   : Kembali
+200180	: Gerak   : OK   : Kembali
+200181	: Gerak   : Putar   : OK   : Kembali
+200182	: Gerak   : OK   : Kembali
+200183	: Pilih item   : OK   : Kembali
+200184	: Pilih item   : OK   : Kembali
+200185	: Geser posisi   : Lepas semua   : Taruh/Tukar   : Kembali
+200186	: Geser posisi   : Lepas semua   : Taruh/Tukar   : Kembali
+200187	: Geser posisi   : Lepas semua   : Taruh/Tukar   : Kembali
+200188	: Gerak   : Gerak cepat   : Cuplikan   : OK   : Kembali
+200189	: Buat thumbnail   : Hapus thumbnail   : Kembali
+200190	: Gerak   : Ganti halaman   : OK   : Kembali
+200191	: Bantuan   : Ganti tab   : Gerak   : Ganti halaman   : Kembali
+200192	: Gerak   : Ganti halaman   : OK   : Kembali
+200193	: Edit sumber audio   : Ganti tab   : Gerak   : Ganti halaman   : Cuplikan   : OK
+200194	: Edit sumber audio   : Ganti tab   : Gerak   : Ganti halaman   : Cuplikan   : OK
+200195	: Ganti karakter   : Gerak   : Atur   : Pindah menu   : Tutup
+200196	: Tampilkan menu   : Ganti karakter   : Gerak   : Atur   : Pindah menu   : Tutup
+200197	: Gerak   : OK   : Kembali
+200198	: Gerak   : Ganti halaman   : Cari lagi   : Lihat detail   : OK   : Kembali
+200199	: Gerak   : Ganti halaman   : OK   : Kembali
+200200	: Gerak   : Ganti halaman   : Cari lagi   : Pilih karakter   : OK   : Kembali
+200201	: Gerak   : Ganti halaman   : Menu profil   : OK   : Kembali
+200202	: Gerak   : Ubah   : OK   : Kembali
+200203	: Bantuan   : Geser tampilan   : Ganti kamera   : Buka menu   : Mode interaksi   : Kembali
+200204	: Gerak   : Ganti halaman   : Lihat detail   : OK   : Kembali
+200205	: Gerak   : Ganti halaman   : OK   : Kembali
+200206	: Gerak   : OK   : Kembali
+200207	: Gerak   : Ganti halaman   : OK   : Kembali
+300000	: Bantuan   : Gerak   : Kesulitan   : Ganti halaman   : Cuplikan   : Urutkan   : OK   : Kembali
+300001	: Gerak   : OK   /: Tutup
+300002	: Bantuan   : Gerak   : Ganti tab   : Ganti halaman   : OK   : Kembali
+300003	: Edit sumber audio   : Ganti tab   : Gerak   : Ganti halaman   : Cuplikan   : OK   : Kembali
+300004	: Edit sumber audio   : Ganti tab   : Gerak   : Ganti halaman   : Cuplikan   : OK   : Kembali
+300005	: Edit sumber audio   : Ganti tab   : Gerak   : Ganti halaman   : Cuplikan   : OK
+300006	: Edit sumber audio   : Ganti tab   : Gerak   : Ganti halaman   : Cuplikan  : OK
+300007	: Gerak   : Gerak cepat   : Putar   : Pratinjau   : OK   : Kembali
+300008	: Gerak   : Gerak cepat   : Putar   : Zoom   : Pratinjau   : OK   : Kembali
+300009	: Gerak   : Gerak cepat   : OK   : Kembali
+300010	: Gerak   : Gerak cepat   : Pratinjau   : OK   : Kembali
+300011	: Gerak   : Gerak cepat   : Putar   : Zoom   : OK   : Kembali
+300012	: Gerak   : Gerak cepat   : Putar   : Zoom   : Pakai   : Kembali
+300013	: Gerak   : Ganti halaman   : OK   : Kembali
+300014	: Gerak   : Ganti halaman   : OK   : Kembali
+300015	: Gerak   : Ganti halaman   : OK   : Kembali
+300016	: Gerak   : Ganti halaman   : Kembali
+300017	: Bantuan   : Ganti tab   : Gerak   : Ganti halaman   : OK   : Kembali
+300018	: Jenis alarm   : Gerak   +/: Gerak cepat   : Cuplikan   : OK   : Kembali
+300019	: Bantuan   : Pilih/batal semua   : Gerak   : Ganti halaman   : Menu pilihan   : Pilih/batal   : OK   : Kembali
+300020	: Gerak   : Ganti halaman   : Kembali
+300021	: Bantuan   : Gerak   +/: Gerak cepat   : OK   : Kembali
+300022	: Gerak   +/: Gerak cepat   : OK   : Kembali
+300023	: Ubah   : Gerak   +/: Gerak cepat   : Cuplikan   : OK   : Kembali
+300024	: Ganti tab   : Gerak   ＋/: Gerak cepat   : Cuplikan   : OK   : Kembali
+300025	: Gerak   +/: Gerak cepat   : OK   : Kembali
+300026	: Gerak   +/: Gerak cepat   : OK   : Kembali
+300027	: Tampilkan panduan   : Bantuan   : Ganti karakter   : Foto   : Geser karakter   : Putar/Zoom   : Sumbu/Miring   : Menu   : Reset posisi   : Kembali
+300028	: Ganti karakter   : Gerak   : Pindah menu   : OK   : Tutup
+300029	: Gerak   : Ganti halaman   : Cuplikan   : OK   : Kembali
+300030	: Ganti tab   : Gerak   : Ganti halaman   : Cuplikan   : OK   : Kembali
+300031	: Gerak   : Ganti halaman   : Cuplikan   /: Geser kamera   : OK   : Kembali
+300032	: Gerak   : OK   : Kembali
+300033	: Pilih   : Gerak cepat   : OK/Ganti warna   : Kembali
+300034	: Bantuan   : Gerak   : Atur   : Geser tampilan   : Geser karakter   : OK/Keyboard   : Kembali
+300035	: Gerak   : Ganti kategori   : Geser tampilan   : Zoom   : Cuplikan   : Ganti halaman   : OK   : Kembali
+300036	: Pilih   : Ganti halaman   : OK   : Kembali
+300037	: Gerak   : Ganti kategori   : Ganti halaman   : OK   : Kembali
+300038	: Gerak   : Atur   : OK   : Kembali
+300039	: Gerak   : OK   : Kembali
+300040	: Gerak   : OK   : Kembali
+300041	: Gerak   : Gerak cepat   : OK   : Kembali
+300042	: Gerak   : Gerak cepat   : Putar video   : OK   : Kembali
+300043	: Gerak   : Gerak cepat   : Putar video   : OK   : Kembali
+300044	: Gerak   : Ganti halaman   : OK   : Kembali
+300045	: Gerak   : Ganti halaman   : OK   : Kembali
+300046	: Gerak   : Gerak cepat   : OK   : Kembali
+300047	: Geser   : Gerak cepat   : Gerak   : Ganti halaman   : OK   : Kembali
+300048	: Posisi/Lintasan   : Geser   : Gerak cepat   : Menu edit   : Putar video   : OK   : Kembali
+300049	: Gerak   : Gerak cepat   : OK   : Kembali
+300050	: Gerak   : Gerak cepat   : OK   : Kembali
+300051	: Gerak   : Ganti halaman   : Atur   : OK   : Kembali
+300052	: Gerak   : Gerak cepat   : OK   : Kembali
+300053	: Bantuan   : Gerakkan tangan   : Sisi belakang   : Sentuh   : Buka menu   : Kembali
+300054	: Gerak   : OK   : Kembali
+300055	: Gerak   : Putar   : OK   : Kembali
+300056	: Gerak   : Putar   : OK   : Kembali
+300057	: Gerak   : OK   : Kembali
+300058	: Gerak   : Putar   : OK   : Kembali
+300059	: Ganti karakter   : Gerak   : Atur   : Pindah menu   : OK   : Tutup
+300060	: Tampilkan menu   : Ganti karakter   : Gerak   : Atur   : Pindah menu   : Tutup
+300061	: Bantuan   : Ganti tab   : Gerak   : Ganti halaman   : Menu edit   : OK   : Kembali
+300062	: Gerak   : Ganti halaman   : OK   : Kembali
+1000000	Kembali ke menu utama?
+1000001	Kembali ke DIVA Room?
+1000002	Mainkan tutorial?
+1000003	Pilih tutorial yang\ningin dimainkan.
+1000004	Mainkan lagu ini?
+1000005	Tonton video\nlagu ini?
+1000006	Kembali ke pilihan lagu?
+1000007	Kembali ke layar judul?
+1000008	Kembali ke layar judul?\nData yang belum disimpan akan hilang.
+1000009	Kamu akan keluar dari Edit Mode.\nPerubahan yang belum disimpan akan hilang.\nLanjutkan?
+1000010	Buka menu gaya?
+1000012	Mainkan lagu ini?
+1000020	Tutup mode potret?
+1000021	Keluar dari studio foto?
+1000022	Buka menu gaya?
+1000023	Reset posisi?
+1000024	Hapus pengaturan ini?
+1000025	Akhiri mini game?
+1000026	Main lagi?
+1000027	Beli\n"%s"\nseharga %d Diva Points?
+1000028	Terima kasih sudah membeli!
+1000029	Diva Points tidak cukup!
+1000030	Saat ini tidak ada\nskin yang dijual.
+1000031	Kembali ke mode potret?
+1000032	Kembali ke studio foto?
+1000034	Kembali ke Live Studio?
+1000035	[Lagu Pilihan]\n\nLagu berwarna pelangi adalah\n"Lagu Pilihan". Selesaikan untuk\ndapat Diva Points lebih banyak.\nBonusnya hanya sekali!
+1000037	Tidak ada Edit. Kembali\nke menu game ritme.
+1000038	Tidak ada data untuk diedit.
+1000039	Tambah ke favorit
+1000040	Ganti nama
+1000041	Hapus favorit
+1000042	Ubah urutan
+1000043	Ganti namanya?
+1000044	Hapus favorit?
+1000045	Ubah urutannya?
+1000046	Tambahkan ke favorit?
+1000047	Masuk ke favorit.
+1000048	Gagal menambah favorit.
+1000049	Pergi ke toko?
+1000050	Modul ini tidak bisa memakai item.
+1000051	Modul ini tidak bisa dipakai di DIVA Room.
+1000052	Lepas semua item?
+1000053	Teks gagal dimasukkan.
+1000054	Kembali ke menu gaya?
+1000055	Tidak ada data untuk dimuat.
+1000056	Kembali mengedit?
+1000057	Muat favorit ini?
+1000058	Timpa favorit ini?
+1000059	Favorit karakter lain\ntidak bisa dimuat.
+1000060	Sudah ada di favorit.
+1000061	Batalkan perubahan?
+1000062	Tambahkan ke palet?
+1000063	Ganti nama palet
+1000064	Hapus palet
+1000065	Ganti nama palet?
+1000066	Hapus palet?
+1000067	Buat data sistem baru untuk\n"Hatsune Miku: Project DIVA F 2nd"?
+1000068	Game ini bisa menyimpan otomatis.\nAktifkan simpan otomatis?\n\n* Bisa diubah nanti di menu Lainnya.\n* Edit Mode tidak menyimpan otomatis.
+1000071	Ruang video tidak cukup. Ganti modulnya.
+1000072	Pakai modul sebelumnya?
+1000073	Pakai modul rekomendasi?
+1000074	Pakai modul default?
+1000075	Batalkan perubahan?
+1000076	Kamu belum punya gelar ini.
+1000077	Profil ini terkunci, tidak bisa dihapus.
+1000078	Hapus profil ini?
+1000081	Di beberapa TV, ukuran gambar perlu\ndisesuaikan. Pastikan bingkai merah\nterlihat utuh di layar.\nBisa juga diatur di menu Lainnya.
+1000082	Lihat yang bisa dibuka?
+1000085	Lagu baru "%s"\nsekarang bisa dimainkan.
+1000086	Tutorial "%s" sekarang bisa dimainkan.
+1000087	Modul "%s"\nsudah ada di toko!
+1000088	Item "%s"\nsudah ada di toko!
+1000089	Sekarang kamu bisa ke DIVA Room: %s.
+1000090	Tema kamar "%s"\nsudah ada di toko.
+1000091	Perabot "%s"\nsudah ada di toko.
+1000092	Item kamar "%s"\nsudah ada di toko.
+1000093	Hadiah "%s"\nsudah ada di toko.
+1000094	Lagu "%s"\nsudah ada di Live Studio.
+1000096	Skin "%s"\nsudah ada di toko.
+1000097	Kamu mendapat gelar\n"%s".
+1000105	Tersimpan.
+1000110	Data sistem sudah dihapus. Cross-Save dan\nsimpan otomatis tidak aktif. Aktif lagi\nsetelah kamu menyimpan data lewat\n"Simpan" di menu "Lainnya".
+1000112	Tidak bisa menyimpan: tiga slot yang diperlukan\nuntuk data sistem tidak dibuat.
+1000113	Memeriksa data simpanan...
+1000114	Trek tidak ditemukan. Dihapus dari daftar.
+1000118	Data simpanan tidak ada.
+1100009	Kembali
+1100048	Data ini sudah dihapus.
+1100049	Simpan Edit
+1100050	Hapus Edit
+1100051	Hapus
+1100052	Gagal mengambil data.
+1100053	(Dihapus)
+1100064	Menghapus Edit...
+1100065	Edit gagal dihapus.
+1100067	Edit\ndihapus.
+1100068	Data sistem perlu disimpan. Lanjutkan?
+1100124	Data sistem akan disimpan. Lanjutkan?
+1100138	Hapus data ini?
+1100139	Timpa data?
+1100140	Teks gagal dimasukkan.
+1100141	Lagu terlalu besar\nuntuk diimpor.
+1100142	Ruang tidak cukup!
+1200000	Salin posisi terakhir?
+1200001	Reset sudut kamera?
+1200002	Pengaturan animasi\njuga ikut berubah.
+1200003	Animasi tidak bisa dihapus saat\nkarakter memegang alat musik.
+1200004	Animasi tidak bisa disalin saat\nkarakter memegang alat musik.
+1200005	Animasi tidak bisa dipindah saat\nkarakter memegang alat musik.
+1200006	Animasi tidak bisa diedit saat\nkarakter memegang alat musik.
+1200007	Animasi tidak bisa dipilih saat\nkarakter memegang alat musik.
+1200008	Pilih tempat menyalin Edit.
+1200009	Edit dimuat.
+1200010	Gagal menyalin.
+1200011	Batal menyalin.
+1200012	Gagal memuat.
+1200013	Batal memuat.
+1200014	Gagal menghapus.
+1200015	Batal menghapus.
+1200016	Ada kata sandinya.\nMasukkan kata sandi.\nTekan  untuk batal\ndan kembali ke menu.
+1200017	Kata sandi salah!\nTekan  untuk batal\ndan kembali ke menu.
+1200018	Kata sandi salah!\nKembali ke menu edit.
+1200019	Ada kata sandinya.\nMasukkan kata sandi.\nTekan  untuk batal\ndan kembali ke opsi.
+1200020	Kata sandi salah!\nTekan  untuk batal\ndan kembali ke opsi.
+1200021	Kata sandi salah!\nKembali ke opsi edit.
+1200022	Kata sandi benar
+1200023	 memutar lagu.\nTekan  mengikuti ketukan:\nsetelah 30 detik\nBPM rata-rata muncul.
+1200024	Not setelah bar ini akan dihapus dan\ninput real time dimulai.\nKalau BPM salah, lagu dan not\nbisa tidak pas.\nPerhatian: perubahan secara real time\ntidak bisa dibatalkan lewat\n"Urungkan" di menu edit.
+1200025	Not di dalam loop akan dihapus dan\ninput real time dimulai.\nKalau BPM salah, lagu dan not\nbisa tidak pas.\nPerhatian: perubahan secara real time\ntidak bisa dibatalkan lewat\n"Urungkan" di menu edit.
+1200026	Tidak ada ruang\nuntuk not.
+1200027	Technical Zone sudah\npenuh. Hapus satu dulu.
+1200028	Technical Zone tidak bisa di sini:\nterlalu dekat dengan yang lain.
+1200030	Sebagian data diganti karena bagian\nyang diperlukan belum dibeli.
+1200031	Ruang video tidak cukup. Pilih\nmodul atau panggung lain.
+1200032	Data tidak ditemukan.
+1200033	Loop terlalu pendek.
+1200034	Tentukan titik awal.
+1200035	Tentukan titik akhir.
+1200036	Tentukan rentang.
+1200037	Ubah panjangnya.
+1200038	Lirik sudah penuh.
+1200039	Video terlalu besar. Kurangi isinya.
+1200040	Semua data Edit yang belum\ndisimpan akan ditimpa. Lanjutkan?
+1200041	Hanya not yang sudah ada\nyang dimasukkan. Lanjutkan?
+1200042	Belum ada loop. Tekan \nuntuk mengaturnya di menu.
+1200043	Loop terlalu pendek.\nMinimal seperempat not.
+1200044	Pilih mode edit\nIsi yang bisa diedit sama di kedua mode.
+1200045	Pilih rentang lalu tekan .
+1200046	Pilih rentang\nlalu tekan .
+1200052	Thumbnail akan\nditimpa. Lanjutkan?
+1200053	Thumbnail sudah dibuat. Lihat\ndi "Info lagu" pada opsi edit.
+1200054	Thumbnail akan\ndihapus. Lanjutkan?
+1200055	Tentukan rentang yang diedit.
+1200056	Triol tidak muat di\nsini. Pilih tempat lain.
+1200057	Not tidak bisa dihapus.\n\nUbah not di sekitarnya supaya jarak\nantar not pada rantai paling jauh\n4 ketukan, lalu coba lagi.
+1200058	Sumber audio
+1200059	Info sumber audio belum\nada. Isi di opsi edit.
+1200060	Lagu di Edit ini diganti\nkarena kamu tidak punya\ntrek yang diperlukan.
+1200061	Tinggi asli
+1200062	Tinggi sama
+1200063	: Masukkan not
+1200064	: Kembali
+1300002	Soal daftar buka.
+1300003	Soal permainan Edit.
+1300008	Soal permintaan karakter.
+1300010	Soal berinteraksi\ndengan karakter.
+1300016	Soal layar edit utama.
+1300017	Soal mode mudah.
+1300018	Soal Mikudayo.
+1300019	Soal gaya.
+1300020	Soal posisi karakter.
+1300021	Soal animasi.
+1300022	Soal kamera.
+1300023	Soal not.
+1300024	Soal opsi edit.
+1300026	Soal potret.
+1300027	Soal studio foto.
+1300028	Soal pilihan lagu.
+1300030	Soal Live Studio.
+1400000	Tata ulang kamar ini?
+1400001	Buka menu gaya?
+1400002	Lihat event?
+1400003	Pilih hadiah?
+1400004	Lihat koleksi event?
+1400005	Pergi ke %s?
+1400006	Pakai %s?
+1400007	Pergi ke toko?
+1400008	Pergi ke toko?
+1400009	Beri %s?\nUntuk: %s
+1400010	Tutup pengaturan %s?
+1400011	Ubah pengaturan %s?
+1400012	Mau main game?
+1400013	Kamu sudah di kamar ini.
+1400014	Kamu belum bisa masuk ke sini.
+1400015	Gadget ini belum bisa dipakai.
+1400016	Singkirkan semua\nitem dari lantai?
+1400017	Singkirkan semua\nitem dari rak?
+1400018	Singkirkan semua\nitem dari dinding?
+1400019	Sudah ada 22 item. Tidak muat lagi.
+1400020	Gambar tampil di monitor.
+1400021	Gagal memuat. Pilih gambar JPG\natau PNG berukuran 256x256 sampai\n1920x1080 piksel, maksimal 10 MB.
+1400022	Gagal memuat.
+1400023	Kabulkan permintaan ini?
+1400024	Kayaknya bukan waktu yang pas buat kasih hadiah...
+1400025	karakter
+1500000	Matikan TV?
+1500001	Hapus playlist ini?
+1500002	Hapus trek ini?
+1500003	Mulai putar?
+1500006	Batal
+1500007	Ruang tidak cukup. Kosongkan\nsebagian playlist.
+1600000	Gagal memuat. Pilih gambar JPG\natau PNG berukuran 256x256 sampai\n1920x1080 piksel, maksimal 10 MB.
+1600001	Gagal memuat.
+1600002	Pilih latar baru?
+1600004	Gambar 2D
+1600005	Reset latar
+1600006	Gambar gagal disimpan.\nKosongkan sedikit ruang.
+1600007	Gambar gagal disimpan.
+1700000	Data simpanan pengguna lain tidak bisa dipakai.
+1700001	Ruang kosong tidak cukup.
+1700007	Berhenti menyimpan?
+1700008	Berhenti memuat?
+1700009	Berhenti menghapus?
+1700010	Gagal menyimpan.\nBerhenti menyimpan?
+1700011	Gagal memuat.\nBerhenti memuat?
+1700012	Gagal menghapus.\nBerhenti menghapus?
+1700013	%s\ngagal disimpan.\nBerhenti menyimpan?
+1700014	%s\ngagal dimuat.\nBerhenti memuat?
+1800000	Game akan diinstal.\nPerlu minimal %lldMB\nruang kosong. Lanjutkan?
+1800001	Batalkan instalasi?
+1800002	Instalasi selesai.
+1800003	Membatalkan instalasi. Mohon tunggu.
+1800004	Menginstal. Jangan matikan PlayStation®3.
+1800005	Sekitar %d menit lagi...
+1800006	Sekitar %d detik lagi...
+1800007	Game gagal diinstal.
+1800008	Game sudah terinstal.
+2000000	Volume suara tombol\n\ndi game ritme.
+2000001	Volume musik latar.
+2000002	Volume efek suara.
+2000006	Sesuaikan not dengan jeda TV.
+2000007	Apakah vokal tetap terdengar\n\nsaat not meleset (MISS).
+2000008	Sensitivitas scratch.
+2000009	Sensitivitas flick.
+2000011	Nyalakan atau matikan\n\nsimpan otomatis.
+2000012	Simpan progres.
+2000013	★Muat data
+2000014	★Hapus data
+2000015	Kembali ke layar judul.
+2000016	Sesuaikan not dengan jeda TV.\n\nHanya untuk permainan Edit.
+2000017	Atur ukuran gambar.
+2000018	3D di video dan\n\nLive Studio.
+2000019	Kedalaman gambar 3D.
+2000020	Seberapa menonjol gambar 3D.
+2000021	3D di video dan Live\n\nStudio. Perlu TV 3D.
+2000022	Kedalaman gambar\n\n3D. Perlu TV 3D.
+2000023	Seberapa menonjol\n\ngambar 3D. Perlu TV 3D.
+2000024	Pengaturan game dan lirik:\n\nromaji Jepang atau Inggris.
+2000025	Pengaturan suara.
+2000026	Pengaturan layar.
+2000027	Atur waktu menekan\n\nnot di game ritme.
+2000028	Instal data game\n\nke PlayStation®3.
+2000030	Atur area aman.
+2000031	Mulai kalibrasi?
+2000032	Tiga not akan melintas pelan di layar.\n\nTekan  saat tiap not tiba di target.
+2000033	Jeda game ritme sudah dihitung. Kalau\nketiga not kena, seharusnya sudah pas.
+2000034	Kalibrasi tombol
+2000035	Ulangi
+2000036	Terapkan
+2000037	Volume saat Chance\n\nTime berhasil.
+2000038	Cara scratch di game ritme.\n\n"Stik": stik kiri dan kanan.
+2000041	Lirik: terjemahan Inggris\n\natau teks Jepang dalam\n\nromaji. Beberapa lagu\n\ntidak punya terjemahan.
+2100011	Lepas semua
+2100012	BAD/MISS dihitung
+2100013	SAFE: energi tidak
+2100014	berkurang, tapi
+2100015	hasilnya "SO CLOSE".
+2100016	Saat energi habis,
+2100017	item ini mengisinya
+2100018	100 % sekali saja.
+2100020	COOL, GOOD, dan SAFE
+2100021	jadi lebih mudah
+2100022	didapat.
+2100024	Not ganda dan
+2100025	bintang ganda tidak
+2100026	muncul lagi.
+2100028	Not ganda dan
+2100029	bintang ganda tidak
+2100030	muncul lagi.
+2100032	Not ☆ bisa ditekan
+2100033	pakai ///.
+2100036	Not ☆ bisa ditekan
+2100037	pakai /.
+2100040	Not muncul lebih
+2100041	lambat dari biasa.
+2100044	GOOD dan SAFE
+2100045	menguras energi, dan
+2100046	bar hanya terisi
+2100047	setengah.
+2100048	Not bergerak lebih
+2100049	cepat dari biasa.
+2100052	Not dan target lebih
+2100053	kecil dari biasa.
+2100056	Not datang dari
+2100057	arah acak.
+2100060	Lepas semua item
+2100061	yang dipilih.
+2200000	Unduh Edit dari\n\nperingkat.
+3000201	Menu ini menampilkan modul dan item\nyang bisa kamu buka lewat game ritme.
+3000202	Syarat "per lagu" dipenuhi dengan memainkan\nlagu yang dipilih. Syarat "umum" dihitung\ndari semua lagu yang kamu mainkan.
+3000203	Nama berwarna putih berarti sudah terbuka. Untuk yang\nabu-abu, arahkan kursor ke situ untuk melihat syaratnya.
+3000204	Setiap kali satu item terbuka, syarat item\ndi atas dan di bawahnya ikut terlihat.\nPenuhi syaratnya, lalu beli itemnya di toko!
+3000301	Di menu Edit kamu bisa memainkan semua Edit yang kamu\nunduh atau buat. Hapus yang tidak perlu di Edit Mode.
+3000302	Beri hati pada Edit untuk menjadikannya\nfavorit! Pilih Edit lalu tekan .
+3000303	Tab "Favorit" hanya menampilkan lagu yang kamu tandai.
+3000401	Di sini kamu bisa mengganti modul karakter dan skin\ngame ritme. Mampir juga ke toko: bajunya banyak banget!
+3000402	Modul diatur per karakter, dan di menu peran kamu\nbisa menukar karakter. Kalau sudah terbuka, modul\nrekomendasi untuk lagu itu juga bisa dipakai!
+3000403	Di beberapa lagu ada bintang tamu. Kalau syaratnya\nterpenuhi, modul mereka juga bisa diganti.
+3000404	Pilih modul dan item, lalu bersenang-senanglah!\n mereset gaya. Di menu modul kamu bisa\nmenyimpan dan memuat gaya favoritmu.
+3000701	Miku dan teman-temannya tinggal di DIVA Room.
+3000702	Tekan  untuk membuka menu kamar. Di\n"Dekorasi" kamu bisa mengganti tema\nkamar serta menaruh perabot dan item.
+3000703	Beberapa item di kamar menarik perhatian\nkarakter. Daftar event-nya ada di menu "Event".
+3000704	Di "Hadiah" kamu bisa memberi sesuatu ke\nkarakter! Reaksinya tergantung karakternya,\nhadiahnya, dan sudah berapa kali diberi.
+3000705	Di "Gadget" ada item dengan fungsi khusus.
+3000706	Karakter yang sedang senang sekali mungkin punya\npermintaan. Kalau ada ikon khusus di atas kepalanya,\nmasuk ke mode interaksi dan lihat maunya apa!
+3000707	Mengabulkan permintaan bikin kalian\nmakin akrab, jadi dengarkan baik-baik!
+3000801	Karakter yang sedang senang sekali mungkin\npunya permintaan. Kalau ada ikon khusus,\nmasuk ke mode interaksi dan lihat maunya apa!
+3000802	Mengabulkan permintaan bikin kalian\nmakin akrab, jadi dengarkan baik-baik!
+3000901	Di "Dekorasi" kamar bisa ditata sesuka hati!\nPilih item lalu tekan  untuk menaruhnya!
+3000902	"Ganti set" mengganti semua perabot sekaligus.\nKalau belum punya perabot, ya tidak bisa!
+3000903	Pilih tempat lalu tekan . Item juga bisa\nditukar dan disingkirkan. Bebaskan imajinasimu!
+3001101	Dengar musik, yuk? Pilih trek dan putar!
+3001102	Playlist itu album buatanmu sendiri. Pilih "Playlist\nbaru" untuk menambahkannya ke daftar di kiri.
+3001103	Pilih playlist dengan : di menu kamu bisa mengedit,\nmengganti nama, mengubah urutan, atau menghapusnya.
+3001104	Pilih edit, lalu "Tambah" untuk memasukkan\nlagu. Bisa lagu yang punya video di game\natau MP3 dari penyimpanan sistem.
+3001105	Di daftar kanan kamu bisa mengubah urutan dan menghapus\ntrek. Kalau "Terpakai" sudah 100 %, tidak bisa ditambah\nlagi. Kapasitas ini dipakai bersama oleh semua playlist.
+3001106	Tambahkan trek dan dengarkan! Bisa acak\ndan bisa diulang. Kalau "Kamar" diatur ke\n"ON", playlist akan diputar di DIVA Room.
+3001201	Mau nonton video?\nPilih satu dan putar!
+3001202	Video juga bisa dijadikan playlist, jadi\nfavoritmu bisa ditonton terus. Pilih\n"Playlist baru" untuk menambahkannya di kiri.
+3001203	Pilih playlist dengan : di menu kamu bisa mengedit,\nmengganti nama, mengubah urutan, atau menghapusnya.
+3001204	Pilih edit, lalu "Tambah" untuk memasukkan\nlagu dari "Hatsune Miku: Project DIVA F 2nd".\nDi menu kanan kamu bisa mengubah gaya, adegan\nbonus, dan urutan, atau menghapus lagu.
+3001205	"Adegan bonus" menentukan apakah adegan\nbonus ditampilkan. Total semua playlist\ntidak boleh lebih dari 100 % di kanan atas.
+3001206	Putar playlist barumu! Bisa acak dan bisa\ndiulang. Modulnya sama dengan di game ritme.\nTombol arah mengganti lagu, START untuk selesai.
+3001301	Di sini kamu bisa melihat gambar\ndan video pembuka di layar penuh.
+3001302	Tekan  untuk membuka menu. Gambar bisa dipasang\ndi monitor kamar atau dipilih untuk layar loading.
+3001303	 menambah atau menghapus gambar dari layar loading.\nGambar juga bisa dipasang di monitor DIVA Room.
+3001304	Kamu juga bisa memakai gambar sendiri:\npilih dari penyimpanan sistem.
+3001305	Gambar harus berukuran 256x256 sampai 1920x1080,\nmaksimal 10 MB, format JPEG atau PNG. JPEG progresif\ndan PNG interlace tidak bisa dipakai. Maaf, ya!
+3001401	Sekarang saatnya membuat Edit sendiri untuk game ritme!\nKamu membuat videonya dan menata not tombol serta ☆.
+3001402	Mulai dari dasar. Pilih "Buat baru", lalu\nmode mudah (cocok untuk pemula!) atau\nmode biasa (untuk yang sudah terbiasa!).
+3001403	Musiknya bisa lagu dari game ritme atau MP3 dari\npenyimpanan sistem. Cari di tab Video Track dan MP3.
+3001404	Lalu atur BPM dan birama. Untuk lagu dari\ngame ritme nilainya sudah pas. Untuk MP3\nkamu harus mengaturnya sendiri.
+3001405	Setelah itu pilih panggung videonya.\nTenang saja! BPM, birama, modul, dan\npanggung bisa diubah lagi saat mengedit.
+3001406	Sekarang modul dan item. Satu Edit bisa berisi\nmaksimal tiga karakter. Gayanya sudah siap? Ayo mulai!
+3001407	Ini layar edit. Layarnya terbagi menjadi baris\ndengan pengaturan berbeda. Atas dan bawah memilih\nbaris, kiri dan kanan menggeser timeline.
+3001408	Di timeline kamu mengatur posisi, animasi, dan ekspresi\nkarakter, serta menggerakkan kamera. Kamu juga bisa\nmengganti latar dan menambah efek serta lirik.
+3001409	Di baris "Not" kamu mengatur not game ritme\ndan waktunya, juga Chance Time dan Technical\nZone. Bar pertama tidak bisa diisi not.
+3001410	Sambil mengedit kamu bisa melihat cuplikan, menonton\nvideo lengkap, atau main coba. Sering-seringlah\nmengecek, pelan-pelan saja. Ayo mulai!
+3001501	Di sini kamu mengatur BPM dan birama! BPM itu\njumlah ketukan per menit, alias kecepatan lagu.\nIsi sendiri atau biarkan game mengukurnya.
+3001502	Untuk mengukur BPM, putar lagu dengan\n lalu tekan  mengikuti musiknya.
+3001601	Di Edit Mode kamu menaruh blok dan ikon di\ntimeline: dari situlah video dan not\nterbentuk. Pilih baris di kiri dan mulailah.
+3001602	Atas dan bawah pindah baris, kiri dan kanan\nmenggeser garis merah. Stik kanan untuk zoom.
+3001603	Zoom out untuk melihat semuanya. Blok jadi abu-abu dan\ntidak bisa dipilih. Zoom in untuk lanjut mengedit.
+3001604	Video diedit di baris karakter,\npanggung, efek, dan lirik.
+3001605	Pilih baris karakter (1P, 2P...) untuk melihat\npengaturan rincinya, seperti animasi dan ekspresi.
+3001606	 membuka menu baris yang dipilih. Pilih ikon atau\nblok untuk mengubah pengaturan atau panjangnya.
+3001607	Di baris "Not" kamu membuat chart game ritme.\n"Masukkan not" menentukan waktunya, "Tata\nposisi not" menentukan tempatnya di layar.
+3001608	Di kanan atas terlihat berapa banyak ruang yang\ndipakai video dan not. Jangan sampai lewat batas!
+3001610	Tekan  untuk melihat cuplikan video. Ikon\ndan blok dihapus di menu edit yang dibuka\ndengan . "Urungkan" bisa membatalkan\nperubahan, tapi hati-hati saat menghapus.
+3001611	Tekan START di layar utama untuk membuka opsi. Di situ\nkamu bisa menyimpan, mengganti modul, dan main coba.
+3001701	Di mode mudah, dasarnya sudah tersedia! Geser garis\nmerah ke kiri dan kanan. Timeline sudah berisi blok\ndan ikon, jadi cobalah berbagai animasi dan panggung.
+3001702	Setiap bagian punya menu sendiri untuk\nmengubah pengaturan, panjang blok, dan\nlainnya. Buat video dengan gayamu!
+3001703	Di baris "Not" kamu membuat chart game\nritme. "Masukkan not" dan "Tata posisi not"\nmenentukan kapan dan di mana not muncul.
+3001704	Kalau sudah terbiasa, pilih di opsi baris mana yang\nditampilkan. Sekarang, buat video yang luar biasa!
+3001801	Modul Mikudayo itu spesial. Itemnya tidak\nbisa diganti dan ia tidak bisa memegang\napa-apa. Pilih modul lain di menu gaya.
+3001901	Di sini kamu memasang dan melepas item\nseperti topi dan kacamata. Ada item\nuntuk kepala, wajah, dada, dan punggung.
+3001902	Gaya karakter dipilih di "Gaya" pada opsi.\nAtur dulu modulnya di baris gaya, kalau\ntidak, tidak akan muncul di pratinjau.
+3002001	Baris ini menentukan di mana karakter berdiri,\nseberapa tinggi, dan menghadap ke mana.
+3002002	Supaya karakter berpindah, tentukan posisi awal\ndan akhir. Kalau sama, karakter diam di tempat.
+3002101	Pilih animasi dari daftar supaya karakter\nbergerak. Kecepatan dan titik awal bisa diatur,\ntransisi bisa dinyalakan atau dimatikan.
+3002201	Di sini kamu mengatur posisi dan fokus kamera, dan\ndi "Atur" lintasannya. Kamera bergerak mengikuti\ntitik dalam blok. Satu blok bisa berisi enam titik.
+3002301	Tekan tombol dua kali untuk not ganda. Tahan lalu\ntekan arah untuk not panjang. Stik kanan memasukkan\nnot ☆, yang juga bisa ganda atau rantai.
+3002302	"Posisi" menentukan letak not. Untuk\nmengatur lintasannya, pilih "Lintasan"\ndan tekan : lalu pilih yang cocok.
+3002401	Di opsi kamu bisa main coba dan menyimpan\nEdit. Masih banyak pengaturan lain di sana.
+3002402	Di "Tampilan timeline" kamu bisa\nmenyembunyikan baris yang tidak dipakai\ndi layar utama. Mengedit jadi lebih enak.
+3002403	Di "Info lagu" kamu mengisi judul, pembuat, dan\nkomentar, serta mengubah kesulitan. Nama pembuat\nterlihat di permainan Edit dan di jaringan.
+3002404	Di "Kata sandi" kamu bisa melihat kata\nsandimu. Kalau Edit dibagikan, orang lain\ntidak bisa mengubahnya tanpa kata sandi.
+3002405	Kata sandi dibuat otomatis, tapi\nEdit tetap bisa dimainkan tanpa itu.
+3002406	"Impor data musik" mengambil not dari\nEdit lain yang sudah kamu unduh.
+3002407	Edit TIDAK tersimpan otomatis! Simpan sebelum\nkeluar, kalau tidak semuanya hilang! Ingat, ya!
+3002701	Saatnya sesi foto! Geser karakter dengan\ntombol arah, putar dengan stik kanan, zoom\ndengan stik kiri.  mengganti karakter.
+3002702	Tekan  untuk membuka menu. Di situ kamu memilih\npose, ekspresi, dan lainnya. Kalau sudah siap, \nmemotret. Pengaturan favorit bisa disimpan!
+3002703	Di pengaturan gambar kamu mengganti latar. Bisa gambar\ndari game atau file dari penyimpanan PlayStation®3.
+3002704	Gambar harus berukuran 256x256 sampai 1920x1080,\nmaksimal 10 MB, format JPEG atau PNG. JPEG progresif\ndan PNG interlace tidak bisa dipakai. Maaf, ya!
+3002705	Untuk memuat gambar, perlu minimal 16\nMB ruang kosong di PlayStation®3, ya?
+3100101	Selamat datang di game ritme! Ini dasarnya! Pilih\nlagu dan kesulitan dari daftar. Di "Gaya" kamu\nmemilih modul karakter dan skin area bermain!
+3100103	Elus kepala karakter dan balon hati akan membesar, tapi\njangan sampai pecah! Kalau pecah, atau kamu menyentuh\ntempat yang salah, karakter bakal marah. Hati-hati!
+3100104	Kalau caranya pas, karakter bisa masuk\n"Fever"! Mencolek biasanya bukan ide\nbagus, tapi selama Fever semuanya boleh!
+3100105	Selama Fever balon hati tidak akan pecah, jadi\ncolek sepuasnya sampai waktu habis! Latih\ninteraksimu dan bertemanlah dengan semuanya!
+3101101	Selamat datang di game ritme! Ini dasarnya! Pilih\nlagu dan kesulitan dari daftar. Di "Gaya" kamu\nmemilih modul karakter dan skin area bermain!
+3101102	Tips penting! Beberapa TV menampilkan gambar\ndengan jeda, jadi waktu menekan tombol perlu\ndisesuaikan. Kalau terasa tidak pas, coba atur.
+3101103	Buka menu jeda di game ritme, pilih "Opsi", lalu\n"Kalibrasi tombol". Pengaturan yang sama ada di\nopsi game, menu Lainnya, dari menu utama.
+3101104	Tekan  di DIVA Room untuk masuk ke mode\ninteraksi! Karakter terlihat dari dekat. Stik\nkiri menggerakkan tangan,  menyentuh karakter.
+3101105	Elus kepala karakter dan balon hati akan membesar, tapi\njangan sampai pecah! Kalau pecah, atau kamu menyentuh\ntempat yang salah, karakter bakal marah. Hati-hati!
+3101106	Kalau caranya pas, karakter bisa masuk\n"Fever"! Mencolek biasanya bukan ide\nbagus, tapi selama Fever semuanya boleh!
+3101107	Selama Fever balon hati tidak akan pecah, jadi\ncolek sepuasnya sampai waktu habis! Latih\ninteraksimu dan bertemanlah dengan semuanya!
+3101108	Tonton konser karakter favoritmu! Pilih trek\ndari daftar. Kamu juga bisa membuat playlist\ndan mengganti modul karakter di menu gaya.
+3101109	Ayunkan lightstick dengan stik\nkanan dan panaskan penonton!
+3101110	 dan  mengganti kamera, tombol arah menggeser fokus.\nStik kiri menggerakkan kamera,  dan  untuk zoom.
+3101111	Kalau kamera diatur ke auto, kamera berganti sendiri.\nPerhatian: saat itu kamera tidak bisa digerakkan\ndengan stik kiri dan fokus tidak bisa digeser.
+3101112	Tips spesial yang cuma ada di sini! Lakukan\nflick ganda pada not ☆ terakhir di Chance\nTime untuk melihat video tanpa adegan bonus!
+3110101	Di "Hatsune Miku: Project DIVA F 2nd" kebanyakan lagu\npunya lirik bahasa Inggris! Mengaktifkannya gampang.
+3110102	Di menu utama buka "Lainnya" dan atur "Lirik" ke\n"English". Liriknya juga muncul di Live Studio.
+3110106	Lirik terjemahan juga ada di Live Studio! Buka\nmenu "Lainnya" dan atur "Lirik" ke "English".
+6000000	Ya
+6000001	Tidak
+6000010	Tampilkan
+6000011	Sembunyikan
+6000012	Pengaturan
+6000013	Ubah panjang
+6000014	Keluar
+6000015	Manual
+6000016	Template
+6000017	Tanpa
+6000018	Kesulitan
+6000020	Tulis teks
+6000021	Pilih palet
+6000022	Pilih gerak bibir
+6000023	Pilih tangan
+6000024	Pilih ekspresi
+6000025	Ganti efek
+6000026	Ganti fade
+6000027	TANPA NAMA
+6000028	Tulis komentar.
+6000029	TIDAK ADA DATA
+6000030	Isi kata sandi
+6000031	Kamu bisa menulis komentar.
+6000032	Atur Chance Time
+6000033	Atur Technical Zone
+6010000	Opsi
+6010001	Menu lainnya
+6010002	Suara tombol
+6010003	Musik
+6010004	Efek suara
+6010005	Kontrol bintang
+6010006	Kalibrasi tombol
+6010007	Vokal saat meleset
+6010008	Simpan otomatis
+6010009	Simpan
+6010010	★Muat data
+6010011	★Hapus data
+6010012	Ke layar judul
+6010013	Opsi 1
+6010014	Opsi 2
+6010015	Kalibrasi Edit
+6010016	Ukuran layar
+6010018	Kedalaman 3D
+6010019	Tonjolan 3D
+6010020	Instal game
+6010021	Volume musik
+6010022	Volume tombol
+6010023	Volume efek
+6010024	Kalibrasi tombol
+6010025	Kalibrasi Edit
+6010026	Atur kedalaman 3D
+6010027	Atur tonjolan 3D
+6010028	Volume Chance Time
+6010029	Sensitivitas scratch
+6010030	Reset 3D
+6010031	Layar
+6010033	Keduanya
+6010034	Tanpa vokal
+6010035	Ada vokal
+6010036	Rendah
+6010037	Sedang
+6010038	Tinggi
+6010039	Opsi game
+6010040	Opsi suara
+6010041	Opsi TV
+6010042	Kalibrasi mudah
+6010043	Edit dari game sebelumnya
+6010047	Kalibrasi ulang
+6010048	Terapkan
+6010049	Stik
+6010050	Auto
+6010051	Manual
+6010052	Sensitivitas flick
+6010053	Area aman
+6010054	Tutorial
+6010055	Game ritme
+6010056	Menu utama
+6010057	Lirik
+6010058	Romaji Jepang
+6020000	Kamar Miku
+6020001	Kamar Rin
+6020002	Kamar Len
+6020003	Kamar Luka
+6020004	Kamar Kaito
+6020005	Kamar Meiko
+6020006	Kamar tamu
+6020007	(Kamu di sini)
+6020008	Dekorasi
+6020009	Gaya
+6020010	Event
+6020011	Hadiah
+6020012	Gadget
+6020013	Koleksi event
+6020014	Keakraban
+6020015	Pindah kamar
+6020016	Jam weker
+6020017	Timer dapur
+6020018	Jukebox
+6020019	TV
+6020020	Konsol
+6020021	Galeri
+6020022	Tema kamar
+6020023	Perabot
+6020024	Pajangan
+6020025	Toko
+6020026	Meja
+6020027	Kursi
+6020028	Rak
+6020029	Kasur
+6020030	Set perabot
+6020031	Monitor
+6020032	Untuk lantai
+6020033	Untuk rak
+6020034	Untuk dinding
+6020035	Ubah
+6020036	Hadiah - makanan
+6020037	Hadiah - lainnya
+6020038	Toko
+6020039	: keakraban naik ke level 1.
+6020040	: keakraban naik ke level 2.
+6020041	: keakraban naik ke level 3.
+6020042	: keakraban naik ke level 4.
+6020043	: keakraban naik ke level 5.
+6020044	: keakraban sudah maksimal!
+6020045	Kamu belum melihat\nevent ini.
+6020046	Ganti set
+6020047	Elektronik
+6020048	Bel
+6020049	Kicau burung
+6020050	Taruh item
+6030000	Pilih playlist
+6030001	Playlist baru
+6030002	Tambah
+6030003	Playlist
+6030004	Nama playlist
+6030005	Terpakai
+6030006	Urutan
+6030007	Adegan bonus
+6030008	Hapus
+6030009	Ke monitor kamar
+6030010	Singkirkan
+6030011	Pilih semua
+6030012	Reset gambar
+6030013	Layar loading
+6030014	Singkirkan
+6030015	Gambar sendiri
+6030016	Reset monitor
+6030024	Detail
+6030025	Hapus
+6030027	Ukuran
+6040001	Acak
+6050000	Menu gaya
+6050002	Acak
+6050003	Tanpa
+6050004	Ubah
+6050005	Pilih peran
+6050006	Video
+6050007	Muat favorit
+6050008	Edit favorit
+6050009	Batalkan perubahan
+6050010	Modul
+6050011	Kepala
+6050012	Wajah
+6050013	Dada
+6050014	Kembali
+6050015	Atur gaya
+6050016	Toko
+6050017	Karakter
+6050018	Lepas
+6050019	Modul sebelumnya
+6050020	Rekomendasi
+6050021	Default
+6050022	Skin
+6050023	Gaya %02d
+6050024	Gaya
+6050025	Beri nama gaya ini.
+6060000	Statistik
+6060001	Per lagu
+6060002	Daftar gelar
+6060003	Profilku
+6060005	Gender
+6060006	Pria
+6060007	Wanita
+6060008	Rahasia
+6060009	Menu rekor
+6060011	Ulang tahun
+6060015	Gelar
+6060016	Tulis teks
+6060017	Lagu favorit
+6060018	Modul
+6060019	Karakter
+6060020	Terkunci
+6060021	Terkunci
+6060023	Hapus
+6060024	Profil
+6060025	Daftar profil
+6060026	Tulis komentar
+6060027	Nama panggilan
+6060028	Komentar
+6060029	Pilih lagu favorit
+6070000	Modul/Item
+6070001	Hadiah
+6070002	Item kamar
+6070003	Untuk kepala
+6070004	Untuk wajah
+6070005	Untuk dada
+6070006	Untuk punggung
+6080001	Buat
+6080004	Menyiapkan\ndata sistem.
+6080008	Kesulitan:
+6080010	(Kosong)
+6080011	Slot ini kosong. Tidak bisa dimuat.\n Kalau mulai game baru, simpan di sini.
+6080012	Data sistem
+6080019	Data sistem%d
+6090000	Tombol
+6090001	Panjang
+6090002	Ganda
+6090005	Rantai
+6090007	Seperti tombol
+6090008	Seperti scratch
+6090009	Seperti flick
+6099000	Bantuan
+6099001	Suara tombol
+6099002	Mulai
+6100000	Lanjut main
+6100001	Lanjut menonton
+6100002	Ke pilihan lagu
+6100003	Ke playlist
+6100004	Kembali mengedit
+6100005	Ulangi
+6100006	Opsi
+6100007	Pengaturan 3D
+6100008	Kembali
+6110000	Skin
+11000000	Video pembuka
+11001001	Video pembuka
+11050027	Latar
+11050030	Kamar
+30000000	Tampilkan bayangan
+30000001	Pilih animasi
+30000002	Atur animasi
+30000003	Pilih panggung
+30000004	Semua ekspresi
+30000005	Ekspresi 1
+30000006	Ekspresi 2
+30000007	Pilih palet
+30000008	Sumbu Z
+30000009	BPM dan birama
+30000010	Ukur BPM
+30000011	Panggung awal
+30000012	Pilih gambar 2D
+30000013	Menu edit
+30000014	Gaya
+30000015	Atur pandangan
+30000016	Tampilkan model
+30000017	Atur kelopak mata
+30000018	Ganti warna
+30000019	Semua animasi
+30000020	Sehari-hari
+30000021	Item
+30000022	Aksi
+30000023	Drama
+30000024	Tari A
+30000025	Tari B
+30000026	Tari lepas
+30000027	Alat musik
+30000028	Semua kamera
+30000029	Kamera tetap
+30000030	Kamera zoom
+30000031	Kamera geser
+30000032	Kamera ikuti
+30000033	Kamera karakter
+30000034	Kamera putar
+30000035	Kamera crane
+30000036	Pengaturan kamera
+30000037	Semua latar
+30000038	Panggung 1
+30000039	Panggung 2
+30000040	Panggung 3
+30000041	Gambar 2D 1
+30000042	Gambar 2D 2
+30000043	Gambar 2D 3
+30000044	Gambar 2D 4
+30000045	Gambar 2D 5
+30000046	Pengaturan panggung
+30000047	Pilih efek
+30000048	Kategori 1
+30000049	Kategori 2
+30000050	Kategori 3
+30000051	Kategori 4
+30000052	Semua posisi
+30000053	Posisi tetap
+30000054	Posisi bergerak
+30000055	Pilih item
+30000056	Untuk tangan kiri
+30000057	Untuk tangan kanan
+30000058	Untuk dua tangan
+30000059	Alat musik
+30000060	Tampilkan model
+30000061	Posisi karakter
+30000062	Atur ekspresi
+30000063	Pilih efek wajah
+30000064	Pandangan
+30000065	Atur kedipan
+30000066	Pose tangan kiri
+30000067	Pose tangan kanan
+30000068	Tangan kiri
+30000069	Tangan kanan
+30000070	Pilih bentuk mulut
+30000071	Bentuk mulut
+30000072	Atur ritme
+30000073	Atur BPM
+30000074	Atur birama
+30000075	Atur not
+30000076	Not: masukkan
+30000077	Cara input
+30000078	Menu edit
+30000079	Masukkan penanda
+30000080	Awal lagu
+30000081	Akhir lagu
+30000082	Taruh penanda
+30000083	Atur Chance Time
+30000084	Atur Technical Zone
+30000085	Tambah ke palet
+30000086	Edit palet
+30000087	Atur efek
+30000088	Atur fade
+30000089	Tampilkan gaya
+30000090	Semua fade
+30000091	Fade in
+30000092	Fade out
+30001000	Simpan dan kembali
+30001001	Garis bawah (Kiri → Kanan)
+30001002	Garis bawah (Kanan → Kiri)
+30001003	Garis atas (Kiri → Kanan)
+30001004	Garis atas (Kanan → Kiri)
+30001005	Bolak-balik (Dari kiri bawah)
+30001006	Bolak-balik (Dari kanan bawah)
+30001007	2x bolak-balik (Dari kiri bawah)
+30001008	2x bolak-balik (Dari kanan bawah)
+30001009	Garis tegak (Dari kiri atas)
+30001010	Garis tegak (Dari kanan atas)
+30001011	Lengkung atas (Kiri → Kanan)
+30001012	Lengkung atas (Kanan → Kiri)
+30001013	Lengkung bawah (Kiri → Kanan)
+30001014	Lengkung bawah (Kanan → Kiri)
+30001015	Jajar genjang 1 (Searah jam)
+30001016	Jajar genjang 1 (Lawan jam)
+30001017	Jajar genjang 2 (Searah jam)
+30001018	Jajar genjang 2 (Lawan jam)
+30001019	Segitiga (Searah jam)
+30001020	Segitiga (Lawan jam)
+30001021	Lingkaran kecil (Searah jam)
+30001022	Lingkaran kecil (Lawan jam)
+30001023	Lingkaran besar (Searah jam)
+30001024	Lingkaran besar (Lawan jam)
+30002001	Masukkan not
+30002002	Tata posisi not
+30002003	Input biasa
+30002004	Triol
+30002005	Real time
+30002006	Untuk memasukkan scratch,
+30002007	sentuh tombol ini.
+30002008	Taruh not
+30002009	di timeline.
+30002010	Triol seperempat
+30002011	Triol seperdelapan
+30002012	Triol sudah penuh.
+30002013	: atur
+30002014	rentang triol.
+30002015	Dari awal
+30002016	Dari sini
+30002017	Hanya di loop
+30002018	Posisi
+30002019	Lintasan
+30002020	Template
+30002021	Pilih template
+30002022	Pakai template
+30003001	Tentukan rentang
+30003002	Chance Time ini.
+30003003	Tentukan rentang
+30003004	Technical Zone ini.
+30003005	Atur BPM
+30003006	Atur birama
+30003008	Birama
+30003009	BPM sudah penuh.
+30003010	Birama sudah penuh.
+30003011	Akhir video
+30003012	Awal lagu
+30003013	Taruh penanda
+30003014	Awal lagu
+30003015	Penanda sudah penuh.
+30003016	 menaruh penanda.
+30003017	 - kembali.
+30003018	 membuat thumbnail.
+31000000	Atur loop
+31000001	Pindah
+31000002	Salin
+31000003	Buat thumbnail
+31000004	Hapus
+31000005	Tambah ke palet
+31000006	Edit palet
+31000007	Warna blok
+31000008	Kisi on/off
+31000009	Penanda sebelumnya
+31000010	Penanda berikutnya
+31000011	Urungkan
+31000012	Ulangi
+31000013	Pindah
+31000014	Balik tegak
+31000015	Balik mendatar
+31000016	Pindah rentang
+31000017	Salin rentang
+31000018	Hapus rentang
+31000101	Buat baru
+31000102	Muat
+31000103	Hapus
+31000104	Gandakan
+31000105	Tutorial
+31000106	Pilih mode edit
+31000107	Isi yang bisa diedit sama di kedua mode.
+31000108	Mode mudah
+31000109	Mode biasa
+31000110	Muat contoh Edit
+31000111	Edit dari game sebelumnya
+32000000	Animasi
+32000001	Efek
+32000002	Panggung
+32000003	Kecepatan
+32000004	Transisi
+32000005	Waktu transisi
+32000006	Titik awal
+32000007	Posisi karakter
+32000008	Kedipan
+32000009	Bukaan mata
+32000010	Kedipan on
+32000011	Kedipan off
+32000012	Tutup
+32000013	Bentuk mulut
+32000014	Bentuk tangan
+32000015	Arah pandangan
+32000016	Efek wajah
+32000017	Item
+32000018	Ekspresi
+32000019	Mendatar
+32000020	Tegak
+32000021	Kedalaman
+32000022	Putaran
+32000023	Arah
+32000024	Posisi kamera   Posisi X
+32000025	                Posisi Y
+32000026	                Posisi Z
+32000027	Arah            Posisi X
+32000028	                Posisi Y
+32000029	                Posisi Z
+32000030	Tanpa
+32000032	Pandangan
+32000035	Posisi animasi
+32000036	Video
+32000037	Posisi
+32000038	Fade
+32000039	Posisi fade
+32000040	Pengaturan panggung
+33000000	Layar utama
+33000001	Karakter
+33000002	Karakter: Tampilkan model
+33000003	Karakter: Tampilkan gaya
+33000004	Karakter: Tampilkan bayangan
+33000005	Karakter: Posisi
+33000006	Karakter: Animasi
+33000007	Karakter: Ekspresi
+33000008	Karakter: Efek wajah
+33000009	Karakter: Pandangan
+33000010	Karakter: Kedip
+33000011	Karakter: Tangan kanan
+33000012	Karakter: Tangan kiri
+33000013	Karakter: Bentuk mulut
+33000014	Karakter: Item
+33000015	Panggung
+33000016	Kamera
+33000017	Efek
+33000018	Fade
+33000019	Lirik
+33000020	Ritme
+33000021	Not
+33000022	Not: masukkan
+33000023	Not: Masukkan: Biasa
+33000024	Not: Masukkan: Real time
+33000025	Not: Masukkan: Triol
+34000000	Dari awal
+34000001	Main coba
+34000002	Dari bar sebelumnya
+34000003	Tonton
+34000004	Tonton dari awal
+34000005	Dari bar sebelumnya
+34000006	Muat
+34000007	Simpan
+34000008	Impor data musik
+34000009	Tampilan timeline
+34000010	Waktu/bar otomatis
+34000011	Tampilkan waktu
+34000012	Tampilkan bar
+34000013	Nama paletku
+34000014	Tulis teks
+34000015	Judul lagu
+34000016	Pembuat Edit
+34000017	Sumber audio
+34000018	Tulis komentar
+34000019	Ubah kesulitan
+34000020	Kata sandi
+34000021	Gaya
+34000022	Tinggi karakter on/off
+34000023	Layar penuh on/off
+34000024	Info lagu
+34000025	Pengaturan efek
+34000026	Pengaturan kisi
+34000027	Selesai mengedit
+34000028	Suara tombol
+34000029	Suara scratch
+34000030	Suara flick
+34000031	Main coba Edit-mu.
+34000032	"Dari bar sebelumnya"
+34000033	mulai dari satu bar mundur.
+34000035	SELECT menampilkan atau
+34000036	menutup waktu/bar.
+34000037	Tonton Edit-mu.
+34000038	"Dari bar sebelumnya"
+34000039	memutar Edit
+34000040	dari satu bar mundur.
+34000041	SELECT menampilkan atau
+34000042	menutup waktu/bar.
+34000043	Pilih yang tampil
+34000044	di timeline.
+34000045	Sembunyikan baris yang
+34000046	sudah beres biar rapi.
+34000047	Pengaturan saat ini
+34000048	Suara tombol
+34000049	Suara scratch
+34000050	Suara flick
+34000051	Impor data musik
+34000052	Mengambil not dan data
+34000053	lain dari Edit lain.
+34000054	(Setelah itu "Urungkan"
+34000055	tidak mengembalikan
+34000056	Edit tadi)
+34000057	Kata sandi
+34000058	Lihat/ubah kata sandi.
+34000059	Info lagu
+34000060	Judul
+34000061	Pembuat
+34000062	Sumber audio
+34000063	Catatan
+34000064	Thumbnail
+34000065	Menyimpan Edit.
+34000066	Memuat Edit.
+34000067	Keluar dari Edit Mode.
+34000068	Ubah kata sandi
+34000069	Tombol
+34000070	Panjang
+34000071	Ganda
+34000072	Scratch
+34000073	Rantai
+34000074	D-bintang
+34000075	Tanpa
+34000076	Seperti tombol
+34000077	Seperti scratch
+34000078	Ya
+34000079	Flick
+34000080	Seperti flick
+34000081	Atur skin
+35000000	Penanda
+35000002	Tampilkan model
+35000003	Tampilkan gaya
+35000004	Tampilkan bayangan
+35000005	Posisi karakter
+35000006	1P Animasi
+35000007	1P Item
+35000008	1P Ekspresi
+35000009	1P Efek wajah
+35000010	1P Tangan kiri
+35000011	1P Tangan kanan
+35000012	1P Pandangan
+35000013	1P Kedip
+35000014	1P Bibir
+35000016	Tampilkan model
+35000017	Tampilkan gaya
+35000018	Tampilkan bayangan
+35000019	Posisi karakter
+35000020	2P Animasi
+35000021	2P Item
+35000022	2P Ekspresi
+35000023	2P Efek wajah
+35000024	2P Tangan kiri
+35000025	2P Tangan kanan
+35000026	2P Pandangan
+35000027	2P Kedip
+35000028	2P Bibir
+35000030	Tampilkan model
+35000031	Tampilkan gaya
+35000032	Tampilkan bayangan
+35000033	Posisi karakter
+35000034	3P Animasi
+35000035	3P Item
+35000036	3P Ekspresi
+35000037	3P Efek wajah
+35000038	3P Tangan kiri
+35000039	3P Tangan kanan
+35000040	3P Pandangan
+35000041	3P Kedip
+35000042	3P Bibir
+35000043	Panggung
+35000044	Kamera
+35000045	Fade
+35000046	Efek
+35000047	Lirik
+35000048	Ritme
+35000049	Not
+35000052	Kedipan
+35000053	Tampilkan gaya
+35000054	Item
+35000055	Pandangan
+35000056	Animasi
+35000057	Gerak bibir
+35000058	Posisi karakter
+35000059	Tampilkan bayangan
+35000060	Efek wajah
+35000061	Tampilkan model
+35000062	Ekspresi
+35000100	▼Karakter
+35000101	▲Karakter
+36000000	Tampilkan
+36000001	Waktu transisi
+36000002	Tampilkan model
+36000003	Kecepatan
+36000004	Titik awal
+36000005	Transisi
+36000006	Buka/tutup
+36000007	Kedipan
+36000008	Mendatar
+36000009	Tegak
+36000010	Kedalaman
+36000011	Putaran
+36000012	Lingkaran karakter
+36000013	Edit titik
+36000014	Hapus titik
+36000015	Tambah titik
+36000016	Pilih letak titik baru.
+36000017	Pilih titik.
+36000018	Lintasan kamera
+36000019	Akselerasi
+36000020	Rata
+36000021	Halus
+36000022	Kemiringan kamera
+36000023	Salin posisi terakhir
+36000024	Efek gambar
+36000025	Reset sudut
+36000026	Kurva
+36000027	Lurus
+36000028	DEFAULT
+36000029	Pola A
+36000030	Pola B
+36000031	Pola C
+36000032	Pola D
+36000033	Kamera
+36000034	Fokus
+36000035	Fokus ke karakter
+36000036	Karakter fokus
+36000037	Fokus
+36000101	Titik awal
+36000102	[Tetap] Depan/Dekat
+36000103	[Tetap] Depan/Tengah
+36000104	[Tetap] Depan/Jauh
+36000105	[Tetap] Kanan/Dekat
+36000106	[Tetap] Kanan/Tengah
+36000107	[Tetap] Kanan/Jauh
+36000108	[Tetap] Kiri/Dekat
+36000109	[Tetap] Kiri/Tengah
+36000110	[Tetap] Kiri/Jauh
+36000111	[Zoom] Depan/Jauh → Dekat
+36000112	[Zoom] Depan/Dekat → Jauh
+36000113	[Zoom] Kanan/Jauh → Dekat
+36000114	[Zoom] Kanan/Dekat → Jauh
+36000115	[Zoom] Kiri/Jauh → Dekat
+36000116	[Zoom] Kiri/Dekat → Jauh
+36000117	[Geser] Kanan → Kiri / Dekat
+36000118	[Geser] Kiri → Kanan / Dekat
+36000119	[Geser] Kanan → Kiri / Jauh
+36000120	[Geser] Kiri → Kanan / Jauh
+36000121	[Ikuti] Kanan → Kiri
+36000122	[Ikuti] Kiri → Kanan
+36000123	[Ikuti] Atas → Bawah
+36000124	[Ikuti] Bawah → Atas
+36000125	[Karakter] Layar kanan → Karakter
+36000126	[Karakter] Layar kiri → Karakter
+36000127	[Karakter] Layar atas → Karakter
+36000128	[Karakter] Karakter → Layar atas
+36000129	[Karakter] Layar kanan → Wajah
+36000130	[Karakter] Layar kiri → Wajah
+36000131	[Karakter] Wajah → Layar kiri
+36000132	[Karakter] Wajah → Layar kanan
+36000133	[Karakter] Layar bawah → Wajah
+36000134	[Karakter] Layar atas → Wajah
+36000135	[Karakter] Wajah → Layar atas
+36000136	[Karakter] Wajah → Layar bawah
+36000137	[Putar] Kanan → Tengah/Dekat → Kiri/Rendah
+36000138	[Putar] Kanan → Tengah/Dekat → Kiri/Tengah
+36000139	[Putar] Kanan → Tengah/Dekat → Kiri/Tinggi
+36000140	[Putar] Kiri → Tengah/Dekat → Kanan/Rendah
+36000141	[Putar] Kiri → Tengah/Dekat → Kanan/Tengah
+36000142	[Putar] Kiri → Tengah/Dekat → Kanan/Tinggi
+36000143	[Putar] Kanan → Tengah → Kiri/Rendah
+36000144	[Putar] Kanan → Tengah → Kiri/Tengah
+36000145	[Putar] Kanan → Tengah → Kiri/Tinggi
+36000146	[Putar] Kiri → Tengah → Kanan/Rendah
+36000147	[Putar] Kiri → Tengah → Kanan/Tengah
+36000148	[Putar] Kiri → Tengah → Kanan/Tinggi
+36000149	[Keliling] Kanan → Keliling/Dekat
+36000150	[Keliling] Kanan → Keliling/Tengah
+36000151	[Keliling] Kanan → Keliling/Jauh
+36000152	[Keliling] Kiri → Keliling/Dekat
+36000153	[Keliling] Kiri → Keliling/Tengah
+36000154	[Keliling] Kiri → Keliling/Jauh
+36000155	[Crane] Dekat/Bawah → Atas
+36000156	[Crane] Dekat/Atas → Bawah
+36000157	[Crane] Jauh/Bawah → Atas
+36000158	[Crane] Jauh/Atas → Bawah
+36000159	[Crane] Layar atas → Dekat
+36000160	[Crane] Dekat → Jauh → Atas
+36000161	[Crane miring] Kiri bawah → Dekat → Kanan atas
+36000162	[Crane miring] Kanan atas → Dekat → Kiri bawah
+36000163	[Crane miring] Kanan bawah → Dekat → Kiri atas
+36000164	[Crane miring] Kiri atas → Dekat → Kanan bawah
+36000165	[Crane miring] Kiri bawah → Kanan atas
+36000166	[Crane miring] Kanan atas → Kiri bawah
+36000167	[Crane miring] Kanan bawah → Kiri atas
+36000168	[Crane miring] Kiri atas → Kanan bawah
+36000201	Merona 1
+36000202	Merona 2
+36000203	Merona 3
+36000204	Merona 4
+36000205	Air mata 1
+36000206	Air mata 2
+36000207	Muram
+36000208	Marah
+36000209	Keringat 1
+36000210	Keringat 2
+36000211	Kilau (mata kiri)
+36000212	Kilau (gigi)
+36000213	Banjir air mata
+36000214	Kilau (mata kanan)
+36000215	Cadangan
+36000216	Wajah
+36000217	Dada
+36000218	Pinggang
+36000219	Kepala
+36000220	Kembali
+36000222	Kecepatan
+36000223	Atur loop
+36000224	Hapus loop
+36000225	Lirik sudah penuh.
+36000226	Posisi dan sudut
+36000227	Hanya posisi
+36000228	Hanya sudut
+36000229	Putih: Fade in
+36000230	Putih: Fade out
+36000231	Hitam: Fade in
+36000232	Hitam: Fade out
+36000233	Fade in    Putih
+36000234	Fade in    Hitam
+36000235	Fade in    Merah
+36000236	Fade in    Hijau
+36000237	Fade in    Biru
+36000238	Fade in    Kuning
+36000239	Fade in    Pink
+36000240	Fade in    Toska
+36000241	Fade in    Oranye
+36000242	Fade in    Ungu
+36000243	Fade out   Putih
+36000244	Fade out   Hitam
+36000245	Fade out   Merah
+36000246	Fade out   Hijau
+36000247	Fade out   Biru
+36000248	Fade out   Kuning
+36000249	Fade out   Pink
+36000250	Fade out   Toska
+36000251	Fade out   Oranye
+36000252	Fade out   Ungu
+36000253	Waktu main
+36000254	Titik awal
+36000255	Titik awal
+36000256	Posisi efek
+36000301	Tengah
+36000302	Tengah kanan
+36000303	Tengah kiri
+36000304	Kanan
+36000305	Kiri
+36000306	Depan tengah
+36000307	Depan tengah kanan
+36000308	Depan tengah kiri
+36000309	Depan kanan
+36000310	Depan kiri
+36000311	Belakang tengah
+36000312	Belakang tengah kanan
+36000313	Belakang tengah kiri
+36000314	Belakang kanan
+36000315	Belakang kiri
+36000316	Paling belakang
+36000317	Paling depan
+36000318	Ujung kanan
+36000319	Ujung kiri
+36000320	Belakang tengah → Tengah
+36000321	Belakang tengah → Paling depan
+36000322	Tengah → Paling depan
+36000323	Paling depan → Tengah
+36000324	Kanan → Kiri
+36000325	Kiri → Kanan
+36000326	Tengah kanan → Tengah kiri
+36000327	Tengah kiri → Tengah kanan
+36000328	Kanan → Tengah
+36000329	Kiri → Tengah
+36000330	Tengah kanan → Tengah
+36000331	Tengah kiri → Tengah
+36000332	Kanan → Tengah kanan
+36000333	Kiri → Tengah kiri
+36000334	Paling belakang → Ujung kanan
+36000335	Paling belakang → Ujung kiri
+36000336	Ujung kanan → Paling depan
+36000337	Ujung kiri → Paling depan
+36000338	Paling depan → Ujung kanan
+36000339	Paling depan → Ujung kiri
+36000340	Ujung kanan → Paling belakang
+36000341	Ujung kiri → Paling belakang
+36000342	Tengah → Tengah kanan
+36000343	Tengah → Tengah kiri
+36000344	Belakang tengah → Tengah kanan
+36000345	Belakang tengah → Tengah kiri
+36000346	Paling belakang → Kanan
+36000347	Paling belakang → Kiri
+36000348	Belakang kanan → Depan kanan
+36000349	Belakang kiri → Depan kiri
+36000350	Depan kanan → Belakang kanan
+36000351	Depan kiri → Belakang kiri
+36000352	Belakang tengah → Kanan
+36000353	Belakang tengah → Kiri
+36000354	Kanan → Depan tengah
+36000355	Kiri → Depan tengah
+36000401	Atur awal
+36000402	Atur akhir
+36000403	Salin posisi terakhir
+36000501	Retro
+36000502	Polaroid
+36000503	Lembut
+36000504	Cerah
+36000505	Kontras
+36000506	Gelap
+36000507	Terang
+36000508	Film (merah)
+36000509	Film (biru)
+36000510	Hitam putih
+36000511	Sepia
+37000000	Pembuat tak dikenal
+37000001	Lagu tak dikenal
+37000002	%s\nmasuk ke favorit.
+37000003	%s\ndihapus dari favorit.
+37100000	Muat contoh
+37100001	Isi kata sandi
+37100002	Baru
+37100004	Bar
+37100011	Bar %d
+40000000	Kayaknya kamarnya perlu ditata ulang deh?
+40000001	Boleh ganti baju?
+40000002	Boleh ganti saluran?
+40000003	Boleh ganti musik?
+40000004	Eh, main game yuk!
+40000005	Makasih, tapi segini dulu, ya.
+40000006	Itu lagi? Kayaknya sudah cukup, deh.
+40000007	Berhenti!
+40000008	Hei, sudah cukup, ya!
+40000009	Cukup sampai di sini!
+40000010	Nggak, nggak!
+40000011	Jangan sekarang, ya?
+40000012	Ehm...
+40000013	Ehm... Nanti saja, ya.
+40000014	Nggak, nggak!
+40000015	Aduh! Aku... Aku nyerah!
+40000016	Jadi, ehm...
+40000017	Makasih!
+40000018	Hei...
+40000019	Hei, hei...
+40000020	Kita bareng sebentar lagi, yuk!
+40000021	Ya?
+40000022	Serius!?
+40000023	Asyik!
+40000024	Hihi!
+40000025	Kamu tahu...
+40000026	Ehm...
+40000027	Aku cuma mau bilang...
+40000028	Kita sama-sama terus, ya.
+40000029	Janji, ya?
+40000030	Bagus! Terus begitu!
+40000031	Sempurna! Sekali lagi!
+40000032	Terus begitu! Ayo, gas!
+40000033	Hebat!
+40000034	Kita berhasil!
+40000035	Yah...
+40000100	Eh, tata ulang kamar, yuk!
+40000101	Aku mau ganti baju!
+40000102	Boleh pindah saluran?
+40000103	Dengar yang lain, yuk!
+40000104	Eh, main game yuk!
+40000105	Jangan sekarang. Nanti, ya?
+40000106	Itu lagi? Nggak, makasih.
+40000107	Hei!
+40000108	Oke, sudah cukup!
+40000109	Selesai!
+40000110	Nggak, nggak! Berhenti!
+40000111	Iya, iya, sudah cukup...
+40000112	Eh...
+40000113	Hmm... Nanti saja, ya?
+40000114	Nggak, nggak!
+40000115	Ih! ...Kamu kenapa, sih!?
+40000116	Ehm...
+40000117	Makasih.
+40000118	Hei, hei...
+40000119	Halooo?
+40000120	Main, yuk!
+40000121	Apa?
+40000122	Serius!?
+40000123	Kamu keren!
+40000124	Hihi!
+40000125	Hei!
+40000126	Ehm...
+40000127	Soalnya...
+40000128	Jangan pergi, ya?
+40000129	Janji kamu tetap di sini!
+40000130	Hore! Terus begitu!
+40000131	Keren! Mantap!
+40000132	Lumayan! Lanjut!
+40000133	Kerja bagus!
+40000134	Hore!
+40000135	Astaga...
+40000200	Mau tata ulang kamar?
+40000201	Aku mau pakai baju lain.
+40000202	Kuganti salurannya, ya?
+40000203	Eh, ganti musiknya, yuk!
+40000204	Eh, main game yuk!
+40000205	Makasih buat semuanya, tapi segini dulu, ya.
+40000206	Itu lagi? Makasih, tapi... yang benar saja.
+40000207	Hei!
+40000208	Eits. Sudah cukup.
+40000209	Nah, sekarang sudah boleh berhenti.
+40000210	Stop, stop, stop!
+40000211	Yang benar saja...
+40000212	*huft*
+40000213	Eh... Datang lagi nanti.
+40000214	Stop, stop, stop!
+40000215	Hei! ...Apa-apaan, sih!?
+40000216	H-Hai...
+40000217	Jadi, eh...
+40000218	Makasih.
+40000219	Hihi.
+40000220	Rasakan!
+40000221	Cup, cup...
+40000222	Huh!
+40000223	Makasih! Terus begitu!
+40000230	Bagus! Sekali lagi!
+40000231	Lumayan! Teruskan!
+40000232	Lumayan! Ayo, gas!
+40000233	Dahsyat!
+40000234	Mengesankan!
+40000235	Ya ampun...
+40000300	Sepertinya sudah waktunya tata ulang.
+40000301	Boleh ganti baju dulu?
+40000302	Boleh ganti saluran?
+40000303	Aku ingin ganti musik.
+40000304	Mau main sesuatu?
+40000305	Baik sekali, tapi segini dulu, ya.
+40000306	Itu lagi? Sudah, ya.
+40000307	Hei, kamu!
+40000308	Stop! Sudah cukup.
+40000309	Eh, jangan berlebihan.
+40000310	Itu tidak boleh!
+40000311	Sekarang bukan waktu yang pas...
+40000312	Hmmm...
+40000313	Hmmm... Nanti saja, ya?
+40000314	Itu tidak boleh!
+40000315	Tidak! ...Keterlaluan!
+40000316	Hai, ehm...
+40000317	Terima kasih.
+40000318	Hihi.
+40000319	Jadi...
+40000320	Yuk, habiskan waktu bersama.
+40000321	Ya?
+40000322	Ah, kamu ini!
+40000323	Aku senang sekali!
+40000324	Hihi.
+40000325	Hei!
+40000326	Dengar...
+40000327	Ehm...
+40000328	Kita akan selalu bersama, kan?
+40000329	Janji, ya!
+40000330	Indah! Satu ronde lagi!
+40000331	Bagus! Terus begitu!
+40000332	Jangan menyerah!
+40000333	Ya!
+40000334	Bagus sekali!
+40000335	Tidak...
+40000400	Yuk, kita ubah suasana kamar ini.
+40000401	Aku ingin baju yang lain!
+40000402	Saatnya ganti saluran.
+40000403	Boleh ganti musiknya?
+40000404	Oke, ayo main sesuatu!
+40000405	Makasih, tapi segini dulu, ya.
+40000406	Itu lagi? Makasih, tapi tidak.
+40000407	Hei, kamu!
+40000408	Stop! Sudah cukup.
+40000409	Cukup!
+40000410	Cukup! Jangan kebablasan!
+40000411	Sekarang bukan waktu yang pas...
+40000412	Ehm...
+40000413	Ehm... Nanti mampir lagi, ya?
+40000414	Cukup! Jangan kebablasan!
+40000415	Oke, cukup. Kamu ini, ya.
+40000416	H-Hai.
+40000417	Ehm...
+40000418	Terima kasih.
+40000419	He he he.
+40000420	Hmph!
+40000421	Sama-sama.
+40000422	Huh!
+40000423	Aku mengandalkanmu!
+40000430	Dahsyat! Ayo, ayo!
+40000431	Lumayan! Teruskan!
+40000432	Jaga ritmenya! Lanjut!
+40000433	Bagus!
+40000434	Lumayan!
+40000435	Waduh...
+40000500	Kamar ini butuh suasana baru.
+40000501	Boleh pakai baju lain?
+40000502	Kuganti salurannya, ya?
+40000503	Boleh putar lagu baru?
+40000504	Eh, main game yuk!
+40000505	Segini dulu. Nanti lagi, ya?
+40000506	Lagi...? Sudah, tidak usah.
+40000507	Hei, hei!
+40000508	Oke, cukup!
+40000509	Sudah cukup, kan?
+40000510	Stop! Aku sudah muak!
+40000511	Waktunya kurang pas.
+40000512	Ayolah...
+40000513	Hmm... Sebentar lagi, ya?
+40000514	Stop! Aku sudah muak!
+40000515	Ih! ...Aku capek meladenimu!
+40000516	Ehmm...
+40000517	Makasih.
+40000518	Hei...
+40000519	Hei... Dengar, dong!
+40000520	Nongkrong bareng, yuk!
+40000521	Ya?
+40000522	Hihi!
+40000523	Asyik!
+40000524	Hihi!
+40000525	Hei!
+40000526	Jadi, ehm...
+40000527	Dengar, ya...
+40000528	Kamu akan selalu di sisiku, kan?
+40000529	Janji, ya!
+40000530	Kelihatannya bagus! Lanjut!
+40000531	Sempurna! Sekali lagi!
+40000532	Tunjukkan kemampuanmu! Ayo!
+40000533	Hore!
+40000534	Hebat!
+40000535	Aduh, aduh...
+50000505	Gaya
+50000510	Ekspresi
+50000522	Animasi
+50000531	TIDAK ADA DATA
+50000533	Urutan
+50000534	Hapus
+50000567	Tanpa
+51000000	Kecerahan
+51000001	Filter warna
+51000002	Tanggal
+51000003	Format gambar
+51000004	Foto XMB (TM)
+51000005	Gambar 2D
+51000006	Reset latar
+51000007	JPEG (kualitas tinggi)
+51000008	JPEG (kualitas rendah)
+60000000	TIDAK ADA DATA
+60000002	Data sistem perlu disimpan. Lanjutkan?
+60001004	Daftar profil
+60001018	Kembali ke menu utama?
+60001019	Kembali ke pilihan lagu?
+60002006	Batal
+60006015	Dihapus.
+60007004	Hapus
+60007010	Ulang tahun
+60007011	Gender
+60007012	Gelar
+60007034	Pria
+60007035	Wanita
+60007038	Karakter
+60008005	Kesulitan:
+60008305	Kamu bisa menulis komentar.
+60008308	Hapus profil ini?
+60010010	Menyimpan...
+60010011	Mohon tunggu.
+60020044	Tidak ada hasil.
+60020049	Tidak ada Edit.
+70000000	Debut besar
+70000001	Selamat datang di DIVA!
+70000002	Negeri EXTREME
+70000003	Langkah pertama
+70000004	Pemain pemula
+70000005	Pemain menengah
+70000006	Pemain mahir
+70000007	Pemain pro
+70000008	Perfect pertamaku
+70000009	Idolaku
+70000010	Idola kita
+70000011	Idola semua orang
+70000012	Idola dunia
+70000013	Idola galaksi
+70000014	Idola semesta
+70000015	Idola multisemesta
+70000016	Sutradara utama
+70000017	Teknisi
+70000018	Di bawah sorotan
+70000019	Pencinta film
+70000020	Gagal perdana
+70000021	Nyaris saja
+70000027	Rombongan Meiko
+70000028	Perkenalan grup
+70000029	Maniak item
+70000030	Gamer sejati
+70000031	Nyaris sempurna
+70000032	Di ujung tanduk
+70000033	Akhirnya SAFE
+70000034	39 GET!
+70000035	Sang penantang
+70000036	Refleks kilat
+70000037	Kepala dingin
+70000038	Mata elang
+70000039	Super presisi
+70000040	Hubungkan titik
+70000041	Ahli pembuka kunci
+70000042	Pentas suntingan
+70000043	Editor jeli
+70000044	Jempol!
+70000045	Maaf!
+70000046	Sahabat Miku
+70000047	Sahabat Rin
+70000048	Sahabat Len
+70000049	Sahabat Luka
+70000050	Sahabat Kaito
+70000051	Sahabat Meiko
+70000052	Zona nyaman
+70000053	Habis badai, tenang
+70000054	Rebutan semua orang
+70000055	Pok ame-ame
+70000056	Ayo bergoyang
+70000057	Ahli dekorasi
+70000058	Pencinta mode
+70000059	Si murah hati
+70000060	Selamat makan!
+70000061	Selamat pagi!
+70000062	Pencinta audio
+70000063	Penggemar film
+70000064	Kritikus seni
+70000065	Mata jeli
+70000066	Editor baru
+70000067	P artinya produser
+70000068	Setlist
+70000069	Fotografer
+70000070	Wajah akrab
+70000071	Geng kita
+70000072	Lemari Miku
+70000073	Peti Rin
+70000074	Loker Len
+70000075	Laci Luka
+70000076	Ruang ganti Kaito
+70000077	Meja rias Meiko
+70000078	Kolektor modul
+70000079	Ahli gaya
+70000080	Tampilan baru
+70000081	Ahli modul
+70000082	Semua ganti baju!
+70000083	Semua skin
+70000084	Kamar berpemandangan
+70000085	Maniak perabot
+70000086	Penggemar pajangan
+70000087	Hati emas
+70000088	Panitia acara
+70000089	Galeri besar
+70000090	Dompet tebal
+70000091	Miliuner Miku
+70000092	Sultan
+70000093	Hidup mewah ala Miku
+70000094	Suatu hari
+70000095	Maraton DIVA!
+70000096	Wah, menang!
+70000097	Tenar
+70000098	Ahli gelar
+70010000	Mulai bermain.
+70010001	Selesaikan tutorial.
+70010002	Selesaikan tutorial EXTREME.
+70010003	Selesaikan tutorial EXTREME
+70010004	Tamatkan semua lagu EASY.
+70010005	Tamatkan semua di NORMAL.
+70010006	Tamatkan semua lagu HARD.
+70010007	Tamatkan semua di EXTREME.
+70010008	Raih PERFECT di satu lagu.
+70010009	PERFECT di semua lagu
+70010010	PERFECT di semua lagu
+70010011	PERFECT di semua lagu
+70010012	PERFECT di 10 lagu
+70010013	PERFECT di 20 lagu
+70010014	PERFECT di 30 lagu
+70010015	PERFECT di semua lagu
+70010016	Sukses di tiap Chance Time
+70010017	Sukses di semua Technical
+70010018	Tamatkan 10 Lagu Pilihan.
+70010019	Tonton video tiap lagu.
+70010020	DROP×OUT pertama.
+70010021	SO CLOSE pertama.
+70010022	Tamatkan 100 lagu: Hatsune
+70010023	Tamatkan 100 lagu dengan
+70010024	Tamatkan 100 lagu dengan
+70010025	Tamatkan 100 lagu dengan
+70010026	Tamatkan 100 lagu: Kaito.
+70010027	Tamatkan 100 lagu: Meiko.
+70010028	Pakai sekali tiap karakter
+70010029	Main dengan tiap modul.
+70010030	Main 500 kali:
+70010031	Tamat dengan 1 SAFE.
+70010032	39 kali tamat, 1 SAFE.
+70010033	Tamatkan lagu, SAFE di
+70010035	Main dengan tiga sekaligus:
+70010036	Tamatkan semua dengan
+70010037	Tamatkan semua dengan
+70010038	Tamatkan semua dengan
+70010039	Tamatkan semua dengan
+70010040	Tamatkan semua dengan
+70010041	Buka semuanya di
+70010042	Main Edit 10 kali.
+70010043	Tonton 10 video Edit.
+70010044	Jadikan lagu favorit di
+70010045	Kunjungi semua karakter
+70010046	Keakraban Hatsune Miku
+70010047	Keakraban Kagamine Rin
+70010048	Keakraban Kagamine Len
+70010049	Keakraban Megurine Luka
+70010050	Keakraban Kaito
+70010051	Keakraban Meiko
+70010052	Masuk ke Fever dalam
+70010053	Perbaiki
+70010054	Kabulkan 10 permintaan.
+70010055	Tamatkan "Pok ame-ame".
+70010056	"Pok ame-ame" tanpa
+70010057	Tata ulang kamar 50 kali.
+70010058	Ganti modul 10 kali di
+70010059	Beri 50 hadiah.
+70010060	Pakai timer dapur minimal
+70010061	Pakai jam weker, matikan
+70010062	Pakai jukebox, ganti
+70010063	Tonton video di TV.
+70010064	Tampilkan gambar galeri di
+70010065	Raih 3.900.000 poin di
+70010066	Buat sebuah Edit.
+70010067	100 jam di Edit Mode.
+70010070	Unduh Edit dari
+70010071	Tambah 10 entri ke
+70010072	Hatsune Miku: dapatkan
+70010073	Kagamine Rin: dapatkan
+70010074	Kagamine Len: dapatkan
+70010075	Megurine Luka: dapatkan
+70010076	Dapatkan modul Kaito.
+70010077	Dapatkan modul Meiko.
+70010078	Kumpulkan 87 modul.
+70010079	Kumpulkan 51: gaya,
+70010080	Kumpulkan 23 skin.
+70010081	Kumpulkan semua modul.
+70010082	Kumpulkan semua: gaya,
+70010083	Kumpulkan semua skin.
+70010084	Kumpulkan tema kamar.
+70010085	Kumpulkan semua perabot.
+70010086	Kumpulkan semua pajangan.
+70010087	Kumpulkan semua hadiah.
+70010088	Lihat semua event.
+70010089	Kumpulkan semua di galeri:
+70010090	Kumpulkan total 100,000
+70010091	Kumpulkan total 1,000,000
+70010092	Kumpulkan total 10,000,000
+70010093	Kumpulkan total 99,999,999
+70010094	Main total lebih dari
+70010095	Main total lebih dari
+70010096	Tonton kredit akhir.
+70010097	Raih 50 gelar.
+70010098	Raih semua gelar.
+70020003	dengan PERFECT.
+70020009	EASY.
+70020010	NORMAL.
+70020011	HARD.
+70020012	EXTREME.
+70020013	EXTREME.
+70020014	EXTREME.
+70020015	EXTREME.
+70020016	di tiap lagu:
+70020017	Zone di tiap lagu:
+70020019	tiap lagu.
+70020022	Miku.
+70020023	Kagamine Rin.
+70020024	Kagamine Len.
+70020025	Megurine Luka.
+70020026	
+70020027	
+70020028	game ritme.
+70020030	kali.
+70020032	
+70020033	not terakhir.
+70020035	item tantangan.
+70020036	Stealthy Target.
+70020037	Chaos Storm.
+70020038	Overclocker.
+70020039	Cool Perfectionist+.
+70020040	Nanotargetter.
+70020041	daftar buka.
+70020044	permainan Edit.
+70020045	di DIVA Room.
+70020046	sampai maksimal.
+70020047	sampai maksimal.
+70020048	sampai maksimal.
+70020049	sampai maksimal.
+70020050	maksimal.
+70020051	maksimal.
+70020052	interaksi dengan
+70020053	suasana hati.
+70020056	gagal.
+70020058	kali.
+70020060	3 menit.
+70020061	alarmnya.
+70020062	musik kamar.
+70020064	monitor.
+70020065	kredit akhir.
+70020070	peringkat.
+70020071	daftar profil.
+70020072	semua modul.
+70020073	semua modul.
+70020074	semua modul.
+70020075	semua modul.
+70020079	item.
+70020082	item.
+70020089	gambar.
+70020090	Diva Points.
+70020091	Diva Points.
+70020092	Diva Points.
+70020093	Diva Points.
+70020094	24 jam.
+70020095	100 jam.
+70030016	game ritme.
+70030017	game ritme.
+70030028	
+70030036	
+70030037	
+70030038	
+70030039	
+70030040	
+70030052	karakter.
+70030070	
+80000025	Karakter
+80000100	Lepas
+90000000	Tamatkan lagu ini sekali.
+90000003	Tamatkan lagu ini 5 kali.
+90000006	Tamatkan lagu ini 6 kali.
+90000009	Tamatkan lagu ini di HARD.
+90000012	Tamatkan semua di NORMAL.
+90000015	Tamatkan semua lagu HARD.
+90000018	Tamatkan semua di EXTREME.
+90000021	Raih nilai GREAT.
+90000024	Gagal di lagu ini dengan
+90000025	DROP×OUT.
+90000027	Tamatkan lagu ini dengan
+90000028	modul rekomendasi.
+90000030	Tamatkan game ritme 393
+90000031	kali, atau Cross-Save.
+90000033	Main di semua kesulitan.
+90000036	10 Technical Zone sukses.
+90000039	39 Technical Zone sukses.
+90000042	Raih combo 100 not
+90000043	dalam satu lagu.
+90000045	Raih combo 85 not
+90000048	Tamatkan lagu dengan
+90000049	"Cool Perfectionist+"
+90000050	(tantangan).
+90000052	"Stealthy Target"
+90000053	(item).
+90000055	"Overclocker".
+90000057	Tamatkan lagu dengan
+90000058	"Chaos Storm".
+90000061	"Nano-targeter"
+90000062	(item).
+90000063	Tamatkan lagu memakai
+90000064	"Wind-Up Key"
+90000065	(item).
+90000067	"Heart".
+90000070	"Mechanical Wings"
+90000071	(aksesori).
+90000073	"Monocle".
+90000076	"Fake Mustache"
+90000077	(item).
+90000079	"Bird's Nest"
+90000080	(item).
+90000082	"White Eyepatch"
+90000083	(item).
+90000085	"White Mask"
+90000086	(item).
+90000088	"Nekomata Tails"
+90000089	(item).
+90000090	Tamatkan lagu memakai
+90000091	"Mini Silk Hat"
+90000092	(item).
+90000094	"Black Bookbag" atau
+90000095	"Red Bookbag".
+90000096	Tamatkan lagu ini dengan
+90000097	item di wajah.
+90000102	Tamatkan dengan 0 pada
+90000103	salah satu: COOL, GOOD,
+90000104	SAFE, BAD, MISS.
+90000105	Tamatkan dengan 12 pada
+90000108	Tamatkan dengan 21 pada
+90000111	Tamatkan dengan 39 pada
+90000114	Tamatkan total 30 lagu
+90000115	dengan Hatsune Miku.
+90000117	Tamatkan total 35 lagu
+90000120	Tamatkan total 40 lagu
+90000123	Tamatkan total 45 lagu
+90000126	Tamatkan total 50 lagu
+90000130	dengan Kagamine Rin.
+90000145	dengan Kagamine Len.
+90000157	dengan Megurine Luka.
+90000169	dengan Kaito.
+90000178	dengan Meiko.
+90000192	Tamatkan total
+90000193	3 lagu.
+90000196	5 lagu.
+90000199	2 lagu.
+90000202	9 lagu.
+90000205	10 lagu.
+90000208	8 lagu.
+90000211	11 lagu.
+90000214	14 lagu.
+90000217	20 lagu.
+90000220	17 lagu.
+90000223	24 lagu.
+90000226	25 lagu.
+90000229	23 lagu.
+90000232	26 lagu.
+90000235	29 lagu.
+90000238	35 lagu.
+90000241	32 lagu.
+90000244	39 lagu.
+90000247	42 lagu.
+90000250	38 lagu.
+90000253	50 lagu.
+90000256	55 lagu.
+90000259	60 lagu.
+90000262	65 lagu.
+90000265	70 lagu.
+90000268	75 lagu.
+90000271	80 lagu.
+90000274	85 lagu.
+90000277	90 lagu.
+90000280	95 lagu.
+90000283	100 lagu.
+90000286	105 lagu.
+90000289	110 lagu.
+90000292	115 lagu.
+90000295	120 lagu.
+90000298	125 lagu.
+90000301	130 lagu.
+90000304	135 lagu.
+90000307	140 lagu.
+90000310	145 lagu.
+90000313	150 lagu.
+90000316	155 lagu.
+90000319	160 lagu.
+90000322	165 lagu.
+90000325	170 lagu.
+90000328	175 lagu.
+90000331	180 lagu.
+90000334	185 lagu.
+90000337	190 lagu.
+90000340	195 lagu.
+90000343	200 lagu.
+90000345	Coba lagi dan tamatkan.
+90000348	Coba lagi 3 kali
+90000349	dan tamatkan lagu ini.
+90000351	Coba lagi 4 kali
+90000352	dan tamatkan lagu ini.
+90000354	Combo 260 not di lagu ini
+90000355	(total).
+90000357	Combo 393 not di lagu ini
+90000358	(total).
+90000360	Combo 500 not di lagu ini
+90000361	(total).
+90000363	Combo 529 not di lagu ini
+90000364	(total).
+90000366	Combo 630 not di lagu ini
+90000367	(total).
+90000369	Combo 712 not di lagu ini
+90000370	(total).
+90000372	Combo 968 not di lagu ini
+90000373	(total).
+90000375	Combo 1000 not di lagu ini
+90000376	(total).
+90000378	Combo 3939 not di lagu ini
+90000379	(total).
+90000381	Raih total skor
+90000382	1,000,000 di lagu ini.
+90000384	Combo 696 not di lagu ini
+90000385	(total).
+90000388	2,000,000 di lagu ini.
+90000391	3,000,000 di lagu ini.
+90000394	3,930,000 di lagu ini.
+90000397	6,300,000 di lagu ini.
+90000400	8,150,000 di lagu ini.
+90000402	Tamatkan lagu di HARD.
+90000405	Tamatkan 5 lagu berbeda
+90000406	(game ritme).
+90000408	Tamatkan 10 lagu berbeda
+90000411	Tamatkan 15 lagu berbeda
+90000414	Tamatkan 20 lagu berbeda
+90000417	Tamatkan 25 lagu berbeda
+90000420	Tamatkan 30 lagu berbeda
+90000423	Tamatkan 35 lagu berbeda
+90000426	Tamatkan total 39 lagu
+90000427	dengan Hatsune Miku.
+90000429	Combo 815 not di lagu ini
+90000430	(total).
+90000432	Combo 556 not di lagu ini
+90000433	(total).
+90000435	Combo 860 not di lagu ini
+90000436	(total).
+menu.Display	Tampilan
+menu.Game	Game
+menu.Controls	Kontrol
+menu.Mods	Mod
+menu.Confirm	Pilih
+menu.Back	Kembali
+menu.◀ ▶ Change	◀ ▶ Ubah
+menu.L / R Tabs	L / R Tab
+menu.F1 / Select Close	F1 / Select Tutup
+menu.RESTART	MULAI ULANG
+menu.SOON	SEGERA
+menu.Press a key...	Tekan tombol...
+menu.Off	Off
+menu.On	On
+menu.Coming in a later version	Hadir di versi berikutnya
+menu.Display mode	Mode tampilan
+menu.Windowed	Jendela
+menu.Fullscreen	Layar penuh
+menu.Window size	Ukuran jendela
+menu.Size of the window when not in fullscreen	Ukuran jendela saat tidak layar penuh
+menu.Used in windowed mode (fullscreen fills the screen)	Dipakai di mode jendela (layar penuh mengisi layar)
+menu.Render resolution	Resolusi render
+menu.720p (original)	720p (asli)
+menu.Sharper image and interface	Gambar dan menu lebih tajam
+menu.Smooth	Mulus
+menu.Smooth: 120 fps on any screen, no tearing. Off: may tear	Mulus: 120 fps di semua layar, tanpa tearing. Off: bisa tearing
+menu.FPS counter	Penghitung FPS
+menu.Texture filtering	Filter tekstur
+menu.As the game	Seperti game
+menu.Anisotropic 2x	Anisotropik 2x
+menu.Anisotropic 4x	Anisotropik 4x
+menu.Anisotropic 8x	Anisotropik 8x
+menu.Anisotropic 16x	Anisotropik 16x
+menu.Sharper textures seen at an angle (floors, stages)	Tekstur lebih tajam dari sudut miring (lantai, panggung)
+menu.HD textures	Tekstur HD
+menu.Make HD textures	Buat tekstur HD
+menu.Button icons	Ikon tombol
+menu.Auto: Xbox icons while an Xbox controller is connected	Auto: ikon Xbox saat controller Xbox terhubung
+menu.Aspect ratio	Rasio aspek
+menu.16:9 (black bars)	16:9 (bilah hitam)
+menu.Stretch	Regangkan
+menu.On a screen that is not 16:9	Di layar yang bukan 16:9
+menu.Frame rate	Frame rate
+menu.30 fps (original)	30 fps (asli)
+menu.120 fps (experimental)	120 fps (eksperimental)
+menu.120: a 120 Hz screen, or VSync Smooth	120: layar 120 Hz atau VSync Mulus
+menu.Language	Bahasa
+menu.The game's menus (not the songs or the lyrics). Applies the next time the game starts	Menu game (bukan lagu atau lirik). Berlaku saat game dibuka lagi
+menu.Pause in background	Jeda di latar belakang
+menu.Pause while another window has the focus	Jeda saat jendela lain aktif
+menu.Skip start-up logos	Lewati logo pembuka
+menu.SEGA and Crypton logos (the opening movie: press Start). Applies the next time the game starts	Logo SEGA dan Crypton (video pembuka: tekan Start). Berlaku saat game dibuka lagi
+menu.Live audience	Penonton konser
+menu.Follows you	Mengikutimu
+menu.Always cheers	Selalu bersorak
+menu.Live shows: the audience only waves while you move the right stick (original), or always	Konser: penonton hanya berayun saat kamu menggerakkan stik kanan (asli), atau selalu
+menu.Birthday month	Bulan lahir
+menu.Birthday day	Tanggal lahir
+menu.Your birthday, celebrated in the DIVA Room	Ulang tahunmu, dirayakan di DIVA Room
+menu.Not set	Belum diatur
+menu.January	Januari
+menu.February	Februari
+menu.March	Maret
+menu.April	April
+menu.May	Mei
+menu.June	Juni
+menu.July	Juli
+menu.August	Agustus
+menu.September	September
+menu.October	Oktober
+menu.November	November
+menu.December	Desember
+menu.Open the screenshots folder	Buka folder tangkapan layar
+menu.F12 saves a screenshot there	F12 menyimpan tangkapan layar di sana
+menu.Open the photos folder	Buka folder foto
+menu.Photos taken in the game; your pictures for the Photo Studio	Foto dari game; gambarmu untuk studio foto
+menu.Unlock everything	Buka semua
+menu.Songs, modules, items, skins, DIVA Room, gallery. Your saves are copied first	Lagu, modul, item, skin, DIVA Room, galeri. Data simpanan disalin dulu
+menu.Press again to unlock everything. There is no way back but the copy of your saves	Tekan lagi untuk membuka semua. Hanya bisa dibatalkan dengan salinan data simpanan
+menu.Unlocked. Go back to the Home menu, then save in the game to keep it	Terbuka. Kembali ke menu utama, lalu simpan di game supaya permanen
+menu.Load your save first, then try again (a new game: save it, then load it)	Muat data simpananmu dulu, lalu coba lagi (game baru: simpan, lalu muat)
+menu.Nothing was changed: the saves could not be copied (see run.log)	Tidak ada yang berubah: data simpanan gagal disalin (lihat run.log)
+menu.Open the save backups folder	Buka folder cadangan
+menu.A copy of your saves at each start (the 5 newest)	Salinan data simpanan setiap game dibuka (5 terbaru)
+menu.Restore a save backup	Pulihkan cadangan
+menu.No	Tidak
+menu.Your saves go back to that copy the next time the game starts (today's are kept)	Cadangan ini dipulihkan saat game dibuka lagi (data sekarang tetap disimpan)
+menu.Master volume	Volume utama
+menu.Mute in background	Bisu di latar belakang
+menu.Silence while another window has the focus	Tanpa suara saat jendela lain aktif
+menu.Controller vibration	Getaran controller
+menu.0 % turns it off	0 % mematikannya
+menu.Triangle	Segitiga
+menu.Circle	Lingkaran
+menu.Cross	Silang
+menu.Square	Kotak
+menu.Up	Atas
+menu.Down	Bawah
+menu.Left	Kiri
+menu.Right	Kanan
+menu.Keyboard key. Cross / Enter, then press the new key (Esc cancels)	Tombol keyboard. Silang / Enter, lalu tekan tombol baru (Esc batal)
+menu.Reset to defaults	Kembalikan ke default
+menu.Arrows, Z X A S, Q W 1 2, Enter, Tab	Tombol panah, Z X A S, Q W 1 2, Enter, Tab
+menu.Applies the next time the game starts. Mods load in name order	Berlaku saat game dibuka lagi. Mod dimuat sesuai urutan nama
+menu.No mods yet	Belum ada mod
+menu.Put each mod in its own folder in mods (see the README)	Taruh tiap mod di foldernya sendiri dalam mods (lihat README)
+menu.Open the mods folder	Buka folder mods
+menu.Open the DLC folder	Buka folder DLC
+menu.Put your DLC packages (.pkg) there: installed the next time the game starts	Taruh paket DLC (.pkg) di sana: diinstal saat game dibuka lagi
+menu.Open the Edits folder	Buka folder Edit
+menu.Put .divaedit files there to get them in Edit Mode; yours are in "my edits"	Taruh file .divaedit di sana untuk Edit Mode; milikmu ada di "my edits"
+menu.LOAD AN EDIT	MUAT EDIT
+menu.SAVE THE EDIT	SIMPAN EDIT
+menu.DELETE AN EDIT	HAPUS EDIT
+menu.REPLACE THIS EDIT?	TIMPA EDIT INI?
+menu.DELETE THIS EDIT?	HAPUS EDIT INI?
+menu.New Edit (slot 	Edit baru (slot 
+menu.(no name)	(tanpa nama)
+menu.Replace 	Timpa 
+menu.No, go back	Tidak, kembali
+menu.Yes, replace 	Ya, timpa 
+menu.Yes, delete 	Ya, hapus 
+menu.CHOOSE A PICTURE	PILIH GAMBAR
+menu.No picture: put JPG or PNG files in the "photos" folder	Tidak ada gambar: taruh file JPG atau PNG di folder "photos"
+button.Yes	Ya
+button.No	Tidak
+button.Return to Game	Lanjut main
+button.Retry	Ulangi
+button.Return to Song Select	Ke pilihan lagu
+button.Buy	Beli
+button.Cancel	Batal
+button.Purchased	Terbeli
+button.BACK	KEMBALI
+button.RETRY	ULANGI
+button.GRAPH	GRAFIK
+button.WATCH VIDEO	TONTON VIDEO
+button.CUSTOMIZE	GAYA
+button.UNLOCKABLES	DAFTAR BUKA
+button.PLAY	MAIN
+button.Unlockables	Daftar buka
+button.Network	Jaringan
+button.Edit Mode	Edit Mode
+button.Rhythm Game	Game ritme
+button.Home	Beranda
+button.Customize	Gaya
+button.Other	Lainnya
+button.Shop	Toko
+button.Alarm Clock	Jam weker
+button.Art Gallery	Galeri
+button.Kitchen Timer	Timer dapur
+button.Play	Main
+button.Options	Opsi
+button.Records	Rekor

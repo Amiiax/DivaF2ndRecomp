@@ -1,0 +1,2418 @@
+# Hatsune Miku: Project DIVA F 2nd - Swedish menus (Language option, F1 menu).
+# One line per string: game string id, a tab, the text. "\n" is a new line.
+# Song names, lyrics and character names are left to the game.
+# "name": as listed in the F1 menu. "menu.<English>": the F1 menu itself. "button.<English>": the pictures of tools/make_buttons.py.
+# Skins (gm_customize_skin_tbl.farc).
+name	Svenska
+100000	Spela rytmspelet.
+100001	Umgås i figurens rum.
+100002	Köp moduler och föremål.
+100003	Skapa egna videor och notscheman.
+100004	Se AR-konserter och ta foton.
+100005	Se konserter och ta foton.
+100006	Ladda ner och dela data.
+100007	Se dina rekord.
+100008	Ändra spelets inställningar.
+100009	Spela handledningen.
+100010	Till rytmspelet.
+100011	Till spelet med Edits.
+100012	Välj en låt.
+100013	Välj en låt.
+100014	Välj en låt.
+100015	Välj typ av anslutning.
+100019	Välj ett alternativ.
+100020	Välj ett spår.
+100021	Ställ in tempo (BPM) och taktart.
+100022	Välj en modul till videon.
+100023	Välj en scen till videon.
+100024	Välj en Edit.
+100025	Välj en exempel-Edit.
+100026	Dela och ladda ner Edits.
+100030	Dela och ladda ner Edits.
+100033	Dela och ladda ner Edits.
+100046	Ta foton med figurerna.
+100048	Se konserter.
+100049	Ställ in bakgrund och poser.
+200000	: Tillbaka
+200001	: Tillbaka
+200002	: OK
+200003	: Flytta   : OK   : Tillbaka
+200004	: Flytta   : OK   : Tillbaka
+200005	: Flytta   : Rotera   : Zoom   : Återställ rotation   : OK
+200006	: Flytta   : Rotera   : Rotera/Zoom   : Återställ rotation   : OK
+200007	: Hjälp   : Flytta   : Svårighet   : Byt sida   : Provlyssna   : Sortera   : OK   : Tillbaka   
+200008	: Flytta   : Svårighet   : OK   : Tillbaka
+200009	: Flytta   : OK   : Tillbaka
+200010	: OK   : Tillbaka
+200011	: Flytta   : OK   : Stäng
+200012	: Flytta   : OK   : Tillbaka
+200013	: Flytta   : Ändra   : Provlyssna   : Stäng
+200014	: Flytta   : OK   : Stäng
+200015	: Flytta   : OK
+200016	: Stäng
+200017	: Hjälp   : Flytta   : Byt flik   : Byt sida   : OK   : Tillbaka
+200018	: Flytta   : Favorit   : OK   : Tillbaka
+200019	: Flytta   : Favorit   : OK   : Tillbaka
+200020	: Redigera ljudkälla   : Byt flik   : Flytta   : Byt sida   : Provlyssna   : OK   : Tillbaka
+200021	: Redigera ljudkälla   : Byt flik   : Flytta   : Byt sida   : Provlyssna   : OK   : Tillbaka
+200022	: Flytta   : OK   : Tillbaka
+200023	: Flytta   : Byt sida   : OK   : Tillbaka
+200024	: Flytta   : Byt sida   : OK   : Tillbaka
+200025	: Flytta   : OK   : Tillbaka
+200026	: Flytta   : Snabbflytt   : Rotera   : Förhandsvisa   : OK   : Tillbaka
+200027	: Flytta   : Snabbflytt   : Rotera   : Zoom   : Förhandsvisa   : OK   : Tillbaka
+200028	: Flytta   : Snabbflytt   : OK   : Tillbaka
+200029	: Flytta   : Snabbflytt   : Förhandsvisa   : OK   : Tillbaka
+200030	: Ändra antal   : Flytta   : OK   : Tillbaka
+200031	: Flytta   : OK   : Tillbaka
+200032	Sparar... Vänta.
+200033	: Flytta   : OK   : Tillbaka
+200034	: Flytta   : Typ av spår   : Byt sida   : OK   : Tillbaka
+200035	: Hjälp   : Byt flik   : Flytta   : Byt sida   : Provlyssna   : OK   : Tillbaka
+200036	: Hjälp   : Byt markörläge   : OK   : Tillbaka
+200037	: Hjälp   : Flytta   : Zoom   : OK   : Tillbaka
+200038	: Paus   : Visa hjälp   : Zoom   : Visa ram   : Text på/av
+200039	: Tillbaka
+200040	: Flytta   : OK   : Tillbaka
+200041	: Visa hjälp   : Tillbaka
+200042	: Hjälp   : Visa hjälp   : Byt figur   : Ta foto   : Flytta figur   : Rotera/Zoom    : Axel/Lutning    : Meny   : Återställ läge   : Tillbaka
+200043	: Byt figur   : Flytta   : Flytta menyn   : OK   : Stäng
+200044	: Flytta   : OK   : Tillbaka
+200045	: Hjälp   : Flytta   : OK   : Tillbaka
+200046	: Flytta   : Återställ stil   : OK   : Tillbaka
+200047	: Flytta   : Byt figur   : Återställ stil   : OK   : Tillbaka
+200048	: Flytta   : Snabbflytt   : Rotera   : Zoom   : OK   : Tillbaka
+200049	: Flytta   : Snabbflytt   : Rotera   : Zoom   : Ta på   : Tillbaka
+200050	: Flytta   : Välj   : Tillbaka
+200051	: Flytta   : Byt sida   : OK   : Tillbaka
+200052	: Hjälp   : Alternativ   : Helskärm   : Snabbflytt   : Flytta   : Välj   : Zoom   : Visa video   : Redigeringsmeny   : OK
+200053	: Hjälp   : Alternativ   : Helskärm   : Snabbflytt   : Flytta   : Välj   : Zoom   : Visa video   : Redigeringsmeny
+200054	: Hjälp   : Alternativ   : Huvudskärm   : Linjer på/av   : Snabbflytt   : Flytta   : Välj   : Zoom   : Visa video   : Redigeringsmeny   : OK
+200055	: Hjälp   : Alternativ   : Huvudskärm   : Linjer på/av   : Snabbflytt   : Flytta   : Välj   : Zoom   : Visa video   : Redigeringsmeny
+200056	: Flytta   : OK   : Tillbaka
+200057	: Byt flik   : Flytta   : Byt sida   : Provlyssna   : OK   : Tillbaka
+200058	: Hjälp   : Flytta   : BPM/Taktart   : Provlyssna   : Metronom   : OK   : Tillbaka
+200059	: Provlyssna   : Mät BPM   : Tillbaka
+200060	: Flytta   : OK   : Tillbaka
+200061	: Flytta   : OK   : Tillbaka
+200062	: Ställ in   : OK/Tangentbord   : Tillbaka
+200063	: Välj   : Snabbflytt   : OK/Byt färg   : Tillbaka
+200064	: Flytta   : Ställ in   : OK   : Tillbaka
+200065	: Flytta   : Ställ in   : OK   : Tillbaka
+200066	: Flytta   : Ställ in   : OK   : Tillbaka
+200067	: Flytta   : Byt kategori   : Till paletten   : Byt sida   : OK   : Tillbaka
+200068	: Flytta   : Byt kategori   : Ändra palett   : Byt sida   : OK   : Tillbaka
+200069	: Hjälp   : Flytta   : Ställ in   : Flytta vyn   : Flytta figur   : OK/Tangentbord   : Tillbaka
+200070	: Hjälp   : Flytta   : Byt kategori   : Flytta vyn   : Zoom   : Provlyssna   : Till paletten   : Byt sida   : OK   : Tillbaka
+200071	: Hjälp   : Flytta   : Byt kategori   : Flytta vyn   : Zoom   : Provlyssna   : Ändra palett   : Byt sida   : OK   : Tillbaka
+200072	: Flytta   : Ställ in   : Övergångar av   : Flytta vyn   : Zoom   : Provlyssna   : OK/Tangentbord   : Tillbaka
+200073	: Flytta   : Byt kategori   : Flytta vyn   : Zoom   : Provlyssna   : Byt sida   : OK   : Tillbaka
+200074	: Flytta   : Byt kategori   : Till paletten   : Byt sida   : OK   : Tillbaka
+200075	: Flytta   : Byt kategori   : Ändra palett   : Byt sida   : OK   : Tillbaka
+200076	: Flytta   : Ställ in   : Övergångar av   : Provlyssna   : OK/Tangentbord   : Tillbaka
+200077	: Välj   : Byt sida   : OK   : Tillbaka
+200078	: Flytta   : Byt kategori   : Till paletten   : Byt sida   : OK   : Tillbaka
+200079	: Flytta   : Byt kategori   : Ändra palett   : Byt sida   : OK   : Tillbaka
+200080	: Ställ in   : Övergångar av   : Provlyssna   : OK/Tangentbord   : Tillbaka
+200081	: Flytta   : Ställ in   : Övergångar av   : Provlyssna   : OK/Tangentbord   : Tillbaka
+200082	: Flytta   : Byt kategori   : Flytta vyn   : Zoom   : Till paletten   : Byt sida   : OK   : Tillbaka
+200083	: Flytta   : Byt kategori   : Flytta vyn   : Zoom   : Ändra palett   : Byt sida   : OK   : Tillbaka
+200084	: Flytta   : Ställ in   : Övergångar av   : Flytta vyn   : Zoom   : Provlyssna   : OK/Tangentbord   : Tillbaka
+200085	: Flytta   : Byt kategori   : Till paletten   : Byt sida   : OK   : Tillbaka
+200086	: Flytta   : Byt kategori   : Ändra palett   : Byt sida   : OK   : Tillbaka
+200087	: Flytta   : Ställ in   : Övergångar av   : Provlyssna   : OK/Tangentbord   : Tillbaka
+200088	: Flytta   : Byt kategori   : Byt sida   : OK   : Tillbaka
+200089	: Flytta   : Provlyssna   : Byt sida   : OK   : Tillbaka
+200090	: Flytta   : Byt kategori   : Provlyssna   : Till paletten   : Byt sida   : OK   : Tillbaka
+200091	: Flytta   : Byt kategori   : Provlyssna   : Ändra palett   : Byt sida   : OK   : Tillbaka
+200092	: Hjälp   : Flytta   : Ställ in   /: Flytta kamera   +/: Kamera och fokus   +/: Flytta fokus   : Provlyssna   : OK/Tangentbord   : Tillbaka
+200093	: Flytta   : Ställ in   : OK   : Tillbaka
+200094	: Ställ in   : Återställ   : Byt mönster   : OK   : Tillbaka
+200095	: Flytta   : Byt kategori   : Provlyssna   : Till paletten   : Byt sida   : OK   : Tillbaka
+200096	: Flytta   : Byt kategori   : Provlyssna   : Ändra palett   : Byt sida   : OK   : Tillbaka
+200097	: Flytta   : Ställ in   : Provlyssna   : OK/Tangentbord   : Tillbaka
+200098	: Flytta   : Byt kategori   : Provlyssna   : Till paletten   : Byt sida   : OK   : Tillbaka
+200099	: Flytta   : Byt kategori   : Provlyssna   : Ändra palett   : Byt sida   : OK   : Tillbaka
+200100	: Flytta   : Ställ in   : Provlyssna   : OK/Tangentbord   : Tillbaka
+200101	: Flytta   : Byt sida   : OK   : Tillbaka
+200102	: Flytta   : OK   : Tillbaka
+200103	: Flytta   : OK   : Tillbaka
+200104	: Flytta   : OK   : Tillbaka
+200105	: Flytta   : Ställ in   : Provlyssna   : Metronom   : OK/Tangentbord   : Tillbaka
+200106	: Flytta   : Ställ in   : OK   : Tillbaka
+200107	: Hjälp   : Flytta   : OK   : Tillbaka
+200108	: Flytta   : OK   : Tillbaka
+200109	: Flytta   : OK   : Tillbaka
+200110	: Flytta   : Snabbflytt   : OK   : Tillbaka
+200111	: Flytta   : OK   : Tillbaka
+200112	: Not   : Dubbelnot   ＋: Lång not   : Scratch   : Dubbelscratch   ＋: Länkad scratch   : Tillbaka
+200113	: Not   : Dubbelnot   ＋: Lång not   : Flick   : Dubbelflick   ＋: Länkad flick   : Tillbaka
+200114	: Not   +: Lång not   : Scratch   ＋/: Länkad scratch   ＋: Visa video   : Flytta   : Snabbflytt   : Tillbaka
+200115	: Not   +: Lång not   : Flick   ＋/: Länkad flick   ＋: Visa video   : Flytta   : Snabbflytt   : Tillbaka
+200116	: Flytta   : OK   : Tillbaka
+200117	: Flytta   : Flytta   : OK   : Tillbaka
+200118	: Flytta   : Flytta   : Byt sida   : OK   : Tillbaka
+200119	: Läge/Bana   : Flytta   : Snabbflytt   : Redigeringsmeny   : Visa video   : OK   : Tillbaka
+200120	: Läge/Bana   : Flytta läge   +: Finjustera läge   : OK   : Tillbaka
+200121	: Läge/Bana   : Ställ in bana   +: Finjustera bana   :Kopiera förra banan   : OK   : Tillbaka
+200122	: Flytta   : Snabbflytt   : OK   : Tillbaka
+200123	: Flytta   : Snabbflytt   : OK   : Tillbaka
+200124	: Hjälp   : Flytta   : OK   : Tillbaka
+200125	: Flytta   : Lyssna på knappljud   : OK   : Stäng
+200126	: Flytta   : Lyssna på scratchljud   : OK   : Stäng
+200127	: Flytta   : Lyssna på flickljud   : OK   : Stäng
+200128	: Flytta   : Ställ in   : Byt sida   : OK   : Stäng
+200129	: Flytta   : OK   : Tillbaka
+200130	: Avsluta   : Återställ läge
+200131	: Flytta   : Byt sida   : Provlyssna   /: Flytta kamera   : OK   : Tillbaka
+200132	: Flytta   : Provlyssna   : Metronom   : OK   : Tillbaka
+200133	: Flytta   : Provlyssna   : Metronom   : OK   : Tillbaka
+200134	: Tillbaka
+200135	: OK   : Tillbaka
+200136	: Hjälp   : Byt sida   : Flytta   : OK   : Tillbaka
+200137	: Hjälp   : OK   : Tillbaka
+200138	: Flytta   : Byt sida   : OK   : Tillbaka
+200139	: Flytta   : OK   : Tillbaka
+200140	: Flytta   : Byt sida   : Lägg till/Ta bort ur ranking   : Ladda om   : OK   : Tillbaka
+200141	: Flytta   : Vecka/Totalt   : Byt sida   : OK   : Tillbaka
+200142	: Flytta   : OK   : Tillbaka
+200143	: Flytta   : Volym   : Provlyssna   : Standard   : Tillbaka
+200144	: Flytta   : Ändra   : Standard   : Tillbaka
+200145	: Flytta   : Standard   : OK   : Tillbaka
+200146	: Stäng   : Fortsätt   : Tillbaka
+200147	: Fortsätt   : Tillbaka
+200148	: Hjälp   : Flytta vyn   : Zoom   : Byt kamera   : Öppna meny   : Kontaktläge   : Tillbaka
+200149	: Hjälp   : Öppna meny   : Tillbaka
+200150	: Flytta   : OK   : Tillbaka
+200151	: Flytta   : OK   : Tillbaka
+200152	: Tillbaka
+200153	: Ändra tid   : OK   : Tillbaka
+200154	: Typ av alarm   : Flytta   : Byt sida   : Provlyssna   : OK   : Tillbaka
+200155	: Hjälp   : Välj/välj bort alla   : Flytta   : Byt sida   : Valmeny   : Välj/välj bort   : OK   : Tillbaka
+200156	: Flytta   : OK   : Tillbaka
+200157	: Flytta fritt   : Flytta   : Välj   : Zoom   : Fäst   : Tillbaka
+200158	: Hjälp   : Flytta   : OK   : Tillbaka
+200159	: Flytta   : OK   : Tillbaka
+200160	: Flytta   : OK   : Tillbaka
+200161	: Byt spår   : Tillbaka
+200162	: Flytta   : Byt sida   : Tillbaka
+200163	: Flytta   : OK   : Tillbaka
+200164	: Flytta   : Byt sida   : OK   : Tillbaka
+200165	: Flytta   : Profilmeny   : OK   : Tillbaka
+200166	: Byt profil   : Ändra info   : Tillbaka
+200167	: Flytta   : Byt sida   : Tillbaka
+200168	: Flytta   : OK   : Tillbaka
+200169	: Hjälp   : Byt flik   : Flytta   : Byt sida   : OK   : Tillbaka
+200170	: Flytta   : Byt sida   : OK   : Tillbaka
+200171	: Flytta   : Byt sida   : OK   : Tillbaka
+200172	: Ändra   : Flytta   : Provlyssna   : OK   : Tillbaka
+200173	: Flytta   : Byt sida   : Provlyssna   : OK   : Tillbaka
+200174	: Flytta   : Byt sida   : OK   : Tillbaka
+200175	: Flytta   : Byt sida   : OK   : Tillbaka
+200176	: Flytta   : OK   : Tillbaka
+200177	: Flytta   : OK   : Tillbaka
+200178	: Flytta   : Rotera   : OK   : Tillbaka
+200179	: Flytta   : Rotera   : OK   : Tillbaka
+200180	: Flytta   : OK   : Tillbaka
+200181	: Flytta   : Rotera   : OK   : Tillbaka
+200182	: Flytta   : OK   : Tillbaka
+200183	: Välj föremål   : OK   : Tillbaka
+200184	: Välj föremål   : OK   : Tillbaka
+200185	: Flytta läge   : Ta bort alla   : Placera/Byt   : Tillbaka
+200186	: Flytta läge   : Ta bort alla   : Placera/Byt   : Tillbaka
+200187	: Flytta läge   : Ta bort alla   : Placera/Byt   : Tillbaka
+200188	: Flytta   : Snabbflytt   : Provlyssna   : OK   : Tillbaka
+200189	: Skapa miniatyr   : Ta bort miniatyr   : Tillbaka
+200190	: Flytta   : Byt sida   : OK   : Tillbaka
+200191	: Hjälp   : Byt flik   : Flytta   : Byt sida   : Tillbaka
+200192	: Flytta   : Byt sida   : OK   : Tillbaka
+200193	: Redigera ljudkälla   : Byt flik   : Flytta   : Byt sida   : Provlyssna   : OK
+200194	: Redigera ljudkälla   : Byt flik   : Flytta   : Byt sida   : Provlyssna   : OK
+200195	: Byt figur   : Flytta   : Ställ in   : Flytta menyn   : Stäng
+200196	: Visa meny   : Byt figur   : Flytta   : Ställ in   : Flytta menyn   : Stäng
+200197	: Flytta   : OK   : Tillbaka
+200198	: Flytta   : Byt sida   : Sök igen   : Visa detaljer   : OK   : Tillbaka
+200199	: Flytta   : Byt sida   : OK   : Tillbaka
+200200	: Flytta   : Byt sida   : Sök igen   : Välj figur   : OK   : Tillbaka
+200201	: Flytta   : Byt sida   : Profilmeny   : OK   : Tillbaka
+200202	: Flytta   : Ändra   : OK   : Tillbaka
+200203	: Hjälp   : Flytta vyn   : Byt kamera   : Öppna meny   : Kontaktläge   : Tillbaka
+200204	: Flytta   : Byt sida   : Visa detaljer   : OK   : Tillbaka
+200205	: Flytta   : Byt sida   : OK   : Tillbaka
+200206	: Flytta   : OK   : Tillbaka
+200207	: Flytta   : Byt sida   : OK   : Tillbaka
+300000	: Hjälp   : Flytta   : Svårighet   : Byt sida   : Provlyssna   : Sortera   : OK   : Tillbaka
+300001	: Flytta   : OK   /: Stäng
+300002	: Hjälp   : Flytta   : Byt flik   : Byt sida   : OK   : Tillbaka
+300003	: Redigera ljudkälla   : Byt flik   : Flytta   : Byt sida   : Provlyssna   : OK   : Tillbaka
+300004	: Redigera ljudkälla   : Byt flik   : Flytta   : Byt sida   : Provlyssna   : OK   : Tillbaka
+300005	: Redigera ljudkälla   : Byt flik   : Flytta   : Byt sida   : Provlyssna   : OK
+300006	: Redigera ljudkälla   : Byt flik   : Flytta   : Byt sida   : Provlyssna  : OK
+300007	: Flytta   : Snabbflytt   : Rotera   : Förhandsvisa   : OK   : Tillbaka
+300008	: Flytta   : Snabbflytt   : Rotera   : Zoom   : Förhandsvisa   : OK   : Tillbaka
+300009	: Flytta   : Snabbflytt   : OK   : Tillbaka
+300010	: Flytta   : Snabbflytt   : Förhandsvisa   : OK   : Tillbaka
+300011	: Flytta   : Snabbflytt   : Rotera   : Zoom   : OK   : Tillbaka
+300012	: Flytta   : Snabbflytt   : Rotera   : Zoom   : Ta på   : Tillbaka
+300013	: Flytta   : Byt sida   : OK   : Tillbaka
+300014	: Flytta   : Byt sida   : OK   : Tillbaka
+300015	: Flytta   : Byt sida   : OK   : Tillbaka
+300016	: Flytta   : Byt sida   : Tillbaka
+300017	: Hjälp   : Byt flik   : Flytta   : Byt sida   : OK   : Tillbaka
+300018	: Typ av alarm   : Flytta   +/: Snabbflytt   : Provlyssna   : OK   : Tillbaka
+300019	: Hjälp   : Välj/välj bort alla   : Flytta   : Byt sida   : Valmeny   : Välj/välj bort   : OK   : Tillbaka
+300020	: Flytta   : Byt sida   : Tillbaka
+300021	: Hjälp   : Flytta   +/: Snabbflytt   : OK   : Tillbaka
+300022	: Flytta   +/: Snabbflytt   : OK   : Tillbaka
+300023	: Ändra   : Flytta   +/: Snabbflytt   : Provlyssna   : OK   : Tillbaka
+300024	: Byt flik   : Flytta   ＋/: Snabbflytt   : Provlyssna   : OK   : Tillbaka
+300025	: Flytta   +/: Snabbflytt   : OK   : Tillbaka
+300026	: Flytta   +/: Snabbflytt   : OK   : Tillbaka
+300027	: Visa hjälp   : Hjälp   : Byt figur   : Ta foto   : Flytta figur   : Rotera/Zoom   : Axel/Lutning   : Meny   : Återställ läge   : Tillbaka
+300028	: Byt figur   : Flytta   : Flytta menyn   : OK   : Stäng
+300029	: Flytta   : Byt sida   : Provlyssna   : OK   : Tillbaka
+300030	: Byt flik   : Flytta   : Byt sida   : Provlyssna   : OK   : Tillbaka
+300031	: Flytta   : Byt sida   : Provlyssna   /: Flytta kamera   : OK   : Tillbaka
+300032	: Flytta   : OK   : Tillbaka
+300033	: Välj   : Snabbflytt   : OK/Byt färg   : Tillbaka
+300034	: Hjälp   : Flytta   : Ställ in   : Flytta vyn   : Flytta figur   : OK/Tangentbord   : Tillbaka
+300035	: Flytta   : Byt kategori   : Flytta vyn   : Zoom   : Provlyssna   : Byt sida   : OK   : Tillbaka
+300036	: Välj   : Byt sida   : OK   : Tillbaka
+300037	: Flytta   : Byt kategori   : Byt sida   : OK   : Tillbaka
+300038	: Flytta   : Ställ in   : OK   : Tillbaka
+300039	: Flytta   : OK   : Tillbaka
+300040	: Flytta   : OK   : Tillbaka
+300041	: Flytta   : Snabbflytt   : OK   : Tillbaka
+300042	: Flytta   : Snabbflytt   : Visa video   : OK   : Tillbaka
+300043	: Flytta   : Snabbflytt   : Visa video   : OK   : Tillbaka
+300044	: Flytta   : Byt sida   : OK   : Tillbaka
+300045	: Flytta   : Byt sida   : OK   : Tillbaka
+300046	: Flytta   : Snabbflytt   : OK   : Tillbaka
+300047	: Flytta   : Snabbflytt   : Flytta   : Byt sida   : OK   : Tillbaka
+300048	: Läge/Bana   : Flytta   : Snabbflytt   : Redigeringsmeny   : Visa video   : OK   : Tillbaka
+300049	: Flytta   : Snabbflytt   : OK   : Tillbaka
+300050	: Flytta   : Snabbflytt   : OK   : Tillbaka
+300051	: Flytta   : Byt sida   : Ställ in   : OK   : Tillbaka
+300052	: Flytta   : Snabbflytt   : OK   : Tillbaka
+300053	: Hjälp   : Flytta handen   : Baksida   : Rör   : Öppna meny   : Tillbaka
+300054	: Flytta   : OK   : Tillbaka
+300055	: Flytta   : Rotera   : OK   : Tillbaka
+300056	: Flytta   : Rotera   : OK   : Tillbaka
+300057	: Flytta   : OK   : Tillbaka
+300058	: Flytta   : Rotera   : OK   : Tillbaka
+300059	: Byt figur   : Flytta   : Ställ in   : Flytta menyn   : OK   : Stäng
+300060	: Visa meny   : Byt figur   : Flytta   : Ställ in   : Flytta menyn   : Stäng
+300061	: Hjälp   : Byt flik   : Flytta   : Byt sida   : Redigeringsmeny   : OK   : Tillbaka
+300062	: Flytta   : Byt sida   : OK   : Tillbaka
+1000000	Gå tillbaka till huvudmenyn?
+1000001	Gå tillbaka till DIVA Room?
+1000002	Spela handledningen?
+1000003	Välj vilken handledning\ndu vill spela.
+1000004	Spela den här låten?
+1000005	Se videon till\nden här låten?
+1000006	Gå tillbaka till låtvalet?
+1000007	Gå tillbaka till titelskärmen?
+1000008	Gå tillbaka till titelskärmen?\nOsparade data går förlorade.
+1000009	Du lämnar Edit Mode.\nOsparade ändringar går förlorade.\nFortsätta?
+1000010	Gå till stilmenyn?
+1000012	Spela den här låten?
+1000020	Avsluta porträttläget?
+1000021	Lämna fotostudion?
+1000022	Gå till stilmenyn?
+1000023	Återställa läget?
+1000024	Ta bort inställningen?
+1000025	Avsluta minispelet?
+1000026	Spela en gång till?
+1000027	Köpa\n"%s"\nför %d Diva Points?
+1000028	Tack för ditt köp!
+1000029	Du har för få Diva Points!
+1000030	Det finns inga skins\ntill salu just nu.
+1000031	Gå tillbaka till porträttläget?
+1000032	Gå tillbaka till fotostudion?
+1000034	Gå tillbaka till Live Studio?
+1000035	[Utvald låt]\n\nLåtar i regnbågens färger är\n"utvalda". Klara dem för att få\nfler Diva Points än vanligt.\nBonusen delas bara ut en gång!
+1000037	Inga Edits. Går tillbaka\ntill rytmspelets meny.
+1000038	Det finns inga data att redigera.
+1000039	Lägg till som favorit
+1000040	Byt namn
+1000041	Ta bort favorit
+1000042	Ändra ordning
+1000043	Byta namn?
+1000044	Ta bort favoriten?
+1000045	Ändra ordningen?
+1000046	Lägga till som favorit?
+1000047	Tillagd som favorit.
+1000048	Det gick inte att lägga till favoriten.
+1000049	Gå till butiken?
+1000050	Den här modulen kan inte bära föremål.
+1000051	Modulen kan inte användas i DIVA Room.
+1000052	Ta bort alla föremål?
+1000053	Det gick inte att skriva in texten.
+1000054	Gå tillbaka till stilmenyn?
+1000055	Det finns inga data att ladda.
+1000056	Gå tillbaka till redigeringen?
+1000057	Ladda den här favoriten?
+1000058	Ersätta den här favoriten?
+1000059	Andra figurers favoriter\nkan inte laddas.
+1000060	Finns redan som favorit.
+1000061	Ångra ändringarna?
+1000062	Lägga till i paletten?
+1000063	Byt namn på palett
+1000064	Ta bort palett
+1000065	Byta namn på paletten?
+1000066	Ta bort paletten?
+1000067	Skapa nya systemdata för\n"Hatsune Miku: Project DIVA F 2nd"?
+1000068	Spelet kan spara automatiskt.\nVill du slå på autospar?\n\n* Du kan ändra detta senare i menyn Annat.\n* Edit Mode sparar inte automatiskt.
+1000071	För lite plats för videon. Ändra modulerna.
+1000072	Använda den förra modulen?
+1000073	Använda rekommenderad modul?
+1000074	Använda standardmodulen?
+1000075	Ångra ändringarna?
+1000076	Du har inte den här titeln än.
+1000077	Profilen är låst och kan inte tas bort.
+1000078	Ta bort den här profilen?
+1000081	På vissa tv-apparater måste bildens storlek\njusteras. Se till att den röda ramen\nryms på skärmen.\nInställningen finns även i menyn Annat.
+1000082	Se vad som kan låsas upp?
+1000085	Den nya låten "%s"\när nu tillgänglig.
+1000086	Du kan nu spela handledningen "%s".
+1000087	Modulen "%s"\nfinns nu i butiken!
+1000088	Föremålet "%s"\nfinns nu i butiken!
+1000089	Nu kan du besöka DIVA Room: %s.
+1000090	Rumstemat "%s"\nfinns nu i butiken.
+1000091	Möbeln "%s"\nfinns nu i butiken.
+1000092	Rumsföremålet "%s"\nfinns nu i butiken.
+1000093	Presenten "%s"\nfinns nu i butiken.
+1000094	Låten "%s"\nfinns nu i Live Studio.
+1000096	Skinnet "%s"\nfinns nu i butiken.
+1000097	Du har fått titeln\n"%s".
+1000105	Sparat.
+1000110	Systemdata har tagits bort. Cross-Save och\nautospar är avstängda. Spara dina data under\n"Spara" i menyn "Annat"\nför att slå på dem igen.
+1000112	Kan inte spara: de tre platser som krävs\nför systemdata skapades inte.
+1000113	Kontrollerar sparfilen...
+1000114	Spåret hittades inte. Det tas bort ur listan.
+1000118	Ingen sparfil hittades.
+1100009	Tillbaka
+1100048	Dessa data har tagits bort.
+1100049	Spara Edit
+1100050	Ta bort Edit
+1100051	Ta bort
+1100052	Det gick inte att hämta data.
+1100053	(Borttagen)
+1100064	Tar bort Edit...
+1100065	Det gick inte att\nta bort Editen.
+1100067	Editen är\nborttagen.
+1100068	Systemdata måste sparas. Fortsätta?
+1100124	Systemdata sparas. Fortsätta?
+1100138	Ta bort dessa data?
+1100139	Skriva över data?
+1100140	Det gick inte att skriva in texten.
+1100141	Låten är för stor\nför att importeras.
+1100142	För lite utrymme!
+1200000	Kopiera den senaste\npositionen?
+1200001	Återställa\nkamerans vinkel?
+1200002	Animationens inställningar\nändras också.
+1200003	Animationer kan inte tas bort när\nfiguren håller ett instrument.
+1200004	Animationer kan inte kopieras när\nfiguren håller ett instrument.
+1200005	Animationer kan inte flyttas när\nfiguren håller ett instrument.
+1200006	Animationer kan inte ändras när\nfiguren håller ett instrument.
+1200007	Animationer kan inte väljas när\nfiguren håller ett instrument.
+1200008	Välj vart Editen ska kopieras.
+1200009	Editen har laddats.
+1200010	Det gick inte att kopiera.
+1200011	Kopieringen avbröts.
+1200012	Det gick inte att ladda.
+1200013	Laddningen avbröts.
+1200014	Det gick inte att ta bort.
+1200015	Borttagningen avbröts.
+1200016	Ett lösenord är inställt.\nSkriv lösenordet.\nTryck på  för att avbryta\noch gå till menyn.
+1200017	Fel lösenord!\nTryck på  för att avbryta\noch gå till menyn.
+1200018	Fel lösenord!\nGår till redigeringsmenyn.
+1200019	Ett lösenord är inställt.\nSkriv lösenordet.\nTryck på  för att avbryta\noch gå till alternativen.
+1200020	Fel lösenord!\nTryck på  för att avbryta\noch gå till alternativen.
+1200021	Fel lösenord!\nGår till alternativen.
+1200022	Rätt lösenord
+1200023	 startar låten.\nTryck på  i takt:\nefter 30 sekunder visas\ngenomsnittligt BPM.
+1200024	Noterna efter den här takten tas bort\noch realtidsinmatningen startar.\nOm BPM är fel kan låten och noterna\nhamna i otakt.\nObs! Ändringar i realtid kan inte\nångras med "Ångra"\ni redigeringsmenyn.
+1200025	Noterna i slingan tas bort\noch realtidsinmatningen startar.\nOm BPM är fel kan låten och noterna\nhamna i otakt.\nObs! Ändringar i realtid kan inte\nångras med "Ångra"\ni redigeringsmenyn.
+1200026	Ingen plats för\nfler noter.
+1200027	Inga fler Technical Zones\nfår plats. Ta bort en först.
+1200028	En Technical Zone kan inte placeras\nhär: den är för nära en annan.
+1200030	Vissa data har ersatts eftersom de\ndelar som krävs inte har köpts än.
+1200031	Videon får inte plats. Välj\nen annan modul eller scen.
+1200032	Inga data hittades.
+1200033	Slingan är för kort.
+1200034	Ange startpunkten.
+1200035	Ange slutpunkten.
+1200036	Ange området.
+1200037	Ändra längden.
+1200038	Mer låttext får inte plats.
+1200039	Videon är för stor. Gör den mindre.
+1200040	Alla osparade Edit-data\nskrivs över. Fortsätta?
+1200041	Endast befintliga noter\nläggs in. Fortsätta?
+1200042	Ingen slinga är inställd. Tryck på\n för att ställa in den i menyn.
+1200043	Slingan är för kort. Gör den\nminst en fjärdedelsnot lång.
+1200044	Välj redigeringsläge\nDu kan redigera samma saker i båda lägena.
+1200045	Välj ett område och tryck på .
+1200046	Välj ett område\noch tryck på .
+1200052	Miniatyren skrivs\növer. Fortsätta?
+1200053	Miniatyren har skapats. Du ser\nden under "Låtinformation" i\nalternativen.
+1200054	Miniatyren tas bort. Fortsätta?
+1200055	Ange området att redigera.
+1200056	Triolen får inte plats\nhär. Välj en annan plats.
+1200057	Noten kan inte tas bort.\n\nÄndra noterna runt omkring så att\ndet är högst 4 slag mellan noterna\npå länklinjen, och försök igen.
+1200058	Ljudkälla
+1200059	Ingen information om ljudkällan. Skriv\nin den i redigeringens alternativ.
+1200060	Låten i Editen har\nersatts eftersom du inte\nhar spåret som krävs.
+1200061	Verklig längd
+1200062	Samma längd
+1200063	: Sätt in not
+1200064	: Tillbaka
+1300002	Om upplåsningslistan.
+1300003	Om spelet med Edits.
+1300008	Om figurernas önskemål.
+1300010	Om att umgås\nmed figurerna.
+1300016	Om redigeringens\nhuvudskärm.
+1300017	Om enkelt läge.
+1300018	Om Mikudayo.
+1300019	Om stilar.
+1300020	Om att placera figurer.
+1300021	Om animationer.
+1300022	Om kameror.
+1300023	Om noter.
+1300024	Om redigeringens\nalternativ.
+1300026	Om porträtt.
+1300027	Om fotostudion.
+1300028	Om låtvalet.
+1300030	Om Live Studio.
+1400000	Möblera om rummet?
+1400001	Gå till stilmenyn?
+1400002	Se händelser?
+1400003	Välja en present?
+1400004	Se händelselistan?
+1400005	Gå till %s?
+1400006	Använda %s?
+1400007	Gå till butiken?
+1400008	Gå till butiken?
+1400009	Ge bort %s?\nTill: %s
+1400010	Lämna inställningarna för %s?
+1400011	Ändra inställningarna för %s?
+1400012	Vill du spela ett spel?
+1400013	Du är redan i det här rummet.
+1400014	Du kan inte gå in här än.
+1400015	Du kan inte använda prylen än.
+1400016	Ta bort alla golvföremål?
+1400017	Ta bort alla hyllföremål?
+1400018	Ta bort alla väggföremål?
+1400019	Du har redan 22 föremål.\nFler får inte plats.
+1400020	Bilden visas nu på skärmen.
+1400021	Det gick inte att ladda. Välj en\nJPG- eller PNG-bild på 256x256 till\n1920x1080 pixlar, högst 10 MB.
+1400022	Det gick inte att ladda.
+1400023	Uppfylla önskemålet?
+1400024	Det kanske inte är rätt läge för en present...
+1400025	figuren
+1500000	Stänga av tv:n?
+1500001	Ta bort spellistan?
+1500002	Ta bort spåret?
+1500003	Starta uppspelningen?
+1500006	Avbryt
+1500007	För lite utrymme. Gör\nplats i spellistan.
+1600000	Det gick inte att ladda. Välj en\nJPG- eller PNG-bild på 256x256 till\n1920x1080 pixlar, högst 10 MB.
+1600001	Det gick inte att ladda.
+1600002	Välja en ny bakgrund?
+1600004	2D-bilder
+1600005	Återställ bakgrund
+1600006	Det gick inte att spara\nbilden. Frigör lite utrymme.
+1600007	Det gick inte att spara bilden.
+1700000	En annan användares sparfil kan inte användas.
+1700001	För lite ledigt utrymme.
+1700007	Sluta spara?
+1700008	Sluta ladda?
+1700009	Sluta ta bort?
+1700010	Det gick inte att spara.\nSluta spara?
+1700011	Det gick inte att ladda.\nSluta ladda?
+1700012	Det gick inte att ta bort.\nSluta ta bort?
+1700013	Det gick inte att spara\n%s.\nSluta spara?
+1700014	Det gick inte att ladda\n%s.\nSluta ladda?
+1800000	Spelet ska installeras.\nMinst %lldMB ledigt utrymme\nkrävs. Fortsätta?
+1800001	Avbryta installationen?
+1800002	Installationen är klar.
+1800003	Avbryter installationen. Vänta.
+1800004	Installerar. Stäng inte av PlayStation®3.
+1800005	Cirka %d minuter kvar...
+1800006	Cirka %d sekunder kvar...
+1800007	Spelet kunde inte installeras.
+1800008	Spelet är redan installerat.
+2000000	Volym för knappljuden\n\ni rytmspelet.
+2000001	Volym för\n\nbakgrundsmusiken.
+2000002	Volym för ljudeffekter.
+2000006	Anpassa noterna efter\n\ntv:ns fördröjning.
+2000007	Om sången ska höras när\n\ndu missar en not (MISS).
+2000008	Hur känslig scratch är.
+2000009	Hur känslig flick är.
+2000011	Slå på eller av autospar.
+2000012	Spara dina framsteg.
+2000013	★Ladda sparfil
+2000014	★Ta bort sparfil
+2000015	Till titelskärmen.
+2000016	Anpassa noterna efter\n\ntv:ns fördröjning. Gäller\n\nbara spelet med Edits.
+2000017	Ställ in bildens storlek.
+2000018	3D i videor och\n\nLive Studio.
+2000019	Djupet i 3D-bilden.
+2000020	Hur långt 3D-bilden\n\nsticker ut.
+2000021	3D i videor och Live\n\nStudio. Kräver en 3D-tv.
+2000022	Djupet i 3D-bilden.\n\nKräver en 3D-tv.
+2000023	Hur långt 3D-bilden sticker\n\nut. Kräver en 3D-tv.
+2000024	Spelinställningar och låttext:\n\njapansk romaji eller engelska.
+2000025	Ljudinställningar.
+2000026	Skärminställningar.
+2000027	Justera när noterna ska\n\nträffas i rytmspelet.
+2000028	Installera speldata\n\npå PlayStation®3.
+2000030	Ställ in det säkra området.
+2000031	Starta justeringen?
+2000032	Tre noter glider långsamt över skärmen.\n\nTryck på  när var och en når målet.
+2000033	Rytmspelets fördröjning har beräknats. Om du\nträffade alla tre noterna bör det stämma.
+2000034	Justera knapparna
+2000035	Försök igen
+2000036	Använd
+2000037	Volym när Chance\n\nTime lyckas.
+2000038	Styrning av scratch i\n\nrytmspelet. "Spak":\n\nvänster och höger spak.
+2000041	Låttext: engelsk\n\növersättning eller japansk\n\ntext i romaji. Vissa låtar\n\nsaknar översättning.
+2100011	Ta bort alla
+2100012	BAD/MISS räknas som
+2100013	SAFE: ingen energi förloras,
+2100014	men betyget blir
+2100015	"SO CLOSE".
+2100016	När energin når 0 fyller
+2100017	föremålet på den till
+2100018	100 % en gång.
+2100020	Det blir lättare att
+2100021	träffa COOL, GOOD
+2100022	och SAFE.
+2100024	Dubbelnoter och
+2100025	dubbelstjärnor
+2100026	visas inte längre.
+2100028	Dubbelnoter och
+2100029	dubbelstjärnor
+2100030	visas inte längre.
+2100032	☆-noter kan träffas
+2100033	med ///.
+2100036	☆-noter kan träffas
+2100037	med /.
+2100040	Noterna dyker upp
+2100041	senare än vanligt.
+2100044	GOOD och SAFE kostar
+2100045	energi, och mätaren
+2100046	fylls bara till
+2100047	hälften.
+2100048	Noterna rör sig
+2100049	snabbare än vanligt.
+2100052	Noter och mål är
+2100053	mindre än vanligt.
+2100056	Noterna kommer från
+2100057	slumpvisa håll.
+2100060	Tar bort alla valda
+2100061	föremål.
+2200000	Ladda ner Edits\n\nfrån rankingen.
+3000201	Den här menyn visar moduler och föremål\nsom du kan låsa upp i rytmspelet.
+3000202	Villkor "per låt" uppfylls genom att\nspela den valda låten. "Gemensamma"\nvillkor räknas i alla låtar du spelar.
+3000203	Ett vitt namn betyder att föremålet redan är upplåst.\nFör grå namn visas villkoren när du markerar dem.
+3000204	När du låser upp ett föremål ser du\nvillkoren för dem ovanför och under. Uppfyll\ndem för att kunna köpa föremålet i butiken!
+3000301	I menyn för Edits kan du spela alla Edits\nsom du har laddat ner eller skapat. Ta\nbort dem du inte behöver i Edit Mode.
+3000302	Märk en Edit med ett hjärta för att göra den\ntill favorit! Välj en Edit och tryck på .
+3000303	Fliken "Favoriter" visar bara de låtar som du har märkt.
+3000401	Här kan du byta figurernas moduler och\nrytmspelets skin. Titta in i butiken\nockså: där finns massor av kläder!
+3000402	Moduler väljs per figur, och i rollmenyn kan du byta\nplats på figurerna. När de är upplåsta kan du också\nanvända modulerna som rekommenderas för låten!
+3000403	I vissa låtar uppträder gäster. När villkoren\när uppfyllda kan du byta moduler på dem också.
+3000404	Välj moduler och föremål och ha det så\nkul!  återställer stilen. I modulmenyn\nkan du spara och ladda dina favoritstilar.
+3000701	I DIVA Room bor Miku och hennes vänner.
+3000702	Tryck på  för att öppna rummets meny.\nUnder "Inredning" kan du byta rumstema\noch placera möbler och föremål.
+3000703	Vissa föremål i rummet väcker figurens intresse. Listan\növer sådana händelser finns i menyn under "Händelser".
+3000704	Under "Presenter" kan du ge figuren något! Reaktionen\nberor på figuren, vad du ger och hur många gånger.
+3000705	Under "Prylar" finns föremål\nmed särskilda funktioner.
+3000706	En figur på riktigt gott humör kan ha ett önskemål.\nOm en särskild ikon syns ovanför huvudet går du\ntill kontaktläget för att se vad det gäller!
+3000707	När du uppfyller ett önskemål\nväxer vänskapen, så lyssna noga!
+3000801	En figur på riktigt gott humör kan ha ett\nönskemål. Om en särskild ikon syns går du\ntill kontaktläget för att se vad det gäller!
+3000802	När du uppfyller ett önskemål\nväxer vänskapen, så lyssna noga!
+3000901	Under "Inredning" gör du om rummet precis som du vill!\nVälj ett föremål och tryck på  för att placera det!
+3000902	"Byt set" byter alla möbler på en gång.\nUtan möbler går det förstås inte!
+3000903	Välj en plats och tryck på . Du kan också byta\nut och ta bort föremål. Släpp loss fantasin!
+3001101	Ska vi lyssna på lite musik?\nVälj ett spår och spela det!
+3001102	En spellista är ditt eget album. Välj "Ny spellista"\nför att lägga till den i listan till vänster.
+3001103	Välj en spellista med : i menyn kan du redigera\nden, byta namn, ändra ordning eller ta bort den.
+3001104	Välj att redigera och sedan "Lägg till" för att\nlägga till en låt. Det kan vara en låt med video\ni spelet eller en MP3 från systemets lagring.
+3001105	I listan till höger ändrar du ordning och tar\nbort spår. När "Använt" når 100 % får inget\nmer plats. Utrymmet delas av alla spellistor.
+3001106	Lägg till spår och lyssna! Du kan blanda och upprepa.\nSätt "Rum" till "ON" så spelas listan i DIVA Room.
+3001201	Vill du se en video? Välj\nen och spela upp den!
+3001202	Du kan göra spellistor av videor också och se\nfavoriterna om och om igen. Välj "Ny spellista"\nför att lägga till den till vänster.
+3001203	Välj en spellista med : i menyn kan du redigera\nden, byta namn, ändra ordning eller ta bort den.
+3001204	Välj att redigera och sedan "Lägg till" för att\nlägga till en låt från "Hatsune Miku: Project\nDIVA F 2nd". I menyn till höger ändrar du stil,\nbonusscen och ordning eller tar bort låten.
+3001205	"Bonusscen" avgör om bonusscenen ska\nvisas. Alla spellistor tillsammans får\ninte överstiga 100 % uppe till höger.
+3001206	Spela din nya spellista! Du kan blanda och\nupprepa. Modulerna är desamma som i rytmspelet.\nRiktningsknapparna byter låt och START avslutar.
+3001301	Här kan du se bilder och öppningsfilmen i helskärm.
+3001302	Tryck på  för att öppna menyn. Du kan\nvisa bilden på skärmen i rummet eller\nvälja bilder till laddningsskärmarna.
+3001303	 lägger till bilden på laddningsskärmarna eller tar\nbort den. Du kan även visa den på skärmen i DIVA Room.
+3001304	Du kan även visa egna bilder:\nvälj dem från systemets lagring.
+3001305	Bilden ska vara 256x256 till 1920x1080, högst\n10 MB, i JPEG eller PNG. Progressiv JPEG och\nsammanflätad PNG fungerar inte. Tyvärr!
+3001401	Nu ska du skapa en egen Edit till rytmspelet! Du\ngör videon själv och placerar ut knappnoter och ☆.
+3001402	Först grunderna. Välj "Skapa ny" och sedan\nenkelt läge (perfekt för nybörjare!) eller\nnormalt läge (för dig med mer erfarenhet!).
+3001403	Som musik kan du använda en låt från rytmspelet\neller en MP3 från systemets lagring. Titta\nunder flikarna Video Track och MP3.
+3001404	Ställ sedan in BPM och taktart. För\nrytmspelets låtar stämmer värdena redan.\nFör MP3 måste du ställa in dem själv.
+3001405	Välj sedan en scen till videon. Ingen\nfara! BPM, taktart, moduler och scen\nkan ändras senare under redigeringen.
+3001406	Nu moduler och föremål. En Edit kan ha högst tre\nfigurer. Är stilarna klara? Då kan vi börja!
+3001407	Det här är redigeringsskärmen. Den är uppdelad i\nrader med olika inställningar. Upp och ned väljer\nrad, vänster och höger flyttar tidslinjen.
+3001408	På tidslinjen ställer du in figurernas plats,\nanimationer och miner, och styr kameran. Du kan också\nbyta bakgrund och lägga till effekter och text.
+3001409	På raden "Noter" ställer du in rytmspelets noter\noch deras tidpunkt samt Chance Time och\nTechnical Zone. Första takten kan inte ha noter.
+3001410	Under redigeringen kan du förhandsvisa\nvideon, se hela eller provspela. Kontrollera\nofta och ta det steg för steg. Sätt igång!
+3001501	Här ställer du in BPM och taktart! BPM är\nantalet slag per minut, alltså låtens tempo.\nSkriv in det själv eller låt spelet mäta det.
+3001502	För att mäta BPM startar du låten med\n och trycker på  i takt med musiken.
+3001601	I Edit Mode placerar du block och ikoner\npå tidslinjen: de blir videon och noterna.\nVälj en rad till vänster och börja.
+3001602	Upp och ned byter rad, vänster och höger flyttar\ndet röda strecket i tiden. Höger spak zoomar.
+3001603	Zooma ut för att se allt. Då blir blocken grå och kan\ninte väljas. Zooma in igen för att fortsätta redigera.
+3001604	Videon redigeras på raderna för\nfigurer, scen, effekter och låttext.
+3001605	Välj en figurrad (1P, 2P...) för att se\ndetaljerna, till exempel animationer och miner.
+3001606	 öppnar menyn för den valda raden. Välj en ikon eller\nett block för att ändra dess inställningar eller längd.
+3001607	På raden "Noter" skapar du rytmspelets\nschema. "Sätt in noter" bestämmer tiden\noch "Placera noter" platsen på skärmen.
+3001608	Uppe till höger ser du hur mycket plats\nvideon och noterna tar. Gå inte över gränsen!
+3001610	Tryck på  för att förhandsvisa videon.\nIkoner och block tas bort i redigeringsmenyn,\nsom öppnas med . "Ångra" tar tillbaka\nändringar, men var försiktig när du tar bort.
+3001611	Tryck på START på huvudskärmen för\natt öppna alternativen. Där kan du\nspara, byta moduler och provspela.
+3001701	I enkelt läge finns grunderna redan på plats! Flytta det\nröda strecket åt vänster och höger. Tidslinjen har redan\nblock och ikoner, så prova olika animationer och scener.
+3001702	Varje del har en egen meny där du ändrar inställningar,\nblockets längd och mer. Gör videon på ditt eget sätt!
+3001703	På raden "Noter" skapar du rytmspelets\nschema. "Sätt in noter" och "Placera noter"\nbestämmer när och var noterna visas.
+3001704	När du fått in vanan kan du välja vilka rader som ska\nvisas i alternativen. Gör nu en fantastisk video!
+3001801	Modulen Mikudayo är ett specialfall. Hennes\nföremål kan inte ändras och hon kan inte\nhålla något. Välj en annan modul i stilmenyn.
+3001901	Här tar du på och av föremål som hattar och glasögon.\nDet finns föremål för huvud, ansikte, bröst och rygg.
+3001902	Figurens stil väljs under "Stil" i alternativen.\nStäll först in modulerna på stilraden, annars\nsyns de inte i förhandsvisningen.
+3002001	Den här raden bestämmer var figuren står,\nhur högt upp och åt vilket håll den tittar.
+3002002	Ange start- och slutposition för att flytta\nfiguren. Om de är likadana står figuren still.
+3002101	Välj en animation i listan för att röra\nfiguren. Du kan ställa in hastighet och\nstartpunkt och slå på eller av övergångar.
+3002201	Här ställer du in kamerans plats och fokus, och\nunder "Ställ in" dess bana. Kameran följer\npunkterna i blocket. Ett block kan ha sex punkter.
+3002301	Tryck två gånger på en knapp för en dubbelnot. Håll den\noch tryck en riktning för en lång not. Höger spak sätter\nin en ☆-not, som också kan vara dubbel eller länkad.
+3002302	"Läge" bestämmer var noten är. För att\nställa in dess bana väljer du "Bana" och\ntrycker på : då kan du välja en som passar.
+3002401	I alternativen kan du provspela och spara din\nEdit. Där finns många andra inställningar också.
+3002402	Under "Visa tidslinje" kan du dölja rader\nsom du inte använder på huvudskärmen. Då\nblir det lättare att redigera.
+3002403	Under "Låtinformation" skriver du titel,\nskapare och kommentar och ändrar svårighet.\nSkaparen syns i spelet med Edits och på nätet.
+3002404	Under "Lösenord" ser du ditt lösenord. När du\ndelar en Edit kan ingen ändra den utan lösenordet.
+3002405	Lösenordet sätts automatiskt, men\ndet går att spela Editen utan det.
+3002406	"Importera musikdata" hämtar noterna från\nen annan Edit som du har laddat ner.
+3002407	Edits sparas INTE automatiskt! Spara innan du\navslutar, annars försvinner allt! Kom ihåg det!
+3002701	Dags för fotografering! Flytta figurerna\nmed riktningsknapparna, rotera med höger\nspak och zooma med vänster.  byter figur.
+3002702	Tryck på  för att öppna menyn. Under posen\nväljer du pose, min och mer. När allt är klart\ntar  fotot. Favoritinställningar kan sparas!
+3002703	Under bildinställningarna byter du bakgrund.\nDet kan vara en bild från spelet eller en\nfil från lagringen i PlayStation®3.
+3002704	Bilden ska vara 256x256 till 1920x1080, högst\n10 MB, i JPEG eller PNG. Progressiv JPEG och\nsammanflätad PNG fungerar inte. Tyvärr!
+3002705	För att ladda en bild krävs minst 16 MB\nledigt utrymme på PlayStation®3, okej?
+3100101	Välkommen till rytmspelet! Här är grunderna! Välj\nen låt och svårighet i listan. Under "Stil" väljer\ndu figurernas moduler och spelplanens skin!
+3100103	Klappa figuren på huvudet så växer hjärtballongen,\nmen låt den inte spricka! Om den spricker eller om\ndu rör vid fel ställe blir figuren arg. Se upp!
+3100104	Om du gör det bra kan figuren hamna i\n"Fever"! Att peta är oftast ingen bra\nidé, men under Fever är allt tillåtet!
+3100105	Under Fever spricker inte hjärtballongen,\nså peta på tills tiden är slut! Öva på\nkontakten och bli vän med alla!
+3101101	Välkommen till rytmspelet! Här är grunderna! Välj\nen låt och svårighet i listan. Under "Stil" väljer\ndu figurernas moduler och spelplanens skin!
+3101102	Ett viktigt tips! Vissa tv-apparater visar bilden med\nfördröjning, och då måste knapparnas tidpunkt\njusteras. Om något känns fel, prova att ställa in det.
+3101103	Öppna pausmenyn i rytmspelet, välj "Alternativ"\noch sedan "Justera knapparna". Samma sak finns i\nspelalternativen i menyn Annat, från huvudmenyn.
+3101104	Tryck på  i DIVA Room för att gå till\nkontaktläget! Där ser du figuren på nära håll.\nVänster spak flyttar handen och  rör vid figuren.
+3101105	Klappa figuren på huvudet så växer hjärtballongen,\nmen låt den inte spricka! Om den spricker eller om\ndu rör vid fel ställe blir figuren arg. Se upp!
+3101106	Om du gör det bra kan figuren hamna i\n"Fever"! Att peta är oftast ingen bra\nidé, men under Fever är allt tillåtet!
+3101107	Under Fever spricker inte hjärtballongen,\nså peta på tills tiden är slut! Öva på\nkontakten och bli vän med alla!
+3101108	Se dina favoriter på konsert! Välj ett spår\ni listan. Du kan också göra en spellista\noch byta figurernas moduler i stilmenyn.
+3101109	Vifta med ljusstavarna med höger\nspak och få fart på publiken!
+3101110	 och  byter kamera och riktningsknapparna flyttar\nfokus. Vänster spak flyttar kameran, och  och  zoomar.
+3101111	Ställ kamerorna på auto så byts de av sig själva.\nObs! I det läget kan du inte flytta kameran med\nvänster spak eller ändra fokus med knapparna.
+3101112	Ett särskilt tips som bara finns här! Gör en\ndubbelflick på den sista ☆-noten i Chance\nTime för att se videon utan bonusscenen!
+3110101	I "Hatsune Miku: Project DIVA F 2nd" kan de flesta\nlåtar ha engelsk text! Det är lätt att slå på den.
+3110102	Öppna "Annat" i huvudmenyn och sätt "Låttext"\ntill "English". Texten visas även i Live Studio.
+3110106	Den översatta texten finns även i Live Studio! Öppna\nmenyn "Annat" och sätt "Låttext" till "English".
+6000000	Ja
+6000001	Nej
+6000010	Visa
+6000011	Dölj
+6000012	Inställningar
+6000013	Ändra längd
+6000014	Avsluta
+6000015	Manuellt
+6000016	Mallar
+6000017	Inget
+6000018	Svårighet
+6000020	Skriv text
+6000021	Välj palett
+6000022	Välj läpprörelse
+6000023	Välj hand
+6000024	Välj min
+6000025	Byt effekt
+6000026	Byt toning
+6000027	INGET NAMN
+6000028	Skriv en kommentar.
+6000029	INGA DATA
+6000030	Skriv lösenord
+6000031	Du kan skriva en kommentar.
+6000032	Ställ in Chance Time
+6000033	Ställ in Technical Zone
+6010000	Alternativ
+6010001	Andra menyer
+6010002	Knappljud
+6010003	Musik
+6010004	Ljudeffekter
+6010005	Stjärnstyrning
+6010006	Justera knapparna
+6010007	Sång vid miss
+6010008	Autospar
+6010009	Spara
+6010010	★Ladda sparfil
+6010011	★Ta bort sparfil
+6010012	Till titelskärmen
+6010013	Alternativ 1
+6010014	Alternativ 2
+6010015	Justering för Edits
+6010016	Skärmstorlek
+6010018	3D-djup
+6010019	3D-utskjutning
+6010020	Installera spelet
+6010021	Musikvolym
+6010022	Knappvolym
+6010023	Effektvolym
+6010024	Justera knapparna
+6010025	Justering för Edits
+6010026	Ställ in 3D-djup
+6010027	Ställ in 3D-utskjutning
+6010028	Volym i Chance Time
+6010029	Scratchkänslighet
+6010030	Återställ 3D
+6010031	Skärm
+6010033	Båda
+6010034	Utan sång
+6010035	Med sång
+6010036	Låg
+6010037	Med.
+6010038	Hög
+6010039	Spelalternativ
+6010040	Ljudalternativ
+6010041	Tv-alternativ
+6010042	Enkel justering
+6010043	Edits från förra spelet
+6010047	Justera igen
+6010048	Använd
+6010049	Spak
+6010050	Auto
+6010051	Manuellt
+6010052	Flickkänslighet
+6010053	Säkert område
+6010054	Guide
+6010055	Rytmspel
+6010056	Huvudmeny
+6010057	Låttext
+6010058	Japansk romaji
+6020000	Mikus rum
+6020001	Rins rum
+6020002	Lens rum
+6020003	Lukas rum
+6020004	Kaitos rum
+6020005	Meikos rum
+6020006	Gästrum
+6020007	(Du är här)
+6020008	Inredning
+6020009	Stil
+6020010	Händelser
+6020011	Presenter
+6020012	Prylar
+6020013	Händelselista
+6020014	Vänskap
+6020015	Byt rum
+6020016	Väckarklocka
+6020017	Äggklocka
+6020018	Jukebox
+6020019	Tv
+6020020	Konsol
+6020021	Galleri
+6020022	Rumsteman
+6020023	Möbler
+6020024	Tillbehör
+6020025	Butik
+6020026	Bord
+6020027	Stolar
+6020028	Hyllor
+6020029	Sängar
+6020030	Möbelset
+6020031	Skärmar
+6020032	För golvet
+6020033	För hyllan
+6020034	För väggen
+6020035	Ändra
+6020036	Presenter - mat
+6020037	Presenter - annat
+6020038	Butik
+6020039	: vänskapen är nu nivå 1.
+6020040	: vänskapen är nu nivå 2.
+6020041	: vänskapen är nu nivå 3.
+6020042	: vänskapen är nu nivå 4.
+6020043	: vänskapen är nu nivå 5.
+6020044	: vänskapen är på topp!
+6020045	Du har inte sett den\nhär händelsen än.
+6020046	Byt set
+6020047	Elektronisk
+6020048	Klocka
+6020049	Fågelsång
+6020050	Placera föremål
+6030000	Välj spellista
+6030001	Ny spellista
+6030002	Lägg till
+6030003	Spellista
+6030004	Spellistans namn
+6030005	Använt
+6030006	Ordning
+6030007	Bonusscen
+6030008	Ta bort
+6030009	På skärmen i rummet
+6030010	Ta bort ur rummet
+6030011	Välj alla
+6030012	Återställ bilder
+6030013	Laddningsskärm
+6030014	Ta bort ur rummet
+6030015	Egen bild
+6030016	Återställ skärmen
+6030024	Detaljer
+6030025	Ta bort
+6030027	Storlek
+6040001	Blanda
+6050000	Stilmeny
+6050002	Blanda
+6050003	Inget
+6050004	Ändra
+6050005	Välj roller
+6050006	Video
+6050007	Ladda favorit
+6050008	Ändra favorit
+6050009	Ångra ändringar
+6050010	Modul
+6050011	Huvud
+6050012	Ansikte
+6050013	Bröst
+6050014	Tillbaka
+6050015	Välj stil
+6050016	Butik
+6050017	Figur
+6050018	Ta av
+6050019	Förra modulen
+6050020	Rekommenderat
+6050021	Standard
+6050022	Skin
+6050023	Stil %02d
+6050024	Stil
+6050025	Ge stilen ett namn.
+6060000	Statistik
+6060001	Per låt
+6060002	Titlar
+6060003	Min profil
+6060005	Kön
+6060006	Man
+6060007	Kvinna
+6060008	Hemligt
+6060009	Rekordmeny
+6060011	Födelsedag
+6060015	Titel
+6060016	Skriv text
+6060017	Favoritlåt
+6060018	Modul
+6060019	Figur
+6060020	Låst
+6060021	Låst
+6060023	Ta bort
+6060024	Profil
+6060025	Profillista
+6060026	Skriv kommentar
+6060027	Smeknamn
+6060028	Kommentar
+6060029	Välj favoritlåt
+6070000	Moduler/Föremål
+6070001	Presenter
+6070002	Rumsföremål
+6070003	För huvudet
+6070004	För ansiktet
+6070005	För bröstet
+6070006	För ryggen
+6080001	Skapa
+6080004	Förbereder\nsystemdata.
+6080008	Svårighet:
+6080010	(Tomt)
+6080011	Platsen är tom. Det går inte att ladda.\n Spara här om du startar ett nytt spel.
+6080012	Systemdata
+6080019	Systemdata%d
+6090000	Knapp
+6090001	Lång
+6090002	Dubbel
+6090005	Länkad
+6090007	Som knapp
+6090008	Som scratch
+6090009	Som flick
+6099000	Hjälpföremål
+6099001	Knappljud
+6099002	Start
+6100000	Till spelet
+6100001	Till videon
+6100002	Till låtvalet
+6100003	Till spellistan
+6100004	Till redigeringen
+6100005	Försök igen
+6100006	Alternativ
+6100007	3D-inställningar
+6100008	Tillbaka
+6110000	Skin
+11000000	Öppningsfilm
+11001001	Öppningsfilm
+11050027	Bakgrund
+11050030	Rum
+30000000	Visa skugga
+30000001	Välj animation
+30000002	Ställ in animation
+30000003	Välj scen
+30000004	Alla miner
+30000005	Miner 1
+30000006	Miner 2
+30000007	Välj palett
+30000008	Z-axel
+30000009	BPM och taktart
+30000010	Mät BPM
+30000011	Första scen
+30000012	Välj 2D-bild
+30000013	Redigeringsmeny
+30000014	Stil
+30000015	Ställ in blick
+30000016	Visa modell
+30000017	Ställ in ögonlock
+30000018	Byt färg
+30000019	Alla animationer
+30000020	Vardag
+30000021	Föremål
+30000022	Rörelser
+30000023	Drama
+30000024	Dans A
+30000025	Dans B
+30000026	Enstaka danser
+30000027	Instrument
+30000028	Alla kameror
+30000029	Fast kamera
+30000030	Zoomkamera
+30000031	Glidande kamera
+30000032	Följande kamera
+30000033	Figurkamera
+30000034	Roterande kamera
+30000035	Krankamera
+30000036	Kamerainställningar
+30000037	Alla bakgrunder
+30000038	Scen 1
+30000039	Scen 2
+30000040	Scen 3
+30000041	2D-bilder 1
+30000042	2D-bilder 2
+30000043	2D-bilder 3
+30000044	2D-bilder 4
+30000045	2D-bilder 5
+30000046	Sceninställningar
+30000047	Välj effekt
+30000048	Kategori 1
+30000049	Kategori 2
+30000050	Kategori 3
+30000051	Kategori 4
+30000052	Alla lägen
+30000053	Fasta lägen
+30000054	Rörliga lägen
+30000055	Välj föremål
+30000056	För vänster hand
+30000057	För höger hand
+30000058	För båda händerna
+30000059	Instrument
+30000060	Visa modell
+30000061	Figurens läge
+30000062	Ställ in min
+30000063	Välj ansiktseffekt
+30000064	Blick
+30000065	Ställ in blinkning
+30000066	Vänster hands pose
+30000067	Höger hands pose
+30000068	Vänster hand
+30000069	Höger hand
+30000070	Välj munform
+30000071	Munform
+30000072	Ställ in rytm
+30000073	Ställ in BPM
+30000074	Ställ in taktart
+30000075	Ställ in noter
+30000076	Noter: sätt in
+30000077	Inmatningssätt
+30000078	Redigeringsmeny
+30000079	Sätt in markörer
+30000080	Låtens början
+30000081	Låtens slut
+30000082	Placera markör
+30000083	Ställ in Chance Time
+30000084	Ställ in Technical Zone
+30000085	Lägg till i palett
+30000086	Ändra palett
+30000087	Ställ in effekt
+30000088	Ställ in toning
+30000089	Visa stil
+30000090	Alla toningar
+30000091	Tona in
+30000092	Tona ut
+30001000	Behåll och gå tillbaka
+30001001	Nedre linjen (Vänster → Höger)
+30001002	Nedre linjen (Höger → Vänster)
+30001003	Övre linjen (Vänster → Höger)
+30001004	Övre linjen (Höger → Vänster)
+30001005	Fram och tillbaka (Från nedre vänster)
+30001006	Fram och tillbaka (Från nedre höger)
+30001007	2x fram och tillbaka (Från nedre vänster)
+30001008	2x fram och tillbaka (Från nedre höger)
+30001009	Lodrät linje (Från övre vänster)
+30001010	Lodrät linje (Från övre höger)
+30001011	Båge uppåt (Vänster → Höger)
+30001012	Båge uppåt (Höger → Vänster)
+30001013	Båge nedåt (Vänster → Höger)
+30001014	Båge nedåt (Höger → Vänster)
+30001015	Parallellogram 1 (Medurs)
+30001016	Parallellogram 1 (Moturs)
+30001017	Parallellogram 2 (Medurs)
+30001018	Parallellogram 2 (Moturs)
+30001019	Triangel (Medurs)
+30001020	Triangel (Moturs)
+30001021	Liten cirkel (Medurs)
+30001022	Liten cirkel (Moturs)
+30001023	Stor cirkel (Medurs)
+30001024	Stor cirkel (Moturs)
+30002001	Sätt in noter
+30002002	Placera noter
+30002003	Normal inmatning
+30002004	Trioler
+30002005	Realtid
+30002006	För att sätta in en scratch
+30002007	rör du den här knappen.
+30002008	Placera noter
+30002009	på tidslinjen.
+30002010	Fjärdedelstriol
+30002011	Åttondelstriol
+30002012	Gränsen för\ntrioler är nådd.
+30002013	: ange
+30002014	triolens område.
+30002015	Från början
+30002016	Härifrån
+30002017	Bara i slingan
+30002018	Läge
+30002019	Bana
+30002020	Mallar
+30002021	Välj mall
+30002022	Använd mall
+30003001	Ange området för
+30003002	denna Chance Time.
+30003003	Ange området för
+30003004	denna Technical Zone.
+30003005	Ställ in BPM
+30003006	Ställ in taktart
+30003008	Taktart
+30003009	Gränsen för BPM är nådd.
+30003010	Gränsen för taktart är nådd.
+30003011	Videons slut
+30003012	Låtens början
+30003013	Placera markör
+30003014	Låtens början
+30003015	Gränsen för\nmarkörer är nådd.
+30003016	 placerar en markör.
+30003017	 - tillbaka.
+30003018	 skapar miniatyren.
+31000000	Ställ in slinga
+31000001	Flytta
+31000002	Kopiera
+31000003	Skapa miniatyr
+31000004	Ta bort
+31000005	Lägg till i palett
+31000006	Ändra palett
+31000007	Blockfärg
+31000008	Rutnät på/av
+31000009	Förra markören
+31000010	Nästa markör
+31000011	Ångra
+31000012	Försök igen
+31000013	Flytta
+31000014	Vänd lodrätt
+31000015	Vänd vågrätt
+31000016	Flytta område
+31000017	Kopiera område
+31000018	Ta bort område
+31000101	Skapa ny
+31000102	Ladda
+31000103	Ta bort
+31000104	Duplicera
+31000105	Guide
+31000106	Välj redigeringsläge
+31000107	Du kan redigera samma saker i båda lägena.
+31000108	Enkelt läge
+31000109	Normalt läge
+31000110	Ladda exempel-Edit
+31000111	Edits från förra spelet
+32000000	Animation
+32000001	Effekt
+32000002	Scen
+32000003	Hastighet
+32000004	Övergång
+32000005	Övergångstid
+32000006	Startpunkt
+32000007	Figurens läge
+32000008	Blinkning
+32000009	Ögonöppning
+32000010	Blinkning på
+32000011	Blinkning av
+32000012	Stäng
+32000013	Munform
+32000014	Handform
+32000015	Blickriktning
+32000016	Ansiktseffekter
+32000017	Föremål
+32000018	Min
+32000019	I sidled
+32000020	I höjdled
+32000021	Djup
+32000022	Vridning
+32000023	Riktning
+32000024	Kameraläge      Läge X
+32000025	                Läge Y
+32000026	                Läge Z
+32000027	Riktning        Läge X
+32000028	                Läge Y
+32000029	                Läge Z
+32000030	Inget
+32000032	Blick
+32000035	Animationsläge
+32000036	Video
+32000037	Lägen
+32000038	Toning
+32000039	Toningsläge
+32000040	Sceninställningar
+33000000	Huvudskärm
+33000001	Figur
+33000002	Figur: Visa modell
+33000003	Figur: Visa stil
+33000004	Figur: Visa skugga
+33000005	Figur: Placering
+33000006	Figur: Animation
+33000007	Figur: Min
+33000008	Figur: Ansiktseffekt
+33000009	Figur: Blick
+33000010	Figur: Blinkning
+33000011	Figur: Höger hand
+33000012	Figur: Vänster hand
+33000013	Figur: Munform
+33000014	Figur: Föremål
+33000015	Scen
+33000016	Kamera
+33000017	Effekt
+33000018	Toning
+33000019	Låttext
+33000020	Rytm
+33000021	Noter
+33000022	Noter: sätt in
+33000023	Noter: Sätt in: Normal
+33000024	Noter: Sätt in: Realtid
+33000025	Noter: Sätt in: Trioler
+34000000	Från början
+34000001	Provspela
+34000002	Från förra takten
+34000003	Titta
+34000004	Titta från början
+34000005	Från förra takten
+34000006	Ladda
+34000007	Spara
+34000008	Importera musikdata
+34000009	Visa tidslinje
+34000010	Visa tid/takt automatiskt
+34000011	Visa tid
+34000012	Visa takt
+34000013	Namn på min palett
+34000014	Skriv text
+34000015	Låttitel
+34000016	Skapad av
+34000017	Ljudkälla
+34000018	Skriv kommentar
+34000019	Byt svårighet
+34000020	Lösenord
+34000021	Stil
+34000022	Figurernas längd på/av
+34000023	Helskärm på/av
+34000024	Låtinformation
+34000025	Effektinställningar
+34000026	Rutnätsinställningar
+34000027	Avsluta redigering
+34000028	Knappljud
+34000029	Scratchljud
+34000030	Flickljud
+34000031	Provspela din Edit.
+34000032	"Från förra takten"
+34000033	börjar från förra takten.
+34000035	SELECT slår på och av
+34000036	visningen av tid/takt.
+34000037	Se din Edit.
+34000038	"Från förra takten"
+34000039	spelar upp Editen
+34000040	från förra takten.
+34000041	SELECT slår på och av
+34000042	visningen av tid/takt.
+34000043	Välj vad som visas
+34000044	på tidslinjen.
+34000045	Dölj rader som är klara
+34000046	för att få ordning.
+34000047	Nuvarande inställningar
+34000048	Knappljud
+34000049	Scratchljud
+34000050	Flickljud
+34000051	Importera musikdata
+34000052	Hämtar noter och annat
+34000053	från en annan Edit.
+34000054	("Ångra" tar sedan inte
+34000055	tillbaka den
+34000056	förra Editen)
+34000057	Lösenord
+34000058	Visa/ändra lösenord.
+34000059	Låtinformation
+34000060	Titel
+34000061	Skapare
+34000062	Ljudkälla
+34000063	Notis
+34000064	Miniatyr
+34000065	Sparar en Edit.
+34000066	Laddar en Edit.
+34000067	Avslutar Edit Mode.
+34000068	Ändra lösenord
+34000069	Knapp
+34000070	Lång
+34000071	Dubbel
+34000072	Scratch
+34000073	Länkad
+34000074	D-stjärna
+34000075	Inget
+34000076	Som knapp
+34000077	Som scratch
+34000078	Ja
+34000079	Flick
+34000080	Som flick
+34000081	Ställ in skin
+35000000	Markör
+35000002	Visa modell
+35000003	Visa stil
+35000004	Visa skugga
+35000005	Figurens läge
+35000006	1P Animation
+35000007	1P Föremål
+35000008	1P Min
+35000009	1P Ansiktseffekt
+35000010	1P Vänster hand
+35000011	1P Höger hand
+35000012	1P Blick
+35000013	1P Blinkning
+35000014	1P Läppar
+35000016	Visa modell
+35000017	Visa stil
+35000018	Visa skugga
+35000019	Figurens läge
+35000020	2P Animation
+35000021	2P Föremål
+35000022	2P Min
+35000023	2P Ansiktseffekt
+35000024	2P Vänster hand
+35000025	2P Höger hand
+35000026	2P Blick
+35000027	2P Blinkning
+35000028	2P Läppar
+35000030	Visa modell
+35000031	Visa stil
+35000032	Visa skugga
+35000033	Figurens läge
+35000034	3P Animation
+35000035	3P Föremål
+35000036	3P Min
+35000037	3P Ansiktseffekt
+35000038	3P Vänster hand
+35000039	3P Höger hand
+35000040	3P Blick
+35000041	3P Blinkning
+35000042	3P Läppar
+35000043	Scen
+35000044	Kamera
+35000045	Toning
+35000046	Effekt
+35000047	Låttext
+35000048	Rytm
+35000049	Noter
+35000052	Blinkning
+35000053	Visa stil
+35000054	Föremål
+35000055	Blick
+35000056	Animation
+35000057	Läpprörelse
+35000058	Figurens läge
+35000059	Visa skugga
+35000060	Ansiktseffekter
+35000061	Visa modell
+35000062	Min
+35000100	▼Figur
+35000101	▲Figur
+36000000	Visa
+36000001	Övergångstid
+36000002	Visa modell
+36000003	Hastighet
+36000004	Startpunkt
+36000005	Övergång
+36000006	Öppna/stäng
+36000007	Blinkning
+36000008	I sidled
+36000009	I höjdled
+36000010	Djup
+36000011	Vridning
+36000012	Figurernas cirkel
+36000013	Ändra punkt
+36000014	Ta bort punkt
+36000015	Lägg till punkt
+36000016	Välj plats för\nden nya punkten.
+36000017	Välj en punkt.
+36000018	Kamerans bana
+36000019	Acceleration
+36000020	Jämn
+36000021	Mjuk
+36000022	Kamerans lutning
+36000023	Kopiera senaste läge
+36000024	Bildeffekter
+36000025	Återställ vinkel
+36000026	Kurva
+36000027	Rak
+36000028	STANDARD
+36000029	Mönster A
+36000030	Mönster B
+36000031	Mönster C
+36000032	Mönster D
+36000033	Kamera
+36000034	Fokus
+36000035	Fokus på figur
+36000036	Figur i fokus
+36000037	Fokus
+36000101	Startpunkt
+36000102	[Fast] Fram/Nära
+36000103	[Fast] Fram/Mellan
+36000104	[Fast] Fram/Långt
+36000105	[Fast] Höger/Nära
+36000106	[Fast] Höger/Mellan
+36000107	[Fast] Höger/Långt
+36000108	[Fast] Vänster/Nära
+36000109	[Fast] Vänster/Mellan
+36000110	[Fast] Vänster/Långt
+36000111	[Zoom] Fram/Långt → Nära
+36000112	[Zoom] Fram/Nära → Långt
+36000113	[Zoom] Höger/Långt → Nära
+36000114	[Zoom] Höger/Nära → Långt
+36000115	[Zoom] Vänster/Långt → Nära
+36000116	[Zoom] Vänster/Nära → Långt
+36000117	[Glid] Höger → Vänster / Nära
+36000118	[Glid] Vänster → Höger / Nära
+36000119	[Glid] Höger → Vänster / Långt
+36000120	[Glid] Vänster → Höger / Långt
+36000121	[Följ] Höger → Vänster
+36000122	[Följ] Vänster → Höger
+36000123	[Följ] Upp → Ned
+36000124	[Följ] Ned → Upp
+36000125	[Figur] Skärm höger → Figur
+36000126	[Figur] Skärm vänster → Figur
+36000127	[Figur] Skärm upptill → Figur
+36000128	[Figur] Figur → Skärm upptill
+36000129	[Figur] Skärm höger → Ansikte
+36000130	[Figur] Skärm vänster → Ansikte
+36000131	[Figur] Ansikte → Skärm vänster
+36000132	[Figur] Ansikte → Skärm höger
+36000133	[Figur] Skärm nedtill → Ansikte
+36000134	[Figur] Skärm upptill → Ansikte
+36000135	[Figur] Ansikte → Skärm upptill
+36000136	[Figur] Ansikte → Skärm nedtill
+36000137	[Rotera] Höger → Mitten/Nära → Vänster/Låg
+36000138	[Rotera] Höger → Mitten/Nära → Vänster/Mellan
+36000139	[Rotera] Höger → Mitten/Nära → Vänster/Hög
+36000140	[Rotera] Vänster → Mitten/Nära → Höger/Låg
+36000141	[Rotera] Vänster → Mitten/Nära → Höger/Mellan
+36000142	[Rotera] Vänster → Mitten/Nära → Höger/Hög
+36000143	[Rotera] Höger → Mitten → Vänster/Låg
+36000144	[Rotera] Höger → Mitten → Vänster/Mellan
+36000145	[Rotera] Höger → Mitten → Vänster/Hög
+36000146	[Rotera] Vänster → Mitten → Höger/Låg
+36000147	[Rotera] Vänster → Mitten → Höger/Mellan
+36000148	[Rotera] Vänster → Mitten → Höger/Hög
+36000149	[Helvarv] Höger → Helvarv/Nära
+36000150	[Helvarv] Höger → Helvarv/Mellan
+36000151	[Helvarv] Höger → Helvarv/Långt
+36000152	[Helvarv] Vänster → Helvarv/Nära
+36000153	[Helvarv] Vänster → Helvarv/Mellan
+36000154	[Helvarv] Vänster → Helvarv/Långt
+36000155	[Kran] Nära/Ned → Upp
+36000156	[Kran] Nära/Upp → Ned
+36000157	[Kran] Långt/Ned → Upp
+36000158	[Kran] Långt/Upp → Ned
+36000159	[Kran] Skärm upptill → Nära
+36000160	[Kran] Nära → Långt → Upp
+36000161	[Sned kran] Nere vänster → Nära → Uppe höger
+36000162	[Sned kran] Uppe höger → Nära → Nere vänster
+36000163	[Sned kran] Nere höger → Nära → Uppe vänster
+36000164	[Sned kran] Uppe vänster → Nära → Nere höger
+36000165	[Sned kran] Nere vänster → Uppe höger
+36000166	[Sned kran] Uppe höger → Nere vänster
+36000167	[Sned kran] Nere höger → Uppe vänster
+36000168	[Sned kran] Uppe vänster → Nere höger
+36000201	Rodnad 1
+36000202	Rodnad 2
+36000203	Rodnad 3
+36000204	Rodnad 4
+36000205	Tårar 1
+36000206	Tårar 2
+36000207	Dyster
+36000208	Ilska
+36000209	Svettdroppe 1
+36000210	Svettdroppe 2
+36000211	Glimt (vänster öga)
+36000212	Glimt (tänder)
+36000213	Flod av tårar
+36000214	Glimt (höger öga)
+36000215	Reserv
+36000216	Ansikte
+36000217	Bröst
+36000218	Midja
+36000219	Huvud
+36000220	Tillbaka
+36000222	Hastighet
+36000223	Ställ in slinga
+36000224	Ta bort slinga
+36000225	Mer låttext får inte plats.
+36000226	Läge och vinkel ihop
+36000227	Endast läge
+36000228	Endast vinkel
+36000229	Vit: Tona in
+36000230	Vit: Tona ut
+36000231	Svart: Tona in
+36000232	Svart: Tona ut
+36000233	Tona in    Vit
+36000234	Tona in    Svart
+36000235	Tona in    Röd
+36000236	Tona in    Grön
+36000237	Tona in    Blå
+36000238	Tona in    Gul
+36000239	Tona in    Rosa
+36000240	Tona in    Turkos
+36000241	Tona in    Orange
+36000242	Tona in    Lila
+36000243	Tona ut   Vit
+36000244	Tona ut   Svart
+36000245	Tona ut   Röd
+36000246	Tona ut   Grön
+36000247	Tona ut   Blå
+36000248	Tona ut   Gul
+36000249	Tona ut   Rosa
+36000250	Tona ut   Turkos
+36000251	Tona ut   Orange
+36000252	Tona ut   Lila
+36000253	Speltid
+36000254	Startpunkt
+36000255	Startpunkt
+36000256	Effektens läge
+36000301	Mitten
+36000302	Mitten höger
+36000303	Mitten vänster
+36000304	Höger
+36000305	Vänster
+36000306	Fram mitten
+36000307	Fram mitten höger
+36000308	Fram mitten vänster
+36000309	Fram höger
+36000310	Fram vänster
+36000311	Bak mitten
+36000312	Bak mitten höger
+36000313	Bak mitten vänster
+36000314	Bak höger
+36000315	Bak vänster
+36000316	Längst bak mitten
+36000317	Längst fram mitten
+36000318	Längst höger
+36000319	Längst vänster
+36000320	Bak mitten → Mitten
+36000321	Bak mitten → Längst fram mitten
+36000322	Mitten → Längst fram mitten
+36000323	Längst fram mitten → Mitten
+36000324	Höger → Vänster
+36000325	Vänster → Höger
+36000326	Mitten höger → Mitten vänster
+36000327	Mitten vänster → Mitten höger
+36000328	Höger → Mitten
+36000329	Vänster → Mitten
+36000330	Mitten höger → Mitten
+36000331	Mitten vänster → Mitten
+36000332	Höger → Mitten höger
+36000333	Vänster → Mitten vänster
+36000334	Längst bak mitten → Längst höger
+36000335	Längst bak mitten → Längst vänster
+36000336	Längst höger → Längst fram mitten
+36000337	Längst vänster → Längst fram mitten
+36000338	Längst fram mitten → Längst höger
+36000339	Längst fram mitten → Längst vänster
+36000340	Längst höger → Längst bak mitten
+36000341	Längst vänster → Längst bak mitten
+36000342	Mitten → Mitten höger
+36000343	Mitten → Mitten vänster
+36000344	Bak mitten → Mitten höger
+36000345	Bak mitten → Mitten vänster
+36000346	Längst bak mitten → Höger
+36000347	Längst bak mitten → Vänster
+36000348	Bak höger → Fram höger
+36000349	Bak vänster → Fram vänster
+36000350	Fram höger → Bak höger
+36000351	Fram vänster → Bak vänster
+36000352	Bak mitten → Höger
+36000353	Bak mitten → Vänster
+36000354	Höger → Fram mitten
+36000355	Vänster → Fram mitten
+36000401	Ange start
+36000402	Ange slut
+36000403	Kopiera senaste läge
+36000501	Retro
+36000502	Direktbild
+36000503	Mjuk
+36000504	Livfull
+36000505	Kontrast
+36000506	Mörk
+36000507	Ljus
+36000508	Film (röd)
+36000509	Film (blå)
+36000510	Svartvit
+36000511	Sepia
+37000000	Okänd skapare
+37000001	Okänd låt
+37000002	%s\när nu favorit.
+37000003	%s\när inte favorit nu.
+37100000	Ladda exempel
+37100001	Skriv lösenord
+37100002	Ny
+37100004	Takt
+37100011	Takt %d
+40000000	Ska vi inte möblera om lite?
+40000001	Får jag byta kläder?
+40000002	Får jag byta kanal?
+40000003	Får jag byta musik?
+40000004	Du, vi spelar något!
+40000005	Tack, men det räcker för nu.
+40000006	Den där igen? Jag tror det räcker nu.
+40000007	Sluta!
+40000008	Men du, nu räcker det!
+40000009	Nu får det vara nog!
+40000010	Nej, nej, nej!
+40000011	Inte just nu, okej?
+40000012	Öh...
+40000013	Öh... Kanske senare.
+40000014	Nej, nej, nej!
+40000015	Åh! Jag... Jag har fått nog!
+40000016	Alltså, öh...
+40000017	Tack!
+40000018	Hej...
+40000019	Du, du...
+40000020	Vi stannar här ett tag till!
+40000021	Okej?
+40000022	Är det sant!?
+40000023	Toppen!
+40000024	Hihi!
+40000025	Du vet...
+40000026	Öh...
+40000027	Jag vill bara säga...
+40000028	Låt oss alltid vara tillsammans.
+40000029	Lovar du?
+40000030	Jättebra! Fortsätt så!
+40000031	Perfekt! En gång till!
+40000032	Fortsätt så! Nu kör vi!
+40000033	Super!
+40000034	Vi klarade det!
+40000035	Åh nej...
+40000100	Du, vi möblerar om här!
+40000101	Jag vill byta kläder!
+40000102	Kan jag byta kanal?
+40000103	Vi lyssnar på något annat!
+40000104	Du, vi spelar något!
+40000105	Inte nu. Senare, okej?
+40000106	Den där igen? Nej tack.
+40000107	Hallå!
+40000108	Okej, nu räcker det!
+40000109	Nu är det slut!
+40000110	Nej, nej, nej! Sluta!
+40000111	Okej, okej, det räcker...
+40000112	Eh...
+40000113	Hm... Kanske senare, va?
+40000114	Nej, nej, nej!
+40000115	Men alltså! ...Vad är det med dig!?
+40000116	Öh...
+40000117	Tack.
+40000118	Hej, hej...
+40000119	Hallååå?
+40000120	Vi leker!
+40000121	Va?
+40000122	Är det sant!?
+40000123	Du är bäst!
+40000124	Hihi!
+40000125	Hallå!
+40000126	Öh...
+40000127	Jo...
+40000128	Gå inte, okej?
+40000129	Lova att du stannar!
+40000130	Jaa! Fortsätt så!
+40000131	Häftigt! Bra gjort!
+40000132	Inte illa! Vidare!
+40000133	Bra jobbat!
+40000134	Hurra!
+40000135	Oj då...
+40000200	Ska vi möblera om?
+40000201	Jag vill ha på mig något annat.
+40000202	Jag byter kanal, okej?
+40000203	Du, vi byter musik!
+40000204	Du, vi spelar något!
+40000205	Tack för allt, men det räcker för nu.
+40000206	Den där igen? Tack, men... lägg av.
+40000207	Hallå!
+40000208	Oj, oj. Det räcker.
+40000209	Och nu kan du sluta.
+40000210	Stopp, stopp, stopp!
+40000211	Men snälla...
+40000212	*suck*
+40000213	Eh... Kom tillbaka senare.
+40000214	Stopp, stopp, stopp!
+40000215	Hallå! ...Vad håller du på med!?
+40000216	H-Hej...
+40000217	Alltså, eh...
+40000218	Tack.
+40000219	Hihi.
+40000220	Ta den!
+40000221	Så ja, så ja...
+40000222	Hmpf!
+40000223	Tack! Fortsätt så!
+40000230	Bra! En gång till!
+40000231	Inte illa! Fortsätt så!
+40000232	Inte illa! Nu kör vi!
+40000233	Grymt!
+40000234	Imponerande!
+40000235	Kära nån...
+40000300	Det är nog dags att möblera om.
+40000301	Får jag byta om?
+40000302	Får jag byta kanal?
+40000303	Jag vill byta musik.
+40000304	Har du lust att spela något?
+40000305	Det var snällt, men det räcker för nu.
+40000306	Den där igen? Nu räcker det väl.
+40000307	Hallå där!
+40000308	Stopp! Nu räcker det.
+40000309	Såja, inte för mycket.
+40000310	Så gör man inte!
+40000311	Det är inte rätt läge just nu...
+40000312	Hmmm...
+40000313	Hmmm... Kanske senare?
+40000314	Så gör man inte!
+40000315	Nej! ...Otroligt!
+40000316	Hej, öh...
+40000317	Tack så hemskt!
+40000318	Hihi.
+40000319	Så...
+40000320	Vi tillbringar lite tid tillsammans.
+40000321	Okej?
+40000322	Åh, du!
+40000323	Det gör mig så glad!
+40000324	Hihi.
+40000325	Hallå!
+40000326	Hör här...
+40000327	Öh...
+40000328	Vi ska alltid vara tillsammans, eller hur?
+40000329	Lova mig det!
+40000330	Underbart! En runda till!
+40000331	Bra! Fortsätt så!
+40000332	Ge inte upp!
+40000333	Ja!
+40000334	Bra gjort!
+40000335	Nej...
+40000400	Vi gör om lite här inne.
+40000401	Jag är sugen på andra kläder!
+40000402	Dags att byta kanal.
+40000403	Kan jag byta musik?
+40000404	Okej, vi spelar något!
+40000405	Tack, men det räcker för nu.
+40000406	Den där igen? Tack, men nej tack.
+40000407	Hallå där!
+40000408	Stopp! Det räcker.
+40000409	Det räcker!
+40000410	Nog! Lagom är bäst!
+40000411	Det är inte rätt läge just nu...
+40000412	Öh...
+40000413	Öh... Titta in senare, okej?
+40000414	Nog! Lagom är bäst!
+40000415	Okej, nog nu. Du är omöjlig.
+40000416	H-Hej.
+40000417	Öh...
+40000418	Tack så hemskt!
+40000419	He he he.
+40000420	Hmpf!
+40000421	Varsågod.
+40000422	Hmpf!
+40000423	Jag räknar med dig!
+40000430	Grymt! Kör, kör!
+40000431	Inte illa! Mer sånt!
+40000432	Håll takten! Nästa runda!
+40000433	Bra!
+40000434	Inte illa!
+40000435	Jösses...
+40000500	Rummet behöver fräschas upp.
+40000501	Får jag ta på mig något annat?
+40000502	Jag byter kanal, okej?
+40000503	Får jag spela en ny låt?
+40000504	Du, vi spelar något!
+40000505	Det räcker för nu. Kanske senare?
+40000506	Igen...? Jag behöver inte fler.
+40000507	Men hallå!
+40000508	Okej, det räcker!
+40000509	Det räcker väl nu?
+40000510	Stopp! Jag har fått nog!
+40000511	Det passar inte just nu.
+40000512	Men kom igen...
+40000513	Hm... Kanske lite senare?
+40000514	Stopp! Jag har fått nog!
+40000515	Asch! ...Jag orkar inte med dig just nu!
+40000516	Öhm...
+40000517	Tack.
+40000518	Hej...
+40000519	Du... Hör på!
+40000520	Vi umgås lite!
+40000521	Okej?
+40000522	Hihi!
+40000523	Toppen!
+40000524	Hihi!
+40000525	Hallå!
+40000526	Alltså, öh...
+40000527	Hör här...
+40000528	Du är alltid vid min sida, va?
+40000529	Lova mig det!
+40000530	Det ser bra ut! Vidare!
+40000531	Perfekt! En gång till!
+40000532	Visa vad du kan! Nu kör vi!
+40000533	Hurra!
+40000534	Super!
+40000535	Oj oj oj...
+50000505	Stil
+50000510	Min
+50000522	Animation
+50000531	INGA DATA
+50000533	Ordning
+50000534	Ta bort
+50000567	Inget
+51000000	Ljusstyrka
+51000001	Färgfilter
+51000002	Visa datum
+51000003	Bildformat
+51000004	XMB (TM)-foton
+51000005	2D-bilder
+51000006	Återställ bakgrund
+51000007	JPEG (hög kvalitet)
+51000008	JPEG (låg kvalitet)
+60000000	INGA DATA
+60000002	Systemdata måste sparas. Fortsätta?
+60001004	Profillista
+60001018	Gå tillbaka till huvudmenyn?
+60001019	Gå tillbaka till låtvalet?
+60002006	Avbryt
+60006015	Borttaget.
+60007004	Ta bort
+60007010	Födelsedag
+60007011	Kön
+60007012	Titel
+60007034	Man
+60007035	Kvinna
+60007038	Figur
+60008005	Svårighet:
+60008305	Du kan skriva en kommentar.
+60008308	Ta bort den här profilen?
+60010010	Sparar...
+60010011	Vänta.
+60020044	Inget hittades.
+60020049	Inga Edits.
+70000000	Stor debut
+70000001	Välkommen till DIVA!
+70000002	Landet EXTREME
+70000003	Första steget
+70000004	Nybörjare
+70000005	Medelspelare
+70000006	Avancerad spelare
+70000007	Proffsspelare
+70000008	Min första perfect
+70000009	Min idol
+70000010	Vår idol
+70000011	Allas idol
+70000012	Världens idol
+70000013	Galaxens idol
+70000014	Universums idol
+70000015	Multiversums idol
+70000016	Regissören
+70000017	Teknikern
+70000018	I rampljuset
+70000019	Filmsnobb
+70000020	Första plumpen
+70000021	Så nära
+70000027	Meikos följe
+70000028	Presentation av gruppen
+70000029	Föremålsfantast
+70000030	Äkta spelare
+70000031	Nästan felfri
+70000032	På håret
+70000033	Äntligen SAFE
+70000034	39 GET!
+70000035	Utmanaren
+70000036	Snabba reflexer
+70000037	Is i magen
+70000038	Falköga
+70000039	Precisionsinstrument
+70000040	Prick till prick
+70000041	Mästare på att låsa upp
+70000042	Klippt föreställning
+70000043	Vaksam redigerare
+70000044	Tummen upp!
+70000045	Förlåt!
+70000046	Mikus bästa vän
+70000047	Rins bästa vän
+70000048	Lens bästa vän
+70000049	Lukas bästa vän
+70000050	Kaitos bästa vän
+70000051	Meikos bästa vän
+70000052	Bekvämlighetszon
+70000053	Lugnet efter stormen
+70000054	Alla vill ha oss
+70000055	Klappa händerna
+70000056	Musik och rytm
+70000057	Inredningsmästare
+70000058	Passion för mode
+70000059	Givmild själ
+70000060	Smaklig måltid!
+70000061	God morgon!
+70000062	Ljudnörd
+70000063	Filmfantast
+70000064	Konstkritiker
+70000065	Vasst öga
+70000066	Ny redigerare
+70000067	P som i producent
+70000068	Låtlista
+70000069	Fotograf
+70000070	Känt ansikte
+70000071	Gänget
+70000072	Mikus garderob
+70000073	Rins kista
+70000074	Lens skåp
+70000075	Lukas byrå
+70000076	Kaitos klädkammare
+70000077	Meikos budoar
+70000078	Modulsamlare
+70000079	Stilmästare
+70000080	Ny look
+70000081	Modulmästare
+70000082	Ombyte för alla
+70000083	Alla skins
+70000084	Rum med utsikt
+70000085	Möbelfantast
+70000086	Tillbehörsfan
+70000087	Hjärta av guld
+70000088	Eventplanerare
+70000089	Stort galleri
+70000090	Tät i kassan
+70000091	Mikumiljonär
+70000092	Spräng banken
+70000093	Lyxliv med Miku
+70000094	En dag i livet
+70000095	DIVA-maraton!
+70000096	Vinst!
+70000097	Ryktbar
+70000098	Titelmästare
+70010000	Starta spelet.
+70010001	Klara handledningen.
+70010002	Klara EXTREME-handledningen.
+70010003	Klara EXTREME-handledningen
+70010004	Klara alla låtar på EASY.
+70010005	Klara alla på NORMAL.
+70010006	Klara alla låtar på HARD.
+70010007	Klara alla på EXTREME.
+70010008	Klara en låt med PERFECT.
+70010009	PERFECT på alla låtar på
+70010010	PERFECT på alla låtar på
+70010011	PERFECT på alla låtar på
+70010012	PERFECT på 10 låtar på
+70010013	PERFECT på 20 låtar på
+70010014	PERFECT på 30 låtar på
+70010015	PERFECT på alla låtar på
+70010016	Klara varje Chance Time och
+70010017	Klara alla Technical Zones
+70010018	Klara 10 utvalda låtar.
+70010019	Se videon till varje låt.
+70010020	Första DROP×OUT.
+70010021	Första SO CLOSE.
+70010022	Klara 100 låtar med Hatsune
+70010023	Klara 100 låtar med
+70010024	Klara 100 låtar med
+70010025	Klara 100 låtar med
+70010026	Klara 100 låtar med Kaito.
+70010027	Klara 100 låtar med Meiko.
+70010028	Använd varje figur en gång:
+70010029	Spela med varje modul.
+70010030	Spela 500 gånger:
+70010031	Klara med 1 SAFE.
+70010032	Klara 39 gånger med 1 SAFE.
+70010033	Klara en låt med SAFE på
+70010035	Spela med tre samtidigt:
+70010036	Klara allt med hjälp av
+70010037	Klara allt med hjälp av
+70010038	Klara allt med hjälp av
+70010039	Klara allt med hjälp av
+70010040	Klara allt med hjälp av
+70010041	Lås upp allt i
+70010042	Spela 10 gånger med Edits.
+70010043	Se 10 Edit-videor.
+70010044	Gör en låt till favorit i
+70010045	Besök alla figurer
+70010046	Få Hatsune Mikus vänskap
+70010047	Få Kagamine Rins vänskap
+70010048	Få Kagamine Lens vänskap
+70010049	Få Megurine Lukas vänskap
+70010050	Få Kaitos vänskap till
+70010051	Få Meikos vänskap till
+70010052	Starta Fever under
+70010053	Vänd det sämsta
+70010054	Uppfyll 10 önskemål.
+70010055	Klara handklappningen.
+70010056	Klara handklappningen utan
+70010057	Möblera om 50 gånger.
+70010058	Byt modul 10 gånger
+70010059	Ge bort 50 presenter.
+70010060	Använd äggklockan i minst
+70010061	Använd väckarklockan och stäng
+70010062	Byt med jukeboxen
+70010063	Se en video på tv:n.
+70010064	Visa en gallerbild på
+70010065	Få 3 900 000 poäng i
+70010066	Skapa en Edit.
+70010067	Var 100 timmar i Edit Mode.
+70010070	Ladda ner en Edit från
+70010071	Lägg till 10 poster i
+70010072	Hatsune Miku: skaffa
+70010073	Kagamine Rin: skaffa
+70010074	Kagamine Len: skaffa
+70010075	Megurine Luka: skaffa
+70010076	Skaffa Kaitos moduler.
+70010077	Skaffa Meikos moduler.
+70010078	Samla 87 moduler.
+70010079	Samla 51: stil,
+70010080	Samla 23 skins.
+70010081	Samla alla moduler.
+70010082	Samla allt: stil,
+70010083	Samla alla skins.
+70010084	Samla alla rumsteman.
+70010085	Samla alla möbler.
+70010086	Samla alla tillbehör.
+70010087	Samla alla presenter.
+70010088	Se alla händelser.
+70010089	Samla alla galleriets
+70010090	Samla totalt 100,000
+70010091	Samla totalt 1,000,000
+70010092	Samla totalt 10,000,000
+70010093	Samla totalt 99,999,999
+70010094	Spela totalt över
+70010095	Spela totalt över
+70010096	Se eftertexterna.
+70010097	Få 50 titlar.
+70010098	Få alla titlar.
+70020003	med PERFECT.
+70020009	EASY.
+70020010	NORMAL.
+70020011	HARD.
+70020012	EXTREME.
+70020013	EXTREME.
+70020014	EXTREME.
+70020015	EXTREME.
+70020016	varje låt:
+70020017	Zone och varje låt:
+70020019	varje låt.
+70020022	Miku.
+70020023	Kagamine Rin.
+70020024	Kagamine Len.
+70020025	Megurine Luka.
+70020026	
+70020027	
+70020028	rytmspelet.
+70020030	gånger.
+70020032	
+70020033	sista noten.
+70020035	utmaningsföremål.
+70020036	Stealthy Target.
+70020037	Chaos Storm.
+70020038	Overclocker.
+70020039	Cool Perfectionist+.
+70020040	Nanotargetter.
+70020041	upplåsningslistan.
+70020044	spelet med Edits.
+70020045	i DIVA Room.
+70020046	till max.
+70020047	till max.
+70020048	till max.
+70020049	till max.
+70020050	max.
+70020051	max.
+70020052	kontakt med
+70020053	humöret.
+70020056	miss.
+70020058	gånger.
+70020060	3 minuter.
+70020061	av alarmet.
+70020062	musik i rummet.
+70020064	skärmen.
+70020065	eftertexterna.
+70020070	rankingen.
+70020071	profillistan.
+70020072	alla moduler.
+70020073	alla moduler.
+70020074	alla moduler.
+70020075	alla moduler.
+70020079	föremål.
+70020082	föremål.
+70020089	bilder.
+70020090	Diva Points.
+70020091	Diva Points.
+70020092	Diva Points.
+70020093	Diva Points.
+70020094	24 timmar.
+70020095	100 timmar.
+70030016	rytmspelet.
+70030017	rytmspelet.
+70030028	
+70030036	
+70030037	
+70030038	
+70030039	
+70030040	
+70030052	figuren.
+70030070	
+80000025	Figur
+80000100	Ta av
+90000000	Klara låten en gång.
+90000003	Klara låten 5 gånger.
+90000006	Klara låten 6 gånger.
+90000009	Klara låten på HARD.
+90000012	Klara alla på NORMAL.
+90000015	Klara alla låtar på HARD.
+90000018	Klara alla på EXTREME.
+90000021	Få betyget GREAT.
+90000024	Misslyckas med låten med
+90000025	DROP×OUT.
+90000027	Klara låten med de
+90000028	rekommenderade modulerna.
+90000030	Klara rytmspelet 393
+90000031	gånger eller kör Cross-Save.
+90000033	Spela alla svårigheter.
+90000036	Klara 10 Technical Zones.
+90000039	Klara 39 Technical Zones.
+90000042	Få en combo på 100 noter
+90000043	i ett spel.
+90000045	Få en combo på 85 noter
+90000048	Klara en låt med
+90000049	"Cool Perfectionist+"
+90000050	(utmaning).
+90000052	"Stealthy Target"
+90000053	(föremål).
+90000055	"Overclocker".
+90000057	Klara en låt med
+90000058	"Chaos Storm".
+90000061	"Nano-targeter"
+90000062	(föremål).
+90000063	Klara en låt med
+90000064	"Wind-Up Key"
+90000065	(föremål).
+90000067	"Heart".
+90000070	"Mechanical Wings"
+90000071	(stilföremål).
+90000073	"Monocle".
+90000076	"Fake Mustache"
+90000077	(föremål).
+90000079	"Bird's Nest"
+90000080	(föremål).
+90000082	"White Eyepatch"
+90000083	(föremål).
+90000085	"White Mask"
+90000086	(föremål).
+90000088	"Nekomata Tails"
+90000089	(föremål).
+90000090	Klara en låt med
+90000091	"Mini Silk Hat"
+90000092	(föremål).
+90000094	"Black Bookbag" eller
+90000095	"Red Bookbag".
+90000096	Klara låten med ett
+90000097	föremål för ansiktet.
+90000102	Klara låten med 0 av något
+90000103	av COOL, GOOD, SAFE,
+90000104	BAD eller MISS.
+90000105	Klara låten med 12 av något
+90000108	Klara låten med 21 av något
+90000111	Klara låten med 39 av något
+90000114	Klara totalt 30 låtar
+90000115	med Hatsune Miku.
+90000117	Klara totalt 35 låtar
+90000120	Klara totalt 40 låtar
+90000123	Klara totalt 45 låtar
+90000126	Klara totalt 50 låtar
+90000130	med Kagamine Rin.
+90000145	med Kagamine Len.
+90000157	med Megurine Luka.
+90000169	med Kaito.
+90000178	med Meiko.
+90000192	Klara totalt
+90000193	3 låtar.
+90000196	5 låtar.
+90000199	2 låtar.
+90000202	9 låtar.
+90000205	10 låtar.
+90000208	8 låtar.
+90000211	11 låtar.
+90000214	14 låtar.
+90000217	20 låtar.
+90000220	17 låtar.
+90000223	24 låtar.
+90000226	25 låtar.
+90000229	23 låtar.
+90000232	26 låtar.
+90000235	29 låtar.
+90000238	35 låtar.
+90000241	32 låtar.
+90000244	39 låtar.
+90000247	42 låtar.
+90000250	38 låtar.
+90000253	50 låtar.
+90000256	55 låtar.
+90000259	60 låtar.
+90000262	65 låtar.
+90000265	70 låtar.
+90000268	75 låtar.
+90000271	80 låtar.
+90000274	85 låtar.
+90000277	90 låtar.
+90000280	95 låtar.
+90000283	100 låtar.
+90000286	105 låtar.
+90000289	110 låtar.
+90000292	115 låtar.
+90000295	120 låtar.
+90000298	125 låtar.
+90000301	130 låtar.
+90000304	135 låtar.
+90000307	140 låtar.
+90000310	145 låtar.
+90000313	150 låtar.
+90000316	155 låtar.
+90000319	160 låtar.
+90000322	165 låtar.
+90000325	170 låtar.
+90000328	175 låtar.
+90000331	180 låtar.
+90000334	185 låtar.
+90000337	190 låtar.
+90000340	195 låtar.
+90000343	200 låtar.
+90000345	Försök igen och klara låten.
+90000348	Försök igen 3 gånger
+90000349	och klara låten.
+90000351	Försök igen 4 gånger
+90000352	och klara låten.
+90000354	Combo på 260 noter i låten
+90000355	(totalt).
+90000357	Combo på 393 noter i låten
+90000358	(totalt).
+90000360	Combo på 500 noter i låten
+90000361	(totalt).
+90000363	Combo på 529 noter i låten
+90000364	(totalt).
+90000366	Combo på 630 noter i låten
+90000367	(totalt).
+90000369	Combo på 712 noter i låten
+90000370	(totalt).
+90000372	Combo på 968 noter i låten
+90000373	(totalt).
+90000375	Combo på 1000 noter i låten
+90000376	(totalt).
+90000378	Combo på 3939 noter i låten
+90000379	(totalt).
+90000381	Nå en totalpoäng på
+90000382	1,000,000 i den här låten.
+90000384	Combo på 696 noter i låten
+90000385	(totalt).
+90000388	2,000,000 i den här låten.
+90000391	3,000,000 i den här låten.
+90000394	3,930,000 i den här låten.
+90000397	6,300,000 i den här låten.
+90000400	8,150,000 i den här låten.
+90000402	Klara en låt på HARD.
+90000405	Klara 5 olika låtar
+90000406	(rytmspelet).
+90000408	Klara 10 olika låtar
+90000411	Klara 15 olika låtar
+90000414	Klara 20 olika låtar
+90000417	Klara 25 olika låtar
+90000420	Klara 30 olika låtar
+90000423	Klara 35 olika låtar
+90000426	Klara totalt 39 låtar
+90000427	med Hatsune Miku.
+90000429	Combo på 815 noter i låten
+90000430	(totalt).
+90000432	Combo på 556 noter i låten
+90000433	(totalt).
+90000435	Combo på 860 noter i låten
+90000436	(totalt).
+menu.Display	Bild
+menu.Game	Spel
+menu.Controls	Kontroller
+menu.Mods	Moddar
+menu.Confirm	Välj
+menu.Back	Tillbaka
+menu.◀ ▶ Change	◀ ▶ Ändra
+menu.L / R Tabs	L / R Flikar
+menu.F1 / Select Close	F1 / Select Stäng
+menu.RESTART	OMSTART
+menu.SOON	SNART
+menu.Press a key...	Tryck på en tangent...
+menu.Off	Av
+menu.On	På
+menu.Coming in a later version	Kommer i en senare version
+menu.Display mode	Visningsläge
+menu.Windowed	Fönster
+menu.Fullscreen	Helskärm
+menu.Window size	Fönsterstorlek
+menu.Size of the window when not in fullscreen	Fönstrets storlek när det inte är helskärm
+menu.Used in windowed mode (fullscreen fills the screen)	Används i fönsterläge (helskärm fyller skärmen)
+menu.Render resolution	Renderingsupplösning
+menu.720p (original)	720p (original)
+menu.Sharper image and interface	Skarpare bild och menyer
+menu.Smooth	Mjuk
+menu.Smooth: 120 fps on any screen, no tearing. Off: may tear	Mjuk: 120 fps på alla skärmar utan bildrivning. Av: bilden kan rivas
+menu.FPS counter	FPS-räknare
+menu.Texture filtering	Texturfiltrering
+menu.As the game	Som spelet
+menu.Anisotropic 2x	Anisotropisk 2x
+menu.Anisotropic 4x	Anisotropisk 4x
+menu.Anisotropic 8x	Anisotropisk 8x
+menu.Anisotropic 16x	Anisotropisk 16x
+menu.Sharper textures seen at an angle (floors, stages)	Skarpare texturer sedda från sidan (golv, scener)
+menu.HD textures	HD-texturer
+menu.Make HD textures	Skapa HD-texturer
+menu.Button icons	Knappikoner
+menu.Auto: Xbox icons while an Xbox controller is connected	Auto: Xbox-ikoner när en Xbox-handkontroll är ansluten
+menu.Aspect ratio	Bildförhållande
+menu.16:9 (black bars)	16:9 (svarta kanter)
+menu.Stretch	Sträck ut
+menu.On a screen that is not 16:9	På en skärm som inte är 16:9
+menu.Frame rate	Bildfrekvens
+menu.30 fps (original)	30 fps (original)
+menu.120 fps (experimental)	120 fps (experimentellt)
+menu.120: a 120 Hz screen, or VSync Smooth	120: en 120 Hz-skärm eller VSync Mjuk
+menu.Language	Språk
+menu.The game's menus (not the songs or the lyrics). Applies the next time the game starts	Spelets menyer (inte låtar eller låttexter). Gäller nästa gång spelet startas
+menu.Pause in background	Pausa i bakgrunden
+menu.Pause while another window has the focus	Pausa när ett annat fönster är aktivt
+menu.Skip start-up logos	Hoppa över startlogotyper
+menu.SEGA and Crypton logos (the opening movie: press Start). Applies the next time the game starts	SEGA och Crypton (öppningsfilmen: tryck Start). Gäller nästa gång spelet startas
+menu.Live audience	Konsertpublik
+menu.Follows you	Följer dig
+menu.Always cheers	Jublar alltid
+menu.Live shows: the audience only waves while you move the right stick (original), or always	Konserter: publiken vinkar bara när du rör höger spak (original) eller alltid
+menu.Birthday month	Födelsemånad
+menu.Birthday day	Födelsedag
+menu.Your birthday, celebrated in the DIVA Room	Din födelsedag, som firas i DIVA Room
+menu.Not set	Inte angiven
+menu.January	Januari
+menu.February	Februari
+menu.March	Mars
+menu.April	April
+menu.May	Maj
+menu.June	Juni
+menu.July	Juli
+menu.August	Augusti
+menu.September	September
+menu.October	Oktober
+menu.November	November
+menu.December	December
+menu.Open the screenshots folder	Öppna mappen med skärmbilder
+menu.F12 saves a screenshot there	F12 sparar en skärmbild där
+menu.Open the photos folder	Öppna fotomappen
+menu.Photos taken in the game; your pictures for the Photo Studio	Foton från spelet; dina bilder till fotostudion
+menu.Unlock everything	Lås upp allt
+menu.Songs, modules, items, skins, DIVA Room, gallery. Your saves are copied first	Låtar, moduler, föremål, skins, DIVA Room, galleri. Sparfilerna kopieras först
+menu.Press again to unlock everything. There is no way back but the copy of your saves	Tryck igen för att låsa upp allt. Kan bara ångras med kopian av sparfilerna
+menu.Unlocked. Go back to the Home menu, then save in the game to keep it	Upplåst. Gå till huvudmenyn och spara i spelet för att behålla det
+menu.Load your save first, then try again (a new game: save it, then load it)	Ladda din sparfil först och försök igen (nytt spel: spara och ladda)
+menu.Nothing was changed: the saves could not be copied (see run.log)	Inget ändrades: sparfilerna kunde inte kopieras (se run.log)
+menu.Open the save backups folder	Öppna mappen med säkerhetskopior
+menu.A copy of your saves at each start (the 5 newest)	En kopia av sparfilerna vid varje start (de 5 senaste)
+menu.Restore a save backup	Återställ en säkerhetskopia
+menu.No	Nej
+menu.Your saves go back to that copy the next time the game starts (today's are kept)	Kopian återställs nästa gång spelet startas (dagens sparfiler behålls)
+menu.Master volume	Huvudvolym
+menu.Mute in background	Tyst i bakgrunden
+menu.Silence while another window has the focus	Tyst när ett annat fönster är aktivt
+menu.Controller vibration	Vibration
+menu.0 % turns it off	0 % stänger av den
+menu.Triangle	Triangel
+menu.Circle	Cirkel
+menu.Cross	Kryss
+menu.Square	Fyrkant
+menu.Up	Upp
+menu.Down	Ned
+menu.Left	Vänster
+menu.Right	Höger
+menu.Keyboard key. Cross / Enter, then press the new key (Esc cancels)	Tangent. Kryss / Enter och sedan den nya tangenten (Esc avbryter)
+menu.Reset to defaults	Återställ standard
+menu.Arrows, Z X A S, Q W 1 2, Enter, Tab	Piltangenter, Z X A S, Q W 1 2, Enter, Tab
+menu.Applies the next time the game starts. Mods load in name order	Gäller nästa gång spelet startas. Moddar laddas i namnordning
+menu.No mods yet	Inga moddar än
+menu.Put each mod in its own folder in mods (see the README)	Lägg varje modd i en egen mapp i mods (se README)
+menu.Open the mods folder	Öppna moddmappen
+menu.Open the DLC folder	Öppna DLC-mappen
+menu.Put your DLC packages (.pkg) there: installed the next time the game starts	Lägg dina DLC-paket (.pkg) där: de installeras nästa gång spelet startas
+menu.Open the Edits folder	Öppna Edits-mappen
+menu.Put .divaedit files there to get them in Edit Mode; yours are in "my edits"	Lägg .divaedit-filer där för Edit Mode; dina egna finns i "my edits"
+menu.LOAD AN EDIT	LADDA EN EDIT
+menu.SAVE THE EDIT	SPARA EDITEN
+menu.DELETE AN EDIT	TA BORT EN EDIT
+menu.REPLACE THIS EDIT?	ERSÄTTA DEN HÄR EDITEN?
+menu.DELETE THIS EDIT?	TA BORT DEN HÄR EDITEN?
+menu.New Edit (slot 	Ny Edit (plats 
+menu.(no name)	(inget namn)
+menu.Replace 	Ersätt 
+menu.No, go back	Nej, gå tillbaka
+menu.Yes, replace 	Ja, ersätt 
+menu.Yes, delete 	Ja, ta bort 
+menu.CHOOSE A PICTURE	VÄLJ EN BILD
+menu.No picture: put JPG or PNG files in the "photos" folder	Ingen bild: lägg JPG- eller PNG-filer i mappen "photos"
+button.Yes	Ja
+button.No	Nej
+button.Return to Game	Till spelet
+button.Retry	Försök igen
+button.Return to Song Select	Till låtvalet
+button.Buy	Köp
+button.Cancel	Avbryt
+button.Purchased	Köpt
+button.BACK	TILLBAKA
+button.RETRY	IGEN
+button.GRAPH	GRAF
+button.WATCH VIDEO	SE VIDEO
+button.CUSTOMIZE	STIL
+button.UNLOCKABLES	LÅS UPP
+button.PLAY	SPELA
+button.Unlockables	Lås upp
+button.Network	Nätverk
+button.Edit Mode	Edit Mode
+button.Rhythm Game	Rytmspel
+button.Home	Hem
+button.Customize	Stil
+button.Other	Annat
+button.Shop	Butik
+button.Alarm Clock	Väckarklocka
+button.Art Gallery	Galleri
+button.Kitchen Timer	Äggklocka
+button.Play	Spela
+button.Options	Alternativ
+button.Records	Rekord
