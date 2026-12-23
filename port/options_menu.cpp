@@ -208,6 +208,15 @@ static void apply_display(HWND game)
  * Menu model
  * ---------------------------------------------------------------------- */
 
+#include "menu_lang.h"
+/* A text of this menu in the player's language (settings.ini Language). */
+const wchar_t* diva_tr(const wchar_t* en)
+{
+    if (en && s_opt.language >= 1 && s_opt.language <= 5)
+        for (auto& e : k_menu_lang) if (!wcscmp(e.en, en)) return e.tr[s_opt.language - 1];
+    return en;
+}
+
 enum RowKind { R_CHOICE, R_KEY, R_ACTION };
 struct Row {
     const wchar_t* label;
@@ -226,7 +235,7 @@ int  diva_unlock_state(void);
 static const wchar_t kUnlockHelp[] = L"Songs, modules, items, skins, DIVA Room, gallery. Your saves are copied first";
 enum { ID_NONE, ID_MODE, ID_SIZE, ID_VSYNC, ID_FPSC, ID_RATE, ID_PAUSE, ID_VOL, ID_MUTE, ID_RESETKEYS, ID_ANISO, ID_ASPECT,
        ID_LOGOS, ID_RUMBLE, ID_BMONTH, ID_BDAY, ID_HD, ID_HDMAKE, ID_MOD, ID_MODSDIR, ID_DLCDIR, ID_EDITSDIR,
-       ID_SHOTSDIR, ID_PHOTOSDIR, ID_BACKUPSDIR, ID_RES, ID_ICONS, ID_LANG, ID_UNLOCK, ID_PICK };
+       ID_SHOTSDIR, ID_PHOTOSDIR, ID_BACKUPSDIR, ID_RES, ID_ICONS, ID_LANG, ID_UNLOCK, ID_PICK, ID_RESTORE };
 
 /* Mods tab: one row per folder of mods\ (mods.cpp), next to settings.ini. A
  * mod is turned off by a '_' in front of its folder name; the game reads the
@@ -235,6 +244,12 @@ static std::vector<std::wstring> s_mod_dirs;    /* folder names, as on disk */
 static std::vector<std::wstring> s_mod_labels;
 static std::vector<int> s_mod_on;
 static std::wstring mods_root(void);
+
+/* Restore a save backup: "No" then the copies, newest first. The choice goes to
+ * backups\restore.txt, which the next start acts on (save_backup.cpp). */
+static std::vector<std::wstring> s_backups;     /* folder names */
+static int s_restore;
+static std::wstring backups_root(void);
 
 /* ------------------------------------------------------------------------
  * "Make HD textures": tools/hd_textures.py run in the background with the
@@ -443,6 +458,26 @@ static void build_model(void)
     for (int i = 0; i < diva_window_size_count; i++) sizes.push_back(diva_window_sizes[i]);
     std::vector<std::wstring> days;
     for (int d = 1; d <= 31; d++) days.push_back(std::to_wstring(d));
+    s_backups.clear(); s_restore = 0;
+    std::vector<std::wstring> copies{ L"No" };
+    {
+        WIN32_FIND_DATAW fd;
+        HANDLE h = FindFirstFileW((backups_root() + L"\\*").c_str(), &fd);
+        if (h != INVALID_HANDLE_VALUE) {
+            do {
+                const std::wstring n = fd.cFileName;
+                if ((fd.dwFileAttributes & FILE_ATTRIBUTE_DIRECTORY) && n.size() > 19 && n.find(L".part") == std::wstring::npos
+                    && (n.rfind(L"savedata_", 0) == 0 || n.rfind(L"before_", 0) == 0)) s_backups.push_back(n);
+            } while (FindNextFileW(h, &fd));
+            FindClose(h);
+        }
+        auto date = [](const std::wstring& n) { return n.substr(n.size() - 19); };   /* 2026-12-23_21-50-07 */
+        std::sort(s_backups.begin(), s_backups.end(), [&](const std::wstring& a, const std::wstring& b) { return date(a) > date(b); });
+        for (const std::wstring& n : s_backups) {
+            std::wstring d = date(n); d[10] = L' '; d[13] = d[16] = L':';
+            copies.push_back(d);
+        }
+    }
     s_tabs.push_back({ L"Display", 0, {
         { L"Display mode", R_CHOICE, &s_opt.fullscreen, { L"Windowed", L"Fullscreen" }, 0, 0, nullptr, false, ID_MODE },
         { L"Window size", R_CHOICE, &s_opt.size, sizes, 0, 0, L"Size of the window when not in fullscreen", false, ID_SIZE },
@@ -475,6 +510,8 @@ static void build_model(void)
         { L"Open the photos folder", R_ACTION, nullptr, {}, 0, 0, L"Photos taken in the game; your pictures for the Photo Studio", false, ID_PHOTOSDIR },
         { L"Unlock everything", R_ACTION, nullptr, {}, 0, 0, kUnlockHelp, false, ID_UNLOCK },
         { L"Open the save backups folder", R_ACTION, nullptr, {}, 0, 0, L"A copy of your saves at each start (the 5 newest)", false, ID_BACKUPSDIR },
+        { L"Restore a save backup", R_CHOICE, &s_restore, copies, 0, 0,
+          L"Your saves go back to that copy the next time the game starts (today's are kept)", s_backups.empty(), ID_RESTORE, true },
     }});
     s_tabs.push_back({ L"Audio", 2, {
         { L"Master volume", R_CHOICE, &s_opt.volume, {}, 5, 0, nullptr, false, ID_VOL },
@@ -523,7 +560,7 @@ static void build_model(void)
 static std::wstring row_value(const Row& r)
 {
     if (r.kind == R_KEY) return key_label(s_keys[r.key].vk);
-    if ((r.id == ID_HD || r.id == ID_HDMAKE) && r.disabled) return L"SOON";
+    if ((r.id == ID_HD || r.id == ID_HDMAKE) && r.disabled) return diva_tr(L"SOON");
     if (r.id == ID_HDMAKE) {
         const HdJob j = hd_job();
         if (j.state == HD_RUNNING) return hd_stage_text(j);
@@ -539,7 +576,7 @@ static std::wstring row_value(const Row& r)
     if (r.choices.empty()) { wchar_t b[16]; swprintf(b, 16, L"%d %%", *r.value); return b; }
     int v = *r.value;
     if (v < 0 || v >= (int)r.choices.size()) v = 0;
-    return r.choices[v];
+    return diva_tr(r.choices[v].c_str());
 }
 
 /* ------------------------------------------------------------------------
@@ -641,6 +678,13 @@ static void change(int dir)
     if (r.id == ID_MODE || r.id == ID_SIZE || r.id == ID_ASPECT) { apply_runtime(); apply_display(s_game); }
     if (r.id == ID_HD) hd_apply();
     if (r.id == ID_RES) rsx_d3d12_set_render_height(_wtoi(diva_render_heights[s_opt.res]));
+    if (r.id == ID_RESTORE) {
+        const std::wstring ask = backups_root() + L"\\restore.txt";
+        DeleteFileW(ask.c_str());
+        if (s_restore)
+            if (FILE* f = _wfopen(ask.c_str(), L"wb")) { fprintf(f, "%ls", s_backups[s_restore - 1].c_str()); fclose(f); }
+        return;
+    }
     if (r.id == ID_MOD) {                   /* rename the folder: '_' in front = off */
         const size_t i = (size_t)r.key;
         const std::wstring want = (*r.value ? L"" : L"_") + s_mod_labels[i];
@@ -807,7 +851,7 @@ static void draw_menu(int W, int H, double t)
         for (int i = 0; i < (int)s_tabs.size(); i++) {
             const bool on = i == s_tab;
             Font& fo = on ? fb : f;
-            RectF bb; g.MeasureString(s_tabs[i].name, -1, &fo, PointF(0, 0), &bb);
+            RectF bb; g.MeasureString(diva_tr(s_tabs[i].name), -1, &fo, PointF(0, 0), &bb);
             const float w = bb.Width + 34 * k;
             GraphicsPath p; const float r = h / 2;
             p.AddArc(x, y, h, h, 90, 180); p.AddArc(x + w - h, y, h, h, 270, 180); p.CloseFigure();
@@ -815,7 +859,7 @@ static void draw_menu(int W, int H, double t)
             g.FillPath(&bg, &p);
             draw_glyph(g, s_tabs[i].glyph, x + 15 * k, y + r, 8 * k, a, false);
             SolidBrush tx(on ? col(255, 11, 26, 32, a) : col(255, 159, 182, 191, a));
-            g.DrawString(s_tabs[i].name, -1, &fo, PointF(x + 25 * k, y + (h - bb.Height) / 2), &tx);
+            g.DrawString(diva_tr(s_tabs[i].name), -1, &fo, PointF(x + 25 * k, y + (h - bb.Height) / 2), &tx);
             s_hits.push_back({ RectF(x, y, w, h), 0, i });
             x += w + 6 * k;
         }
@@ -885,7 +929,7 @@ static void draw_menu(int W, int H, double t)
             const float dim = r.disabled ? 0.45f : 1.0f;
             SolidBrush tx(col(255, 255, 255, 255, ra * dim));
             std::wstring val = row_value(r);
-            if (on && s_capture && r.kind == R_KEY) val = L"Press a key...";
+            if (on && s_capture && r.kind == R_KEY) val = diva_tr(L"Press a key...");
             RectF vb; g.MeasureString(val.c_str(), -1, on ? &fb : &f, PointF(0, 0), &vb);
             /* Every choice row shows its arrows (dimmer when not selected), so a
              * click on one changes that row at once. */
@@ -896,19 +940,20 @@ static void draw_menu(int W, int H, double t)
                 draw_glyph(g, s_keys[r.key].glyph, lx + 8 * k, y + rh / 2, 10 * k, ra, false);
                 lx += 24 * k;
             }
+            const wchar_t* label = r.id == ID_MOD || r.id == ID_PICK ? r.label : diva_tr(r.label);
             RectF lr(lx, y, x + w - 20 * k - vw - 16 * k - lx, rh);
-            g.DrawString(r.label, -1, on ? &fb : &f, lr, &sf, &tx);
+            g.DrawString(label, -1, on ? &fb : &f, lr, &sf, &tx);
             if (r.restart) {   /* after the label: this one waits for the next start */
-                RectF lb; g.MeasureString(r.label, -1, on ? &fb : &f, PointF(0, 0), &lb);
+                RectF lb; g.MeasureString(label, -1, on ? &fb : &f, PointF(0, 0), &lb);
                 Font ft(&ff, 9.5f * k, FontStyleBold, UnitPixel);
-                RectF tb; g.MeasureString(L"RESTART", -1, &ft, PointF(0, 0), &tb);
+                RectF tb; g.MeasureString(diva_tr(L"RESTART"), -1, &ft, PointF(0, 0), &tb);
                 const float pw = tb.Width + 6 * k, ph = tb.Height + 1 * k;
                 const float px = lx + lb.Width + 4 * k, py = y + (rh - ph) / 2;
                 if (px + pw < lr.X + lr.Width) {
                     SolidBrush pb(col(230, 240, 170, 60, ra));
                     g.FillRectangle(&pb, RectF(px, py, pw, ph));
                     SolidBrush pt(col(255, 40, 30, 20, ra));
-                    g.DrawString(L"RESTART", -1, &ft, PointF(px + 3 * k, py + 0.5f * k), &pt);
+                    g.DrawString(diva_tr(L"RESTART"), -1, &ft, PointF(px + 3 * k, py + 0.5f * k), &pt);
                 }
             }
             RectF vr(x + w - 20 * k - vw, y, vw, rh);
@@ -950,6 +995,7 @@ static void draw_menu(int W, int H, double t)
         Font f(&ff, 11.5f * k, FontStyleRegular, UnitPixel);
         SolidBrush hb(col(255, 169, 195, 200, a));
         const Row& r = tab.rows[s_sel];
+        const RectF hr(x0 + 10 * k, lbottom + 8 * k, x1 - x0 - 10 * k, 40 * k);   /* two lines */
         if (r.id == ID_HDMAKE) {
             const HdJob j = hd_job();
             std::wstring h;
@@ -959,17 +1005,17 @@ static void draw_menu(int W, int H, double t)
                 if (!eta.empty()) h += L" - " + eta;
             } else if (j.state == HD_DONE) h = L"Ready and in use. New screens show them at once";
             else if (j.state == HD_FAILED) h = j.error[0] ? j.error : L"The tool stopped";
-            else if (r.disabled) h = L"Coming in a later version";
+            else if (r.disabled) h = diva_tr(L"Coming in a later version");
             else h = L"Enlarges the menus, notes and text 2x on your graphics card (about 12 minutes, once)";
-            RectF hr(x0 + 10 * k, lbottom + 8 * k, x1 - x0 - 10 * k, 40 * k);
             g.DrawString(h.c_str(), -1, &f, hr, nullptr, &hb);
         } else if (r.id == ID_SIZE && r.disabled) {
-            g.DrawString(L"Used in windowed mode (fullscreen fills the screen)", -1, &f, PointF(x0 + 10 * k, lbottom + 8 * k), &hb);
-        } else if (r.help) g.DrawString(r.id == ID_UNLOCK ? unlock_help() : r.help, -1, &f, PointF(x0 + 10 * k, lbottom + 8 * k), &hb);
+            g.DrawString(diva_tr(L"Used in windowed mode (fullscreen fills the screen)"), -1, &f, hr, nullptr, &hb);
+        } else if (r.help) g.DrawString(diva_tr(r.id == ID_UNLOCK ? unlock_help() : r.help), -1, &f, hr, nullptr, &hb);
         Font fc(&ff, 12 * k, FontStyleRegular, UnitPixel);
         SolidBrush cb(col(255, 204, 238, 238, a));
         float x = x0 + 10 * k; const float y = H - 40 * k;
         auto item = [&](int glyph, const wchar_t* s) {
+            s = diva_tr(s);
             if (glyph >= 0) { draw_glyph(g, glyph, x + 10 * k, y + 9 * k, 10 * k, a, true); x += 24 * k; }
             RectF bb; g.MeasureString(s, -1, &fc, PointF(0, 0), &bb);
             g.DrawString(s, -1, &fc, PointF(x, y), &cb);

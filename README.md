@@ -153,7 +153,7 @@ Change them from the options menu rather than by hand.
 
 Saves are in `gamedata\dev_hdd0\home\00000001\savedata`. Each start, if they changed, a copy goes to
 `gamedata\backups\savedata_<date>_<time>` first (the 5 newest are kept; `DIVA_SAVE_BACKUPS=<n>` changes that,
-`0` turns it off). To go back to one, copy its contents over the `savedata` folder while the game is closed.
+`0` turns it off). To go back to one: <kbd>F1</kbd> > Game > Restore a save backup, then restart the game.
 
 <br>
 
@@ -168,7 +168,7 @@ ones marked **RESTART**, which apply the next time the game starts.
 | Tab | Settings |
 | --- | --- |
 | △ Display | Display mode (windowed / fullscreen), window size, render resolution (720p to 4K), VSync (Off / On / Smooth), FPS counter, texture filtering (up to 16x anisotropic), HD textures (coming soon), button icons (Auto / PlayStation / Xbox: Xbox icons on the notes, the prompts and the texts), aspect ratio (16:9 or stretch) |
-| ○ Game | Language (English / Français / Español / Deutsch / Italiano / Português, RESTART). French also covers the tutorial pictures; in the other four the menus, help pages, options, dialogs, unlock conditions and the names of modules, items and skins are translated, the rest stays in English. Songs, lyrics and character names stay as they are, frame rate (60 fps / 30 fps / 120 fps experimental), pause in background, skip the start-up logos (RESTART), live audience (always cheers, or only while you move the right stick as in the original), your birthday (celebrated in the DIVA Room), unlock everything (songs, modules, items, skins, DIVA Room, Art Gallery; load your save first, press twice; your saves are copied to `gamedata\backups\before_unlock_...` before), open the screenshots or save backups folder |
+| ○ Game | Language (English / Français / Español / Deutsch / Italiano / Português, RESTART). French also covers the tutorial pictures; in the other four the menus, help pages, options, dialogs, unlock conditions and the names of modules, items and skins are translated, the rest stays in English. This menu follows the language too. Songs, lyrics and character names stay as they are, frame rate (60 fps / 30 fps / 120 fps experimental), pause in background, skip the start-up logos (RESTART), live audience (always cheers, or only while you move the right stick as in the original), your birthday (celebrated in the DIVA Room), unlock everything (songs, modules, items, skins, DIVA Room, Art Gallery; load your save first, press twice; your saves are copied to `gamedata\backups\before_unlock_...` before), open the screenshots, photos or save backups folder, restore a save backup (RESTART; the saves it replaces are kept in `gamedata\backups\before_restore_...`) |
 | × Audio | Master volume, mute when the window is in the background |
 | □ Controls | Controller vibration, keyboard key of each PS3 button (press Cross, then the new key), reset to defaults |
 | ◇ Mods | Each mod on or off (RESTART), open the `mods` folder |

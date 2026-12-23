@@ -25,6 +25,7 @@ extern "C" void (*g_ps3_savedata_hook)(const char* name, int saved);   /* cellSa
 extern "C" int (*g_ps3_savedata_pick)(int op, const char* list, int count, const char* new_name, const char* focus);
 /* options_menu.cpp: shows the rows, returns the one chosen or -1; -2 when there is no menu. */
 int diva_menu_pick(const wchar_t* title, const std::vector<std::wstring>& rows, int focus);
+const wchar_t* diva_tr(const wchar_t* en);   /* options_menu.cpp */
 
 static const char  PREFIX[] = "NPUB31488_EDIT";
 static const int   SLOTS = 80;                 /* EDIT00..EDIT79 */
@@ -242,23 +243,23 @@ static int pick_edit(int op, const char* list, int count, const char* new_name, 
     std::vector<std::wstring> rows, names;
     int at = 0;
     const int first = *new_name ? 1 : 0;      /* the free slot comes first */
-    if (first) rows.push_back(L"New Edit (slot " + wide(new_name + sizeof PREFIX - 1) + L")");
+    if (first) rows.push_back(std::wstring(diva_tr(L"New Edit (slot ")) + wide(new_name + sizeof PREFIX - 1) + L")");
     for (int i = 0; i < count; i++) {
         const char* n = list + 48 * i;
         if (strnlen(n, 32) < sizeof PREFIX - 1 || strnlen(n, 32) == 32) return -2;
         const std::wstring t = save_title(s_saves / n);
-        names.push_back(wide(n + sizeof PREFIX - 1) + L" - " + (t.empty() ? L"(no name)" : t));
-        rows.push_back((op == 1 ? L"Replace " : L"") + names.back());
+        names.push_back(wide(n + sizeof PREFIX - 1) + L" - " + (t.empty() ? diva_tr(L"(no name)") : t));
+        rows.push_back(std::wstring(op == 1 ? diva_tr(L"Replace ") : L"") + names.back());
         if (!strcmp(n, focus)) at = first + i;
     }
     for (;;) {
-        const int r = diva_menu_pick(op == 0 ? L"LOAD AN EDIT" : op == 1 ? L"SAVE THE EDIT" : L"DELETE AN EDIT", rows, at);
+        const int r = diva_menu_pick(diva_tr(op == 0 ? L"LOAD AN EDIT" : op == 1 ? L"SAVE THE EDIT" : L"DELETE AN EDIT"), rows, at);
         if (r < 0) return r;
         if (r < first) return count;
         const int i = r - first;
         if (op == 0 || (op == 1 && !strcmp(list + 48 * i, focus))) return i;   /* its own slot: no question */
-        const int sure = diva_menu_pick(op == 1 ? L"REPLACE THIS EDIT?" : L"DELETE THIS EDIT?",
-                                        { L"No, go back", (op == 1 ? L"Yes, replace " : L"Yes, delete ") + names[i] }, 0);
+        const int sure = diva_menu_pick(diva_tr(op == 1 ? L"REPLACE THIS EDIT?" : L"DELETE THIS EDIT?"),
+                                        { diva_tr(L"No, go back"), diva_tr(op == 1 ? L"Yes, replace " : L"Yes, delete ") + names[i] }, 0);
         if (sure == 1) return i;
         at = r;
     }

@@ -30,6 +30,7 @@ int  cellSysutilQueueGuestCallbackArgs(uint32_t opd, const uint64_t args[8]);
 void ps3_hle_register_ctx(uint32_t nid, const char* name, void (*fn)(ppu_context*));
 }
 int diva_menu_pick(const wchar_t* title, const std::vector<std::wstring>& rows, int focus);   /* options_menu.cpp */
+const wchar_t* diva_tr(const wchar_t* en);
 
 static fs::path s_photos;
 
@@ -191,8 +192,8 @@ static void import_run(std::string dir, uint32_t max_size, uint32_t func, uint32
     std::sort(files.begin(), files.end());
     std::vector<std::wstring> rows;
     for (auto& f : files) rows.push_back(f.filename().wstring());
-    if (files.empty()) rows.push_back(L"No picture: put JPG or PNG files in the \"photos\" folder");
-    const int r = diva_menu_pick(L"CHOOSE A PICTURE", rows, 0);
+    if (files.empty()) rows.push_back(diva_tr(L"No picture: put JPG or PNG files in the \"photos\" folder"));
+    const int r = diva_menu_pick(diva_tr(L"CHOOSE A PICTURE"), rows, 0);
     uint32_t result = 1;                      /* CELL_CANCEL */
     if (r >= 0 && r < (int)files.size()) {
         Bytes b;

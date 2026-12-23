@@ -4,7 +4,9 @@
  * gamedata\backups\savedata_<date>_<time>\. Only when the saves changed since
  * the last copy (sizes and dates of every file, in backups\last.sig), and only
  * the newest DIVA_SAVE_BACKUPS copies are kept (default 5; 0 = no backups).
- * To restore one, copy its contents back over the savedata folder. */
+ * F1 > Game "Restore a save backup" writes the name of one in backups\restore.txt:
+ * the next start puts it in place, the saves it replaces going to
+ * backups\before_restore_<date>_<time>\. */
 #include <windows.h>
 #include <algorithm>
 #include <cstdio>
@@ -34,15 +36,59 @@ static unsigned long long tree_signature(const fs::path& dir, unsigned* files)
     return h;
 }
 
+static std::string stamp(const char* prefix)
+{
+    SYSTEMTIME t; GetLocalTime(&t);
+    char name[64];
+    snprintf(name, sizeof name, "%s%04d-%02d-%02d_%02d-%02d-%02d",
+             prefix, t.wYear, t.wMonth, t.wDay, t.wHour, t.wMinute, t.wSecond);
+    return name;
+}
+
+/* The copy is complete before the current saves move, and they move back if it cannot take their place. */
+static void restore_asked(const fs::path& src, const fs::path& base)
+{
+    const fs::path ask = base / "restore.txt";
+    char name[128] = {0};
+    FILE* f = _wfopen(ask.c_str(), L"rb");
+    if (!f) return;
+    const size_t n = fread(name, 1, sizeof name - 1, f);
+    fclose(f);
+    std::error_code ec;
+    fs::remove(ask, ec);                               /* once, even if it fails */
+    name[n] = 0;
+    const fs::path from = base / name, part = src.parent_path() / "savedata.restore", old = base / stamp("before_restore_");
+    unsigned files = 0;
+    if (!n || strpbrk(name, "/\\:") || name[0] == '.' || !fs::is_directory(from, ec) || (tree_signature(from, &files), !files)) {
+        printf("[saves] restore: no such backup\n");
+        return;
+    }
+    fs::remove_all(part, ec);
+    fs::create_directories(src.parent_path(), ec);
+    fs::copy(from, part, fs::copy_options::recursive, ec);
+    if (ec) { printf("[saves] restore FAILED (%s)\n", ec.message().c_str()); fs::remove_all(part, ec); return; }
+    const bool had = fs::exists(src, ec);
+    if (had) fs::rename(src, old, ec);
+    if (!ec) {
+        fs::rename(part, src, ec);
+        if (!ec) { printf("[saves] restored %s (%u files)\n", name, files); return; }
+        std::error_code back;
+        if (had) fs::rename(old, src, back);
+    }
+    printf("[saves] restore FAILED (%s), the saves did not change\n", ec.message().c_str());
+    fs::remove_all(part, ec);
+}
+
 extern "C" void diva_backup_saves(void)
 {
-    int keep = 5;
-    if (const char* e = getenv("DIVA_SAVE_BACKUPS")) keep = atoi(e);
-    if (keep <= 0) return;
     const char* env = getenv("PS3_GAMEDATA_ROOT");
     const fs::path root = (env && *env) ? fs::path(env) : fs::path("gamedata");
     const fs::path src = root / "dev_hdd0" / "home" / "00000001" / "savedata";
     const fs::path base = root / "backups";
+    restore_asked(src, base);
+    int keep = 5;
+    if (const char* e = getenv("DIVA_SAVE_BACKUPS")) keep = atoi(e);
+    if (keep <= 0) return;
     std::error_code ec;
     if (!fs::is_directory(src, ec)) return;
     unsigned files = 0;
@@ -60,11 +106,8 @@ extern "C" void diva_backup_saves(void)
         if (!strcmp(old, sigtxt)) { printf("[saves] backup up to date\n"); return; }
     }
 
-    SYSTEMTIME t; GetLocalTime(&t);
-    char name[64];
-    snprintf(name, sizeof name, "savedata_%04d-%02d-%02d_%02d-%02d-%02d",
-             t.wYear, t.wMonth, t.wDay, t.wHour, t.wMinute, t.wSecond);
-    const fs::path dst = base / name, part = base / (std::string(name) + ".part");
+    const std::string name = stamp("savedata_");
+    const fs::path dst = base / name, part = base / (name + ".part");
     fs::create_directories(base, ec);
     fs::remove_all(part, ec);
     fs::copy(src, part, fs::copy_options::recursive, ec);
