@@ -305,7 +305,7 @@ name	Español
 300062	: Mover cursor   : Cambiar página   : OK   : Atrás
 1000000	¿Volver al menú principal?
 1000001	¿Volver a la DIVA Room?
-1000002	¿Jugar el tutorial?
+1000002	¿Jugar al tutorial?
 1000003	Elige el tutorial\nque quieres jugar.
 1000004	¿Jugar esta canción?
 1000005	¿Ver el vídeo\nde esta canción?
@@ -1379,7 +1379,7 @@ name	Español
 40000534	¡Bien!
 40000535	Ay, Dios mío...
 70000000	Gran debut
-70000001	¡Bienvenida, DIVA!
+70000001	¡Bienvenidos a DIVA!
 70000002	La tierra del EXTREME
 70000003	Iniciación
 70000004	Nivel principiante

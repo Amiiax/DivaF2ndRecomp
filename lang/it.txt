@@ -305,7 +305,7 @@ name	Italiano
 300062	: Muovi cursore   : Cambia pagina   : OK   : Indietro
 1000000	Tornare al menu principale?
 1000001	Tornare alla DIVA Room?
-1000002	Giocare il tutorial?
+1000002	Giocare al tutorial?
 1000003	Scegli il tutorial\nche vuoi giocare.
 1000004	Giocare questa canzone?
 1000005	Guardare il video\ndi questa canzone?
@@ -1241,7 +1241,7 @@ name	Italiano
 40000128	Non voglio che tu te ne vada, ok?
 40000129	Promettimi che resti!
 40000130	Evviva! Continua così!
-40000131	Forte! Bravissimi!
+40000131	Forte! Ben fatto!
 40000132	Niente male! Avanti!
 40000133	Ottimo!
 40000134	Evviva!

@@ -1626,7 +1626,7 @@ name	Nederlands
 40000100	Hé, laten we hier alles veranderen!
 40000101	Ik wil iets anders aan!
 40000102	Mag ik zappen?
-40000103	Laten we iets anders luisteren!
+40000103	Laten we naar iets anders luisteren!
 40000104	Hé, laten we een spelletje doen!
 40000105	Nu even niet. Straks, oké?
 40000106	Alweer? Nee, dank je.

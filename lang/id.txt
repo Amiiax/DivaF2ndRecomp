@@ -1786,7 +1786,7 @@ name	Bahasa Indonesia
 40000527	Dengar, ya...
 40000528	Kamu akan selalu di sisiku, kan?
 40000529	Janji, ya!
-40000530	Kelihatannya bagus! Lanjut!
+40000530	Mantap! Lanjut!
 40000531	Sempurna! Sekali lagi!
 40000532	Tunjukkan kemampuanmu! Ayo!
 40000533	Hore!
