@@ -27,7 +27,7 @@ typedef struct DivaOptions {
     int bday_month;     /* player's birthday: 0 = left to the game, else 1..12 */
     int bday_day;       /* 0..30 (day - 1; settings.ini keeps the day) */
     int button_icons;   /* 0 auto (Xbox when an XInput controller is connected), 1 PlayStation, 2 Xbox */
-    int language;       /* game menus: 0 English (the game's), 1 French, 2 Spanish, 3 German, 4 Italian, 5 Portuguese (lang/, mods.cpp); at the next start */
+    int language;       /* game menus: 0 English (the game's), 1 French, 2 Spanish, 3 German, 4 Italian, 5 Portuguese, 6 Dutch, 7 Russian, 8 Japanese, 9 Traditional Chinese (lang/, mods.cpp); at the next start */
 } DivaOptions;
 
 extern const wchar_t *const diva_window_sizes[];

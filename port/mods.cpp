@@ -13,7 +13,7 @@
  *  - Any other file replaces the loose file at that path under rom\
  *    (sound\bgm\*.ogg, movie\*.avc...).
  *
- * Language (settings.ini Language=1..5, F1 menu): the menus of lang/<code>.txt
+ * Language (settings.ini Language=1..9, F1 menu): the menus of lang/<code>.txt
  * go in like a first mod: the text table and, in French only, the names and the
  * tutorials' blackboard.
  *
@@ -38,7 +38,7 @@ extern "C" uint64_t    g_ps3_fs_overlay_size;
 extern "C" size_t    (*g_ps3_fs_overlay_read)(uint64_t off, uint8_t* dst, size_t want, size_t got);
 extern "C" char* stbi_zlib_decode_malloc(const char* buffer, int len, int* outlen);    /* stb_image */
 #define LANG(c) extern "C" const unsigned char g_lang_##c##_txt[]; extern "C" const unsigned int g_lang_##c##_txt_size;
-LANG(fr) LANG(es) LANG(de) LANG(it) LANG(pt)          /* lang/<code>.txt, embedded (CMakeLists.txt) */
+LANG(fr) LANG(es) LANG(de) LANG(it) LANG(pt) LANG(nl) LANG(ru) LANG(ja) LANG(zh)          /* lang/<code>.txt, embedded (CMakeLists.txt) */
 #undef LANG
 extern "C" const unsigned char g_buttons[];           /* lang/buttons.bin, embedded */
 extern "C" const unsigned int g_buttons_size;
@@ -347,8 +347,9 @@ bool translate_names(std::vector<uint8_t>& farc, const char* txt, size_t len)
         const size_t tab = line.find('\t');
         if (tab != std::string::npos && tab > 5 && line[0] != '#' && line.compare(tab - 5, 5, ".name") == 0) tr[line.substr(0, tab)] = line.substr(tab + 1);
     }
+    if (tr.empty()) return true;             /* a language without names: the game's file as it is */
     std::vector<FarcFile> files;
-    if (tr.empty() || !farc_read(farc, files) || files.size() != 1) return false;
+    if (!farc_read(farc, files) || files.size() != 1) return false;
     const std::string text(files[0].data.begin(), files[0].data.end());
     std::string out;
     int done = 0;
@@ -576,7 +577,9 @@ extern "C" void diva_mods_init(const char* root, const char* rom)
     const Lang kLangs[] = {                  /* from Language=1 on (options_menu.cpp) */
         { "fr", g_lang_fr_txt, g_lang_fr_txt_size }, { "es", g_lang_es_txt, g_lang_es_txt_size },
         { "de", g_lang_de_txt, g_lang_de_txt_size }, { "it", g_lang_it_txt, g_lang_it_txt_size },
-        { "pt", g_lang_pt_txt, g_lang_pt_txt_size },
+        { "pt", g_lang_pt_txt, g_lang_pt_txt_size }, { "nl", g_lang_nl_txt, g_lang_nl_txt_size },
+        { "ru", g_lang_ru_txt, g_lang_ru_txt_size }, { "ja", g_lang_ja_txt, g_lang_ja_txt_size },
+        { "zh", g_lang_zh_txt, g_lang_zh_txt_size },
     };
     if (lang >= 1 && lang <= (int)(sizeof kLangs / sizeof kLangs[0])) {
         const Lang& lg = kLangs[lang - 1];

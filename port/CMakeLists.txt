@@ -255,7 +255,7 @@ if(WIN32)
     # Same order as kLangs in mods.cpp.
     set(_lang_c "${CMAKE_CURRENT_BINARY_DIR}/lang_txt.c")
     set(_lang_src "")
-    foreach(_code fr es de it pt)
+    foreach(_code fr es de it pt nl ru ja zh)
         set(_txt "${CMAKE_CURRENT_SOURCE_DIR}/../lang/${_code}.txt")
         set_property(DIRECTORY APPEND PROPERTY CMAKE_CONFIGURE_DEPENDS "${_txt}")
         file(READ "${_txt}" _hex HEX)

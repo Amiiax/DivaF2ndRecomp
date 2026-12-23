@@ -212,7 +212,7 @@ static void apply_display(HWND game)
 /* A text of this menu in the player's language (settings.ini Language). */
 const wchar_t* diva_tr(const wchar_t* en)
 {
-    if (en && s_opt.language >= 1 && s_opt.language <= 5)
+    if (en && s_opt.language >= 1 && s_opt.language <= 9)
         for (auto& e : k_menu_lang) if (!wcscmp(e.en, en)) return e.tr[s_opt.language - 1];
     return en;
 }
@@ -497,7 +497,7 @@ static void build_model(void)
     }});
     s_tabs.push_back({ L"Game", 1, {
         { L"Frame rate", R_CHOICE, &s_opt.fps60, { L"30 fps (original)", L"60 fps", L"120 fps (experimental)" }, 0, 0, L"120: a 120 Hz screen, or VSync Smooth", false, ID_RATE },
-        { L"Language", R_CHOICE, &s_opt.language, { L"English", L"Français", L"Español", L"Deutsch", L"Italiano", L"Português" }, 0, 0,
+        { L"Language", R_CHOICE, &s_opt.language, { L"English", L"Français", L"Español", L"Deutsch", L"Italiano", L"Português", L"Nederlands", L"Русский", L"日本語", L"繁體中文" }, 0, 0,
           L"The game's menus (not the songs or the lyrics). Applies the next time the game starts", false, ID_LANG, true },
         { L"Pause in background", R_CHOICE, &s_opt.pause_bg, { L"Off", L"On" }, 0, 0, L"Pause while another window has the focus", false, ID_PAUSE },
         { L"Skip start-up logos", R_CHOICE, &s_opt.skip_logos, { L"Off", L"On" }, 0, 0, L"SEGA and Crypton logos (the opening movie: press Start). Applies the next time the game starts", false, ID_LOGOS, true },

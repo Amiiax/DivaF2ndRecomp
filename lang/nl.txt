@@ -1,0 +1,2262 @@
+# Hatsune Miku: Project DIVA F 2nd - Dutch menus (Language option, F1 menu).
+# One line per string: game string id, a tab, the text. "\n" is a new line.
+# A string that is not here stays in English. Song names, lyrics and character names are left to the game.
+100000	Speel het ritmespel.
+100001	Bezoek de kamer van een personage.
+100002	Koop modules en items.
+100003	Maak je eigen video's en ritmes.
+100004	Bekijk AR-concerten en maak foto's.
+100005	Bekijk concerten en maak foto's.
+100006	Download en deel gegevens.
+100007	Bekijk je records.
+100008	Wijzig de spelinstellingen.
+100009	Speel de tutorial.
+100010	Naar het ritmespel.
+100011	Edits spelen.
+100012	Kies een nummer.
+100013	Kies een nummer.
+100014	Kies een nummer.
+100015	Kies een verbinding.
+100019	Kies een optie.
+100020	Kies het nummer.
+100021	Stel het tempo (BPM) en de maatsoort in.
+100022	Kies de module voor de video.
+100023	Kies het podium voor de video.
+100024	Kies Edit-gegevens.
+100025	Kies een voorbeeld-Edit.
+100026	Deel en download Edits.
+100030	Deel en download Edits.
+100033	Deel en download Edits.
+100046	Maak foto's met personages.
+100048	Bekijk concerten.
+100049	Kies achtergrond en poses voor je foto's.
+200000	: Terug
+200001	: Terug
+200002	: OK
+200003	: Cursor   : OK   : Terug
+200004	: Cursor   : OK   : Terug
+200005	: Cursor   : Draaien   : Zoomen   : Draaiing herstellen   : OK
+200006	: Cursor   : Draaien   : Positie draaien/Zoomen   : Draaiing herstellen   : OK
+200007	: Help   : Cursor   : Niveau   : Pagina   : Voorbeeld   : Sorteren   : OK   : Terug   
+200008	: Cursor   : Niveau   : OK   : Terug
+200009	: Cursor   : OK   : Terug
+200010	: OK   : Terug
+200011	: Cursor   : OK   : Sluiten
+200012	: Cursor   : OK   : Terug
+200013	: Cursor   : Wijzigen   : Voorbeeld   : Sluiten
+200014	: Cursor   : OK   : Sluiten
+200015	: Cursor   : OK
+200016	: Sluiten
+200017	: Help   : Cursor   : Tabblad   : Pagina   : OK   : Terug
+200018	: Cursor   : Favoriet   : OK   : Terug
+200019	: Cursor   : Favoriet   : OK   : Terug
+200020	: Bron bewerken   : Tabblad   : Cursor   : Pagina   : Voorbeeld   : OK   : Terug
+200021	: Bron bewerken   : Tabblad   : Cursor   : Pagina   : Voorbeeld   : OK   : Terug
+200022	: Cursor   : OK   : Terug
+200023	: Cursor   : Pagina   : OK   : Terug
+200024	: Cursor   : Pagina   : OK   : Terug
+200025	: Cursor   : OK   : Terug
+200026	: Cursor   : Snel bewegen   : Draaien   : Voorbeeld tonen   : OK   : Terug
+200027	: Cursor   : Snel bewegen   : Draaien   : Zoomen   : Voorbeeld tonen   : OK   : Terug
+200028	: Cursor   : Snel bewegen   : OK   : Terug
+200029	: Cursor   : Snel bewegen   : Voorbeeld tonen   : OK   : Terug
+200030	: Aantal   : Cursor   : OK   : Terug
+200031	: Cursor   : OK   : Terug
+200032	Opslaan... Even geduld.
+200033	: Cursor   : OK   : Terug
+200034	: Cursor   : Soort nummer   : Pagina   : OK   : Terug
+200035	: Help   : Tabblad   : Cursor   : Pagina   : Voorbeeld   : OK   : Terug
+200036	: Help   : Markeringen   : OK   : Terug
+200037	: Help   : Cursor   : Zoomen   : OK   : Terug
+200038	: Pauzemenu   : Hulp tonen   : Zoomen   : Kader tonen   : Songtekst aan/uit
+200039	: Terug
+200040	: Cursor   : OK   : Terug
+200041	: Hulp tonen   : Terug
+200042	: Help   : Hulp tonen   : Ander personage   : Foto maken   : Personage bewegen   : Draaien/Zoomen    : As draaien/Kantelen    : Menu   : Positie herstellen   : Terug
+200043	: Ander personage   : Cursor   : Menu verplaatsen   : OK   : Sluiten
+200044	: Cursor   : OK   : Terug
+200045	: Help   : Cursor   : OK   : Terug
+200046	: Cursor   : Aanpassing wissen   : OK   : Terug
+200047	: Cursor   : Ander personage   : Aanpassing wissen   : OK   : Terug
+200048	: Cursor   : Snel bewegen   : Draaien   : Zoomen   : OK   : Terug
+200049	: Cursor   : Snel bewegen   : Draaien   : Zoomen   : Dragen   : Terug
+200050	: Cursor   : Kiezen   : Terug
+200051	: Cursor   : Pagina   : OK   : Terug
+200052	: Help   : Opties   : Volledig scherm   : Snel bewegen   : Bewegen   : Kiezen   : Zoomen   : Video bekijken   : Bewerkmenu   : OK
+200053	: Help   : Opties   : Volledig scherm   : Snel bewegen   : Bewegen   : Kiezen   : Zoomen   : Video bekijken   : Bewerkmenu
+200054	: Help   : Opties   : Hoofdscherm   : Lijnen aan/uit   : Snel bewegen   : Bewegen   : Kiezen   : Zoomen   : Video bekijken   : Bewerkmenu   : OK
+200055	: Help   : Opties   : Hoofdscherm   : Lijnen aan/uit   : Snel bewegen   : Bewegen   : Kiezen   : Zoomen   : Video bekijken   : Bewerkmenu
+200056	: Cursor   : OK   : Terug
+200057	: Tabblad   : Cursor   : Pagina   : Voorbeeld   : OK   : Terug
+200058	: Help   : Cursor   : BPM/Maatsoort   : Voorbeeld   : Metronoom   : OK   : Terug
+200059	: Voorbeeld   : BPM meten   : Terug
+200060	: Cursor   : OK   : Terug
+200061	: Cursor   : OK   : Terug
+200062	: Instellen   : OK/Toetsenbord   : Terug
+200063	: Kiezen   : Snel bewegen   : OK/Andere kleur   : Terug
+200064	: Cursor   : Instellen   : OK   : Terug
+200065	: Cursor   : Instellen   : OK   : Terug
+200066	: Cursor   : Instellen   : OK   : Terug
+200067	: Cursor   : Categorie   : Naar palet   : Pagina   : OK   : Terug
+200068	: Cursor   : Categorie   : Palet bewerken   : Pagina   : OK   : Terug
+200069	: Help   : Cursor   : Instellen   : Kijkpunt   : Personage bewegen   : OK/Toetsenbord   : Terug
+200070	: Help   : Cursor   : Categorie   : Kijkpunt   : Zoomen   : Voorbeeld   : Naar palet   : Pagina   : OK   : Terug
+200071	: Help   : Cursor   : Categorie   : Kijkpunt   : Zoomen   : Voorbeeld   : Palet bewerken   : Pagina   : OK   : Terug
+200072	: Cursor   : Instellen   : Overgangen uit   : Kijkpunt   : Zoomen   : Voorbeeld   : OK/Toetsenbord   : Terug
+200073	: Cursor   : Categorie   : Kijkpunt   : Zoomen   : Voorbeeld   : Pagina   : OK   : Terug
+200074	: Cursor   : Categorie   : Naar palet   : Pagina   : OK   : Terug
+200075	: Cursor   : Categorie   : Palet bewerken   : Pagina   : OK   : Terug
+200076	: Cursor   : Instellen   : Overgangen uit   : Voorbeeld   : OK/Toetsenbord   : Terug
+200077	: Kiezen   : Pagina   : OK   : Terug
+200078	: Cursor   : Categorie   : Naar palet   : Pagina   : OK   : Terug
+200079	: Cursor   : Categorie   : Palet bewerken   : Pagina   : OK   : Terug
+200080	: Instellen   : Overgangen uit   : Voorbeeld   : OK/Toetsenbord   : Terug
+200081	: Cursor   : Instellen   : Overgangen uit   : Voorbeeld   : OK/Toetsenbord   : Terug
+200082	: Cursor   : Categorie   : Kijkpunt   : Zoomen   : Naar palet   : Pagina   : OK   : Terug
+200083	: Cursor   : Categorie   : Kijkpunt   : Zoomen   : Palet bewerken   : Pagina   : OK   : Terug
+200084	: Cursor   : Instellen   : Overgangen uit   : Kijkpunt   : Zoomen   : Voorbeeld   : OK/Toetsenbord   : Terug
+200085	: Cursor   : Categorie   : Naar palet   : Pagina   : OK   : Terug
+200086	: Cursor   : Categorie   : Palet bewerken   : Pagina   : OK   : Terug
+200087	: Cursor   : Instellen   : Overgangen uit   : Voorbeeld   : OK/Toetsenbord   : Terug
+200088	: Cursor   : Categorie   : Pagina   : OK   : Terug
+200089	: Cursor   : Voorbeeld   : Pagina   : OK   : Terug
+200090	: Cursor   : Categorie   : Voorbeeld   : Naar palet   : Pagina   : OK   : Terug
+200091	: Cursor   : Categorie   : Voorbeeld   : Palet bewerken   : Pagina   : OK   : Terug
+200092	: Help   : Cursor   : Instellen   /: Camera bewegen   +/: Camera en focus bewegen   +/: Focus bewegen   : Voorbeeld   : OK/Toetsenbord   : Terug
+200093	: Cursor   : Instellen   : OK   : Terug
+200094	: Instellen   : Herstellen   : Ander patroon   : OK   : Terug
+200095	: Cursor   : Categorie   : Voorbeeld   : Naar palet   : Pagina   : OK   : Terug
+200096	: Cursor   : Categorie   : Voorbeeld   : Palet bewerken   : Pagina   : OK   : Terug
+200097	: Cursor   : Instellen   : Voorbeeld   : OK/Toetsenbord   : Terug
+200098	: Cursor   : Categorie   : Voorbeeld   : Naar palet   : Pagina   : OK   : Terug
+200099	: Cursor   : Categorie   : Voorbeeld   : Palet bewerken   : Pagina   : OK   : Terug
+200100	: Cursor   : Instellen   : Voorbeeld   : OK/Toetsenbord   : Terug
+200101	: Cursor   : Pagina   : OK   : Terug
+200102	: Cursor   : OK   : Terug
+200103	: Cursor   : OK   : Terug
+200104	: Cursor   : OK   : Terug
+200105	: Cursor   : Instellen   : Voorbeeld   : Metronoom   : OK/Toetsenbord   : Terug
+200106	: Cursor   : Instellen   : OK   : Terug
+200107	: Help   : Cursor   : OK   : Terug
+200108	: Cursor   : OK   : Terug
+200109	: Cursor   : OK   : Terug
+200110	: Cursor   : Snel bewegen   : OK   : Terug
+200111	: Cursor   : OK   : Terug
+200112	: Noot   : Dubbele noot   ＋: Lange noot   : Scratch   : Dubbele scratch   ＋: Scratchketen   : Terug
+200113	: Noot   : Dubbele noot   ＋: Lange noot   : Veeg   : Dubbele veeg   ＋: Veegketen   : Terug
+200114	: Noot   +: Lange noot   : Scratch   ＋/: Scratchketen   ＋: Video bekijken   : Cursor   : Snel bewegen   : Terug
+200115	: Noot   +: Lange noot   : Veeg   ＋/: Veegketen   ＋: Video bekijken   : Cursor   : Snel bewegen   : Terug
+200116	: Cursor   : OK   : Terug
+200117	: Bewegen   : Cursor   : OK   : Terug
+200118	: Cursor   : Bewegen   : Pagina   : OK   : Terug
+200119	: Positie/Baan   : Bewegen   : Snel bewegen   : Bewerkmenu   : Video bekijken   : OK   : Terug
+200120	: Positie/Baan   : Positie verplaatsen   +: Positie fijn afstellen   : OK   : Terug
+200121	: Positie/Baan   : Baan instellen   +: Baan fijn afstellen   :Vorige baan kopiëren   : OK   : Terug
+200122	: Cursor   : Snel bewegen   : OK   : Terug
+200123	: Cursor   : Snel bewegen   : OK   : Terug
+200124	: Help   : Cursor   : OK   : Terug
+200125	: Cursor   : Knopgeluid horen   : OK   : Sluiten
+200126	: Cursor   : Scratchgeluid horen   : OK   : Sluiten
+200127	: Cursor   : Veeggeluid horen   : OK   : Sluiten
+200128	: Cursor   : Instellen   : Pagina   : OK   : Sluiten
+200129	: Cursor   : OK   : Terug
+200130	: Stoppen   : Positie herstellen
+200131	: Cursor   : Pagina   : Voorbeeld   /: Camera bewegen   : OK   : Terug
+200132	: Cursor   : Voorbeeld   : Metronoom   : OK   : Terug
+200133	: Cursor   : Voorbeeld   : Metronoom   : OK   : Terug
+200134	: Terug
+200135	: OK   : Terug
+200136	: Help   : Pagina   : Cursor   : OK   : Terug
+200137	: Help   : OK   : Terug
+200138	: Cursor   : Pagina   : OK   : Terug
+200139	: Cursor   : OK   : Terug
+200140	: Cursor   : Pagina   : Ranglijst: toevoegen/verwijderen   : Vernieuwen   : OK   : Terug
+200141	: Cursor   : Week/Totaal   : Pagina   : OK   : Terug
+200142	: Cursor   : OK   : Terug
+200143	: Cursor   : Volume   : Voorbeeld   : Standaard   : Terug
+200144	: Cursor   : Wijzigen   : Standaard   : Terug
+200145	: Cursor   : Standaard   : OK   : Terug
+200146	: Sluiten   : Doorgaan   : Terug
+200147	: Doorgaan   : Terug
+200148	: Help   : Kijkpunt   : Zoomen   : Andere camera   : Menu openen   : Contactmodus   : Terug
+200149	: Help   : Menu openen   : Terug
+200150	: Cursor   : OK   : Terug
+200151	: Cursor   : OK   : Terug
+200152	: Terug
+200153	: Tijd wijzigen   : OK   : Terug
+200154	: Soort wekker   : Cursor   : Pagina   : Voorbeeld   : OK   : Terug
+200155	: Help   : Alles kiezen/wissen   : Cursor   : Pagina   : Keuzemenu   : Kiezen/wissen   : OK   : Terug
+200156	: Cursor   : OK   : Terug
+200157	: Fijn bewegen   : Bewegen   : Kiezen   : Zoomen   : Plakken   : Terug
+200158	: Help   : Cursor   : OK   : Terug
+200159	: Cursor   : OK   : Terug
+200160	: Cursor   : OK   : Terug
+200161	: Ander nummer   : Terug
+200162	: Cursor   : Pagina   : Terug
+200163	: Cursor   : OK   : Terug
+200164	: Cursor   : Pagina   : OK   : Terug
+200165	: Cursor   : Profielmenu   : OK   : Terug
+200166	: Ander profiel   : Andere info   : Terug
+200167	: Cursor   : Pagina   : Terug
+200168	: Cursor   : OK   : Terug
+200169	: Help   : Tabblad   : Cursor   : Pagina   : OK   : Terug
+200170	: Cursor   : Pagina   : OK   : Terug
+200171	: Cursor   : Pagina   : OK   : Terug
+200172	: Wijzigen   : Cursor   : Voorbeeld   : OK   : Terug
+200173	: Cursor   : Pagina   : Voorbeeld   : OK   : Terug
+200174	: Cursor   : Pagina   : OK   : Terug
+200175	: Cursor   : Pagina   : OK   : Terug
+200176	: Cursor   : OK   : Terug
+200177	: Cursor   : OK   : Terug
+200178	: Cursor   : Draaien   : OK   : Terug
+200179	: Cursor   : Draaien   : OK   : Terug
+200180	: Cursor   : OK   : Terug
+200181	: Cursor   : Draaien   : OK   : Terug
+200182	: Cursor   : OK   : Terug
+200183	: Item kiezen   : OK   : Terug
+200184	: Item kiezen   : OK   : Terug
+200185	: Positie verplaatsen   : Alles verwijderen   : Plaatsen/Wisselen   : Terug
+200186	: Positie verplaatsen   : Alles verwijderen   : Plaatsen/Wisselen   : Terug
+200187	: Positie verplaatsen   : Alles verwijderen   : Plaatsen/Wisselen   : Terug
+200188	: Cursor   : Snel bewegen   : Voorbeeld   : OK   : Terug
+200189	: Miniatuur maken   : Miniatuur wissen   : Terug
+200190	: Cursor   : Pagina   : OK   : Terug
+200191	: Help   : Tabblad   : Cursor   : Pagina   : Terug
+200192	: Cursor   : Pagina   : OK   : Terug
+200193	: Bron bewerken   : Tabblad   : Cursor   : Pagina   : Voorbeeld   : OK
+200194	: Bron bewerken   : Tabblad   : Cursor   : Pagina   : Voorbeeld   : OK
+200195	: Ander personage   : Cursor   : Instellen   : Menu verplaatsen   : Sluiten
+200196	: Menu tonen   : Ander personage   : Cursor   : Instellen   : Menu verplaatsen   : Sluiten
+200197	: Cursor   : OK   : Terug
+200198	: Cursor   : Pagina   : Opnieuw zoeken   : Details   : OK   : Terug
+200199	: Cursor   : Pagina   : OK   : Terug
+200200	: Cursor   : Pagina   : Opnieuw zoeken   : Personage kiezen   : OK   : Terug
+200201	: Cursor   : Pagina   : Profielmenu   : OK   : Terug
+200202	: Cursor   : Wijzigen   : OK   : Terug
+200203	: Help   : Kijkpunt   : Andere camera   : Menu openen   : Contactmodus   : Terug
+200204	: Cursor   : Pagina   : Details   : OK   : Terug
+200205	: Cursor   : Pagina   : OK   : Terug
+200206	: Cursor   : OK   : Terug
+200207	: Cursor   : Pagina   : OK   : Terug
+300000	: Help   : Cursor   : Niveau   : Pagina   : Voorbeeld   : Sorteren   : OK   : Terug
+300001	: Cursor   : OK   /: Sluiten
+300002	: Help   : Cursor   : Tabblad   : Pagina   : OK   : Terug
+300003	: Bron bewerken   : Tabblad   : Cursor   : Pagina   : Voorbeeld   : OK   : Terug
+300004	: Bron bewerken   : Tabblad   : Cursor   : Pagina   : Voorbeeld   : OK   : Terug
+300005	: Bron bewerken   : Tabblad   : Cursor   : Pagina   : Voorbeeld   : OK
+300006	: Bron bewerken   : Tabblad   : Cursor   : Pagina   : Voorbeeld  : OK
+300007	: Cursor   : Snel bewegen   : Draaien   : Voorbeeld tonen   : OK   : Terug
+300008	: Cursor   : Snel bewegen   : Draaien   : Zoomen   : Voorbeeld tonen   : OK   : Terug
+300009	: Cursor   : Snel bewegen   : OK   : Terug
+300010	: Cursor   : Snel bewegen   : Voorbeeld tonen   : OK   : Terug
+300011	: Cursor   : Snel bewegen   : Draaien   : Zoomen   : OK   : Terug
+300012	: Cursor   : Snel bewegen   : Draaien   : Zoomen   : Dragen   : Terug
+300013	: Cursor   : Pagina   : OK   : Terug
+300014	: Cursor   : Pagina   : OK   : Terug
+300015	: Cursor   : Pagina   : OK   : Terug
+300016	: Cursor   : Pagina   : Terug
+300017	: Help   : Tabblad   : Cursor   : Pagina   : OK   : Terug
+300018	: Soort wekker   : Cursor   +/: Snelle cursor   : Voorbeeld   : OK   : Terug
+300019	: Help   : Alles kiezen/wissen   : Cursor   : Pagina   : Keuzemenu   : Kiezen/wissen   : OK   : Terug
+300020	: Cursor   : Pagina   : Terug
+300021	: Help   : Cursor   +/: Snelle cursor   : OK   : Terug
+300022	: Cursor   +/: Snelle cursor   : OK   : Terug
+300023	: Wijzigen   : Cursor   +/: Snelle cursor   : Voorbeeld   : OK   : Terug
+300024	: Tabblad   : Cursor   ＋/: Snelle cursor   : Voorbeeld   : OK   : Terug
+300025	: Cursor   +/: Snelle cursor   : OK   : Terug
+300026	: Cursor   +/: Snelle cursor   : OK   : Terug
+300027	: Hulp tonen   : Help   : Ander personage   : Foto maken   : Personage bewegen   : Draaien/Zoomen   : As draaien/Kantelen   : Menu   : Positie herstellen   : Terug
+300028	: Ander personage   : Cursor   : Menu verplaatsen   : OK   : Sluiten
+300029	: Cursor   : Pagina   : Voorbeeld   : OK   : Terug
+300030	: Tabblad   : Cursor   : Pagina   : Voorbeeld   : OK   : Terug
+300031	: Cursor   : Pagina   : Voorbeeld   /: Camera bewegen   : OK   : Terug
+300032	: Cursor   : OK   : Terug
+300033	: Kiezen   : Snel bewegen   : OK/Andere kleur   : Terug
+300034	: Help   : Cursor   : Instellen   : Kijkpunt   : Personage bewegen   : OK/Toetsenbord   : Terug
+300035	: Cursor   : Categorie   : Kijkpunt   : Zoomen   : Voorbeeld   : Pagina   : OK   : Terug
+300036	: Kiezen   : Pagina   : OK   : Terug
+300037	: Cursor   : Categorie   : Pagina   : OK   : Terug
+300038	: Cursor   : Instellen   : OK   : Terug
+300039	: Cursor   : OK   : Terug
+300040	: Cursor   : OK   : Terug
+300041	: Cursor   : Snel bewegen   : OK   : Terug
+300042	: Cursor   : Snel bewegen   : Video bekijken   : OK   : Terug
+300043	: Cursor   : Snel bewegen   : Video bekijken   : OK   : Terug
+300044	: Cursor   : Pagina   : OK   : Terug
+300045	: Cursor   : Pagina   : OK   : Terug
+300046	: Cursor   : Snel bewegen   : OK   : Terug
+300047	: Bewegen   : Snel bewegen   : Cursor   : Pagina   : OK   : Terug
+300048	: Positie/Baan   : Bewegen   : Snel bewegen   : Bewerkmenu   : Video bekijken   : OK   : Terug
+300049	: Cursor   : Snel bewegen   : OK   : Terug
+300050	: Cursor   : Snel bewegen   : OK   : Terug
+300051	: Cursor   : Pagina   : Instellen   : OK   : Terug
+300052	: Cursor   : Snel bewegen   : OK   : Terug
+300053	: Help   : Hand bewegen   : Achterkant   : Aanraken   : Menu openen   : Terug
+300054	: Cursor   : OK   : Terug
+300055	: Cursor   : Draaien   : OK   : Terug
+300056	: Cursor   : Draaien   : OK   : Terug
+300057	: Cursor   : OK   : Terug
+300058	: Cursor   : Draaien   : OK   : Terug
+300059	: Ander personage   : Cursor   : Instellen   : Menu verplaatsen   : OK   : Sluiten
+300060	: Menu tonen   : Ander personage   : Cursor   : Instellen   : Menu verplaatsen   : Sluiten
+300061	: Help   : Tabblad   : Cursor   : Pagina   : Bewerkmenu   : OK   : Terug
+300062	: Cursor   : Pagina   : OK   : Terug
+1000000	Terug naar het hoofdmenu?
+1000001	Terug naar de DIVA Room?
+1000002	De tutorial spelen?
+1000003	Kies de tutorial die\nje wilt spelen.
+1000004	Dit nummer spelen?
+1000005	De video van dit\nnummer bekijken?
+1000006	Terug naar de nummerkeuze?
+1000007	Terug naar het titelscherm?
+1000008	Terug naar het titelscherm?\nNiet-opgeslagen gegevens gaan verloren.
+1000009	Je verlaat de Edit-modus.\nNiet-opgeslagen wijzigingen gaan verloren.\nDoorgaan?
+1000010	Naar het aanpasmenu?
+1000012	Dit nummer spelen?
+1000020	Portretmodus verlaten?
+1000021	Fotostudio verlaten?
+1000022	Naar het aanpasmenu?
+1000023	Positie herstellen?
+1000024	Deze opstelling wissen?
+1000025	Minispel stoppen?
+1000026	Nog een keer spelen?
+1000027	"%s"\nkopen\nvoor %d Diva Points?
+1000028	Veel plezier ermee!
+1000029	Je hebt niet genoeg Diva Points!
+1000030	Er zijn nu geen skins\nte koop.
+1000031	Terug naar de portretmodus?
+1000032	Terug naar de fotostudio?
+1000034	Terug naar de Live Studio?
+1000035	[Nummer in de kijker]\n\nNummers in regenboogkleuren staan\n"in de kijker". Haal je er een, dan krijg je\nmeer Diva Points dan normaal.\nDeze bonus krijg je maar één keer!
+1000037	Geen Edits. Terug naar\nhet ritmespelmenu.
+1000038	Er is niets om te bewerken.
+1000039	Aan favorieten toevoegen
+1000040	Favoriet hernoemen
+1000041	Favoriet wissen
+1000042	Favoriet verplaatsen
+1000043	Deze favoriet hernoemen?
+1000044	Deze favoriet wissen?
+1000045	Deze favoriet verplaatsen?
+1000046	Aan je favorieten toevoegen?
+1000047	Aan favorieten toegevoegd.
+1000048	Toevoegen aan favorieten mislukt.
+1000049	Naar de winkel?
+1000050	Bij deze module kunnen geen items worden gebruikt.
+1000051	Deze module kan niet in de DIVA Room.
+1000052	Alle gedragen items uitdoen?
+1000053	Kon geen tekst invoeren.
+1000054	Terug naar het aanpassen?
+1000055	Er is niets om te laden.
+1000056	Terug naar het bewerken?
+1000057	Deze favoriet laden?
+1000058	Deze favoriet overschrijven?
+1000059	Je kunt geen favorieten van\nandere personages laden.
+1000060	Staat al in je favorieten.
+1000061	Wijzigingen ongedaan maken?
+1000062	Dit aan je palet toevoegen?
+1000063	Palet hernoemen
+1000064	Palet wissen
+1000065	Je palet hernoemen?
+1000066	Je palet wissen?
+1000067	Nieuwe systeemgegevens maken voor\n"Hatsune Miku: Project DIVA F 2nd"?
+1000068	Dit spel kan automatisch opslaan.\nWil je automatisch opslaan inschakelen?\n\n* Je kunt dit later wijzigen in het menu Overige.\n* De Edit-modus slaat niet automatisch op.
+1000071	Er is niet genoeg videoruimte.\nMaak ruimte via je module-instellingen.
+1000072	De vorige module gebruiken?
+1000073	De aanbevolen module gebruiken?
+1000074	De standaardmodule gebruiken?
+1000075	Wijzigingen ongedaan maken?
+1000076	Je hebt deze titel nog niet.
+1000077	Dit profiel is vergrendeld en kan niet worden gewist.
+1000078	Dit profiel wissen?
+1000081	Bij sommige tv's moet je de beeldgrootte\naanpassen.\nZorg dat het rode kader op je scherm past.\nJe vindt deze instelling ook in het menu Overige.
+1000082	Info over te ontgrendelen items bekijken?
+1000085	Het nieuwe nummer "%s"\nis nu te kiezen.
+1000086	Je kunt nu de tutorial "%s" spelen.
+1000087	De module "%s"\nis nu te koop in de winkel!
+1000088	Het item "%s"\nis nu te koop in de winkel!
+1000089	Je kunt nu naar de DIVA Room van %s.
+1000090	Het kamerthema "%s"\nis nu te koop.
+1000091	Het meubel "%s"\nis nu te koop.
+1000092	Het kameritem "%s"\nis nu te koop.
+1000093	Het cadeau "%s"\nis nu te koop.
+1000094	Je kunt nu de Live Studio-versie spelen van\n"%s".
+1000096	De skin "%s"\nis nu te koop.
+1000097	Je hebt de titel\n"%s" verdiend.
+1000105	Opgeslagen.
+1000110	De systeemgegevens zijn gewist. Cross-Save en\nautomatisch opslaan staan uit. Je zet ze weer\naan via "Opslaan" in het menu "Overige",\nals je daar je gegevens opslaat.
+1000112	Opslaan mislukt. De drie vereiste plaatsen voor\nsysteemgegevens konden niet worden gemaakt.
+1000113	Opslag controleren...
+1000114	Nummer niet gevonden. Van de lijst gehaald.
+1000118	Geen opslag gevonden.
+1100009	Terug
+1100048	Deze gegevens zijn gewist.
+1100049	Edit opslaan
+1100050	Edit wissen
+1100051	Wissen
+1100052	Gegevens ophalen mislukt.
+1100053	(Gewist)
+1100064	Edit wissen...
+1100065	Edit wissen\nmislukt.
+1100067	Edit\ngewist.
+1100068	Systeemgegevens moeten worden opgeslagen.\nDoorgaan?
+1100124	Systeemgegevens worden opgeslagen.\nIs dat goed?
+1100138	Deze gegevens wissen?
+1100139	Gegevens overschrijven?
+1100140	Kon geen tekst invoeren.
+1100141	Dit nummer is te groot\nom te importeren.
+1100142	Te weinig ruimte!
+1200000	De laatste positie\nkopiëren?
+1200001	De camerahoek\nherstellen?
+1200002	De animatie wordt hierop\naangepast.
+1200003	Je kunt geen animatie wissen\nzolang er een instrument is.
+1200004	Je kunt geen animatie kopiëren\nzolang er een instrument is.
+1200005	Je kunt geen animatie verplaatsen\nzolang er een instrument is.
+1200006	Je kunt geen animatie bewerken\nzolang er een instrument is.
+1200007	Je kunt geen animatie instellen\nzolang er een instrument is.
+1200008	Kies waar je deze Edit\nwilt kopiëren.
+1200009	De Edit is geladen.
+1200010	Edit kopiëren mislukt.
+1200011	Kopiëren geannuleerd.
+1200012	Edit laden mislukt.
+1200013	Laden geannuleerd.
+1200014	Edit wissen mislukt.
+1200015	Wissen geannuleerd.
+1200016	Er is een wachtwoord ingesteld.\nVoer het wachtwoord in.\nDruk op  om te annuleren\nen naar het bewerkmenu te gaan.
+1200017	Onjuist wachtwoord!\nDruk op  om te annuleren\nen terug te gaan.
+1200018	Onjuist wachtwoord!\nTerug naar het bewerkmenu.
+1200019	Er is een wachtwoord ingesteld.\nVoer het wachtwoord in.\nDruk op  om te annuleren\nen naar de opties te gaan.
+1200020	Onjuist wachtwoord!\nDruk op  om te annuleren\nen naar de opties te gaan.
+1200021	Onjuist wachtwoord!\nTerug naar de bewerkopties.
+1200022	Wachtwoord juist
+1200023	Druk op  om te starten.\nTik  op de maat mee:\n30 seconden ritme geven\nde gemiddelde BPM.
+1200024	Noten na deze maat worden gewist\nen de invoer wordt realtime.\nKlopt de BPM niet, dan lopen nummer\nen noten misschien niet gelijk.\nLet op: bij realtime invoer kun je\nwijzigingen niet terugdraaien met\n"Herstellen" in het bewerkmenu.
+1200025	Noten in de lus worden gewist\nen de invoer wordt realtime.\nKlopt de BPM niet, dan lopen nummer\nen noten misschien niet gelijk.\nLet op: bij realtime invoer kun je\nwijzigingen niet terugdraaien met\n"Herstellen" in het bewerkmenu.
+1200026	Ruimte voor noten\nis vol.
+1200027	Er kunnen geen Technical Zones\nmeer bij. Wis er eerst een die\nje al hebt geplaatst.
+1200028	Hier kan geen Technical Zone:\nhij ligt te dicht bij een\nandere Technical Zone.
+1200030	Sommige gegevens zijn vervangen,\nomdat je de bijbehorende\ninhoud nog niet hebt gekocht.
+1200031	De videoruimte is vol.\nKies een andere module of een\nander podium.
+1200032	Geen gegevens gevonden.
+1200033	De lus is te kort.
+1200034	Stel het begin in.
+1200035	Stel het einde in.
+1200036	Stel het bereik in.
+1200037	Wijzig de lengte.
+1200038	Er kan geen songtekst meer bij.
+1200039	Je video is te groot om verder\nte bewerken. Maak hem kleiner.
+1200040	Bij het laden gaan alle\nniet-opgeslagen Edits verloren.\nDoorgaan?
+1200041	Alleen de noten die er al zijn\ngaan mee. Is dat goed?
+1200042	Er is geen lus. Druk op \nom hem in het menu te maken.
+1200043	De lus is te kort. Kies minstens\neen kwartnoot.
+1200044	Kies een bewerkmodus\nJe kunt in beide modi hetzelfde bewerken.
+1200045	Kies een bereik\nen druk op .
+1200046	Kies een bereik\nen druk op .
+1200052	De miniatuur wordt\noverschreven. Is dat goed?
+1200053	Miniatuur gemaakt.\nJe ziet hem bij "Info van het\nnummer" in de\nbewerkopties.
+1200054	De miniatuur wordt gewist.\nIs dat goed?
+1200055	Stel het bereik in.
+1200056	De triool past hier niet.\nKies een andere plek.
+1200057	Kan de noot niet wissen.\n\nPas de noten eromheen aan,\nzodat ze op de ketenlijn\nbinnen 4 tellen van elkaar\nliggen, en probeer opnieuw.
+1200058	Bron van het geluid
+1200059	Geen bron bekend.\nVul die in bij de bewerkopties.
+1200060	Het nummer van de Edit is\nvervangen, omdat je het\noriginele nummer niet hebt.
+1200061	Echte lengtes
+1200062	Zelfde lengte
+1200063	: Noot invoegen
+1200064	: Terug
+1300002	Korte uitleg over\nde ontgrendellijst.
+1300003	Korte uitleg over\nEdits spelen.
+1300008	Korte uitleg over\nverzoeken van de\npersonages.
+1300010	Korte uitleg over\ncontact met de\npersonages.
+1300016	Korte uitleg over\nhet hoofdscherm.
+1300017	Korte uitleg over\nde eenvoudige modus.
+1300018	Korte uitleg over\nMikudayo.
+1300019	Korte uitleg over\naanpassen.
+1300020	Korte uitleg over\nhet plaatsen.
+1300021	Korte uitleg over\nanimaties.
+1300022	Korte uitleg over\ncamera's.
+1300023	Korte uitleg over\nnoten.
+1300024	Korte uitleg over\nde bewerkopties.
+1300026	Korte uitleg over\nportretten.
+1300027	Korte uitleg over\nde fotostudio.
+1300028	Korte uitleg over\nde nummerkeuze.
+1300030	Korte uitleg over\nde Live Studio.
+1400000	Deze kamer opnieuw inrichten?
+1400001	Naar het aanpasmenu?
+1400002	Itemscènes bekijken?
+1400003	Een cadeau kiezen?
+1400004	De scènecollectie bekijken?
+1400005	Naar %s gaan?
+1400006	%s gebruiken?
+1400007	Naar de winkel?
+1400008	Naar de winkel?
+1400009	%s geven\naan %s?
+1400010	Instellingen van %s verlaten?
+1400011	Instellingen van %s wijzigen?
+1400012	Een spelletje spelen?
+1400013	Je bent al in deze kamer.
+1400014	Je kunt nog niet naar deze kamer.
+1400015	Je kunt dit apparaat nog niet gebruiken.
+1400016	Alle items op de vloer\nverwijderen?
+1400017	Alle items op de plank\nverwijderen?
+1400018	Alle items aan de muur\nverwijderen?
+1400019	Je hebt 22 items geplaatst.\nMeer is niet mogelijk.
+1400020	Afbeelding op het scherm gezet.
+1400021	Laden mislukt.\nKies een afbeelding tussen\n256x256 en 1920x1080 px, in JPG of\nPNG, van hoogstens 10 MB.
+1400022	Laden mislukt.
+1400023	Dit verzoek aannemen?
+1400024	Misschien is dit geen goed moment...
+1400025	dit personage
+1500000	De tv uitzetten?
+1500001	Deze afspeellijst wissen?
+1500002	Dit nummer wissen?
+1500003	Afspelen starten?
+1500006	Annuleren
+1500007	Te weinig ruimte. Maak ruimte in\nje afspeellijst.
+1600000	Laden mislukt.\nKies een afbeelding tussen\n256x256 en 1920x1080 px, in JPG of\nPNG, van hoogstens 10 MB.
+1600001	Laden mislukt.
+1600002	Een andere achtergrond kiezen?
+1600004	2D-afbeeldingen
+1600005	Achtergrond herstellen
+1600006	Afbeelding opslaan mislukt.\nMaak eerst ruimte vrij.
+1600007	Afbeelding opslaan mislukt.
+1700000	Opslag van een ander kan niet worden gebruikt.
+1700001	Te weinig ruimte.
+1700007	Opslaan annuleren?
+1700008	Laden annuleren?
+1700009	Wissen annuleren?
+1700010	Opslaan mislukt.\nOpslaan annuleren?
+1700011	Laden mislukt.\nLaden annuleren?
+1700012	Wissen mislukt.\nWissen annuleren?
+1700013	%s\nopslaan mislukt.\nOpslaan annuleren?
+1700014	%s\nladen mislukt.\nLaden annuleren?
+1800000	Het spel wordt geïnstalleerd.\nJe hebt minstens %lldMB vrije ruimte\nnodig. Doorgaan?
+1800001	Installatie annuleren?
+1800002	De installatie is voltooid.
+1800003	Installatie wordt gestopt. Even geduld.
+1800004	Bezig met installeren. Zet de PlayStation®3 niet uit.
+1800005	Nog %d minuten...
+1800006	Nog %d seconden...
+1800007	Installeren mislukt.
+1800008	Het spel is al geïnstalleerd.
+2000000	Volume van de knoppen\n\ntijdens het ritmespel.
+2000001	Volume van de\n\nachtergrondmuziek.
+2000002	Volume van de effecten.
+2000006	Stem de noten af op de\n\nvertraging van je\n\ntv.
+2000007	Kies of de zang doorgaat\n\nals je in het ritmespel\n\neen noot mist (MISS).
+2000008	Gevoeligheid van de\n\nscratchbesturing.
+2000009	Gevoeligheid van de\n\nveegbesturing.
+2000011	Automatisch opslaan\n\naan of uit.
+2000012	Sla je voortgang op.
+2000013	★Gegevens laden
+2000014	★Gegevens wissen
+2000015	Terug naar het titelscherm.
+2000016	Stem de noten af op de\n\nvertraging van je tv.\n\nDit geldt alleen\n\nals je Edits\n\nspeelt.
+2000017	Stel de beeldgrootte in.
+2000018	3D voor video's en\n\nLive Studio aan of uit.
+2000019	Stel de 3D-diepte van het\n\nbeeld in.
+2000020	Stel het 3D-effect van het\n\nbeeld in.
+2000021	3D voor video's en\n\nLive Studio aan of uit.\n\nJe hebt hiervoor een\n\n3D-tv nodig.
+2000022	Stel de 3D-diepte van het\n\nbeeld in. Je hebt een\n\n3D-tv nodig.
+2000023	Stel het 3D-effect van het\n\nbeeld in. Je hebt een\n\n3D-tv nodig.
+2000024	Spelinstellingen, en\n\nondertitels in Japanse\n\nRomaji of\n\nEngels.
+2000025	Geluidsinstellingen.
+2000026	Beeldinstellingen.
+2000027	Stel de timing af voor\n\nhet raken van noten in\n\nhet ritmespel.
+2000028	Installeer de gegevens van\n\nhet spel op het\n\nPlayStation®3-systeem.
+2000030	Pas het veilige gebied aan.
+2000031	Kalibratie starten?
+2000032	Drie noten zweven langzaam over het scherm.\n\nDruk op  zodra elke noot op het doel ligt.
+2000033	De vertraging van het ritmespel\nis berekend.\nHeb je alle drie de noten geraakt,\ndan klopt deze timing.
+2000034	Knoptiming kalibreren
+2000035	Opnieuw
+2000036	Bevestigen
+2000037	Volume van een\n\ngeslaagde Chance\n\nTime.
+2000038	Scratchbesturing van\n\nhet ritmespel.\n\nMet "Stick" gebruik je\n\nde linker/rechter stick.
+2000041	Kies tussen de Engelse\n\nvertaling van de tekst\n\nen het Japans in\n\nRomaji. Sommige\n\nnummers hebben geen\n\nvertaling.
+2100011	Alles weg
+2100012	BAD/MISS telt als SAFE:
+2100013	je verliest geen energie,
+2100014	maar je cijfer wordt
+2100015	"SO CLOSE".
+2100016	Zakt je energie naar 0,
+2100017	dan vult dit item haar
+2100018	één keer aan tot 100%.
+2100020	De timing voor COOL,
+2100021	GOOD en SAFE is
+2100022	minder streng.
+2100024	Dubbele noten en
+2100025	dubbele sterren
+2100026	komen niet meer voor.
+2100028	Dubbele noten en
+2100029	dubbele sterren
+2100030	komen niet meer voor.
+2100032	Raak ☆-noten met
+2100033	///.
+2100036	Raak ☆-noten met
+2100037	/.
+2100040	Noten verschijnen later
+2100041	dan normaal.
+2100044	Bij GOOD en SAFE verlies
+2100045	je energie, en de meter
+2100046	vult zich maar tot
+2100047	de helft.
+2100048	Noten bewegen sneller
+2100049	dan normaal.
+2100052	Noten en doelen zijn
+2100053	kleiner dan normaal.
+2100056	Noten komen uit
+2100057	willekeurige richtingen.
+2100060	Verwijdert alle
+2100061	ingestelde items.
+2200000	Download Edits uit de\n\nEdit-ranglijst.
+3000201	In dit menu zie je welke modules en items je kunt\nontgrendelen door het ritmespel te spelen.
+3000202	Voorwaarden bij "Per nummer" vervul je met het gekozen\nnummer. Voorwaarden bij "Gedeeld" gelden voor alle\nnummers samen.
+3000203	Staat de naam van een item in het wit, dan heb je het al.\nBij grijze items zie je de voorwaarden als je de cursor\nerop zet.
+3000204	Ontgrendel je een item, dan verschijnen de voorwaarden\nvan de items erboven en eronder. Heb je ze vervuld,\ndan koop je het item in de winkel!
+3000301	In het menu Edits spelen speel je alle Edits die je hebt\ngedownload of gemaakt. Ga naar de Edit-modus om Edits\nte wissen.
+3000302	Markeer een Edit als favoriet met een hartje!\nKies een Edit en druk op\n.
+3000303	Op het tabblad "Favorieten" zie je alleen de nummers\ndie je hebt gemarkeerd.
+3000401	Hier kies je de modules van de personages en de skin\nvoor het ritmespel. Kijk ook eens in de winkel voor\nallerlei leuke outfits!
+3000402	Je kiest per personage een module, en in het rolmenu\nwissel je van personage.\nHeb je de aanbevolen modules van een nummer ontgrendeld,\ndan kun je die ook kiezen!
+3000403	In sommige nummers doen gasten mee. Onder bepaalde\nvoorwaarden kun je ook de modules van die gasten\nwijzigen.
+3000404	Kies modules en items en het feest kan beginnen! Met \nzet je alles terug. In het menu voor module-instellingen\nbewaar en laad je je\nfavoriete outfits.
+3000701	In de DIVA Room wonen Miku en haar vrienden.
+3000702	Druk op  om het kamermenu te openen. Met "Inrichten"\nwijzig je het thema van de kamer en zet je meubels\nen items neer.
+3000703	Bij sommige items in de kamer komt het personage in\nactie. In het menu staat onder "Itemscènes" een lijst\nvan deze\nscènes.
+3000704	Met "Cadeaus" geef je het personage in de kamer iets!\nElk personage reageert anders, en het hangt ook af van\nhet soort cadeau en van\nhoeveel je er geeft.
+3000705	Met "Apparaten" gebruik je items die iets bijzonders\nkunnen.
+3000706	Een personage in een heel goed humeur heeft soms een\nverzoek. Zie je een speciaal icoon boven het hoofd,\nga dan naar de contactmodus om te zien\nwat het wil!
+3000707	Vervul je een verzoek, dan groeit de vriendschap.\nLuister dus goed!
+3000801	Een personage in een heel goed humeur heeft soms een\nverzoek. Zie je een speciaal wolkje, ga dan naar de\ncontactmodus om te zien wat het wil!
+3000802	Vervul je een verzoek, dan groeit de vriendschap.\nLuister dus goed!
+3000901	Met "Inrichten" maak je de kamer precies zoals jij wilt!\nKies een item en druk op \nom het neer te zetten!
+3000902	Met "Andere set" wissel je alle meubels in één keer.\nZonder meubels gaat dat natuurlijk\nniet!
+3000903	Kies de plek voor een item en druk op .\nJe kunt items ook wisselen of weghalen.\nLeef je uit!\n
+3001101	Hé, zin in muziek?\nKies een nummer en zet het op!
+3001102	Met afspeellijsten maak je je eigen albums. Kies\n"Nieuwe afspeellijst" om links een lijst toe te\nvoegen.
+3001103	Kies een afspeellijst met  voor een menu waarin je\nde lijst kunt bewerken, hernoemen, verplaatsen\nof wissen.
+3001104	Kies "Bewerken" en dan "Toevoegen" voor een nieuw\nnummer. Dat kan elk nummer met een video in het spel\nzijn, of een MP3 op je systeem.
+3001105	In de lijst rechts verplaats of wis je nummers. Staat\n"In gebruik" op 100%, dan kan er niets meer bij.\nAlle afspeellijsten delen\ndeze ruimte.
+3001106	Zet nummers in je lijst en luister! Je kunt shuffelen en\nherhalen. Zet "Kamer" op "ON" en de lijst klinkt ook\nin de DIVA\nRoom.
+3001201	Zin in een video?\nKies er een en kijk!
+3001202	Maak een afspeellijst met video's om je favorieten\nzo vaak te zien als je wilt. Kies "Nieuwe afspeellijst"\nom links een lijst toe te voegen.
+3001203	Kies een afspeellijst met  voor een menu waarin je\nde lijst kunt bewerken, hernoemen, verplaatsen\nof wissen.
+3001204	Kies "Bewerken" en dan "Toevoegen" voor een nummer uit\n"Hatsune Miku: Project DIVA F 2nd". In het menu rechts\nkun je aanpassen, de bonusscène aan- of uitzetten,\nverplaatsen en wissen.
+3001205	Bij "Bonusscène" kies je of de bonusscène van de video\nte zien is. Al je lijsten samen kunnen niet boven de\n100% rechtsboven komen,\nonthoud dat!
+3001206	Speel je nieuwe lijst af! Shuffelen en herhalen kan.\nDe modules zijn die van het ritmespel. Met de\nrichtingsknoppen ga je naar een ander nummer, met START\nstop je.
+3001301	Bekijk illustraties en de openingsfilm op volledig\nscherm.
+3001302	Druk op  voor het menu. Daar zet je afbeeldingen op\nhet scherm in de kamer of kies je welke je bij het\nladen ziet.
+3001303	Met  voeg je een afbeelding toe aan de laadschermen\nof haal je haar weg. Je kunt haar ook op het scherm in\nde DIVA Room zetten.
+3001304	En je kunt ook je eigen afbeeldingen laten zien.\nKies er een die op je systeem staat.
+3001305	Afbeeldingen moeten tussen 256x256 en 1920x1080 zijn,\nhoogstens 10 MB, in JPEG of PNG. Progressive JPEG en\ninterlaced PNG werken niet.\nSorry!
+3001401	Je gaat je eigen Edit voor het ritmespel maken!\nJe maakt zelf video's en zet de knoppen en ☆-noten\nneer die je in het spel ziet.
+3001402	We beginnen bij het begin. Kies "Nieuw maken". Kies\ndaarna de eenvoudige modus (ideaal voor beginners!)\nof de normale modus (als je al meer\nervaring hebt!).
+3001403	Als muziek gebruik je een nummer uit het ritmespel of\neen MP3 op je systeem. Wissel tussen de tabbladen Video\nTrack en MP3 om er een te vinden.
+3001404	Stel dan het tempo (BPM) en de maatsoort in. Bij een\nnummer uit het ritmespel kloppen die al.\nBij een MP3 moet je ze zelf\ninvullen.
+3001405	Kies dan een podium voor je video. Maak je geen zorgen!\nBPM, maatsoort, modules en podium kun je later nog\nwijzigen.
+3001406	Nu de modules en de items. In een Edit passen hoogstens\ndrie personages. Klaar met aanpassen? Dan kun je\nbeginnen met\nbewerken!
+3001407	Dan het bewerkscherm. Dit is verdeeld in lijnen met elk\neigen instellingen. Met omhoog/omlaag kies je een lijn,\nmet links/rechts ga je over de\ntijdlijn.
+3001408	Op de tijdlijn zet je positie, animatie en uitdrukking\nvan de personages en beweeg je de camera. Je kunt ook\nvan achtergrond wisselen en effecten en songtekst\nplaatsen.
+3001409	Op de lijn "Noten" zet je de noten van het ritmespel\nneer, op tijd. Ook Chance Time en Technical Zones stel\nje daar in. In de eerste maat kunnen\ngeen noten.
+3001410	Tijdens het bewerken kun je de video even bekijken,\nhelemaal afspelen of je ritmespel testen. Controleer\nvaak, stukje bij beetje. Goed,\naan de slag!
+3001501	Stel hier het tempo en de maatsoort in! BPM betekent\n"beats per minute": hoe snel het nummer is. Je vult het\nzelf in of laat het\nmeten.
+3001502	Om de BPM te meten, start je het nummer met  en tik\nje met  mee op de maat.
+3001601	In de Edit-modus zet je blokken en iconen op de tijdlijn\nom video's en noten te maken. Kies links een lijn om te\nbeginnen.
+3001602	Met omhoog en omlaag wissel je van lijn, met links en\nrechts verschuif je de rode balk over de tijd.\nZoomen doe je met de rechter stick.
+3001603	Maak de weergave kleiner voor een overzicht. De balken\nworden dan grijs en je kunt niets kiezen of bewerken.\nMaak hem weer groter om verder\nte gaan.
+3001604	Bewerk je video via de lijnen voor personage, podium,\neffect en songtekst.
+3001605	Kies je de lijn van een personage (1P, 2P...), dan zie je\nmeer instellingen voor dat personage, zoals animaties en\nuitdrukkingen.
+3001606	Met  open je op elke lijn het menu dat daarbij hoort.\nKies een icoon of blok om de instellingen of de duur\nte wijzigen.
+3001607	Op de lijn "Noten" maak je het ritmespel zelf. Met\n"Noten invoegen" zet je noten op tijd, met "Noten\nplaatsen" kies je waar ze\nverschijnen.
+3001608	Rechtsboven zie je hoeveel ruimte video en noten\ninnemen. Ga niet over de grens!
+3001610	Druk op  om je video even te bekijken. Iconen en\nblokken wis je in het bewerkmenu, dat je opent met .\nMet "Herstellen" draai je acties terug, maar pas op\nmet wissen.
+3001611	Druk op het hoofdscherm op START voor de bewerkopties.\nDaar kun je opslaan, modules wijzigen en je Edit\ntesten.
+3001701	In de eenvoudige modus staan er al basisgegevens klaar!\nSchuif de rode balk naar links en rechts. Er staan al\nblokken en iconen op de tijdlijn, dus probeer andere\nanimaties en podia uit.
+3001702	Elk item dat je kiest, opent een eigen menu. Daar wijzig\nje instellingen, bloklengte en meer.\nMaak een video in je eigen stijl!
+3001703	Op de lijn "Noten" maak je de noten van het ritmespel.\nMet "Noten invoegen" en "Noten plaatsen" kies je wanneer\nen waar ze verschijnen.
+3001704	Heb je het onder de knie, kies dan in de bewerkopties\nwelke lijnen je ziet.\nEn nu: maak een geweldige video!
+3001801	De module Mikudayo is een speciaal geval. Je kunt haar\nitems niet wijzigen en haar niets in de hand geven.\nWil je een andere module, kies die dan\nin het aanpasmenu.
+3001901	Hier zet je items als hoeden en brillen aan of uit.\nJe kiest items voor hoofd, gezicht, borst en\nrug.
+3001902	Ga in de bewerkopties naar "Aanpassen" om de outfit van\nje personage te kiezen. Stel eerst de modules in via de\naanpaslijn, dan pas zie je ze in\nhet voorbeeld.
+3002001	Op deze lijn bepaal je waar het personage staat, op\nwelke hoogte en in welke richting het\nkijkt.
+3002002	Laat een personage bewegen met een begin- en een\neindpositie. Zijn die gelijk, dan blijft het\ngewoon staan.
+3002101	Kies een animatie uit de lijst om het personage te laten\nbewegen. Je stelt de snelheid in, het beginpunt en of er\novergangen\nzijn.
+3002201	Hier stel je de positie en de focus van de camera in,\nen via "Instellen" haar baan. Met punten in het blok\nbeweegt de camera. Er passen zes punten\nin een blok.
+3002301	Druk twee keer op dezelfde knop voor een dubbele noot.\nHoud hem vast en druk op een richting voor een lange\nnoot. De rechter stick geeft een ☆-noot. Dubbel en als\nketen kan ook.
+3002302	Met "Positie" bepaal je waar een noot staat. Voor de baan\nvan een noot kies je "Baan" en druk je op  om de baan\nte kiezen.
+3002401	In de bewerkopties test je je Edit en sla je hem op.\nEr zijn nog veel meer instellingen om uit te\nproberen.
+3002402	Met "Tijdlijn aanpassen" verberg je de lijnen die je niet\ngebruikt op het hoofdscherm. Zo werk je een stuk\nsneller.
+3002403	Bij "Info van het nummer" noteer je de naam en de maker,\nschrijf je een bericht en wijzig je het niveau. De maker\nis te zien bij Edits spelen en Netwerk.
+3002404	Bij "Wachtwoord instellen" zie je je wachtwoord. Deel je\nje Edit, dan kan niemand hem bewerken zonder\ndat wachtwoord.
+3002405	Er is altijd automatisch een wachtwoord, maar spelen kan\niedereen ook zonder.
+3002406	Met "Muziekgegevens importeren" neem je de noten over\nuit een andere Edit die je hebt gedownload.
+3002407	Edits worden NIET automatisch opgeslagen! Sla dus op\nvoordat je stopt, anders ben je alles kwijt!\nNiet vergeten!
+3002701	Een fotoshoot met je personages! Beweeg ze met de\nrichtingsknoppen, draai met de rechter stick en zoom met\nde linker stick. Met \nwissel je van personage.
+3002702	Druk op  voor het menu. Bij "Pose" kies je de pose, de\nuitdrukking en meer. Staat alles goed, maak dan met \neen foto. Je favoriete opstellingen kun je\nook bewaren!
+3002703	Kies "Afbeelding" voor een andere achtergrond. Neem een\nafbeelding uit het spel of een bestand dat op\nhet PlayStation®3-systeem\nstaat.
+3002704	Afbeeldingen moeten tussen 256x256 en 1920x1080 zijn,\nhoogstens 10 MB, in JPEG of PNG. Progressive JPEG en\ninterlaced PNG werken niet.\nSorry!
+3002705	Om een afbeelding te laden, moet er minstens 16 MB vrij\nzijn op het PlayStation®3-systeem,\noké?
+3100101	Welkom bij het ritmespel! Eerst de basis!\nKies een nummer uit de lijst en een niveau. Bij\n"Aanpassen" kies je de modules van je personage en een\nskin voor het speelveld!
+3100103	Aai het personage over het hoofd en de hartballon groeit,\nmaar laat hem niet knappen! Knapt hij, of raak je een\nverkeerde plek aan, dan wordt het personage\nboos. Pas dus op!
+3100104	Doe je het goed, dan komt je personage misschien in\n"Fever"! Prikken is meestal geen goed idee,\nmaar tijdens Fever mag alles!
+3100105	Tijdens Fever knapt de hartballon niet. Prik dus naar\nhartenlust tot de tijd om is! Word steeds beter in\ncontact maken en sluit vriendschap\nmet iedereen!
+3101101	Welkom bij het ritmespel! Eerst de basis!\nKies een nummer uit de lijst en een niveau. Bij\n"Aanpassen" kies je de modules van je personage en een\nskin voor het speelveld!
+3101102	Een belangrijke tip!\nSommige tv's lopen iets achter, en dan moet je de timing\nvan de knoppen bijstellen. Voelt de timing raar,\npas hem dan aan.
+3101103	Open daarvoor tijdens het ritmespel het pauzemenu, kies\n"Opties" en dan "Knoptiming kalibreren". Het kan ook\nvia Spelopties in het menu Overige van het\nhoofdmenu.
+3101104	Druk in de DIVA Room op  voor de contactmodus! Zo kom\nje lekker dichtbij. Beweeg de hand met de linker stick\nen druk op  om het personage\naan te raken.
+3101105	Aai het personage over het hoofd en de hartballon groeit,\nmaar laat hem niet knappen! Knapt hij, of raak je een\nverkeerde plek aan, dan wordt het personage\nboos. Pas dus op!
+3101106	Doe je het goed, dan komt je personage misschien in\n"Fever"! Prikken is meestal geen goed idee,\nmaar tijdens Fever mag alles!
+3101107	Tijdens Fever knapt de hartballon niet. Prik dus naar\nhartenlust tot de tijd om is! Word steeds beter in\ncontact maken en sluit vriendschap\nmet iedereen!
+3101108	Geniet van een optreden van je favoriete personages!\nKies een nummer uit de lijst. Je kunt ook een\nafspeellijst maken, en in het aanpasmenu de modules\nwijzigen.
+3101109	Zwaai met de rechter stick met de lichtstaven en jut de\nzaal op!
+3101110	Met  en  wissel je van camera, met de\nrichtingsknoppen verplaats je de focus. Beweeg de\ncamera met de linker stick en zoom met\n en .
+3101111	Zet de camera's op auto en ze wisselen vanzelf. Let op:\nin auto kun je de camera niet bewegen met de linker\nstick en de focus niet verplaatsen\nmet de richtingsknoppen.
+3101112	Een speciale tip die je alleen hier vindt!\nVeeg je dubbel bij de laatste ☆-noot van Chance Time,\ndan zie je de video zonder bonusscène!
+3110101	In "Hatsune Miku: Project DIVA F 2nd" kun je bij de\nmeeste nummers Engelse ondertitels aanzetten!\nHet is heel makkelijk.
+3110102	Ga vanuit het hoofdmenu naar Overige en zet\n"Ondertitels" op "English". Je ziet ze dan ook in\nde Live Studio.
+3110106	Ook in de Live Studio kun je vertaalde ondertitels zien!\nGa naar het menu Overige en zet "Ondertitels"\nop "English".
+6000000	Ja
+6000001	Nee
+6000010	Tonen
+6000011	Niet tonen
+6000012	Instellingen
+6000013	Lengte wijzigen
+6000014	Stoppen
+6000015	Handmatig
+6000016	Voorinstellingen
+6000017	Geen
+6000018	Niveau
+6000020	Songtekst invoeren
+6000021	Palet kiezen
+6000022	Lipbeweging kiezen
+6000023	Hand kiezen
+6000024	Uitdrukking kiezen
+6000025	Effect wijzigen
+6000026	Fade wijzigen
+6000027	GEEN NAAM
+6000028	Typ een bericht.
+6000029	GEEN DATA
+6000030	Typ een wachtwoord
+6000031	Je kunt een bericht typen.
+6000032	Chance Time instellen
+6000033	Technical Zone instellen
+6010000	Opties
+6010001	Overige menu's
+6010002	Knopgeluiden
+6010003	Muziek
+6010004	Geluidseffecten
+6010005	Sterbesturing
+6010006	Knoptiming kalibreren
+6010007	Zang bij missen
+6010008	Automatisch opslaan
+6010009	Opslaan
+6010010	★Gegevens laden
+6010011	★Gegevens wissen
+6010012	Terug naar titelscherm
+6010013	Opties 1
+6010014	Opties 2
+6010015	Timing van Edits
+6010016	Beeldgrootte
+6010018	3D-diepte
+6010019	3D-effect
+6010020	Spel installeren
+6010021	Muziekvolume
+6010022	Knopvolume
+6010023	Effectvolume
+6010024	Knoptiming kalibreren
+6010025	Timing van Edits
+6010026	3D-diepte instellen
+6010027	3D-effect instellen
+6010028	Volume Chance Time
+6010029	Scratchgevoeligheid
+6010030	3D-opties herstellen
+6010031	Scherm
+6010033	Beide
+6010034	Zonder zang
+6010035	Met zang
+6010036	Laag
+6010037	Middel
+6010038	Hoog
+6010039	Spelopties
+6010040	Geluidsopties
+6010041	Tv-opties
+6010042	Eenvoudige kalibratie
+6010043	Edits van het vorige spel
+6010047	Opnieuw kalibreren
+6010048	Bevestigen
+6010049	Stick
+6010050	Auto
+6010051	Handmatig
+6010052	Veeggevoeligheid
+6010053	Veilig gebied
+6010054	Tutorial
+6010055	Ritmespel
+6010056	Hoofdmenu
+6010057	Ondertitels
+6010058	Japanse Romaji
+6020000	Kamer van Miku
+6020001	Kamer van Rin
+6020002	Kamer van Len
+6020003	Kamer van Luka
+6020004	Kamer van Kaito
+6020005	Kamer van Meiko
+6020006	Kamer van de gasten
+6020007	(Ik ben nu hier)
+6020008	Inrichten
+6020009	Aanpassen
+6020010	Itemscènes
+6020011	Cadeaus
+6020012	Apparaten
+6020013	Scènecollectie
+6020014	Vriendschap
+6020015	Andere kamer
+6020016	Wekker
+6020017	Kookwekker
+6020018	Jukebox
+6020019	Tv
+6020020	Spelcomputer
+6020021	Galerie
+6020022	Kamerthema's
+6020023	Meubels
+6020024	Decoratie
+6020025	Winkel
+6020026	Tafels
+6020027	Stoelen
+6020028	Kasten
+6020029	Bedden
+6020030	Meubelsets
+6020031	Schermen
+6020032	Vloeritems
+6020033	Plankitems
+6020034	Muuritems
+6020035	Wisselen
+6020036	Cadeaus - Eten
+6020037	Cadeaus - Overig
+6020038	Winkel
+6020039	: vriendschap nu op niveau 1.
+6020040	: vriendschap nu op niveau 2.
+6020041	: vriendschap nu op niveau 3.
+6020042	: vriendschap nu op niveau 4.
+6020043	: vriendschap nu op niveau 5.
+6020044	: vriendschap op het maximum!
+6020045	Je hebt deze scène\nnog niet gezien.
+6020046	Andere set
+6020047	Elektrische wekker
+6020048	Belwekker
+6020049	Vogelgezang
+6020050	Items plaatsen
+6030000	Afspeellijst kiezen
+6030001	Nieuwe afspeellijst
+6030002	Toevoegen
+6030003	Afspeellijst
+6030004	Naam van de lijst
+6030005	In gebruik
+6030006	Verplaatsen
+6030007	Bonusscène
+6030008	Wissen
+6030009	Op scherm in kamer
+6030010	Uit de kamer halen
+6030011	Alles instellen
+6030012	Afbeeldingen resetten
+6030013	Als laadscherm
+6030014	Uit de kamer halen
+6030015	Eigen afbeelding
+6030016	Scherm herstellen
+6030024	Details
+6030025	Wissen
+6030027	Grootte
+6040001	Shuffle
+6050000	Aanpasmenu
+6050002	Shuffle
+6050003	Niet ingesteld
+6050004	Wisselen
+6050005	Rolmenu
+6050006	Video
+6050007	Favoriet laden
+6050008	Favorieten bewerken
+6050009	Terugzetten
+6050010	Module
+6050011	Hoofd
+6050012	Gezicht
+6050013	Borst
+6050014	Terug
+6050015	Aanpassen
+6050016	Winkel
+6050017	Pers.
+6050018	Weghalen
+6050019	Vorige module
+6050020	Aanbevolen set
+6050021	Standaard
+6050022	Skin
+6050023	Aanpassing %02d
+6050024	Aanpassing
+6050025	Geef je aanpassing een naam.
+6060000	Speelinfo
+6060001	Info per nummer
+6060002	Titellijst
+6060003	Mijn profiel
+6060005	Geslacht
+6060006	Man
+6060007	Vrouw
+6060008	Geheim
+6060009	Recordmenu
+6060011	Verjaardag
+6060015	Titel
+6060016	Tekst invoeren
+6060017	Favoriet nummer
+6060018	Module
+6060019	Pers.
+6060020	Vergrendelen
+6060021	Vergrendelen
+6060023	Wissen
+6060024	Profiel
+6060025	Profielenlijst
+6060026	Bericht schrijven
+6060027	Bijnaam
+6060028	Bericht
+6060029	Favoriet nummer kiezen
+6070000	Modules/Items
+6070001	Cadeaus
+6070002	Kameritems
+6070003	Hoofditems
+6070004	Gezichtsitems
+6070005	Borstitems
+6070006	Rugitems
+6080001	Nieuw
+6080004	Systeemgegevens\nvoorbereiden.
+6080008	Niveau:
+6080010	(Leeg)
+6080011	Deze plaats is leeg. Laden kan niet.\n Begin je een nieuw spel, sla het dan hier op.
+6080012	Systeemgegevens
+6080019	Systeemgegevens%d
+6090000	Knop
+6090001	Lang
+6090002	Dubbel
+6090005	Keten
+6090007	Als knop
+6090008	Als scratch
+6090009	Als veeg
+6099000	Hulpitems
+6099001	Knopgeluiden
+6099002	Start
+6100000	Terug naar het spel
+6100001	Terug naar de video
+6100002	Terug naar nummerkeuze
+6100003	Terug naar afspeellijst
+6100004	Terug naar bewerken
+6100005	Opnieuw
+6100006	Opties
+6100007	3D-opties
+6100008	Terug
+6110000	Skin
+11000000	Openingsfilm
+11001001	Openingsfilm
+11050027	Achtergrond
+11050030	Kamer
+30000000	Schaduw tonen
+30000001	Animatie kiezen
+30000002	Animatie instellen
+30000003	Podium kiezen
+30000004	Alle uitdrukkingen
+30000005	Uitdrukking 1
+30000006	Uitdrukking 2
+30000007	Palet kiezen
+30000008	Z-as instellen
+30000009	BPM en maatsoort
+30000010	BPM meten
+30000011	Beginpodium kiezen
+30000012	2D-illustratie kiezen
+30000013	Bewerkmenu
+30000014	Aanpassen
+30000015	Blik instellen
+30000016	Model tonen
+30000017	Oogleden instellen
+30000018	Andere kleur
+30000019	Alle animaties
+30000020	Dagelijks
+30000021	Items
+30000022	Acties
+30000023	Drama
+30000024	Dans A
+30000025	Dans B
+30000026	Losse dansen
+30000027	Instrumenten
+30000028	Alle camera's
+30000029	Vaste camera
+30000030	Zoomcamera
+30000031	Glijdende camera
+30000032	Volgcamera
+30000033	Personagecamera
+30000034	Draaiende camera
+30000035	Kraancamera
+30000036	Camera instellen
+30000037	Alle achtergronden
+30000038	Podium 1
+30000039	Podium 2
+30000040	Podium 3
+30000041	2D-illustraties 1
+30000042	2D-illustraties 2
+30000043	2D-illustraties 3
+30000044	2D-illustraties 4
+30000045	2D-illustraties 5
+30000046	Podium instellen
+30000047	Effect kiezen
+30000048	Categorie 1
+30000049	Categorie 2
+30000050	Categorie 3
+30000051	Categorie 4
+30000052	Alle posities
+30000053	Vaste posities
+30000054	Bewegende posities
+30000055	Item kiezen
+30000056	Item linkerhand
+30000057	Item rechterhand
+30000058	Item twee handen
+30000059	Instrumenten
+30000060	Model tonen
+30000061	Positie van personage
+30000062	Uitdrukking instellen
+30000063	Gezichtseffect kiezen
+30000064	Blik
+30000065	Knipperen instellen
+30000066	Linkerhand instellen
+30000067	Rechterhand instellen
+30000068	Linkerhand
+30000069	Rechterhand
+30000070	Mondvorm kiezen
+30000071	Mondvorm instellen
+30000072	Ritme instellen
+30000073	BPM instellen
+30000074	Maatsoort instellen
+30000075	Noten instellen
+30000076	Noten: Noten invoegen
+30000077	Invoer kiezen
+30000078	Bewerkmenu
+30000079	Markering invoegen
+30000080	Begin van het nummer
+30000081	Einde van het nummer
+30000082	Markering zetten
+30000083	Chance Time instellen
+30000084	Technical Zone instellen
+30000085	Aan palet toevoegen
+30000086	Palet bewerken
+30000087	Effect instellen
+30000088	Fade instellen
+30000089	Aanpassing tonen
+30000090	Alle fades
+30000091	Infaden
+30000092	Uitfaden
+30001000	Plaatsing houden en terug
+30001001	Lijn onder (Links → Rechts)
+30001002	Lijn onder (Rechts → Links)
+30001003	Lijn boven (Links → Rechts)
+30001004	Lijn boven (Rechts → Links)
+30001005	Heen en terug (Van linksonder)
+30001006	Heen en terug (Van rechtsonder)
+30001007	2x heen en terug (Van linksonder)
+30001008	2x heen en terug (Van rechtsonder)
+30001009	Verticale lijn (Van linksboven)
+30001010	Verticale lijn (Van rechtsboven)
+30001011	Boog omhoog (Links → Rechts)
+30001012	Boog omhoog (Rechts → Links)
+30001013	Boog omlaag (Links → Rechts)
+30001014	Boog omlaag (Rechts → Links)
+30001015	Parallellogram 1 (Rechtsom)
+30001016	Parallellogram 1 (Linksom)
+30001017	Parallellogram 2 (Rechtsom)
+30001018	Parallellogram 2 (Linksom)
+30001019	Driehoek (Rechtsom)
+30001020	Driehoek (Linksom)
+30001021	Kleine cirkel (Rechtsom)
+30001022	Kleine cirkel (Linksom)
+30001023	Grote cirkel (Rechtsom)
+30001024	Grote cirkel (Linksom)
+30002001	Noten invoegen
+30002002	Noten plaatsen
+30002003	Normale invoer
+30002004	Triolen
+30002005	Realtime invoer
+30002006	Raak voor een scratchnoot
+30002007	deze knop aan.
+30002008	Zet noten op de
+30002009	tijdlijn.
+30002010	Kwarttriool
+30002011	Achtstetriool
+30002012	Maximum aantal triolen\nbereikt.
+30002013	Druk op  voor het
+30002014	bereik van de triool.
+30002015	Vanaf het begin
+30002016	Vanaf hier
+30002017	Alleen in de lus
+30002018	Positie
+30002019	Baan
+30002020	Voorinstellingen
+30002021	Voorinstelling
+30002022	Toepassen
+30003001	Stel het bereik in van
+30003002	deze Chance Time.
+30003003	Stel het bereik in van
+30003004	deze Technical Zone.
+30003005	BPM instellen
+30003006	Maatsoort instellen
+30003008	Maatsoort
+30003009	Maximum aantal BPM bereikt.
+30003010	Maximum aantal maatsoorten.
+30003011	Einde van de video
+30003012	Begin van het nummer
+30003013	Markering zetten
+30003014	Begin van het nummer
+30003015	Maximum aantal\nmarkeringen bereikt.
+30003016	Zet een markering met .
+30003017	Druk op  voor terug.
+30003018	Druk op  voor een miniatuur.
+31000000	Lus instellen
+31000001	Verplaatsen
+31000002	Kopiëren
+31000003	Miniatuur maken
+31000004	Wissen
+31000005	Aan palet toevoegen
+31000006	Palet bewerken
+31000007	Kleur van het blok
+31000008	Raster aan/uit
+31000009	Naar de vorige
+31000010	Naar de volgende
+31000011	Herstellen
+31000012	Opnieuw
+31000013	Verplaatsen
+31000014	Verticaal spiegelen
+31000015	Horizontaal spiegelen
+31000016	Bereik verschuiven
+31000017	Bereik kopiëren
+31000018	Bereik wissen
+31000101	Nieuw maken
+31000102	Laden
+31000103	Wissen
+31000104	Dupliceren
+31000105	Tutorial
+31000106	Kies een bewerkmodus
+31000107	Je kunt in beide modi hetzelfde bewerken.
+31000108	Eenvoudige modus
+31000109	Normale modus
+31000110	Voorbeeld-Edit laden
+31000111	Edits van het vorige spel
+32000000	Animatie
+32000001	Effect
+32000002	Podium
+32000003	Snelheid
+32000004	Overgang
+32000005	Overgangstijd
+32000006	Beginpunt
+32000007	Positie personage
+32000008	Knipperen
+32000009	Ogen open
+32000010	Knipperen aan
+32000011	Knipperen uit
+32000012	Sluiten
+32000013	Mondvorm
+32000014	Handvorm
+32000015	Kijkrichting
+32000016	Gezichtseffecten
+32000017	Itemnaam
+32000018	Uitdrukking
+32000019	Horizontaal
+32000020	Verticaal
+32000021	Diepte
+32000022	Richting
+32000023	Stand
+32000024	Camerapositie   X-positie
+32000025	                Y-positie
+32000026	                Z-positie
+32000027	Richting        X-positie
+32000028	                Y-positie
+32000029	                Z-positie
+32000030	Geen
+32000032	Blik
+32000035	Animatiepositie
+32000036	Video
+32000037	Posities
+32000038	Fade
+32000039	Fadepositie
+32000040	Podium instellen
+33000000	Hoofdscherm
+33000001	Personage
+33000002	Personage: Model
+33000003	Personage: Aanpassing
+33000004	Personage: Schaduw
+33000005	Personage: Positie
+33000006	Personage: Animatie
+33000007	Personage: Uitdrukking
+33000008	Personage: Gezichtseffect
+33000009	Personage: Blik
+33000010	Personage: Knipperen
+33000011	Personage: Rechterhand
+33000012	Personage: Linkerhand
+33000013	Personage: Mondvorm
+33000014	Personage: Item
+33000015	Podium
+33000016	Camera
+33000017	Effect
+33000018	Fade
+33000019	Songtekst
+33000020	Ritme
+33000021	Noten
+33000022	Noten: Noten invoegen
+33000023	Noten: Invoegen: Normale invoer
+33000024	Noten: Invoegen: Realtime
+33000025	Noten: Invoegen: Triolen
+34000000	Vanaf het begin
+34000001	Testspel
+34000002	Vanaf de vorige maat
+34000003	Bekijken
+34000004	Vanaf het begin
+34000005	Vanaf de vorige maat
+34000006	Laden
+34000007	Opslaan
+34000008	Muziekgegevens importeren
+34000009	Tijdlijn aanpassen
+34000010	Tijd/maat automatisch tonen
+34000011	Tijd tonen
+34000012	Maten tonen
+34000013	Naam van mijn palet
+34000014	Songtekst invoeren
+34000015	Naam van het nummer
+34000016	Maker van de Edit
+34000017	Bron van het geluid
+34000018	Bericht schrijven
+34000019	Niveau wijzigen
+34000020	Wachtwoord instellen
+34000021	Aanpassen
+34000022	Lengte aan/uit
+34000023	Volledig scherm aan/uit
+34000024	Info van het nummer
+34000025	Effecten instellen
+34000026	Raster instellen
+34000027	Bewerken afronden
+34000028	Knopgeluid instellen
+34000029	Scratchgeluid
+34000030	Stickgeluid instellen
+34000031	Speel je Edit als test.
+34000032	Kies "Vanaf de vorige maat" om
+34000033	bij de vorige maat te beginnen.
+34000035	Druk op SELECT om de tijd en
+34000036	de maat te tonen of verbergen.
+34000037	Bekijk je Edit in actie.
+34000038	Kies "Vanaf de vorige maat"
+34000039	om je Edit vanaf de vorige
+34000040	maat te bekijken.
+34000041	Druk op SELECT om de tijd en
+34000042	de maat te tonen of verbergen.
+34000043	Kies wat je op de tijdlijn
+34000044	wilt zien.
+34000045	Verberg lijnen die al klaar
+34000046	zijn voor meer overzicht.
+34000047	Huidige instellingen
+34000048	Knopgeluid
+34000049	Scratchgeluid
+34000050	Stickgeluid
+34000051	Muziekgegevens importeren
+34000052	Neem noten en andere posities
+34000053	over uit een andere Edit.
+34000054	(Daarna kun je met "Herstel-
+34000055	len" niet meer terug naar
+34000056	je oude Edit.)
+34000057	Wachtwoord instellen
+34000058	Wachtwoord tonen/wijzigen.
+34000059	Info van het nummer
+34000060	Naam
+34000061	Maker
+34000062	Bron
+34000063	Notities
+34000064	Miniatuur
+34000065	Slaat de Edit op.
+34000066	Laadt een Edit.
+34000067	Verlaat de Edit-modus.
+34000068	Nieuw wachtwoord
+34000069	Knop
+34000070	Lang
+34000071	Dubbel
+34000072	Scratch
+34000073	Keten
+34000074	D-ster
+34000075	Geen
+34000076	Als knop
+34000077	Als scratch
+34000078	Ja
+34000079	Veeg
+34000080	Als veeg
+34000081	Skin instellen
+35000000	Markeringen
+35000002	Model tonen
+35000003	Aanpassing tonen
+35000004	Schaduw tonen
+35000005	Positie personage
+35000006	1P Animatie
+35000007	1P Items
+35000008	1P Uitdrukking
+35000009	1P Gezichtseffect
+35000010	1P Linkerhand
+35000011	1P Rechterhand
+35000012	1P Blik
+35000013	1P Knipperen
+35000014	1P Lippen
+35000016	Model tonen
+35000017	Aanpassing tonen
+35000018	Schaduw tonen
+35000019	Positie personage
+35000020	2P Animatie
+35000021	2P Items
+35000022	2P Uitdrukking
+35000023	2P Gezichtseffect
+35000024	2P Linkerhand
+35000025	2P Rechterhand
+35000026	2P Blik
+35000027	2P Knipperen
+35000028	2P Lippen
+35000030	Model tonen
+35000031	Aanpassing tonen
+35000032	Schaduw tonen
+35000033	Positie personage
+35000034	3P Animatie
+35000035	3P Items
+35000036	3P Uitdrukking
+35000037	3P Gezichtseffect
+35000038	3P Linkerhand
+35000039	3P Rechterhand
+35000040	3P Blik
+35000041	3P Knipperen
+35000042	3P Lippen
+35000043	Podium
+35000044	Camera
+35000045	Fade
+35000046	Effect
+35000047	Songtekst
+35000048	Ritme
+35000049	Noten
+35000052	Knipperen
+35000053	Aanpassing tonen
+35000054	Items
+35000055	Blik
+35000056	Animatie
+35000057	Lipbeweging
+35000058	Positie personage
+35000059	Schaduw tonen
+35000060	Gezichtseffecten
+35000061	Model tonen
+35000062	Uitdrukking
+35000100	▼Personage
+35000101	▲Personage
+36000000	Tonen
+36000001	Overgangstijd
+36000002	Model tonen
+36000003	Snelheid
+36000004	Beginpunt
+36000005	Overgang
+36000006	Openen/sluiten
+36000007	Knipperen
+36000008	Horizontaal
+36000009	Verticaal
+36000010	Diepte
+36000011	Richting
+36000012	Cirkel van personage
+36000013	Punt bewerken
+36000014	Punt wissen
+36000015	Punt toevoegen
+36000016	Kies de plek voor\nhet extra punt.
+36000017	Kies het punt.
+36000018	Camerabaan
+36000019	Versnelling
+36000020	Constant
+36000021	Vloeiend
+36000022	Camera kantelen
+36000023	Laatste positie kopiëren
+36000024	Beeldeffecten
+36000025	Hoek herstellen
+36000026	Bocht
+36000027	Lijn
+36000028	STANDAARD
+36000029	Patroon A
+36000030	Patroon B
+36000031	Patroon C
+36000032	Patroon D
+36000033	Camerapos.
+36000034	Focus
+36000035	Focus op personage
+36000036	Personage in focus
+36000037	Focus
+36000101	Beginpositie
+36000102	[Vast] Voor/Dicht
+36000103	[Vast] Voor/Midden
+36000104	[Vast] Voor/Ver
+36000105	[Vast] Rechts/Dicht
+36000106	[Vast] Rechts/Midden
+36000107	[Vast] Rechts/Ver
+36000108	[Vast] Links/Dicht
+36000109	[Vast] Links/Midden
+36000110	[Vast] Links/Ver
+36000111	[Zoom] Voor/Ver → Dicht
+36000112	[Zoom] Voor/Dicht → Ver
+36000113	[Zoom] Rechts/Ver → Dicht
+36000114	[Zoom] Rechts/Dicht → Ver
+36000115	[Zoom] Links/Ver → Dicht
+36000116	[Zoom] Links/Dicht → Ver
+36000117	[Glijden] Rechts → Links / Dicht
+36000118	[Glijden] Links → Rechts / Dicht
+36000119	[Glijden] Rechts → Links / Ver
+36000120	[Glijden] Links → Rechts / Ver
+36000121	[Volgen] Rechts → Links
+36000122	[Volgen] Links → Rechts
+36000123	[Volgen] Boven → Onder
+36000124	[Volgen] Onder → Boven
+36000125	[Pers.] Beeld rechts → Personage
+36000126	[Pers.] Beeld links → Personage
+36000127	[Pers.] Beeld boven → Personage
+36000128	[Pers.] Personage → Beeld boven
+36000129	[Pers.] Beeld rechts → Gezicht
+36000130	[Pers.] Beeld links → Gezicht
+36000131	[Pers.] Gezicht → Beeld links
+36000132	[Pers.] Gezicht → Beeld rechts
+36000133	[Pers.] Beeld onder → Gezicht
+36000134	[Pers.] Beeld boven → Gezicht
+36000135	[Pers.] Gezicht → Beeld boven
+36000136	[Pers.] Gezicht → Beeld onder
+36000137	[Draaien] Rechts → Midden/Dicht → Links/Laag
+36000138	[Draaien] Rechts → Midden/Dicht → Links/Midden
+36000139	[Draaien] Rechts → Midden/Dicht → Links/Hoog
+36000140	[Draaien] Links → Midden/Dicht → Rechts/Laag
+36000141	[Draaien] Links → Midden/Dicht → Rechts/Midden
+36000142	[Draaien] Links → Midden/Dicht → Rechts/Hoog
+36000143	[Draaien] Rechts → Midden → Links/Laag
+36000144	[Draaien] Rechts → Midden → Links/Midden
+36000145	[Draaien] Rechts → Midden → Links/Hoog
+36000146	[Draaien] Links → Midden → Rechts/Laag
+36000147	[Draaien] Links → Midden → Rechts/Midden
+36000148	[Draaien] Links → Midden → Rechts/Hoog
+36000149	[Rondom] Rechts → Rondom/Dicht
+36000150	[Rondom] Rechts → Rondom/Midden
+36000151	[Rondom] Rechts → Rondom/Ver
+36000152	[Rondom] Links → Rondom/Dicht
+36000153	[Rondom] Links → Rondom/Midden
+36000154	[Rondom] Links → Rondom/Ver
+36000155	[Kraan] Dicht/Onder → Boven
+36000156	[Kraan] Dicht/Boven → Onder
+36000157	[Kraan] Ver/Onder → Boven
+36000158	[Kraan] Ver/Boven → Onder
+36000159	[Kraan] Beeld boven → Dicht
+36000160	[Kraan] Dicht → Ver → Boven
+36000161	[Schuine kraan] Linksonder → Dicht → Rechtsboven
+36000162	[Schuine kraan] Rechtsboven → Dicht → Linksonder
+36000163	[Schuine kraan] Rechtsonder → Dicht → Linksboven
+36000164	[Schuine kraan] Linksboven → Dicht → Rechtsonder
+36000165	[Schuine kraan] Linksonder → Rechtsboven
+36000166	[Schuine kraan] Rechtsboven → Linksonder
+36000167	[Schuine kraan] Rechtsonder → Linksboven
+36000168	[Schuine kraan] Linksboven → Rechtsonder
+36000201	Blosjes 1
+36000202	Blosjes 2
+36000203	Blosjes 3
+36000204	Blosjes 4
+36000205	Tranen 1
+36000206	Tranen 2
+36000207	Somber
+36000208	Woede
+36000209	Zweetdruppel 1
+36000210	Zweetdruppel 2
+36000211	Glans (linkeroog)
+36000212	Glans (tanden)
+36000213	Stromende tranen
+36000214	Glans (rechteroog)
+36000215	Reserve
+36000216	Gezicht
+36000217	Borst
+36000218	Middel
+36000219	Hoofd
+36000220	Terug
+36000222	Snelheid
+36000223	Lus instellen
+36000224	Lus opheffen
+36000225	Er kan geen songtekst meer bij.
+36000226	Positie en hoek samen
+36000227	Alleen positie
+36000228	Alleen hoek
+36000229	Wit: Infaden
+36000230	Wit: Uitfaden
+36000231	Zwart: Infaden
+36000232	Zwart: Uitfaden
+36000233	Infaden    Wit
+36000234	Infaden    Zwart
+36000235	Infaden    Rood
+36000236	Infaden    Groen
+36000237	Infaden    Blauw
+36000238	Infaden    Geel
+36000239	Infaden    Roze
+36000240	Infaden    Aqua
+36000241	Infaden    Oranje
+36000242	Infaden    Paars
+36000243	Uitfaden   Wit
+36000244	Uitfaden   Zwart
+36000245	Uitfaden   Rood
+36000246	Uitfaden   Groen
+36000247	Uitfaden   Blauw
+36000248	Uitfaden   Geel
+36000249	Uitfaden   Roze
+36000250	Uitfaden   Aqua
+36000251	Uitfaden   Oranje
+36000252	Uitfaden   Paars
+36000253	Speelduur
+36000254	Beginpunt
+36000255	Beginpunt
+36000256	Effectpositie
+36000301	Midden
+36000302	Midden-rechts
+36000303	Midden-links
+36000304	Rechts
+36000305	Links
+36000306	Voor midden
+36000307	Voor midden-rechts
+36000308	Voor midden-links
+36000309	Voor rechts
+36000310	Voor links
+36000311	Achter midden
+36000312	Achter midden-rechts
+36000313	Achter midden-links
+36000314	Achter rechts
+36000315	Achter links
+36000316	Achteraan midden
+36000317	Vooraan midden
+36000318	Uiterst rechts
+36000319	Uiterst links
+36000320	Achter midden → Midden
+36000321	Achter midden → Vooraan midden
+36000322	Midden → Vooraan midden
+36000323	Vooraan midden → Midden
+36000324	Rechts → Links
+36000325	Links → Rechts
+36000326	Midden-rechts → Midden-links
+36000327	Midden-links → Midden-rechts
+36000328	Rechts → Midden
+36000329	Links → Midden
+36000330	Midden-rechts → Midden
+36000331	Midden-links → Midden
+36000332	Rechts → Midden-rechts
+36000333	Links → Midden-links
+36000334	Achteraan midden → Uiterst rechts
+36000335	Achteraan midden → Uiterst links
+36000336	Uiterst rechts → Vooraan midden
+36000337	Uiterst links → Vooraan midden
+36000338	Vooraan midden → Uiterst rechts
+36000339	Vooraan midden → Uiterst links
+36000340	Uiterst rechts → Achteraan midden
+36000341	Uiterst links → Achteraan midden
+36000342	Midden → Midden-rechts
+36000343	Midden → Midden-links
+36000344	Achter midden → Midden-rechts
+36000345	Achter midden → Midden-links
+36000346	Achteraan midden → Rechts
+36000347	Achteraan midden → Links
+36000348	Achter rechts → Voor rechts
+36000349	Achter links → Voor links
+36000350	Voor rechts → Achter rechts
+36000351	Voor links → Achter links
+36000352	Achter midden → Rechts
+36000353	Achter midden → Links
+36000354	Rechts → Voor midden
+36000355	Links → Voor midden
+36000401	Beginpositie instellen
+36000402	Eindpositie instellen
+36000403	Laatste positie kopiëren
+36000501	Vintage
+36000502	Instant
+36000503	Zacht
+36000504	Levendig
+36000505	Contrast
+36000506	Donkere was
+36000507	Lichte was
+36000508	Film (rood)
+36000509	Film (blauw)
+36000510	Zwart-wit
+36000511	Sepia
+37000000	Maker onbekend
+37000001	Nummer onbekend
+37000002	%s\ntoegevoegd\naan je favorieten.
+37000003	%s\nverwijderd\nuit je favorieten.
+37100000	Voorbeeld laden
+37100001	Typ een wachtwoord
+37100002	Nieuw
+37100004	Maat
+37100011	Maat %d
+40000000	Misschien moet het hier eens anders.
+40000001	Vind je het erg als ik me omkleed?
+40000002	Mag ik een andere zender kiezen?
+40000003	Mag ik andere muziek opzetten?
+40000004	Hé, laten we een spelletje doen!
+40000005	Dank je, maar nu even niet.
+40000006	Alweer? Ik heb er al genoeg, denk ik.
+40000007	Hou op!
+40000008	Hé jij, zo is het genoeg!
+40000009	Nou is het genoeg!
+40000010	Nee, nee, nee!
+40000011	Nu even niet, goed?
+40000012	Eh...
+40000013	Eh... Straks misschien.
+40000014	Nee, nee, nee!
+40000015	Ah! Nu... Nu ben ik het zat!
+40000016	Dus, eh...
+40000017	Dank je!
+40000018	Hé...
+40000019	Hé, hé...
+40000020	Blijf nog even bij me!
+40000021	Goed?
+40000022	Echt!?
+40000023	Wat leuk!
+40000024	Hihi!
+40000025	Weet je...
+40000026	Eh...
+40000027	Ik wil alleen zeggen...
+40000028	Laten we altijd samen blijven.
+40000029	Beloof je het?
+40000030	Top! Zo moet het!
+40000031	Perfect! Ga zo door!
+40000032	Ga zo door! Daar gaan we!
+40000033	Mooi!
+40000034	Het is je gelukt!
+40000035	Oei...
+40000100	Hé, laten we hier alles veranderen!
+40000101	Ik wil iets anders aan!
+40000102	Mag ik zappen?
+40000103	Laten we iets anders luisteren!
+40000104	Hé, laten we een spelletje doen!
+40000105	Nu even niet. Straks, oké?
+40000106	Alweer? Nee, dank je.
+40000107	Hé!
+40000108	Zo, we zijn klaar!
+40000109	Klaar!
+40000110	Nee, nee, nee! Stop!
+40000111	Oké, oké, genoeg...
+40000112	Eh...
+40000113	Hm... Straks misschien, oké?
+40000114	Nee, nee, nee!
+40000115	Kom op zeg! ...Wat heb jij!?
+40000116	Eh...
+40000117	Bedankt.
+40000118	Hé, hé...
+40000119	Hallooo?
+40000120	Laten we iets leuks doen!
+40000121	Oké?
+40000122	Echt!?
+40000123	Jij bent de beste!
+40000124	Hihi!
+40000125	Hé!
+40000126	Eh...
+40000127	Nou, dus...
+40000128	Ik wil niet dat je weggaat, oké?
+40000129	Beloof dat je blijft!
+40000130	Joepie! Ga zo door!
+40000131	Lekker! Goed zo!
+40000132	Niet slecht! Doorgaan!
+40000133	Goed gedaan!
+40000134	Joepie!
+40000135	Pff...
+40000200	Zullen we eens herinrichten?
+40000201	Ik wil iets anders aantrekken.
+40000202	Ik zet een andere zender op, goed?
+40000203	Hé, laten we andere muziek opzetten!
+40000204	Hé, laten we een spelletje doen!
+40000205	Dank je voor alles, maar ik heb nu genoeg.
+40000206	Alweer? Bedankt, maar... kom op.
+40000207	Hé!
+40000208	Ho, ho, ho. Zo is het genoeg.
+40000209	Eeen nu mag je stoppen.
+40000210	Stop, stop, stop nou!
+40000211	Kom nou...
+40000212	*zucht*
+40000213	Eh... Kom straks maar terug.
+40000214	Stop, stop, stop nou!
+40000215	Hé!... Wat is er met jou!?
+40000216	H-Hé...
+40000217	Dus eh...
+40000218	Bedankt.
+40000219	Hihi.
+40000220	Pak aan!
+40000221	Rustig maar...
+40000222	Hm!
+40000223	Dank je! Ga zo door!
+40000230	Goed zo! Nog een keer!
+40000231	Mooi! Ga zo door!
+40000232	Niet slecht! Daar gaan we!
+40000233	Lekker!
+40000234	Indrukwekkend!
+40000235	O jee...
+40000300	Tijd om de kamer anders in te richten.
+40000301	Mag ik me even omkleden?
+40000302	Mag ik een andere zender kiezen?
+40000303	Ik wil graag andere muziek.
+40000304	Zin in een spelletje?
+40000305	Lief van je, maar nu even niet.
+40000306	Alweer? Hou eens op.
+40000307	Hé, jij daar!
+40000308	Stop! Nu is het genoeg.
+40000309	Nou, nou, niet overdrijven.
+40000310	Onaanvaardbaar!
+40000311	Dit is niet het beste moment...
+40000312	Hmmm...
+40000313	Hmmm... Kan het later?
+40000314	Onaanvaardbaar!
+40000315	Nee! ...Niet te geloven, jij!
+40000316	Hé, eh...
+40000317	Dank je wel.
+40000318	Hihi.
+40000319	Dus...
+40000320	We moeten vaker samen zijn.
+40000321	Goed?
+40000322	O, jij!
+40000323	Je maakt me zo blij!
+40000324	Hihi.
+40000325	Hé!
+40000326	Luister...
+40000327	Eh...
+40000328	We blijven altijd samen, toch?
+40000329	Beloof het!
+40000330	Prachtig! Nog een ronde!
+40000331	Goed! Ga zo door!
+40000332	Geef niet op!
+40000333	Ja!
+40000334	Goed gedaan!
+40000335	Nee...
+40000400	Laten we gaan verbouwen.
+40000401	Ik heb zin in andere kleren!
+40000402	Tijd voor een andere zender.
+40000403	Mag er andere muziek op?
+40000404	Oké, laten we een spelletje doen!
+40000405	Dank je, maar nu even niet.
+40000406	Dit weer? Dank je, maar nee.
+40000407	Hé, jij daar!
+40000408	Stop! Zo is het genoeg.
+40000409	Genoeg!
+40000410	Klaar! Genoeg is genoeg!
+40000411	Dit is niet het beste moment...
+40000412	Eh...
+40000413	Eh... Kom later nog eens, oké?
+40000414	Klaar! Genoeg is genoeg!
+40000415	Goed, klaar. Je bent onmogelijk.
+40000416	H-Hé, hallo.
+40000417	Eh...
+40000418	Dank je wel.
+40000419	He he he.
+40000420	Hmpf!
+40000421	Kijk eens aan.
+40000422	Hm!
+40000423	Ik reken op je!
+40000430	Geweldig! Ga, ga!
+40000431	Mooi! Ga zo door!
+40000432	Bijblijven! Op naar de volgende!
+40000433	Goed!
+40000434	Niet slecht!
+40000435	O jee...
+40000500	Deze kamer mag wel wat gezelliger.
+40000501	Mag ik iets anders aantrekken?
+40000502	Ik zet een andere zender op, oké?
+40000503	Mag ik een nieuw nummer opzetten?
+40000504	Hé, laten we een spelletje doen!
+40000505	Nu even niet, denk ik. Straks misschien?
+40000506	Alweer...? Hier heb ik er genoeg van.
+40000507	Hé, zeg!
+40000508	Oké, zo is het genoeg!
+40000509	Ik denk dat we klaar zijn, oké?
+40000510	Stop! Ik ben dit zat!
+40000511	Dit is geen goed moment.
+40000512	Kom op...
+40000513	Hm... Straks misschien?
+40000514	Stop! Ik ben dit zat!
+40000515	Tjonge! ...Ik kan jou nu even niet hebben!
+40000516	Ehm...
+40000517	Bedankt.
+40000518	Hé...
+40000519	Hé... Luister!
+40000520	Laten we samen iets doen!
+40000521	Goed?
+40000522	Hihi!
+40000523	Geweldig!
+40000524	Hihi!
+40000525	Hé!
+40000526	Dus, ehm...
+40000527	Kijk...
+40000528	Je zult er altijd voor me zijn, toch?
+40000529	Beloof het!
+40000530	Ziet er goed uit! Ga door!
+40000531	Perfect! Nog een keer!
+40000532	Laat zien wat je kunt! Daar gaan we!
+40000533	Joepie!
+40000534	Mooi!
+40000535	O hemel...
+50000505	Aanpassen
+50000510	Uitdrukking
+50000522	Animatie
+50000531	GEEN DATA
+50000533	Verplaatsen
+50000534	Wissen
+50000567	Geen
+51000000	Helderheid
+51000001	Kleurfilter
+51000002	Datum tonen
+51000003	Bestandstype
+51000004	XMB (TM)-foto's
+51000005	2D-afbeeldingen
+51000006	Achtergrond herstellen
+51000007	JPEG (hoge kwaliteit)
+51000008	JPEG (lage kwaliteit)
+60000000	GEEN DATA
+60000002	Systeemgegevens moeten worden opgeslagen.\nDoorgaan?
+60001004	Profielenlijst
+60001018	Terug naar het hoofdmenu?
+60001019	Terug naar de nummerkeuze?
+60002006	Annuleren
+60006015	Gewist.
+60007004	Wissen
+60007010	Verjaardag
+60007011	Geslacht
+60007012	Titel
+60007034	Man
+60007035	Vrouw
+60007038	Personage
+60008005	Niveau:
+60008305	Je kunt een bericht typen.
+60008308	Dit profiel wissen?
+60010010	Opslaan...
+60010011	Even geduld.
+60020044	Niets gevonden.
+60020049	Geen Edits.
+70000000	Groot debuut
+70000001	Welkom bij DIVA!
+70000002	Land van EXTREME
+70000003	Ingewijde
+70000004	Nieuwe speler
+70000005	Gemiddelde speler
+70000006	Gevorderde speler
+70000007	Topspeler
+70000008	Mijn eerste perfect
+70000009	Mijn idool
+70000010	Ons idool
+70000011	Ieders idool
+70000012	Wereldidool
+70000013	Galactisch idool
+70000014	Idool van het heelal
+70000015	Idool van het multiversum
+70000016	Hoofdregisseur
+70000017	Technicus
+70000018	Leven in de kijker
+70000019	Filmsnob
+70000020	Mijn eerste drop-out
+70000021	Ah, zo dichtbij
+70000027	Gevolg van Meiko
+70000028	Groepsvoorstelling
+70000029	Accessoiregek
+70000030	Hardcore gamer
+70000031	Bijna foutloos
+70000032	Op een heel dun koord
+70000033	Eindelijk SAFE
+70000034	39 GET!
+70000035	Uitdager
+70000036	Snelle reflexen
+70000037	Koel en kalm
+70000038	Arendsoog
+70000039	Precisie-instrument
+70000040	Verbind de punten
+70000041	Meester in ontgrendelen
+70000042	Bewerkte voorstelling
+70000043	Waakzame editor
+70000044	Duim omhoog!
+70000045	Pardon!
+70000046	Beste vriend van Miku
+70000047	Beste vriend van Rin
+70000048	Beste vriend van Len
+70000049	Beste vriend van Luka
+70000050	Beste vriend van Kaito
+70000051	Beste vriend van Meiko
+70000052	Vertrouwde plek
+70000053	Stilte na de storm
+70000054	Meest gewild
+70000055	Klapspel
+70000056	De muziek en de stap
+70000057	Meester-inrichter
+70000058	Passie voor mode
+70000059	Kapitein Gul
+70000060	Eet smakelijk!
+70000061	Goedemorgen!
+70000062	Audiofiel
+70000063	Filmfan
+70000064	Kunstcriticus
+70000065	Scherpschutter
+70000066	Nieuwe editor
+70000067	P van producer
+70000068	Setlist
+70000069	Fotograaf
+70000070	Bekend gezicht
+70000071	Kliek
+70000072	Kledingkast van Miku
+70000073	Koffer van Rin
+70000074	Locker van Len
+70000075	Ladekast van Luka
+70000076	Garderobe van Kaito
+70000077	Boudoir van Meiko
+70000078	Moduleverzamelaar
+70000079	Mix-en-matchmeester
+70000080	Goed in je vel
+70000081	Modulemeester
+70000082	Pas alles aan!
+70000083	In elke skin
+70000084	Kamer met uitzicht
+70000085	Meubelgek
+70000086	Accessoirefan
+70000087	Gulle gever
+70000088	Evenementenplanner
+70000089	Grote galerie
+70000090	Rijk
+70000091	Miku-miljonair
+70000092	De bank kraakt
+70000093	Rijk en beroemd met Miku
+70000094	Een dag uit het leven
+70000095	DIVA-marathon!
+70000096	Hé, je wint!
+70000097	Befaamd
+70000098	Titelmeester
+70010000	Begin het spel.
+70010001	Haal de tutorial.
+70010002	Haal de EXTREME-tutorial.
+70010003	Haal de EXTREME-tutorial
+70010004	Haal alle nummers op EASY.
+70010005	Haal alle nummers op NORMAL.
+70010006	Haal alle nummers op HARD.
+70010007	Haal alle nummers op EXTREME.
+70010008	Haal een nummer met PERFECT.
+70010009	Haal PERFECT bij alle nummers op
+70010010	Haal PERFECT bij alle nummers op
+70010011	Haal PERFECT bij alle nummers op
+70010012	Haal PERFECT bij 10 nummers op
+70010013	Haal PERFECT bij 20 nummers op
+70010014	Haal PERFECT bij 30 nummers op
+70010015	Haal PERFECT bij alle nummers op
+70010016	Haal alle Chance Times en
+70010017	Haal alle Technical
+70010018	Haal 10 nummers in de kijker.
+70010019	Bekijk de video's van alle
+70010020	Krijg je eerste DROP×OUT.
+70010021	Krijg je eerste SO CLOSE.
+70010022	Haal 100 nummers met Hatsune
+70010023	Haal 100 nummers met
+70010024	Haal 100 nummers met
+70010025	Haal 100 nummers met
+70010026	Haal 100 nummers met Kaito.
+70010027	Haal 100 nummers met Meiko.
+70010028	Gebruik elk personage in
+70010029	Speel met elke module.
+70010030	Speel het ritmespel 500
+70010031	Haal met 1 SAFE.
+70010032	Haal 39 keer met 1 SAFE.
+70010033	Haal een nummer met SAFE op
+70010035	Speel een nummer met drie
+70010036	Haal alle nummers met
+70010037	Haal alle nummers met
+70010038	Haal alle nummers met
+70010039	Haal alle nummers met
+70010040	Haal alle nummers met
+70010041	Ontgrendel alles op het
+70010042	Speel 10 keer een Edit.
+70010043	Bekijk 10 Edit-video's.
+70010044	Maak een nummer favoriet bij
+70010045	Bezoek van elk personage de
+70010046	Vriendschap van Hatsune Miku
+70010047	Vriendschap van Kagamine Rin
+70010048	Vriendschap van Kagamine Len
+70010049	Vriendschap van Megurine Luka
+70010050	Vriendschap van Kaito naar
+70010051	Vriendschap van Meiko naar
+70010052	Start de Fever-modus tijdens
+70010053	Herstel van het slechtst
+70010054	Vervul 10 verzoeken.
+70010055	Haal het klapspel.
+70010056	Haal het klapspel zonder één
+70010057	Richt 50 keer opnieuw in.
+70010058	Wissel van module: 10
+70010059	Geef in totaal 50 cadeaus.
+70010060	Gebruik de kookwekker
+70010061	Gebruik de wekker en zet
+70010062	Wijzig met de jukebox de
+70010063	Bekijk een video op de tv.
+70010064	Zet via de galerie een
+70010065	Haal 3.900.000 punten of
+70010066	Maak een Edit.
+70010067	Werk 100 uur in Edit-modus.
+70010070	Download een Edit uit de
+70010071	Voeg 10 profielen toe aan de
+70010072	Krijg van Hatsune Miku alle
+70010073	Krijg van Kagamine Rin alle
+70010074	Krijg van Kagamine Len alle
+70010075	Krijg van Megurine Luka alle
+70010076	Krijg alle modules van Kaito.
+70010077	Krijg alle modules van Meiko.
+70010078	Verzamel 87 modules.
+70010079	Verzamel 51
+70010080	Verzamel 23 skins.
+70010081	Verzamel alle modules.
+70010082	Verzamel alle
+70010083	Verzamel alle skins.
+70010084	Verzamel alle kamerthema's.
+70010085	Verzamel alle meubels.
+70010086	Verzamel alle decoratie.
+70010087	Verzamel alle cadeaus.
+70010088	Zie alle DIVA Room-scènes.
+70010089	Verzamel alle galerie-
+70010090	Verzamel in totaal 100,000
+70010091	Verzamel in totaal 1,000,000
+70010092	Verzamel in totaal 10,000,000
+70010093	Verzamel in totaal 99,999,999
+70010094	Speel het spel in totaal
+70010095	Speel het spel in totaal
+70010096	Bekijk de aftiteling.
+70010097	Verdien 50 titels.
+70010098	Verdien alle titels.
+70020003	met PERFECT.
+70020009	EASY.
+70020010	NORMAL.
+70020011	HARD.
+70020012	EXTREME.
+70020013	EXTREME.
+70020014	EXTREME.
+70020015	EXTREME.
+70020016	alle nummers van het
+70020017	Zones en alle nummers van
+70020019	nummers van het ritmespel.
+70020022	Miku.
+70020023	Kagamine Rin.
+70020024	Kagamine Len.
+70020025	Megurine Luka.
+70020026	
+70020027	
+70020028	het ritmespel.
+70020030	keer.
+70020032	
+70020033	de allerlaatste noot.
+70020035	uitdagingsitems tegelijk.
+70020036	Stealthy Target.
+70020037	Chaos Storm.
+70020038	Overclocker.
+70020039	Cool Perfectionist+.
+70020040	Nanotargetter.
+70020041	ontgrendelscherm.
+70020044	Edits spelen.
+70020045	DIVA Room.
+70020046	naar het maximum.
+70020047	naar het maximum.
+70020048	naar het maximum.
+70020049	naar het maximum.
+70020050	maximum.
+70020051	maximum.
+70020052	het contact met een
+70020053	mogelijke humeur.
+70020056	enkele fout.
+70020058	keer.
+70020060	minstens 3 minuten.
+70020061	het alarm uit.
+70020062	kamermuziek.
+70020064	afbeelding op een scherm.
+70020065	meer in de aftiteling.
+70020070	Edit-ranglijst.
+70020071	profielenlijst.
+70020072	modules.
+70020073	modules.
+70020074	modules.
+70020075	modules.
+70020079	items.
+70020082	items.
+70020089	illustraties.
+70020090	Diva Points.
+70020091	Diva Points.
+70020092	Diva Points.
+70020093	Diva Points.
+70020094	meer dan 24 uur.
+70020095	meer dan 100 uur.
+70030016	ritmespel.
+70030017	het ritmespel.
+70030028	
+70030036	
+70030037	
+70030038	
+70030039	
+70030040	
+70030052	personage.
+70030070	
+80000025	Personage
+80000100	Weghalen
+90000000	Haal dit nummer een keer.
+90000003	Haal dit nummer 5 keer.
+90000006	Haal dit nummer 6 keer.
+90000009	Haal dit nummer op HARD.
+90000012	Haal alle nummers op NORMAL.
+90000015	Haal alle nummers op HARD.
+90000018	Haal alle nummers op EXTREME.
+90000021	Haal het cijfer GREAT.
+90000024	Faal bij dit nummer met
+90000025	DROP×OUT.
+90000027	Haal dit nummer met de
+90000028	aanbevolen modules.
+90000030	Haal het ritmespel 393 keer
+90000031	of gebruik Cross-Save.
+90000033	Speel elk niveau een keer.
+90000036	Haal 10 Technical Zones.
+90000039	Haal 39 Technical Zones.
+90000042	Haal een combo van 100 in
+90000043	één keer spelen.
+90000045	Haal een combo van 85 in
+90000048	Haal dit nummer met het
+90000049	uitdagingsitem
+90000050	"Cool Perfectionist+".
+90000052	uitdagingsitem "Stealthy
+90000053	Target".
+90000055	item "Overclocker".
+90000057	Haal dit nummer met het
+90000058	item "Chaos Storm".
+90000061	item "Nano-targeter"
+90000062	Target".
+90000063	Haal dit nummer met het item
+90000064	"Wind-Up Key"
+90000065	Target".
+90000067	"Heart".
+90000070	"Mechanical Wings"
+90000071	op de rug.
+90000073	"Monocle".
+90000076	"Fake Mustache"
+90000077	Target".
+90000079	"Bird's Nest"
+90000080	Target".
+90000082	"White Eyepatch"
+90000083	Target".
+90000085	"White Mask"
+90000086	Target".
+90000088	"Nekomata Tails"
+90000089	Target".
+90000090	Haal dit nummer met het item
+90000091	"Mini Silk Hat"
+90000092	Target".
+90000094	"Black Bookbag" of
+90000095	"Red Bookbag".
+90000096	Haal dit nummer met een
+90000097	gezichtsitem.
+90000102	Haal dit nummer met 0 keer
+90000103	één van COOL, GOOD, SAFE, BAD
+90000104	of MISS.
+90000105	Haal dit nummer met 12 keer
+90000108	Haal dit nummer met 21 keer
+90000111	Haal dit nummer met 39 keer
+90000114	Haal in totaal 30 nummers
+90000115	met Hatsune Miku.
+90000117	Haal in totaal 35 nummers
+90000120	Haal in totaal 40 nummers
+90000123	Haal in totaal 45 nummers
+90000126	Haal in totaal 50 nummers
+90000130	met Kagamine Rin.
+90000145	met Kagamine Len.
+90000157	met Megurine Luka.
+90000169	met Kaito.
+90000178	met Meiko.
+90000192	Haal in totaal
+90000193	3 nummers.
+90000196	5 nummers.
+90000199	2 nummers.
+90000202	9 nummers.
+90000205	10 nummers.
+90000208	8 nummers.
+90000211	11 nummers.
+90000214	14 nummers.
+90000217	20 nummers.
+90000220	17 nummers.
+90000223	24 nummers.
+90000226	25 nummers.
+90000229	23 nummers.
+90000232	26 nummers.
+90000235	29 nummers.
+90000238	35 nummers.
+90000241	32 nummers.
+90000244	39 nummers.
+90000247	42 nummers.
+90000250	38 nummers.
+90000253	50 nummers.
+90000256	55 nummers.
+90000259	60 nummers.
+90000262	65 nummers.
+90000265	70 nummers.
+90000268	75 nummers.
+90000271	80 nummers.
+90000274	85 nummers.
+90000277	90 nummers.
+90000280	95 nummers.
+90000283	100 nummers.
+90000286	105 nummers.
+90000289	110 nummers.
+90000292	115 nummers.
+90000295	120 nummers.
+90000298	125 nummers.
+90000301	130 nummers.
+90000304	135 nummers.
+90000307	140 nummers.
+90000310	145 nummers.
+90000313	150 nummers.
+90000316	155 nummers.
+90000319	160 nummers.
+90000322	165 nummers.
+90000325	170 nummers.
+90000328	175 nummers.
+90000331	180 nummers.
+90000334	185 nummers.
+90000337	190 nummers.
+90000340	195 nummers.
+90000343	200 nummers.
+90000345	Probeer opnieuw en haal het.
+90000348	Probeer 3 keer opnieuw en
+90000349	haal dit nummer.
+90000351	Probeer 4 keer opnieuw en
+90000352	haal dit nummer.
+90000354	Combo van 260 noten bij dit
+90000355	nummer in totaal.
+90000357	Combo van 393 noten bij dit
+90000358	nummer in totaal.
+90000360	Combo van 500 noten bij dit
+90000361	nummer in totaal.
+90000363	Combo van 529 noten bij dit
+90000364	nummer in totaal.
+90000366	Combo van 630 noten bij dit
+90000367	nummer in totaal.
+90000369	Combo van 712 noten bij dit
+90000370	nummer in totaal.
+90000372	Combo van 968 noten bij dit
+90000373	nummer in totaal.
+90000375	Combo van 1000 noten bij dit
+90000376	nummer in totaal.
+90000378	Combo van 3939 noten bij dit
+90000379	nummer in totaal.
+90000381	Haal in totaal een score van
+90000382	1,000,000 bij dit nummer.
+90000384	Combo van 696 noten bij dit
+90000385	nummer in totaal.
+90000388	2,000,000 bij dit nummer.
+90000391	3,000,000 bij dit nummer.
+90000394	3,930,000 bij dit nummer.
+90000397	6,300,000 bij dit nummer.
+90000400	8,150,000 bij dit nummer.
+90000402	Haal een nummer op HARD.
+90000405	Haal 5 verschillende nummers
+90000406	in het ritmespel.
+90000408	Haal 10 verschillende nummers
+90000411	Haal 15 verschillende nummers
+90000414	Haal 20 verschillende nummers
+90000417	Haal 25 verschillende nummers
+90000420	Haal 30 verschillende nummers
+90000423	Haal 35 verschillende nummers
+90000426	Haal in totaal 39 nummers
+90000427	met Hatsune Miku.
+90000429	Combo van 815 noten bij dit
+90000430	nummer in totaal.
+90000432	Combo van 556 noten bij dit
+90000433	nummer in totaal.
+90000435	Combo van 860 noten bij dit
+90000436	nummer in totaal.
