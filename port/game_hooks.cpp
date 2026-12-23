@@ -682,6 +682,7 @@ static bool task_name_slow(const char* n)
 }
 static bool task_name_minigame(const char* n);
 static bool s_minigame_active = false;
+extern "C" void diva_options_select_to_game(int to_game);   /* options_menu.cpp */
 static bool diva_room_running(void)
 {
     static int trace = -1;
@@ -693,7 +694,7 @@ static bool diva_room_running(void)
     if (!ok(mgr)) return false;
     const uint32_t head = rd(mgr + 4);
     if (!ok(head)) return false;
-    bool slow = false, mini = false;
+    bool slow = false, mini = false, edit = false;
     static std::vector<uint32_t> seen; std::vector<uint32_t> now;
     uint32_t node = rd(head);
     for (int i = 0; i < 1024 && ok(node) && node != head; i++, node = rd(node)) {
@@ -702,6 +703,8 @@ static bool diva_room_running(void)
         char name[33]; memcpy(name, vm_base + task + 0x22, 32); name[32] = 0;
         if (task_name_slow(name)) slow = true;
         if (task_name_minigame(name)) mini = true;
+        /* "EDIT HOME", "EDIT_MAIN"..., and Edit mode's own song list */
+        if (!strncmp(name, "EDIT", 4) || !strcmp(name, "SELECT SONG DATA")) edit = true;
         if (trace) {
             now.push_back(task);
             bool known = false; for (uint32_t t : seen) if (t == task) { known = true; break; }
@@ -716,6 +719,7 @@ static bool diva_room_running(void)
         seen.swap(now);
     }
     s_minigame_active = mini;
+    diva_options_select_to_game(edit);
     return slow;
 }
 

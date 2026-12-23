@@ -36,6 +36,7 @@ extern const int diva_render_height_count;
 
 void diva_options_load(const wchar_t *ini, DivaOptions *o);
 void diva_options_save(const wchar_t *ini, const DivaOptions *o);
+int diva_count_pkgs(const wchar_t *dir, int depth);   /* DLC packages (.pkg) in a folder */
 
 
 #ifdef __cplusplus

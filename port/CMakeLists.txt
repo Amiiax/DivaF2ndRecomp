@@ -203,6 +203,7 @@ add_executable(${PROJECT_NAME}
     game_hooks.cpp
     mods.cpp
     save_backup.cpp
+    edit_share.cpp
     diag.cpp
     ${PS3RECOMP_SCAFFOLD}
     ${HLE_NID_TABLE}
@@ -418,7 +419,7 @@ if(WIN32)
     endif()
 
     # "DivaF2nd Setup.exe": the setup window of the release zip (launcher/setup.c).
-    add_executable(DivaF2ndSetup WIN32 launcher/setup.c setup.rc)
+    add_executable(DivaF2ndSetup WIN32 launcher/setup.c launcher/options.c setup.rc)
     set_target_properties(DivaF2ndSetup PROPERTIES OUTPUT_NAME "DivaF2nd Setup")
     target_compile_definitions(DivaF2ndSetup PRIVATE UNICODE _UNICODE)
     target_link_libraries(DivaF2ndSetup PRIVATE user32 gdi32 comctl32 comdlg32 shell32 ole32)

@@ -61,6 +61,7 @@ tools/Launch.ps1
 tools/argb2png.py
 tools/dxt2png.py
 tools/ppcdis.py
+tools/ppcxref.py
 tools/resolve_nids.py
 duck_fp.hlsl
 dbg.txt
@@ -81,5 +82,9 @@ hd_textures/
 hd_textures.work/
 # Player mods and the archive built from them
 mods/
+# The player's DLC packages
+/dlc/
+/music/
+/edits/
 screenshots/
 crashes/

@@ -139,6 +139,7 @@ extern "C" int  rsx_d3d12_backend_pump_messages(void);
 extern "C" void diva_options_menu_init(void);   /* options_menu.c: F1 */
 extern "C" void diva_mods_init(const char* root, const char* rom);   /* mods.cpp */
 extern "C" void diva_backup_saves(void);   /* save_backup.cpp */
+extern "C" void diva_edits_init(const char* root);   /* edit_share.cpp */
 extern "C" void (*g_ps3_fs_redirect)(const char* guest, char* host, size_t cap);   /* sys_fs.c */
 /* The game lists its DLC folder (/dev_hdd0/game/NPUB31488/USRDIR/dlc) with the
  * raw sys_fs syscalls, and sys_fs.c sends every path holding "USRDIR/" to
@@ -152,6 +153,11 @@ static void diva_fs_redirect(const char* guest, char* host, size_t cap)
     if (!hdd0_root && !strncmp(guest, "/dev_hdd0/", 10)) {
         snprintf(host, cap, "%s/%s", ppu_vfs_root, guest + 10);
         for (char* c = host; *c; c++) if (*c == '\\') *c = '/';
+    }
+    /* The player's own MP3 for Edit mode (cellSearch.c): music\ beside the port. */
+    if (!strncmp(guest, "/dev_hdd0/music/", 16)) {
+        snprintf(host, cap, "music/%s", guest + 16);
+        return;
     }
     if (s_mods_redirect) s_mods_redirect(guest, host, cap);
 }
@@ -672,6 +678,7 @@ int main(int argc, char** argv)
         s_mods_redirect = g_ps3_fs_redirect;
         g_ps3_fs_redirect = diva_fs_redirect;
         diva_backup_saves();
+        diva_edits_init(root);
     }
 #endif
     {   /* Title id, category and version from PARAM.SFO. Without it cellGame

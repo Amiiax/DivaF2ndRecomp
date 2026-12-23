@@ -73,3 +73,31 @@ void diva_options_save(const wchar_t *ini, const DivaOptions *o)
     put_int(ini, L"ButtonIcons", o->button_icons);
     put_int(ini, L"Language", o->language);
 }
+
+/* .pkg files in a folder and its sub-folders (a few levels: DLC dumps come as
+ * PS3\<title id>\packages\*.pkg). Not those the dlc folder is done with
+ * (tools\Install-Dlc.ps1 -Inbox). */
+int diva_count_pkgs(const wchar_t *dir, int depth)
+{
+    wchar_t pat[MAX_PATH];
+    swprintf(pat, MAX_PATH, L"%ls\\*", dir);
+    WIN32_FIND_DATAW fd;
+    HANDLE h = FindFirstFileW(pat, &fd);
+    if (h == INVALID_HANDLE_VALUE) return 0;
+    int n = 0;
+    do {
+        if (fd.dwFileAttributes & FILE_ATTRIBUTE_DIRECTORY) {
+            if (depth > 0 && wcscmp(fd.cFileName, L".") && wcscmp(fd.cFileName, L"..") &&
+                _wcsicmp(fd.cFileName, L"_installed") && _wcsicmp(fd.cFileName, L"_failed")) {
+                wchar_t sub[MAX_PATH];
+                swprintf(sub, MAX_PATH, L"%ls\\%ls", dir, fd.cFileName);
+                n += diva_count_pkgs(sub, depth - 1);
+            }
+        } else {
+            size_t l = wcslen(fd.cFileName);
+            if (l > 4 && !_wcsicmp(fd.cFileName + l - 4, L".pkg")) n++;
+        }
+    } while (FindNextFileW(h, &fd));
+    FindClose(h);
+    return n;
+}

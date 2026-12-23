@@ -42,6 +42,7 @@ extern volatile float g_audio_volume;
 extern volatile int g_audio_mute_background;
 extern volatile int g_pad_suppress;                        /* cellPad.c */
 extern volatile unsigned short g_pad_menu_buttons;         /* cellPad.c */
+static bool s_menu_ready = false;
 extern volatile int g_pad_rumble_scale;                    /* cellPad.c */
 extern volatile int g_rsx_aniso;                           /* rsx_d3d12_backend.c */
 extern volatile int g_rsx_stretch;
@@ -219,8 +220,8 @@ struct Row {
     bool restart = false;               /* applies the next time the game starts: a RESTART tag */
 };
 enum { ID_NONE, ID_MODE, ID_SIZE, ID_VSYNC, ID_FPSC, ID_RATE, ID_PAUSE, ID_VOL, ID_MUTE, ID_RESETKEYS, ID_ANISO, ID_ASPECT,
-       ID_LOGOS, ID_RUMBLE, ID_BMONTH, ID_BDAY, ID_HD, ID_HDMAKE, ID_MOD, ID_MODSDIR,
-       ID_SHOTSDIR, ID_BACKUPSDIR, ID_RES, ID_ICONS, ID_LANG };
+       ID_LOGOS, ID_RUMBLE, ID_BMONTH, ID_BDAY, ID_HD, ID_HDMAKE, ID_MOD, ID_MODSDIR, ID_DLCDIR, ID_EDITSDIR,
+       ID_SHOTSDIR, ID_BACKUPSDIR, ID_RES, ID_ICONS, ID_LANG, ID_PICK };
 
 /* Mods tab: one row per folder of mods\ (mods.cpp), next to settings.ini. A
  * mod is turned off by a '_' in front of its folder name; the game reads the
@@ -422,6 +423,14 @@ static std::wstring hd_stage_text(const HdJob& j)
 struct Tab { const wchar_t* name; int glyph; std::vector<Row> rows; };
 static std::vector<Tab> s_tabs;
 
+/* A list to choose from, shown in place of the tabs (diva_menu_pick). */
+static std::vector<std::wstring> s_pick_rows;
+static std::wstring s_pick_title;
+static int s_pick_focus, s_pick_result;
+static bool s_pick;                 /* the menu is showing the list */
+static volatile LONG s_pick_req;
+static HANDLE s_pick_done;
+
 static void build_model(void)
 {
     s_tabs.clear();
@@ -495,6 +504,10 @@ static void build_model(void)
         mods.rows.push_back({ L"No mods yet", R_ACTION, nullptr, {}, 0, 0,
                               L"Put each mod in its own folder in mods (see the README)", true, ID_NONE });
     mods.rows.push_back({ L"Open the mods folder", R_ACTION, nullptr, {}, 0, 0, nullptr, false, ID_MODSDIR });
+    mods.rows.push_back({ L"Open the DLC folder", R_ACTION, nullptr, {}, 0, 0,
+                          L"Put your DLC packages (.pkg) there: installed the next time the game starts", false, ID_DLCDIR });
+    mods.rows.push_back({ L"Open the Edits folder", R_ACTION, nullptr, {}, 0, 0,
+                          L"Put .divaedit files there to get them in Edit Mode; yours are in \"my edits\"", false, ID_EDITSDIR });
     s_tabs.push_back(mods);
 }
 
@@ -568,6 +581,9 @@ static void open_folder(const std::wstring& d)
     ShellExecuteW(nullptr, L"open", d.c_str(), nullptr, nullptr, SW_SHOWNORMAL);
 }
 
+static void open_menu(void);
+static void close_menu(const char* why);
+
 static void save_all(void)
 {
     diva_options_save(s_ini, &s_opt);
@@ -582,8 +598,11 @@ static void change(int dir)
         if (dir == 0 && r.id == ID_RESETKEYS) { for (auto& k : s_keys) k.vk = k.def; keys_save(); }
         if (dir == 0 && r.id == ID_HDMAKE) hd_start();
         if (dir == 0 && r.id == ID_MODSDIR) open_folder(mods_root());
+        if (dir == 0 && r.id == ID_DLCDIR) open_folder(ini_dir() + L"\\dlc");
+        if (dir == 0 && r.id == ID_EDITSDIR) open_folder(ini_dir() + L"\\edits");
         if (dir == 0 && r.id == ID_SHOTSDIR) open_folder(ini_dir() + L"\\screenshots");
         if (dir == 0 && r.id == ID_BACKUPSDIR) open_folder(backups_root());
+        if (dir == 0 && r.id == ID_PICK) { s_pick_result = r.key; close_menu("row chosen"); }
         return;
     }
     if (r.choices.empty()) {
@@ -611,9 +630,6 @@ static void change(int dir)
         diva_request_fps(s_opt.fps60 == 2 ? 120 : s_opt.fps60 ? 60 : 30);
     save_all();
 }
-
-static void open_menu(void);
-static void close_menu(const char* why);
 
 static void select_tab(int t)
 {
@@ -743,13 +759,13 @@ static void draw_menu(int W, int H, double t)
     {
         Font f(&ff, 27 * k, FontStyleBoldItalic, UnitPixel);
         SolidBrush w(col(255, 255, 255, 255, a)), m(col(255, 57, 197, 187, a));
-        g.DrawString(L"OPTIONS", -1, &f, PointF(x0 + 10 * k, 26 * k), &w);
+        g.DrawString(s_pick ? s_pick_title.c_str() : L"OPTIONS", -1, &f, PointF(x0 + 10 * k, 26 * k), &w);
         RectF bb; g.MeasureString(L"OPTIONS ", -1, &f, PointF(0, 0), &bb);
-        g.DrawString(L"F2nd", -1, &f, PointF(x0 + 10 * k + bb.Width, 26 * k), &m);
+        if (!s_pick) g.DrawString(L"F2nd", -1, &f, PointF(x0 + 10 * k + bb.Width, 26 * k), &m);
     }
 
     /* Tabs: L [tabs] R */
-    {
+    if (!s_pick) {
         Font f(&ff, 12 * k, FontStyleRegular, UnitPixel);
         Font fb(&ff, 12 * k, FontStyleBold, UnitPixel);
         float x = x0 + 10 * k; const float y = 74 * k, h = 24 * k;
@@ -932,7 +948,7 @@ static void draw_menu(int W, int H, double t)
             g.DrawString(s, -1, &fc, PointF(x, y), &cb);
             x += bb.Width + 14 * k;
         };
-        item(2, L"Confirm"); item(1, L"Back"); item(-1, L"◀ ▶ Change"); item(-1, L"L / R Tabs"); item(-1, L"F1 / Select Close");
+        item(2, L"Confirm"); item(1, L"Back"); if (s_pick) return; item(-1, L"◀ ▶ Change"); item(-1, L"L / R Tabs"); item(-1, L"F1 / Select Close");
     }
 }
 
@@ -1080,6 +1096,42 @@ static void close_menu(const char* why)
     save_all();
 }
 
+/* Menu thread: the tabs give way to the list, and come back once it is closed. */
+static std::vector<Tab> s_own_tabs;
+static int s_own_tab, s_own_sel;
+
+static void pick_begin(void)
+{
+    Tab t{ L"", 0, {} };
+    for (size_t i = 0; i < s_pick_rows.size(); i++)
+        t.rows.push_back({ s_pick_rows[i].c_str(), R_ACTION, nullptr, {}, 0, (int)i, nullptr, false, ID_PICK });
+    s_own_tabs.swap(s_tabs);
+    s_tabs.assign(1, t);
+    s_own_tab = s_tab; s_own_sel = s_sel;
+    s_tab = 0; s_sel = s_pick_focus; s_scroll = 0;
+    s_pick = true;
+    open_menu();
+}
+
+static void pick_end(void)
+{
+    s_tabs.swap(s_own_tabs);
+    s_tab = s_own_tab; s_sel = s_own_sel; s_scroll = 0;
+    s_pick = false;
+    SetEvent(s_pick_done);
+}
+
+/* Called on a game thread, which waits for the player. */
+int diva_menu_pick(const wchar_t* title, const std::vector<std::wstring>& rows, int focus)
+{
+    if (!s_menu_ready || rows.empty()) return -2;
+    s_pick_title = title; s_pick_rows = rows;
+    s_pick_focus = focus; s_pick_result = -1;
+    InterlockedExchange(&s_pick_req, 1);
+    WaitForSingleObject(s_pick_done, INFINITE);
+    return s_pick_result;
+}
+
 static LRESULT CALLBACK menu_proc(HWND hw, UINT msg, WPARAM wp, LPARAM lp)
 {
     switch (msg) {
@@ -1213,6 +1265,7 @@ static DWORD WINAPI menu_thread(LPVOID)
         const double t = now_ms();
 
         if (InterlockedExchange(&s_toggle_req, 0)) { if (s_open && !s_closing) close_menu("F1"); else open_menu(); }
+        if (!s_open && InterlockedExchange(&s_pick_req, 0)) pick_begin();
         track_window_pos(t);
 
         RECT cr; GetClientRect(s_game, &cr);
@@ -1227,6 +1280,7 @@ static DWORD WINAPI menu_thread(LPVOID)
                 ShowWindow(s_menu, SW_HIDE);
                 s_release_wait = true;
                 SetForegroundWindow(s_game);
+                if (s_pick) pick_end();
             } else if (visible) {
                 draw_menu(W, H, t);
                 layer_show(s_menu, s_menu_layer, org.x, org.y);
@@ -1245,7 +1299,7 @@ static DWORD WINAPI menu_thread(LPVOID)
         } else {
             /* Select opens the menu from a controller (cellPad hides it from the game). */
             const bool sel = (cellPad_menu_buttons() & B_SELECT) != 0;
-            if (sel && !s_select_held) { printf("[options] Select pressed: opening\n"); fflush(stdout); open_menu(); }
+            if (sel && !s_select_held && g_pad_menu_buttons) { printf("[options] Select pressed: opening\n"); fflush(stdout); open_menu(); }
             s_select_held = sel;
         }
 
@@ -1288,6 +1342,8 @@ static DWORD WINAPI menu_thread(LPVOID)
 
         MsgWaitForMultipleObjects(0, NULL, FALSE, s_open ? 15 : 40, QS_ALLINPUT);
     }
+    s_menu_ready = false;
+    if (s_pick_done) SetEvent(s_pick_done);   /* the game is closing: cancels a list being shown */
     GdiplusShutdown(gtok);
     return 0;
 }
@@ -1367,7 +1423,14 @@ extern "C" void diva_options_menu_init(void)
     build_model();
 
     g_rsx_key_hook = key_hook;
+    s_pick_done = CreateEventW(NULL, FALSE, FALSE, NULL);
     HANDLE th = getenv("DIVA_NO_MENU") ? NULL : CreateThread(NULL, 0, menu_thread, NULL, 0, NULL);
-    if (th) { CloseHandle(th); g_pad_menu_buttons = B_SELECT; }
+    if (th) { CloseHandle(th); g_pad_menu_buttons = B_SELECT; s_menu_ready = true; }
     printf("[options] F1 menu ready, settings: %ls\n", s_ini);
+}
+
+/* Edit mode has its own use for Select (help): there, only F1 opens the menu. */
+extern "C" void diva_options_select_to_game(int to_game)
+{
+    if (s_menu_ready) g_pad_menu_buttons = to_game ? 0 : B_SELECT;
 }

@@ -185,8 +185,31 @@ The DLC you bought for the PS3 version (songs, modules, skins: content ids `UP01
 In the setup, pick the folder holding their `.pkg` files (sub-folders are searched) and press **Install**; on a
 game that is already built only the DLC are installed. In a terminal: `tools\Install-Dlc.ps1 -Dlc <folder>`.
 
+**To add DLC later, without the setup**: put the `.pkg` files in the `dlc` folder next to `DivaF2nd.exe`
+(<kbd>F1</kbd> > Mods > **Open the DLC folder**) and start the game with `DivaF2nd.exe`. They are installed before
+it starts, then moved to `dlc\_installed` (or `dlc\_failed`: `dlc\install.log` says why).
+
 They are installed with RPCS3 (already used by the setup) into `game\game\NPUB31488`, where the game finds them
 on its next start. The `.rap` license files are not needed.
+
+<br>
+
+## Your own music in Edit Mode
+
+Create a `music` folder next to `DivaF2nd.exe` and put your `.mp3` files in it (not in sub-folders). They are listed
+in Edit Mode, in the **MP3** tab of the song list, under their file name.
+
+In Edit Mode, Select on the controller is the game's own help: open the port's menu with <kbd>F1</kbd> on the keyboard.
+
+## Sharing Edits
+
+The `edits` folder next to `DivaF2nd.exe` holds the Edits to share, as `.divaedit` files
+(<kbd>F1</kbd> > Mods > **Open the Edits folder**).
+
+- **Get one**: put the `.divaedit` file in `edits`, then choose "Load data" in Edit Mode. No restart is needed. The Edit goes
+  in a free slot, never over one of yours, and the file moves to `edits\_installed` (`edits\_failed` if it is damaged).
+- **Give yours**: each time you save an Edit, a copy is put in `edits\my edits`. Send that file.
+- The music is not in the file. For an Edit made on an MP3, the other player needs the same `.mp3` in their `music` folder.
 
 <br>
 

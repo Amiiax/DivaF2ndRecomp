@@ -9,6 +9,9 @@
  * The options (settings.ini next to the launcher) are changed in the game,
  * with F1 (port/options_menu.cpp).
  *
+ * DLC packages (.pkg) dropped in the dlc folder are installed before the game
+ * starts (install_dlc).
+ *
  * RecompLauncher (recomplauncher.json):
  *   DivaF2nd.exe --prepare --game=<iso or folder> [--install-tools]
  *     runs tools\Prepare.ps1 without a window (Setup.ps1, then build.cmd) and
@@ -76,6 +79,38 @@ static int prepare(const wchar_t *root, const wchar_t *args)
     return (int)code;
 }
 
+/* New .pkg files in the dlc folder (next to settings.ini): tools\Install-Dlc.ps1
+ * installs them, in a console that shows its progress, and moves each one to
+ * dlc\_installed or dlc\_failed. The game starts whatever happens. */
+static void install_dlc(const wchar_t *root, const wchar_t *base)
+{
+    static wchar_t cmd[4 * MAX_PATH];
+    wchar_t dlc[MAX_PATH], title[] = L"Project DIVA F 2nd - installing DLC";
+    swprintf(dlc, MAX_PATH, L"%ls\\dlc", base);
+    CreateDirectoryW(dlc, NULL);
+    if (!diva_count_pkgs(dlc, 4)) return;
+    swprintf(cmd, sizeof cmd / sizeof *cmd,
+             L"powershell.exe -NoProfile -NonInteractive -ExecutionPolicy Bypass -File \"%ls\\tools\\Install-Dlc.ps1\" -Dlc \"%ls\" -Inbox",
+             root, dlc);
+    STARTUPINFOW si = { sizeof si };
+    PROCESS_INFORMATION pi;
+    DWORD code = 1;
+    si.lpTitle = title;
+    if (CreateProcessW(NULL, cmd, NULL, NULL, FALSE, s_under_launcher ? CREATE_NO_WINDOW : CREATE_NEW_CONSOLE,
+                       NULL, root, &si, &pi)) {
+        WaitForSingleObject(pi.hProcess, INFINITE);
+        GetExitCodeProcess(pi.hProcess, &code);
+        CloseHandle(pi.hThread);
+        CloseHandle(pi.hProcess);
+    }
+    if (code && !s_under_launcher) {
+        wchar_t msg[1024];
+        swprintf(msg, 1024, L"Some DLC could not be installed. The game starts without them.\n\n"
+                            L"The reason is in:\n%ls\\install.log", dlc);
+        MessageBoxW(NULL, msg, L"Project DIVA F 2nd", MB_ICONWARNING);
+    }
+}
+
 int WINAPI wWinMain(HINSTANCE inst, HINSTANCE prev, PWSTR args, int show)
 {
     (void)inst; (void)prev; (void)show;
@@ -112,6 +147,8 @@ int WINAPI wWinMain(HINSTANCE inst, HINSTANCE prev, PWSTR args, int show)
         return fail(EXIT_NOT_BUILT, L"The port is not built (run build.cmd):", exe);
     if (GetFileAttributesW(elf) == INVALID_FILE_ATTRIBUTES)
         return fail(EXIT_NO_GAME, L"Game files not found (run tools\\Setup.ps1):", elf);
+
+    install_dlc(root, in_data ? data : root);
 
     swprintf(s_ini, MAX_PATH, L"%ls\\settings.ini", in_data ? data : root);
     diva_options_load(s_ini, &s_opt);

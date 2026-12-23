@@ -212,6 +212,394 @@ index a21adb80..4fca7b1f 100644
                  n = z = 0; d0 = g_audio_dropped; u0 = g_audio_underruns; t0 = now; } } }
  
          /* Notify event queues */
+diff --git a/libs/codec/cellAdec.c b/libs/codec/cellAdec.c
+index c32d7676..ab9fbae5 100644
+--- a/libs/codec/cellAdec.c
++++ b/libs/codec/cellAdec.c
+@@ -2,11 +2,14 @@
+  * ps3recomp - cellAdec HLE implementation
+  *
+  * Audio decoder. Accepts AU data and delivers AUDONE + PCMOUT callbacks.
+- * AC3 decodes through FFmpeg loaded at run time (PS3RECOMP_FFMPEG_RUNTIME,
+- * ffmpeg_runtime.c, the loader cellVdec uses) into interleaved big-endian
+- * float PCM, one 1536-sample frame per AU in the stream's own channels.
+- * Every other codec, and AC3 when FFmpeg is absent or PS3RECOMP_FFMPEG=0,
+- * delivers silence of the codec's frame size.
++ * AC3 and MP3 decode through FFmpeg loaded at run time
++ * (PS3RECOMP_FFMPEG_RUNTIME, ffmpeg_runtime.c, the loader cellVdec uses) into
++ * interleaved big-endian float PCM, one frame per AU (AC3 1536 samples, MP3
++ * 1152 or 576) in the stream's own channels.
++ * Every other codec, and these two when FFmpeg is absent or
++ * PS3RECOMP_FFMPEG=0, delivers silence of the codec's frame size.
++ * shortcut: MP3 is always float; honour CellAdecParamMP3.bw_pcm (3 = 16-bit)
++ * when a title asks for it.
+  */
+ 
+ #include "cellAdec.h"
+@@ -115,8 +118,17 @@ static u32 adec_ac3_channels(const u8* f, u32 n)
+     return nfchans[acmod] + ((bits >> (15 - pos)) & 1u);
+ }
+ 
++/* Bytes of one MP3 frame's PCM, from its header: for the silent block. 0 when
++ * it is not an MP3 frame. */
++static u32 adec_mp3_bytes(const u8* f, u32 n)
++{
++    if (!f || n < 4 || f[0] != 0xFF || (f[1] & 0xE0) != 0xE0) return 0;
++    const u32 samples = ((f[1] >> 3) & 3u) == 3u ? 1152u : 576u;   /* MPEG-1, else MPEG-2 */
++    return samples * ((f[3] >> 6) == 3u ? 1u : 2u) * 4u;           /* mode 3: mono */
++}
++
+ /* ---------------------------------------------------------------------------
+- * libavcodec back end (AC3)
++ * libavcodec back end (AC3, MP3)
+  * -----------------------------------------------------------------------*/
+ #ifdef PS3RECOMP_FFMPEG_RUNTIME
+ 
+@@ -144,12 +156,13 @@ static void adec_ff_close(void* p)
+ 
+ static void* adec_ff_open(u32 codec_type)
+ {
+-    if (codec_type != CELL_ADEC_TYPE_AC3) return NULL;
++    if (codec_type != CELL_ADEC_TYPE_AC3 && codec_type != CELL_ADEC_TYPE_MP3) return NULL;
+     const PS3FFmpeg* ff = ps3_ffmpeg_get();
+     if (!ff) return NULL;
+-    const AVCodec* codec = ff->avcodec_find_decoder(AV_CODEC_ID_AC3);
++    const AVCodec* codec = ff->avcodec_find_decoder(codec_type == CELL_ADEC_TYPE_MP3 ? AV_CODEC_ID_MP3
++                                                                                  : AV_CODEC_ID_AC3);
+     if (!codec) {
+-        printf("[cellAdec] libavcodec has no AC3 decoder; silence\n");
++        printf("[cellAdec] libavcodec has no decoder for codec %u; silence\n", codec_type);
+         return NULL;
+     }
+     AdecFf* d = (AdecFf*)calloc(1, sizeof(*d));
+@@ -161,7 +174,7 @@ static void* adec_ff_open(u32 codec_type)
+     d->pcm = (u32*)malloc(ADEC_PCM_MAX_BYTES);
+     if (!d->ctx || !d->pkt || !d->frame || !d->pcm ||
+         ff->avcodec_open2(d->ctx, codec, NULL) < 0) {
+-        printf("[cellAdec] could not open the libavcodec AC3 decoder; silence\n");
++        printf("[cellAdec] could not open the libavcodec decoder for codec %u; silence\n", codec_type);
+         adec_ff_close(d);
+         return NULL;
+     }
+@@ -212,7 +225,7 @@ static u32 adec_ff_decode(void* p, const u8* au, u32 size, u32 dst, u32* channel
+     if (r < 0) {
+         static int _n = 0;
+         if (PS3_LOG_FIRST(_n, 8))
+-            printf("[cellAdec] AC3 AU of %u bytes did not decode (%d)\n", size, r);
++            printf("[cellAdec] AU of %u bytes did not decode (%d)\n", size, r);
+     }
+     for (;;) {
+         AVFrame* f = d->frame;
+@@ -239,7 +252,7 @@ static u32 adec_ff_decode(void* p, const u8* au, u32 size, u32 dst, u32* channel
+         vm_memcpy_to(dst + out, d->pcm, bytes);
+         { static int _n = 0;
+           if (PS3_LOG_FIRST(_n, 1))
+-              printf("[cellAdec] AC3 through libavcodec: %d samples x %d ch at %d Hz, %u bytes an AU\n",
++              printf("[cellAdec] through libavcodec: %d samples x %d ch at %d Hz, %u bytes an AU\n",
+                      ns, ch, f->sample_rate, bytes); }
+         out += bytes;
+         *channels = (u32)ch;
+@@ -428,13 +441,15 @@ s32 cellAdecDecodeAu(CellAdecHandle handle, const CellAdecAuInfo* auInfo)
+     const u32 au_w[4] = { vm_read32(au + 0x08), vm_read32(au + 0x0C),
+                           vm_read32(au + 0x10), vm_read32(au + 0x14) };
+ 
+-    printf("[cellAdec] DecodeAu(handle=%u, addr=0x%X, size=%u)\n",
+-           handle, au_addr, au_size);
++    { static int _n = 0; if (PS3_LOG_FIRST(_n, 8))
++        printf("[cellAdec] DecodeAu(handle=%u, addr=0x%X, size=%u)\n",
++               handle, au_addr, au_size); }
+ 
+-    /* The AC3 bytes are copied out first, too: AUDONE hands their buffer back
++    /* The AU's bytes are copied out first, too: AUDONE hands their buffer back
+      * to the title's demuxer, which may refill it at once. */
+     const u8* data = NULL;
+-    if (a->codecType == CELL_ADEC_TYPE_AC3 && au_addr && au_size && au_size <= 0x10000u) {
++    if ((a->codecType == CELL_ADEC_TYPE_AC3 || a->codecType == CELL_ADEC_TYPE_MP3) &&
++        au_addr && au_size && au_size <= 0x10000u) {
+         if (au_size > a->auCap) {
+             u8* nb = (u8*)realloc(a->au, au_size);
+             if (nb) { a->au = nb; a->auCap = au_size; }
+@@ -450,7 +465,7 @@ s32 cellAdecDecodeAu(CellAdecHandle handle, const CellAdecAuInfo* auInfo)
+      * outstanding AUs by address gets a null back if this is CELL_OK. */
+     adec_notify(handle, CELL_ADEC_MSG_TYPE_AUDONE, (s32)au);
+ 
+-    /* Step 2: the PCM. AC3 through libavcodec when it is there; otherwise
++    /* Step 2: the PCM. AC3 and MP3 through libavcodec when it is there; otherwise
+      * silence of the codec's frame size (AC3: 1536 samples in the frame's
+      * channels), so a title that counts PCM against time still runs. */
+     a->auCount++;
+@@ -463,7 +478,8 @@ s32 cellAdecDecodeAu(CellAdecHandle handle, const CellAdecAuInfo* auInfo)
+                 ch = adec_ac3_channels(data, data ? au_size : 0);
+                 bytes = ADEC_AC3_SAMPLES * (ch ? ch : 2u) * 4u;
+             } else {
+-                bytes = ADEC_PCM_BYTES;
++                bytes = a->codecType == CELL_ADEC_TYPE_MP3 ? adec_mp3_bytes(data, au_size) : 0;
++                if (!bytes) bytes = ADEC_PCM_BYTES;
+             }
+             vm_memset(a->pcmEa, 0, bytes);
+         }
+diff --git a/libs/codec/cellAdec.h b/libs/codec/cellAdec.h
+index 2282b242..2b38f181 100644
+--- a/libs/codec/cellAdec.h
++++ b/libs/codec/cellAdec.h
+@@ -44,12 +44,12 @@ extern "C" {
+ /* ---------------------------------------------------------------------------
+  * Codec types
+  * -----------------------------------------------------------------------*/
+-#define CELL_ADEC_TYPE_ATRACX          0   /* ATRAC3plus */
++#define CELL_ADEC_TYPE_ATRACX          3   /* ATRAC3plus */
+ #define CELL_ADEC_TYPE_LPCM            1   /* Linear PCM */
+ #define CELL_ADEC_TYPE_AC3             2   /* AC3 / Dolby Digital */
+-#define CELL_ADEC_TYPE_MP3             3   /* MPEG-1 Layer 3 */
+-#define CELL_ADEC_TYPE_AAC             4   /* AAC */
+-#define CELL_ADEC_TYPE_CELP8           5   /* CELP 8kHz */
++#define CELL_ADEC_TYPE_MP3             4   /* MPEG-1 Layer 3 */
++#define CELL_ADEC_TYPE_AAC             7   /* AAC */
++#define CELL_ADEC_TYPE_CELP8           25   /* CELP 8kHz */
+ 
+ /* Callback message types */
+ #define CELL_ADEC_MSG_TYPE_AUDONE      0
+diff --git a/libs/codec/cellJpgDec.c b/libs/codec/cellJpgDec.c
+index 915d0f11..e8515749 100644
+--- a/libs/codec/cellJpgDec.c
++++ b/libs/codec/cellJpgDec.c
+@@ -72,7 +72,7 @@ static int jpgdec_load_source(JpgDecSubState* sub)
+ 
+     if (sub->src.srcSelect == CELL_JPGDEC_BUFFER) {
+         /* streamPtr is a 32-bit guest address */
+-        u32 guest_addr = (u32)sub->src.streamPtr;
++        u32 guest_addr = sub->src.streamPtr;
+         if (!vm_base) {
+             printf("[cellJpgDec] ERROR: vm_base is NULL, cannot translate guest addr 0x%08X\n", guest_addr);
+             return -1;
+@@ -84,16 +84,17 @@ static int jpgdec_load_source(JpgDecSubState* sub)
+     }
+ 
+     if (sub->src.srcSelect == CELL_JPGDEC_FILE) {
++        const char* file_name = (const char*)vm_base + sub->src.fileName;
+         char host_path[CELL_FS_MAX_FS_PATH_LENGTH];
+-        if (cellfs_translate_path(sub->src.fileName, host_path, sizeof(host_path)) != 0) {
+-            printf("[cellJpgDec] Cannot translate path: %s\n", sub->src.fileName);
++        if (cellfs_translate_path(file_name, host_path, sizeof(host_path)) != 0) {
++            printf("[cellJpgDec] Cannot translate path: %s\n", file_name);
+             return -1;
+         }
+ 
+         FILE* f = fopen(host_path, "rb");
+         if (!f) {
+             printf("[cellJpgDec] Cannot open file: %s (host: %s)\n",
+-                   sub->src.fileName, host_path);
++                   file_name, host_path);
+             return -1;
+         }
+ 
+@@ -162,12 +163,10 @@ static void jpgdec_src_load(CellJpgDecSrc* h, const CellJpgDecSrc* guest_ea)
+     h->srcSelect       = vm_read32(ea + (u32)offsetof(CellJpgDecSrc, srcSelect));
+     h->fileOffset      = vm_read64(ea + (u32)offsetof(CellJpgDecSrc, fileOffset));
+     h->fileSize        = vm_read32(ea + (u32)offsetof(CellJpgDecSrc, fileSize));
+-    h->streamPtr       = vm_read64(ea + (u32)offsetof(CellJpgDecSrc, streamPtr));
++    h->streamPtr       = vm_read32(ea + (u32)offsetof(CellJpgDecSrc, streamPtr));
+     h->streamSize      = vm_read32(ea + (u32)offsetof(CellJpgDecSrc, streamSize));
+     h->spuThreadEnable = vm_read32(ea + (u32)offsetof(CellJpgDecSrc, spuThreadEnable));
+-    memcpy(h->fileName, vm_base + ea + offsetof(CellJpgDecSrc, fileName),
+-           sizeof(h->fileName));
+-    h->fileName[sizeof(h->fileName) - 1] = '\0';
++    h->fileName        = vm_read32(ea + (u32)offsetof(CellJpgDecSrc, fileName));
+ }
+ 
+ static void jpgdec_in_param_load(CellJpgDecInParam* h,
+@@ -177,10 +176,11 @@ static void jpgdec_in_param_load(CellJpgDecInParam* h,
+     memset(h, 0, sizeof(*h));
+     if (!ea)
+         return;
+-    const u32 n = (u32)(sizeof(*h) / 4);   /* all u32 */
++    const u32 n = (u32)(offsetof(CellJpgDecInParam, outputColorAlpha) / 4);   /* all u32 */
+     u32* w = (u32*)h;
+     for (u32 i = 0; i < n; i++)
+         w[i] = vm_read32(ea + i * 4);
++    h->outputColorAlpha = vm_base[ea + offsetof(CellJpgDecInParam, outputColorAlpha)];
+ }
+ 
+ /* CellJpgDecInfo is four consecutive u32. */
+@@ -277,10 +277,10 @@ s32 cellJpgDecOpen(CellJpgDecMainHandle mainHandle,
+             /* read back from the host copy just loaded */
+             const CellJpgDecSrc* hsrc = &s_jpg_sub[i].src;
+             if (hsrc->srcSelect == CELL_JPGDEC_FILE)
+-                printf("[cellJpgDec]   file: '%s'\n", hsrc->fileName);
++                printf("[cellJpgDec]   file: '%s'\n", (const char*)vm_base + hsrc->fileName);
+             else if (hsrc->srcSelect == CELL_JPGDEC_BUFFER)
+                 printf("[cellJpgDec]   buffer: guest_addr=0x%08X size=%u\n",
+-                       (u32)hsrc->streamPtr, hsrc->streamSize);
++                       hsrc->streamPtr, hsrc->streamSize);
+ 
+             return CELL_OK;
+         }
+@@ -419,7 +419,7 @@ s32 cellJpgDecSetParameter(CellJpgDecMainHandle mainHandle,
+     outParam->outputComponents = out_comp;
+     outParam->outputColorSpace = out_cs;
+     outParam->outputWidthByte  = (u64)(out_w * out_comp);
+-    outParam->outputMode       = 0;
++    outParam->outputMode       = inParam->outputMode;
+     outParam->downScale        = ds;
+     outParam->useMemorySpace   = (u32)(outParam->outputWidthByte * out_h);
+     jpgdec_out_param_store(out_ea, outParam);
+@@ -430,7 +430,8 @@ s32 cellJpgDecSetParameter(CellJpgDecMainHandle mainHandle,
+ s32 cellJpgDecDecodeData(CellJpgDecMainHandle mainHandle,
+                          CellJpgDecSubHandle subHandle,
+                          u8* data,
+-                         CellJpgDecDataInfo* dataInfo)
++                         const CellJpgDecDataCtrlParam* dataCtrlParam,
++                         CellJpgDecDataOutInfo* dataOutInfo)
+ {
+     (void)mainHandle;
+     printf("[cellJpgDec] DecodeData(sub=%u)\n", subHandle);
+@@ -438,21 +439,22 @@ s32 cellJpgDecDecodeData(CellJpgDecMainHandle mainHandle,
+     if (subHandle >= JPGDEC_MAX_SUBHANDLES || !s_jpg_sub[subHandle].in_use)
+         return CELL_JPGDEC_ERROR_SEQ;
+ 
+-    if (!data || !dataInfo)
++    if (!data || !dataCtrlParam || !dataOutInfo)
+         return CELL_JPGDEC_ERROR_ARG;
+ 
+     JpgDecSubState* sub = &s_jpg_sub[subHandle];
+     if (!sub->header_read || !sub->param_set)
+         return CELL_JPGDEC_ERROR_SEQ;
+ 
+-    /* `data` and `dataInfo` arrive as raw guest effective addresses (the generic
++    /* The pointers arrive as raw guest effective addresses (the generic
+      * HLE dispatcher passes GPRs straight through), so they must be translated
+      * to host memory before use -- exactly as sub->src_data is above and as
+      * cellPngDecDecodeData does. Writing decoded pixels straight into `data`
+      * dereferenced it as a host pointer, corrupting/crashing instead of landing
+-     * in the guest's output buffer. status is one BE u32 in guest memory. */
++     * in the guest's output buffer. */
+     u32 data_addr     = (u32)(uintptr_t)data;
+-    u32 datainfo_addr = (u32)(uintptr_t)dataInfo;
++    u32 lines_addr    = JPG_EA(dataOutInfo) + (u32)offsetof(CellJpgDecDataOutInfo, outputLines);
++    u32 status_addr   = JPG_EA(dataOutInfo) + (u32)offsetof(CellJpgDecDataOutInfo, status);
+     if (!vm_base) return CELL_JPGDEC_ERROR_ARG;
+     u8* data_host = vm_base + data_addr;
+ 
+@@ -473,12 +475,16 @@ s32 cellJpgDecDecodeData(CellJpgDecMainHandle mainHandle,
+                                             &w, &h, &comp, desired_comp);
+         if (!pixels) {
+             printf("[cellJpgDec] stbi_load failed: %s\n", stbi_failure_reason());
+-            if (datainfo_addr) vm_write32(datainfo_addr, CELL_JPGDEC_DEC_STATUS_STOP);
++            vm_write32(status_addr, CELL_JPGDEC_DEC_STATUS_STOP);
+             return CELL_JPGDEC_ERROR_STREAM_FORMAT;
+         }
+ 
+         u32 total = (u32)w * (u32)h * (u32)desired_comp;
+ 
++        /* A JPEG has no alpha: the title gives the one to write. */
++        if (desired_comp == 4)
++            for (u32 i = 3; i < total; i += 4) pixels[i] = sub->in_param.outputColorAlpha;
++
+         /* Handle ARGB: convert from RGBA to ARGB (PS3 native) */
+         if (sub->in_param.outputColorSpace == CELL_JPGDEC_ARGB && desired_comp == 4) {
+             for (u32 i = 0; i < total; i += 4) {
+@@ -487,18 +493,25 @@ s32 cellJpgDecDecodeData(CellJpgDecMainHandle mainHandle,
+             }
+         }
+ 
+-        memcpy(data_host, pixels, total);
++        /* Rows at the title's pitch, last row first when it asks for bottom to top. */
++        const u32 row = (u32)w * (u32)desired_comp;
++        const u64 want = vm_read64(JPG_EA(dataCtrlParam));
++        const u32 pitch = want > row ? (u32)want : row;
++        const int flip = sub->in_param.outputMode == CELL_JPGDEC_BOTTOM_TO_TOP;
++        for (u32 y = 0; y < (u32)h; y++)
++            memcpy(data_host + (size_t)y * pitch, pixels + (size_t)(flip ? (u32)h - 1 - y : y) * row, row);
+         stbi_image_free(pixels);
+ 
+         printf("[cellJpgDec]   decoded %ux%u (%u bytes) -> guest 0x%08X\n",
+                (u32)w, (u32)h, total, data_addr);
+ 
+-        if (datainfo_addr) vm_write32(datainfo_addr, CELL_JPGDEC_DEC_STATUS_FINISH);
++        vm_write32(lines_addr, (u32)h);
++        vm_write32(status_addr, CELL_JPGDEC_DEC_STATUS_FINISH);
+         return CELL_OK;
+     }
+ #else
+     printf("[cellJpgDec] DecodeData: stb_image not available — place stb_image.h in libs/codec/\n");
+-    if (datainfo_addr) vm_write32(datainfo_addr, CELL_JPGDEC_DEC_STATUS_STOP);
++    vm_write32(status_addr, CELL_JPGDEC_DEC_STATUS_STOP);
+     return (s32)CELL_ENOSYS;
+ #endif
+ }
+diff --git a/libs/codec/cellJpgDec.h b/libs/codec/cellJpgDec.h
+index f6c94890..c2a0a5ac 100644
+--- a/libs/codec/cellJpgDec.h
++++ b/libs/codec/cellJpgDec.h
+@@ -44,7 +44,8 @@ extern "C" {
+ #define CELL_JPGDEC_DEC_STATUS_FINISH   0
+ #define CELL_JPGDEC_DEC_STATUS_STOP     1
+ 
+-#define CELL_JPGDEC_MAX_PATH    1024
++#define CELL_JPGDEC_TOP_TO_BOTTOM   0
++#define CELL_JPGDEC_BOTTOM_TO_TOP   1
+ 
+ /* ---------------------------------------------------------------------------
+  * Structures
+@@ -67,12 +68,13 @@ typedef struct CellJpgDecThreadOutParam {
+     u32 jpgCodecVersion;
+ } CellJpgDecThreadOutParam;
+ 
++/* fileName and streamPtr are 32-bit guest addresses. */
+ typedef struct CellJpgDecSrc {
+     u32  srcSelect;
+-    char fileName[CELL_JPGDEC_MAX_PATH];
++    u32  fileName;
+     u64  fileOffset;
+     u32  fileSize;
+-    u64  streamPtr;
++    u32  streamPtr;
+     u32  streamSize;
+     u32  spuThreadEnable;
+ } CellJpgDecSrc;
+@@ -86,10 +88,12 @@ typedef struct CellJpgDecInfo {
+ 
+ typedef struct CellJpgDecInParam {
+     u32 commandPtr;
++    u32 downScale;
++    u32 method;
+     u32 outputMode;
+     u32 outputColorSpace;
+-    u32 downScale;
+-    u32 outputBitDepth; /* not in PS3 SDK but useful */
++    u8  outputColorAlpha;
++    u8  reserved[3];
+ } CellJpgDecInParam;
+ 
+ typedef struct CellJpgDecOutParam {
+@@ -107,9 +111,15 @@ typedef struct CellJpgDecOpnInfo {
+     u32 initSpaceAllocated;
+ } CellJpgDecOpnInfo;
+ 
+-typedef struct CellJpgDecDataInfo {
++typedef struct CellJpgDecDataCtrlParam {
++    u64 outputBytesPerLine;
++} CellJpgDecDataCtrlParam;
++
++typedef struct CellJpgDecDataOutInfo {
++    float mean;
++    u32 outputLines;
+     u32 status;
+-} CellJpgDecDataInfo;
++} CellJpgDecDataOutInfo;
+ 
+ /* ---------------------------------------------------------------------------
+  * Functions
+@@ -138,7 +148,8 @@ s32 cellJpgDecSetParameter(CellJpgDecMainHandle mainHandle,
+ s32 cellJpgDecDecodeData(CellJpgDecMainHandle mainHandle,
+                          CellJpgDecSubHandle subHandle,
+                          u8* data,
+-                         CellJpgDecDataInfo* dataInfo);
++                         const CellJpgDecDataCtrlParam* dataCtrlParam,
++                         CellJpgDecDataOutInfo* dataOutInfo);
+ 
+ s32 cellJpgDecClose(CellJpgDecMainHandle mainHandle,
+                     CellJpgDecSubHandle subHandle);
 diff --git a/libs/codec/cellVdec.c b/libs/codec/cellVdec.c
 index 7e222c92..e4c6f4d5 100644
 --- a/libs/codec/cellVdec.c
@@ -941,6 +1329,597 @@ index 538c61df..0d28adde 100644
  
      char path[CELL_GAME_PATH_MAX];
      snprintf(path, sizeof(path), "%s/%s", content_root(), create_dir);
+diff --git a/libs/system/cellSaveData.c b/libs/system/cellSaveData.c
+index d9210823..ecda0270 100644
+--- a/libs/system/cellSaveData.c
++++ b/libs/system/cellSaveData.c
+@@ -362,6 +362,23 @@ static s32 dispatch_func_stat_full(uint32_t func_opd, int is_new, const char* di
+     return result;
+ }
+ 
++/* Set by a port that adds or copies saves itself: called before the saves are
++ * listed (name = the prefix asked for, saved = 0) and after one was written
++ * (name = its directory, saved = 1). */
++void (*g_ps3_savedata_hook)(const char* name, int saved) = NULL;
++
++/* The console's own "choose a save" screen, when the port has one. op: 0 load,
++ * 1 save, 2 delete. list: count entries of 48 bytes, each starting with its
++ * directory name; new_name ("" = none) and focus as the title gave them. Returns
++ * the entry chosen, count for the new save, SAVEDATA_PICK_CANCEL, or
++ * SAVEDATA_PICK_DEFAULT to have the runtime choose as it does without a screen. */
++int (*g_ps3_savedata_pick)(int op, const char* list, int count,
++                           const char* new_name, const char* focus) = NULL;
++#define SAVEDATA_PICK_CANCEL  (-1)
++#define SAVEDATA_PICK_DEFAULT (-2)
++#define SAVEDATA_USER_CANCEL  0x7FFFFFFF  /* dispatch_func_select: not a guest cbResult */
++#define SAVEDATA_RET_CANCEL   1           /* CELL_SAVEDATA_RET_CANCEL */
++
+ /* Dispatch a List/Fixed selection callback.
+  *
+  * The four List/Fixed entry points used to call the guest OPD as a HOST
+@@ -396,7 +413,7 @@ static s32 dispatch_func_stat_full(uint32_t func_opd, int is_new, const char* di
+  * entry, else the new-save name, else the focus name. For a save with nothing
+  * listed the new-save name wins -- headless, there is no user to pick. */
+ static s32 dispatch_func_select(uint32_t func_opd, const CellSaveDataDirList* dirList,
+-                                uint32_t dirCount, uint32_t setBuf_ea, int is_save,
++                                uint32_t dirCount, uint32_t setBuf_ea, int op,
+                                 uint32_t userdata_ea, const char* who, char selected[64])
+ {
+     selected[0] = '\0';
+@@ -431,7 +448,17 @@ static s32 dispatch_func_select(uint32_t func_opd, const CellSaveDataDirList* di
+     const uint32_t newd = vm_read32(set_ea + 16), focus = vm_read32(set_ea + 4);
+     const uint32_t new_name = newd ? vm_read32(newd + 4) : 0;
+     uint32_t pick = 0;
+-    if (is_save && new_name && fixed_n == 0) pick = new_name;
++    int choice = SAVEDATA_PICK_DEFAULT;
++    if (result == CELL_SAVEDATA_CBRESULT_OK_NEXT && g_ps3_savedata_pick && (new_name || (fixed_n && fixed)))
++        choice = g_ps3_savedata_pick(op, (const char*)vm_base + fixed, fixed ? (int)fixed_n : 0,
++                                     new_name ? (const char*)vm_base + new_name : "",
++                                     focus ? (const char*)vm_base + focus : "");
++    if (choice == SAVEDATA_PICK_CANCEL || (op == 2 && choice == SAVEDATA_PICK_DEFAULT)) {
++        printf("[cellSaveData] %s: nothing chosen%c", who, 10);
++        return result < 0 ? result : SAVEDATA_USER_CANCEL;
++    }
++    if (choice >= 0) pick = choice < (int)fixed_n && fixed ? fixed + (uint32_t)choice * 48u : new_name;
++    else if (op == 1 && new_name && fixed_n == 0) pick = new_name;
+     else if (fixed_n && fixed)               pick = fixed;
+     else if (new_name)                       pick = new_name;
+     else if (focus)                          pick = focus;
+@@ -471,6 +498,7 @@ static u32 enumerate_save_dirs(const char* prefix, CellSaveDataDirList* dirList,
+ 
+     adopt_gamedata_root();
+     ensure_dirs(s_save_root);
++    if (g_ps3_savedata_hook) g_ps3_savedata_hook(prefix ? prefix : "", 0);
+ 
+ #ifdef _WIN32
+     {
+@@ -543,50 +571,50 @@ static u32 savedata_content_type(const char* name)
+     return CELL_SAVEDATA_FILETYPE_NORMALFILE;
+ }
+ 
+-/* Which files were written as SECUREFILE. A real save records them in
+- * PARAM.PFD; ours keeps one name per line there, and the file stays hidden
+- * from the guest's list (savedata_system_file). Without it every file came
+- * back as NORMALFILE, and a title that looks for its secure payload in the
+- * stat list (The Simpsons Arcade Game) called its own fresh save corrupt. */
+-static void pfd_path(const char* save_path, char* out, size_t n)
+-{
+-    snprintf(out, n, "%s/PARAM.PFD", save_path);
+-#ifdef _WIN32
+-    for (char* p = out; *p; p++) if (*p == '/') *p = '\\';
+-#endif
+-}
+-
+-static int pfd_has(const char* save_path, const char* name)
+-{
+-    char path[1024], line[64];
+-    pfd_path(save_path, path, sizeof(path));
+-    FILE* fp = fopen(path, "rb");
+-    if (!fp) return 0;
+-    int found = 0;
+-    while (!found && fgets(line, sizeof(line), fp)) {
+-        line[strcspn(line, "\r\n")] = 0;
+-        found = !strcmp(line, name);
+-    }
+-    fclose(fp);
+-    return found;
+-}
+-
+-static void pfd_add(const char* save_path, const char* name)
+-{
+-    if (pfd_has(save_path, name)) return;
+-    char path[1024];
+-    pfd_path(save_path, path, sizeof(path));
+-    FILE* fp = fopen(path, "ab");
+-    if (fp) { fprintf(fp, "%s\n", name); fclose(fp); }
+-}
+-
+-static u32 savedata_file_type(const char* save_path, const char* name)
+-{
+-    u32 t = savedata_content_type(name);
+-    return t == CELL_SAVEDATA_FILETYPE_NORMALFILE && pfd_has(save_path, name)
+-         ? CELL_SAVEDATA_FILETYPE_SECUREFILE : t;
+-}
+-
++/* Which files were written as SECUREFILE. A real save records them in
++ * PARAM.PFD; ours keeps one name per line there, and the file stays hidden
++ * from the guest's list (savedata_system_file). Without it every file came
++ * back as NORMALFILE, and a title that looks for its secure payload in the
++ * stat list (The Simpsons Arcade Game) called its own fresh save corrupt. */
++static void pfd_path(const char* save_path, char* out, size_t n)
++{
++    snprintf(out, n, "%s/PARAM.PFD", save_path);
++#ifdef _WIN32
++    for (char* p = out; *p; p++) if (*p == '/') *p = '\\';
++#endif
++}
++
++static int pfd_has(const char* save_path, const char* name)
++{
++    char path[1024], line[64];
++    pfd_path(save_path, path, sizeof(path));
++    FILE* fp = fopen(path, "rb");
++    if (!fp) return 0;
++    int found = 0;
++    while (!found && fgets(line, sizeof(line), fp)) {
++        line[strcspn(line, "\r\n")] = 0;
++        found = !strcmp(line, name);
++    }
++    fclose(fp);
++    return found;
++}
++
++static void pfd_add(const char* save_path, const char* name)
++{
++    if (pfd_has(save_path, name)) return;
++    char path[1024];
++    pfd_path(save_path, path, sizeof(path));
++    FILE* fp = fopen(path, "ab");
++    if (fp) { fprintf(fp, "%s\n", name); fclose(fp); }
++}
++
++static u32 savedata_file_type(const char* save_path, const char* name)
++{
++    u32 t = savedata_content_type(name);
++    return t == CELL_SAVEDATA_FILETYPE_NORMALFILE && pfd_has(save_path, name)
++         ? CELL_SAVEDATA_FILETYPE_SECUREFILE : t;
++}
++
+ /* Enumerate files in a save directory. Returns count, fills fileList up to max. */
+ static u32 enumerate_save_files(const char* save_path,
+                                  CellSaveDataFileStat* fileList, u32 max)
+@@ -607,7 +635,7 @@ static u32 enumerate_save_files(const char* save_path,
+                 continue;
+             if (count < max && fileList) {
+                 memset(&fileList[count], 0, sizeof(CellSaveDataFileStat));
+-                fileList[count].fileType = savedata_file_type(save_path, fd.cFileName);
++                fileList[count].fileType = savedata_file_type(save_path, fd.cFileName);
+                 strncpy(fileList[count].fileName, fd.cFileName,
+                         CELL_SAVEDATA_FILENAME_SIZE - 1);
+                 ULARGE_INTEGER sz;
+@@ -644,7 +672,7 @@ static u32 enumerate_save_files(const char* save_path,
+ #endif
+             if (count < max && fileList) {
+                 memset(&fileList[count], 0, sizeof(CellSaveDataFileStat));
+-                fileList[count].fileType = savedata_file_type(save_path, de->d_name);
++                fileList[count].fileType = savedata_file_type(save_path, de->d_name);
+                 strncpy(fileList[count].fileName, de->d_name,
+                         CELL_SAVEDATA_FILENAME_SIZE - 1);
+                 fileList[count].st_size = (u64)st.st_size;
+@@ -750,8 +778,8 @@ static s32 process_file_op(const char* save_path, CellSaveDataFileSet* set)
+         size_t wrote = fwrite(set->fileBuf, 1, write_size, fp);
+         int failed = wrote != write_size;
+         if (fclose(fp) != 0) failed = 1;
+-        if (!failed && set->fileType == CELL_SAVEDATA_FILETYPE_SECUREFILE)
+-            pfd_add(save_path, name);
++        if (!failed && set->fileType == CELL_SAVEDATA_FILETYPE_SECUREFILE)
++            pfd_add(save_path, name);
+         return failed ? CELL_SAVEDATA_ERROR_ACCESS_ERROR : (s32)wrote;
+     }
+ 
+@@ -1013,6 +1041,7 @@ static s32 savedata_execute_run(const char* dirName, int is_save,
+ 
+     printf("[cellSaveData] %s complete for '%s'\n",
+            is_save ? "SAVE" : "LOAD", dirName);
++    if (is_save && g_ps3_savedata_hook) g_ps3_savedata_hook(dirName, 1);
+     return CELL_OK;
+ }
+ 
+@@ -1066,6 +1095,10 @@ s32 cellSaveDataListSave2(u32 version, CellSaveDataSetList* setList,
+                                           (uint32_t)(uintptr_t)userdata, "funcList", selectedDir);
+     (void)listSet;
+ 
++    if (cbResult.result == SAVEDATA_USER_CANCEL) {
++        free(dirList);
++        return SAVEDATA_RET_CANCEL;
++    }
+     if (cbResult.result < 0) {
+         free(dirList);
+         return CELL_SAVEDATA_ERROR_CBRESULT;
+@@ -1126,6 +1159,10 @@ s32 cellSaveDataListLoad2(u32 version, CellSaveDataSetList* setList,
+                                           (uint32_t)(uintptr_t)userdata, "funcList", selectedDir);
+     (void)listSet;
+ 
++    if (cbResult.result == SAVEDATA_USER_CANCEL) {
++        free(dirList);
++        return SAVEDATA_RET_CANCEL;
++    }
+     if (cbResult.result < 0) {
+         free(dirList);
+         return CELL_SAVEDATA_ERROR_CBRESULT;
+@@ -1348,6 +1385,85 @@ s32 cellSaveDataAutoLoad2(u32 version, const char* dirName,
+     return r == CELL_SAVEDATA_ERROR_NODATA ? CELL_OK : r;
+ }
+ 
++/* Delete a save's files, then its directory. Saves have no subdirectories. */
++static int delete_save_dir(const char* name)
++{
++    char dir[1024], path[1400];
++    build_save_path(dir, sizeof dir, name);
++#ifdef _WIN32
++    WIN32_FIND_DATAA fd;
++    snprintf(path, sizeof path, "%s\\*", dir);
++    HANDLE h = FindFirstFileA(path, &fd);
++    if (h == INVALID_HANDLE_VALUE) return 0;
++    do {
++        if (fd.dwFileAttributes & FILE_ATTRIBUTE_DIRECTORY) continue;
++        snprintf(path, sizeof path, "%s\\%s", dir, fd.cFileName);
++        DeleteFileA(path);
++    } while (FindNextFileA(h, &fd));
++    FindClose(h);
++    return RemoveDirectoryA(dir) != 0;
++#else
++    DIR* d = opendir(dir);
++    if (!d) return 0;
++    struct dirent* de;
++    while ((de = readdir(d)) != NULL) {
++        if (!strcmp(de->d_name, ".") || !strcmp(de->d_name, "..")) continue;
++        snprintf(path, sizeof path, "%s/%s", dir, de->d_name);
++        remove(path);
++    }
++    closedir(d);
++    return remove(dir) == 0;
++#endif
++}
++
++/* The player picks saves to delete, one after the other, until they leave the
++ * list. Deletes only what they chose: without a screen to choose on, nothing. */
++s32 cellSaveDataListDelete(CellSaveDataSetList* setList, CellSaveDataSetBuf* setBuf,
++                           CellSaveDataListCallback funcList, void* funcDone,
++                           u32 container, void* userdata)
++{
++    (void)container;
++    printf("[cellSaveData] ListDelete()\n");
++    if (!setList || !setBuf || !funcList || !funcDone) return CELL_SAVEDATA_ERROR_PARAM;
++    const u32 prefix = vm_read32((u32)(uintptr_t)setList + 8);
++    u32 dir_max = vm_read32((u32)(uintptr_t)setBuf);
++    if (!dir_max || dir_max > CELL_SAVEDATA_DIRLIST_MAX) dir_max = CELL_SAVEDATA_DIRLIST_MAX;
++    CellSaveDataDirList* dirs = calloc(dir_max, sizeof(*dirs));
++    if (!dirs) return CELL_SAVEDATA_ERROR_INTERNAL;
++    s32 ret = CELL_OK;
++    for (;;) {
++        char name[64];
++        u32 n = enumerate_save_dirs(prefix ? (const char*)vm_base + prefix : "", dirs, dir_max);
++        if (n > dir_max) n = dir_max;
++        s32 r = dispatch_func_select((u32)(uintptr_t)funcList, dirs, n, (u32)(uintptr_t)setBuf, 2,
++                                     (u32)(uintptr_t)userdata, "funcList", name);
++        if (r == SAVEDATA_USER_CANCEL) { ret = SAVEDATA_RET_CANCEL; break; }
++        if (r < 0) { ret = CELL_SAVEDATA_ERROR_CBRESULT; break; }
++        if (r != CELL_SAVEDATA_CBRESULT_OK_NEXT) break;
++        u32 k = 0;
++        while (k < n && strcmp(dirs[k].dirName, name)) k++;
++        if (k == n) { ret = CELL_SAVEDATA_ERROR_NODATA; break; }   /* only a listed save */
++        const int ok = delete_save_dir(name);
++        printf("[cellSaveData] DELETE '%s' %s\n", name, ok ? "complete" : "failed");
++
++        /* DoneGet { excResult +0; dirName* +4; sizeKB +8; hddFreeSizeKB +12; reserved[64] } */
++        scratch_reset();
++        const u32 cb = scratch_alloc(SAVEDATA_CBRESULT_SIZE), get = scratch_alloc(80), str = scratch_alloc(64);
++        if (!cb || !get || !str) { ret = CELL_SAVEDATA_ERROR_INTERNAL; break; }
++        memcpy(vm_base + str, name, sizeof name);
++        marshal_cbresult_init(cb, CELL_SAVEDATA_CBRESULT_OK_NEXT, (u32)(uintptr_t)userdata);
++        vm_write32(get, ok ? CELL_OK : (u32)CELL_SAVEDATA_ERROR_FAILURE);
++        vm_write32(get + 4, str);
++        vm_write32(get + 12, 1024 * 1024);
++        g_ps3_guest_caller((u32)(uintptr_t)funcDone, cb, get, 0, 0, 0, 0, 0, 0);
++        r = marshal_cbresult_read_result(cb);
++        if (r < 0) { ret = CELL_SAVEDATA_ERROR_CBRESULT; break; }
++        if (r != CELL_SAVEDATA_CBRESULT_OK_NEXT) break;
++    }
++    free(dirs);
++    return ret;
++}
++
+ s32 cellSaveDataDelete2(u32 container)
+ {
+     printf("[cellSaveData] Delete2(container=%u)\n", container);
+diff --git a/libs/system/cellSearch.c b/libs/system/cellSearch.c
+new file mode 100644
+index 00000000..d9cad20a
+--- /dev/null
++++ b/libs/system/cellSearch.c
+@@ -0,0 +1,227 @@
++/*
++ * ps3recomp - cellSearch HLE implementation
++ */
++
++#include "cellSearch.h"
++#include "../filesystem/cellFs.h"
++#include "../../runtime/memory/vm.h"     /* VM_HLE_INJECT_BASE */
++#include <stdio.h>
++#include <stdlib.h>
++#include <string.h>
++#ifdef _WIN32
++#include <windows.h>
++#endif
++
++extern uint8_t* vm_base;
++extern void vm_write32(uint64_t addr, uint32_t val);
++extern s32 cellSysutilQueueGuestCallbackArgs(u32 opd, const u64 args[8]);
++extern void (*g_ps3_fs_redirect)(const char* guest, char* host, size_t cap);
++
++#define MUSIC_DIR      "/dev_hdd0/music/"
++#define PATH_MAX_LEN   63      /* CELL_SEARCH_PATH_LEN_MAX */
++#define TITLE_MAX_LEN  384     /* CELL_SEARCH_TITLE_LEN_MAX */
++#define INFO_SIZE      2048    /* CELL_SEARCH_CONTENT_BUFFER_SIZE_MAX */
++#define MAX_TRACKS     1000
++
++/* CellSearchMusicInfo offsets */
++#define MI_SIZE    0x08
++#define MI_CODEC   0x3C
++#define MI_STATUS  0x40
++#define MI_TITLE   0x4C
++
++/* CellSearchResultParam for the callback; the slot after cellVdec's items. */
++#define RESULT_EA  (VM_HLE_INJECT_BASE + 0x60000u)
++
++typedef struct {
++    char path[PATH_MAX_LEN + 1];
++    char title[TITLE_MAX_LEN + 1];      /* UTF-8 */
++    u64  size;
++} Track;
++
++static Track* s_tracks;
++static int    s_count;
++static int    s_initialized;
++static s32    s_search_id;              /* 0: no search */
++static s32    s_next_id = 1;
++static u32    s_func, s_user;
++
++typedef struct { u32 func, user, event, param; } Event;
++
++#ifdef _WIN32
++static DWORD WINAPI event_thread(LPVOID arg)
++{
++    Event* e = (Event*)arg;
++    const u64 args[8] = { e->event, CELL_OK, e->param, e->user, 0, 0, 0, 0 };
++    /* The console answers later, never at once: a title that records "waiting"
++     * after the call returns would drop an earlier answer and wait forever. */
++    Sleep(100);
++    cellSysutilQueueGuestCallbackArgs(e->func, args);
++    free(e);
++    return 0;
++}
++#endif
++
++static s32 send_event(u32 event, u32 param)
++{
++#ifdef _WIN32
++    Event* e = (Event*)malloc(sizeof(*e));
++    if (!e) return (s32)CELL_SEARCH_ERROR_GENERIC;
++    e->func = s_func; e->user = s_user; e->event = event; e->param = param;
++    HANDLE t = CreateThread(NULL, 0, event_thread, e, 0, NULL);
++    if (!t) { free(e); return (s32)CELL_SEARCH_ERROR_GENERIC; }
++    CloseHandle(t);
++    return CELL_OK;
++#else
++    const u64 args[8] = { event, CELL_OK, param, s_user, 0, 0, 0, 0 };
++    return cellSysutilQueueGuestCallbackArgs(s_func, args);
++#endif
++}
++
++#ifdef _WIN32
++static int by_title(const void* a, const void* b)
++{
++    return _stricmp(((const Track*)a)->title, ((const Track*)b)->title);
++}
++#endif
++
++/* shortcut: Windows only, one folder, title = file name; read the ID3 tags and
++ * sub-folders when a title shows albums. */
++static void scan_music(void)
++{
++    s_count = 0;
++#ifdef _WIN32
++    char dir[1024] = "", pattern[1100];
++    if (g_ps3_fs_redirect) g_ps3_fs_redirect(MUSIC_DIR, dir, sizeof(dir));
++    if (!dir[0] && cellfs_translate_path(MUSIC_DIR, dir, sizeof(dir)) != 0) return;
++    snprintf(pattern, sizeof(pattern), "%s/*.mp3", dir);
++
++    WIN32_FIND_DATAW fd;
++    WCHAR wpattern[1100];
++    if (!MultiByteToWideChar(CP_ACP, 0, pattern, -1, wpattern, 1100)) return;
++    HANDLE h = FindFirstFileW(wpattern, &fd);
++    if (h == INVALID_HANDLE_VALUE) return;
++    do {
++        size_t len = wcslen(fd.cFileName);
++        if ((fd.dwFileAttributes & FILE_ATTRIBUTE_DIRECTORY) || len <= 4 ||
++            _wcsicmp(fd.cFileName + len - 4, L".mp3") != 0) continue;
++        /* The guest opens the file with the ANSI file calls: a name they cannot
++         * spell, or one too long for the console's path field, uses the 8.3 name. */
++        char name[MAX_PATH * 4];
++        BOOL lossy = FALSE;
++        const size_t room = PATH_MAX_LEN - (sizeof(MUSIC_DIR) - 1);
++        int n = WideCharToMultiByte(CP_ACP, WC_NO_BEST_FIT_CHARS, fd.cFileName, -1,
++                                    name, sizeof(name), NULL, &lossy);
++        if (!n || lossy || strlen(name) > room) {
++            if (!fd.cAlternateFileName[0] ||
++                !WideCharToMultiByte(CP_ACP, 0, fd.cAlternateFileName, -1, name, sizeof(name), NULL, NULL)) {
++                printf("[cellSearch] name too long or not readable, skipped: %ls\n", fd.cFileName);
++                continue;
++            }
++        }
++        Track* t = &s_tracks[s_count];
++        memset(t, 0, sizeof(*t));
++        snprintf(t->path, sizeof(t->path), "%s%s", MUSIC_DIR, name);
++        /* The title filters on a lower-case ".mp3"; the host ignores case. */
++        memcpy(t->path + strlen(t->path) - 4, ".mp3", 4);
++        fd.cFileName[len - 4] = 0;
++        if (!WideCharToMultiByte(CP_UTF8, 0, fd.cFileName, -1, t->title, sizeof(t->title), NULL, NULL))
++            t->title[0] = 0;
++        t->size = ((u64)fd.nFileSizeHigh << 32) | fd.nFileSizeLow;
++        s_count++;
++    } while (s_count < MAX_TRACKS && FindNextFileW(h, &fd));
++    FindClose(h);
++    qsort(s_tracks, (size_t)s_count, sizeof(Track), by_title);
++#endif
++}
++
++s32 cellSearchInitialize(s32 mode, u32 container, u32 func, u32 userData)
++{
++    (void)container;
++    printf("[cellSearch] Initialize(mode=%d)\n", mode);
++    if (!func) return (s32)CELL_SEARCH_ERROR_PARAM;
++    if (s_initialized) return (s32)CELL_SEARCH_ERROR_ALREADY_INITIALIZED;
++    if (!s_tracks && !(s_tracks = (Track*)calloc(MAX_TRACKS, sizeof(Track))))
++        return (s32)CELL_SEARCH_ERROR_GENERIC;
++    s_func = func;
++    s_user = userData;
++    s_search_id = 0;
++    s32 rc = send_event(CELL_SEARCH_EVENT_INITIALIZE_RESULT, 0);
++    s_initialized = rc == CELL_OK;
++    return rc;
++}
++
++s32 cellSearchFinalize(void)
++{
++    printf("[cellSearch] Finalize()\n");
++    if (!s_initialized) return (s32)CELL_SEARCH_ERROR_NOT_INITIALIZED;
++    s_initialized = 0;
++    s_search_id = 0;
++    return send_event(CELL_SEARCH_EVENT_FINALIZE_RESULT, 0);
++}
++
++s32 cellSearchStartContentSearch(s32 type, s32 sortKey, s32 sortOrder, u32 outSearchId)
++{
++    (void)sortKey; (void)sortOrder;
++    if (!outSearchId) return (s32)CELL_SEARCH_ERROR_PARAM;
++    vm_write32(outSearchId, 0);
++    if (!s_initialized) return (s32)CELL_SEARCH_ERROR_NOT_INITIALIZED;
++    if (s_search_id) return (s32)CELL_SEARCH_ERROR_BUSY;
++
++    if (type == CELL_SEARCH_CONTENTSEARCHTYPE_MUSIC_ALL) scan_music();
++    else s_count = 0;
++    s_search_id = s_next_id++;
++    printf("[cellSearch] StartContentSearch(type=%d) -> %d file(s)\n", type, s_count);
++    vm_write32(outSearchId, (u32)s_search_id);
++    vm_write32(RESULT_EA, (u32)s_search_id);
++    vm_write32(RESULT_EA + 4, (u32)s_count);
++    return send_event(CELL_SEARCH_EVENT_CONTENTSEARCH_RESULT, RESULT_EA);
++}
++
++s32 cellSearchGetContentInfoByOffset(s32 searchId, s32 offset, u32 infoBuffer,
++                                     u32 outContentType, u32 outContentId)
++{
++    if (!outContentType || (!infoBuffer && !outContentId)) return (s32)CELL_SEARCH_ERROR_PARAM;
++    vm_write32(outContentType, 0);
++    if (!s_search_id || searchId != s_search_id) return (s32)CELL_SEARCH_ERROR_INVALID_SEARCHID;
++    if (offset < 0 || offset >= s_count) return (s32)CELL_SEARCH_ERROR_OUT_OF_RANGE;
++
++    const Track* t = &s_tracks[offset];
++    if (infoBuffer) {
++        memset(vm_base + infoBuffer, 0, INFO_SIZE);
++        vm_write32(infoBuffer + MI_SIZE, (u32)(t->size >> 32));
++        vm_write32(infoBuffer + MI_SIZE + 4, (u32)t->size);
++        vm_write32(infoBuffer + MI_CODEC, 8);     /* CELL_SEARCH_CODEC_MP3 */
++        vm_write32(infoBuffer + MI_STATUS, 1);    /* CELL_SEARCH_CONTENTSTATUS_AVAILABLE */
++        memcpy(vm_base + infoBuffer + MI_TITLE, t->title, sizeof(t->title));
++    }
++    if (outContentId) {                           /* 16 opaque bytes: ours is the row */
++        memset(vm_base + outContentId, 0, 16);
++        vm_write32(outContentId, (u32)offset + 1);
++    }
++    vm_write32(outContentType, CELL_SEARCH_CONTENTTYPE_MUSIC);
++    return CELL_OK;
++}
++
++s32 cellSearchGetContentInfoPath(u32 contentId, u32 infoPath)
++{
++    if (!contentId || !infoPath) return (s32)CELL_SEARCH_ERROR_PARAM;
++    memset(vm_base + infoPath, 0, 2 * (PATH_MAX_LEN + 1));   /* content + thumbnail */
++    const u8* id = vm_base + contentId;
++    const u32 row = ((u32)id[0] << 24) | ((u32)id[1] << 16) | ((u32)id[2] << 8) | id[3];
++    if (!row || row > (u32)s_count) return (s32)CELL_SEARCH_ERROR_CONTENT_NOT_FOUND;
++    memcpy(vm_base + infoPath, s_tracks[row - 1].path, PATH_MAX_LEN + 1);
++    return CELL_OK;
++}
++
++/* The files are already where their path says. */
++s32 cellSearchPrepareFile(u32 path)
++{
++    return path ? CELL_OK : (s32)CELL_SEARCH_ERROR_PARAM;
++}
++
++s32 cellSearchEnd(s32 searchId)
++{
++    if (!s_search_id || searchId != s_search_id) return (s32)CELL_SEARCH_ERROR_INVALID_SEARCHID;
++    s_search_id = 0;
++    return CELL_OK;
++}
+diff --git a/libs/system/cellSearch.h b/libs/system/cellSearch.h
+new file mode 100644
+index 00000000..2352de02
+--- /dev/null
++++ b/libs/system/cellSearch.h
+@@ -0,0 +1,48 @@
++/*
++ * ps3recomp - cellSearch HLE
++ *
++ * The console's media library. Only what a music picker needs: a content
++ * search that lists the MP3 files of /dev_hdd0/music.
++ * Pointers are raw guest addresses.
++ */
++
++#ifndef PS3RECOMP_CELL_SEARCH_H
++#define PS3RECOMP_CELL_SEARCH_H
++
++#include "ps3emu/ps3types.h"
++#include "ps3emu/error_codes.h"
++
++#ifdef __cplusplus
++extern "C" {
++#endif
++
++#define CELL_SEARCH_ERROR_PARAM                0x8002C801
++#define CELL_SEARCH_ERROR_BUSY                 0x8002C802
++#define CELL_SEARCH_ERROR_ALREADY_INITIALIZED  0x8002C805
++#define CELL_SEARCH_ERROR_NOT_INITIALIZED      0x8002C806
++#define CELL_SEARCH_ERROR_CONTENT_NOT_FOUND    0x8002C80A
++#define CELL_SEARCH_ERROR_OUT_OF_RANGE         0x8002C80C
++#define CELL_SEARCH_ERROR_INVALID_SEARCHID     0x8002C80D
++#define CELL_SEARCH_ERROR_GENERIC              0x8002C8FF
++
++#define CELL_SEARCH_EVENT_INITIALIZE_RESULT     1
++#define CELL_SEARCH_EVENT_FINALIZE_RESULT       2
++#define CELL_SEARCH_EVENT_CONTENTSEARCH_RESULT  5
++
++#define CELL_SEARCH_CONTENTSEARCHTYPE_MUSIC_ALL 1
++#define CELL_SEARCH_CONTENTTYPE_MUSIC           1
++
++s32 cellSearchInitialize(s32 mode, u32 container, u32 func, u32 userData);
++s32 cellSearchFinalize(void);
++s32 cellSearchStartContentSearch(s32 type, s32 sortKey, s32 sortOrder, u32 outSearchId);
++s32 cellSearchGetContentInfoByOffset(s32 searchId, s32 offset, u32 infoBuffer,
++                                     u32 outContentType, u32 outContentId);
++s32 cellSearchGetContentInfoPath(u32 contentId, u32 infoPath);
++s32 cellSearchPrepareFile(u32 path);
++s32 cellSearchEnd(s32 searchId);
++
++#ifdef __cplusplus
++}
++#endif
++
++#endif /* PS3RECOMP_CELL_SEARCH_H */
 diff --git a/libs/video/cellGcmSys.c b/libs/video/cellGcmSys.c
 index 4929d89c..c4578e6c 100644
 --- a/libs/video/cellGcmSys.c

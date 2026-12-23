@@ -14,6 +14,7 @@
 #include <commdlg.h>
 #include <shlobj.h>
 #include <wchar.h>
+#include "options.h"
 #include <stdlib.h>
 #include <string.h>
 
@@ -219,32 +220,6 @@ static int key_ok(wchar_t *text)
     return ok;
 }
 
-/* .pkg files in a folder and its sub-folders (a few levels: DLC dumps come as
- * PS3\<title id>\packages\*.pkg). */
-static int count_pkgs(const wchar_t *dir, int depth)
-{
-    wchar_t pat[MAX_PATH];
-    swprintf(pat, MAX_PATH, L"%ls\\*", dir);
-    WIN32_FIND_DATAW fd;
-    HANDLE h = FindFirstFileW(pat, &fd);
-    if (h == INVALID_HANDLE_VALUE) return 0;
-    int n = 0;
-    do {
-        if (fd.dwFileAttributes & FILE_ATTRIBUTE_DIRECTORY) {
-            if (depth > 0 && wcscmp(fd.cFileName, L".") && wcscmp(fd.cFileName, L"..")) {
-                wchar_t sub[MAX_PATH];
-                swprintf(sub, MAX_PATH, L"%ls\\%ls", dir, fd.cFileName);
-                n += count_pkgs(sub, depth - 1);
-            }
-        } else {
-            size_t l = wcslen(fd.cFileName);
-            if (l > 4 && !_wcsicmp(fd.cFileName + l - 4, L".pkg")) n++;
-        }
-    } while (FindNextFileW(h, &fd));
-    FindClose(h);
-    return n;
-}
-
 /* 1 ok, 0 bad, -1 none given (the DLC are optional). */
 static int dlc_ok(wchar_t *text)
 {
@@ -252,7 +227,7 @@ static int dlc_ok(wchar_t *text)
     get_path(s_dlc, d);
     if (!d[0]) { wcscpy(text, L"none (optional)"); return -1; }
     if (!dir_exists(d)) { wcscpy(text, L"folder not found"); return 0; }
-    int n = count_pkgs(d, 4);
+    int n = diva_count_pkgs(d, 4);
     if (!n) { wcscpy(text, L"no DLC package (.pkg) in this folder"); return 0; }
     swprintf(text, 256, L"%d package(s) found%ls", n,
              !_wcsicmp(d, s_dlc_done) ? L", installed" : L", installed when you press Install");
