@@ -125,6 +125,20 @@ The settings of the options menu and the keyboard layout are on the game's page.
 
 <br>
 
+## Steam Deck and Linux
+
+There is no native Linux version yet. Build the game on a Windows PC, then make a folder for the Deck, to run through Proton:
+
+```
+powershell -ExecutionPolicy Bypass -File tools\Make-SteamDeck.ps1
+```
+
+It writes `out\DivaF2nd-SteamDeck` (add `-Saves` to take your saves along): copy it to the Deck and follow the `README-SteamDeck.txt` inside. The folder holds your own game files: do not share it.
+
+**This has not been tried on a real Steam Deck yet.** If you try it, please open an issue with what happened and the `run.log` and `run.err` files.
+
+<br>
+
 ## Playing
 
 <img src="assets/icon.png" width="48" align="left" alt="DivaF2nd.exe icon">
