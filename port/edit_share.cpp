@@ -110,6 +110,26 @@ static std::vector<fs::path> edit_files(const fs::path& dir)
     return v;
 }
 
+/* DETAIL of the save, line by line as the game writes it (0x1D3F0, 0x4A8634):
+ * Edit Play reads the creator, the BPM and the stars there, not in the Edit. */
+static std::string edit_detail(const Bytes& b)
+{
+    wchar_t name[20] = L"";                    /* UTF-16 at 0xD2, 19 characters at most */
+    for (int i = 0; i < 19; i++) name[i] = (wchar_t)(b[0xD2 + 2 * i] << 8 | b[0xD3 + 2 * i]);
+    for (wchar_t* c = name; *c; c++) if (*c < 32) *c = L' ';
+    char creator[64] = "";
+    WideCharToMultiByte(CP_UTF8, 0, name, -1, creator, sizeof creator - 1, nullptr, nullptr);
+    const unsigned w = be32(b, 0x1C);
+    float bpm; memcpy(&bpm, &w, 4);
+    if (!(bpm >= 1 && bpm < 1000)) bpm = 120;
+    const int half_stars = b[0x2C] <= 20 ? b[0x2C] : 0;
+    char d[160];
+    int n = snprintf(d, sizeof d, "Edit Data\n%s\n\nBPM:%d\n", creator, (int)bpm);
+    if (b[0x2D]) snprintf(d + n, sizeof d - n, "VIDEO_ONLY");
+    else snprintf(d + n, sizeof d - n, "Difficulty:%d.%d", half_stars / 2, half_stars % 2 * 5);
+    return d;
+}
+
 /* The save folder is made complete beside the saves, then renamed into place. */
 static bool install(const Bytes& b, const fs::path& dst, const fs::path& file)
 {
@@ -121,7 +141,7 @@ static bool install(const Bytes& b, const fs::path& dst, const fs::path& file)
     WideCharToMultiByte(CP_UTF8, 0, file.stem().c_str(), -1, title, sizeof title - 1, nullptr, nullptr);
     unsigned char sfo[4096];
     const size_t n = ps3_psf_build(sfo, sizeof sfo, dst.filename().string().c_str(),
-                                   "Hatsune Miku: Project DIVA F 2nd", title, "", 0, "");
+                                   "Hatsune Miku: Project DIVA F 2nd", title, edit_detail(b).c_str(), 0, "");
     if (n && write_file(tmp / "SECURE.BIN", b.data(), b.size()) && write_file(tmp / "PARAM.PFD", "SECURE.BIN\n", 11) &&
         write_file(tmp / "PARAM.SFO", sfo, n)) {
         fs::rename(tmp, dst, ec);

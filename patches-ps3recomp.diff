@@ -1330,7 +1330,7 @@ index 538c61df..0d28adde 100644
      char path[CELL_GAME_PATH_MAX];
      snprintf(path, sizeof(path), "%s/%s", content_root(), create_dir);
 diff --git a/libs/system/cellSaveData.c b/libs/system/cellSaveData.c
-index d9210823..ecda0270 100644
+index d9210823..7c05b6f8 100644
 --- a/libs/system/cellSaveData.c
 +++ b/libs/system/cellSaveData.c
 @@ -362,6 +362,23 @@ static s32 dispatch_func_stat_full(uint32_t func_opd, int is_new, const char* di
@@ -1633,6 +1633,61 @@ index d9210823..ecda0270 100644
  s32 cellSaveDataDelete2(u32 container)
  {
      printf("[cellSaveData] Delete2(container=%u)\n", container);
+@@ -1653,8 +1769,54 @@ static void hle_cellSaveDataUserListAutoSave(ppu_context* ctx)
+     savedata_user_list_auto(ctx, 1);
+ }
+ 
++/* GetListItem(dirName, dir, sysFileParam, bind, sizeKB): what a list callback asks
++ * about one entry. Left out, a title sees every save of its list without a name
++ * or a date (Project DIVA F 2nd: "No Edit Data"). Any output may be NULL. */
++static void hle_cellSaveDataGetListItem(ppu_context* ctx)
++{
++    const u32 name_ea = (u32)ctx->gpr[3], dir = (u32)ctx->gpr[4], par = (u32)ctx->gpr[5];
++    const u32 bind = (u32)ctx->gpr[6], size = (u32)ctx->gpr[7];
++    char name[CELL_SAVEDATA_DIRNAME_SIZE], path[1024];
++    const size_t len = name_ea ? strnlen((const char*)vm_base + name_ea, sizeof name) : 0;
++    if (!len || len == sizeof name || memchr(vm_base + name_ea, '/', len) || memchr(vm_base + name_ea, '\\', len)) {
++        ctx->gpr[3] = (uint64_t)(int64_t)(s32)CELL_SAVEDATA_ERROR_PARAM;
++        return;
++    }
++    memcpy(name, vm_base + name_ea, len + 1);
++    build_save_path(path, sizeof path, name);
++    HOST_STAT_T st;
++    if (!dir_has_save(path) || HOST_STAT(path, &st) != 0) {
++        ctx->gpr[3] = (uint64_t)(int64_t)(s32)CELL_SAVEDATA_ERROR_NODATA;
++        return;
++    }
++    if (dir) {
++        vm_write64(dir, (u64)st.st_atime);
++        vm_write64(dir + 8, (u64)st.st_mtime);
++        vm_write64(dir + 16, (u64)st.st_ctime);
++        memset(vm_base + dir + 24, 0, CELL_SAVEDATA_DIRNAME_SIZE);
++        memcpy(vm_base + dir + 24, name, len);
++    }
++    if (par) {
++        CellSaveDataSystemFileParam p;
++        read_param_sfo(path, &p);
++        memcpy(vm_base + par, &p, sizeof p);
++        vm_write32(par + 1280, p.attribute);
++    }
++    if (bind) vm_write32(bind, 0);
++    if (size) {
++        CellSaveDataFileStat files[64];
++        u32 n = enumerate_save_files(path, files, 64);
++        u64 bytes = 0;
++        for (u32 i = 0; i < n && i < 64; i++) bytes += files[i].st_size;
++        vm_write32(size, (u32)((bytes + 1023) / 1024));
++    }
++    ctx->gpr[3] = CELL_OK;
++}
++
+ void cellSaveData_register_ctx_handlers(void)
+ {
++    ps3_hle_register_ctx(0x04C06FC2u, "cellSaveDataGetListItem",
++                         hle_cellSaveDataGetListItem);
+     /* Overrides the generated 8-arg registration: ctx handlers are dispatched
+      * before the generic table. */
+     ps3_hle_register_ctx(0xCDC6AEFDu, "cellSaveDataUserAutoLoad",
 diff --git a/libs/system/cellSearch.c b/libs/system/cellSearch.c
 new file mode 100644
 index 00000000..d9cad20a

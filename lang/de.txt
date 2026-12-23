@@ -709,7 +709,6 @@
 6070006	Rücken-Gegenstände
 6080001	Neu erstellen
 6080004	Systemdaten werden\nvorbereitet.
-6080006	NUR
 6080008	Schwierigkeit:
 6080010	(Unbenutzt)
 6080012	Systemdaten

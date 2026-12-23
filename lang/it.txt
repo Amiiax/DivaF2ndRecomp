@@ -709,7 +709,6 @@
 6070006	Oggetti per la schiena
 6080001	Crea
 6080004	Preparazione dei\ndati di sistema.
-6080006	SOLO
 6080008	Difficoltà:
 6080010	(Non usato)
 6080012	Dati di sistema

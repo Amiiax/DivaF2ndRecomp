@@ -709,7 +709,6 @@
 6070006	Objetos de espalda
 6080001	Crear
 6080004	Preparando los\ndatos del sistema.
-6080006	SOLO
 6080008	Dificultad:
 6080010	(Sin usar)
 6080012	Datos del sistema

@@ -709,7 +709,6 @@
 6070006	Itens de costas
 6080001	Criar
 6080004	Preparando os\ndados do sistema.
-6080006	SÓ
 6080008	Dificuldade:
 6080010	(Não usado)
 6080012	Dados do sistema

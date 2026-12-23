@@ -1156,7 +1156,6 @@
 6080002	 Données d'installation
 6080003	 Données système temporaires
 6080004	Préparation des\ndonnées système.
-6080006	SEULE
 6080008	Difficulté :
 6080009	Morceau Piapro
 6080010	(Inutilisé)
@@ -1175,9 +1174,9 @@
 6090001	Maintien
 6090002	Double
 6090003	Scratch
-6090004	Coup de stick
+6090004	Stick
 6090005	Lien
-6090006	Étoile double
+6090006	Étoile W
 6090007	Comme bouton
 6090008	Comme scratch
 6090009	Coup de stick
@@ -1556,12 +1555,12 @@
 34000071	Double
 34000072	Scratch
 34000073	Lien
-34000074	Étoile double
+34000074	Étoile W
 34000075	Aucun
 34000076	Comme bouton
 34000077	Comme scratch
 34000078	Oui
-34000079	Coup de stick
+34000079	Stick
 34000080	Coup de stick
 34000081	Réglages du skin
 35000000	Repères
