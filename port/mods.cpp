@@ -40,6 +40,8 @@ extern "C" char* stbi_zlib_decode_malloc(const char* buffer, int len, int* outle
 #define LANG(c) extern "C" const unsigned char g_lang_##c##_txt[]; extern "C" const unsigned int g_lang_##c##_txt_size;
 LANG(fr) LANG(es) LANG(de) LANG(it) LANG(pt)          /* lang/<code>.txt, embedded (CMakeLists.txt) */
 #undef LANG
+extern "C" const unsigned char g_buttons[];           /* lang/buttons.bin, embedded */
+extern "C" const unsigned int g_buttons_size;
 extern "C" const unsigned char g_tutorial_fr[];       /* lang/tutorial_fr.bin, embedded */
 extern "C" const unsigned int g_tutorial_fr_size;
 
@@ -369,18 +371,19 @@ bool translate_names(std::vector<uint8_t>& farc, const char* txt, size_t len)
     return done > 0;
 }
 
-/* The tutorials' blackboard (spr_gam_pv700.farc, spr_gam_pv741.farc): its
- * sentences are pictures. Write ours (lang/tutorial_fr.bin, see
- * tools/make_tutorial_fr.py) over them in the DXT5 textures of the .spr. */
-bool translate_board(std::vector<uint8_t>& farc, const char*, size_t)
+/* Pictures of words: the tutorials' blackboard (lang/tutorial_fr.bin, see
+ * tools/make_tutorial_fr.py), the buttons and screen titles (lang/buttons.bin,
+ * see tools/make_buttons.py; names start with the language: "fr:..."). Write
+ * ours over them in the DXT5 textures of the .spr. */
+bool translate_pictures(std::vector<uint8_t>& farc, const unsigned char* bin, unsigned size, const std::string& prefix)
 {
     std::vector<FarcFile> files;
-    if (g_tutorial_fr_size < 8 || memcmp(g_tutorial_fr, "TBFR", 4) || !farc_read(farc, files)) return false;
+    if (size < 8 || memcmp(bin, "TBFR", 4) || !farc_read(farc, files)) return false;
     int n = 0;
-    char* u = stbi_zlib_decode_malloc((const char*)g_tutorial_fr + 8, (int)g_tutorial_fr_size - 8, &n);
+    char* u = stbi_zlib_decode_malloc((const char*)bin + 8, (int)size - 8, &n);
     if (!u) return false;
     const std::vector<uint8_t> b(u, u + n); free(u);
-    if (b.size() != be(&g_tutorial_fr[4], 4)) return false;
+    if (b.size() != be(&bin[4], 4)) return false;
     int done = 0;
     for (size_t p = 0; p + 52 <= b.size();) {
         const std::string name((const char*)&b[p], strnlen((const char*)&b[p], 32));
@@ -388,8 +391,8 @@ bool translate_board(std::vector<uint8_t>& farc, const char*, size_t)
         const size_t src = p + 52;
         p = src + bw * bh * 16;
         if (p > b.size()) return false;
-        auto f = std::find_if(files.begin(), files.end(), [&](const FarcFile& x) { return x.name == name; });
-        if (f == files.end()) continue;          /* the other tutorial */
+        auto f = std::find_if(files.begin(), files.end(), [&](const FarcFile& x) { return prefix + x.name == name; });
+        if (f == files.end()) continue;          /* another archive or language */
         /* TXP set: count at 4, a table of texture offsets at 12; texture: its
          * level 0's offset at 12; level: w, h, format (9 = DXT5) at 4, data at 24. */
         std::vector<uint8_t>& d = f->data;
@@ -406,6 +409,17 @@ bool translate_board(std::vector<uint8_t>& farc, const char*, size_t)
     }
     farc = farc_write(files);
     return done > 0;
+}
+
+bool translate_board(std::vector<uint8_t>& farc, const char*, size_t)
+{
+    return translate_pictures(farc, g_tutorial_fr, g_tutorial_fr_size, "");
+}
+
+const char* s_lang_code = "";     /* the language being built */
+bool translate_buttons(std::vector<uint8_t>& farc, const char*, size_t)
+{
+    return translate_pictures(farc, g_buttons, g_buttons_size, std::string(s_lang_code) + ":");
 }
 
 /* The archive as the game sees it: the original file, read where it is, with the
@@ -573,14 +587,21 @@ extern "C" void diva_mods_init(const char* root, const char* rom)
             { "gm_module_tbl.farc", translate_names },   /* module names */
             { "gm_customize_item_tbl.farc", translate_names },
             { "gm_customize_skin_tbl.farc", translate_names },
+            { "spr_gam_win.farc", translate_buttons },   /* Yes / No */
+            { "spr_shop_cmn.farc", translate_buttons },
+            { "spr_rslt_menu.farc", translate_buttons },
+            { "spr_sel_pv.farc", translate_buttons },
+            { "spr_cmn_info.farc", translate_buttons },  /* screen titles */
             { "spr_gam_pv700.farc", translate_board },   /* tutorial blackboard */
             { "spr_gam_pv741.farc", translate_board },   /* ... and the EXTREME one */
         };
-        const size_t kAll = sizeof kFiles / sizeof kFiles[0], nfiles = lang == 1 ? kAll : 4;
+        const size_t kAll = sizeof kFiles / sizeof kFiles[0], nfiles = lang == 1 ? kAll : kAll - 2;
+        s_lang_code = lg.code;
         const std::string cache = dir + "\\.cache", sigf = cache + "\\lang_" + lg.code + ".sig";
         auto out_of = [&](const LangFile& lf) { return cache + "\\" + lg.code + "_" + lf.entry; };
         uint32_t hash = 2166136261u;   /* FNV-1a of the translation: rebuilt when it changes */
         for (unsigned i = 0; i < lg.size; i++) hash = (hash ^ lg.txt[i]) * 16777619u;
+        for (unsigned i = 0; i < g_buttons_size; i++) hash = (hash ^ g_buttons[i]) * 16777619u;
         if (lang == 1) for (unsigned i = 0; i < g_tutorial_fr_size; i++) hash = (hash ^ g_tutorial_fr[i]) * 16777619u;
         WIN32_FILE_ATTRIBUTE_DATA a;
         char key[64];
