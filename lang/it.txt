@@ -2173,3 +2173,464 @@ cstm_skin.23.name	Tutti (musica)
 cstm_skin.24.name	Requiem (rose rosse)
 cstm_skin.25.name	Meiko (altoparlante)
 cstm_skin.26.name	Pierretta (circo)
+30000015	Impostazioni sguardo
+30000016	Mostra modello
+30000017	Impostazioni palpebre
+30000052	Tutte le posizioni
+30000053	Posizioni fisse
+30000054	Posizioni mobili
+30000060	Mostra modello
+30000063	Scegli effetto viso
+30000064	Sguardo
+30000065	Impostazioni battito ciglia
+30000066	Posa mano sinistra
+30000067	Posa mano destra
+30000068	Posa mano sin.
+30000069	Posa mano des.
+30000070	Scegli forma bocca
+30000071	Impostazioni bocca
+30000072	Impostazioni ritmo
+30000076	Bersagli: inserisci
+30000077	Metodo d'inserimento
+30000079	Inserisci segni
+30000080	Inizio del brano
+30000081	Fine del brano
+30000082	Metti un segno
+30000088	Impostazioni dissolvenze
+30000089	Mostra personalizzazione
+30000090	Tutte le dissolvenze
+30001000	Tieni le posizioni e torna
+30001001	Linea bassa (sin. → des.)
+30001002	Linea bassa (des. → sin.)
+30001003	Linea alta (sin. → des.)
+30001004	Linea alta (des. → sin.)
+30001005	Andata e ritorno (dal basso a sin.)
+30001006	Andata e ritorno (dal basso a des.)
+30001007	Doppia andata e ritorno (basso sin.)
+30001008	Doppia andata e ritorno (basso des.)
+30001009	Linea verticale (dall'alto a sin.)
+30001010	Linea verticale (dall'alto a des.)
+30001011	Arco (su) (sin. → des.)
+30001012	Arco (su) (des. → sin.)
+30001013	Arco (giù) (sin. → des.)
+30001014	Arco (giù) (des. → sin.)
+30001015	Parallelogramma 1 (orario)
+30001016	Parallelogramma 1 (antiorario)
+30001017	Parallelogramma 2 (orario)
+30001018	Parallelogramma 2 (antiorario)
+30001019	Triangolo equilatero (orario)
+30001020	Triangolo equilatero (antiorario)
+30001021	Cerchio piccolo (orario)
+30001022	Cerchio piccolo (antiorario)
+30001023	Cerchio grande (orario)
+30001024	Cerchio grande (antiorario)
+30002006	Per inserire uno scratch,
+30002007	tocca questo tasto.
+30002008	Metti i bersagli sulla
+30002009	linea temporale.
+30002010	Terzina di semiminime
+30002011	Terzina di crome
+30002012	Numero massimo di \nterzine raggiunto.
+30002013	Premi  per impostare
+30002014	la zona delle terzine.
+30002015	Dall'inizio
+30002016	Dalla posizione attuale
+30002017	Solo nel loop
+30002018	Imposta la posizione
+30002019	Imposta il percorso
+30002021	Scegli un preset
+30002022	Applica il preset
+30003001	Imposta la durata di
+30003002	questo Chance Time.
+30003003	Imposta la durata di
+30003004	questa Technical Zone.
+30003009	BPM massimo superato.
+30003010	Limite di misura superato.
+30003011	Fine del video
+30003012	Inizio del brano
+30003013	Metti un segno
+30003014	Inizio del brano
+30003015	Numero massimo di \nsegni raggiunto.
+30003016	Metti un segno con .
+30003017	Premi  per tornare.
+30003018	Premi  per creare una miniatura.
+31000007	Colore del riquadro
+31000008	Griglia ON/OFF
+31000009	Segno precedente
+31000010	Segno successivo
+31000013	Sposta la posizione
+31000014	Capovolgi in verticale
+31000015	Capovolgi in orizzontale
+31000016	Sposta l'intervallo
+31000017	Copia l'intervallo
+31000018	Elimina l'intervallo
+31000103	Elimina dati
+32000000	Nome dell'animazione
+32000001	Nome dell'effetto
+32000002	Nome del palco
+32000005	Durata transizione
+32000006	Posizione iniziale
+32000007	Posizione personaggio
+32000008	Battito ciglia
+32000009	Palpebre aperte
+32000010	Battito ciglia ON
+32000011	Battito ciglia OFF
+32000012	Chiudi
+32000013	Forma della bocca
+32000014	Forma della mano
+32000015	Direzione dello sguardo
+32000016	Effetti viso
+32000017	Nome dell'oggetto
+32000022	Direzione
+32000023	Orientamento
+32000024	Pos. videocamera   Posizione X
+32000025	                  Posizione Y
+32000026	                  Posizione Z
+32000027	Orientamento      Posizione X
+32000028	                  Posizione Y
+32000029	                  Posizione Z
+32000032	Sguardo
+32000035	Posizione dell'animazione
+32000037	Posizioni
+32000038	Nome della dissolvenza
+32000039	Posizione della dissolvenza
+33000000	Schermata principale dell'editor
+33000002	Personaggio: mostra modello
+33000003	Personaggio: mostra personalizzazione
+33000004	Personaggio: mostra ombra
+33000005	Personaggio: posizione
+33000006	Personaggio: animazione
+33000007	Personaggio: espressione
+33000008	Personaggio: effetto viso
+33000009	Personaggio: sguardo
+33000010	Personaggio: battito ciglia
+33000011	Personaggio: posa mano destra
+33000012	Personaggio: posa mano sinistra
+33000013	Personaggio: forma della bocca
+33000014	Personaggio: oggetto
+33000022	Bersagli: inserisci
+33000023	Bersagli: inserisci: normale
+33000024	Bersagli: inserisci: tempo reale
+33000025	Bersagli: inserisci: terzine
+34000002	Inizia dalla misura precedente
+34000005	Guarda dalla misura precedente
+34000008	Importa dati musicali
+34000009	Mostra linea temporale
+34000010	Mostra tempo/misure automatico
+34000011	Mostra il tempo
+34000012	Mostra le misure
+34000013	Nome della mia tavolozza
+34000017	Inserisci la fonte audio
+34000022	Dimensione personaggio ON/OFF
+34000023	Schermo intero ON/OFF
+34000025	Effetti sonori
+34000026	Impostazioni griglia
+34000028	Suono tasto
+34000029	Suono scratch
+34000030	Suono stick
+34000031	Prova a giocare il tuo Edit.
+34000032	Scegli "Inizia dalla misura
+34000033	precedente" per riprenderlo.
+34000035	Premi SELECT per mostrare
+34000036	o nascondere tempo/misura.
+34000037	Guarda il tuo Edit in azione.
+34000038	Scegli "Guarda dalla
+34000039	misura precedente" per riprendere
+34000040	dalla misura precedente.
+34000041	Premi SELECT per mostrare
+34000042	o nascondere tempo/misura.
+34000043	Scegli gli elementi mostrati
+34000044	sulla linea temporale.
+34000045	Nascondi le righe già finite
+34000046	per vedere meglio.
+34000047	Impostazioni attuali
+34000051	Importa dati musicali
+34000052	Importa i bersagli e le altre
+34000053	posizioni di un altro Edit.
+34000054	(Dopo l'importazione dei dati,
+34000055	"Annulla" non permette più di
+34000056	tornare al tuo Edit originale)
+34000058	Vedi/reimposta la password.
+34000059	Dati del brano
+34000060	Nome del brano
+34000061	Dati dell'autore
+34000062	Fonte audio
+34000063	Note
+34000064	Miniatura
+34000068	Reimposta la password
+34000072	Scratch
+34000074	Stella W
+34000079	Stick
+35000000	Segni
+35000002	Mostra modello
+35000003	Mostra personalizzazione
+35000004	Mostra ombra
+35000005	Posizione personaggio
+35000006	Animazione 1P
+35000007	Oggetti 1P
+35000008	Espressione 1P
+35000009	Effetto viso 1P
+35000010	Mano sinistra 1P
+35000011	Mano destra 1P
+35000012	Sguardo 1P
+35000013	Battito ciglia 1P
+35000014	Movimento labbra 1P
+35000016	Mostra modello
+35000017	Mostra personalizzazione
+35000018	Mostra ombra
+35000019	Posizione personaggio
+35000020	Animazione 2P
+35000021	Oggetti 2P
+35000022	Espressione 2P
+35000023	Effetto viso 2P
+35000024	Mano sinistra 2P
+35000025	Mano destra 2P
+35000026	Sguardo 2P
+35000027	Battito ciglia 2P
+35000028	Movimento labbra 2P
+35000030	Mostra modello
+35000031	Mostra personalizzazione
+35000032	Mostra ombra
+35000033	Posizione personaggio
+35000034	Animazione 3P
+35000035	Oggetti 3P
+35000036	Espressione 3P
+35000037	Effetto viso 3P
+35000038	Mano sinistra 3P
+35000039	Mano destra 3P
+35000040	Sguardo 3P
+35000041	Battito ciglia 3P
+35000042	Movimento labbra 3P
+35000052	Battito ciglia
+35000053	Mostra personalizzazione
+35000055	Sguardo
+35000057	Scegli movimento labbra
+35000058	Posizione personaggio
+35000059	Mostra ombra
+35000060	Effetti viso
+35000061	Mostra modello
+35000100	▼Personaggio
+35000101	▲Personaggio
+36000001	Durata transizione
+36000002	Mostra modello
+36000003	Velocità di riproduzione
+36000004	Posizione iniziale
+36000006	Apri/chiudi
+36000007	Battito ciglia
+36000011	Direzione
+36000012	Cerchio del personaggio
+36000013	Modifica la chiave
+36000014	Elimina la chiave
+36000015	Aggiungi una chiave
+36000016	Scegli la posizione \ndella nuova chiave.
+36000017	Scegli la chiave da modificare.
+36000018	Percorso della videocamera
+36000019	Accelerazione
+36000020	Lineare
+36000021	Curva
+36000022	Inclinazione della videocamera
+36000023	Copia l'ultima posizione
+36000024	Effetti di scena
+36000025	Reimposta l'angolo
+36000026	Curva
+36000027	Linea
+36000029	Motivo A
+36000030	Motivo B
+36000031	Motivo C
+36000032	Motivo D
+36000033	Pos. videoc.
+36000034	Punto focale
+36000035	Fuoco personaggio
+36000036	Personaggio mirato
+36000037	Punto focale
+36000101	Posizione iniziale
+36000102	[Fissa] Davanti/Vicino
+36000103	[Fissa] Davanti/Medio
+36000104	[Fissa] Davanti/Lontano
+36000105	[Fissa] Destra/Vicino
+36000106	[Fissa] Destra/Medio
+36000107	[Fissa] Destra/Lontano
+36000108	[Fissa] Sinistra/Vicino
+36000109	[Fissa] Sinistra/Medio
+36000110	[Fissa] Sinistra/Lontano
+36000111	[Zoom] Davanti/Lontano → Vicino
+36000112	[Zoom] Davanti/Vicino → Lontano
+36000113	[Zoom] Destra/Lontano → Vicino
+36000114	[Zoom] Destra/Vicino → Lontano
+36000115	[Zoom] Sinistra/Lontano → Vicino
+36000116	[Zoom] Sinistra/Vicino → Lontano
+36000117	[Scorre] Destra → Sinistra / Vicino
+36000118	[Scorre] Sinistra → Destra / Vicino
+36000119	[Scorre] Destra → Sinistra / Lontano
+36000120	[Scorre] Sinistra → Destra / Lontano
+36000121	[Segue] Destra → Sinistra
+36000122	[Segue] Sinistra → Destra
+36000123	[Segue] Alto → Basso
+36000124	[Segue] Basso → Alto
+36000125	[Pers.] Destra dello schermo → Personaggio
+36000126	[Pers.] Sinistra dello schermo → Personaggio
+36000127	[Pers.] Alto dello schermo → Personaggio
+36000128	[Pers.] Personaggio → Alto dello schermo
+36000129	[Pers.] Destra dello schermo → Viso
+36000130	[Pers.] Sinistra dello schermo → Viso
+36000131	[Pers.] Viso → Sinistra dello schermo
+36000132	[Pers.] Viso → Destra dello schermo
+36000133	[Pers.] Basso dello schermo → Viso
+36000134	[Pers.] Alto dello schermo → Viso
+36000135	[Pers.] Viso → Alto dello schermo
+36000136	[Pers.] Viso → Basso dello schermo
+36000137	[Rotazione] Destra → Centro/Vicino → Sinistra/Basso
+36000138	[Rotazione] Destra → Centro/Vicino → Sinistra/Medio
+36000139	[Rotazione] Destra → Centro/Vicino → Sinistra/Alto
+36000140	[Rotazione] Sinistra → Centro/Vicino → Destra/Basso
+36000141	[Rotazione] Sinistra → Centro/Vicino → Destra/Medio
+36000142	[Rotazione] Sinistra → Centro/Vicino → Destra/Alto
+36000143	[Rotazione] Destra → Centro → Sinistra/Basso
+36000144	[Rotazione] Destra → Centro → Sinistra/Medio
+36000145	[Rotazione] Destra → Centro → Sinistra/Alto
+36000146	[Rotazione] Sinistra → Centro → Destra/Basso
+36000147	[Rotazione] Sinistra → Centro → Destra/Medio
+36000148	[Rotazione] Sinistra → Centro → Destra/Alto
+36000149	[Giro] Destra → Giro completo/Vicino
+36000150	[Giro] Destra → Giro completo/Medio
+36000151	[Giro] Destra → Giro completo/Lontano
+36000152	[Giro] Sinistra → Giro completo/Vicino
+36000153	[Giro] Sinistra → Giro completo/Medio
+36000154	[Giro] Sinistra → Giro completo/Lontano
+36000155	[Gru] Vicino/Basso → Alto
+36000156	[Gru] Vicino/Alto → Basso
+36000157	[Gru] Lontano/Basso → Alto
+36000158	[Gru] Lontano/Alto → Basso
+36000159	[Gru] Alto dello schermo → Vicino
+36000160	[Gru] Vicino → Lontano → Alto
+36000161	[Gru diagonale] Basso sin. → Vicino → Alto des.
+36000162	[Gru diagonale] Alto des. → Vicino → Basso sin.
+36000163	[Gru diagonale] Basso des. → Vicino → Alto sin.
+36000164	[Gru diagonale] Alto sin. → Vicino → Basso des.
+36000165	[Gru diagonale] Basso sin. → Alto des.
+36000166	[Gru diagonale] Alto des. → Basso sin.
+36000167	[Gru diagonale] Basso des. → Alto sin.
+36000168	[Gru diagonale] Alto sin. → Basso des.
+36000201	Rossore 1
+36000202	Rossore 2
+36000203	Rossore 3
+36000204	Rossore 4
+36000205	Lacrime 1
+36000206	Lacrime 2
+36000207	Abbattimento
+36000208	Rabbia
+36000209	Goccia di sudore 1
+36000210	Goccia di sudore 2
+36000211	Luccichio (occhio sin.)
+36000212	Luccichio (denti)
+36000213	Fiume di lacrime
+36000214	Luccichio (occhio des.)
+36000215	Riserva
+36000218	Dimensione
+36000222	Velocità di riproduzione
+36000223	Imposta il loop
+36000224	Annulla il loop
+36000225	Impossibile aggiungere altro testo.
+36000226	Posizione e angolo
+36000227	Solo posizione
+36000228	Solo angolo
+36000229	Bianco: dissolvenza in entrata
+36000230	Bianco: dissolvenza in uscita
+36000231	Nero: dissolvenza in entrata
+36000232	Nero: dissolvenza in uscita
+36000233	Entrata  Bianco
+36000234	Entrata  Nero
+36000235	Entrata  Rosso
+36000236	Entrata  Verde
+36000237	Entrata  Blu
+36000238	Entrata  Giallo
+36000239	Entrata  Rosa
+36000240	Entrata  Turchese
+36000241	Entrata  Arancione
+36000242	Entrata  Viola
+36000243	Uscita  Bianco
+36000244	Uscita  Nero
+36000245	Uscita  Rosso
+36000246	Uscita  Verde
+36000247	Uscita  Blu
+36000248	Uscita  Giallo
+36000249	Uscita  Rosa
+36000250	Uscita  Turchese
+36000251	Uscita  Arancione
+36000252	Uscita  Viola
+36000254	Posizione iniziale di riproduzione
+36000255	Posizione iniziale di riproduzione
+36000256	Posizione dell'effetto
+36000302	Centro-destra
+36000303	Centro-sinistra
+36000306	Davanti centro
+36000307	Davanti centro-des.
+36000308	Davanti centro-sin.
+36000309	Davanti destra
+36000310	Davanti sinistra
+36000311	Dietro centro
+36000312	Dietro centro-des.
+36000313	Dietro centro-sin.
+36000314	Dietro destra
+36000315	Dietro sinistra
+36000316	Fondo centro
+36000317	Primissimo piano centro
+36000318	Estrema destra
+36000319	Estrema sinistra
+36000320	Dietro centro → Centro
+36000321	Dietro centro → Primissimo piano centro
+36000322	Centro → Primissimo piano centro
+36000323	Primissimo piano centro → Centro
+36000324	Destra → Sinistra
+36000325	Sinistra → Destra
+36000326	Centro-destra → Centro-sinistra
+36000327	Centro-sinistra → Centro-destra
+36000328	Destra → Centro
+36000329	Sinistra → Centro
+36000330	Centro-destra → Centro
+36000331	Centro-sinistra → Centro
+36000332	Destra → Centro-destra
+36000333	Sinistra → Centro-sinistra
+36000334	Fondo centro → Estrema destra
+36000335	Fondo centro → Estrema sinistra
+36000336	Estrema destra → Primissimo piano centro
+36000337	Estrema sinistra → Primissimo piano centro
+36000338	Primissimo piano centro → Estrema destra
+36000339	Primissimo piano centro → Estrema sinistra
+36000340	Estrema destra → Fondo centro
+36000341	Estrema sinistra → Fondo centro
+36000342	Centro → Centro-destra
+36000343	Centro → Centro-sinistra
+36000344	Dietro centro → Centro-destra
+36000345	Dietro centro → Centro-sinistra
+36000346	Fondo centro → Destra
+36000347	Fondo centro → Sinistra
+36000348	Dietro destra → Davanti destra
+36000349	Dietro sinistra → Davanti sinistra
+36000350	Davanti destra → Dietro destra
+36000351	Davanti sinistra → Dietro sinistra
+36000352	Dietro centro → Destra
+36000353	Dietro centro → Sinistra
+36000354	Destra → Davanti centro
+36000355	Sinistra → Davanti centro
+36000401	Posizione iniziale
+36000402	Posizione finale
+36000403	Copia l'ultima posizione
+36000501	Retrò
+36000502	Istantanea
+36000503	Morbido
+36000504	Vivace
+36000505	Contrasto
+36000506	Slavato scuro
+36000507	Slavato chiaro
+36000508	Cinema (rosso)
+36000509	Cinema (blu)
+36000510	Monocromo
+36000511	Seppia
+51000000	Luminosità
+51000001	Filtro
+51000002	Data
+51000003	Formato immagine
+51000004	Le mie immagini (cartella photos)
+51000007	JPEG (alta qualità)
+51000008	JPEG (bassa qualità)
