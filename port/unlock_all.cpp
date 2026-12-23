@@ -1,5 +1,6 @@
 /* "Unlock everything" (F1 menu, Game tab): songs on every difficulty, modules,
- * customization items, skins, DIVA Room themes, furniture, items and gifts.
+ * customization items, skins, DIVA Room themes, furniture, items and gifts,
+ * Art Gallery pictures.
  *
  * The change is made in the save the game holds in memory, on the game's own
  * thread; the game writes it (and its checksum) the next time it saves. Before
@@ -79,6 +80,10 @@ static int unlock(uint8_t* save, const std::vector<uint8_t>& ull)
             uint8_t& status = r[0x73 + d * 0xE0];
             if (!(status & 1)) { status |= 1; n++; }
         }
+    }
+    for (int i = 0; i < 212; i++) {                       /* Art Gallery: ids 0-1, 1000, 2000-2005, 3000-3040... (func_004A8434) */
+        uint8_t& pic = save[0x280E0 + i];
+        if (pic && (pic & 6) != 6) { pic |= 6; n++; }   /* 0: no such picture */
     }
     return n;
 }

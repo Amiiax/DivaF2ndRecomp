@@ -221,7 +221,7 @@ struct Row {
 };
 void diva_unlock_all(void);     /* unlock_all.cpp */
 int  diva_unlock_state(void);
-static const wchar_t kUnlockHelp[] = L"Songs, modules, items, skins, DIVA Room. Your saves are copied first";
+static const wchar_t kUnlockHelp[] = L"Songs, modules, items, skins, DIVA Room, gallery. Your saves are copied first";
 enum { ID_NONE, ID_MODE, ID_SIZE, ID_VSYNC, ID_FPSC, ID_RATE, ID_PAUSE, ID_VOL, ID_MUTE, ID_RESETKEYS, ID_ANISO, ID_ASPECT,
        ID_LOGOS, ID_RUMBLE, ID_BMONTH, ID_BDAY, ID_HD, ID_HDMAKE, ID_MOD, ID_MODSDIR, ID_DLCDIR, ID_EDITSDIR,
        ID_SHOTSDIR, ID_BACKUPSDIR, ID_RES, ID_ICONS, ID_LANG, ID_UNLOCK, ID_PICK };
