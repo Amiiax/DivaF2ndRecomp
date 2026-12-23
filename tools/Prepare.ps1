@@ -12,6 +12,8 @@
 $ErrorActionPreference = 'Stop'
 $Root = Split-Path $PSScriptRoot -Parent
 Set-Location $Root
+# Inherited by every tool and compiler: the PC stays usable during the setup.
+try { (Get-Process -Id $PID).PriorityClass = 'BelowNormal' } catch { }
 # The launcher reads what the step prints as UTF-8.
 try { [Console]::OutputEncoding = [Text.Encoding]::UTF8 } catch { }
 
@@ -57,7 +59,7 @@ function Install-Dlc([double] $from, [double] $to) {
 function Get-SourceHash {
     $files = @('build.cmd', 'patches-ps3recomp.diff') |
              ForEach-Object { Get-Item "$Root\$_" }
-    $files += Get-ChildItem "$Root\tools", "$Root\port", "$Root\port\launcher", "$Root\port\cmake" -File
+    $files += Get-ChildItem "$Root\tools", "$Root\port", "$Root\port\launcher", "$Root\port\cmake", "$Root\lang" -File
     $sha = [Security.Cryptography.SHA256]::Create()
     foreach ($f in ($files | Sort-Object FullName)) {
         $name = [Text.Encoding]::UTF8.GetBytes($f.FullName.Substring($Root.Length))

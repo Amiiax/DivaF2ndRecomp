@@ -23,6 +23,8 @@ param(
 )
 $ErrorActionPreference = 'Stop'
 $ProgressPreference = 'SilentlyContinue'
+# Inherited by every tool started from here: the PC stays usable during the setup.
+try { (Get-Process -Id $PID).PriorityClass = 'BelowNormal' } catch { }
 # Python's UTF-8 mode: the tools open their files without an encoding, so on
 # a Japanese, Chinese or Russian Windows they wrote with the system code page
 # (cp932...) and the lift died on the first '—' in a comment. Inherited by
@@ -178,11 +180,18 @@ function Invoke-Rpcs3 {
     }
 }
 
+# curl.exe ships with Windows 10 and 11: resumes and retries, and is much faster than Invoke-WebRequest.
+function Invoke-Curl {
+    param([string] $Url, [string] $Part, [string] $Name)
+    & "$env:SystemRoot\System32\curl.exe" -fsSL --retry 3 --retry-all-errors -C - -o $Part $Url
+    if ($LASTEXITCODE -ne 0) { Remove-Item $Part -ErrorAction SilentlyContinue; Fail "downloading $Name failed (curl exit code $LASTEXITCODE): check the internet connection and rerun" }
+}
+
 function Get-Download {
     param([string] $Url, [string] $Out, [string] $Sha256 = '')
     if (-not (Test-Path $Out)) {
         Write-Host "   downloading $Url"
-        Invoke-WebRequest -UseBasicParsing $Url -OutFile "$Out.part"
+        Invoke-Curl $Url "$Out.part" (Split-Path $Out -Leaf)
         Move-Item "$Out.part" $Out
     }
     if ($Sha256) {
@@ -209,9 +218,7 @@ foreach ($t in $Toolchain) {
     $file = "$downloads\$(Split-Path $t.Url -Leaf)"
     if (-not ((Test-Path $file) -and (Get-FileHash $file -Algorithm SHA256).Hash -ieq $t.Sha256)) {
         Write-Host "   downloading $($t.Name) ($($t.MB) MB)"
-        # curl.exe ships with Windows 10 and 11: resumes and retries, and is much faster than Invoke-WebRequest.
-        & "$env:SystemRoot\System32\curl.exe" -fsSL --retry 3 --retry-all-errors -C - -o "$file.part" $t.Url
-        if ($LASTEXITCODE -ne 0) { Remove-Item "$file.part" -ErrorAction SilentlyContinue; Fail "downloading $($t.Name) failed (curl exit code $LASTEXITCODE): check the internet connection and rerun" }
+        Invoke-Curl $t.Url "$file.part" $t.Name
         if ((Get-FileHash "$file.part" -Algorithm SHA256).Hash -ine $t.Sha256) { Remove-Item "$file.part"; Fail "$($t.Name): SHA-256 mismatch, rerun to download it again" }
         Move-Item -Force "$file.part" $file
     }

@@ -169,8 +169,7 @@ one for the same file. A folder whose name starts with `_` is turned off.
 
 - Files at the top of a mod (`mods\MyMod\aet_adv_cmn.farc`, `pv_001.dsc`...) replace the files of the
   same name inside `rom\data.psarc`, where nearly all the game's data lives, or are added to it.
-  The game reads that archive itself, so a modded copy is built once in `mods\.cache\` (about 3 GB,
-  a few seconds) and rebuilt only when the mods change.
+  They are laid over the archive as the game reads it: no copy is made, and a change costs no wait.
 - Files in sub-folders replace the loose files at the same place under `rom\`
   (`mods\MyMod\sound\bgm\opening.ogg`, `mods\MyMod\movie\...`).
 

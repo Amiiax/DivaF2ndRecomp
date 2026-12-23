@@ -7,10 +7,9 @@
  *    (models, 2D, songs' data: aet_*.farc, rob*.farc, pv_*.dsc...). It
  *    replaces the entry of the same name (case does not matter), or is added.
  *    The game reads the archive itself and never looks for loose files, so
- *    the archive is rebuilt once, with these entries swapped, into
- *    mods\.cache\data.psarc (a copy of the 2.9 GB original; kept until the
- *    mods change), and both copies the game opens (the disc one and the one it
- *    installs in dev_hdd0) are served from it.
+ *    the changes are laid over the original as it is read (overlay below, and
+ *    g_ps3_fs_overlay_path in ppu_fs.cpp): nothing is copied. Both copies the
+ *    game opens (the disc one, the one it installs in dev_hdd0) get them.
  *  - Any other file replaces the loose file at that path under rom\
  *    (sound\bgm\*.ogg, movie\*.avc...).
  *
@@ -29,10 +28,14 @@
 #include <cstdlib>
 #include <cstring>
 #include <map>
+#include <mutex>
 #include <string>
 #include <vector>
 
 extern "C" void (*g_ps3_fs_redirect)(const char* guest, char* host, size_t cap);   /* sys_fs.c */
+extern "C" const char* g_ps3_fs_overlay_path;  /* ppu_fs.cpp: a file changed as it is read */
+extern "C" uint64_t    g_ps3_fs_overlay_size;
+extern "C" size_t    (*g_ps3_fs_overlay_read)(uint64_t off, uint8_t* dst, size_t want, size_t got);
 extern "C" char* stbi_zlib_decode_malloc(const char* buffer, int len, int* outlen);    /* stb_image */
 #define LANG(c) extern "C" const unsigned char g_lang_##c##_txt[]; extern "C" const unsigned int g_lang_##c##_txt_size;
 LANG(fr) LANG(es) LANG(de) LANG(it) LANG(pt)          /* lang/<code>.txt, embedded (CMakeLists.txt) */
@@ -42,7 +45,7 @@ extern "C" const unsigned int g_tutorial_fr_size;
 
 namespace {
 
-std::string s_psarc;                          /* the rebuilt archive, empty if none */
+std::string s_psarc;                          /* the archive the changes go over, empty if none */
 std::map<std::string, std::string> s_loose;   /* lower-case path under rom/ -> mod file */
 
 std::string lower(std::string s)
@@ -57,7 +60,7 @@ bool is_file(const std::string& p)
     return a != INVALID_FILE_ATTRIBUTES && !(a & FILE_ATTRIBUTE_DIRECTORY);
 }
 
-struct ModFile { std::string rel, host; uint64_t size; uint64_t mtime; };
+struct ModFile { std::string rel, host; };
 
 void scan(const std::string& dir, const std::string& rel, std::vector<ModFile>& out)
 {
@@ -69,9 +72,7 @@ void scan(const std::string& dir, const std::string& rel, std::vector<ModFile>& 
         if (n == "." || n == "..") continue;
         const std::string r = rel.empty() ? n : rel + "/" + n;
         if (fd.dwFileAttributes & FILE_ATTRIBUTE_DIRECTORY) scan(dir + "\\" + n, r, out);
-        else out.push_back({ r, dir + "\\" + n,
-                             (uint64_t)fd.nFileSizeHigh << 32 | fd.nFileSizeLow,
-                             (uint64_t)fd.ftLastWriteTime.dwHighDateTime << 32 | fd.ftLastWriteTime.dwLowDateTime });
+        else out.push_back({ r, dir + "\\" + n });
     } while (FindNextFileA(h, &fd));
     FindClose(h);
 }
@@ -406,18 +407,42 @@ bool translate_board(std::vector<uint8_t>& farc, const char*, size_t)
     return done > 0;
 }
 
-/* Write the archive with the given entries swapped or added. */
-bool rebuild(Psarc& src, const std::vector<std::pair<std::string, std::string>>& files, const std::string& out)
+/* The archive as the game sees it: the original file, read where it is, with the
+ * table of contents replaced and new data after its end. Nothing is written. */
+struct Segment { uint64_t off, len; std::vector<uint8_t> mem; FILE* f; uint64_t at; };   /* mem, or f from `at` */
+std::vector<Segment> s_segs;                  /* sorted; what is not in one is the original */
+uint64_t s_size;                              /* the whole, as the game sees it */
+std::mutex s_seg_lock;                        /* the segments' FILE positions */
+
+size_t overlay_read(uint64_t off, uint8_t* dst, size_t want, size_t got)
 {
-    std::map<std::string, size_t> index;   /* upper-case name -> entry */
-    for (size_t i = 0; i < src.names.size(); i++) {
-        std::string u = src.names[i]; for (char& c : u) if (c >= 'a' && c <= 'z') c = (char)(c - 'a' + 'A');
-        index[u] = i + 1;
+    const uint64_t end = std::min(off + want, s_size);
+    if (off >= end) return 0;
+    if (got > end - off) got = (size_t)(end - off);
+    auto it = std::upper_bound(s_segs.begin(), s_segs.end(), off, [](uint64_t o, const Segment& g) { return o < g.off + g.len; });
+    for (; it != s_segs.end() && it->off < end; ++it) {
+        const uint64_t a = std::max(off, it->off), b = std::min(end, it->off + it->len);
+        if (it->mem.empty()) {
+            std::lock_guard<std::mutex> hold(s_seg_lock);
+            if (_fseeki64(it->f, (long long)(it->at + a - it->off), SEEK_SET) ||
+                fread(dst + (a - off), 1, (size_t)(b - a), it->f) != b - a) return (size_t)std::min<uint64_t>(got, a - off);
+        } else memcpy(dst + (a - off), it->mem.data() + (a - it->off), (size_t)(b - a));
+        if (a <= off + got && b > off + got) got = (size_t)(b - off);
     }
+    return got;
+}
+
+/* Swap or add the given entries. The table keeps its place: what it grows over
+ * (the list of names, then a few files) moves after the end. */
+bool overlay(Psarc& src, const std::vector<std::pair<std::string, std::string>>& files)
+{
+    auto upper = [](std::string u) { for (char& c : u) if (c >= 'a' && c <= 'z') c = (char)(c - 'a' + 'A'); return u; };
+    std::map<std::string, size_t> index;   /* upper-case name -> entry */
+    for (size_t i = 0; i < src.names.size(); i++) index[upper(src.names[i])] = i + 1;
     std::vector<std::string> names = src.names;
     std::map<size_t, std::string> repl;    /* entry -> mod file */
     for (const auto& fl : files) {
-        std::string u = fl.first; for (char& c : u) if (c >= 'a' && c <= 'z') c = (char)(c - 'a' + 'A');
+        const std::string u = upper(fl.first);
         auto it = index.find(u);
         if (it != index.end()) repl[it->second] = fl.second;
         else { names.push_back(fl.first); index[u] = names.size(); repl[names.size()] = fl.second; }
@@ -425,83 +450,55 @@ bool rebuild(Psarc& src, const std::vector<std::pair<std::string, std::string>>&
     std::string list;
     for (size_t i = 0; i < names.size(); i++) { if (i) list += '\n'; list += names[i]; }
 
+    if (_fseeki64(src.f, 0, SEEK_END)) return false;
+    uint64_t tail = (uint64_t)_ftelli64(src.f);
     const size_t n = names.size() + 1;
     const uint64_t bsz = src.bsz;
-    /* sizes first: the table of contents comes before the data */
-    std::vector<uint64_t> size(n);
-    size[0] = list.size();
-    for (size_t i = 1; i < n; i++) {
-        auto r = repl.find(i);
-        if (r == repl.end()) { size[i] = src.ents[i].size; continue; }
-        WIN32_FILE_ATTRIBUTE_DATA a;
-        if (!GetFileAttributesExA(r->second.c_str(), GetFileExInfoStandard, &a)) return false;
-        size[i] = (uint64_t)a.nFileSizeHigh << 32 | a.nFileSizeLow;
-    }
-    std::vector<uint32_t> blocks;
-    std::vector<uint32_t> first(n);
-    std::vector<uint64_t> bytes(n);
+    std::vector<uint32_t> blocks, first(n);
+    std::vector<uint64_t> size(n), at(n);
+    std::vector<Segment> segs;
     for (size_t i = 0; i < n; i++) {
         first[i] = (uint32_t)blocks.size();
-        const bool kept = i > 0 && !repl.count(i);
-        if (kept) {
+        auto r = repl.find(i);
+        if (i && r == repl.end()) {        /* unchanged: its bytes stay compressed as they are */
             const Psarc::Ent& e = src.ents[i];
+            size[i] = e.size; at[i] = e.off;
             for (uint64_t k = 0; k < src.nblocks(e.size); k++) blocks.push_back(src.blocks[e.blk + k]);
-            bytes[i] = src.stored(e);
-        } else {                           /* stored as is, not compressed */
-            for (uint64_t k = 0; k * bsz < size[i]; k++) blocks.push_back(size[i] - k * bsz >= bsz ? 0 : (uint32_t)(size[i] - k * bsz));
-            bytes[i] = size[i];
+            continue;
         }
+        Segment g = { tail, 0, {}, nullptr, 0 };   /* stored as is, not compressed */
+        if (!i) { g.mem.assign(list.begin(), list.end()); g.len = list.size(); }
+        else {
+            g.f = fopen(r->second.c_str(), "rb");
+            if (!g.f || _fseeki64(g.f, 0, SEEK_END)) return false;
+            g.len = (uint64_t)_ftelli64(g.f);
+        }
+        size[i] = g.len; at[i] = tail; tail += g.len;
+        for (uint64_t k = 0; k * bsz < size[i]; k++) blocks.push_back(size[i] - k * bsz >= bsz ? 0 : (uint32_t)(size[i] - k * bsz));
+        if (g.len) segs.push_back(std::move(g));
     }
     const uint64_t toclen = 32 + n * 30 + blocks.size() * 2;
+    for (size_t i = 1; i < src.ents.size(); i++) {
+        const uint64_t len = src.stored(src.ents[i]);
+        if (repl.count(i) || !len || at[i] >= toclen) continue;
+        segs.push_back({ tail, len, {}, src.f, at[i] });
+        at[i] = tail; tail += len;
+    }
     std::vector<uint8_t> head;
     head.insert(head.end(), { 'P', 'S', 'A', 'R' }); put(head, 0x00010004, 4);
     head.insert(head.end(), { 'z', 'l', 'i', 'b' }); put(head, toclen, 4); put(head, 30, 4);
     put(head, n, 4); put(head, bsz, 4); put(head, src.flags, 4);
-    uint64_t off = toclen;
     for (size_t i = 0; i < n; i++) {
         uint8_t m[16] = {};
-        if (i) {
-            std::string u = names[i - 1]; for (char& c : u) if (c >= 'a' && c <= 'z') c = (char)(c - 'a' + 'A');
-            if (i < src.ents.size() && !repl.count(i)) memcpy(m, src.ents[i].md5, 16);
-            else if (!md5(u, m)) return false;
-        }
+        if (i && i < src.ents.size()) memcpy(m, src.ents[i].md5, 16);
+        else if (i && !md5(upper(names[i - 1]), m)) return false;
         head.insert(head.end(), m, m + 16);
-        put(head, first[i], 4); put(head, size[i], 5); put(head, off, 5);
-        off += bytes[i];
+        put(head, first[i], 4); put(head, size[i], 5); put(head, at[i], 5);
     }
     for (uint32_t b : blocks) put(head, b, 2);
-
-    const std::string tmp = out + ".part";
-    FILE* o = fopen(tmp.c_str(), "wb");
-    if (!o) return false;
-    bool ok = fwrite(head.data(), 1, head.size(), o) == head.size();
-    ok = ok && fwrite(list.data(), 1, list.size(), o) == list.size();
-    std::vector<char> buf(8 << 20);
-    uint64_t done = 0, total = off;
-    DWORD last = GetTickCount();
-    for (size_t i = 1; ok && i < n; i++) {
-        auto r = repl.find(i);
-        FILE* in = r == repl.end() ? src.f : fopen(r->second.c_str(), "rb");
-        if (!in) { ok = false; break; }
-        if (r == repl.end()) _fseeki64(in, (long long)src.ents[i].off, SEEK_SET);
-        for (uint64_t left = bytes[i]; ok && left;) {
-            const size_t k = (size_t)std::min<uint64_t>(left, buf.size());
-            ok = fread(buf.data(), 1, k, in) == k && fwrite(buf.data(), 1, k, o) == k;
-            left -= k; done += k;
-        }
-        if (in != src.f) fclose(in);
-        if (GetTickCount() - last > 2000) {
-            last = GetTickCount();
-            printf("[mods] building data.psarc: %d%%\n", (int)(done * 100 / (total ? total : 1)));
-        }
-    }
-    ok = (fclose(o) == 0) && ok;
-    if (!ok) { DeleteFileA(tmp.c_str()); return false; }
-    SetFileAttributesA(out.c_str(), FILE_ATTRIBUTE_NORMAL);
-    DeleteFileA(out.c_str());
-    if (!MoveFileA(tmp.c_str(), out.c_str())) return false;
-    /* Read-only: a game write redirected here fails instead of truncating it. */
-    SetFileAttributesA(out.c_str(), FILE_ATTRIBUTE_READONLY);
+    segs.insert(segs.begin(), Segment{ 0, toclen, std::move(head), nullptr, 0 });
+    s_segs = std::move(segs);
+    s_size = tail;
     return true;
 }
 
@@ -509,8 +506,8 @@ void redirect(const char* guest, char* host, size_t cap)
 {
     const char* r = strstr(guest, "/rom/");
     if (!r) {                              /* the copy the game installs in dev_hdd0 */
-        /* Only an install copy that already exists: while the game writes
-         * one, it must not land on the cache (which is read-only as well). */
+        /* Only an install copy that already exists; the runtime refuses to
+         * open the overlaid archive for writing. */
         if (!s_psarc.empty() && strstr(guest, "_CACHE/USRDIR/install/data.psarc") && is_file(host))
             snprintf(host, cap, "%s", s_psarc.c_str());
         return;
@@ -606,7 +603,12 @@ extern "C" void diva_mods_init(const char* root, const char* rom)
             if (all) if (FILE* f = fopen(sigf.c_str(), "wb")) { fputs(key, f); fclose(f); }
         }
         for (size_t i = 0; i < nfiles; i++)
-            if (built[i]) chosen[kFiles[i].entry] = { kFiles[i].entry, out_of(kFiles[i]), lg.size, hash };
+            if (built[i]) chosen[kFiles[i].entry] = { kFiles[i].entry, out_of(kFiles[i]) };
+    }
+    for (const char* old : { "\\data.psarc", "\\data.sig" }) {   /* the 2.9 GB copy earlier versions made */
+        const std::string f = dir + "\\.cache" + old;
+        SetFileAttributesA(f.c_str(), FILE_ATTRIBUTE_NORMAL);
+        DeleteFileA(f.c_str());
     }
     if (mods.empty() && chosen.empty()) return;
 
@@ -617,15 +619,12 @@ extern "C" void diva_mods_init(const char* root, const char* rom)
         printf("[mods] %s: %zu file(s)\n", m.c_str(), files.size());
     }
     std::vector<std::pair<std::string, std::string>> entries;
-    std::string sig;
     for (auto& [key, f] : chosen) {
         const bool top = f.rel.find('/') == std::string::npos;
         std::string loose = std::string(rom) + "\\" + f.rel;
         for (char& c : loose) if (c == '/') c = '\\';
         if (top && !is_file(loose)) {
             entries.push_back({ f.rel, f.host });
-            char line[64]; snprintf(line, sizeof line, "|%llu|%llu\n", (unsigned long long)f.size, (unsigned long long)f.mtime);
-            sig += f.host + line;
         } else {
             s_loose[key] = f.host;
         }
@@ -634,36 +633,15 @@ extern "C" void diva_mods_init(const char* root, const char* rom)
 
     if (!entries.empty()) {
         const std::string src = std::string(rom) + "\\data.psarc";
-        const std::string cache = dir + "\\.cache";
-        const std::string out = cache + "\\data.psarc", sigf = cache + "\\data.sig";
-        WIN32_FILE_ATTRIBUTE_DATA a;
-        if (GetFileAttributesExA(src.c_str(), GetFileExInfoStandard, &a)) {
-            char line[64]; snprintf(line, sizeof line, "source|%llu\n",
-                                    (unsigned long long)((uint64_t)a.nFileSizeHigh << 32 | a.nFileSizeLow));
-            sig += line;
-        }
-        std::string old;
-        if (FILE* f = fopen(sigf.c_str(), "rb")) {
-            char b[4096]; size_t k;
-            while ((k = fread(b, 1, sizeof b, f)) > 0) old.append(b, k);
-            fclose(f);
-        }
-        if (old == sig && is_file(out)) {
-            s_psarc = out;
-            printf("[mods] data.psarc: up to date\n");
-        } else {
-            CreateDirectoryA(cache.c_str(), nullptr);
-            DeleteFileA(sigf.c_str());
-            Psarc p;
-            const DWORD t0 = GetTickCount();
-            if (!p.open(src)) printf("[mods] cannot read %s: data.psarc entries skipped\n", src.c_str());
-            else if (!rebuild(p, entries, out)) printf("[mods] could not write %s: data.psarc entries skipped\n", out.c_str());
-            else {
-                s_psarc = out;
-                if (FILE* f = fopen(sigf.c_str(), "wb")) { fwrite(sig.data(), 1, sig.size(), f); fclose(f); }
-                printf("[mods] data.psarc rebuilt in %.1f s\n", (GetTickCount() - t0) / 1000.0);
-            }
-            if (p.f) fclose(p.f);
+        static Psarc p;                      /* its file stays open: moved entries are read from it */
+        if (!p.open(src)) printf("[mods] cannot read %s: data.psarc entries skipped\n", src.c_str());
+        else if (!overlay(p, entries)) printf("[mods] a mod file cannot be read: data.psarc entries skipped\n");
+        else {
+            s_psarc = src;
+            g_ps3_fs_overlay_size = s_size;
+            g_ps3_fs_overlay_read = overlay_read;
+            g_ps3_fs_overlay_path = s_psarc.c_str();
+            printf("[mods] data.psarc: %zu change(s) laid over the original\n", entries.size());
         }
     }
     if (!s_psarc.empty() || !s_loose.empty()) g_ps3_fs_redirect = redirect;

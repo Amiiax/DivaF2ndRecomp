@@ -6880,14 +6880,39 @@ index 113553a8..b7ea58ae 100644
                  }
                  handled = 0;
 diff --git a/runtime/ppu/ppu_fs.cpp b/runtime/ppu/ppu_fs.cpp
-index 76fc1973..f7156241 100644
+index 76fc1973..bea939cc 100644
 --- a/runtime/ppu/ppu_fs.cpp
 +++ b/runtime/ppu/ppu_fs.cpp
-@@ -148,7 +148,14 @@ extern "C" void ps3_vfs_ps3game_fallback(char* path, size_t cap);
+@@ -107,6 +107,7 @@ extern "C" const char* ppu_vfs_root = ".";
+ #define CELL_FS_EMFILE       (-2147418068)   /* 0x8001002C: fd table full */
+ #define CELL_FS_EINVAL       (-2147418110)   /* 0x80010002 */
+ #define CELL_FS_ENOSYS       (-2147418109)   /* 0x80010003 */
++#define CELL_FS_EROFS        (-2147418074)   /* 0x80010026 */
+ #define CELL_FS_S_IFDIR      0x4000u
+ #define CELL_FS_S_IFREG      0x8000u
+ #define CELL_FS_O_RDONLY     0
+@@ -148,7 +149,31 @@ extern "C" void ps3_vfs_ps3game_fallback(char* path, size_t cap);
  
  /* Translate a guest path to a host path under ppu_vfs_root. Known PS3 mount
   * prefixes are stripped; the rest is appended to the root. */
 +extern "C" void (*g_ps3_fs_redirect)(const char* guest, char* host, size_t cap);   /* sys_fs.c */
++/* Set by the title: one host file whose content is changed on the fly (a modded
++ * archive, without writing a second copy of it). `size` is its size as the game
++ * sees it; `read` is called after each read with what the file gave (got) and
++ * returns the byte count after the changes. Such a file only opens read-only. */
++extern "C" { const char* g_ps3_fs_overlay_path = nullptr;
++             uint64_t    g_ps3_fs_overlay_size = 0;
++             size_t    (*g_ps3_fs_overlay_read)(uint64_t off, uint8_t* dst, size_t want, size_t got) = nullptr; }
++static bool overlaid(const char* host)
++{
++    const char* o = g_ps3_fs_overlay_path;
++    if (!o || !host) return false;
++    for (; *o && *host; o++, host++) {
++        const char a = *o == '\\' ? '/' : *o, b = *host == '\\' ? '/' : *host;
++        if (tolower((unsigned char)a) != tolower((unsigned char)b)) return false;
++    }
++    return *o == *host;
++}
 +static void host_path_raw(char* out, size_t cap, const char* guest);
  static void host_path(char* out, size_t cap, const char* guest)
 +{
@@ -6898,7 +6923,41 @@ index 76fc1973..f7156241 100644
  {
      if (guest && (strcmp(guest, "/dev/null") == 0 || strcmp(guest, "dev/null") == 0)) {
  #ifdef _WIN32
-@@ -535,7 +542,7 @@ static void cellFsRead(ppu_context* ctx)
+@@ -235,6 +260,7 @@ static void host_path(char* out, size_t cap, const char* guest)
+ #define FS_MAX 256
+ static FILE* g_files[FS_MAX];
+ static uint8_t g_fd_usm[FS_MAX];
++static char g_fd_ovl[FS_MAX];   /* 1: the overlay file, see g_ps3_fs_overlay_path */
+ static char    g_fd_path[FS_MAX][192];   /* guest path per fd (diagnostics) */   /* 1 if this fd is an open .usm movie (read tracker) */
+ static DIR*  g_dirs[FS_MAX];
+ /* Last transfer direction on each fd's stream: 0 none, 1 read, 2 write.
+@@ -354,6 +380,8 @@ static void cellFsOpen(ppu_context* ctx)
+             return;
+         }
+     }
++    const bool ovl = overlaid(hpath);
++    if (ovl && oflags != O_RDONLY) { ctx->gpr[3] = (uint64_t)(int64_t)CELL_FS_EROFS; return; }
+     int hfd = open(hpath, oflags | O_BINARY, 0666);
+     if (hfd < 0) {
+         fprintf(stderr, "[fs] open FAIL '%s' -> '%s' (flags=0x%X)\n", gpath, hpath, flags);
+@@ -371,6 +399,7 @@ static void cellFsOpen(ppu_context* ctx)
+     }
+     int fd = fd_alloc_file(f);
+     if (fd < 0) { fclose(f); ctx->gpr[3] = (uint64_t)(int64_t)CELL_FS_EMFILE; return; }
++    g_fd_ovl[fd] = ovl;
+     if (fd_ptr) vm_write32(fd_ptr, (uint32_t)fd);
+     g_fd_usm[fd] = (strstr(gpath, ".usm") != nullptr) ? 1 : 0;
+     /* FS_CALLER=1: name the guest function that opened each file. A title whose
+@@ -497,7 +526,7 @@ static void cellFsClose(ppu_context* ctx)
+         if (f) {
+             if (g_fd_usm[fd] && ps3_env_once("PS3_FSLOG_READS")) fprintf(stderr, "[USMRD] CLOSE usm fd=%d\n", fd);
+             __atomic_store_n(&g_files[fd], (FILE*)nullptr, __ATOMIC_RELEASE);
+-            g_fd_usm[fd] = 0; g_fd_dir[fd] = 0;
++            g_fd_usm[fd] = 0; g_fd_dir[fd] = 0; g_fd_ovl[fd] = 0;
+         }
+     }
+     if (f) fclose(f);
+@@ -535,12 +564,17 @@ static void cellFsRead(ppu_context* ctx)
      FILE* f = fd_file(fd);
      if (!f) { ctx->gpr[3] = (uint64_t)(int64_t)CELL_FS_EBADF; return; }
      uint64_t raw_nbytes = ctx->gpr[5];
@@ -6907,7 +6966,17 @@ index 76fc1973..f7156241 100644
      if (ppu_vm_size && (uint64_t)buf + nbytes > ppu_vm_size) nbytes = ppu_vm_size - buf;
      fs_prefault(buf, nbytes);
      fs_set_dir(fd, f, 1);
-@@ -556,16 +563,16 @@ static void cellFsRead(ppu_context* ctx)
+     vm_note_write(buf, (size_t)nbytes);   /* kernel write into guest memory */
+     size_t n = fread(vm_base + buf, 1, (size_t)nbytes, f);   /* raw bytes, no swap */
++    if (g_fd_ovl[fd]) {
++        const size_t m = g_ps3_fs_overlay_read((uint64_t)fpos_before, vm_base + buf, (size_t)nbytes, n);
++        if (m != n) FS_SEEK64(f, fpos_before + (int64_t)m, SEEK_SET);   /* past the real end */
++        n = m;
++    }
+     vm_note_write_check(n < (size_t)nbytes && ferror(f) && errno == EFAULT, "cellFsRead");
+     /* PS3_FSLOG_EOF=<fd>,<bytes>: report end-of-file past <bytes> on one descriptor.
+      * The intro cinematic is 28 seconds and this port renders it at a few frames
+@@ -556,16 +590,16 @@ static void cellFsRead(ppu_context* ctx)
            if (!once++) fprintf(stderr, "[fs] PS3_FSLOG_EOF: fd=%d truncated at %ld bytes\n", fd, elim);
            n = 0;
        } }
@@ -6927,7 +6996,7 @@ index 76fc1973..f7156241 100644
  #ifdef _WIN32
      if (ps3_env_once("PS3_FSLOG") && buf==0 && raw_nbytes>0x10000) { static int _b=0; if(_b++<2){ void* fr[30]; unsigned short nn=RtlCaptureStackBackTrace(0,30,fr,0); uintptr_t mb=(uintptr_t)GetModuleHandleA(0); fprintf(stderr,"[FSBT] null-buf read caller rvas:"); for(unsigned short i=0;i<nn&&i<16;i++) fprintf(stderr," %llX",(unsigned long long)((uintptr_t)fr[i]-mb)); fprintf(stderr,"\n"); } }
  #endif
-@@ -580,9 +587,9 @@ static void cellFsRead(ppu_context* ctx)
+@@ -580,9 +614,9 @@ static void cellFsRead(ppu_context* ctx)
        if (fd>=0 && fd<64) { per_fd[fd]+=n; cnt_fd[fd]++; }
        int first_for_fd = (fd>=0 && fd<64 && cnt_fd[fd]==1);
        if(PS3_LOG_FIRST(_n, 50) || first_for_fd || ps3_env_once("FS_READ_ALL"))
@@ -6939,6 +7008,46 @@ index 76fc1973..f7156241 100644
        if (ps3_env_once("FS_READ_PATH") && fd>=0 && fd<64 && g_fd_path[fd][0])
            fprintf(stderr, "        from %s\n", g_fd_path[fd]);
        if ((_n % 2000)==0) { fprintf(stderr,"[fs] read summary after %d reads:",_n);
+@@ -704,6 +738,7 @@ static void cellFsLseek(ppu_context* ctx)
+     if (wh > CELL_FS_SEEK_END) { ctx->gpr[3] = (uint64_t)(int64_t)CELL_FS_EINVAL; return; }
+     int worigin = (wh == CELL_FS_SEEK_END) ? SEEK_END : (wh == CELL_FS_SEEK_CUR) ? SEEK_CUR : SEEK_SET;
+     const int64_t before = FS_TELL64(f);
++    if (g_fd_ovl[fd] && worigin == SEEK_END) { off += (int64_t)g_ps3_fs_overlay_size; worigin = SEEK_SET; }
+     if (FS_SEEK64(f, off, worigin) != 0) {
+         if (before >= 0) FS_SEEK64(f, before, SEEK_SET);
+         ctx->gpr[3] = (uint64_t)(int64_t)CELL_FS_EINVAL; return;
+@@ -746,6 +781,7 @@ static void cellFsStat(ppu_context* ctx)
+         ctx->gpr[3] = (uint64_t)(int64_t)CELL_FS_ENOENT; return;
+     }
+     if (ps3_env_once("PS3_FSLOG")) fprintf(stderr, "[fs] stat '%s' -> OK (size=%lld)\n", gpath, (long long)st.st_size);
++    if (overlaid(hpath)) st.st_size = (decltype(st.st_size))g_ps3_fs_overlay_size;
+     uint32_t mode = (st.st_mode & S_IFDIR) ? (CELL_FS_S_IFDIR | 0x1FF)
+                                            : (CELL_FS_S_IFREG | 0x1B6);
+     /* The file's own times; they used to be written as 0 (1970), and a title
+@@ -769,6 +805,7 @@ static void cellFsFstat(ppu_context* ctx)
+     FS_SEEK64(f, 0, SEEK_END);
+     int64_t sz = FS_TELL64(f);
+     FS_SEEK64(f, cur, SEEK_SET);
++    if (g_fd_ovl[fd]) sz = (int64_t)g_ps3_fs_overlay_size;
+     /* FS_FSTAT_CAP=<bytes>: DIAGNOSTIC. Report a smaller size than the file
+      * has. You Don't Know Jack reads a 100 KB archive whole but only probes
+      * (open/fstat/close) its 500 KB and 2.4 MB ones; if that branch is driven
+@@ -1154,6 +1191,7 @@ static void fs_aio_submit(ppu_context* ctx, bool write)
+             n = write ? fwrite(vm_base + buf, 1, (size_t)size, f)
+                       : fread(vm_base + buf, 1, (size_t)size, f);
+             if (!write) vm_note_write_check(n < (size_t)size && ferror(f) && errno == EFAULT, "cellFs aio read");
++            if (!write && g_fd_ovl[fd]) n = g_ps3_fs_overlay_read(offset, vm_base + buf, (size_t)size, n);
+         }
+         if (write) fflush(f);
+         if (pos >= 0) HOST_FSEEK64(f, pos);
+@@ -1206,6 +1244,7 @@ static void fs_io_with_offset(ppu_context* ctx, int write)
+     if (HOST_FSEEK64(f, offset) == 0)
+         n = write ? fwrite(vm_base + buf, 1, (size_t)size, f)
+                   : fread(vm_base + buf, 1, (size_t)size, f);
++    if (!write && g_fd_ovl[fd]) n = g_ps3_fs_overlay_read(offset, vm_base + buf, (size_t)size, n);
+     if (pos >= 0) HOST_FSEEK64(f, pos);
+     HOST_UNLOCKFILE(f);
+     if (ps3_env_once("PS3_FSLOG"))
 diff --git a/runtime/ppu/ppu_loader.cpp b/runtime/ppu/ppu_loader.cpp
 index 341b7105..b9b71830 100644
 --- a/runtime/ppu/ppu_loader.cpp
