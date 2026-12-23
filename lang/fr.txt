@@ -852,7 +852,7 @@
 3001703	La ligne « Cibles » sert à composer la partition.\n« Insérer des cibles » dit quand elles arrivent,\n« Placer les cibles », à quel endroit.
 3001704	Une fois à l'aise, choisissez dans les options d'édition\nles lignes à afficher.\nEt maintenant, épatez-nous avec votre clip !
 3001801	Mikudayo est un cas à part : impossible de changer ses\naccessoires ou de lui mettre quelque chose en main.\nPour passer à un autre module, faites votre choix dans\nle menu Personnaliser.
-3001901	Affichez ou cachez ici les accessoires des personnages :\nchapeaux, lunettes et compagnie. Il y en a pour la tête,\nle visage, la poitrine et le dos.
+3001901	Affichez ou cachez ici les accessoires des personnages :\nchapeaux, lunettes et compagnie. Il y en a pour la tête,\nle visage, la face et le dos.
 3001902	Choisissez la tenue dans « Personnaliser », dans les\n« Options d'édition ». Elle n'apparaît dans l'aperçu\nqu'une fois réglée sur la ligne de personnalisation.
 3002001	Cette ligne place le personnage : où il est, à quelle\nhauteur et de quel côté il regarde.
 3002002	Pour déplacer un personnage, donnez-lui un point de\ndépart et un point d'arrivée. S'ils sont identiques, il\nne bougera pas.
@@ -1106,7 +1106,7 @@
 6050010	Module
 6050011	Tête
 6050012	Visage
-6050013	Poitrine
+6050013	Face
 6050014	Dos
 6050015	Réglages de personnalisation
 6050016	Boutique
@@ -1150,7 +1150,7 @@
 6070002	Objets de chambre
 6070003	Objets de tête
 6070004	Objets de visage
-6070005	Objets de poitrine
+6070005	Objets de face
 6070006	Objets de dos
 6080001	Nouveau
 6080002	 Données d'installation
@@ -1745,7 +1745,7 @@
 36000214	Éclat (oeil droit)
 36000215	Réserve
 36000216	Visage
-36000217	Poitrine
+36000217	Face
 36000218	Taille
 36000219	Tête
 36000220	Dos
@@ -2116,8 +2116,8 @@
 50000536	Nommer la disposition
 50000540	Position
 50000541	Luminosité
-50000542	Filtre de couleur
-50000543	Affichage de la date
+50000542	Filtre
+50000543	Date
 50000550	Avant
 50000551	Arrière
 50000552	Sombre
@@ -2280,10 +2280,10 @@
 50001220	Bouche de chat
 50001221	Neutre
 51000000	Luminosité
-51000001	Filtre de couleur
-51000002	Affichage de la date
+51000001	Filtre
+51000002	Date
 51000003	Format d'image
-51000004	Photos du menu XMB (TM)
+51000004	Mes images (dossier photos)
 51000005	Images 2D
 51000006	Réinitialiser le fond
 51000007	JPEG (haute qualité)
