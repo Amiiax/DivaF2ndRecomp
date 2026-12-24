@@ -551,6 +551,7 @@ name	Català
 2000007	Si se sent la veu quan\n\nfalles una nota (MISS).
 2000008	Sensibilitat de l'scratch.
 2000009	Sensibilitat del flick.
+2000010	Configura el Cross-Save.\n\n\n\nEl manual explica què es\n\ndesa i quan.
 2000011	Activa o desactiva el\n\ndesament automàtic.
 2000012	Desa els teus progressos.
 2000013	★Carrega partida

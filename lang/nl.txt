@@ -551,6 +551,7 @@ name	Nederlands
 2000007	Kies of de zang doorgaat\n\nals je in het ritmespel\n\neen noot mist (MISS).
 2000008	Gevoeligheid van de\n\nscratchbesturing.
 2000009	Gevoeligheid van de\n\nveegbesturing.
+2000010	Cross-Save instellen.\n\n\n\nWat er wanneer wordt\n\nbewaard, staat in de\n\nhandleiding.
 2000011	Automatisch opslaan\n\naan of uit.
 2000012	Sla je voortgang op.
 2000013	★Gegevens laden
@@ -2155,13 +2156,13 @@ name	Nederlands
 70010006	Haal alle nummers op HARD.
 70010007	Haal alle nummers op EXTREME.
 70010008	Haal een nummer met PERFECT.
-70010009	Haal PERFECT bij alle nummers op
-70010010	Haal PERFECT bij alle nummers op
-70010011	Haal PERFECT bij alle nummers op
+70010009	Haal PERFECT bij alle nummers
+70010010	Haal PERFECT bij alle nummers
+70010011	Haal PERFECT bij alle nummers
 70010012	Haal PERFECT bij 10 nummers op
 70010013	Haal PERFECT bij 20 nummers op
 70010014	Haal PERFECT bij 30 nummers op
-70010015	Haal PERFECT bij alle nummers op
+70010015	Haal PERFECT bij alle nummers
 70010016	Haal alle Chance Times en
 70010017	Haal alle Technical
 70010018	Haal 10 nummers in de kijker.
@@ -2244,13 +2245,13 @@ name	Nederlands
 70010097	Verdien 50 titels.
 70010098	Verdien alle titels.
 70020003	met PERFECT.
-70020009	EASY.
-70020010	NORMAL.
-70020011	HARD.
+70020009	op EASY.
+70020010	op NORMAL.
+70020011	op HARD.
 70020012	EXTREME.
 70020013	EXTREME.
 70020014	EXTREME.
-70020015	EXTREME.
+70020015	op EXTREME.
 70020016	alle nummers van het
 70020017	Zones en alle nummers van
 70020019	nummers van het ritmespel.

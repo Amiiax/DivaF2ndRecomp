@@ -552,6 +552,7 @@ letters	ĂăōȘșȚț
 2000007	Dacă vocea se aude când\n\nratezi o notă (MISS).
 2000008	Sensibilitatea la scratch.
 2000009	Sensibilitatea la flick.
+2000010	Setări Cross-Save.\n\n\n\nManualul explică ce se\n\nsalvează și când.
 2000011	Pornește sau oprește\n\nsalvarea automată.
 2000012	Îți salvează progresul.
 2000013	★Încarcă jocul

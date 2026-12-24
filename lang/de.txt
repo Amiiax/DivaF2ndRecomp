@@ -580,7 +580,7 @@ name	Deutsch
 6010055	Rhythmusspiel
 6010056	Hauptmenü
 6010057	Untertitel-Optionen
-6010058	Japanisch (Romaji)
+6010058	Romaji
 6020000	Mikus Zimmer
 6020001	Rins Zimmer
 6020002	Lens Zimmer
@@ -1471,109 +1471,109 @@ name	Deutsch
 70000096	Hey, du hast gewonnen!
 70000097	Ruhm
 70000098	Meister der Titel
-70010016	Schaffe die Chance Time und alle
-70010017	Schaffe alle Technical Zones in
-70010019	Sieh dir die Videos aller Songs an.
+70010016	Schaffe die Chance Time und
+70010017	Schaffe alle Technical Zones
+70010019	Sieh dir die Videos aller
 70010026	Schaffe 100 Songs mit Kaito.
 70010027	Schaffe 100 Songs mit Meiko.
 70010028	Setze jede Figur einmal im
-70010030	Spiele 500-mal das Rhythmusspiel.
+70010030	Spiele 500-mal das
 70010031	Schaffe es mit nur 1 SAFE.
 70010032	39-mal mit nur 1 SAFE.
-70010033	Schaffe einen Song mit einem SAFE
-70010035	Spiele mit drei Challenge-Items auf
-70010036	Schaffe alle Songs mit Stealthy
-70010037	Schaffe alle Songs mit Chaos Storm.
-70010038	Schaffe alle Songs mit Overclocker.
+70010033	Schaffe einen Song mit einem
+70010035	Spiele mit drei
+70010036	Schaffe alle Songs mit
+70010037	Schaffe alle Songs mit Chaos
+70010038	Schaffe alle Songs mit
 70010039	Schaffe alle Songs mit Cool
 70010040	Schaffe alle Songs mit
-70010041	Schalte alles auf dem Bildschirm
-70010046	Bringe die Zuneigung von Hatsune
-70010047	Bringe die Zuneigung von Kagamine
-70010048	Bringe die Zuneigung von Kagamine
-70010049	Bringe die Zuneigung von Megurine
-70010050	Bringe die Zuneigung von Kaito aufs
-70010051	Bringe die Zuneigung von Meiko aufs
-70010052	Löse beim Berühren einer Figur das
+70010041	Schalte im Bildschirm der
+70010046	Bringe die Zuneigung von
+70010047	Bringe die Zuneigung von
+70010048	Bringe die Zuneigung von
+70010049	Bringe die Zuneigung von
+70010050	Bringe die Zuneigung von Kaito
+70010051	Bringe die Zuneigung von Meiko
+70010052	Löse beim Berühren einer Figur
 70010053	Heitere eine Figur mit der
 70010055	Schaffe Patty Cake.
 70010056	Schaffe Patty Cake ohne einen
-70010058	Wechsle insgesamt 10-mal das Modul.
-70010060	Benutze die Küchenuhr mindestens 3
-70010061	Benutze den Wecker und schalte den
-70010062	Ändere die Musik im Zimmer mit der
-70010064	Zeige ein Bild aus der Galerie auf
-70010065	Hole 3 900 000 Punkte oder mehr im
+70010058	Wechsle insgesamt 10-mal das
+70010060	Benutze die Küchenuhr
+70010061	Benutze den Wecker und schalte
+70010062	Ändere die Musik im Zimmer mit
+70010064	Zeige ein Bild aus der Galerie
+70010065	Hole 3 900 000 Punkte oder
 70010070	Lade ein Edit aus der Edit-
-70010071	Füge deiner Profilliste 10 Einträge
-70010072	Hole dir alle Module von Hatsune
-70010073	Hole dir alle Module von Kagamine
-70010074	Hole dir alle Module von Kagamine
-70010075	Hole dir alle Module von Megurine
-70010079	Sammle 51 Gegenstände zum Anpassen.
+70010071	Füge deiner Profilliste 10
+70010072	Hole dir alle Module von
+70010073	Hole dir alle Module von
+70010074	Hole dir alle Module von
+70010075	Hole dir alle Module von
+70010079	Sammle 51 Gegenstände zum
 70010082	Sammle alle Gegenstände zum
 70010089	Sammle alle Illustrationen der
 70010090	Sammle insgesamt 100 000 Diva
-70010091	Sammle insgesamt 1 000 000 Diva
-70010092	Sammle insgesamt 10 000 000 Diva
-70010093	Sammle insgesamt 99 999 999 Diva
+70010091	Sammle insgesamt 1 000 000
+70010092	Sammle insgesamt 10 000 000
+70010093	Sammle insgesamt 99 999 999
 70010094	Spiele insgesamt mehr als 24
 70010095	Spiele insgesamt mehr als 100
-70020016	Songs im Rhythmusspiel.
-70020017	allen Songs.
-70020019	 
+70020016	alle Songs im Rhythmusspiel.
+70020017	in allen Songs.
+70020019	Songs an.
 70020026	 
 70020027	 
 70020028	Rhythmusspiel ein.
-70020030	 
+70020030	Rhythmusspiel.
 70020032	 
-70020033	bei der letzten Note.
-70020035	einmal.
-70020036	Target.
-70020037	 
-70020038	 
+70020033	SAFE bei der letzten Note.
+70020035	Challenge-Items auf einmal.
+70020036	Stealthy Target.
+70020037	Storm.
+70020038	Overclocker.
 70020039	Perfectionist+.
 70020040	Nanotargetter.
-70020041	der Belohnungen frei.
-70020046	Miku aufs Maximum.
-70020047	Rin aufs Maximum.
-70020048	Len aufs Maximum.
-70020049	Luka aufs Maximum.
-70020050	Maximum.
-70020051	Maximum.
-70020052	Fieber aus.
+70020041	Belohnungen alles frei.
+70020046	Hatsune Miku aufs Maximum.
+70020047	Kagamine Rin aufs Maximum.
+70020048	Kagamine Len aufs Maximum.
+70020049	Megurine Luka aufs Maximum.
+70020050	aufs Maximum.
+70020051	aufs Maximum.
+70020052	das Fieber aus.
 70020053	schlechtesten Laune auf.
 70020056	Fehler.
-70020058	 
-70020060	Minuten lang.
-70020061	Alarm aus.
-70020062	Jukebox.
-70020064	einem Monitor.
-70020065	Abspann.
+70020058	Modul.
+70020060	mindestens 3 Minuten lang.
+70020061	den Alarm aus.
+70020062	der Jukebox.
+70020064	auf einem Monitor.
+70020065	mehr im Abspann.
 70020070	Rangliste.
-70020071	hinzu.
-70020072	Miku.
-70020073	Rin.
-70020074	Len.
-70020075	Luka.
-70020079	 
+70020071	Einträge hinzu.
+70020072	Hatsune Miku.
+70020073	Kagamine Rin.
+70020074	Kagamine Len.
+70020075	Megurine Luka.
+70020079	Anpassen.
 70020082	Anpassen.
 70020089	Galerie.
 70020090	Points.
-70020091	Points.
-70020092	Points.
-70020093	Points.
+70020091	Diva Points.
+70020092	Diva Points.
+70020093	Diva Points.
 70020094	Stunden.
 70020095	Stunden.
-70030016	 
-70030017	 
+70030016	
+70030017	
 70030028	 
-70030036	 
-70030037	 
-70030038	 
+70030036	
+70030037	
+70030038	
 70030039	 
 70030040	 
-70030052	 
+70030052	
 70030070	 
 1000110	Die Systemdaten wurden gelöscht. Automatisches\nSpeichern ist aus. Um es wieder einzuschalten,\nspeichere unter "Speichern" im Menü "Other".
 1000112	Speichern fehlgeschlagen. Die drei Plätze für\nSystemdaten konnten nicht angelegt werden.
@@ -1684,6 +1684,7 @@ name	Deutsch
 1800007	Spieldaten konnten nicht installiert werden.
 1800008	Die Spieldaten sind bereits installiert.
 1800009	Die installierten Spieldaten sind beschädigt.\nDas Spiel startet ohne sie.
+2000010	Cross-Save einstellen.\n\n\n\nWas wann gespeichert wird,\n\nsteht im Handbuch.
 2000016	Gleicht die Verzögerung\n\ndes Fernsehers bei den\n\nSymbolen aus. Gilt nur\n\nfür Edit Play.
 2000033	Der Ausgleich für die\nBildverzögerung wurde berechnet.\nTriffst du alle drei Noten,\nstimmt das Timing.
 2000041	Englische Übersetzung\n\noder japanischer Text in\n\nRomaji. Manche Songs\n\nhaben keine\n\nÜbersetzung.

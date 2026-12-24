@@ -551,6 +551,7 @@ name	Svenska
 2000007	Om sången ska höras när\n\ndu missar en not (MISS).
 2000008	Hur känslig scratch är.
 2000009	Hur känslig flick är.
+2000010	Ställ in Cross-Save.\n\n\n\nManualen förklarar vad som\n\nsparas och när.
 2000011	Slå på eller av autospar.
 2000012	Spara dina framsteg.
 2000013	★Ladda sparfil

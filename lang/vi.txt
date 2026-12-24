@@ -552,6 +552,7 @@ letters	ĂăĐđĩũơƯưẠạẢảẤấầẨẩẫậắằẳẵẶặẹ
 2000007	Có nghe giọng hát khi bạn\n\ntrượt nốt (MISS) hay không.
 2000008	Độ nhạy của scratch.
 2000009	Độ nhạy của flick.
+2000010	Thiết lập Cross-Save.\n\n\n\nXem sách hướng dẫn để biết\n\nnhững gì được lưu và khi\n\nnào.
 2000011	Bật hoặc tắt tự động lưu.
 2000012	Lưu tiến trình của bạn.
 2000013	★Tải game
@@ -801,7 +802,7 @@ letters	ĂăĐđĩũơƯưẠạẢảẤấầẨẩẫậắằẳẵẶặẹ
 6010055	Game nhịp điệu
 6010056	Menu chính
 6010057	Lời bài hát
-6010058	Romaji tiếng Nhật
+6010058	Romaji
 6020000	Phòng Miku
 6020001	Phòng Rin
 6020002	Phòng Len

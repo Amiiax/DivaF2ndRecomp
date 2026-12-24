@@ -551,6 +551,7 @@ name	Dansk
 2000007	Om sangen skal høres, når\n\ndu misser en node (MISS).
 2000008	Hvor følsom scratch er.
 2000009	Hvor følsom flick er.
+2000010	Indstil Cross-Save.\n\n\n\nManualen fortæller, hvad\n\nder gemmes og hvornår.
 2000011	Slå automatisk lagring\n\ntil eller fra.
 2000012	Gem dine fremskridt.
 2000013	★Indlæs gemte data

@@ -580,7 +580,7 @@ name	Português
 6010055	Jogo de ritmo
 6010056	Menu principal
 6010057	Opções de legendas
-6010058	Japonês em romaji
+6010058	Romaji
 6020000	Quarto da Miku
 6020001	Quarto da Rin
 6020002	Quarto do Len
@@ -1471,23 +1471,23 @@ name	Português
 70000096	Ei, você ganhou!
 70000097	Fama
 70000098	Mestre dos títulos
-70010016	Acerte o Chance Time e complete
+70010016	Acerte o Chance Time e
 70010017	Complete as Technical Zones de
-70010019	Veja os vídeos de todas as músicas.
-70010026	Complete 100 músicas com Kaito.
-70010027	Complete 100 músicas com Meiko.
-70010028	Use cada personagem uma vez no jogo
-70010030	Jogue 500 vezes o jogo de ritmo.
+70010019	Veja os vídeos de todas as
+70010026	Complete 100 músicas com
+70010027	Complete 100 músicas com
+70010028	Use cada personagem uma vez no
+70010030	Jogue 500 vezes o jogo de
 70010031	Complete com um só SAFE.
 70010032	Complete 39 vezes com 1 SAFE.
-70010033	Complete uma música com um SAFE na
-70010035	Jogue com três itens de desafio de
+70010033	Complete uma música com um
+70010035	Jogue com três itens de
 70010036	Complete todas as músicas com
-70010037	Complete todas as músicas com Chaos
+70010037	Complete todas as músicas com
 70010038	Complete todas as músicas com
-70010039	Complete todas as músicas com Cool
+70010039	Complete todas as músicas com
 70010040	Complete todas as músicas com
-70010041	Desbloqueie tudo o que há na tela
+70010041	Desbloqueie tudo o que há na
 70010046	Leve ao máximo a afinidade com
 70010047	Leve ao máximo a afinidade com
 70010048	Leve ao máximo a afinidade com
@@ -1498,43 +1498,43 @@ name	Português
 70010053	Anime um personagem de péssimo
 70010055	Complete Patty Cake.
 70010056	Complete Patty Cake sem nenhum
-70010058	Troque de módulo 10 vezes no total.
-70010060	Use o timer de cozinha por pelo
+70010058	Troque de módulo 10 vezes no
+70010060	Use o timer de cozinha por
 70010061	Use o despertador e desligue o
-70010062	Troque a música de um quarto com a
-70010064	Mostre uma imagem da galeria em um
-70010065	Faça 3 900 000 pontos ou mais nos
-70010070	Baixe um Edit do ranking de Edits.
-70010071	Adicione 10 perfis à sua lista.
-70010072	Consiga todos os módulos de Hatsune
+70010062	Troque a música de um quarto
+70010064	Mostre uma imagem da galeria
+70010065	Faça 3 900 000 pontos ou mais
+70010070	Baixe um Edit do ranking de
+70010071	Adicione 10 perfis à sua
+70010072	Consiga todos os módulos de
 70010073	Consiga todos os módulos de
 70010074	Consiga todos os módulos de
 70010075	Consiga todos os módulos de
-70010079	Junte 51 itens de personalização.
+70010079	Junte 51 itens de
 70010082	Junte todos os itens de
 70010089	Junte todas as ilustrações da
-70010090	Junte 100 000 Diva Points no total.
+70010090	Junte 100 000 Diva Points no
 70010091	Junte 1 000 000 Diva Points no
-70010092	Junte 10 000 000 Diva Points no
-70010093	Junte 99 999 999 Diva Points no
-70010094	Jogue mais de 24 horas no total.
-70010095	Jogue mais de 100 horas no total.
-70020016	todas as músicas.
+70010092	Junte 10 000 000 Diva Points
+70010093	Junte 99 999 999 Diva Points
+70010094	Jogue mais de 24 horas no
+70010095	Jogue mais de 100 horas no
+70020016	complete todas as músicas.
 70020017	todas as músicas.
-70020019	 
-70020026	 
-70020027	 
-70020028	de ritmo.
-70020030	 
+70020019	músicas.
+70020026	Kaito.
+70020027	Meiko.
+70020028	jogo de ritmo.
+70020030	ritmo.
 70020032	 
-70020033	última nota.
-70020035	uma vez.
+70020033	SAFE na última nota.
+70020035	desafio de uma vez.
 70020036	Stealthy Target.
-70020037	Storm.
+70020037	Chaos Storm.
 70020038	Overclocker.
-70020039	Perfectionist+.
+70020039	Cool Perfectionist+.
 70020040	Nanotargetter.
-70020041	de desbloqueios.
+70020041	tela de desbloqueios.
 70020046	Hatsune Miku.
 70020047	Kagamine Rin.
 70020048	Kagamine Len.
@@ -1544,37 +1544,37 @@ name	Português
 70020052	personagem.
 70020053	humor.
 70020056	erro.
-70020058	 
-70020060	menos 3 minutos.
+70020058	total.
+70020060	pelo menos 3 minutos.
 70020061	alarme.
-70020062	jukebox.
-70020064	monitor.
-70020065	créditos finais.
-70020070	 
-70020071	 
-70020072	Miku.
+70020062	com a jukebox.
+70020064	em um monitor.
+70020065	nos créditos finais.
+70020070	Edits.
+70020071	lista.
+70020072	Hatsune Miku.
 70020073	Kagamine Rin.
 70020074	Kagamine Len.
 70020075	Megurine Luka.
-70020079	 
+70020079	personalização.
 70020082	personalização.
 70020089	galeria.
-70020090	 
+70020090	total.
 70020091	total.
-70020092	total.
-70020093	total.
-70020094	 
-70020095	 
-70030016	 
+70020092	no total.
+70020093	no total.
+70020094	total.
+70020095	total.
+70030016	
 70030017	 
-70030028	 
+70030028	
 70030036	 
-70030037	 
+70030037	
 70030038	 
-70030039	 
+70030039	
 70030040	 
 70030052	 
-70030070	 
+70030070	
 1000110	Os dados do sistema foram apagados. O salvamento\nautomático está desligado. Para ligá-lo de novo, salve\nem "Salvar", no menu "Other".
 1000112	Falha ao salvar. Não foi possível criar os três\nespaços de dados do sistema.
 1000114	Faixa não encontrada. Ela foi removida da lista.
@@ -1684,6 +1684,7 @@ name	Português
 1800007	Não foi possível instalar os dados do jogo.
 1800008	Os dados do jogo já estão instalados.
 1800009	Os dados instalados estão corrompidos.\nO jogo vai começar sem eles.
+2000010	Configura o Cross-Save.\n\n\n\nO manual explica o que é\n\nsalvo e quando.
 2000016	Ajusta o tempo dos\n\nícones para compensar o\n\natraso da TV. Só vale\n\npara o Edit Play.
 2000033	O ajuste para o atraso da\ntela foi calculado.\nSe você acertar as três notas,\no tempo está certo.
 2000041	Escolha entre a tradução\n\nem inglês e a letra em\n\njaponês romanizado.\n\nAlgumas músicas não têm\n\ntradução.

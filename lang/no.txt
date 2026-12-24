@@ -551,6 +551,7 @@ name	Norsk
 2000007	Om sangen skal høres når du\n\nbommer på en note (MISS).
 2000008	Hvor følsom scratch er.
 2000009	Hvor følsom flick er.
+2000010	Still inn Cross-Save.\n\n\n\nManualen forklarer hva som\n\nlagres, og når.
 2000011	Slå automatisk\n\nlagring av eller på.
 2000012	Lagre fremgangen din.
 2000013	★Last inn lagring

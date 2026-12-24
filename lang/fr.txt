@@ -2622,43 +2622,43 @@ letters	Œœ
 70010001	Terminer le tutoriel.
 70010002	Terminer le tutoriel EXTREME.
 70010003	Terminer le tutoriel EXTREME
-70010004	Réussir toutes les chansons en EASY.
-70010005	Réussir toutes les chansons en NORMAL.
-70010006	Réussir toutes les chansons en HARD.
-70010007	Réussir toutes les chansons en EXTREME.
-70010008	Réussir une chanson avec un PERFECT.
-70010009	PERFECT sur toutes les chansons en
-70010010	PERFECT sur toutes les chansons en
-70010011	PERFECT sur toutes les chansons en
+70010004	Tout réussir en EASY.
+70010005	Tout réussir en NORMAL.
+70010006	Tout réussir en HARD.
+70010007	Tout réussir en EXTREME.
+70010008	Obtenir un PERFECT.
+70010009	PERFECT sur toutes les
+70010010	PERFECT sur toutes les
+70010011	PERFECT sur toutes les
 70010012	PERFECT sur 10 chansons en
 70010013	PERFECT sur 20 chansons en
 70010014	PERFECT sur 30 chansons en
-70010015	PERFECT sur toutes les chansons en
+70010015	PERFECT sur toutes les
 70010016	Réussir le Chance Time de
 70010017	Réussir toutes les Technical
-70010018	Réussir 10 chansons à l'honneur.
+70010018	Réussir 10 chansons à
 70010019	Regarder les clips de toutes
 70010020	Faire votre premier DROP×OUT.
 70010021	Faire votre premier SO CLOSE.
-70010022	Réussir 100 chansons avec Hatsune
+70010022	Réussir 100 chansons avec
 70010023	Réussir 100 chansons avec
 70010024	Réussir 100 chansons avec
 70010025	Réussir 100 chansons avec
-70010026	Réussir 100 chansons avec Kaito.
-70010027	Réussir 100 chansons avec Meiko.
-70010028	Utiliser chaque personnage une fois
-70010029	Jouer une fois avec chaque module.
+70010026	Réussir 100 chansons avec
+70010027	Réussir 100 chansons avec
+70010028	Utiliser chaque personnage une
+70010029	Jouer une fois avec chaque
 70010030	Jouer au jeu de rythme 500
 70010031	Réussir avec un seul SAFE.
-70010032	Réussir 39 fois avec un seul SAFE.
-70010033	Réussir une chanson avec un SAFE
-70010034	Obtenir exactement 39 de l'un des
+70010032	Réussir 39 fois avec un seul
+70010033	Réussir une chanson, avec SAFE
+70010034	Obtenir exactement 39 COOL,
 70010035	Jouer une chanson avec trois
-70010036	Réussir toutes les chansons avec
-70010037	Réussir toutes les chansons avec
-70010038	Réussir toutes les chansons avec
-70010039	Réussir toutes les chansons avec
-70010040	Réussir toutes les chansons avec
+70010036	Réussir toutes les chansons
+70010037	Réussir toutes les chansons
+70010038	Réussir toutes les chansons
+70010039	Réussir toutes les chansons
+70010040	Réussir toutes les chansons
 70010041	Débloquer tout ce qui figure
 70010042	Jouer 10 fois à des Edits.
 70010043	Regarder 10 clips d'Edit Play.
@@ -2672,20 +2672,20 @@ letters	Œœ
 70010051	Atteindre l'affinité maximale
 70010052	Déclencher le mode Fever en
 70010053	Redonner le sourire à un perso
-70010054	Exaucer 10 demandes de personnages.
+70010054	Exaucer 10 demandes de
 70010055	Réussir Patty Cake.
 70010056	Réussir Patty Cake sans une
 70010057	Réaménager 50 fois au total.
 70010058	Changer de module 10 fois
 70010059	Offrir 50 cadeaux au total.
-70010060	Utiliser le minuteur pendant au
+70010060	Utiliser le minuteur pendant
 70010061	Utiliser le réveil et éteindre
-70010062	Changer la musique d'une chambre
+70010062	Changer la musique d'une
 70010063	Regarder un clip à la télé.
-70010064	Afficher une image sur un écran
+70010064	Afficher une image sur un
 70010065	Marquer 3 900 000 points ou
 70010066	Créer un Edit.
-70010067	Passer 100 heures en mode Edit.
+70010067	Passer 100 heures en mode
 70010068	Voir tous les concerts en mode
 70010069	Prendre 10 photos en mode
 70010070	Télécharger un Edit depuis le
@@ -2694,20 +2694,20 @@ letters	Œœ
 70010073	Obtenir tous les modules de
 70010074	Obtenir tous les modules de
 70010075	Obtenir tous les modules de
-70010076	Obtenir tous les modules de Kaito.
-70010077	Obtenir tous les modules de Meiko.
+70010076	Obtenir tous les modules de
+70010077	Obtenir tous les modules de
 70010078	Réunir 87 modules.
 70010079	Réunir 51 éléments de
 70010080	Réunir 23 skins.
 70010081	Réunir tous les modules.
 70010082	Réunir tous les éléments de
 70010083	Réunir tous les skins.
-70010084	Réunir tous les thèmes de chambre.
+70010084	Réunir tous les thèmes de
 70010085	Réunir tous les meubles.
-70010086	Réunir tous les objets à placer.
+70010086	Réunir tous les objets à
 70010087	Réunir tous les cadeaux.
-70010088	Voir tous les événements de la DIVA Room.
-70010089	Réunir toutes les illustrations de
+70010088	Voir tous les événements de la
+70010089	Réunir toutes les images de la
 70010090	Réunir 100 000 Diva Points
 70010091	Réunir 1 000 000 Diva Points
 70010092	Réunir 10 000 000 Diva Points
@@ -2719,35 +2719,35 @@ letters	Œœ
 70010098	Obtenir tous les titres.
 70020002	
 70020003	avec un PERFECT.
-70020009	EASY.
-70020010	NORMAL.
-70020011	HARD.
+70020009	chansons en EASY.
+70020010	chansons en NORMAL.
+70020011	chansons en HARD.
 70020012	EXTREME.
 70020013	EXTREME.
 70020014	EXTREME.
-70020015	EXTREME.
+70020015	chansons en EXTREME.
 70020016	toutes les chansons
 70020017	Zones de toutes les
-70020018	
+70020018	l'honneur.
 70020019	les chansons du jeu de rythme.
-70020022	Miku.
+70020022	Hatsune Miku.
 70020023	Kagamine Rin.
 70020024	Kagamine Len.
 70020025	Megurine Luka.
-70020026	
-70020027	
-70020028	dans le jeu de rythme.
-70020029	
+70020026	Kaito.
+70020027	Meiko.
+70020028	fois dans le jeu de rythme.
+70020029	module.
 70020030	fois.
-70020032	
+70020032	SAFE.
 70020033	sur la toute dernière note.
-70020034	COOL/GOOD/SAFE/BAD/MISS dans
+70020034	GOOD, SAFE, BAD ou MISS dans
 70020035	objets de défi à la fois.
-70020036	Stealthy Target.
-70020037	Chaos Storm.
-70020038	Overclocker.
-70020039	Cool Perfectionist+.
-70020040	Nanotargetter.
+70020036	avec Stealthy Target.
+70020037	avec Chaos Storm.
+70020038	avec Overclocker.
+70020039	avec Cool Perfectionist+.
+70020040	avec Nanotargetter.
 70020041	dans l'écran des déblocages.
 70020042	
 70020043	
@@ -2761,17 +2761,17 @@ letters	Œœ
 70020051	avec Meiko.
 70020052	communiquant avec un
 70020053	d'humeur massacrante.
-70020054	
+70020054	personnages.
 70020056	seule erreur.
 70020057	
 70020058	au total.
 70020059	
-70020060	moins 3 minutes.
+70020060	au moins 3 minutes.
 70020061	l'alarme.
-70020062	avec le juke-box.
-70020064	avec la Galerie d'art.
+70020062	chambre avec le juke-box.
+70020064	écran avec la Galerie d'art.
 70020065	plus pendant le générique.
-70020067	
+70020067	Edit.
 70020068	AR Live.
 70020069	Portrait.
 70020070	Classement des Edits.
@@ -2780,20 +2780,20 @@ letters	Œœ
 70020073	Kagamine Rin.
 70020074	Kagamine Len.
 70020075	Megurine Luka.
-70020076	
-70020077	
+70020076	Kaito.
+70020077	Meiko.
 70020078	
 70020079	personnalisation.
 70020080	
 70020081	
 70020082	personnalisation.
 70020083	
-70020084	
+70020084	chambre.
 70020085	
-70020086	
+70020086	placer.
 70020087	
-70020088	
-70020089	la Galerie d'art.
+70020088	DIVA Room.
+70020089	Galerie d'art.
 70020090	au total.
 70020091	au total.
 70020092	au total.
@@ -2803,7 +2803,7 @@ letters	Œœ
 70030016	du jeu de rythme.
 70030017	chansons du jeu de rythme.
 70030028	
-70030034	les résultats d'une chanson.
+70030034	une chanson.
 70030036	
 70030037	
 70030038	

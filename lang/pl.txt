@@ -552,6 +552,7 @@ letters	ĄąĆćĘęŁłńōŚśŹźŻż
 2000007	Czy wokal ma brzmieć,\n\ngdy nie trafisz nuty\n\n(MISS).
 2000008	Czułość sterowania\n\nskreczem.
 2000009	Czułość sterowania\n\nruchem.
+2000010	Ustawienia Cross-Save.\n\n\n\nCo i kiedy jest zapisywane,\n\nprzeczytasz w instrukcji.
 2000011	Włącz lub wyłącz\n\nautomatyczny zapis.
 2000012	Zapisz postępy.
 2000013	★Wczytaj zapis

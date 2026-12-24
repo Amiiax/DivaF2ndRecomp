@@ -552,6 +552,7 @@ letters	ČčĎďĚěňŘřŠšťŮůŽž
 2000007	Zda je slyšet zpěv, když\n\nnotu minete (MISS).
 2000008	Citlivost scratche.
 2000009	Citlivost flicku.
+2000010	Nastavení Cross-Save.\n\n\n\nCo a kdy se ukládá, najdete\n\nv příručce.
 2000011	Zapne nebo vypne\n\nautomatické ukládání.
 2000012	Uloží váš postup.
 2000013	★Načíst hru

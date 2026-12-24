@@ -551,6 +551,7 @@ name	Suomi
 2000007	Kuuluuko laulu, kun\n\nnuotti menee ohi (MISS).
 2000008	Scratchin herkkyys.
 2000009	Flickin herkkyys.
+2000010	Cross-Save-asetukset.\n\n\n\nOhjekirja kertoo, mitä\n\ntallennetaan ja milloin.
 2000011	Automaattitallennus\n\npäälle tai pois.
 2000012	Tallenna edistymisesi.
 2000013	★Lataa tallennus

@@ -552,6 +552,7 @@ letters	ĞğİıŞş
 2000007	Nota kaçırınca (MISS)\n\nvokal duyulsun mu?
 2000008	Scratch hassasiyeti.
 2000009	Flick hassasiyeti.
+2000010	Cross-Save ayarları.\n\n\n\nNeyin ne zaman kaydedildiği\n\nkılavuzda yazıyor.
 2000011	Otomatik kaydı\n\naçar veya kapatır.
 2000012	İlerlemeni kaydeder.
 2000013	★Oyunu yükle

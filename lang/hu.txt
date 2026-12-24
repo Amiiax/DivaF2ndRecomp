@@ -552,6 +552,7 @@ letters	Őőű
 2000007	Szóljon-e az ének, ha\n\nelvéted a hangot (MISS).
 2000008	A scratch érzékenysége.
 2000009	A flick érzékenysége.
+2000010	A Cross-Save beállítása.\n\n\n\nA kézikönyv leírja, mit és\n\nmikor ment a játék.
 2000011	Automatikus mentés\n\nbe- és kikapcsolása.
 2000012	Elmenti az állásodat.
 2000013	★Állás betöltése

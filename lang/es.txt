@@ -580,7 +580,7 @@ name	Español
 6010055	Juego de ritmo
 6010056	Menú principal
 6010057	Opciones de subtítulos
-6010058	Japonés en romaji
+6010058	Romaji
 6020000	Sala de Miku
 6020001	Sala de Rin
 6020002	Sala de Len
@@ -1471,21 +1471,21 @@ name	Español
 70000096	¡Oye, has ganado!
 70000097	Renombre
 70000098	Todos los títulos
-70010016	Completa el Chance Time y supera
-70010017	Completa las Technical Zones de
+70010016	Completa el Chance Time y
+70010017	Completa las Technical Zones
 70010019	Mira los vídeos de todas las
 70010026	Supera 100 veces con Kaito.
 70010027	Supera 100 veces con Meiko.
-70010028	Usa una vez a cada personaje en el
-70010030	Juega 500 veces al juego de ritmo.
+70010028	Usa una vez a cada personaje
+70010030	Juega 500 veces al juego de
 70010031	Supera con un solo SAFE.
 70010032	Supera 39 veces con 1 SAFE.
-70010033	Supera una canción con un SAFE en
-70010035	Juega con tres objetos de desafío a
+70010033	Supera una canción con un SAFE
+70010035	Juega con tres objetos de
 70010036	Supera todas las canciones con
 70010037	Supera todas las canciones con
 70010038	Supera todas las canciones con
-70010039	Supera todas las canciones con Cool
+70010039	Supera todas las canciones con
 70010040	Supera todas las canciones con
 70010041	Consigue todo lo que hay en la
 70010046	Sube al máximo la afinidad con
@@ -1495,15 +1495,15 @@ name	Español
 70010050	Sube al máximo la afinidad con
 70010051	Sube al máximo la afinidad con
 70010052	Activa la fiebre al tocar a un
-70010053	Anima a un personaje que está de
+70010053	Anima a un personaje que está
 70010055	Supera Patty Cake.
-70010056	Supera Patty Cake sin ningún fallo.
-70010058	Cambia de módulo 10 veces en total.
+70010056	Supera Patty Cake sin ningún
+70010058	Cambia de módulo 10 veces en
 70010060	Usa el temporizador de cocina
 70010061	Usa el despertador y apaga la
-70010062	Cambia la música de una sala con la
-70010064	Pon una imagen de la galería en un
-70010065	Consigue 3 900 000 puntos o más en
+70010062	Cambia la música de una sala
+70010064	Pon una imagen de la galería
+70010065	Consigue 3 900 000 puntos o
 70010070	Descarga un Edit de la
 70010071	Añade 10 perfiles a tu lista.
 70010072	Consigue todos los módulos de
@@ -1512,27 +1512,27 @@ name	Español
 70010075	Consigue todos los módulos de
 70010079	Reúne 51 objetos de
 70010082	Reúne todos los objetos de
-70010089	Reúne todas las ilustraciones de la
-70010090	Reúne 100 000 Diva Points en total.
+70010089	Reúne todas las ilustraciones
+70010090	Reúne 100 000 Diva Points en
 70010091	Reúne 1 000 000 Diva Points en
-70010092	Reúne 10 000 000 Diva Points en
-70010093	Reúne 99 999 999 Diva Points en
-70010094	Juega más de 24 horas en total.
-70010095	Juega más de 100 horas en total.
-70020016	todas las canciones.
-70020017	todas las canciones.
+70010092	Reúne 10 000 000 Diva Points
+70010093	Reúne 99 999 999 Diva Points
+70010094	Juega más de 24 horas en
+70010095	Juega más de 100 horas en
+70020016	supera todas las canciones.
+70020017	de todas las canciones.
 70020019	canciones.
 70020026	 
 70020027	 
-70020028	juego de ritmo.
-70020030	 
+70020028	en el juego de ritmo.
+70020030	ritmo.
 70020032	 
-70020033	la última nota.
-70020035	la vez.
+70020033	en la última nota.
+70020035	desafío a la vez.
 70020036	Stealthy Target.
 70020037	Chaos Storm.
 70020038	Overclocker.
-70020039	Perfectionist+.
+70020039	Cool Perfectionist+.
 70020040	Nanotargetter.
 70020041	pantalla de desbloqueos.
 70020046	Hatsune Miku.
@@ -1542,14 +1542,14 @@ name	Español
 70020050	Kaito.
 70020051	Meiko.
 70020052	personaje.
-70020053	pésimo humor.
-70020056	 
-70020058	 
+70020053	de pésimo humor.
+70020056	fallo.
+70020058	total.
 70020060	durante al menos 3 minutos.
 70020061	alarma.
-70020062	gramola.
-70020064	monitor.
-70020065	los créditos finales.
+70020062	con la gramola.
+70020064	en un monitor.
+70020065	más en los créditos finales.
 70020070	clasificación de Edits.
 70020071	 
 70020072	Hatsune Miku.
@@ -1558,20 +1558,20 @@ name	Español
 70020075	Megurine Luka.
 70020079	personalización.
 70020082	personalización.
-70020089	galería.
-70020090	 
+70020089	de la galería.
+70020090	total.
 70020091	total.
-70020092	total.
-70020093	total.
-70020094	 
-70020095	 
-70030016	 
-70030017	 
-70030028	 
+70020092	en total.
+70020093	en total.
+70020094	total.
+70020095	total.
+70030016	
+70030017	
+70030028	
 70030036	 
 70030037	 
 70030038	 
-70030039	 
+70030039	
 70030040	 
 70030052	 
 70030070	 
@@ -1684,6 +1684,7 @@ name	Español
 1800007	No se han podido instalar los datos del juego.
 1800008	Los datos del juego ya están instalados.
 1800009	Los datos instalados están dañados.\nEl juego empezará sin usarlos.
+2000010	Configura el Cross-Save.\n\n\n\nEl manual explica qué se\n\nguarda y cuándo.
 2000016	Ajusta el momento de los\n\niconos para compensar el\n\nretraso de la tele. Solo\n\nafecta a Edit Play.
 2000033	Se ha calculado el ajuste para el\nretraso de la pantalla.\nSi aciertas las tres notas,\nel ajuste es correcto.
 2000041	Elige entre la traducción\n\nal inglés y la letra\n\njaponesa en romaji. Hay\n\ncanciones que no tienen\n\ntraducción.

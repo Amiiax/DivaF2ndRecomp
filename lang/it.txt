@@ -580,7 +580,7 @@ name	Italiano
 6010055	Gioco musicale
 6010056	Menu principale
 6010057	Opzioni sottotitoli
-6010058	Giapponese in romaji
+6010058	Romaji
 6020000	Stanza di Miku
 6020001	Stanza di Rin
 6020002	Stanza di Len
@@ -1471,110 +1471,110 @@ name	Italiano
 70000096	Ehi, hai vinto!
 70000097	Fama
 70000098	Maestro dei titoli
-70010016	Riesci nel Chance Time e completa
-70010017	Completa le Technical Zone di tutte
-70010019	Guarda i video di tutte le canzoni.
-70010026	Completa 100 canzoni con Kaito.
-70010027	Completa 100 canzoni con Meiko.
-70010028	Usa una volta ogni personaggio nel
-70010030	Gioca 500 volte al gioco musicale.
+70010016	Riesci nel Chance Time e
+70010017	Completa le Technical Zone di
+70010019	Guarda i video di tutte le
+70010026	Completa 100 canzoni con
+70010027	Completa 100 canzoni con
+70010028	Usa una volta ogni personaggio
+70010030	Gioca 500 volte al gioco
 70010031	Completa con un solo SAFE.
 70010032	Completa 39 volte con 1 SAFE.
-70010033	Completa una canzone con un SAFE
+70010033	Completa una canzone con un
 70010035	Gioca con tre oggetti sfida
 70010036	Completa tutte le canzoni con
-70010037	Completa tutte le canzoni con Chaos
+70010037	Completa tutte le canzoni con
 70010038	Completa tutte le canzoni con
-70010039	Completa tutte le canzoni con Cool
+70010039	Completa tutte le canzoni con
 70010040	Completa tutte le canzoni con
-70010041	Sblocca tutto quello che c'è nella
-70010046	Porta al massimo l'affinità con
-70010047	Porta al massimo l'affinità con
-70010048	Porta al massimo l'affinità con
-70010049	Porta al massimo l'affinità con
-70010050	Porta al massimo l'affinità con
-70010051	Porta al massimo l'affinità con
+70010041	Sblocca tutto nella schermata
+70010046	Porta al massimo l'affinità
+70010047	Porta al massimo l'affinità
+70010048	Porta al massimo l'affinità
+70010049	Porta al massimo l'affinità
+70010050	Porta al massimo l'affinità
+70010051	Porta al massimo l'affinità
 70010052	Attiva la febbre toccando un
-70010053	Tira su un personaggio di pessimo
+70010053	Tira su un personaggio di
 70010055	Completa Patty Cake.
-70010056	Completa Patty Cake senza nessun
-70010058	Cambia modulo 10 volte in tutto.
-70010060	Usa il timer da cucina per almeno 3
-70010061	Usa la sveglia e spegni l'allarme.
-70010062	Cambia la musica di una stanza con
-70010064	Mostra un'immagine della galleria
+70010056	Completa Patty Cake senza
+70010058	Cambia modulo 10 volte in
+70010060	Usa il timer da cucina per
+70010061	Usa la sveglia e spegni
+70010062	Cambia la musica di una stanza
+70010064	Mostra un'immagine della
 70010065	Fai almeno 3 900 000 punti nei
-70010070	Scarica un Edit dalla classifica
-70010071	Aggiungi 10 profili al tuo elenco.
-70010072	Ottieni tutti i moduli di Hatsune
-70010073	Ottieni tutti i moduli di Kagamine
-70010074	Ottieni tutti i moduli di Kagamine
-70010075	Ottieni tutti i moduli di Megurine
+70010070	Scarica un Edit dalla
+70010071	Aggiungi 10 profili al tuo
+70010072	Ottieni tutti i moduli di
+70010073	Ottieni tutti i moduli di
+70010074	Ottieni tutti i moduli di
+70010075	Ottieni tutti i moduli di
 70010079	Raccogli 51 oggetti di
 70010082	Raccogli tutti gli oggetti di
-70010089	Raccogli tutte le illustrazioni
-70010090	Raccogli 100 000 Diva Points in
-70010091	Raccogli 1 000 000 Diva Points in
-70010092	Raccogli 10 000 000 Diva Points in
-70010093	Raccogli 99 999 999 Diva Points in
-70010094	Gioca per più di 24 ore in tutto.
-70010095	Gioca per più di 100 ore in tutto.
-70020016	tutte le canzoni.
-70020017	le canzoni.
-70020019	 
-70020026	 
-70020027	 
-70020028	gioco musicale.
-70020030	 
+70010089	Raccogli tutte le
+70010090	Raccogli 100 000 Diva Points
+70010091	Raccogli 1 000 000 Diva Points
+70010092	Raccogli 10 000 000 Diva
+70010093	Raccogli 99 999 999 Diva
+70010094	Gioca per più di 24 ore in
+70010095	Gioca per più di 100 ore in
+70020016	completa tutte le canzoni.
+70020017	tutte le canzoni.
+70020019	canzoni.
+70020026	Kaito.
+70020027	Meiko.
+70020028	nel gioco musicale.
+70020030	musicale.
 70020032	 
-70020033	sull'ultima nota.
+70020033	SAFE sull'ultima nota.
 70020035	insieme.
 70020036	Stealthy Target.
-70020037	Storm.
+70020037	Chaos Storm.
 70020038	Overclocker.
-70020039	Perfectionist+.
+70020039	Cool Perfectionist+.
 70020040	Nanotargetter.
-70020041	schermata degli sblocchi.
-70020046	Hatsune Miku.
-70020047	Kagamine Rin.
-70020048	Kagamine Len.
-70020049	Megurine Luka.
-70020050	Kaito.
-70020051	Meiko.
+70020041	degli sblocchi.
+70020046	con Hatsune Miku.
+70020047	con Kagamine Rin.
+70020048	con Kagamine Len.
+70020049	con Megurine Luka.
+70020050	con Kaito.
+70020051	con Meiko.
 70020052	personaggio.
-70020053	umore.
-70020056	errore.
-70020058	 
-70020060	minuti.
-70020061	 
-70020062	il jukebox.
-70020064	su un monitor.
+70020053	pessimo umore.
+70020056	nessun errore.
+70020058	tutto.
+70020060	almeno 3 minuti.
+70020061	l'allarme.
+70020062	con il jukebox.
+70020064	galleria su un monitor.
 70020065	titoli di coda.
-70020070	degli Edit.
-70020071	 
-70020072	Miku.
-70020073	Rin.
-70020074	Len.
-70020075	Luka.
+70020070	classifica degli Edit.
+70020071	elenco.
+70020072	Hatsune Miku.
+70020073	Kagamine Rin.
+70020074	Kagamine Len.
+70020075	Megurine Luka.
 70020079	personalizzazione.
 70020082	personalizzazione.
-70020089	della galleria.
-70020090	tutto.
-70020091	tutto.
-70020092	tutto.
-70020093	tutto.
-70020094	 
-70020095	 
-70030016	 
-70030017	 
-70030028	 
+70020089	illustrazioni della galleria.
+70020090	in tutto.
+70020091	in tutto.
+70020092	Points in tutto.
+70020093	Points in tutto.
+70020094	tutto.
+70020095	tutto.
+70030016	
+70030017	
+70030028	
 70030036	 
-70030037	 
+70030037	
 70030038	 
-70030039	 
+70030039	
 70030040	 
 70030052	 
-70030070	 
+70030070	
 1000110	I dati di sistema sono stati eliminati. Il salvataggio\nautomatico è disattivato. Per riattivarlo, salva da\n"Salva" nel menu "Other".
 1000112	Salvataggio non riuscito. Impossibile creare i tre\nspazi per i dati di sistema.
 1000114	Brano non trovato. È stato tolto dall'elenco.
@@ -1684,6 +1684,7 @@ name	Italiano
 1800007	Impossibile installare i dati di gioco.
 1800008	I dati di gioco sono già installati.
 1800009	I dati installati sono danneggiati.\nIl gioco partirà senza usarli.
+2000010	Impostazioni Cross-Save.\n\n\n\nIl manuale spiega cosa\n\nviene salvato e quando.
 2000016	Regola il tempo delle\n\nicone per compensare il\n\nritardo della TV. Vale\n\nsolo per Edit Play.
 2000033	La regolazione per il ritardo\ndello schermo è stata calcolata.\nSe colpisci tutte e tre le note,\nil tempo è giusto.
 2000041	Scegli tra la traduzione\n\nin inglese e il testo\n\ngiapponese in romaji.\n\nAlcune canzoni non hanno\n\nla traduzione.

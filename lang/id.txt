@@ -551,6 +551,7 @@ name	Bahasa Indonesia
 2000007	Apakah vokal tetap\n\nterdengar saat not meleset\n\n(MISS).
 2000008	Sensitivitas scratch.
 2000009	Sensitivitas flick.
+2000010	Atur Cross-Save.\n\n\n\nLihat buku panduan untuk\n\ntahu apa yang disimpan dan\n\nkapan.
 2000011	Nyalakan atau matikan\n\nsimpan otomatis.
 2000012	Simpan progres.
 2000013	★Muat data
