@@ -1327,7 +1327,7 @@ letters	Œœ
 30000090	Tous les fondus
 30000091	Fondu entrant
 30000092	Fondu sortant
-30001000	Garder les placements et revenir
+30001000	Garder et revenir
 30001001	Ligne basse (gauche → droite)
 30001002	Ligne basse (droite → gauche)
 30001003	Ligne haute (gauche → droite)
@@ -1390,7 +1390,7 @@ letters	Œœ
 30003015	Nombre maximum de \nrepères atteint.
 30003016	Placez un repère avec .
 30003017	Appuyez sur  pour revenir.
-30003018	Appuyez sur  pour créer une miniature.
+30003018	 pour créer une miniature.
 31000000	Réglages de boucle
 31000001	Déplacer
 31000002	Copier
@@ -1487,10 +1487,10 @@ letters	Œœ
 33000025	Cibles : insérer : triolets
 34000000	Démarrer du début
 34000001	Essai
-34000002	Démarrer à la mesure précédente
+34000002	À la mesure précédente
 34000003	Regarder
 34000004	Regarder depuis le début
-34000005	Regarder depuis la mesure précédente
+34000005	À la mesure précédente
 34000006	Charger
 34000007	Sauvegarder
 34000008	Importer des données musicales
@@ -1517,14 +1517,14 @@ letters	Œœ
 34000029	Son du scratch
 34000030	Son du stick
 34000031	Faites un essai de votre Edit.
-34000032	Choisissez « Démarrer à la mesure
-34000033	précédente » pour la reprendre.
+34000032	« À la mesure précédente » pour
+34000033	reprendre une mesure plus tôt.
 34000035	Appuyez sur SELECT pour afficher
 34000036	ou masquer le temps/la mesure.
 34000037	Regardez votre Edit en action.
-34000038	Choisissez « Regarder depuis la
-34000039	mesure précédente » pour reprendre
-34000040	à la mesure précédente.
+34000038	« À la mesure précédente » pour
+34000039	reprendre une mesure plus tôt.
+34000040	
 34000041	Appuyez sur SELECT pour afficher
 34000042	ou masquer le temps/la mesure.
 34000043	Choisissez les éléments affichés
@@ -1538,11 +1538,11 @@ letters	Œœ
 34000051	Importer des données musicales
 34000052	Importe les cibles et autres
 34000053	placements d'un autre Edit.
-34000054	(Après un import de données musicales,
+34000054	(Après un import de musique,
 34000055	« Annuler » ne permettra plus de
 34000056	revenir à votre Edit d'origine)
 34000057	Mot de passe
-34000058	Voir/réinitialiser votre mot de passe.
+34000058	Voir ou changer le mot de passe.
 34000059	Infos du morceau
 34000060	Nom du morceau
 34000061	Infos du créateur

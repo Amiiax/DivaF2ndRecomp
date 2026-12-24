@@ -2239,7 +2239,7 @@ cstm_skin.26.name	Pierretta (circo)
 30000088	Impostazioni dissolvenze
 30000089	Mostra personalizzazione
 30000090	Dissolvenze
-30001000	Tieni le posizioni e torna
+30001000	Mantieni e torna
 30001001	Linea bassa (sin. → des.)
 30001002	Linea bassa (des. → sin.)
 30001003	Linea alta (sin. → des.)
@@ -2353,8 +2353,8 @@ cstm_skin.26.name	Pierretta (circo)
 33000023	Bersagli: inserisci: normale
 33000024	Bersagli: inserisci: tempo reale
 33000025	Bersagli: inserisci: terzine
-34000002	Inizia dalla misura precedente
-34000005	Guarda dalla misura precedente
+34000002	Dalla misura precedente
+34000005	Dalla misura precedente
 34000008	Importa dati musicali
 34000009	Mostra linea temporale
 34000010	Mostra tempo/misure automatico
@@ -2370,14 +2370,14 @@ cstm_skin.26.name	Pierretta (circo)
 34000029	Suono scratch
 34000030	Suono stick
 34000031	Prova a giocare il tuo Edit.
-34000032	Scegli "Inizia dalla misura
+34000032	Scegli "Dalla misura
 34000033	precedente" per riprenderlo.
 34000035	Premi SELECT per mostrare
 34000036	o nascondere tempo/misura.
 34000037	Guarda il tuo Edit in azione.
-34000038	Scegli "Guarda dalla
-34000039	misura precedente" per riprendere
-34000040	dalla misura precedente.
+34000038	Scegli "Dalla misura
+34000039	precedente" per riprendere
+34000040	una misura prima.
 34000041	Premi SELECT per mostrare
 34000042	o nascondere tempo/misura.
 34000043	Scegli gli elementi mostrati

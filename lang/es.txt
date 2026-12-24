@@ -2239,7 +2239,7 @@ cstm_skin.26.name	Pierretta (circo)
 30000088	Ajustes de los fundidos
 30000089	Mostrar personalización
 30000090	Todos los fundidos
-30001000	Guardar posiciones y volver
+30001000	Guardar y volver
 30001001	Línea baja (izq. → der.)
 30001002	Línea baja (der. → izq.)
 30001003	Línea alta (izq. → der.)
@@ -2352,8 +2352,8 @@ cstm_skin.26.name	Pierretta (circo)
 33000023	Objetivos: insertar: normal
 33000024	Objetivos: insertar: tiempo real
 33000025	Objetivos: insertar: tresillos
-34000002	Empezar en el compás anterior
-34000005	Ver desde el compás anterior
+34000002	Desde el compás anterior
+34000005	Desde el compás anterior
 34000008	Importar datos musicales
 34000009	Mostrar la línea de tiempo
 34000010	Mostrar tiempo/compás auto.
@@ -2369,12 +2369,12 @@ cstm_skin.26.name	Pierretta (circo)
 34000029	Sonido de scratch
 34000030	Sonido de stick
 34000031	Prueba a jugar tu Edit.
-34000032	Elige "Empezar en el compás
+34000032	Elige "Desde el compás
 34000033	anterior" para retomarlo.
 34000035	Pulsa SELECT para mostrar
 34000036	u ocultar el tiempo/compás.
 34000037	Mira tu Edit en acción.
-34000038	Elige "Ver desde el compás
+34000038	Elige "Desde el compás
 34000039	anterior" para seguir
 34000040	en el compás anterior.
 34000041	Pulsa SELECT para mostrar

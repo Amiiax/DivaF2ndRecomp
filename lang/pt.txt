@@ -2201,7 +2201,7 @@ cstm_skin.26.name	Pierretta (circo)
 30000088	Ajustes dos fades
 30000089	Exibir personalização
 30000090	Todos os fades
-30001000	Manter as posições e voltar
+30001000	Manter e voltar
 30001001	Linha baixa (esq. → dir.)
 30001002	Linha baixa (dir. → esq.)
 30001003	Linha alta (esq. → dir.)
@@ -2314,8 +2314,8 @@ cstm_skin.26.name	Pierretta (circo)
 33000023	Alvos: inserir: normal
 33000024	Alvos: inserir: tempo real
 33000025	Alvos: inserir: tercinas
-34000002	Começar no compasso anterior
-34000005	Ver desde o compasso anterior
+34000002	Do compasso anterior
+34000005	Do compasso anterior
 34000008	Importar dados musicais
 34000009	Exibir a linha do tempo
 34000010	Exibir tempo/compassos auto.
@@ -2331,14 +2331,14 @@ cstm_skin.26.name	Pierretta (circo)
 34000029	Som do scratch
 34000030	Som do stick
 34000031	Teste o seu Edit.
-34000032	Escolha "Começar no compasso
+34000032	Escolha "Do compasso
 34000033	anterior" para retomá-lo.
 34000035	Aperte SELECT para mostrar
 34000036	ou ocultar o tempo/compasso.
 34000037	Veja o seu Edit em ação.
-34000038	Escolha "Ver desde o
-34000039	compasso anterior" para retomar
-34000040	no compasso anterior.
+34000038	Escolha "Do compasso
+34000039	anterior" para retomar
+34000040	um compasso antes.
 34000041	Aperte SELECT para mostrar
 34000042	ou ocultar o tempo/compasso.
 34000043	Escolha o que aparece

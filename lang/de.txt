@@ -2239,7 +2239,7 @@ cstm_skin.26.name	Pierretta (Zirkus)
 30000088	Blendeneinstellungen
 30000089	Anpassung anzeigen
 30000090	Alle Blenden
-30001000	Positionen behalten und zurück
+30001000	Behalten und zurück
 30001001	Untere Linie (links → rechts)
 30001002	Untere Linie (rechts → links)
 30001003	Obere Linie (links → rechts)
@@ -2352,8 +2352,8 @@ cstm_skin.26.name	Pierretta (Zirkus)
 33000023	Ziele: einfügen: normal
 33000024	Ziele: einfügen: Echtzeit
 33000025	Ziele: einfügen: Triolen
-34000002	Ab dem vorigen Takt starten
-34000005	Ab dem vorigen Takt ansehen
+34000002	Ab vorigem Takt starten
+34000005	Ab vorigem Takt ansehen
 34000008	Musikdaten importieren
 34000009	Zeitleiste anzeigen
 34000010	Zeit/Takt automatisch anzeigen
@@ -2369,14 +2369,14 @@ cstm_skin.26.name	Pierretta (Zirkus)
 34000029	Scratch-Ton
 34000030	Stick-Ton
 34000031	Spiele deinen Edit zur Probe.
-34000032	Mit "Ab dem vorigen Takt
-34000033	starten" geht es dort weiter.
+34000032	Mit "Ab vorigem Takt starten"
+34000033	geht es dort weiter.
 34000035	Mit SELECT Zeit/Takt
 34000036	ein- oder ausblenden.
 34000037	Sieh dir deinen Edit an.
-34000038	Mit "Ab dem vorigen
-34000039	Takt ansehen" geht es beim
-34000040	vorigen Takt weiter.
+34000038	Mit "Ab vorigem Takt ansehen"
+34000039	geht es beim vorigen Takt
+34000040	weiter.
 34000041	Mit SELECT Zeit/Takt
 34000042	ein- oder ausblenden.
 34000043	Wähle, was auf der Zeitleiste
