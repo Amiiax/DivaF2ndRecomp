@@ -80,7 +80,7 @@ def main():
         fonts[f].set_variation_by_axes([weight])
     have, data, show = game_letters(), b"", []
     for code, raw in languages().items():
-        text = [l.split("\t", 1)[1] for l in raw.splitlines() if re.match(r"(\d+|room\.\d+|\S+\.\d+\.name)\t", l)]
+        text = [l.split("\t", 1)[1] for l in raw.splitlines() if re.match(r"(\d+|room\.\d+|\S+\.\d+\.name|edit\.[^\t]+)\t", l)]
         new = {c for c in "".join(text) if c not in have and not 0xE000 <= ord(c) < 0xF900}
         if any(map(greek, new)):                         # the game's Greek is slanted maths signs: drawn too
             new |= set(filter(greek, "".join(text)))

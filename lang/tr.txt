@@ -3563,3 +3563,577 @@ room.37469	Samba Dostları
 room.37482	Bu coşkulu ritme ayak uydur ve\nkendini davullara bırak!
 room.37566	Sihirli Şapka (Tako Luka)
 room.37588	Sihirli şapkada ne var? Bir,\niki, üç...!\nTako Luka!
+edit.Editing Studio	Düzenleme stüdyosu
+edit.Circus Tent	Sirk çadırı
+edit.Moonlit Ruins	Ay ışığında harabeler
+edit.Room with Sofa	Kanepeli oda
+edit.Field	Çayır
+edit.Desert	Çöl
+edit.School Rooftop	Okulun çatısı
+edit.City Street	Şehir sokağı
+edit.Sunset Riverbank	Gün batımında kıyı
+edit.Daytime Riverbank	Gündüz kıyı
+edit.Breezy Classroom	Esintili sınıf
+edit.Beach	Plaj
+edit.Ice Field	Buz ovası
+edit.Digital Highway	Dijital otoyol
+edit.Ballroom	Balo salonu
+edit.Disco	Disko
+edit.Nightclub	Gece kulübü
+edit.Science Zone	Bilim bölgesi
+edit.Ruined Tower	Yıkık kule
+edit.World Tour	Dünya turu
+edit.Triangular Stage	Üçgen sahne
+edit.Coastal Railway	Sahil demiryolu
+edit.Music Box Castle	Müzik kutusu kalesi
+edit.Studio Apartment	Stüdyo daire
+edit.Pastel Stage	Pastel sahne
+edit.Podium	Podyum
+edit.MMO Stage	MMO sahnesi
+edit.Festival Stage	Festival sahnesi
+edit.Stage on Fire	Alevler içinde sahne
+edit.Pop Room	Pop odası
+edit.Evening Sea Stage	Akşam denizi sahnesi
+edit.Christmas in the Park	Parkta Noel
+edit.Music Factory	Müzik fabrikası
+edit.Poolside Resort	Havuzlu tatil köyü
+edit.Desktop	Masaüstü
+edit.Neon Stage	Neon sahne
+edit.Forgotten Promise	Unutulan söz
+edit.Futuristic Stage	Fütüristik sahne
+edit.Pixel World	Piksel dünyası
+edit.Live Arena	Konser arenası
+edit.Stained-Glass Church	Vitraylı kilise
+edit.Outer Space	Uzay
+edit.Veggie Stage	Sebze sahnesi
+edit.Church	Kilise
+edit.Church (Ruins)	Kilise (harabe)
+edit.School Fair Stage	Okul şenliği sahnesi
+edit.Roadside Stage	Yol kenarı sahnesi
+edit.Street Stage	Sokak sahnesi
+edit.Concert Hall	Konser salonu
+edit.☆ Stage	☆ sahnesi
+edit.Lemongrass	Limon otu
+edit.Keyboard Stage	Klavye sahnesi
+edit.Laser Stage	Lazer sahnesi
+edit.Butterfly Stage	Kelebek sahnesi
+edit.Live in Concert	Canlı konser
+edit.Screen Stage	Ekranlı sahne
+edit.Satellite Stage	Uydu sahnesi
+edit.Nature Stage	Doğa sahnesi
+edit.Tropical Beach	Tropik plaj
+edit.Field of Instruments	Enstrüman tarlası
+edit.Garden	Bahçe
+edit.Hilltop House (Day)	Tepedeki ev (gündüz)
+edit.Hilltop House (Night)	Tepedeki ev (gece)
+edit.Bend in the Road	Yol dönemeci
+edit.Classroom	Sınıf
+edit.Music Room	Müzik odası
+edit.Retro Candy Shop	Retro şekerci
+edit.Colony Steps	Koloni basamakları
+edit.Clocktower	Saat kulesi
+edit.Underground Stage	Yeraltı sahnesi
+edit.At Home	Evde
+edit.Pink Room	Pembe oda
+edit.Control Room	Kontrol odası
+edit.Japanese Garden	Japon bahçesi
+edit.Japanese Stage	Japon sahnesi
+edit.Japanese Palace	Japon sarayı
+edit.Japanese Sitting Room	Japon oturma odası
+edit.Fantasy Highway	Fantastik otoyol
+edit.Nighttime Highway	Gece otoyolu
+edit.Futuretown	Geleceğin şehri
+edit.Giant Streetlights	Dev sokak lambaları
+edit.Cyberspace	Siber uzay
+edit.Nightime Street Curb	Gece kaldırımı
+edit.Otorii Stage	Büyük torii sahnesi
+edit.Planetarium	Planetaryum
+edit.Underpass	Alt geçit
+edit.White Room	Beyaz oda
+edit.Rin-Lover's Room	Rin hayranının odası
+edit.Violet Room	Mor oda
+edit.Amidst the Grass	Otların arasında
+edit.Park Steps	Park basamakları
+edit.First Aid Stage	İlk yardım sahnesi
+edit.Heart Stage	Kalpli sahne
+edit.Railway Car	Tren vagonu
+edit.Central Control Room	Merkezî kontrol odası
+edit.Space Station	Uzay istasyonu
+edit.Ocean Blue Stage	Okyanus mavisi sahne
+edit.Throne Room	Taht odası
+edit.Retro Gaming Bridge	Retro oyun köprüsü
+edit.Dome Arena Stage	Kubbe sahnesi
+edit.Lover Stage (Front Side)	Lover sahnesi (A yüzü)
+edit.Lover Stage (Flip Side)	Lover sahnesi (B yüzü)
+edit.Clocktower Interior	Saat kulesinin içi
+edit.Desolate Monument	Issız anıt
+edit.Ancient Ruins	Antik harabeler
+edit.Torii Pathway	Torii yolu
+edit.Old Tatami Room	Eski tatami odası
+edit.Birdcage	Kuş kafesi
+edit.Electroscape	Elektro manzara
+edit.Cherry Blossom Pathway	Kiraz çiçeği yolu
+edit.Summer Sky Crosswalk	Yaz göğünde geçit
+edit.Nighttime Catwalk Stage	Gece podyumu
+edit.Corridor Intersection	Koridor kavşağı
+edit.Apartment with Flowers	Çiçekli daire
+edit.Clockwork Gear Stage	Çarklı sahne
+edit.Lovely Plaza Stage	Şirin meydan
+edit.Cyber Blue Dome	Siber mavi kubbe
+edit.Verdant Park	Yemyeşil park
+edit.Office	Ofis
+edit.Atrium	Avlu
+edit.Field at Night	Gece çayırı
+edit.Fenced-Off Wasteland	Çitle çevrili arazi
+edit.Schoolyard Stage	Okul bahçesi sahnesi
+edit.School Walkway	Okul geçidi
+edit.Blast Furnace	Yüksek fırın
+edit.Dilapidated Room	Harap oda
+edit.Lunar Garden	Ay bahçesi
+edit.Snowy Field	Karlı ova
+edit.Casino	Kumarhane
+edit.Bedroom	Yatak odası
+edit.Suspension Bridge	Asma köprü
+edit.Black Background	Siyah arka plan
+edit.White Background	Beyaz arka plan
+edit.Red Background	Kırmızı arka plan
+edit.Green Background	Yeşil arka plan
+edit.Blue Background	Mavi arka plan
+edit.Yellow Background	Sarı arka plan
+edit.Pink Background	Pembe arka plan
+edit.Aqua Background	Turkuaz arka plan
+edit.Pale Red Background	Açık kırmızı arka plan
+edit.Pale Green Background	Açık yeşil arka plan
+edit.Pale Blue Background	Açık mavi arka plan
+edit.Pale Yellow Background	Açık sarı arka plan
+edit.Pale Pink Background	Açık pembe arka plan
+edit.Pale Aqua Background	Açık turkuaz arka plan
+edit.Idling	Bekleme
+edit.Normal Walk	Normal yürüyüş
+edit.Swagger	Havalı yürüyüş
+edit.Rhythmic Walk	Ritmik yürüyüş
+edit.High-Step	Yüksek adım
+edit.Sultry Walk	Cilveli yürüyüş
+edit.Normal Run	Normal koşu
+edit.Airplane Run	Uçak gibi koşu
+edit.Sneaky Run	Sinsi koşu
+edit.Over Here!	Buradayım!
+edit.What Do I Do?	Ne yapsam?
+edit.Waving Hands	El sallama
+edit.Conducting	Orkestra yönetme
+edit.Skipping	Sekerek yürüme
+edit.Air Crawl	Havada yüzme
+edit.Go! Go! Go!	Haydi! Haydi!
+edit.Rabbit Ear Dance	Tavşan dansı
+edit.Interpretive Dance	İfade dansı
+edit.Cossack Dance	Kazak dansı
+edit.Springy Dance	Yaylı dans
+edit.Jumping Dance	Zıplama dansı
+edit.Tap Dance	Step dansı
+edit.Hip-Sway	Kalça sallama
+edit.Hula Dance	Hula
+edit.Happy Dance	Neşeli dans
+edit.Monkey Dance	Maymun dansı
+edit.One-Two Step	Bir-iki adım
+edit.Sway	Sallanma
+edit.One-Arm Counterclockwise Spin	Sola dönüş, tek kol
+edit.Two-Arm Clockwise Spin	Sağa dönüş, iki kol
+edit.Greeting	Selam
+edit.Ballad	Balad
+edit.Rhythm	Ritim
+edit.Upper-Body Loop	Üst beden döngüsü
+edit.Looping Motion	Döngülü hareket
+edit.Holding Mic	Mikrofonla
+edit.Ballet	Bale
+edit.Long Dance	Uzun dans
+edit.Boy Band Dance	Erkek grubu dansı
+edit.Breakdance	Breakdans
+edit.Superstar Dance	Süperstar dansı
+edit.Star Idol Dance	İdol dansı
+edit.TechPara	TechPara
+edit.Cheer Squad	Ponpon kızlar
+edit.Forward Punches	Yumruklar
+edit.Original Dance	Özgün dans
+edit.Masculine Walk	Erkeksi yürüyüş
+edit.Flamenco	Flamenko
+edit.Awa Odori	Awa Odori
+edit.Obon Dance	Obon dansı
+edit.Comedic Dance	Komik dans
+edit.Signature Pose	İmza poz
+edit.Performance	Gösteri
+edit.Stick Wave	Sopa sallama
+edit.Stick Twirl	Sopa çevirme
+edit.Fan Dance	Yelpaze dansı
+edit.Diagonal Sword Slash	Çapraz kılıç darbesi
+edit.Horizontal Sword Slash	Yatay kılıç darbesi
+edit.Nod	Baş sallama
+edit.Bow	Eğilme
+edit.Happy	Neşeli
+edit.Angry	Kızgın
+edit.Sad	Üzgün
+edit.Joy	Sevinç
+edit.Surprise	Şaşkınlık
+edit.Laughter	Kahkaha
+edit.Troubled	Mahcup
+edit.Phone Call	Telefon görüşmesi
+edit.Present	Hediye
+edit.No Way!	Asla olmaz!
+edit.Sword Fight	Kılıç dövüşü
+edit.Pop Star Dance	Pop yıldızı dansı
+edit.Refusal	Reddetme
+edit.Shoved	İtilme
+edit.Moving and Singing	Hareketli şarkı
+edit.Rendezvous	Buluşma
+edit.Seated	Oturarak
+edit.Robot Dance	Robot dansı
+edit.Oklahoma Mixer	Oklahoma Mixer
+edit.Twirling Dance	Dönüşlü dans
+edit.Grandiose Greeting	Görkemli selam
+edit.Sitting on the Ground	Yere oturma
+edit.Stage Greeting	Sahne selamı
+edit.Maraca Shuffle	Marakas dansı
+edit.Pump Up the Crowd	Seyirciyi coşturma
+edit.Semaphore	Semafor
+edit.Floating	Süzülme
+edit.Flashlight	El feneri
+edit.Grand Maestro	Büyük maestro
+edit.Secret	Sır
+edit.Hug	Sarılma
+edit.Tuckered Out	Bitkin
+edit.Sitting and Thinking	Oturup düşünme
+edit.Sitting and Dozing	Oturup uyuklama
+edit.Two-Arm Counterclockwise Spin	Sola dönüş, iki kol
+edit.Exercise	Egzersiz
+edit.Macho Pose	Kaslı poz
+edit.Haka	Haka
+edit.Patty Cake	El çırpma oyunu
+edit.Hand-Holding Twirl	El ele dönüş
+edit.Pose Collection	Poz koleksiyonu
+edit.Hop-Step Dance	Hop-step dansı
+edit.Twisty Dance	Kıvrak dans
+edit.Whirlwind Dance	Kasırga dansı
+edit.Para-Para	Para-Para
+edit.Disco Fever	Disko ateşi
+edit.Smartphone Fiddling	Telefonla oynama
+edit.Quick Dance	Hızlı dans
+edit.Dancing with Mic	Mikrofonla dans
+edit.Stepping Dance	Adım dansı
+edit.Sitting and Singing	Oturarak şarkı
+edit.Wriggly Dance	Kıvrılan dans
+edit.Wiping Away Tears	Gözyaşını silme
+edit.Walk and Look Back	Yürürken arkaya bakış
+edit.Oops	Eyvah
+edit.Gossip at Desk	Sırada dedikodu
+edit.Leaning on Desk	Sıraya yaslanma
+edit.Looking Back	Arkaya bakış
+edit.Affirming Tilt	Onaylayan baş eğme
+edit.Fluttery Dance	Uçuşan dans
+edit.Frolic	Hoplayıp zıplama
+edit.Stage Dance	Sahne dansı
+edit.Sneaky Filming	Gizlice çekim
+edit.Alluring Dance	Baştan çıkaran dans
+edit.Happy Tambourine	Neşeli tef
+edit.Maraca Performance	Marakas gösterisi
+edit.Calisthenics	Jimnastik
+edit.Cheerleading	Tezahürat
+edit.Dance Steps	Dans adımları
+edit.Air Guitar	Hava gitarı
+edit.Air Keyboard	Hava klavyesi
+edit.Boxercise	Boks fitness
+edit.Guitar	Gitar
+edit.Bass	Bas
+edit.Drums	Davul
+edit.Keyboard	Klavye
+edit.Violin	Keman
+edit.Mic Stand	Mikrofon ayağı
+edit.None	Yok
+edit.Sakura Snow	Sakura yağmuru
+edit.Rain	Yağmur
+edit.Snow	Kar
+edit.Lightning	Şimşekler
+edit.Fire	Ateş
+edit.Feathers	Tüyler
+edit.Fireworks	Havai fişek
+edit.Hearts	Kalpler
+edit.Sparkles	Işıltılar
+edit.Lens Flare	Mercek parlaması
+edit.Beam of Light	Işık huzmesi
+edit.Dynamic Focus	Odak çizgileri
+edit.Speed Lines	Hız çizgileri
+edit.Fade Out	Kararma
+edit.Fade In	Açılma
+edit.Circular Black Fade Out	Siyah daire
+edit.White Border	Beyaz çerçeve
+edit.Autumn Foliage	Sonbahar yaprakları
+edit.Screen Filter	Ekran filtresi
+edit.Balls of Light	Işık topları
+edit.Flower Petals	Çiçek yaprakları
+edit.Lightning Strike	Yıldırım düşmesi
+edit.Smoke	Duman
+edit.Sparkler	Maytap
+edit.Falling Shards	Düşen parçalar
+edit.Mysterious Aurora	Gizemli aurora
+edit.Black Border	Siyah çerçeve
+edit.Dancing Embers	Dans eden korlar
+edit.Red Light	Kırmızı ışık
+edit.Red Band	Kırmızı şerit
+edit.Shooting Stars	Kayan yıldızlar
+edit.Top/Bottom Letterboxing	Üst/alt şeritler
+edit.Side Letterboxing	Yan şeritler
+edit.Film Grain	Film greni
+edit.Violet Light	Mor ışık
+edit.Drifting Clouds	Süzülen bulutlar
+edit.Explosion	Patlama
+edit.Static	Parazit
+edit.Rising Dust	Yükselen toz
+edit.Blown Dust	Savrulan toz
+edit.Bubbles	Baloncuklar
+edit.Pink Miasma	Pembe sis
+edit.Colored Smoke	Renkli duman
+edit.Pink Motes	Pembe zerreler
+edit.Rising Particles	Yükselen parçacıklar
+edit.Heart Wipe	Kalp geçişi
+edit.Color Flare	Renkli parlama
+edit.Drifting Flare	Kayan parlama
+edit.Beam Flare	Huzme parlaması
+edit.Spotlight	Spot ışığı
+edit.Sunbeams	Güneş ışınları
+edit.Flare and Ghosting	Parlama ve hale
+edit.Will-o'-Wisp	Bataklık ışığı
+edit.Blue Light	Mavi ışık
+edit.Flame Wipe	Alev geçişi
+edit.Black Square Fade Out	Siyah kare
+edit.Black Door Wipe	Siyah kapı
+edit.Black Shutter Wipe	Siyah panjur
+edit.Black Diagonal Wipe	Siyah çapraz
+edit.Pink Heart Wipe	Pembe kalp
+edit.Sandstorm	Kum fırtınası
+edit.Sparkle Snow	Işıltılı kar
+edit.Drifting Rose Petals	Gül yaprakları
+edit.Wafting White Petals	Beyaz yapraklar
+edit.Black Feathers	Siyah tüyler
+edit.Fireflies	Ateş böcekleri
+edit.Confetti	Konfeti
+edit.It's Raining Yen	Yen yağmuru
+edit.Coin Shower	Para yağmuru
+edit.Drifting Money	Banknotlar
+edit.Drifting Cards	Kartlar
+edit.Heart Burst	Kalp patlaması
+edit.Normal	Normal
+edit.Wink	Göz kırpma
+edit.Perky Wink	Şen göz kırpma
+edit.-.-	-.-
+edit.-o-	-o-
+edit.Arched Eyebrow	Kalkık kaş
+edit.Forced Smile	Zoraki gülüş
+edit.Discomfited	Şaşkın
+edit.Swirly Eyes	Sarmal gözler
+edit.Open Hand	Açık el
+edit.Closed Hand	Yumruk
+edit.Peace	Barış
+edit.Holding Leek	Pırasa tutma
+edit.Thumbs Up	Başparmak yukarı
+edit.Pointing	İşaret etme
+edit.Natural	Doğal
+edit.Three Fingers Out	Üç parmak
+edit.Rock	Taş
+edit.Paper	Kâğıt
+edit.Finger Gun	Tabanca
+edit.Karate Chop	Karate vuruşu
+edit.OK!	OK!
+edit.Hold	Tutma
+edit.Fox	Tilki
+edit.Scoop	Avuç
+edit.Spread	Yayılmış
+edit.Up	Yukarı
+edit.Slightly Up	Biraz yukarı
+edit.Down	Aşağı
+edit.Slightly Down	Biraz aşağı
+edit.Right	Sağ
+edit.Slightly Right	Biraz sağ
+edit.Left	Sol
+edit.Slightly Left	Biraz sol
+edit.Upper Right	Sağ üst
+edit.Slightly Upper Right	Biraz sağ üst
+edit.Upper Left	Sol üst
+edit.Slightly Upper Left	Biraz sol üst
+edit.Lower Right	Sağ alt
+edit.Slightly Lower Right	Biraz sağ alt
+edit.Lower Left	Sol alt
+edit.Slightly Lower Left	Biraz sol alt
+edit.Bangs	Perçem
+edit.Nose	Burun
+edit.Toward Camera	Kameraya
+edit.Ah	A
+edit.Ee	İ
+edit.Ooh	U
+edit.Ay	E
+edit.Oh	O
+edit.Ahaha	Hahaha
+edit.Hehe	Hehe
+edit.Ohh!	Oh!
+edit.Amused	Eğlenmiş
+edit.Wow!	Vay!
+edit.Eesh!	Eyvah!
+edit.Bwuhh?	Neee?
+edit.Nyohoho	Ho ho ho
+edit.Mic	Mikrofon
+edit.Leek	Pırasa
+edit.Frozen Tuna	Donmuş ton balığı
+edit.Ice Cream	Dondurma
+edit.Rod	Baston
+edit.Umbrella	Şemsiye
+edit.Magic Wand	Sihirli değnek
+edit.Lollipop	Lolipop
+edit.Hand Fan	Yuvarlak yelpaze
+edit.Paintbrush	Fırça
+edit.Frying Pan	Tava
+edit.Ladle	Kepçe
+edit.Winged Mic	Kanatlı mikrofon
+edit.Glowstick	Işıklı çubuk
+edit.Baton	Baton
+edit.Bouquet	Buket
+edit.Bell	Çıngırak
+edit.Tambourine	Tef
+edit.Paper Fan	Kâğıt yelpaze
+edit.Folding Fan	Katlanır yelpaze
+edit.Closed Fan	Kapalı yelpaze
+edit.Video Mic	Klip mikrofonu
+edit.Plastic Bottle	Plastik şişe
+edit.Juice Box	Kutu meyve suyu
+edit.Cell Phone	Cep telefonu
+edit.Light Sword	Işın kılıcı
+edit.Fish Bones	Balık kılçığı
+edit.Fun-Size Ice Cream	Mini dondurma
+edit.Fun-Size Ice Cream Bar	Mini çubuk dondurma
+edit.Pom-Pom	Ponpon
+edit.Sunflower	Ayçiçeği
+edit.Rose	Gül
+edit.Maraca	Marakas
+edit.Megaphone	Megafon
+edit.Heart Flashlight	Kalpli fener
+edit.Star Flashlight	Yıldızlı fener
+edit.Flag	Bayrak
+edit.Disco Fan	Disko yelpazesi
+edit.Toy Hammer	Oyuncak çekiç
+edit.Baguette	Baget
+edit.Mini-Flashlight	Mini fener
+edit.Announcer's Mic	Spiker mikrofonu
+edit.Smartphone	Akıllı telefon
+edit.Bullhorn	Hoparlör
+edit.Schoolbag	Okul çantası
+edit.Spoon	Kaşık
+edit.Fork	Çatal
+edit.Soda Can	Teneke kutu
+edit.Drink Cup	Bardak
+edit.Ice Cream Cup	Kap dondurma
+edit.Guitar Pick	Gitar penası
+edit.Bass Pick	Bas penası
+edit.Drumstick	Davul çubuğu
+edit.Pinwheel	Rüzgârgülü
+edit.Teddy Bear	Oyuncak ayı
+edit.White Cane	Beyaz baston
+edit.Candy Bar Cell Phone	Tuşlu telefon
+edit.Video Camera	Video kamera
+edit.Miku Wand	Miku değneği
+edit.Retro Video Camera	Retro kamera
+edit.Whisk	Çırpıcı
+edit.Small Lollipop	Küçük lolipop
+edit.Rice Dumplings	Dango
+edit.Cards	Kartlar
+edit.Apple	Elma
+edit.Milk	Süt
+edit.Sunflower Bouquet	Ayçiçeği buketi
+edit.Tulip Bouquet	Lale buketi
+edit.Daisy Bouquet	Papatya buketi
+edit.Onigiri	Onigiri
+edit.Coffee Mug	Kahve kupası
+edit.(Red Lights)	kırmızı ışık
+edit.(Blue Lights)	mavi ışık
+edit.(White Lights)	beyaz ışık
+edit.(Right)	sağ
+edit.(Left)	sol
+edit.(Reverse)	ters
+edit.(Back)	arkaya
+edit.(Sideways)	yana
+edit.(Forward)	öne
+edit.(Backward)	geriye
+edit.(Female)	kadın
+edit.(Male)	erkek
+edit.(Up)	yukarı
+edit.(Down)	aşağı
+edit.(White)	beyaz
+edit.(Black)	siyah
+edit.(Right → Left)	sağ → sol
+edit.(Left → Right)	sol → sağ
+edit.(Top → Bottom)	üst → alt
+edit.(Bottom → Top)	alt → üst
+edit.(Center)	orta
+edit.(Small)	küçük
+edit.(Large)	büyük
+edit.(Red)	kırmızı
+edit.(Green)	yeşil
+edit.(Blue)	mavi
+edit.(Yellow)	sarı
+edit.(Pink)	pembe
+edit.(Aqua)	turkuaz
+edit.(Underfoot)	ayak altı
+edit.(Top and Bottom)	üst ve alt
+edit.(Left Diagonal)	sol çapraz
+edit.(Centered)	ortada
+edit.(Right Diagonal)	sağ çapraz
+edit.(Right/Closed)	sağ/kapalı
+edit.(Left/Closed)	sol/kapalı
+edit.(Eyes Closed)	gözler kapalı
+edit.(1 Finger)	1 parmak
+edit.(2 Fingers)	2 parmak
+edit.(Left Hand)	sol el
+edit.(Right Hand)	sağ el
+edit.(Both Hands)	iki el
+edit.(Open)	açık
+edit.(White/Red)	beyaz/kırmızı
+edit.(Red/White)	kırmızı/beyaz
+edit.(On)	açık
+edit.(Off)	kapalı
+edit.Determined	Kararlı
+edit.Pained	Acılı
+edit.Anguish	Izdırap
+edit.Eager	Hevesli
+edit.Wonder	Hayret
+edit.Alert	Tetikte
+edit.Perky	Neşeli
+edit.Prim	Uslu
+edit.Gentle	Nazik
+edit.Relaxed	Rahat
+edit.Too Bright	Gözü Kamaşmış
+edit.Thoughtful	Düşünceli
+edit.Worried	Endişeli
+edit.Lonely	Yalnız
+edit.Vacant	Dalgın
+edit.Calm	Sakin
+edit.Slight Smile	Hafif Gülümseme
+edit.Happy Grin	Mutlu Sırıtış
+edit.Confident	Kendinden Emin
+edit.Weepy	Ağlamaklı
+edit.Surprised	Şaşkın
+edit.Serious Shock	Büyük Şok
+edit.Sidelong Glance	Yan Bakış
+edit.Sexy	Seksi
+edit.Crying (><)	Ağlama (><)
+edit.Crying (><) + Shock	Ağlama (><) + Şok
+edit.White-Eyed	Beyaz Gözler
+edit.White-Eyed + Shock	Beyaz Gözler + Şok
+edit.Turned Down	Aşağı Dönük
+edit.Turned Down (Slight)	Aşağı Dönük (Hafif)
+edit.Grin	Sırıtış
+edit.Smooch	Öpücük
+edit.Toothy	Dişler Açık
+edit.Gritted Teeth	Sıkılı Dişler
+edit.Chuckle	Kıkırdama
+edit.Dumbstruck	Ağzı Açık Kalma
+edit.Shouting	Bağırma
+edit.Scream	Çığlık
+edit.Mumbling	Mırıldanma
+edit.Big Smile	Kocaman Gülümseme
+edit.Kittyface	Kedi Ağzı
+edit.Neutral	Nötr

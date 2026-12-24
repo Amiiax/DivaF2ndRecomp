@@ -3565,3 +3565,577 @@ room.37469	Sambaystävät
 room.37482	Liiku mukaansatempaavan rytmin\ntahtiin ja anna rumpujen\nviedä!
 room.37566	Taikahattu (Tako Luka)
 room.37588	Mitä taikahatusta löytyy?\nYksi, kaksi, kolme...!\nTako Luka!
+edit.Editing Studio	Editointistudio
+edit.Circus Tent	Sirkusteltta
+edit.Moonlit Ruins	Rauniot kuutamossa
+edit.Room with Sofa	Huone ja sohva
+edit.Field	Niitty
+edit.Desert	Aavikko
+edit.School Rooftop	Koulun katto
+edit.City Street	Kaupungin katu
+edit.Sunset Riverbank	Joenranta illalla
+edit.Daytime Riverbank	Joenranta päivällä
+edit.Breezy Classroom	Tuulinen luokka
+edit.Beach	Ranta
+edit.Ice Field	Jääkenttä
+edit.Digital Highway	Digitaalinen moottoritie
+edit.Ballroom	Tanssisali
+edit.Disco	Disko
+edit.Nightclub	Yökerho
+edit.Science Zone	Tiedealue
+edit.Ruined Tower	Rauniotorni
+edit.World Tour	Maailmanympärysmatka
+edit.Triangular Stage	Kolmiolava
+edit.Coastal Railway	Rannikkorata
+edit.Music Box Castle	Soittorasialinna
+edit.Studio Apartment	Yksiö
+edit.Pastel Stage	Pastellilava
+edit.Podium	Koroke
+edit.MMO Stage	MMO-lava
+edit.Festival Stage	Festivaalilava
+edit.Stage on Fire	Liekehtivä lava
+edit.Pop Room	Pop-huone
+edit.Evening Sea Stage	Iltameren lava
+edit.Christmas in the Park	Joulu puistossa
+edit.Music Factory	Musiikkitehdas
+edit.Poolside Resort	Allashotelli
+edit.Desktop	Työpöytä
+edit.Neon Stage	Neonlava
+edit.Forgotten Promise	Unohdettu lupaus
+edit.Futuristic Stage	Tulevaisuuden lava
+edit.Pixel World	Pikselimaailma
+edit.Live Arena	Konserttiareena
+edit.Stained-Glass Church	Lasimaalauskirkko
+edit.Outer Space	Avaruus
+edit.Veggie Stage	Vihanneslava
+edit.Church	Kirkko
+edit.Church (Ruins)	Kirkko (rauniot)
+edit.School Fair Stage	Koulujuhlan lava
+edit.Roadside Stage	Tienvarsilava
+edit.Street Stage	Katulava
+edit.Concert Hall	Konserttisali
+edit.☆ Stage	☆-lava
+edit.Lemongrass	Sitruunaruoho
+edit.Keyboard Stage	Kosketinlava
+edit.Laser Stage	Laserlava
+edit.Butterfly Stage	Perhoslava
+edit.Live in Concert	Livekonsertti
+edit.Screen Stage	Näyttölava
+edit.Satellite Stage	Satelliittilava
+edit.Nature Stage	Luontolava
+edit.Tropical Beach	Trooppinen ranta
+edit.Field of Instruments	Soitinten niitty
+edit.Garden	Puutarha
+edit.Hilltop House (Day)	Mäen talo (päivä)
+edit.Hilltop House (Night)	Mäen talo (yö)
+edit.Bend in the Road	Tien mutka
+edit.Classroom	Luokkahuone
+edit.Music Room	Musiikkiluokka
+edit.Retro Candy Shop	Retro karkkikauppa
+edit.Colony Steps	Siirtokunnan portaat
+edit.Clocktower	Kellotorni
+edit.Underground Stage	Maanalainen lava
+edit.At Home	Kotona
+edit.Pink Room	Pinkki huone
+edit.Control Room	Valvomo
+edit.Japanese Garden	Japanilainen puutarha
+edit.Japanese Stage	Japanilainen lava
+edit.Japanese Palace	Japanilainen palatsi
+edit.Japanese Sitting Room	Japanilainen olohuone
+edit.Fantasy Highway	Satumoottoritie
+edit.Nighttime Highway	Öinen moottoritie
+edit.Futuretown	Tulevaisuuden kaupunki
+edit.Giant Streetlights	Jättikatulamput
+edit.Cyberspace	Kyberavaruus
+edit.Nightime Street Curb	Öinen jalkakäytävä
+edit.Otorii Stage	Suuren toriin lava
+edit.Planetarium	Planetaario
+edit.Underpass	Alikulku
+edit.White Room	Valkoinen huone
+edit.Rin-Lover's Room	Rin-fanin huone
+edit.Violet Room	Violetti huone
+edit.Amidst the Grass	Ruohon keskellä
+edit.Park Steps	Puiston portaat
+edit.First Aid Stage	Ensiapulava
+edit.Heart Stage	Sydänlava
+edit.Railway Car	Junanvaunu
+edit.Central Control Room	Keskusvalvomo
+edit.Space Station	Avaruusasema
+edit.Ocean Blue Stage	Merensininen lava
+edit.Throne Room	Valtaistuinsali
+edit.Retro Gaming Bridge	Retropelisilta
+edit.Dome Arena Stage	Kupolilava
+edit.Lover Stage (Front Side)	Lover-lava (A-puoli)
+edit.Lover Stage (Flip Side)	Lover-lava (B-puoli)
+edit.Clocktower Interior	Kellotornin sisällä
+edit.Desolate Monument	Autio muistomerkki
+edit.Ancient Ruins	Muinaiset rauniot
+edit.Torii Pathway	Torii-polku
+edit.Old Tatami Room	Vanha tatamihuone
+edit.Birdcage	Lintuhäkki
+edit.Electroscape	Sähkömaisema
+edit.Cherry Blossom Pathway	Kirsikkakuja
+edit.Summer Sky Crosswalk	Kesätaivaan suojatie
+edit.Nighttime Catwalk Stage	Öinen catwalk
+edit.Corridor Intersection	Käytävien risteys
+edit.Apartment with Flowers	Kukkien asunto
+edit.Clockwork Gear Stage	Hammasrataslava
+edit.Lovely Plaza Stage	Ihana aukio
+edit.Cyber Blue Dome	Kybersininen kupoli
+edit.Verdant Park	Vehreä puisto
+edit.Office	Toimisto
+edit.Atrium	Atrium
+edit.Field at Night	Niitty yöllä
+edit.Fenced-Off Wasteland	Aidattu joutomaa
+edit.Schoolyard Stage	Koulupihan lava
+edit.School Walkway	Koulun käytävä
+edit.Blast Furnace	Masuuni
+edit.Dilapidated Room	Rapistunut huone
+edit.Lunar Garden	Kuupuutarha
+edit.Snowy Field	Lumikenttä
+edit.Casino	Kasino
+edit.Bedroom	Makuuhuone
+edit.Suspension Bridge	Riippusilta
+edit.Black Background	Musta tausta
+edit.White Background	Valkoinen tausta
+edit.Red Background	Punainen tausta
+edit.Green Background	Vihreä tausta
+edit.Blue Background	Sininen tausta
+edit.Yellow Background	Keltainen tausta
+edit.Pink Background	Pinkki tausta
+edit.Aqua Background	Turkoosi tausta
+edit.Pale Red Background	Vaaleanpunertava tausta
+edit.Pale Green Background	Vaaleanvihreä tausta
+edit.Pale Blue Background	Vaaleansininen tausta
+edit.Pale Yellow Background	Vaaleankeltainen tausta
+edit.Pale Pink Background	Vaalea pinkki tausta
+edit.Pale Aqua Background	Vaalea turkoosi tausta
+edit.Idling	Paikallaan
+edit.Normal Walk	Tavallinen kävely
+edit.Swagger	Rehvakas kävely
+edit.Rhythmic Walk	Rytmikäs kävely
+edit.High-Step	Korkea askel
+edit.Sultry Walk	Aistikas kävely
+edit.Normal Run	Tavallinen juoksu
+edit.Airplane Run	Lentokonejuoksu
+edit.Sneaky Run	Hiipivä juoksu
+edit.Over Here!	Täällä!
+edit.What Do I Do?	Mitä teen?
+edit.Waving Hands	Käsien heilutus
+edit.Conducting	Orkesterin johto
+edit.Skipping	Hyppely
+edit.Air Crawl	Ilmauinti
+edit.Go! Go! Go!	Anna mennä!
+edit.Rabbit Ear Dance	Pupujussitanssi
+edit.Interpretive Dance	Ilmaisutanssi
+edit.Cossack Dance	Kasakkatanssi
+edit.Springy Dance	Joustava tanssi
+edit.Jumping Dance	Hyppytanssi
+edit.Tap Dance	Steppaus
+edit.Hip-Sway	Lantion keinutus
+edit.Hula Dance	Hula
+edit.Happy Dance	Iloinen tanssi
+edit.Monkey Dance	Apinatanssi
+edit.One-Two Step	Yks-kaks-askel
+edit.Sway	Keinunta
+edit.One-Arm Counterclockwise Spin	Pyörähdys vas., yksi käsi
+edit.Two-Arm Clockwise Spin	Pyörähdys oik., kädet
+edit.Greeting	Tervehdys
+edit.Ballad	Balladi
+edit.Rhythm	Rytmi
+edit.Upper-Body Loop	Ylävartalotoisto
+edit.Looping Motion	Toistuva liike
+edit.Holding Mic	Mikki kädessä
+edit.Ballet	Baletti
+edit.Long Dance	Pitkä tanssi
+edit.Boy Band Dance	Poikabänditanssi
+edit.Breakdance	Breakdance
+edit.Superstar Dance	Supertähtitanssi
+edit.Star Idol Dance	Idolitanssi
+edit.TechPara	TechPara
+edit.Cheer Squad	Cheerleaderit
+edit.Forward Punches	Lyönnit eteen
+edit.Original Dance	Oma tanssi
+edit.Masculine Walk	Miehekäs kävely
+edit.Flamenco	Flamenco
+edit.Awa Odori	Awa Odori
+edit.Obon Dance	Obon-tanssi
+edit.Comedic Dance	Hassu tanssi
+edit.Signature Pose	Tunnusposeeraus
+edit.Performance	Esitys
+edit.Stick Wave	Sauvan heilutus
+edit.Stick Twirl	Sauvan pyöritys
+edit.Fan Dance	Viuhkatanssi
+edit.Diagonal Sword Slash	Vino miekanisku
+edit.Horizontal Sword Slash	Vaaka miekanisku
+edit.Nod	Nyökkäys
+edit.Bow	Kumarrus
+edit.Happy	Iloinen
+edit.Angry	Vihainen
+edit.Sad	Surullinen
+edit.Joy	Ilo
+edit.Surprise	Yllätys
+edit.Laughter	Nauru
+edit.Troubled	Nolostunut
+edit.Phone Call	Puhelu
+edit.Present	Lahja
+edit.No Way!	Ei ikinä!
+edit.Sword Fight	Miekkataistelu
+edit.Pop Star Dance	Poptähtitanssi
+edit.Refusal	Kieltäytyminen
+edit.Shoved	Tönäisty
+edit.Moving and Singing	Laulua liikkeessä
+edit.Rendezvous	Treffit
+edit.Seated	Istuen
+edit.Robot Dance	Robottitanssi
+edit.Oklahoma Mixer	Oklahoma Mixer
+edit.Twirling Dance	Pyörivä tanssi
+edit.Grandiose Greeting	Juhlava kumarrus
+edit.Sitting on the Ground	Istu maahan
+edit.Stage Greeting	Lavatervehdys
+edit.Maraca Shuffle	Marakassitanssi
+edit.Pump Up the Crowd	Yleisön villitys
+edit.Semaphore	Semafori
+edit.Floating	Leijunta
+edit.Flashlight	Taskulamppu
+edit.Grand Maestro	Suuri maestro
+edit.Secret	Salaisuus
+edit.Hug	Halaus
+edit.Tuckered Out	Aivan poikki
+edit.Sitting and Thinking	Istu ja mieti
+edit.Sitting and Dozing	Istu ja torku
+edit.Two-Arm Counterclockwise Spin	Pyörähdys vas., kädet
+edit.Exercise	Jumppa
+edit.Macho Pose	Lihasposeeraus
+edit.Haka	Haka
+edit.Patty Cake	Taputusleikki
+edit.Hand-Holding Twirl	Pyörintä käsi kädessä
+edit.Pose Collection	Poseerauskokoelma
+edit.Hop-Step Dance	Hop-step-tanssi
+edit.Twisty Dance	Kiemurtanssi
+edit.Whirlwind Dance	Pyörretanssi
+edit.Para-Para	Para-Para
+edit.Disco Fever	Diskokuume
+edit.Smartphone Fiddling	Puhelimen näpyttely
+edit.Quick Dance	Nopea tanssi
+edit.Dancing with Mic	Tanssi mikin kanssa
+edit.Stepping Dance	Askeltanssi
+edit.Sitting and Singing	Istu ja laula
+edit.Wriggly Dance	Kiemurteleva tanssi
+edit.Wiping Away Tears	Kyynelten pyyhintä
+edit.Walk and Look Back	Kävele ja vilkaise
+edit.Oops	Hupsis
+edit.Gossip at Desk	Juoruja pulpetilla
+edit.Leaning on Desk	Pulpettiin nojaus
+edit.Looking Back	Katse taakse
+edit.Affirming Tilt	Myöntyvä kallistus
+edit.Fluttery Dance	Liihotustanssi
+edit.Frolic	Kirmailu
+edit.Stage Dance	Lavatanssi
+edit.Sneaky Filming	Salakuvaus
+edit.Alluring Dance	Viettelevä tanssi
+edit.Happy Tambourine	Iloinen tamburiini
+edit.Maraca Performance	Marakassiesitys
+edit.Calisthenics	Voimistelu
+edit.Cheerleading	Kannustus
+edit.Dance Steps	Tanssiaskeleet
+edit.Air Guitar	Ilmakitara
+edit.Air Keyboard	Ilmakoskettimet
+edit.Boxercise	Nyrkkeilyjumppa
+edit.Guitar	Kitara
+edit.Bass	Basso
+edit.Drums	Rummut
+edit.Keyboard	Koskettimet
+edit.Violin	Viulu
+edit.Mic Stand	Mikkiteline
+edit.None	Ei mitään
+edit.Sakura Snow	Sakurasade
+edit.Rain	Sade
+edit.Snow	Lumi
+edit.Lightning	Salamat
+edit.Fire	Tuli
+edit.Feathers	Sulat
+edit.Fireworks	Ilotulitus
+edit.Hearts	Sydämet
+edit.Sparkles	Kimallus
+edit.Lens Flare	Linssiheijastus
+edit.Beam of Light	Valonsäde
+edit.Dynamic Focus	Tarkennusviivat
+edit.Speed Lines	Vauhtiviivat
+edit.Fade Out	Häivytys pois
+edit.Fade In	Häivytys esiin
+edit.Circular Black Fade Out	Musta ympyrä
+edit.White Border	Valkoinen reunus
+edit.Autumn Foliage	Syyslehdet
+edit.Screen Filter	Kuvasuodin
+edit.Balls of Light	Valopallot
+edit.Flower Petals	Terälehdet
+edit.Lightning Strike	Salamanisku
+edit.Smoke	Savu
+edit.Sparkler	Tähtisade
+edit.Falling Shards	Putoavat sirpaleet
+edit.Mysterious Aurora	Salaiset revontulet
+edit.Black Border	Musta reunus
+edit.Dancing Embers	Tanssivat kipinät
+edit.Red Light	Punainen valo
+edit.Red Band	Punainen nauha
+edit.Shooting Stars	Tähdenlennot
+edit.Top/Bottom Letterboxing	Palkit ylös/alas
+edit.Side Letterboxing	Palkit sivuille
+edit.Film Grain	Filmirae
+edit.Violet Light	Violetti valo
+edit.Drifting Clouds	Ajelehtivat pilvet
+edit.Explosion	Räjähdys
+edit.Static	Kohina
+edit.Rising Dust	Nouseva pöly
+edit.Blown Dust	Lentävä pöly
+edit.Bubbles	Kuplat
+edit.Pink Miasma	Pinkki usva
+edit.Colored Smoke	Värillinen savu
+edit.Pink Motes	Pinkit hiukkaset
+edit.Rising Particles	Nousevat hiukkaset
+edit.Heart Wipe	Sydänvaihto
+edit.Color Flare	Väriheijastus
+edit.Drifting Flare	Liukuva heijastus
+edit.Beam Flare	Sädeheijastus
+edit.Spotlight	Kohdevalo
+edit.Sunbeams	Auringonsäteet
+edit.Flare and Ghosting	Heijastus ja kehä
+edit.Will-o'-Wisp	Virvatuli
+edit.Blue Light	Sininen valo
+edit.Flame Wipe	Liekkivaihto
+edit.Black Square Fade Out	Musta neliö
+edit.Black Door Wipe	Musta ovi
+edit.Black Shutter Wipe	Musta kaihdin
+edit.Black Diagonal Wipe	Musta lävistäjä
+edit.Pink Heart Wipe	Pinkki sydän
+edit.Sandstorm	Hiekkamyrsky
+edit.Sparkle Snow	Kimallelumi
+edit.Drifting Rose Petals	Ruusun terälehdet
+edit.Wafting White Petals	Valkoiset terälehdet
+edit.Black Feathers	Mustat sulat
+edit.Fireflies	Tulikärpäset
+edit.Confetti	Konfetti
+edit.It's Raining Yen	Jenisade
+edit.Coin Shower	Kolikkosade
+edit.Drifting Money	Lentävät setelit
+edit.Drifting Cards	Lentävät kortit
+edit.Heart Burst	Sydänryöppy
+edit.Normal	Tavallinen
+edit.Wink	Silmänisku
+edit.Perky Wink	Pirteä silmänisku
+edit.-.-	-.-
+edit.-o-	-o-
+edit.Arched Eyebrow	Kohotettu kulma
+edit.Forced Smile	Pakotettu hymy
+edit.Discomfited	Hämmentynyt
+edit.Swirly Eyes	Spiraalisilmät
+edit.Open Hand	Avoin käsi
+edit.Closed Hand	Nyrkki
+edit.Peace	Rauha
+edit.Holding Leek	Purjo kädessä
+edit.Thumbs Up	Peukku ylös
+edit.Pointing	Osoitus
+edit.Natural	Luonnollinen
+edit.Three Fingers Out	Kolme sormea
+edit.Rock	Kivi
+edit.Paper	Paperi
+edit.Finger Gun	Pistooli
+edit.Karate Chop	Karateisku
+edit.OK!	OK!
+edit.Hold	Pito
+edit.Fox	Kettu
+edit.Scoop	Kuppi
+edit.Spread	Levällään
+edit.Up	Ylös
+edit.Slightly Up	Vähän ylös
+edit.Down	Alas
+edit.Slightly Down	Vähän alas
+edit.Right	Oikealle
+edit.Slightly Right	Vähän oikealle
+edit.Left	Vasemmalle
+edit.Slightly Left	Vähän vasemmalle
+edit.Upper Right	Oikea ylä
+edit.Slightly Upper Right	Vähän oikea ylä
+edit.Upper Left	Vasen ylä
+edit.Slightly Upper Left	Vähän vasen ylä
+edit.Lower Right	Oikea ala
+edit.Slightly Lower Right	Vähän oikea ala
+edit.Lower Left	Vasen ala
+edit.Slightly Lower Left	Vähän vasen ala
+edit.Bangs	Otsatukka
+edit.Nose	Nenä
+edit.Toward Camera	Kameraan
+edit.Ah	A
+edit.Ee	I
+edit.Ooh	U
+edit.Ay	E
+edit.Oh	O
+edit.Ahaha	Hahaha
+edit.Hehe	Hehe
+edit.Ohh!	Oho!
+edit.Amused	Huvittunut
+edit.Wow!	Vau!
+edit.Eesh!	Yök!
+edit.Bwuhh?	Mitäää?
+edit.Nyohoho	Hohoho
+edit.Mic	Mikki
+edit.Leek	Purjo
+edit.Frozen Tuna	Pakastetonnikala
+edit.Ice Cream	Jäätelö
+edit.Rod	Keppi
+edit.Umbrella	Sateenvarjo
+edit.Magic Wand	Taikasauva
+edit.Lollipop	Tikkari
+edit.Hand Fan	Pyöreä viuhka
+edit.Paintbrush	Sivellin
+edit.Frying Pan	Paistinpannu
+edit.Ladle	Kauha
+edit.Winged Mic	Siipimikki
+edit.Glowstick	Valosauva
+edit.Baton	Tahtipuikko
+edit.Bouquet	Kimppu
+edit.Bell	Kulkunen
+edit.Tambourine	Tamburiini
+edit.Paper Fan	Paperiviuhka
+edit.Folding Fan	Taittoviuhka
+edit.Closed Fan	Suljettu viuhka
+edit.Video Mic	Videomikki
+edit.Plastic Bottle	Muovipullo
+edit.Juice Box	Mehutetra
+edit.Cell Phone	Kännykkä
+edit.Light Sword	Valomiekka
+edit.Fish Bones	Kalanruoto
+edit.Fun-Size Ice Cream	Minijäätelö
+edit.Fun-Size Ice Cream Bar	Minijäätelöpuikko
+edit.Pom-Pom	Pompon
+edit.Sunflower	Auringonkukka
+edit.Rose	Ruusu
+edit.Maraca	Marakassi
+edit.Megaphone	Megafoni
+edit.Heart Flashlight	Sydänlamppu
+edit.Star Flashlight	Tähtilamppu
+edit.Flag	Lippu
+edit.Disco Fan	Diskoviuhka
+edit.Toy Hammer	Leluvasara
+edit.Baguette	Patonki
+edit.Mini-Flashlight	Minilamppu
+edit.Announcer's Mic	Kuuluttajan mikki
+edit.Smartphone	Älypuhelin
+edit.Bullhorn	Kovaääninen
+edit.Schoolbag	Koululaukku
+edit.Spoon	Lusikka
+edit.Fork	Haarukka
+edit.Soda Can	Limutölkki
+edit.Drink Cup	Muki
+edit.Ice Cream Cup	Jäätelökuppi
+edit.Guitar Pick	Kitaran plektra
+edit.Bass Pick	Basson plektra
+edit.Drumstick	Rumpukapula
+edit.Pinwheel	Tuulihyrrä
+edit.Teddy Bear	Nalle
+edit.White Cane	Valkoinen keppi
+edit.Candy Bar Cell Phone	Vanha kännykkä
+edit.Video Camera	Videokamera
+edit.Miku Wand	Miku-sauva
+edit.Retro Video Camera	Retrokamera
+edit.Whisk	Vispilä
+edit.Small Lollipop	Pieni tikkari
+edit.Rice Dumplings	Dango
+edit.Cards	Kortit
+edit.Apple	Omena
+edit.Milk	Maito
+edit.Sunflower Bouquet	Auringonkukkakimppu
+edit.Tulip Bouquet	Tulppaanikimppu
+edit.Daisy Bouquet	Päivänkakkarakimppu
+edit.Onigiri	Onigiri
+edit.Coffee Mug	Kahvimuki
+edit.(Red Lights)	punaiset valot
+edit.(Blue Lights)	siniset valot
+edit.(White Lights)	valkoiset valot
+edit.(Right)	oikea
+edit.(Left)	vasen
+edit.(Reverse)	käänteinen
+edit.(Back)	taakse
+edit.(Sideways)	sivulle
+edit.(Forward)	eteenpäin
+edit.(Backward)	taaksepäin
+edit.(Female)	nainen
+edit.(Male)	mies
+edit.(Up)	ylös
+edit.(Down)	alas
+edit.(White)	valkoinen
+edit.(Black)	musta
+edit.(Right → Left)	oikea → vasen
+edit.(Left → Right)	vasen → oikea
+edit.(Top → Bottom)	ylä → ala
+edit.(Bottom → Top)	ala → ylä
+edit.(Center)	keskellä
+edit.(Small)	pieni
+edit.(Large)	suuri
+edit.(Red)	punainen
+edit.(Green)	vihreä
+edit.(Blue)	sininen
+edit.(Yellow)	keltainen
+edit.(Pink)	pinkki
+edit.(Aqua)	turkoosi
+edit.(Underfoot)	jaloissa
+edit.(Top and Bottom)	ylhäällä ja alhaalla
+edit.(Left Diagonal)	viisto vasen
+edit.(Centered)	keskellä
+edit.(Right Diagonal)	viisto oikea
+edit.(Right/Closed)	oikea/kiinni
+edit.(Left/Closed)	vasen/kiinni
+edit.(Eyes Closed)	silmät kiinni
+edit.(1 Finger)	1 sormi
+edit.(2 Fingers)	2 sormea
+edit.(Left Hand)	vasen käsi
+edit.(Right Hand)	oikea käsi
+edit.(Both Hands)	molemmat kädet
+edit.(Open)	auki
+edit.(White/Red)	valko-pun.
+edit.(Red/White)	puna-valk.
+edit.(On)	päällä
+edit.(Off)	pois
+edit.Determined	Päättäväinen
+edit.Pained	Tuskainen
+edit.Anguish	Ahdistus
+edit.Eager	Innokas
+edit.Wonder	Ihmetys
+edit.Alert	Valpas
+edit.Perky	Pirteä
+edit.Prim	Siivo
+edit.Gentle	Lempeä
+edit.Relaxed	Rentoutunut
+edit.Too Bright	Häikäistynyt
+edit.Thoughtful	Mietteliäs
+edit.Worried	Huolestunut
+edit.Lonely	Yksinäinen
+edit.Vacant	Poissaoleva
+edit.Calm	Tyyni
+edit.Slight Smile	Pieni hymy
+edit.Happy Grin	Iloinen virne
+edit.Confident	Itsevarma
+edit.Weepy	Itkuinen
+edit.Surprised	Yllättynyt
+edit.Serious Shock	Hirveä järkytys
+edit.Sidelong Glance	Sivusilmäys
+edit.Sexy	Seksikäs
+edit.Crying (><)	Itku (><)
+edit.Crying (><) + Shock	Itku (><) + järkytys
+edit.White-Eyed	Valkoiset silmät
+edit.White-Eyed + Shock	Valkoiset silmät + järkytys
+edit.Turned Down	Alaspäin
+edit.Turned Down (Slight)	Alaspäin (vähän)
+edit.Grin	Virne
+edit.Smooch	Suukko
+edit.Toothy	Hampaat
+edit.Gritted Teeth	Hampaat irvessä
+edit.Chuckle	Naurahdus
+edit.Dumbstruck	Mykistynyt
+edit.Shouting	Huuto
+edit.Scream	Kirkaisu
+edit.Mumbling	Mutina
+edit.Big Smile	Leveä hymy
+edit.Kittyface	Kissansuu
+edit.Neutral	Neutraali

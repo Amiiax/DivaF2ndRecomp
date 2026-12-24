@@ -3,7 +3,7 @@
 # Song names, lyrics and character names are left to the game.
 # "name": as listed in the F1 menu. "menu.<English>": the F1 menu itself. "button.<English>": the pictures of tools/make_buttons.py.
 name	Ελληνικά
-letters	ΆΈΉΊΌΎΏΐΑΒΓΔΕΖΗΘΙΚΛΜΝΞΟΠΡΣΤΥΦΧΨΩάέήίαβγδεζηθικλμνξοπρςστυφχψωόύώ
+letters	ΆΈΉΊΌΎΏΐΑΒΓΔΕΖΗΘΙΚΛΜΝΞΟΠΡΣΤΥΦΧΨΩάέήίαβγδεζηθικλμνξοπρςστυφχψωϊόύώ
 100000	Παίξε το παιχνίδι ρυθμού.
 100001	Επισκέψου το δωμάτιο ενός χαρακτήρα.
 100002	Αγόρασε modules και αντικείμενα.
@@ -3565,3 +3565,577 @@ room.37469	Φίλοι της σάμπα
 room.37482	Κουνήσου στον ξεσηκωτικό ρυθμό\nκαι άσε τα τύμπανα να σε\nπαρασύρουν!
 room.37566	Καπέλο (Tako Luka)
 room.37588	Τι κρύβει το μαγικό καπέλο;\nΈνα, δύο, τρία...!\nΜια Tako Luka!
+edit.Editing Studio	Στούντιο
+edit.Circus Tent	Σκηνή τσίρκου
+edit.Moonlit Ruins	Ερείπια με φεγγάρι
+edit.Room with Sofa	Δωμάτιο με καναπέ
+edit.Field	Λιβάδι
+edit.Desert	Έρημος
+edit.School Rooftop	Ταράτσα σχολείου
+edit.City Street	Δρόμος της πόλης
+edit.Sunset Riverbank	Όχθη στη δύση
+edit.Daytime Riverbank	Όχθη τη μέρα
+edit.Breezy Classroom	Τάξη με αεράκι
+edit.Beach	Παραλία
+edit.Ice Field	Παγωμένο πεδίο
+edit.Digital Highway	Ψηφιακός δρόμος
+edit.Ballroom	Αίθουσα χορού
+edit.Disco	Ντίσκο
+edit.Nightclub	Νάιτ κλαμπ
+edit.Science Zone	Ζώνη επιστήμης
+edit.Ruined Tower	Ερειπωμένος πύργος
+edit.World Tour	Γύρος του κόσμου
+edit.Triangular Stage	Τριγωνική σκηνή
+edit.Coastal Railway	Παράκτιο τρένο
+edit.Music Box Castle	Κάστρο μουσικής
+edit.Studio Apartment	Γκαρσονιέρα
+edit.Pastel Stage	Παστέλ σκηνή
+edit.Podium	Βάθρο
+edit.MMO Stage	Σκηνή MMO
+edit.Festival Stage	Σκηνή φεστιβάλ
+edit.Stage on Fire	Φλεγόμενη σκηνή
+edit.Pop Room	Ποπ δωμάτιο
+edit.Evening Sea Stage	Σκηνή στη θάλασσα
+edit.Christmas in the Park	Χριστούγεννα
+edit.Music Factory	Εργοστάσιο μουσικής
+edit.Poolside Resort	Θέρετρο με πισίνα
+edit.Desktop	Επιφάνεια εργασίας
+edit.Neon Stage	Σκηνή νέον
+edit.Forgotten Promise	Ξεχασμένη υπόσχεση
+edit.Futuristic Stage	Φουτουριστική σκηνή
+edit.Pixel World	Κόσμος από πίξελ
+edit.Live Arena	Συναυλιακή αρένα
+edit.Stained-Glass Church	Ναός με βιτρό
+edit.Outer Space	Διάστημα
+edit.Veggie Stage	Σκηνή λαχανικών
+edit.Church	Εκκλησία
+edit.Church (Ruins)	Εκκλησία (ερείπια)
+edit.School Fair Stage	Σχολική γιορτή
+edit.Roadside Stage	Σκηνή στον δρόμο
+edit.Street Stage	Υπαίθρια σκηνή
+edit.Concert Hall	Αίθουσα συναυλιών
+edit.☆ Stage	Σκηνή ☆
+edit.Lemongrass	Λεμονόχορτο
+edit.Keyboard Stage	Σκηνή με πλήκτρα
+edit.Laser Stage	Σκηνή λέιζερ
+edit.Butterfly Stage	Σκηνή πεταλούδων
+edit.Live in Concert	Ζωντανή συναυλία
+edit.Screen Stage	Σκηνή με οθόνες
+edit.Satellite Stage	Σκηνή δορυφόρου
+edit.Nature Stage	Σκηνή στη φύση
+edit.Tropical Beach	Τροπική παραλία
+edit.Field of Instruments	Λιβάδι οργάνων
+edit.Garden	Κήπος
+edit.Hilltop House (Day)	Σπίτι λόφου (μέρα)
+edit.Hilltop House (Night)	Σπίτι λόφου (νύχτα)
+edit.Bend in the Road	Στροφή του δρόμου
+edit.Classroom	Τάξη
+edit.Music Room	Αίθουσα μουσικής
+edit.Retro Candy Shop	Ρετρό καραμέλες
+edit.Colony Steps	Σκαλιά αποικίας
+edit.Clocktower	Πύργος ρολογιού
+edit.Underground Stage	Υπόγεια σκηνή
+edit.At Home	Στο σπίτι
+edit.Pink Room	Ροζ δωμάτιο
+edit.Control Room	Αίθουσα ελέγχου
+edit.Japanese Garden	Ιαπωνικός κήπος
+edit.Japanese Stage	Ιαπωνική σκηνή
+edit.Japanese Palace	Ιαπωνικό παλάτι
+edit.Japanese Sitting Room	Ιαπωνικό σαλόνι
+edit.Fantasy Highway	Δρόμος φαντασίας
+edit.Nighttime Highway	Δρόμος τη νύχτα
+edit.Futuretown	Πόλη του μέλλοντος
+edit.Giant Streetlights	Γιγάντια φανάρια
+edit.Cyberspace	Κυβερνοχώρος
+edit.Nightime Street Curb	Νυχτερινό πεζοδρόμιο
+edit.Otorii Stage	Σκηνή με τορίι
+edit.Planetarium	Πλανητάριο
+edit.Underpass	Υπόγεια διάβαση
+edit.White Room	Λευκό δωμάτιο
+edit.Rin-Lover's Room	Δωμάτιο φαν της Ριν
+edit.Violet Room	Μοβ δωμάτιο
+edit.Amidst the Grass	Μέσα στα χόρτα
+edit.Park Steps	Σκαλιά πάρκου
+edit.First Aid Stage	Πρώτες βοήθειες
+edit.Heart Stage	Σκηνή καρδιών
+edit.Railway Car	Βαγόνι τρένου
+edit.Central Control Room	Κέντρο ελέγχου
+edit.Space Station	Διαστημικός σταθμός
+edit.Ocean Blue Stage	Σκηνή ωκεανού
+edit.Throne Room	Αίθουσα θρόνου
+edit.Retro Gaming Bridge	Ρετρό γέφυρα
+edit.Dome Arena Stage	Σκηνή του θόλου
+edit.Lover Stage (Front Side)	Σκηνή Lover (πλ. Α)
+edit.Lover Stage (Flip Side)	Σκηνή Lover (πλ. Β)
+edit.Clocktower Interior	Μέσα στο ρολόι
+edit.Desolate Monument	Έρημο μνημείο
+edit.Ancient Ruins	Αρχαία ερείπια
+edit.Torii Pathway	Μονοπάτι τορίι
+edit.Old Tatami Room	Παλιό δωμάτιο
+edit.Birdcage	Κλουβί
+edit.Electroscape	Ηλεκτρικό τοπίο
+edit.Cherry Blossom Pathway	Δρόμος κερασιών
+edit.Summer Sky Crosswalk	Θερινή διάβαση
+edit.Nighttime Catwalk Stage	Νυχτερινή πασαρέλα
+edit.Corridor Intersection	Διασταύρωση
+edit.Apartment with Flowers	Σπίτι με λουλούδια
+edit.Clockwork Gear Stage	Σκηνή με γρανάζια
+edit.Lovely Plaza Stage	Όμορφη πλατεία
+edit.Cyber Blue Dome	Κυβερνοθόλος
+edit.Verdant Park	Πράσινο πάρκο
+edit.Office	Γραφείο
+edit.Atrium	Αίθριο
+edit.Field at Night	Λιβάδι τη νύχτα
+edit.Fenced-Off Wasteland	Περιφραγμένη αλάνα
+edit.Schoolyard Stage	Σκηνή στην αυλή
+edit.School Walkway	Σχολικός διάδρομος
+edit.Blast Furnace	Υψικάμινος
+edit.Dilapidated Room	Ρημαγμένο δωμάτιο
+edit.Lunar Garden	Κήπος του φεγγαριού
+edit.Snowy Field	Χιονισμένο πεδίο
+edit.Casino	Καζίνο
+edit.Bedroom	Υπνοδωμάτιο
+edit.Suspension Bridge	Κρεμαστή γέφυρα
+edit.Black Background	Μαύρο φόντο
+edit.White Background	Λευκό φόντο
+edit.Red Background	Κόκκινο φόντο
+edit.Green Background	Πράσινο φόντο
+edit.Blue Background	Μπλε φόντο
+edit.Yellow Background	Κίτρινο φόντο
+edit.Pink Background	Ροζ φόντο
+edit.Aqua Background	Γαλάζιο φόντο
+edit.Pale Red Background	Ανοιχτό κόκκινο
+edit.Pale Green Background	Ανοιχτό πράσινο
+edit.Pale Blue Background	Ανοιχτό μπλε
+edit.Pale Yellow Background	Ανοιχτό κίτρινο
+edit.Pale Pink Background	Ανοιχτό ροζ
+edit.Pale Aqua Background	Ανοιχτό γαλάζιο
+edit.Idling	Ακινησία
+edit.Normal Walk	Κανονικό βάδισμα
+edit.Swagger	Μάγκικο βάδισμα
+edit.Rhythmic Walk	Ρυθμικό βάδισμα
+edit.High-Step	Ψηλό βήμα
+edit.Sultry Walk	Αισθησιακό βάδισμα
+edit.Normal Run	Τρέξιμο
+edit.Airplane Run	Τρέξιμο αεροπλάνο
+edit.Sneaky Run	Κρυφό τρέξιμο
+edit.Over Here!	Εδώ είμαι!
+edit.What Do I Do?	Τι να κάνω;
+edit.Waving Hands	Κούνημα χεριών
+edit.Conducting	Μαέστρος
+edit.Skipping	Χοροπήδημα
+edit.Air Crawl	Κολύμπι στον αέρα
+edit.Go! Go! Go!	Πάμε! Πάμε!
+edit.Rabbit Ear Dance	Χορός λαγού
+edit.Interpretive Dance	Χορός έκφρασης
+edit.Cossack Dance	Κοζάκικος χορός
+edit.Springy Dance	Χορός ελατήριο
+edit.Jumping Dance	Χορός με άλματα
+edit.Tap Dance	Κλακέτες
+edit.Hip-Sway	Λίκνισμα γοφών
+edit.Hula Dance	Χούλα
+edit.Happy Dance	Χαρούμενος χορός
+edit.Monkey Dance	Χορός μαϊμούς
+edit.One-Two Step	Βήμα ένα-δύο
+edit.Sway	Λίκνισμα
+edit.One-Arm Counterclockwise Spin	Αριστερά, ένα χέρι
+edit.Two-Arm Clockwise Spin	Δεξιά, δύο χέρια
+edit.Greeting	Χαιρετισμός
+edit.Ballad	Μπαλάντα
+edit.Rhythm	Ρυθμός
+edit.Upper-Body Loop	Επανάληψη κορμού
+edit.Looping Motion	Συνεχής κίνηση
+edit.Holding Mic	Με μικρόφωνο
+edit.Ballet	Μπαλέτο
+edit.Long Dance	Μεγάλος χορός
+edit.Boy Band Dance	Χορός boy band
+edit.Breakdance	Μπρέικντανς
+edit.Superstar Dance	Χορός σούπερ σταρ
+edit.Star Idol Dance	Χορός άιντολ
+edit.TechPara	TechPara
+edit.Cheer Squad	Μαζορέτες
+edit.Forward Punches	Γροθιές
+edit.Original Dance	Δικός μου χορός
+edit.Masculine Walk	Αντρικό βάδισμα
+edit.Flamenco	Φλαμένκο
+edit.Awa Odori	Άουα Οντόρι
+edit.Obon Dance	Χορός Ομπόν
+edit.Comedic Dance	Αστείος χορός
+edit.Signature Pose	Πόζα-υπογραφή
+edit.Performance	Παράσταση
+edit.Stick Wave	Κούνημα ραβδιού
+edit.Stick Twirl	Στροφή ραβδιού
+edit.Fan Dance	Χορός βεντάλιας
+edit.Diagonal Sword Slash	Λοξή σπαθιά
+edit.Horizontal Sword Slash	Οριζόντια σπαθιά
+edit.Nod	Νεύμα
+edit.Bow	Υπόκλιση
+edit.Happy	Χαρά
+edit.Angry	Θυμός
+edit.Sad	Λύπη
+edit.Joy	Ευτυχία
+edit.Surprise	Έκπληξη
+edit.Laughter	Γέλιο
+edit.Troubled	Αμηχανία
+edit.Phone Call	Τηλεφώνημα
+edit.Present	Δώρο
+edit.No Way!	Αποκλείεται!
+edit.Sword Fight	Ξιφομαχία
+edit.Pop Star Dance	Χορός ποπ σταρ
+edit.Refusal	Άρνηση
+edit.Shoved	Σπρώξιμο
+edit.Moving and Singing	Τραγούδι εν κινήσει
+edit.Rendezvous	Ραντεβού
+edit.Seated	Καθιστή στάση
+edit.Robot Dance	Χορός ρομπότ
+edit.Oklahoma Mixer	Oklahoma Mixer
+edit.Twirling Dance	Χορός με στροφές
+edit.Grandiose Greeting	Μεγάλη υπόκλιση
+edit.Sitting on the Ground	Κάθισμα στο πάτωμα
+edit.Stage Greeting	Χαιρετισμός σκηνής
+edit.Maraca Shuffle	Χορός με μαράκες
+edit.Pump Up the Crowd	Ξεσηκωμός κοινού
+edit.Semaphore	Σηματοφόρος
+edit.Floating	Αιώρηση
+edit.Flashlight	Φακός
+edit.Grand Maestro	Μεγάλος μαέστρος
+edit.Secret	Μυστικό
+edit.Hug	Αγκαλιά
+edit.Tuckered Out	Εξάντληση
+edit.Sitting and Thinking	Κάθομαι και σκέφτομαι
+edit.Sitting and Dozing	Κάθομαι και νυστάζω
+edit.Two-Arm Counterclockwise Spin	Αριστερά, δύο χέρια
+edit.Exercise	Άσκηση
+edit.Macho Pose	Πόζα με μυς
+edit.Haka	Χάκα
+edit.Patty Cake	Παλαμάκια
+edit.Hand-Holding Twirl	Στροφή χέρι-χέρι
+edit.Pose Collection	Συλλογή από πόζες
+edit.Hop-Step Dance	Χορός hop-step
+edit.Twisty Dance	Χορός με λίκνισμα
+edit.Whirlwind Dance	Χορός σίφουνας
+edit.Para-Para	Πάρα-Πάρα
+edit.Disco Fever	Πυρετός της ντίσκο
+edit.Smartphone Fiddling	Με το κινητό
+edit.Quick Dance	Γρήγορος χορός
+edit.Dancing with Mic	Χορός με μικρόφωνο
+edit.Stepping Dance	Χορός με βηματάκια
+edit.Sitting and Singing	Τραγούδι καθιστά
+edit.Wriggly Dance	Κυματιστός χορός
+edit.Wiping Away Tears	Σκούπισμα δακρύων
+edit.Walk and Look Back	Βάδισμα και ματιά πίσω
+edit.Oops	Ωχ
+edit.Gossip at Desk	Κουτσομπολιό
+edit.Leaning on Desk	Ακουμπώ στο θρανίο
+edit.Looking Back	Ματιά πίσω
+edit.Affirming Tilt	Νεύμα «ναι»
+edit.Fluttery Dance	Ανάλαφρος χορός
+edit.Frolic	Σκέρτσα
+edit.Stage Dance	Χορός στη σκηνή
+edit.Sneaky Filming	Κρυφή λήψη
+edit.Alluring Dance	Σαγηνευτικός χορός
+edit.Happy Tambourine	Χαρούμενο ντέφι
+edit.Maraca Performance	Σόου με μαράκες
+edit.Calisthenics	Γυμναστική
+edit.Cheerleading	Εμψύχωση
+edit.Dance Steps	Βήματα χορού
+edit.Air Guitar	Κιθάρα στον αέρα
+edit.Air Keyboard	Πλήκτρα στον αέρα
+edit.Boxercise	Μποξ φίτνες
+edit.Guitar	Κιθάρα
+edit.Bass	Μπάσο
+edit.Drums	Ντραμς
+edit.Keyboard	Πλήκτρα
+edit.Violin	Βιολί
+edit.Mic Stand	Βάση μικροφώνου
+edit.None	Κανένα
+edit.Sakura Snow	Πέταλα σακούρα
+edit.Rain	Βροχή
+edit.Snow	Χιόνι
+edit.Lightning	Αστραπές
+edit.Fire	Φωτιά
+edit.Feathers	Φτερά
+edit.Fireworks	Πυροτεχνήματα
+edit.Hearts	Καρδιές
+edit.Sparkles	Λάμψεις
+edit.Lens Flare	Ανταύγεια
+edit.Beam of Light	Δέσμη φωτός
+edit.Dynamic Focus	Γραμμές εστίασης
+edit.Speed Lines	Γραμμές ταχύτητας
+edit.Fade Out	Σβήσιμο
+edit.Fade In	Εμφάνιση
+edit.Circular Black Fade Out	Μαύρος κύκλος
+edit.White Border	Λευκό πλαίσιο
+edit.Autumn Foliage	Φύλλα φθινοπώρου
+edit.Screen Filter	Φίλτρο οθόνης
+edit.Balls of Light	Μπάλες φωτός
+edit.Flower Petals	Πέταλα
+edit.Lightning Strike	Κεραυνός
+edit.Smoke	Καπνός
+edit.Sparkler	Βεγγαλικό
+edit.Falling Shards	Θραύσματα
+edit.Mysterious Aurora	Μυστήριο σέλας
+edit.Black Border	Μαύρο πλαίσιο
+edit.Dancing Embers	Χορός σπίθας
+edit.Red Light	Κόκκινο φως
+edit.Red Band	Κόκκινη λωρίδα
+edit.Shooting Stars	Πεφταστέρια
+edit.Top/Bottom Letterboxing	Λωρίδες πάνω
+edit.Side Letterboxing	Λωρίδες πλάι
+edit.Film Grain	Κόκκος φιλμ
+edit.Violet Light	Μοβ φως
+edit.Drifting Clouds	Σύννεφα
+edit.Explosion	Έκρηξη
+edit.Static	Παράσιτα
+edit.Rising Dust	Σκόνη πάνω
+edit.Blown Dust	Σκόνη στον αέρα
+edit.Bubbles	Φυσαλίδες
+edit.Pink Miasma	Ροζ ομίχλη
+edit.Colored Smoke	Χρωματιστός καπνός
+edit.Pink Motes	Ροζ κόκκοι
+edit.Rising Particles	Σωματίδια πάνω
+edit.Heart Wipe	Καρδιά
+edit.Color Flare	Έγχρωμη λάμψη
+edit.Drifting Flare	Κινούμενη λάμψη
+edit.Beam Flare	Ακτινωτή λάμψη
+edit.Spotlight	Προβολέας
+edit.Sunbeams	Ακτίνες ήλιου
+edit.Flare and Ghosting	Λάμψη και άλως
+edit.Will-o'-Wisp	Φωτάκι
+edit.Blue Light	Μπλε φως
+edit.Flame Wipe	Φλόγες
+edit.Black Square Fade Out	Μαύρο τετράγωνο
+edit.Black Door Wipe	Μαύρη πόρτα
+edit.Black Shutter Wipe	Μαύρο ρολό
+edit.Black Diagonal Wipe	Μαύρη διαγώνιος
+edit.Pink Heart Wipe	Ροζ καρδιά
+edit.Sandstorm	Αμμοθύελλα
+edit.Sparkle Snow	Λαμπερό χιόνι
+edit.Drifting Rose Petals	Ροδοπέταλα
+edit.Wafting White Petals	Λευκά πέταλα
+edit.Black Feathers	Μαύρα φτερά
+edit.Fireflies	Πυγολαμπίδες
+edit.Confetti	Κομφετί
+edit.It's Raining Yen	Βροχή από γιεν
+edit.Coin Shower	Βροχή κερμάτων
+edit.Drifting Money	Χαρτονομίσματα
+edit.Drifting Cards	Κάρτες
+edit.Heart Burst	Καρδούλες
+edit.Normal	Κανονικό
+edit.Wink	Ματάκι
+edit.Perky Wink	Ζωηρό ματάκι
+edit.-.-	-.-
+edit.-o-	-o-
+edit.Arched Eyebrow	Φρύδι
+edit.Forced Smile	Ψεύτικο γέλιο
+edit.Discomfited	Αμηχανία
+edit.Swirly Eyes	Σπιράλ μάτια
+edit.Open Hand	Ανοιχτή
+edit.Closed Hand	Γροθιά
+edit.Peace	Ειρήνη
+edit.Holding Leek	Με πράσο
+edit.Thumbs Up	Αντίχειρας
+edit.Pointing	Δείχνω
+edit.Natural	Φυσικό
+edit.Three Fingers Out	Τρία δάχτυλα
+edit.Rock	Πέτρα
+edit.Paper	Χαρτί
+edit.Finger Gun	Πιστόλι
+edit.Karate Chop	Καράτε
+edit.OK!	OK!
+edit.Hold	Κράτημα
+edit.Fox	Αλεπού
+edit.Scoop	Χούφτα
+edit.Spread	Ανοιγμένα
+edit.Up	Πάνω
+edit.Slightly Up	Λίγο πάνω
+edit.Down	Κάτω
+edit.Slightly Down	Λίγο κάτω
+edit.Right	Δεξιά
+edit.Slightly Right	Λίγο δεξιά
+edit.Left	Αριστερά
+edit.Slightly Left	Λίγο αριστερά
+edit.Upper Right	Πάνω δεξιά
+edit.Slightly Upper Right	Λίγο δεξιά ↑
+edit.Upper Left	Πάνω αριστερά
+edit.Slightly Upper Left	Λίγο αριστ. ↑
+edit.Lower Right	Κάτω δεξιά
+edit.Slightly Lower Right	Λίγο δεξιά ↓
+edit.Lower Left	Κάτω αριστερά
+edit.Slightly Lower Left	Λίγο αριστ. ↓
+edit.Bangs	Αφέλειες
+edit.Nose	Μύτη
+edit.Toward Camera	Στην κάμερα
+edit.Ah	Α
+edit.Ee	Ι
+edit.Ooh	Ου
+edit.Ay	Ε
+edit.Oh	Ο
+edit.Ahaha	Χαχαχα
+edit.Hehe	Χεχε
+edit.Ohh!	Ω!
+edit.Amused	Ευθυμία
+edit.Wow!	Ουάου!
+edit.Eesh!	Μπλιαχ!
+edit.Bwuhh?	Τιιι;
+edit.Nyohoho	Χο χο χο
+edit.Mic	Μικρόφωνο
+edit.Leek	Πράσο
+edit.Frozen Tuna	Τόνος
+edit.Ice Cream	Παγωτό
+edit.Rod	Μπαστούνι
+edit.Umbrella	Ομπρέλα
+edit.Magic Wand	Ραβδί
+edit.Lollipop	Γλειφιτζούρι
+edit.Hand Fan	Βεντάλια
+edit.Paintbrush	Πινέλο
+edit.Frying Pan	Τηγάνι
+edit.Ladle	Κουτάλα
+edit.Winged Mic	Φτερωτό μικρό
+edit.Glowstick	Φωτεινό στικ
+edit.Baton	Μπαγκέτα
+edit.Bouquet	Μπουκέτο
+edit.Bell	Κουδουνάκι
+edit.Tambourine	Ντέφι
+edit.Paper Fan	Χάρτινη βεντάλια
+edit.Folding Fan	Σπαστή βεντάλια
+edit.Closed Fan	Κλειστή βεντάλια
+edit.Video Mic	Μικρό
+edit.Plastic Bottle	Μπουκάλι
+edit.Juice Box	Χυμός
+edit.Cell Phone	Κινητό
+edit.Light Sword	Φωτόσπαθο
+edit.Fish Bones	Ψαροκόκαλο
+edit.Fun-Size Ice Cream	Μίνι παγωτό
+edit.Fun-Size Ice Cream Bar	Μίνι ξυλάκι
+edit.Pom-Pom	Πομπόν
+edit.Sunflower	Ηλιοτρόπιο
+edit.Rose	Τριαντάφυλλο
+edit.Maraca	Μαράκα
+edit.Megaphone	Τηλεβόας
+edit.Heart Flashlight	Φακός καρδιά
+edit.Star Flashlight	Φακός αστέρι
+edit.Flag	Σημαία
+edit.Disco Fan	Βεντάλια ντίσκο
+edit.Toy Hammer	Σφυράκι
+edit.Baguette	Φραντζόλα
+edit.Mini-Flashlight	Μίνι φακός
+edit.Announcer's Mic	Μικρό εκφωνητή
+edit.Smartphone	Smartphone
+edit.Bullhorn	Ντουντούκα
+edit.Schoolbag	Σάκα
+edit.Spoon	Κουτάλι
+edit.Fork	Πιρούνι
+edit.Soda Can	Κουτάκι
+edit.Drink Cup	Ποτήρι
+edit.Ice Cream Cup	Κύπελλο παγωτό
+edit.Guitar Pick	Πένα κιθάρας
+edit.Bass Pick	Πένα μπάσου
+edit.Drumstick	Μπαγκέτα ντραμς
+edit.Pinwheel	Μυλάκι
+edit.Teddy Bear	Αρκουδάκι
+edit.White Cane	Λευκό μπαστούνι
+edit.Candy Bar Cell Phone	Παλιό κινητό
+edit.Video Camera	Βιντεοκάμερα
+edit.Miku Wand	Ραβδί της Μίκου
+edit.Retro Video Camera	Ρετρό κάμερα
+edit.Whisk	Σύρμα
+edit.Small Lollipop	Μίνι γλειφιτζούρι
+edit.Rice Dumplings	Ντάνγκο
+edit.Cards	Κάρτες
+edit.Apple	Μήλο
+edit.Milk	Γάλα
+edit.Sunflower Bouquet	Ηλιοτρόπια
+edit.Tulip Bouquet	Τουλίπες
+edit.Daisy Bouquet	Μαργαρίτες
+edit.Onigiri	Ονίγκιρι
+edit.Coffee Mug	Κούπα καφέ
+edit.(Red Lights)	κόκκινο
+edit.(Blue Lights)	μπλε
+edit.(White Lights)	λευκό
+edit.(Right)	→
+edit.(Left)	←
+edit.(Reverse)	ανάποδα
+edit.(Back)	πίσω
+edit.(Sideways)	πλάι
+edit.(Forward)	εμπρός
+edit.(Backward)	πίσω
+edit.(Female)	γυν.
+edit.(Male)	άντ.
+edit.(Up)	↑
+edit.(Down)	↓
+edit.(White)	λευκό
+edit.(Black)	μαύρο
+edit.(Right → Left)	←
+edit.(Left → Right)	→
+edit.(Top → Bottom)	↓
+edit.(Bottom → Top)	↑
+edit.(Center)	κέντρο
+edit.(Small)	μικρό
+edit.(Large)	μεγάλο
+edit.(Red)	κόκκινο
+edit.(Green)	πράσινο
+edit.(Blue)	μπλε
+edit.(Yellow)	κίτρινο
+edit.(Pink)	ροζ
+edit.(Aqua)	γαλάζιο
+edit.(Underfoot)	κάτω
+edit.(Top and Bottom)	↑ και ↓
+edit.(Left Diagonal)	↖
+edit.(Centered)	κέντρο
+edit.(Right Diagonal)	↗
+edit.(Right/Closed)	→/κλειστό
+edit.(Left/Closed)	←/κλειστό
+edit.(Eyes Closed)	κλειστά
+edit.(1 Finger)	1
+edit.(2 Fingers)	2
+edit.(Left Hand)	αριστ.
+edit.(Right Hand)	δεξί
+edit.(Both Hands)	δύο
+edit.(Open)	ανοιχτή
+edit.(White/Red)	λευκό/κόκ.
+edit.(Red/White)	κόκ./λευκό
+edit.(On)	αναμ.
+edit.(Off)	σβηστ.
+edit.Determined	Αποφασισμένη
+edit.Pained	Πόνος
+edit.Anguish	Αγωνία
+edit.Eager	Ανυπομονησία
+edit.Wonder	Θαυμασμός
+edit.Alert	Επιφυλακή
+edit.Perky	Ζωντάνια
+edit.Prim	Σεμνά
+edit.Gentle	Τρυφερότητα
+edit.Relaxed	Χαλάρωση
+edit.Too Bright	Θάμπωμα
+edit.Thoughtful	Περισυλλογή
+edit.Worried	Ανησυχία
+edit.Lonely	Μοναξιά
+edit.Vacant	Αφηρημάδα
+edit.Calm	Ηρεμία
+edit.Slight Smile	Ελαφρύ χαμόγελο
+edit.Happy Grin	Πλατύ χαμόγελο
+edit.Confident	Σιγουριά
+edit.Weepy	Βουρκωμένα
+edit.Surprised	Έκπληξη
+edit.Serious Shock	Τρομερό σοκ
+edit.Sidelong Glance	Λοξή ματιά
+edit.Sexy	Σέξι
+edit.Crying (><)	Κλάμα (><)
+edit.Crying (><) + Shock	Κλάμα (><) + σοκ
+edit.White-Eyed	Άσπρα μάτια
+edit.White-Eyed + Shock	Άσπρα μάτια + σοκ
+edit.Turned Down	Προς τα κάτω
+edit.Turned Down (Slight)	Λίγο προς τα κάτω
+edit.Grin	Πλατύ γέλιο
+edit.Smooch	Φιλάκι
+edit.Toothy	Δόντια
+edit.Gritted Teeth	Σφιγμένα δόντια
+edit.Chuckle	Γελάκι
+edit.Dumbstruck	Άφωνο
+edit.Shouting	Φωνή
+edit.Scream	Κραυγή
+edit.Mumbling	Μουρμουρητό
+edit.Big Smile	Μεγάλο χαμόγελο
+edit.Kittyface	Στόμα γάτας
+edit.Neutral	Ουδέτερο

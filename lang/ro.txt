@@ -3561,3 +3561,577 @@ room.37469	Prieteni de samba
 room.37482	Mișcă-te în ritmul antrenant\nși lasă-te purtat de tobe!
 room.37566	Joben magic (Tako Luka)
 room.37588	Ce ascunde jobenul magic? Unu,\ndoi, trei...!\nO Tako Luka!
+edit.Editing Studio	Studio de editare
+edit.Circus Tent	Cort de circ
+edit.Moonlit Ruins	Ruine sub clar de lună
+edit.Room with Sofa	Cameră cu canapea
+edit.Field	Câmp
+edit.Desert	Deșert
+edit.School Rooftop	Acoperișul școlii
+edit.City Street	Stradă din oraș
+edit.Sunset Riverbank	Mal la apus
+edit.Daytime Riverbank	Mal ziua
+edit.Breezy Classroom	Clasă cu briză
+edit.Beach	Plajă
+edit.Ice Field	Câmp de gheață
+edit.Digital Highway	Autostradă digitală
+edit.Ballroom	Sală de bal
+edit.Disco	Discotecă
+edit.Nightclub	Club de noapte
+edit.Science Zone	Zonă științifică
+edit.Ruined Tower	Turn în ruină
+edit.World Tour	Turul lumii
+edit.Triangular Stage	Scenă triunghiulară
+edit.Coastal Railway	Cale ferată pe coastă
+edit.Music Box Castle	Castel cutie muzicală
+edit.Studio Apartment	Garsonieră
+edit.Pastel Stage	Scenă pastel
+edit.Podium	Podium
+edit.MMO Stage	Scenă MMO
+edit.Festival Stage	Scenă de festival
+edit.Stage on Fire	Scenă în flăcări
+edit.Pop Room	Cameră pop
+edit.Evening Sea Stage	Scenă la mare, seara
+edit.Christmas in the Park	Crăciun în parc
+edit.Music Factory	Fabrica de muzică
+edit.Poolside Resort	Hotel cu piscină
+edit.Desktop	Desktop
+edit.Neon Stage	Scenă neon
+edit.Forgotten Promise	Promisiune uitată
+edit.Futuristic Stage	Scenă futuristă
+edit.Pixel World	Lume de pixeli
+edit.Live Arena	Arenă de concerte
+edit.Stained-Glass Church	Biserică cu vitralii
+edit.Outer Space	Spațiu cosmic
+edit.Veggie Stage	Scena legumelor
+edit.Church	Biserică
+edit.Church (Ruins)	Biserică (în ruină)
+edit.School Fair Stage	Serbarea școlii
+edit.Roadside Stage	Scenă la marginea drumului
+edit.Street Stage	Scenă stradală
+edit.Concert Hall	Sală de concerte
+edit.☆ Stage	Scenă ☆
+edit.Lemongrass	Lemongrass
+edit.Keyboard Stage	Scenă cu clape
+edit.Laser Stage	Scenă laser
+edit.Butterfly Stage	Scenă cu fluturi
+edit.Live in Concert	Concert live
+edit.Screen Stage	Scenă cu ecrane
+edit.Satellite Stage	Scenă satelit
+edit.Nature Stage	Scenă în natură
+edit.Tropical Beach	Plajă tropicală
+edit.Field of Instruments	Câmp de instrumente
+edit.Garden	Grădină
+edit.Hilltop House (Day)	Casă pe deal (ziua)
+edit.Hilltop House (Night)	Casă pe deal (noaptea)
+edit.Bend in the Road	Cotul drumului
+edit.Classroom	Clasă
+edit.Music Room	Sală de muzică
+edit.Retro Candy Shop	Cofetărie retro
+edit.Colony Steps	Treptele coloniei
+edit.Clocktower	Turnul cu ceas
+edit.Underground Stage	Scenă subterană
+edit.At Home	Acasă
+edit.Pink Room	Cameră roz
+edit.Control Room	Cameră de control
+edit.Japanese Garden	Grădină japoneză
+edit.Japanese Stage	Scenă japoneză
+edit.Japanese Palace	Palat japonez
+edit.Japanese Sitting Room	Salon japonez
+edit.Fantasy Highway	Autostradă de basm
+edit.Nighttime Highway	Autostradă noaptea
+edit.Futuretown	Orașul viitorului
+edit.Giant Streetlights	Felinare uriașe
+edit.Cyberspace	Spațiu cibernetic
+edit.Nightime Street Curb	Trotuar noaptea
+edit.Otorii Stage	Scena marelui torii
+edit.Planetarium	Planetariu
+edit.Underpass	Pasaj subteran
+edit.White Room	Cameră albă
+edit.Rin-Lover's Room	Camera unui fan Rin
+edit.Violet Room	Cameră violet
+edit.Amidst the Grass	Prin iarbă
+edit.Park Steps	Trepte în parc
+edit.First Aid Stage	Scena de prim ajutor
+edit.Heart Stage	Scena inimilor
+edit.Railway Car	Vagon
+edit.Central Control Room	Centru de control
+edit.Space Station	Stație spațială
+edit.Ocean Blue Stage	Scenă albastru ocean
+edit.Throne Room	Sala tronului
+edit.Retro Gaming Bridge	Pod retro
+edit.Dome Arena Stage	Scena cupolei
+edit.Lover Stage (Front Side)	Scena Lover (fața A)
+edit.Lover Stage (Flip Side)	Scena Lover (fața B)
+edit.Clocktower Interior	În turnul cu ceas
+edit.Desolate Monument	Monument părăsit
+edit.Ancient Ruins	Ruine antice
+edit.Torii Pathway	Aleea torii
+edit.Old Tatami Room	Cameră veche cu tatami
+edit.Birdcage	Colivie
+edit.Electroscape	Electropeisaj
+edit.Cherry Blossom Pathway	Aleea cireșilor
+edit.Summer Sky Crosswalk	Trecere sub cerul verii
+edit.Nighttime Catwalk Stage	Podium de modă noaptea
+edit.Corridor Intersection	Intersecție de coridoare
+edit.Apartment with Flowers	Apartament cu flori
+edit.Clockwork Gear Stage	Scenă cu roți dințate
+edit.Lovely Plaza Stage	Piață încântătoare
+edit.Cyber Blue Dome	Cupolă cyber albastră
+edit.Verdant Park	Parc verde
+edit.Office	Birou
+edit.Atrium	Atrium
+edit.Field at Night	Câmp noaptea
+edit.Fenced-Off Wasteland	Maidan îngrădit
+edit.Schoolyard Stage	Scenă în curtea școlii
+edit.School Walkway	Pasaj la școală
+edit.Blast Furnace	Furnal
+edit.Dilapidated Room	Cameră dărăpănată
+edit.Lunar Garden	Grădină lunară
+edit.Snowy Field	Câmp înzăpezit
+edit.Casino	Cazinou
+edit.Bedroom	Dormitor
+edit.Suspension Bridge	Pod suspendat
+edit.Black Background	Fundal negru
+edit.White Background	Fundal alb
+edit.Red Background	Fundal roșu
+edit.Green Background	Fundal verde
+edit.Blue Background	Fundal albastru
+edit.Yellow Background	Fundal galben
+edit.Pink Background	Fundal roz
+edit.Aqua Background	Fundal turcoaz
+edit.Pale Red Background	Fundal roșu pal
+edit.Pale Green Background	Fundal verde pal
+edit.Pale Blue Background	Fundal albastru pal
+edit.Pale Yellow Background	Fundal galben pal
+edit.Pale Pink Background	Fundal roz pal
+edit.Pale Aqua Background	Fundal turcoaz pal
+edit.Idling	Repaus
+edit.Normal Walk	Mers normal
+edit.Swagger	Mers țanțoș
+edit.Rhythmic Walk	Mers în ritm
+edit.High-Step	Pas înalt
+edit.Sultry Walk	Mers senzual
+edit.Normal Run	Alergare normală
+edit.Airplane Run	Alergare ca avionul
+edit.Sneaky Run	Alergare pe furiș
+edit.Over Here!	Aici!
+edit.What Do I Do?	Ce să fac?
+edit.Waving Hands	Salut cu mâinile
+edit.Conducting	Dirijat
+edit.Skipping	Țopăit
+edit.Air Crawl	Înot în aer
+edit.Go! Go! Go!	Hai! Hai! Hai!
+edit.Rabbit Ear Dance	Dansul iepurașului
+edit.Interpretive Dance	Dans expresiv
+edit.Cossack Dance	Dans căzăcesc
+edit.Springy Dance	Dans elastic
+edit.Jumping Dance	Dans cu sărituri
+edit.Tap Dance	Step
+edit.Hip-Sway	Legănat din șolduri
+edit.Hula Dance	Hula
+edit.Happy Dance	Dans vesel
+edit.Monkey Dance	Dansul maimuței
+edit.One-Two Step	Pas unu-doi
+edit.Sway	Legănare
+edit.One-Arm Counterclockwise Spin	Rotire stânga, un braț
+edit.Two-Arm Clockwise Spin	Rotire dreapta, două brațe
+edit.Greeting	Salut
+edit.Ballad	Baladă
+edit.Rhythm	Ritm
+edit.Upper-Body Loop	Bucla trunchiului
+edit.Looping Motion	Mișcare în buclă
+edit.Holding Mic	Cu microfon
+edit.Ballet	Balet
+edit.Long Dance	Dans lung
+edit.Boy Band Dance	Dans de boy band
+edit.Breakdance	Breakdance
+edit.Superstar Dance	Dans de superstar
+edit.Star Idol Dance	Dans de idol
+edit.TechPara	TechPara
+edit.Cheer Squad	Majorete
+edit.Forward Punches	Pumni în față
+edit.Original Dance	Dans original
+edit.Masculine Walk	Mers bărbătesc
+edit.Flamenco	Flamenco
+edit.Awa Odori	Awa Odori
+edit.Obon Dance	Dans Obon
+edit.Comedic Dance	Dans comic
+edit.Signature Pose	Poza preferată
+edit.Performance	Reprezentație
+edit.Stick Wave	Fluturat bățul
+edit.Stick Twirl	Învârtit bățul
+edit.Fan Dance	Dans cu evantai
+edit.Diagonal Sword Slash	Lovitură oblică de sabie
+edit.Horizontal Sword Slash	Lovitură orizontală
+edit.Nod	Încuviințare
+edit.Bow	Plecăciune
+edit.Happy	Voios
+edit.Angry	Furios
+edit.Sad	Trist
+edit.Joy	Bucurie
+edit.Surprise	Surpriză
+edit.Laughter	Râs
+edit.Troubled	Încurcătură
+edit.Phone Call	Apel telefonic
+edit.Present	Cadou
+edit.No Way!	În niciun caz!
+edit.Sword Fight	Duel cu săbii
+edit.Pop Star Dance	Dans de star pop
+edit.Refusal	Refuz
+edit.Shoved	Împins
+edit.Moving and Singing	Cântat în mișcare
+edit.Rendezvous	Întâlnire
+edit.Seated	Așezat
+edit.Robot Dance	Dansul robotului
+edit.Oklahoma Mixer	Oklahoma Mixer
+edit.Twirling Dance	Dans cu rotiri
+edit.Grandiose Greeting	Plecăciune solemnă
+edit.Sitting on the Ground	Așezat pe jos
+edit.Stage Greeting	Salut pe scenă
+edit.Maraca Shuffle	Dans cu maracas
+edit.Pump Up the Crowd	Încălzirea publicului
+edit.Semaphore	Semafor
+edit.Floating	Plutire
+edit.Flashlight	Lanternă
+edit.Grand Maestro	Mare maestru
+edit.Secret	Secret
+edit.Hug	Îmbrățișare
+edit.Tuckered Out	Epuizat
+edit.Sitting and Thinking	Așezat, gânditor
+edit.Sitting and Dozing	Așezat, ațipit
+edit.Two-Arm Counterclockwise Spin	Rotire stânga, două brațe
+edit.Exercise	Exercițiu
+edit.Macho Pose	Poză musculoasă
+edit.Haka	Haka
+edit.Patty Cake	Joc din palme
+edit.Hand-Holding Twirl	Rotire mână în mână
+edit.Pose Collection	Colecție de poze
+edit.Hop-Step Dance	Dans hop-step
+edit.Twisty Dance	Dans unduitor
+edit.Whirlwind Dance	Dansul vârtejului
+edit.Para-Para	Para-Para
+edit.Disco Fever	Febra disco
+edit.Smartphone Fiddling	Pe smartphone
+edit.Quick Dance	Dans rapid
+edit.Dancing with Mic	Dans cu microfon
+edit.Stepping Dance	Dans cu pași mici
+edit.Sitting and Singing	Cântat așezat
+edit.Wriggly Dance	Dans șerpuit
+edit.Wiping Away Tears	Șters lacrimile
+edit.Walk and Look Back	Mers și privit înapoi
+edit.Oops	Hopa
+edit.Gossip at Desk	Bârfă la bancă
+edit.Leaning on Desk	Sprijin pe bancă
+edit.Looking Back	Privire înapoi
+edit.Affirming Tilt	Da din cap
+edit.Fluttery Dance	Dans fluturat
+edit.Frolic	Zburdat
+edit.Stage Dance	Dans pe scenă
+edit.Sneaky Filming	Filmat pe ascuns
+edit.Alluring Dance	Dans seducător
+edit.Happy Tambourine	Tamburină veselă
+edit.Maraca Performance	Număr cu maracas
+edit.Calisthenics	Gimnastică
+edit.Cheerleading	Încurajare
+edit.Dance Steps	Pași de dans
+edit.Air Guitar	Chitară imaginară
+edit.Air Keyboard	Clape imaginare
+edit.Boxercise	Box fitness
+edit.Guitar	Chitară
+edit.Bass	Bas
+edit.Drums	Tobe
+edit.Keyboard	Clape
+edit.Violin	Vioară
+edit.Mic Stand	Stativ de microfon
+edit.None	Niciunul
+edit.Sakura Snow	Ploaie de sakura
+edit.Rain	Ploaie
+edit.Snow	Ninsoare
+edit.Lightning	Fulgere
+edit.Fire	Foc
+edit.Feathers	Pene
+edit.Fireworks	Artificii
+edit.Hearts	Inimi
+edit.Sparkles	Scânteieri
+edit.Lens Flare	Reflex de lentilă
+edit.Beam of Light	Rază de lumină
+edit.Dynamic Focus	Linii de focalizare
+edit.Speed Lines	Linii de viteză
+edit.Fade Out	Estompare
+edit.Fade In	Apariție
+edit.Circular Black Fade Out	Cerc negru
+edit.White Border	Margine albă
+edit.Autumn Foliage	Frunze de toamnă
+edit.Screen Filter	Filtru de ecran
+edit.Balls of Light	Sfere de lumină
+edit.Flower Petals	Petale de flori
+edit.Lightning Strike	Lovitură de trăsnet
+edit.Smoke	Fum
+edit.Sparkler	Artificiu de mână
+edit.Falling Shards	Cioburi căzând
+edit.Mysterious Aurora	Auroră misterioasă
+edit.Black Border	Margine neagră
+edit.Dancing Embers	Jar dansând
+edit.Red Light	Lumină roșie
+edit.Red Band	Bandă roșie
+edit.Shooting Stars	Stele căzătoare
+edit.Top/Bottom Letterboxing	Benzi sus/jos
+edit.Side Letterboxing	Benzi laterale
+edit.Film Grain	Granulație de film
+edit.Violet Light	Lumină violet
+edit.Drifting Clouds	Nori în mișcare
+edit.Explosion	Explozie
+edit.Static	Paraziți
+edit.Rising Dust	Praf ridicat
+edit.Blown Dust	Praf în vânt
+edit.Bubbles	Bule
+edit.Pink Miasma	Ceață roz
+edit.Colored Smoke	Fum colorat
+edit.Pink Motes	Particule roz
+edit.Rising Particles	Particule în sus
+edit.Heart Wipe	Tranziție inimă
+edit.Color Flare	Reflex colorat
+edit.Drifting Flare	Reflex mobil
+edit.Beam Flare	Reflex în fascicul
+edit.Spotlight	Reflector
+edit.Sunbeams	Raze de soare
+edit.Flare and Ghosting	Reflex și halou
+edit.Will-o'-Wisp	Luminiță rătăcitoare
+edit.Blue Light	Lumină albastră
+edit.Flame Wipe	Tranziție flăcări
+edit.Black Square Fade Out	Pătrat negru
+edit.Black Door Wipe	Ușă neagră
+edit.Black Shutter Wipe	Jaluzea neagră
+edit.Black Diagonal Wipe	Diagonală neagră
+edit.Pink Heart Wipe	Inimă roz
+edit.Sandstorm	Furtună de nisip
+edit.Sparkle Snow	Zăpadă sclipitoare
+edit.Drifting Rose Petals	Petale de trandafir
+edit.Wafting White Petals	Petale albe
+edit.Black Feathers	Pene negre
+edit.Fireflies	Licurici
+edit.Confetti	Confetti
+edit.It's Raining Yen	Ploaie de yeni
+edit.Coin Shower	Ploaie de monede
+edit.Drifting Money	Bancnote
+edit.Drifting Cards	Cărți
+edit.Heart Burst	Explozie de inimi
+edit.Normal	Normal
+edit.Wink	Cu ochiul
+edit.Perky Wink	Cu ochiul, vioi
+edit.-.-	-.-
+edit.-o-	-o-
+edit.Arched Eyebrow	Sprânceană sus
+edit.Forced Smile	Zâmbet forțat
+edit.Discomfited	Descumpănit
+edit.Swirly Eyes	Ochi spirală
+edit.Open Hand	Mână deschisă
+edit.Closed Hand	Pumn
+edit.Peace	Pace
+edit.Holding Leek	Cu praz
+edit.Thumbs Up	Degetul mare sus
+edit.Pointing	Arată
+edit.Natural	Natural
+edit.Three Fingers Out	Trei degete
+edit.Rock	Piatră
+edit.Paper	Hârtie
+edit.Finger Gun	Pistol
+edit.Karate Chop	Lovitură karate
+edit.OK!	OK!
+edit.Hold	Ținut
+edit.Fox	Vulpe
+edit.Scoop	Căuș
+edit.Spread	Răsfirat
+edit.Up	Sus
+edit.Slightly Up	Puțin sus
+edit.Down	Jos
+edit.Slightly Down	Puțin jos
+edit.Right	Dreapta
+edit.Slightly Right	Puțin dreapta
+edit.Left	Stânga
+edit.Slightly Left	Puțin stânga
+edit.Upper Right	Dreapta sus
+edit.Slightly Upper Right	Puțin dreapta sus
+edit.Upper Left	Stânga sus
+edit.Slightly Upper Left	Puțin stânga sus
+edit.Lower Right	Dreapta jos
+edit.Slightly Lower Right	Puțin dreapta jos
+edit.Lower Left	Stânga jos
+edit.Slightly Lower Left	Puțin stânga jos
+edit.Bangs	Breton
+edit.Nose	Nas
+edit.Toward Camera	Spre cameră
+edit.Ah	A
+edit.Ee	I
+edit.Ooh	U
+edit.Ay	E
+edit.Oh	O
+edit.Ahaha	Hahaha
+edit.Hehe	Hehe
+edit.Ohh!	Oh!
+edit.Amused	Amuzament
+edit.Wow!	Uau!
+edit.Eesh!	Vai!
+edit.Bwuhh?	Poftiiim?
+edit.Nyohoho	Ho ho ho
+edit.Mic	Microfon
+edit.Leek	Praz
+edit.Frozen Tuna	Ton congelat
+edit.Ice Cream	Înghețată
+edit.Rod	Baston
+edit.Umbrella	Umbrelă
+edit.Magic Wand	Baghetă magică
+edit.Lollipop	Acadea
+edit.Hand Fan	Evantai rotund
+edit.Paintbrush	Pensulă
+edit.Frying Pan	Tigaie
+edit.Ladle	Polonic
+edit.Winged Mic	Microfon cu aripi
+edit.Glowstick	Băț luminos
+edit.Baton	Baghetă
+edit.Bouquet	Buchet
+edit.Bell	Clopoțel
+edit.Tambourine	Tamburină
+edit.Paper Fan	Evantai de hârtie
+edit.Folding Fan	Evantai pliabil
+edit.Closed Fan	Evantai închis
+edit.Video Mic	Microfon de clip
+edit.Plastic Bottle	Sticlă de plastic
+edit.Juice Box	Suc la cutie
+edit.Cell Phone	Telefon mobil
+edit.Light Sword	Sabie laser
+edit.Fish Bones	Schelet de pește
+edit.Fun-Size Ice Cream	Mini înghețată
+edit.Fun-Size Ice Cream Bar	Mini înghețată pe băț
+edit.Pom-Pom	Pompon
+edit.Sunflower	Floarea-soarelui
+edit.Rose	Trandafir
+edit.Maraca	Maraca
+edit.Megaphone	Megafon
+edit.Heart Flashlight	Lanternă inimă
+edit.Star Flashlight	Lanternă stea
+edit.Flag	Steag
+edit.Disco Fan	Evantai disco
+edit.Toy Hammer	Ciocan de jucărie
+edit.Baguette	Baghetă de pâine
+edit.Mini-Flashlight	Mini lanternă
+edit.Announcer's Mic	Microfon de crainic
+edit.Smartphone	Smartphone
+edit.Bullhorn	Portavoce
+edit.Schoolbag	Ghiozdan
+edit.Spoon	Lingură
+edit.Fork	Furculiță
+edit.Soda Can	Doză de suc
+edit.Drink Cup	Pahar
+edit.Ice Cream Cup	Cupă de înghețată
+edit.Guitar Pick	Pană de chitară
+edit.Bass Pick	Pană de bas
+edit.Drumstick	Băț de tobă
+edit.Pinwheel	Morișcă
+edit.Teddy Bear	Ursuleț de pluș
+edit.White Cane	Baston alb
+edit.Candy Bar Cell Phone	Telefon vechi
+edit.Video Camera	Cameră video
+edit.Miku Wand	Bagheta lui Miku
+edit.Retro Video Camera	Cameră video retro
+edit.Whisk	Tel
+edit.Small Lollipop	Acadea mică
+edit.Rice Dumplings	Dango
+edit.Cards	Cărți
+edit.Apple	Măr
+edit.Milk	Lapte
+edit.Sunflower Bouquet	Buchet floarea-soarelui
+edit.Tulip Bouquet	Buchet de lalele
+edit.Daisy Bouquet	Buchet de margarete
+edit.Onigiri	Onigiri
+edit.Coffee Mug	Cană de cafea
+edit.(Red Lights)	lumini roșii
+edit.(Blue Lights)	lumini albastre
+edit.(White Lights)	lumini albe
+edit.(Right)	dreapta
+edit.(Left)	stânga
+edit.(Reverse)	invers
+edit.(Back)	în spate
+edit.(Sideways)	lateral
+edit.(Forward)	înainte
+edit.(Backward)	înapoi
+edit.(Female)	femeie
+edit.(Male)	bărbat
+edit.(Up)	sus
+edit.(Down)	jos
+edit.(White)	alb
+edit.(Black)	negru
+edit.(Right → Left)	dr. → st.
+edit.(Left → Right)	st. → dr.
+edit.(Top → Bottom)	sus → jos
+edit.(Bottom → Top)	jos → sus
+edit.(Center)	centru
+edit.(Small)	mic
+edit.(Large)	mare
+edit.(Red)	roșu
+edit.(Green)	verde
+edit.(Blue)	albastru
+edit.(Yellow)	galben
+edit.(Pink)	roz
+edit.(Aqua)	turcoaz
+edit.(Underfoot)	la picioare
+edit.(Top and Bottom)	sus și jos
+edit.(Left Diagonal)	diagonală st.
+edit.(Centered)	centrat
+edit.(Right Diagonal)	diagonală dr.
+edit.(Right/Closed)	dreapta/înch.
+edit.(Left/Closed)	stânga/înch.
+edit.(Eyes Closed)	ochi închiși
+edit.(1 Finger)	1 deget
+edit.(2 Fingers)	2 degete
+edit.(Left Hand)	mâna stângă
+edit.(Right Hand)	mâna dreaptă
+edit.(Both Hands)	ambele mâini
+edit.(Open)	deschisă
+edit.(White/Red)	alb/roșu
+edit.(Red/White)	roșu/alb
+edit.(On)	aprinsă
+edit.(Off)	stinsă
+edit.Determined	Hotărâre
+edit.Pained	Durere
+edit.Anguish	Chin
+edit.Eager	Nerăbdare
+edit.Wonder	Uimire
+edit.Alert	Vigilență
+edit.Perky	Vioiciune
+edit.Prim	Cuminte
+edit.Gentle	Blândețe
+edit.Relaxed	Relaxare
+edit.Too Bright	Orbit de lumină
+edit.Thoughtful	Gânditor
+edit.Worried	Îngrijorare
+edit.Lonely	Singurătate
+edit.Vacant	Privire pierdută
+edit.Calm	Calm
+edit.Slight Smile	Zâmbet ușor
+edit.Happy Grin	Zâmbet fericit
+edit.Confident	Încredere
+edit.Weepy	Plângăcios
+edit.Surprised	Surpriză
+edit.Serious Shock	Șoc total
+edit.Sidelong Glance	Privire piezișă
+edit.Sexy	Sexy
+edit.Crying (><)	Plâns (><)
+edit.Crying (><) + Shock	Plâns (><) + șoc
+edit.White-Eyed	Ochi albi
+edit.White-Eyed + Shock	Ochi albi + șoc
+edit.Turned Down	În jos
+edit.Turned Down (Slight)	În jos (ușor)
+edit.Grin	Rânjet
+edit.Smooch	Pupic
+edit.Toothy	Dinți
+edit.Gritted Teeth	Dinți strânși
+edit.Chuckle	Chicot
+edit.Dumbstruck	Mut de uimire
+edit.Shouting	Strigăt
+edit.Scream	Țipăt
+edit.Mumbling	Mormăit
+edit.Big Smile	Zâmbet larg
+edit.Kittyface	Gură de pisică
+edit.Neutral	Neutră

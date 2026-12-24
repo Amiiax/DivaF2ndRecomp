@@ -3,7 +3,7 @@
 # Song names, lyrics and character names are left to the game.
 # "name": as listed in the F1 menu. "menu.<English>": the F1 menu itself. "button.<English>": the pictures of tools/make_buttons.py.
 name	Magyar
-letters	Őőű
+letters	ŐőŰű
 100000	Játssz a ritmusjátékkal!
 100001	Tölts időt a karakter szobájában!
 100002	Vegyél modulokat és tárgyakat!
@@ -3566,3 +3566,577 @@ room.37469	Szambabarátok
 room.37482	Mozogj a magával ragadó\nritmusra, és hagyd, hogy\nvigyenek a dobok!
 room.37566	Varázskalap (Tako Luka)
 room.37588	Mit rejt a varázskalap? Egy,\nkettő, három...!\nEgy Tako Luka-babát!
+edit.Editing Studio	Szerkesztőstúdió
+edit.Circus Tent	Cirkuszi sátor
+edit.Moonlit Ruins	Romok holdfényben
+edit.Room with Sofa	Szoba kanapéval
+edit.Field	Mező
+edit.Desert	Sivatag
+edit.School Rooftop	Iskolatető
+edit.City Street	Városi utca
+edit.Sunset Riverbank	Folyópart alkonyatkor
+edit.Daytime Riverbank	Folyópart nappal
+edit.Breezy Classroom	Szellős tanterem
+edit.Beach	Tengerpart
+edit.Ice Field	Jégmező
+edit.Digital Highway	Digitális autópálya
+edit.Ballroom	Bálterem
+edit.Disco	Diszkó
+edit.Nightclub	Éjszakai klub
+edit.Science Zone	Tudományos zóna
+edit.Ruined Tower	Romos torony
+edit.World Tour	Világ körüli út
+edit.Triangular Stage	Háromszögű színpad
+edit.Coastal Railway	Tengerparti vasút
+edit.Music Box Castle	Zenedoboz-kastély
+edit.Studio Apartment	Garzonlakás
+edit.Pastel Stage	Pasztell színpad
+edit.Podium	Dobogó
+edit.MMO Stage	MMO-színpad
+edit.Festival Stage	Fesztiválszínpad
+edit.Stage on Fire	Lángoló színpad
+edit.Pop Room	Popszoba
+edit.Evening Sea Stage	Esti tenger színpad
+edit.Christmas in the Park	Karácsony a parkban
+edit.Music Factory	Zenegyár
+edit.Poolside Resort	Medencés üdülő
+edit.Desktop	Számítógép-asztal
+edit.Neon Stage	Neonszínpad
+edit.Forgotten Promise	Elfeledett ígéret
+edit.Futuristic Stage	Futurisztikus színpad
+edit.Pixel World	Pixelvilág
+edit.Live Arena	Koncertaréna
+edit.Stained-Glass Church	Festett üvegű templom
+edit.Outer Space	Világűr
+edit.Veggie Stage	Zöldségszínpad
+edit.Church	Templom
+edit.Church (Ruins)	Templom (romos)
+edit.School Fair Stage	Iskolai ünnep színpad
+edit.Roadside Stage	Út menti színpad
+edit.Street Stage	Utcai színpad
+edit.Concert Hall	Koncertterem
+edit.☆ Stage	☆ színpad
+edit.Lemongrass	Citromfű
+edit.Keyboard Stage	Billentyűszínpad
+edit.Laser Stage	Lézerszínpad
+edit.Butterfly Stage	Pillangós színpad
+edit.Live in Concert	Élő koncert
+edit.Screen Stage	Kivetítős színpad
+edit.Satellite Stage	Műholdas színpad
+edit.Nature Stage	Természeti színpad
+edit.Tropical Beach	Trópusi tengerpart
+edit.Field of Instruments	Hangszerek mezeje
+edit.Garden	Kert
+edit.Hilltop House (Day)	Ház a dombon (nappal)
+edit.Hilltop House (Night)	Ház a dombon (éjjel)
+edit.Bend in the Road	Útkanyar
+edit.Classroom	Tanterem
+edit.Music Room	Zeneterem
+edit.Retro Candy Shop	Retró cukorkabolt
+edit.Colony Steps	A kolónia lépcsője
+edit.Clocktower	Óratorony
+edit.Underground Stage	Föld alatti színpad
+edit.At Home	Otthon
+edit.Pink Room	Rózsaszín szoba
+edit.Control Room	Vezérlőterem
+edit.Japanese Garden	Japánkert
+edit.Japanese Stage	Japán színpad
+edit.Japanese Palace	Japán palota
+edit.Japanese Sitting Room	Japán nappali
+edit.Fantasy Highway	Fantázia-autópálya
+edit.Nighttime Highway	Éjszakai autópálya
+edit.Futuretown	A jövő városa
+edit.Giant Streetlights	Óriás utcalámpák
+edit.Cyberspace	Kibertér
+edit.Nightime Street Curb	Éjszakai járda
+edit.Otorii Stage	Nagy torii színpad
+edit.Planetarium	Planetárium
+edit.Underpass	Aluljáró
+edit.White Room	Fehér szoba
+edit.Rin-Lover's Room	Egy Rin-rajongó szobája
+edit.Violet Room	Lila szoba
+edit.Amidst the Grass	A fű között
+edit.Park Steps	Parki lépcső
+edit.First Aid Stage	Elsősegély-színpad
+edit.Heart Stage	Szíves színpad
+edit.Railway Car	Vasúti kocsi
+edit.Central Control Room	Központi vezérlő
+edit.Space Station	Űrállomás
+edit.Ocean Blue Stage	Óceánkék színpad
+edit.Throne Room	Trónterem
+edit.Retro Gaming Bridge	Retró játékhíd
+edit.Dome Arena Stage	Kupolaszínpad
+edit.Lover Stage (Front Side)	Lover színpad (A oldal)
+edit.Lover Stage (Flip Side)	Lover színpad (B oldal)
+edit.Clocktower Interior	Az óratorony belseje
+edit.Desolate Monument	Elhagyott emlékmű
+edit.Ancient Ruins	Ősi romok
+edit.Torii Pathway	Torii-sétány
+edit.Old Tatami Room	Régi tatamis szoba
+edit.Birdcage	Madárkalitka
+edit.Electroscape	Elektrotáj
+edit.Cherry Blossom Pathway	Cseresznyefasor
+edit.Summer Sky Crosswalk	Nyári zebra
+edit.Nighttime Catwalk Stage	Éjszakai kifutó
+edit.Corridor Intersection	Folyosók kereszteződése
+edit.Apartment with Flowers	Virágos lakás
+edit.Clockwork Gear Stage	Fogaskerék-színpad
+edit.Lovely Plaza Stage	Bájos tér
+edit.Cyber Blue Dome	Kiberkék kupola
+edit.Verdant Park	Zöldellő park
+edit.Office	Iroda
+edit.Atrium	Átrium
+edit.Field at Night	Mező éjjel
+edit.Fenced-Off Wasteland	Elkerített pusztaság
+edit.Schoolyard Stage	Iskolaudvari színpad
+edit.School Walkway	Iskolai átjáró
+edit.Blast Furnace	Nagyolvasztó
+edit.Dilapidated Room	Lepusztult szoba
+edit.Lunar Garden	Holdkert
+edit.Snowy Field	Havas mező
+edit.Casino	Kaszinó
+edit.Bedroom	Hálószoba
+edit.Suspension Bridge	Függőhíd
+edit.Black Background	Fekete háttér
+edit.White Background	Fehér háttér
+edit.Red Background	Piros háttér
+edit.Green Background	Zöld háttér
+edit.Blue Background	Kék háttér
+edit.Yellow Background	Sárga háttér
+edit.Pink Background	Rózsaszín háttér
+edit.Aqua Background	Türkiz háttér
+edit.Pale Red Background	Halványpiros háttér
+edit.Pale Green Background	Halványzöld háttér
+edit.Pale Blue Background	Halványkék háttér
+edit.Pale Yellow Background	Halványsárga háttér
+edit.Pale Pink Background	Halvány rózsaszín háttér
+edit.Pale Aqua Background	Halványtürkiz háttér
+edit.Idling	Pihenő
+edit.Normal Walk	Normál járás
+edit.Swagger	Laza járás
+edit.Rhythmic Walk	Ritmusos járás
+edit.High-Step	Díszlépés
+edit.Sultry Walk	Érzéki járás
+edit.Normal Run	Normál futás
+edit.Airplane Run	Repülős futás
+edit.Sneaky Run	Lopakodó futás
+edit.Over Here!	Itt vagyok!
+edit.What Do I Do?	Mit tegyek?
+edit.Waving Hands	Integetés
+edit.Conducting	Vezénylés
+edit.Skipping	Szökdécselés
+edit.Air Crawl	Úszás a levegőben
+edit.Go! Go! Go!	Hajrá! Hajrá!
+edit.Rabbit Ear Dance	Nyuszitánc
+edit.Interpretive Dance	Kifejező tánc
+edit.Cossack Dance	Kozáktánc
+edit.Springy Dance	Rugózó tánc
+edit.Jumping Dance	Ugráló tánc
+edit.Tap Dance	Sztepptánc
+edit.Hip-Sway	Csípőringatás
+edit.Hula Dance	Hula
+edit.Happy Dance	Vidám tánc
+edit.Monkey Dance	Majomtánc
+edit.One-Two Step	Egy-kettő lépés
+edit.Sway	Ringatózás
+edit.One-Arm Counterclockwise Spin	Balra forgás, egy kar
+edit.Two-Arm Clockwise Spin	Jobbra forgás, két kar
+edit.Greeting	Üdvözlés
+edit.Ballad	Ballada
+edit.Rhythm	Ritmus
+edit.Upper-Body Loop	Felsőtest-ismétlés
+edit.Looping Motion	Ismétlődő mozgás
+edit.Holding Mic	Mikrofonnal
+edit.Ballet	Balett
+edit.Long Dance	Hosszú tánc
+edit.Boy Band Dance	Fiúbandatánc
+edit.Breakdance	Breaktánc
+edit.Superstar Dance	Szupersztártánc
+edit.Star Idol Dance	Idoltánc
+edit.TechPara	TechPara
+edit.Cheer Squad	Pomponlányok
+edit.Forward Punches	Ökölcsapások
+edit.Original Dance	Saját tánc
+edit.Masculine Walk	Férfias járás
+edit.Flamenco	Flamenco
+edit.Awa Odori	Awa Odori
+edit.Obon Dance	Obon-tánc
+edit.Comedic Dance	Mókás tánc
+edit.Signature Pose	Védjegypóz
+edit.Performance	Előadás
+edit.Stick Wave	Botlengetés
+edit.Stick Twirl	Botforgatás
+edit.Fan Dance	Legyezőtánc
+edit.Diagonal Sword Slash	Átlós kardvágás
+edit.Horizontal Sword Slash	Vízszintes kardvágás
+edit.Nod	Bólintás
+edit.Bow	Meghajlás
+edit.Happy	Vidám
+edit.Angry	Dühös
+edit.Sad	Szomorú
+edit.Joy	Öröm
+edit.Surprise	Meglepetés
+edit.Laughter	Nevetés
+edit.Troubled	Zavar
+edit.Phone Call	Telefonhívás
+edit.Present	Ajándék
+edit.No Way!	Szó sem lehet róla!
+edit.Sword Fight	Kardpárbaj
+edit.Pop Star Dance	Popsztártánc
+edit.Refusal	Elutasítás
+edit.Shoved	Meglökve
+edit.Moving and Singing	Éneklés mozgás közben
+edit.Rendezvous	Találka
+edit.Seated	Ülve
+edit.Robot Dance	Robottánc
+edit.Oklahoma Mixer	Oklahoma Mixer
+edit.Twirling Dance	Pörgős tánc
+edit.Grandiose Greeting	Pompás meghajlás
+edit.Sitting on the Ground	Ülés a földön
+edit.Stage Greeting	Színpadi köszöntés
+edit.Maraca Shuffle	Maracastánc
+edit.Pump Up the Crowd	Közönség felpörgetése
+edit.Semaphore	Szemafor
+edit.Floating	Lebegés
+edit.Flashlight	Zseblámpa
+edit.Grand Maestro	Nagy mester
+edit.Secret	Titok
+edit.Hug	Ölelés
+edit.Tuckered Out	Kimerülve
+edit.Sitting and Thinking	Ülve, elmerengve
+edit.Sitting and Dozing	Ülve, elbóbiskolva
+edit.Two-Arm Counterclockwise Spin	Balra forgás, két kar
+edit.Exercise	Gyakorlat
+edit.Macho Pose	Izompóz
+edit.Haka	Haka
+edit.Patty Cake	Tapsolós játék
+edit.Hand-Holding Twirl	Kézen fogva pörgés
+edit.Pose Collection	Pózgyűjtemény
+edit.Hop-Step Dance	Hop-step tánc
+edit.Twisty Dance	Csavaros tánc
+edit.Whirlwind Dance	Forgószéltánc
+edit.Para-Para	Para-Para
+edit.Disco Fever	Diszkóláz
+edit.Smartphone Fiddling	Okostelefonozás
+edit.Quick Dance	Gyors tánc
+edit.Dancing with Mic	Tánc mikrofonnal
+edit.Stepping Dance	Lépegető tánc
+edit.Sitting and Singing	Éneklés ülve
+edit.Wriggly Dance	Tekergőző tánc
+edit.Wiping Away Tears	Könnytörlés
+edit.Walk and Look Back	Visszanézés séta közben
+edit.Oops	Hoppá
+edit.Gossip at Desk	Pletyka a padnál
+edit.Leaning on Desk	Padnak dőlve
+edit.Looking Back	Visszatekintés
+edit.Affirming Tilt	Igenlő fejbiccentés
+edit.Fluttery Dance	Lebbenő tánc
+edit.Frolic	Szökellés
+edit.Stage Dance	Színpadi tánc
+edit.Sneaky Filming	Titkos filmezés
+edit.Alluring Dance	Csábító tánc
+edit.Happy Tambourine	Vidám tamburin
+edit.Maraca Performance	Maracas-előadás
+edit.Calisthenics	Torna
+edit.Cheerleading	Szurkolás
+edit.Dance Steps	Tánclépések
+edit.Air Guitar	Léggitár
+edit.Air Keyboard	Légbillentyű
+edit.Boxercise	Boxfitnesz
+edit.Guitar	Gitár
+edit.Bass	Basszusgitár
+edit.Drums	Dob
+edit.Keyboard	Billentyű
+edit.Violin	Hegedű
+edit.Mic Stand	Mikrofonállvány
+edit.None	Nincs
+edit.Sakura Snow	Szakuraeső
+edit.Rain	Eső
+edit.Snow	Hó
+edit.Lightning	Villámok
+edit.Fire	Tűz
+edit.Feathers	Tollak
+edit.Fireworks	Tűzijáték
+edit.Hearts	Szívek
+edit.Sparkles	Csillámok
+edit.Lens Flare	Fénytörés
+edit.Beam of Light	Fénysugár
+edit.Dynamic Focus	Fókuszvonalak
+edit.Speed Lines	Sebességvonalak
+edit.Fade Out	Elsötétülés
+edit.Fade In	Kivilágosodás
+edit.Circular Black Fade Out	Fekete kör
+edit.White Border	Fehér keret
+edit.Autumn Foliage	Őszi lombok
+edit.Screen Filter	Képszűrő
+edit.Balls of Light	Fénygömbök
+edit.Flower Petals	Virágszirmok
+edit.Lightning Strike	Villámcsapás
+edit.Smoke	Füst
+edit.Sparkler	Csillagszóró
+edit.Falling Shards	Hulló szilánkok
+edit.Mysterious Aurora	Rejtélyes sarki fény
+edit.Black Border	Fekete keret
+edit.Dancing Embers	Táncoló parázs
+edit.Red Light	Vörös fény
+edit.Red Band	Vörös sáv
+edit.Shooting Stars	Hullócsillagok
+edit.Top/Bottom Letterboxing	Sávok fent/lent
+edit.Side Letterboxing	Sávok oldalt
+edit.Film Grain	Filmszemcse
+edit.Violet Light	Lila fény
+edit.Drifting Clouds	Vonuló felhők
+edit.Explosion	Robbanás
+edit.Static	Képzaj
+edit.Rising Dust	Felszálló por
+edit.Blown Dust	Szálló por
+edit.Bubbles	Buborékok
+edit.Pink Miasma	Rózsaszín pára
+edit.Colored Smoke	Színes füst
+edit.Pink Motes	Rózsaszín pettyek
+edit.Rising Particles	Emelkedő szemcsék
+edit.Heart Wipe	Szív áttűnés
+edit.Color Flare	Színes csillanás
+edit.Drifting Flare	Úszó csillanás
+edit.Beam Flare	Sugaras csillanás
+edit.Spotlight	Reflektor
+edit.Sunbeams	Napsugarak
+edit.Flare and Ghosting	Csillanás és halo
+edit.Will-o'-Wisp	Lidércfény
+edit.Blue Light	Kék fény
+edit.Flame Wipe	Láng áttűnés
+edit.Black Square Fade Out	Fekete négyzet
+edit.Black Door Wipe	Fekete ajtó
+edit.Black Shutter Wipe	Fekete redőny
+edit.Black Diagonal Wipe	Fekete átló
+edit.Pink Heart Wipe	Rózsaszín szív
+edit.Sandstorm	Homokvihar
+edit.Sparkle Snow	Csillogó hó
+edit.Drifting Rose Petals	Rózsaszirmok
+edit.Wafting White Petals	Fehér szirmok
+edit.Black Feathers	Fekete tollak
+edit.Fireflies	Szentjánosbogarak
+edit.Confetti	Konfetti
+edit.It's Raining Yen	Jen-eső
+edit.Coin Shower	Pénzeső
+edit.Drifting Money	Bankjegyek
+edit.Drifting Cards	Kártyák
+edit.Heart Burst	Szívrobbanás
+edit.Normal	Normál
+edit.Wink	Kacsintás
+edit.Perky Wink	Élénk kacsintás
+edit.-.-	-.-
+edit.-o-	-o-
+edit.Arched Eyebrow	Felvont szemöldök
+edit.Forced Smile	Erőltetett mosoly
+edit.Discomfited	Zavarodott
+edit.Swirly Eyes	Spirális szemek
+edit.Open Hand	Nyitott tenyér
+edit.Closed Hand	Ököl
+edit.Peace	Béke
+edit.Holding Leek	Póréval
+edit.Thumbs Up	Hüvelykujj fel
+edit.Pointing	Mutatás
+edit.Natural	Természetes
+edit.Three Fingers Out	Három ujj
+edit.Rock	Kő
+edit.Paper	Papír
+edit.Finger Gun	Pisztoly
+edit.Karate Chop	Karateütés
+edit.OK!	OK!
+edit.Hold	Fogás
+edit.Fox	Róka
+edit.Scoop	Merítő
+edit.Spread	Széttárt
+edit.Up	Fel
+edit.Slightly Up	Kicsit fel
+edit.Down	Le
+edit.Slightly Down	Kicsit le
+edit.Right	Jobbra
+edit.Slightly Right	Kicsit jobbra
+edit.Left	Balra
+edit.Slightly Left	Kicsit balra
+edit.Upper Right	Jobbra fel
+edit.Slightly Upper Right	Kicsit jobbra fel
+edit.Upper Left	Balra fel
+edit.Slightly Upper Left	Kicsit balra fel
+edit.Lower Right	Jobbra le
+edit.Slightly Lower Right	Kicsit jobbra le
+edit.Lower Left	Balra le
+edit.Slightly Lower Left	Kicsit balra le
+edit.Bangs	Frufru
+edit.Nose	Orr
+edit.Toward Camera	A kamerába
+edit.Ah	Á
+edit.Ee	Í
+edit.Ooh	Ú
+edit.Ay	É
+edit.Oh	Ó
+edit.Ahaha	Hahaha
+edit.Hehe	Hehe
+edit.Ohh!	Ó!
+edit.Amused	Jókedv
+edit.Wow!	Hű!
+edit.Eesh!	Jaj!
+edit.Bwuhh?	Hogy miii?
+edit.Nyohoho	Hohoho
+edit.Mic	Mikrofon
+edit.Leek	Póréhagyma
+edit.Frozen Tuna	Fagyasztott tonhal
+edit.Ice Cream	Fagylalt
+edit.Rod	Bot
+edit.Umbrella	Esernyő
+edit.Magic Wand	Varázspálca
+edit.Lollipop	Nyalóka
+edit.Hand Fan	Kerek legyező
+edit.Paintbrush	Ecset
+edit.Frying Pan	Serpenyő
+edit.Ladle	Merőkanál
+edit.Winged Mic	Szárnyas mikrofon
+edit.Glowstick	Világító rúd
+edit.Baton	Karmesterpálca
+edit.Bouquet	Csokor
+edit.Bell	Csengő
+edit.Tambourine	Tamburin
+edit.Paper Fan	Papírlegyező
+edit.Folding Fan	Összecsukható legyező
+edit.Closed Fan	Csukott legyező
+edit.Video Mic	Klipmikrofon
+edit.Plastic Bottle	Műanyag palack
+edit.Juice Box	Dobozos üdítő
+edit.Cell Phone	Mobiltelefon
+edit.Light Sword	Fénykard
+edit.Fish Bones	Halcsont
+edit.Fun-Size Ice Cream	Mini fagylalt
+edit.Fun-Size Ice Cream Bar	Mini jégkrém
+edit.Pom-Pom	Pompon
+edit.Sunflower	Napraforgó
+edit.Rose	Rózsa
+edit.Maraca	Maraca
+edit.Megaphone	Megafon
+edit.Heart Flashlight	Szívlámpa
+edit.Star Flashlight	Csillaglámpa
+edit.Flag	Zászló
+edit.Disco Fan	Diszkólegyező
+edit.Toy Hammer	Játékkalapács
+edit.Baguette	Bagett
+edit.Mini-Flashlight	Mini lámpa
+edit.Announcer's Mic	Bemondómikrofon
+edit.Smartphone	Okostelefon
+edit.Bullhorn	Hangosbemondó
+edit.Schoolbag	Iskolatáska
+edit.Spoon	Kanál
+edit.Fork	Villa
+edit.Soda Can	Üdítős doboz
+edit.Drink Cup	Pohár
+edit.Ice Cream Cup	Kelyhes fagylalt
+edit.Guitar Pick	Gitárpengető
+edit.Bass Pick	Basszuspengető
+edit.Drumstick	Dobverő
+edit.Pinwheel	Szélforgó
+edit.Teddy Bear	Plüssmackó
+edit.White Cane	Fehér bot
+edit.Candy Bar Cell Phone	Régi mobil
+edit.Video Camera	Videokamera
+edit.Miku Wand	Miku-pálca
+edit.Retro Video Camera	Retró videokamera
+edit.Whisk	Habverő
+edit.Small Lollipop	Kis nyalóka
+edit.Rice Dumplings	Dango
+edit.Cards	Kártyák
+edit.Apple	Alma
+edit.Milk	Tej
+edit.Sunflower Bouquet	Napraforgócsokor
+edit.Tulip Bouquet	Tulipáncsokor
+edit.Daisy Bouquet	Margarétacsokor
+edit.Onigiri	Onigiri
+edit.Coffee Mug	Kávésbögre
+edit.(Red Lights)	piros fény
+edit.(Blue Lights)	kék fény
+edit.(White Lights)	fehér fény
+edit.(Right)	jobb
+edit.(Left)	bal
+edit.(Reverse)	fordított
+edit.(Back)	hátra
+edit.(Sideways)	oldalra
+edit.(Forward)	előre
+edit.(Backward)	hátra
+edit.(Female)	nő
+edit.(Male)	férfi
+edit.(Up)	fel
+edit.(Down)	le
+edit.(White)	fehér
+edit.(Black)	fekete
+edit.(Right → Left)	jobb → bal
+edit.(Left → Right)	bal → jobb
+edit.(Top → Bottom)	fent → lent
+edit.(Bottom → Top)	lent → fent
+edit.(Center)	közép
+edit.(Small)	kicsi
+edit.(Large)	nagy
+edit.(Red)	piros
+edit.(Green)	zöld
+edit.(Blue)	kék
+edit.(Yellow)	sárga
+edit.(Pink)	rózsaszín
+edit.(Aqua)	türkiz
+edit.(Underfoot)	lábnál
+edit.(Top and Bottom)	fent és lent
+edit.(Left Diagonal)	átlós bal
+edit.(Centered)	középen
+edit.(Right Diagonal)	átlós jobb
+edit.(Right/Closed)	jobb/csukva
+edit.(Left/Closed)	bal/csukva
+edit.(Eyes Closed)	csukott szem
+edit.(1 Finger)	1 ujj
+edit.(2 Fingers)	2 ujj
+edit.(Left Hand)	bal kéz
+edit.(Right Hand)	jobb kéz
+edit.(Both Hands)	két kéz
+edit.(Open)	nyitva
+edit.(White/Red)	fehér/piros
+edit.(Red/White)	piros/fehér
+edit.(On)	be
+edit.(Off)	ki
+edit.Determined	Elszántság
+edit.Pained	Fájdalom
+edit.Anguish	Gyötrelem
+edit.Eager	Buzgóság
+edit.Wonder	Ámulat
+edit.Alert	Éberség
+edit.Perky	Élénkség
+edit.Prim	Illedelmesen
+edit.Gentle	Gyengédség
+edit.Relaxed	Nyugalom
+edit.Too Bright	Elvakítva
+edit.Thoughtful	Töprengés
+edit.Worried	Aggodalom
+edit.Lonely	Magány
+edit.Vacant	Révedezés
+edit.Calm	Higgadtság
+edit.Slight Smile	Halvány mosoly
+edit.Happy Grin	Boldog vigyor
+edit.Confident	Magabiztosság
+edit.Weepy	Sírósan
+edit.Surprised	Meglepetés
+edit.Serious Shock	Óriási sokk
+edit.Sidelong Glance	Oldalpillantás
+edit.Sexy	Szexi
+edit.Crying (><)	Sírás (><)
+edit.Crying (><) + Shock	Sírás (><) + sokk
+edit.White-Eyed	Fehér szem
+edit.White-Eyed + Shock	Fehér szem + sokk
+edit.Turned Down	Lefelé
+edit.Turned Down (Slight)	Lefelé (kicsit)
+edit.Grin	Vigyor
+edit.Smooch	Puszi
+edit.Toothy	Fogak
+edit.Gritted Teeth	Összeszorított fogak
+edit.Chuckle	Kuncogás
+edit.Dumbstruck	Elképedés
+edit.Shouting	Kiáltás
+edit.Scream	Sikoly
+edit.Mumbling	Motyogás
+edit.Big Smile	Széles mosoly
+edit.Kittyface	Cicaszáj
+edit.Neutral	Semleges

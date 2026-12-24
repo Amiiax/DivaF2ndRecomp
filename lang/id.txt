@@ -3561,3 +3561,577 @@ room.37469	Sahabat Samba
 room.37482	Bergeraklah mengikuti irama\nyang asyik dan biarkan drumnya\nmembawamu!
 room.37566	Topi Sulap (Tako Luka)
 room.37588	Apa isi topi sulap ini? Satu,\ndua, tiga...!\nTako Luka!
+edit.Editing Studio	Studio edit
+edit.Circus Tent	Tenda sirkus
+edit.Moonlit Ruins	Reruntuhan cahaya bulan
+edit.Room with Sofa	Ruang dengan sofa
+edit.Field	Padang
+edit.Desert	Gurun
+edit.School Rooftop	Atap sekolah
+edit.City Street	Jalan kota
+edit.Sunset Riverbank	Tepi sungai senja
+edit.Daytime Riverbank	Tepi sungai siang
+edit.Breezy Classroom	Kelas berangin
+edit.Beach	Pantai
+edit.Ice Field	Padang es
+edit.Digital Highway	Jalan tol digital
+edit.Ballroom	Ruang dansa
+edit.Disco	Disko
+edit.Nightclub	Klub malam
+edit.Science Zone	Zona sains
+edit.Ruined Tower	Menara runtuh
+edit.World Tour	Keliling dunia
+edit.Triangular Stage	Panggung segitiga
+edit.Coastal Railway	Rel tepi pantai
+edit.Music Box Castle	Istana kotak musik
+edit.Studio Apartment	Apartemen studio
+edit.Pastel Stage	Panggung pastel
+edit.Podium	Podium
+edit.MMO Stage	Panggung MMO
+edit.Festival Stage	Panggung festival
+edit.Stage on Fire	Panggung berapi
+edit.Pop Room	Kamar pop
+edit.Evening Sea Stage	Panggung laut malam
+edit.Christmas in the Park	Natal di taman
+edit.Music Factory	Pabrik musik
+edit.Poolside Resort	Resor tepi kolam
+edit.Desktop	Desktop
+edit.Neon Stage	Panggung neon
+edit.Forgotten Promise	Janji yang terlupa
+edit.Futuristic Stage	Panggung futuristik
+edit.Pixel World	Dunia piksel
+edit.Live Arena	Arena konser
+edit.Stained-Glass Church	Gereja kaca patri
+edit.Outer Space	Luar angkasa
+edit.Veggie Stage	Panggung sayuran
+edit.Church	Gereja
+edit.Church (Ruins)	Gereja (reruntuhan)
+edit.School Fair Stage	Panggung festival sekolah
+edit.Roadside Stage	Panggung tepi jalan
+edit.Street Stage	Panggung jalanan
+edit.Concert Hall	Gedung konser
+edit.☆ Stage	Panggung ☆
+edit.Lemongrass	Serai
+edit.Keyboard Stage	Panggung keyboard
+edit.Laser Stage	Panggung laser
+edit.Butterfly Stage	Panggung kupu-kupu
+edit.Live in Concert	Konser langsung
+edit.Screen Stage	Panggung layar
+edit.Satellite Stage	Panggung satelit
+edit.Nature Stage	Panggung alam
+edit.Tropical Beach	Pantai tropis
+edit.Field of Instruments	Padang alat musik
+edit.Garden	Kebun
+edit.Hilltop House (Day)	Rumah di bukit (siang)
+edit.Hilltop House (Night)	Rumah di bukit (malam)
+edit.Bend in the Road	Tikungan jalan
+edit.Classroom	Ruang kelas
+edit.Music Room	Ruang musik
+edit.Retro Candy Shop	Toko permen retro
+edit.Colony Steps	Tangga koloni
+edit.Clocktower	Menara jam
+edit.Underground Stage	Panggung bawah tanah
+edit.At Home	Di rumah
+edit.Pink Room	Kamar pink
+edit.Control Room	Ruang kendali
+edit.Japanese Garden	Taman Jepang
+edit.Japanese Stage	Panggung Jepang
+edit.Japanese Palace	Istana Jepang
+edit.Japanese Sitting Room	Ruang duduk Jepang
+edit.Fantasy Highway	Jalan tol fantasi
+edit.Nighttime Highway	Jalan tol malam
+edit.Futuretown	Kota masa depan
+edit.Giant Streetlights	Lampu jalan raksasa
+edit.Cyberspace	Dunia maya
+edit.Nightime Street Curb	Trotoar malam
+edit.Otorii Stage	Panggung torii besar
+edit.Planetarium	Planetarium
+edit.Underpass	Jalan bawah tanah
+edit.White Room	Ruang putih
+edit.Rin-Lover's Room	Kamar penggemar Rin
+edit.Violet Room	Kamar ungu
+edit.Amidst the Grass	Di tengah rumput
+edit.Park Steps	Tangga taman
+edit.First Aid Stage	Panggung P3K
+edit.Heart Stage	Panggung hati
+edit.Railway Car	Gerbong kereta
+edit.Central Control Room	Pusat kendali
+edit.Space Station	Stasiun luar angkasa
+edit.Ocean Blue Stage	Panggung biru laut
+edit.Throne Room	Ruang takhta
+edit.Retro Gaming Bridge	Jembatan game retro
+edit.Dome Arena Stage	Panggung kubah
+edit.Lover Stage (Front Side)	Panggung Lover (sisi A)
+edit.Lover Stage (Flip Side)	Panggung Lover (sisi B)
+edit.Clocktower Interior	Di dalam menara jam
+edit.Desolate Monument	Monumen sunyi
+edit.Ancient Ruins	Reruntuhan kuno
+edit.Torii Pathway	Jalan torii
+edit.Old Tatami Room	Kamar tatami tua
+edit.Birdcage	Sangkar burung
+edit.Electroscape	Lanskap listrik
+edit.Cherry Blossom Pathway	Jalan bunga sakura
+edit.Summer Sky Crosswalk	Zebra cross musim panas
+edit.Nighttime Catwalk Stage	Catwalk malam
+edit.Corridor Intersection	Persimpangan lorong
+edit.Apartment with Flowers	Apartemen berbunga
+edit.Clockwork Gear Stage	Panggung roda gigi
+edit.Lovely Plaza Stage	Alun-alun cantik
+edit.Cyber Blue Dome	Kubah biru siber
+edit.Verdant Park	Taman hijau
+edit.Office	Kantor
+edit.Atrium	Atrium
+edit.Field at Night	Padang malam
+edit.Fenced-Off Wasteland	Lahan kosong berpagar
+edit.Schoolyard Stage	Panggung halaman sekolah
+edit.School Walkway	Lorong sekolah
+edit.Blast Furnace	Tanur tinggi
+edit.Dilapidated Room	Ruang bobrok
+edit.Lunar Garden	Taman bulan
+edit.Snowy Field	Padang salju
+edit.Casino	Kasino
+edit.Bedroom	Kamar tidur
+edit.Suspension Bridge	Jembatan gantung
+edit.Black Background	Latar hitam
+edit.White Background	Latar putih
+edit.Red Background	Latar merah
+edit.Green Background	Latar hijau
+edit.Blue Background	Latar biru
+edit.Yellow Background	Latar kuning
+edit.Pink Background	Latar pink
+edit.Aqua Background	Latar toska
+edit.Pale Red Background	Latar merah muda pucat
+edit.Pale Green Background	Latar hijau pucat
+edit.Pale Blue Background	Latar biru pucat
+edit.Pale Yellow Background	Latar kuning pucat
+edit.Pale Pink Background	Latar pink pucat
+edit.Pale Aqua Background	Latar toska pucat
+edit.Idling	Diam
+edit.Normal Walk	Jalan biasa
+edit.Swagger	Jalan gaya
+edit.Rhythmic Walk	Jalan berirama
+edit.High-Step	Langkah tinggi
+edit.Sultry Walk	Jalan menggoda
+edit.Normal Run	Lari biasa
+edit.Airplane Run	Lari pesawat
+edit.Sneaky Run	Lari mengendap
+edit.Over Here!	Di sini!
+edit.What Do I Do?	Harus bagaimana?
+edit.Waving Hands	Lambaian tangan
+edit.Conducting	Memimpin orkestra
+edit.Skipping	Lompat kecil
+edit.Air Crawl	Berenang di udara
+edit.Go! Go! Go!	Ayo! Ayo! Ayo!
+edit.Rabbit Ear Dance	Tarian kelinci
+edit.Interpretive Dance	Tari ekspresif
+edit.Cossack Dance	Tari Kozak
+edit.Springy Dance	Tarian pegas
+edit.Jumping Dance	Tarian lompat
+edit.Tap Dance	Tap dance
+edit.Hip-Sway	Goyang pinggul
+edit.Hula Dance	Hula
+edit.Happy Dance	Tarian gembira
+edit.Monkey Dance	Tarian monyet
+edit.One-Two Step	Langkah satu-dua
+edit.Sway	Ayunan
+edit.One-Arm Counterclockwise Spin	Putar kiri, satu tangan
+edit.Two-Arm Clockwise Spin	Putar kanan, dua tangan
+edit.Greeting	Salam
+edit.Ballad	Balada
+edit.Rhythm	Ritme
+edit.Upper-Body Loop	Gerak badan berulang
+edit.Looping Motion	Gerakan berulang
+edit.Holding Mic	Memegang mik
+edit.Ballet	Balet
+edit.Long Dance	Tarian panjang
+edit.Boy Band Dance	Tarian boy band
+edit.Breakdance	Breakdance
+edit.Superstar Dance	Tarian superstar
+edit.Star Idol Dance	Tarian idola
+edit.TechPara	TechPara
+edit.Cheer Squad	Pemandu sorak
+edit.Forward Punches	Pukulan ke depan
+edit.Original Dance	Tarian orisinal
+edit.Masculine Walk	Jalan jantan
+edit.Flamenco	Flamenco
+edit.Awa Odori	Awa Odori
+edit.Obon Dance	Tari Obon
+edit.Comedic Dance	Tarian kocak
+edit.Signature Pose	Pose andalan
+edit.Performance	Pertunjukan
+edit.Stick Wave	Ayun tongkat
+edit.Stick Twirl	Putar tongkat
+edit.Fan Dance	Tari kipas
+edit.Diagonal Sword Slash	Tebasan miring
+edit.Horizontal Sword Slash	Tebasan mendatar
+edit.Nod	Anggukan
+edit.Bow	Membungkuk
+edit.Happy	Gembira
+edit.Angry	Marah
+edit.Sad	Sedih
+edit.Joy	Sukacita
+edit.Surprise	Terkejut
+edit.Laughter	Tawa
+edit.Troubled	Bingung
+edit.Phone Call	Menelepon
+edit.Present	Hadiah
+edit.No Way!	Tidak mungkin!
+edit.Sword Fight	Duel pedang
+edit.Pop Star Dance	Tarian bintang pop
+edit.Refusal	Penolakan
+edit.Shoved	Terdorong
+edit.Moving and Singing	Bernyanyi sambil bergerak
+edit.Rendezvous	Kencan
+edit.Seated	Duduk
+edit.Robot Dance	Tarian robot
+edit.Oklahoma Mixer	Oklahoma Mixer
+edit.Twirling Dance	Tarian putar
+edit.Grandiose Greeting	Salam megah
+edit.Sitting on the Ground	Duduk di lantai
+edit.Stage Greeting	Salam panggung
+edit.Maraca Shuffle	Tarian marakas
+edit.Pump Up the Crowd	Memanaskan penonton
+edit.Semaphore	Semafor
+edit.Floating	Melayang
+edit.Flashlight	Senter
+edit.Grand Maestro	Maestro agung
+edit.Secret	Rahasia
+edit.Hug	Pelukan
+edit.Tuckered Out	Kelelahan
+edit.Sitting and Thinking	Duduk merenung
+edit.Sitting and Dozing	Duduk terkantuk
+edit.Two-Arm Counterclockwise Spin	Putar kiri, dua tangan
+edit.Exercise	Senam
+edit.Macho Pose	Pose berotot
+edit.Haka	Haka
+edit.Patty Cake	Tepuk tangan berdua
+edit.Hand-Holding Twirl	Berputar bergandengan
+edit.Pose Collection	Koleksi pose
+edit.Hop-Step Dance	Tarian hop-step
+edit.Twisty Dance	Tarian meliuk
+edit.Whirlwind Dance	Tarian angin puyuh
+edit.Para-Para	Para-Para
+edit.Disco Fever	Demam disko
+edit.Smartphone Fiddling	Main smartphone
+edit.Quick Dance	Tarian cepat
+edit.Dancing with Mic	Menari dengan mik
+edit.Stepping Dance	Tarian langkah
+edit.Sitting and Singing	Duduk bernyanyi
+edit.Wriggly Dance	Tarian menggeliat
+edit.Wiping Away Tears	Mengusap air mata
+edit.Walk and Look Back	Jalan lalu menoleh
+edit.Oops	Ups
+edit.Gossip at Desk	Bergosip di meja
+edit.Leaning on Desk	Bersandar di meja
+edit.Looking Back	Menoleh ke belakang
+edit.Affirming Tilt	Anggukan miring
+edit.Fluttery Dance	Tarian melayang
+edit.Frolic	Bermain riang
+edit.Stage Dance	Tarian panggung
+edit.Sneaky Filming	Merekam diam-diam
+edit.Alluring Dance	Tarian memikat
+edit.Happy Tambourine	Tamborin ceria
+edit.Maraca Performance	Aksi marakas
+edit.Calisthenics	Kalistenik
+edit.Cheerleading	Bersorak
+edit.Dance Steps	Langkah tari
+edit.Air Guitar	Gitar udara
+edit.Air Keyboard	Keyboard udara
+edit.Boxercise	Tinju kebugaran
+edit.Guitar	Gitar
+edit.Bass	Bass
+edit.Drums	Drum
+edit.Keyboard	Keyboard
+edit.Violin	Biola
+edit.Mic Stand	Stan mik
+edit.None	Tidak ada
+edit.Sakura Snow	Hujan sakura
+edit.Rain	Hujan
+edit.Snow	Salju
+edit.Lightning	Kilat
+edit.Fire	Api
+edit.Feathers	Bulu
+edit.Fireworks	Kembang api
+edit.Hearts	Hati
+edit.Sparkles	Kilauan
+edit.Lens Flare	Suar lensa
+edit.Beam of Light	Sinar cahaya
+edit.Dynamic Focus	Garis fokus
+edit.Speed Lines	Garis kecepatan
+edit.Fade Out	Memudar
+edit.Fade In	Muncul
+edit.Circular Black Fade Out	Lingkaran hitam
+edit.White Border	Bingkai putih
+edit.Autumn Foliage	Daun musim gugur
+edit.Screen Filter	Filter layar
+edit.Balls of Light	Bola cahaya
+edit.Flower Petals	Kelopak bunga
+edit.Lightning Strike	Sambaran petir
+edit.Smoke	Asap
+edit.Sparkler	Kembang api tangan
+edit.Falling Shards	Pecahan jatuh
+edit.Mysterious Aurora	Aurora misterius
+edit.Black Border	Bingkai hitam
+edit.Dancing Embers	Bara menari
+edit.Red Light	Cahaya merah
+edit.Red Band	Pita merah
+edit.Shooting Stars	Bintang jatuh
+edit.Top/Bottom Letterboxing	Bilah atas/bawah
+edit.Side Letterboxing	Bilah samping
+edit.Film Grain	Butiran film
+edit.Violet Light	Cahaya ungu
+edit.Drifting Clouds	Awan berarak
+edit.Explosion	Ledakan
+edit.Static	Gangguan gambar
+edit.Rising Dust	Debu naik
+edit.Blown Dust	Debu tertiup
+edit.Bubbles	Gelembung
+edit.Pink Miasma	Kabut pink
+edit.Colored Smoke	Asap warna
+edit.Pink Motes	Partikel pink
+edit.Rising Particles	Partikel naik
+edit.Heart Wipe	Transisi hati
+edit.Color Flare	Suar warna
+edit.Drifting Flare	Suar bergerak
+edit.Beam Flare	Suar sinar
+edit.Spotlight	Lampu sorot
+edit.Sunbeams	Sinar matahari
+edit.Flare and Ghosting	Suar dan halo
+edit.Will-o'-Wisp	Api gaib
+edit.Blue Light	Cahaya biru
+edit.Flame Wipe	Transisi api
+edit.Black Square Fade Out	Kotak hitam
+edit.Black Door Wipe	Pintu hitam
+edit.Black Shutter Wipe	Kerai hitam
+edit.Black Diagonal Wipe	Diagonal hitam
+edit.Pink Heart Wipe	Hati pink
+edit.Sandstorm	Badai pasir
+edit.Sparkle Snow	Salju berkilau
+edit.Drifting Rose Petals	Kelopak mawar
+edit.Wafting White Petals	Kelopak putih
+edit.Black Feathers	Bulu hitam
+edit.Fireflies	Kunang-kunang
+edit.Confetti	Konfeti
+edit.It's Raining Yen	Hujan yen
+edit.Coin Shower	Hujan koin
+edit.Drifting Money	Uang tertiup
+edit.Drifting Cards	Kartu tertiup
+edit.Heart Burst	Ledakan hati
+edit.Normal	Biasa
+edit.Wink	Kedipan
+edit.Perky Wink	Kedipan ceria
+edit.-.-	-.-
+edit.-o-	-o-
+edit.Arched Eyebrow	Alis terangkat
+edit.Forced Smile	Senyum paksa
+edit.Discomfited	Kikuk
+edit.Swirly Eyes	Mata berputar
+edit.Open Hand	Tangan terbuka
+edit.Closed Hand	Kepalan
+edit.Peace	Damai
+edit.Holding Leek	Pegang daun bawang
+edit.Thumbs Up	Jempol
+edit.Pointing	Menunjuk
+edit.Natural	Alami
+edit.Three Fingers Out	Tiga jari
+edit.Rock	Batu
+edit.Paper	Kertas
+edit.Finger Gun	Pistol
+edit.Karate Chop	Tebasan karate
+edit.OK!	OK!
+edit.Hold	Genggam
+edit.Fox	Rubah
+edit.Scoop	Cekung
+edit.Spread	Mekar
+edit.Up	Atas
+edit.Slightly Up	Agak ke atas
+edit.Down	Bawah
+edit.Slightly Down	Agak ke bawah
+edit.Right	Kanan
+edit.Slightly Right	Agak ke kanan
+edit.Left	Kiri
+edit.Slightly Left	Agak ke kiri
+edit.Upper Right	Kanan atas
+edit.Slightly Upper Right	Agak kanan atas
+edit.Upper Left	Kiri atas
+edit.Slightly Upper Left	Agak kiri atas
+edit.Lower Right	Kanan bawah
+edit.Slightly Lower Right	Agak kanan bawah
+edit.Lower Left	Kiri bawah
+edit.Slightly Lower Left	Agak kiri bawah
+edit.Bangs	Poni
+edit.Nose	Hidung
+edit.Toward Camera	Ke kamera
+edit.Ah	A
+edit.Ee	I
+edit.Ooh	U
+edit.Ay	E
+edit.Oh	O
+edit.Ahaha	Hahaha
+edit.Hehe	Hehe
+edit.Ohh!	Oh!
+edit.Amused	Geli
+edit.Wow!	Wah!
+edit.Eesh!	Ih!
+edit.Bwuhh?	Haaah?
+edit.Nyohoho	Hohoho
+edit.Mic	Mik
+edit.Leek	Daun bawang
+edit.Frozen Tuna	Tuna beku
+edit.Ice Cream	Es krim
+edit.Rod	Tongkat
+edit.Umbrella	Payung
+edit.Magic Wand	Tongkat sihir
+edit.Lollipop	Lolipop
+edit.Hand Fan	Kipas bulat
+edit.Paintbrush	Kuas
+edit.Frying Pan	Wajan
+edit.Ladle	Sendok sayur
+edit.Winged Mic	Mik bersayap
+edit.Glowstick	Tongkat cahaya
+edit.Baton	Baton
+edit.Bouquet	Buket
+edit.Bell	Lonceng
+edit.Tambourine	Tamborin
+edit.Paper Fan	Kipas kertas
+edit.Folding Fan	Kipas lipat
+edit.Closed Fan	Kipas tertutup
+edit.Video Mic	Mik video
+edit.Plastic Bottle	Botol plastik
+edit.Juice Box	Jus kotak
+edit.Cell Phone	Ponsel
+edit.Light Sword	Pedang cahaya
+edit.Fish Bones	Tulang ikan
+edit.Fun-Size Ice Cream	Es krim mini
+edit.Fun-Size Ice Cream Bar	Es loli mini
+edit.Pom-Pom	Pompom
+edit.Sunflower	Bunga matahari
+edit.Rose	Mawar
+edit.Maraca	Marakas
+edit.Megaphone	Megafon
+edit.Heart Flashlight	Senter hati
+edit.Star Flashlight	Senter bintang
+edit.Flag	Bendera
+edit.Disco Fan	Kipas disko
+edit.Toy Hammer	Palu mainan
+edit.Baguette	Baguette
+edit.Mini-Flashlight	Senter mini
+edit.Announcer's Mic	Mik penyiar
+edit.Smartphone	Smartphone
+edit.Bullhorn	Toa
+edit.Schoolbag	Tas sekolah
+edit.Spoon	Sendok
+edit.Fork	Garpu
+edit.Soda Can	Kaleng soda
+edit.Drink Cup	Gelas
+edit.Ice Cream Cup	Es krim cup
+edit.Guitar Pick	Pik gitar
+edit.Bass Pick	Pik bass
+edit.Drumstick	Stik drum
+edit.Pinwheel	Kincir kertas
+edit.Teddy Bear	Boneka beruang
+edit.White Cane	Tongkat putih
+edit.Candy Bar Cell Phone	Ponsel jadul
+edit.Video Camera	Kamera video
+edit.Miku Wand	Tongkat Miku
+edit.Retro Video Camera	Kamera retro
+edit.Whisk	Pengocok
+edit.Small Lollipop	Lolipop kecil
+edit.Rice Dumplings	Dango
+edit.Cards	Kartu
+edit.Apple	Apel
+edit.Milk	Susu
+edit.Sunflower Bouquet	Buket bunga matahari
+edit.Tulip Bouquet	Buket tulip
+edit.Daisy Bouquet	Buket aster
+edit.Onigiri	Onigiri
+edit.Coffee Mug	Cangkir kopi
+edit.(Red Lights)	lampu merah
+edit.(Blue Lights)	lampu biru
+edit.(White Lights)	lampu putih
+edit.(Right)	kanan
+edit.(Left)	kiri
+edit.(Reverse)	terbalik
+edit.(Back)	belakang
+edit.(Sideways)	samping
+edit.(Forward)	maju
+edit.(Backward)	mundur
+edit.(Female)	wanita
+edit.(Male)	pria
+edit.(Up)	atas
+edit.(Down)	bawah
+edit.(White)	putih
+edit.(Black)	hitam
+edit.(Right → Left)	kanan → kiri
+edit.(Left → Right)	kiri → kanan
+edit.(Top → Bottom)	atas → bawah
+edit.(Bottom → Top)	bawah → atas
+edit.(Center)	tengah
+edit.(Small)	kecil
+edit.(Large)	besar
+edit.(Red)	merah
+edit.(Green)	hijau
+edit.(Blue)	biru
+edit.(Yellow)	kuning
+edit.(Pink)	pink
+edit.(Aqua)	toska
+edit.(Underfoot)	di kaki
+edit.(Top and Bottom)	atas dan bawah
+edit.(Left Diagonal)	serong kiri
+edit.(Centered)	di tengah
+edit.(Right Diagonal)	serong kanan
+edit.(Right/Closed)	kanan/tutup
+edit.(Left/Closed)	kiri/tutup
+edit.(Eyes Closed)	mata tertutup
+edit.(1 Finger)	1 jari
+edit.(2 Fingers)	2 jari
+edit.(Left Hand)	tangan kiri
+edit.(Right Hand)	tangan kanan
+edit.(Both Hands)	dua tangan
+edit.(Open)	terbuka
+edit.(White/Red)	putih/merah
+edit.(Red/White)	merah/putih
+edit.(On)	nyala
+edit.(Off)	mati
+edit.Determined	Bertekad
+edit.Pained	Kesakitan
+edit.Anguish	Tersiksa
+edit.Eager	Antusias
+edit.Wonder	Takjub
+edit.Alert	Waspada
+edit.Perky	Ceria
+edit.Prim	Anggun
+edit.Gentle	Lembut
+edit.Relaxed	Santai
+edit.Too Bright	Silau
+edit.Thoughtful	Merenung
+edit.Worried	Khawatir
+edit.Lonely	Kesepian
+edit.Vacant	Melamun
+edit.Calm	Tenang
+edit.Slight Smile	Senyum Tipis
+edit.Happy Grin	Senyum Gembira
+edit.Confident	Percaya Diri
+edit.Weepy	Berkaca-kaca
+edit.Surprised	Kaget
+edit.Serious Shock	Syok Berat
+edit.Sidelong Glance	Lirikan
+edit.Sexy	Seksi
+edit.Crying (><)	Menangis (><)
+edit.Crying (><) + Shock	Menangis (><) + Syok
+edit.White-Eyed	Mata Putih
+edit.White-Eyed + Shock	Mata Putih + Syok
+edit.Turned Down	Melengkung Turun
+edit.Turned Down (Slight)	Melengkung Turun (Sedikit)
+edit.Grin	Seringai
+edit.Smooch	Kecupan
+edit.Toothy	Bergigi
+edit.Gritted Teeth	Gigi Terkatup
+edit.Chuckle	Tawa Kecil
+edit.Dumbstruck	Tercengang
+edit.Shouting	Berteriak
+edit.Scream	Jeritan
+edit.Mumbling	Bergumam
+edit.Big Smile	Senyum Lebar
+edit.Kittyface	Mulut Kucing
+edit.Neutral	Netral

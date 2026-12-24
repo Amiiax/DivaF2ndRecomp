@@ -3620,3 +3620,577 @@ room.37469	サンバ仲間
 room.37482	ノリノリのリズムに合わせて、太\n鼓に身をまかせておどろう！
 room.37566	手品の帽子(たこルカ)
 room.37588	帽子の中身は？ワン、ツー、スリー\n！\nたこルカ！
+edit.Editing Studio	エディットスタジオ
+edit.Circus Tent	サーカステント
+edit.Moonlit Ruins	月夜の遺跡
+edit.Room with Sofa	ソファーのある部屋
+edit.Field	草原
+edit.Desert	砂漠
+edit.School Rooftop	学校の屋上
+edit.City Street	街角
+edit.Sunset Riverbank	夕暮れの河川敷
+edit.Daytime Riverbank	昼の河川敷
+edit.Breezy Classroom	風の教室
+edit.Beach	砂浜
+edit.Ice Field	氷原
+edit.Digital Highway	デジタルハイウェイ
+edit.Ballroom	ダンスホール
+edit.Disco	ディスコ
+edit.Nightclub	ナイトクラブ
+edit.Science Zone	サイエンスゾーン
+edit.Ruined Tower	廃墟の塔
+edit.World Tour	ワールドツアー
+edit.Triangular Stage	三角ステージ
+edit.Coastal Railway	海辺の線路
+edit.Music Box Castle	オルゴールの城
+edit.Studio Apartment	ワンルーム
+edit.Pastel Stage	パステルステージ
+edit.Podium	お立ち台
+edit.MMO Stage	MMOステージ
+edit.Festival Stage	お祭りステージ
+edit.Stage on Fire	炎のステージ
+edit.Pop Room	ポップな部屋
+edit.Evening Sea Stage	夕暮れの海ステージ
+edit.Christmas in the Park	公園のクリスマス
+edit.Music Factory	音楽工場
+edit.Poolside Resort	プールリゾート
+edit.Desktop	デスクトップ
+edit.Neon Stage	ネオンステージ
+edit.Forgotten Promise	忘れられた約束
+edit.Futuristic Stage	未来ステージ
+edit.Pixel World	ドットの世界
+edit.Live Arena	ライブアリーナ
+edit.Stained-Glass Church	ステンドグラス教会
+edit.Outer Space	宇宙
+edit.Veggie Stage	野菜ステージ
+edit.Church	教会
+edit.Church (Ruins)	教会（廃墟）
+edit.School Fair Stage	学園祭ステージ
+edit.Roadside Stage	道ばたステージ
+edit.Street Stage	路上ステージ
+edit.Concert Hall	コンサートホール
+edit.☆ Stage	☆ステージ
+edit.Lemongrass	レモングラス
+edit.Keyboard Stage	鍵盤ステージ
+edit.Laser Stage	レーザーステージ
+edit.Butterfly Stage	蝶のステージ
+edit.Live in Concert	ライブコンサート
+edit.Screen Stage	スクリーンステージ
+edit.Satellite Stage	衛星ステージ
+edit.Nature Stage	自然のステージ
+edit.Tropical Beach	南国ビーチ
+edit.Field of Instruments	楽器の野原
+edit.Garden	庭園
+edit.Hilltop House (Day)	丘の上の家（昼）
+edit.Hilltop House (Night)	丘の上の家（夜）
+edit.Bend in the Road	曲がり道
+edit.Classroom	教室
+edit.Music Room	音楽室
+edit.Retro Candy Shop	レトロ駄菓子屋
+edit.Colony Steps	コロニーの階段
+edit.Clocktower	時計塔
+edit.Underground Stage	地下ステージ
+edit.At Home	おうち
+edit.Pink Room	ピンクの部屋
+edit.Control Room	管制室
+edit.Japanese Garden	日本庭園
+edit.Japanese Stage	和風ステージ
+edit.Japanese Palace	和風御殿
+edit.Japanese Sitting Room	和室
+edit.Fantasy Highway	幻想ハイウェイ
+edit.Nighttime Highway	夜のハイウェイ
+edit.Futuretown	未来都市
+edit.Giant Streetlights	巨大な街灯
+edit.Cyberspace	電脳空間
+edit.Nightime Street Curb	夜の路肩
+edit.Otorii Stage	大鳥居ステージ
+edit.Planetarium	プラネタリウム
+edit.Underpass	高架下
+edit.White Room	白い部屋
+edit.Rin-Lover's Room	リン廃の部屋
+edit.Violet Room	紫の部屋
+edit.Amidst the Grass	草むらの中
+edit.Park Steps	公園の階段
+edit.First Aid Stage	救護ステージ
+edit.Heart Stage	ハートステージ
+edit.Railway Car	電車の中
+edit.Central Control Room	中央管制室
+edit.Space Station	宇宙ステーション
+edit.Ocean Blue Stage	青い海ステージ
+edit.Throne Room	玉座の間
+edit.Retro Gaming Bridge	レトロゲームの橋
+edit.Dome Arena Stage	ドームステージ
+edit.Lover Stage (Front Side)	Loverステージ（表）
+edit.Lover Stage (Flip Side)	Loverステージ（裏）
+edit.Clocktower Interior	時計塔の内部
+edit.Desolate Monument	さびれた石碑
+edit.Ancient Ruins	古代遺跡
+edit.Torii Pathway	鳥居の道
+edit.Old Tatami Room	古い畳の部屋
+edit.Birdcage	鳥かご
+edit.Electroscape	電気の風景
+edit.Cherry Blossom Pathway	桜並木
+edit.Summer Sky Crosswalk	夏空の横断歩道
+edit.Nighttime Catwalk Stage	夜のランウェイ
+edit.Corridor Intersection	廊下の交差点
+edit.Apartment with Flowers	花のある部屋
+edit.Clockwork Gear Stage	歯車ステージ
+edit.Lovely Plaza Stage	すてきな広場
+edit.Cyber Blue Dome	サイバーブルードーム
+edit.Verdant Park	緑の公園
+edit.Office	オフィス
+edit.Atrium	アトリウム
+edit.Field at Night	夜の草原
+edit.Fenced-Off Wasteland	柵のある荒れ地
+edit.Schoolyard Stage	校庭ステージ
+edit.School Walkway	渡り廊下
+edit.Blast Furnace	溶鉱炉
+edit.Dilapidated Room	荒れた部屋
+edit.Lunar Garden	月の庭
+edit.Snowy Field	雪原
+edit.Casino	カジノ
+edit.Bedroom	寝室
+edit.Suspension Bridge	吊り橋
+edit.Black Background	黒背景
+edit.White Background	白背景
+edit.Red Background	赤背景
+edit.Green Background	緑背景
+edit.Blue Background	青背景
+edit.Yellow Background	黄背景
+edit.Pink Background	ピンク背景
+edit.Aqua Background	水色背景
+edit.Pale Red Background	薄赤背景
+edit.Pale Green Background	薄緑背景
+edit.Pale Blue Background	薄青背景
+edit.Pale Yellow Background	薄黄背景
+edit.Pale Pink Background	薄ピンク背景
+edit.Pale Aqua Background	薄水色背景
+edit.Idling	待機
+edit.Normal Walk	普通歩き
+edit.Swagger	いばり歩き
+edit.Rhythmic Walk	リズム歩き
+edit.High-Step	足上げ歩き
+edit.Sultry Walk	セクシー歩き
+edit.Normal Run	普通走り
+edit.Airplane Run	飛行機走り
+edit.Sneaky Run	こっそり走り
+edit.Over Here!	こっちだよ！
+edit.What Do I Do?	どうしよう？
+edit.Waving Hands	手をふる
+edit.Conducting	指揮
+edit.Skipping	スキップ
+edit.Air Crawl	空中クロール
+edit.Go! Go! Go!	ゴーゴーゴー！
+edit.Rabbit Ear Dance	うさ耳ダンス
+edit.Interpretive Dance	創作ダンス
+edit.Cossack Dance	コサックダンス
+edit.Springy Dance	ばねダンス
+edit.Jumping Dance	ジャンプダンス
+edit.Tap Dance	タップダンス
+edit.Hip-Sway	腰ふり
+edit.Hula Dance	フラダンス
+edit.Happy Dance	うれしいダンス
+edit.Monkey Dance	おさるダンス
+edit.One-Two Step	ワンツーステップ
+edit.Sway	ゆれる
+edit.One-Arm Counterclockwise Spin	片手左回転
+edit.Two-Arm Clockwise Spin	両手右回転
+edit.Greeting	あいさつ
+edit.Ballad	バラード
+edit.Rhythm	リズム
+edit.Upper-Body Loop	上半身ループ
+edit.Looping Motion	ループ動作
+edit.Holding Mic	マイク持ち
+edit.Ballet	バレエ
+edit.Long Dance	ロングダンス
+edit.Boy Band Dance	男性アイドルダンス
+edit.Breakdance	ブレイクダンス
+edit.Superstar Dance	スーパースターダンス
+edit.Star Idol Dance	アイドルダンス
+edit.TechPara	テクパラ
+edit.Cheer Squad	チアチーム
+edit.Forward Punches	正拳突き
+edit.Original Dance	オリジナルダンス
+edit.Masculine Walk	男らしい歩き
+edit.Flamenco	フラメンコ
+edit.Awa Odori	阿波踊り
+edit.Obon Dance	盆踊り
+edit.Comedic Dance	お笑いダンス
+edit.Signature Pose	決めポーズ
+edit.Performance	パフォーマンス
+edit.Stick Wave	棒ふり
+edit.Stick Twirl	棒回し
+edit.Fan Dance	扇の舞
+edit.Diagonal Sword Slash	斜め斬り
+edit.Horizontal Sword Slash	横斬り
+edit.Nod	うなずく
+edit.Bow	おじぎ
+edit.Happy	喜ぶ
+edit.Angry	怒る
+edit.Sad	悲しむ
+edit.Joy	歓喜
+edit.Surprise	びっくり
+edit.Laughter	笑う
+edit.Troubled	困る
+edit.Phone Call	電話
+edit.Present	プレゼント
+edit.No Way!	ありえない！
+edit.Sword Fight	剣の戦い
+edit.Pop Star Dance	ポップスターダンス
+edit.Refusal	断る
+edit.Shoved	押される
+edit.Moving and Singing	歌いながら動く
+edit.Rendezvous	待ち合わせ
+edit.Seated	座り
+edit.Robot Dance	ロボットダンス
+edit.Oklahoma Mixer	オクラホマミキサー
+edit.Twirling Dance	くるくるダンス
+edit.Grandiose Greeting	豪華なあいさつ
+edit.Sitting on the Ground	床に座る
+edit.Stage Greeting	ステージあいさつ
+edit.Maraca Shuffle	マラカスダンス
+edit.Pump Up the Crowd	客席をあおる
+edit.Semaphore	手旗信号
+edit.Floating	浮遊
+edit.Flashlight	懐中電灯
+edit.Grand Maestro	大指揮者
+edit.Secret	ひみつ
+edit.Hug	ハグ
+edit.Tuckered Out	へとへと
+edit.Sitting and Thinking	座って考える
+edit.Sitting and Dozing	座って居眠り
+edit.Two-Arm Counterclockwise Spin	両手左回転
+edit.Exercise	体操
+edit.Macho Pose	マッチョポーズ
+edit.Haka	ハカ
+edit.Patty Cake	手遊び
+edit.Hand-Holding Twirl	手つなぎ回転
+edit.Pose Collection	ポーズ集
+edit.Hop-Step Dance	ホップステップダンス
+edit.Twisty Dance	ツイストダンス
+edit.Whirlwind Dance	つむじ風ダンス
+edit.Para-Para	パラパラ
+edit.Disco Fever	ディスコフィーバー
+edit.Smartphone Fiddling	スマホいじり
+edit.Quick Dance	クイックダンス
+edit.Dancing with Mic	マイクでダンス
+edit.Stepping Dance	ステップダンス
+edit.Sitting and Singing	座って歌う
+edit.Wriggly Dance	くねくねダンス
+edit.Wiping Away Tears	涙をぬぐう
+edit.Walk and Look Back	歩いて振り返る
+edit.Oops	おっと
+edit.Gossip at Desk	机でおしゃべり
+edit.Leaning on Desk	机に寄りかかる
+edit.Looking Back	振り返る
+edit.Affirming Tilt	首かしげうなずき
+edit.Fluttery Dance	ひらひらダンス
+edit.Frolic	はしゃぐ
+edit.Stage Dance	ステージダンス
+edit.Sneaky Filming	こっそり撮影
+edit.Alluring Dance	誘惑ダンス
+edit.Happy Tambourine	ごきげんタンバリン
+edit.Maraca Performance	マラカス演奏
+edit.Calisthenics	柔軟体操
+edit.Cheerleading	チアリーディング
+edit.Dance Steps	ダンスステップ
+edit.Air Guitar	エアギター
+edit.Air Keyboard	エアキーボード
+edit.Boxercise	ボクササイズ
+edit.Guitar	ギター
+edit.Bass	ベース
+edit.Drums	ドラム
+edit.Keyboard	キーボード
+edit.Violin	バイオリン
+edit.Mic Stand	マイクスタンド
+edit.None	なし
+edit.Sakura Snow	桜吹雪
+edit.Rain	雨
+edit.Snow	雪
+edit.Lightning	稲妻
+edit.Fire	炎
+edit.Feathers	羽根
+edit.Fireworks	花火
+edit.Hearts	ハート
+edit.Sparkles	キラキラ
+edit.Lens Flare	レンズフレア
+edit.Beam of Light	光の筋
+edit.Dynamic Focus	集中線
+edit.Speed Lines	スピード線
+edit.Fade Out	フェードアウト
+edit.Fade In	フェードイン
+edit.Circular Black Fade Out	黒い円
+edit.White Border	白ふち
+edit.Autumn Foliage	紅葉
+edit.Screen Filter	画面フィルター
+edit.Balls of Light	光の玉
+edit.Flower Petals	花びら
+edit.Lightning Strike	落雷
+edit.Smoke	煙
+edit.Sparkler	線香花火
+edit.Falling Shards	落ちる破片
+edit.Mysterious Aurora	神秘のオーラ
+edit.Black Border	黒ふち
+edit.Dancing Embers	舞う火の粉
+edit.Red Light	赤い光
+edit.Red Band	赤い帯
+edit.Shooting Stars	流れ星
+edit.Top/Bottom Letterboxing	上下の帯
+edit.Side Letterboxing	左右の帯
+edit.Film Grain	フィルムノイズ
+edit.Violet Light	紫の光
+edit.Drifting Clouds	流れる雲
+edit.Explosion	爆発
+edit.Static	砂あらし
+edit.Rising Dust	舞い上がるほこり
+edit.Blown Dust	吹かれるほこり
+edit.Bubbles	泡
+edit.Pink Miasma	ピンクのもや
+edit.Colored Smoke	色つきの煙
+edit.Pink Motes	ピンクの粒
+edit.Rising Particles	のぼる粒子
+edit.Heart Wipe	ハートワイプ
+edit.Color Flare	カラーフレア
+edit.Drifting Flare	流れるフレア
+edit.Beam Flare	光線フレア
+edit.Spotlight	スポットライト
+edit.Sunbeams	太陽光線
+edit.Flare and Ghosting	フレアと光輪
+edit.Will-o'-Wisp	人魂
+edit.Blue Light	青い光
+edit.Flame Wipe	炎ワイプ
+edit.Black Square Fade Out	黒い四角
+edit.Black Door Wipe	黒い扉
+edit.Black Shutter Wipe	黒シャッター
+edit.Black Diagonal Wipe	黒い斜めワイプ
+edit.Pink Heart Wipe	ピンクハート
+edit.Sandstorm	砂嵐
+edit.Sparkle Snow	きらめく雪
+edit.Drifting Rose Petals	舞うバラ
+edit.Wafting White Petals	舞う白い花びら
+edit.Black Feathers	黒い羽根
+edit.Fireflies	ホタル
+edit.Confetti	紙吹雪
+edit.It's Raining Yen	お札の雨
+edit.Coin Shower	コインの雨
+edit.Drifting Money	流れるお札
+edit.Drifting Cards	流れるカード
+edit.Heart Burst	ハート噴射
+edit.Normal	普通
+edit.Wink	ウインク
+edit.Perky Wink	元気ウインク
+edit.-.-	-.-
+edit.-o-	-o-
+edit.Arched Eyebrow	眉上げ
+edit.Forced Smile	作り笑い
+edit.Discomfited	うろたえ
+edit.Swirly Eyes	ぐるぐる目
+edit.Open Hand	パー
+edit.Closed Hand	グー
+edit.Peace	ピース
+edit.Holding Leek	ネギ持ち
+edit.Thumbs Up	親指立て
+edit.Pointing	指さし
+edit.Natural	自然
+edit.Three Fingers Out	三本指
+edit.Rock	グー（じゃんけん）
+edit.Paper	パー（じゃんけん）
+edit.Finger Gun	指鉄砲
+edit.Karate Chop	チョップ
+edit.OK!	OK！
+edit.Hold	にぎる
+edit.Fox	きつね
+edit.Scoop	すくう
+edit.Spread	広げる
+edit.Up	上
+edit.Slightly Up	少し上
+edit.Down	下
+edit.Slightly Down	少し下
+edit.Right	右
+edit.Slightly Right	少し右
+edit.Left	左
+edit.Slightly Left	少し左
+edit.Upper Right	右上
+edit.Slightly Upper Right	少し右上
+edit.Upper Left	左上
+edit.Slightly Upper Left	少し左上
+edit.Lower Right	右下
+edit.Slightly Lower Right	少し右下
+edit.Lower Left	左下
+edit.Slightly Lower Left	少し左下
+edit.Bangs	前髪
+edit.Nose	鼻
+edit.Toward Camera	カメラ目線
+edit.Ah	あ
+edit.Ee	い
+edit.Ooh	う
+edit.Ay	え
+edit.Oh	お
+edit.Ahaha	アハハ
+edit.Hehe	エヘヘ
+edit.Ohh!	おおっ！
+edit.Amused	楽しい
+edit.Wow!	わあ！
+edit.Eesh!	げっ！
+edit.Bwuhh?	はああ？
+edit.Nyohoho	にょほほ
+edit.Mic	マイク
+edit.Leek	ネギ
+edit.Frozen Tuna	冷凍マグロ
+edit.Ice Cream	アイス
+edit.Rod	ステッキ
+edit.Umbrella	かさ
+edit.Magic Wand	魔法のステッキ
+edit.Lollipop	ロリポップ
+edit.Hand Fan	うちわ
+edit.Paintbrush	絵筆
+edit.Frying Pan	フライパン
+edit.Ladle	おたま
+edit.Winged Mic	羽つきマイク
+edit.Glowstick	ペンライト
+edit.Baton	バトン
+edit.Bouquet	花束
+edit.Bell	鈴
+edit.Tambourine	タンバリン
+edit.Paper Fan	ハリセン
+edit.Folding Fan	扇子
+edit.Closed Fan	閉じた扇子
+edit.Video Mic	PVマイク
+edit.Plastic Bottle	ペットボトル
+edit.Juice Box	紙パックジュース
+edit.Cell Phone	携帯電話
+edit.Light Sword	光の剣
+edit.Fish Bones	魚の骨
+edit.Fun-Size Ice Cream	ミニアイス
+edit.Fun-Size Ice Cream Bar	ミニ棒アイス
+edit.Pom-Pom	ポンポン
+edit.Sunflower	ひまわり
+edit.Rose	バラ
+edit.Maraca	マラカス
+edit.Megaphone	メガホン
+edit.Heart Flashlight	ハートライト
+edit.Star Flashlight	星ライト
+edit.Flag	旗
+edit.Disco Fan	ジュリ扇
+edit.Toy Hammer	ピコピコハンマー
+edit.Baguette	フランスパン
+edit.Mini-Flashlight	ミニライト
+edit.Announcer's Mic	アナウンスマイク
+edit.Smartphone	スマホ
+edit.Bullhorn	拡声器
+edit.Schoolbag	学生かばん
+edit.Spoon	スプーン
+edit.Fork	フォーク
+edit.Soda Can	缶ジュース
+edit.Drink Cup	ドリンクカップ
+edit.Ice Cream Cup	カップアイス
+edit.Guitar Pick	ギターピック
+edit.Bass Pick	ベースピック
+edit.Drumstick	ドラムスティック
+edit.Pinwheel	風車
+edit.Teddy Bear	テディベア
+edit.White Cane	白い杖
+edit.Candy Bar Cell Phone	ガラケー
+edit.Video Camera	ビデオカメラ
+edit.Miku Wand	ミクステッキ
+edit.Retro Video Camera	レトロカメラ
+edit.Whisk	泡立て器
+edit.Small Lollipop	小さなキャンディ
+edit.Rice Dumplings	だんご
+edit.Cards	カード
+edit.Apple	りんご
+edit.Milk	牛乳
+edit.Sunflower Bouquet	ひまわりの花束
+edit.Tulip Bouquet	チューリップ花束
+edit.Daisy Bouquet	デイジーの花束
+edit.Onigiri	おにぎり
+edit.Coffee Mug	コーヒーカップ
+edit.(Red Lights)	赤ライト
+edit.(Blue Lights)	青ライト
+edit.(White Lights)	白ライト
+edit.(Right)	右
+edit.(Left)	左
+edit.(Reverse)	逆
+edit.(Back)	後ろ
+edit.(Sideways)	横
+edit.(Forward)	前
+edit.(Backward)	後ろ
+edit.(Female)	女
+edit.(Male)	男
+edit.(Up)	上
+edit.(Down)	下
+edit.(White)	白
+edit.(Black)	黒
+edit.(Right → Left)	右→左
+edit.(Left → Right)	左→右
+edit.(Top → Bottom)	上→下
+edit.(Bottom → Top)	下→上
+edit.(Center)	中央
+edit.(Small)	小
+edit.(Large)	大
+edit.(Red)	赤
+edit.(Green)	緑
+edit.(Blue)	青
+edit.(Yellow)	黄
+edit.(Pink)	ピンク
+edit.(Aqua)	水色
+edit.(Underfoot)	足元
+edit.(Top and Bottom)	上下
+edit.(Left Diagonal)	左斜め
+edit.(Centered)	中央
+edit.(Right Diagonal)	右斜め
+edit.(Right/Closed)	右/閉
+edit.(Left/Closed)	左/閉
+edit.(Eyes Closed)	目閉じ
+edit.(1 Finger)	1本
+edit.(2 Fingers)	2本
+edit.(Left Hand)	左手
+edit.(Right Hand)	右手
+edit.(Both Hands)	両手
+edit.(Open)	開
+edit.(White/Red)	白/赤
+edit.(Red/White)	赤/白
+edit.(On)	点灯
+edit.(Off)	消灯
+edit.Determined	決意
+edit.Pained	苦しい
+edit.Anguish	苦悩
+edit.Eager	わくわく
+edit.Wonder	感嘆
+edit.Alert	警戒
+edit.Perky	元気
+edit.Prim	おすまし
+edit.Gentle	やさしい
+edit.Relaxed	リラックス
+edit.Too Bright	まぶしい
+edit.Thoughtful	考えごと
+edit.Worried	心配
+edit.Lonely	さびしい
+edit.Vacant	うつろ
+edit.Calm	おだやか
+edit.Slight Smile	ほほえみ
+edit.Happy Grin	にっこり
+edit.Confident	自信
+edit.Weepy	涙目
+edit.Surprised	びっくり
+edit.Serious Shock	大ショック
+edit.Sidelong Glance	流し目
+edit.Sexy	セクシー
+edit.Crying (><)	泣き顔（><）
+edit.Crying (><) + Shock	泣き顔(><)+驚き
+edit.White-Eyed	白目
+edit.White-Eyed + Shock	白目 + ショック
+edit.Turned Down	への字
+edit.Turned Down (Slight)	への字（弱）
+edit.Grin	にやり
+edit.Smooch	チュー
+edit.Toothy	歯見せ
+edit.Gritted Teeth	食いしばり
+edit.Chuckle	くすくす
+edit.Dumbstruck	あんぐり
+edit.Shouting	さけぶ
+edit.Scream	絶叫
+edit.Mumbling	もごもご
+edit.Big Smile	満面の笑み
+edit.Kittyface	ネコ口
+edit.Neutral	普通

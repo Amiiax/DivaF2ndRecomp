@@ -3566,3 +3566,577 @@ room.37469	Hội bạn samba
 room.37482	Hãy lắc lư theo nhịp điệu cuốn\nhút và để tiếng trống dẫn lối!
 room.37566	Mũ ảo thuật (Tako Luka)
 room.37588	Trong mũ ảo thuật có gì? Một,\nhai, ba...!\nTako Luka!
+edit.Editing Studio	Phòng dựng
+edit.Circus Tent	Rạp xiếc
+edit.Moonlit Ruins	Phế tích dưới trăng
+edit.Room with Sofa	Phòng có sofa
+edit.Field	Cánh đồng
+edit.Desert	Sa mạc
+edit.School Rooftop	Sân thượng trường
+edit.City Street	Đường phố
+edit.Sunset Riverbank	Bờ sông hoàng hôn
+edit.Daytime Riverbank	Bờ sông ban ngày
+edit.Breezy Classroom	Lớp học gió lùa
+edit.Beach	Bãi biển
+edit.Ice Field	Cánh đồng băng
+edit.Digital Highway	Cao tốc kỹ thuật số
+edit.Ballroom	Phòng khiêu vũ
+edit.Disco	Vũ trường
+edit.Nightclub	Hộp đêm
+edit.Science Zone	Khu khoa học
+edit.Ruined Tower	Tòa tháp đổ nát
+edit.World Tour	Vòng quanh thế giới
+edit.Triangular Stage	Sân khấu tam giác
+edit.Coastal Railway	Đường sắt ven biển
+edit.Music Box Castle	Lâu đài hộp nhạc
+edit.Studio Apartment	Căn hộ studio
+edit.Pastel Stage	Sân khấu pastel
+edit.Podium	Bục
+edit.MMO Stage	Sân khấu MMO
+edit.Festival Stage	Sân khấu lễ hội
+edit.Stage on Fire	Sân khấu rực lửa
+edit.Pop Room	Phòng pop
+edit.Evening Sea Stage	Biển buổi tối
+edit.Christmas in the Park	Giáng sinh ở công viên
+edit.Music Factory	Nhà máy âm nhạc
+edit.Poolside Resort	Khu nghỉ có hồ bơi
+edit.Desktop	Màn hình máy tính
+edit.Neon Stage	Sân khấu neon
+edit.Forgotten Promise	Lời hứa bị quên
+edit.Futuristic Stage	Sân khấu tương lai
+edit.Pixel World	Thế giới pixel
+edit.Live Arena	Nhà thi đấu ca nhạc
+edit.Stained-Glass Church	Nhà thờ kính màu
+edit.Outer Space	Vũ trụ
+edit.Veggie Stage	Sân khấu rau củ
+edit.Church	Nhà thờ
+edit.Church (Ruins)	Nhà thờ (đổ nát)
+edit.School Fair Stage	Hội trường học
+edit.Roadside Stage	Sân khấu ven đường
+edit.Street Stage	Sân khấu đường phố
+edit.Concert Hall	Phòng hòa nhạc
+edit.☆ Stage	Sân khấu ☆
+edit.Lemongrass	Sả
+edit.Keyboard Stage	Sân khấu phím đàn
+edit.Laser Stage	Sân khấu laser
+edit.Butterfly Stage	Sân khấu bướm
+edit.Live in Concert	Hòa nhạc trực tiếp
+edit.Screen Stage	Sân khấu màn hình
+edit.Satellite Stage	Sân khấu vệ tinh
+edit.Nature Stage	Sân khấu thiên nhiên
+edit.Tropical Beach	Bãi biển nhiệt đới
+edit.Field of Instruments	Đồng nhạc cụ
+edit.Garden	Khu vườn
+edit.Hilltop House (Day)	Nhà trên đồi (ngày)
+edit.Hilltop House (Night)	Nhà trên đồi (đêm)
+edit.Bend in the Road	Khúc cua
+edit.Classroom	Lớp học
+edit.Music Room	Phòng nhạc
+edit.Retro Candy Shop	Tiệm kẹo xưa
+edit.Colony Steps	Bậc thang thuộc địa
+edit.Clocktower	Tháp đồng hồ
+edit.Underground Stage	Sân khấu ngầm
+edit.At Home	Ở nhà
+edit.Pink Room	Phòng hồng
+edit.Control Room	Phòng điều khiển
+edit.Japanese Garden	Vườn Nhật
+edit.Japanese Stage	Sân khấu Nhật
+edit.Japanese Palace	Cung điện Nhật
+edit.Japanese Sitting Room	Phòng khách Nhật
+edit.Fantasy Highway	Cao tốc kỳ ảo
+edit.Nighttime Highway	Cao tốc ban đêm
+edit.Futuretown	Thành phố tương lai
+edit.Giant Streetlights	Đèn đường khổng lồ
+edit.Cyberspace	Không gian mạng
+edit.Nightime Street Curb	Vỉa hè ban đêm
+edit.Otorii Stage	Sân khấu cổng torii
+edit.Planetarium	Nhà chiếu sao
+edit.Underpass	Hầm chui
+edit.White Room	Phòng trắng
+edit.Rin-Lover's Room	Phòng fan của Rin
+edit.Violet Room	Phòng tím
+edit.Amidst the Grass	Giữa đám cỏ
+edit.Park Steps	Bậc thang công viên
+edit.First Aid Stage	Sân khấu cứu thương
+edit.Heart Stage	Sân khấu trái tim
+edit.Railway Car	Toa tàu
+edit.Central Control Room	Trung tâm điều khiển
+edit.Space Station	Trạm vũ trụ
+edit.Ocean Blue Stage	Sân khấu xanh biển
+edit.Throne Room	Phòng ngai vàng
+edit.Retro Gaming Bridge	Cầu game xưa
+edit.Dome Arena Stage	Sân khấu mái vòm
+edit.Lover Stage (Front Side)	Sân khấu Lover (mặt A)
+edit.Lover Stage (Flip Side)	Sân khấu Lover (mặt B)
+edit.Clocktower Interior	Trong tháp đồng hồ
+edit.Desolate Monument	Tượng đài hoang
+edit.Ancient Ruins	Phế tích cổ
+edit.Torii Pathway	Đường cổng torii
+edit.Old Tatami Room	Phòng tatami cũ
+edit.Birdcage	Lồng chim
+edit.Electroscape	Cảnh quan điện
+edit.Cherry Blossom Pathway	Đường hoa anh đào
+edit.Summer Sky Crosswalk	Vạch sang đường hè
+edit.Nighttime Catwalk Stage	Sàn catwalk đêm
+edit.Corridor Intersection	Ngã tư hành lang
+edit.Apartment with Flowers	Căn hộ đầy hoa
+edit.Clockwork Gear Stage	Sân khấu bánh răng
+edit.Lovely Plaza Stage	Quảng trường xinh
+edit.Cyber Blue Dome	Vòm xanh cyber
+edit.Verdant Park	Công viên xanh
+edit.Office	Văn phòng
+edit.Atrium	Giếng trời
+edit.Field at Night	Cánh đồng đêm
+edit.Fenced-Off Wasteland	Bãi hoang rào kín
+edit.Schoolyard Stage	Sân khấu sân trường
+edit.School Walkway	Lối đi trong trường
+edit.Blast Furnace	Lò cao
+edit.Dilapidated Room	Phòng đổ nát
+edit.Lunar Garden	Vườn trăng
+edit.Snowy Field	Cánh đồng tuyết
+edit.Casino	Sòng bạc
+edit.Bedroom	Phòng ngủ
+edit.Suspension Bridge	Cầu treo
+edit.Black Background	Nền đen
+edit.White Background	Nền trắng
+edit.Red Background	Nền đỏ
+edit.Green Background	Nền xanh lá
+edit.Blue Background	Nền xanh dương
+edit.Yellow Background	Nền vàng
+edit.Pink Background	Nền hồng
+edit.Aqua Background	Nền xanh ngọc
+edit.Pale Red Background	Nền đỏ nhạt
+edit.Pale Green Background	Nền xanh lá nhạt
+edit.Pale Blue Background	Nền xanh dương nhạt
+edit.Pale Yellow Background	Nền vàng nhạt
+edit.Pale Pink Background	Nền hồng nhạt
+edit.Pale Aqua Background	Nền xanh ngọc nhạt
+edit.Idling	Đứng yên
+edit.Normal Walk	Đi bình thường
+edit.Swagger	Đi nghênh ngang
+edit.Rhythmic Walk	Đi theo nhịp
+edit.High-Step	Bước cao
+edit.Sultry Walk	Đi quyến rũ
+edit.Normal Run	Chạy bình thường
+edit.Airplane Run	Chạy kiểu máy bay
+edit.Sneaky Run	Chạy rón rén
+edit.Over Here!	Ở đây này!
+edit.What Do I Do?	Làm sao đây?
+edit.Waving Hands	Vẫy tay
+edit.Conducting	Chỉ huy dàn nhạc
+edit.Skipping	Nhảy chân sáo
+edit.Air Crawl	Bơi trong không khí
+edit.Go! Go! Go!	Tiến lên!
+edit.Rabbit Ear Dance	Điệu nhảy thỏ
+edit.Interpretive Dance	Múa biểu cảm
+edit.Cossack Dance	Điệu Cossack
+edit.Springy Dance	Điệu lò xo
+edit.Jumping Dance	Điệu nhảy bật
+edit.Tap Dance	Tap dance
+edit.Hip-Sway	Lắc hông
+edit.Hula Dance	Hula
+edit.Happy Dance	Điệu nhảy vui
+edit.Monkey Dance	Điệu nhảy khỉ
+edit.One-Two Step	Bước một-hai
+edit.Sway	Đung đưa
+edit.One-Arm Counterclockwise Spin	Xoay trái, một tay
+edit.Two-Arm Clockwise Spin	Xoay phải, hai tay
+edit.Greeting	Chào
+edit.Ballad	Ballad
+edit.Rhythm	Nhịp điệu
+edit.Upper-Body Loop	Lặp thân trên
+edit.Looping Motion	Động tác lặp
+edit.Holding Mic	Cầm mic
+edit.Ballet	Ba lê
+edit.Long Dance	Điệu nhảy dài
+edit.Boy Band Dance	Điệu boy band
+edit.Breakdance	Breakdance
+edit.Superstar Dance	Điệu siêu sao
+edit.Star Idol Dance	Điệu thần tượng
+edit.TechPara	TechPara
+edit.Cheer Squad	Cổ vũ viên
+edit.Forward Punches	Đấm thẳng
+edit.Original Dance	Điệu nhảy riêng
+edit.Masculine Walk	Đi kiểu nam tính
+edit.Flamenco	Flamenco
+edit.Awa Odori	Awa Odori
+edit.Obon Dance	Múa Obon
+edit.Comedic Dance	Điệu hài hước
+edit.Signature Pose	Tư thế đặc trưng
+edit.Performance	Trình diễn
+edit.Stick Wave	Vẫy gậy
+edit.Stick Twirl	Xoay gậy
+edit.Fan Dance	Múa quạt
+edit.Diagonal Sword Slash	Chém chéo
+edit.Horizontal Sword Slash	Chém ngang
+edit.Nod	Gật đầu
+edit.Bow	Cúi chào
+edit.Happy	Vui
+edit.Angry	Giận
+edit.Sad	Buồn
+edit.Joy	Hân hoan
+edit.Surprise	Ngạc nhiên
+edit.Laughter	Cười
+edit.Troubled	Bối rối
+edit.Phone Call	Gọi điện thoại
+edit.Present	Quà
+edit.No Way!	Không đời nào!
+edit.Sword Fight	Đấu kiếm
+edit.Pop Star Dance	Điệu ngôi sao pop
+edit.Refusal	Từ chối
+edit.Shoved	Bị đẩy
+edit.Moving and Singing	Vừa hát vừa nhảy
+edit.Rendezvous	Hẹn hò
+edit.Seated	Ngồi
+edit.Robot Dance	Điệu robot
+edit.Oklahoma Mixer	Oklahoma Mixer
+edit.Twirling Dance	Điệu xoay vòng
+edit.Grandiose Greeting	Chào trang trọng
+edit.Sitting on the Ground	Ngồi xuống đất
+edit.Stage Greeting	Chào sân khấu
+edit.Maraca Shuffle	Điệu maraca
+edit.Pump Up the Crowd	Khuấy động khán giả
+edit.Semaphore	Đánh cờ hiệu
+edit.Floating	Bay lơ lửng
+edit.Flashlight	Đèn pin
+edit.Grand Maestro	Đại nhạc trưởng
+edit.Secret	Bí mật
+edit.Hug	Ôm
+edit.Tuckered Out	Kiệt sức
+edit.Sitting and Thinking	Ngồi suy nghĩ
+edit.Sitting and Dozing	Ngồi ngủ gật
+edit.Two-Arm Counterclockwise Spin	Xoay trái, hai tay
+edit.Exercise	Thể dục
+edit.Macho Pose	Khoe cơ bắp
+edit.Haka	Haka
+edit.Patty Cake	Vỗ tay đôi
+edit.Hand-Holding Twirl	Nắm tay xoay vòng
+edit.Pose Collection	Bộ sưu tập tư thế
+edit.Hop-Step Dance	Điệu hop-step
+edit.Twisty Dance	Điệu uốn éo
+edit.Whirlwind Dance	Điệu lốc xoáy
+edit.Para-Para	Para-Para
+edit.Disco Fever	Cơn sốt disco
+edit.Smartphone Fiddling	Nghịch điện thoại
+edit.Quick Dance	Điệu nhảy nhanh
+edit.Dancing with Mic	Nhảy với mic
+edit.Stepping Dance	Điệu bước chân
+edit.Sitting and Singing	Ngồi hát
+edit.Wriggly Dance	Điệu lượn sóng
+edit.Wiping Away Tears	Lau nước mắt
+edit.Walk and Look Back	Đi rồi ngoái lại
+edit.Oops	Ối
+edit.Gossip at Desk	Tám chuyện ở bàn
+edit.Leaning on Desk	Tựa vào bàn
+edit.Looking Back	Ngoái lại
+edit.Affirming Tilt	Nghiêng đầu đồng ý
+edit.Fluttery Dance	Điệu bay bổng
+edit.Frolic	Nô đùa
+edit.Stage Dance	Nhảy trên sân khấu
+edit.Sneaky Filming	Quay lén
+edit.Alluring Dance	Điệu quyến rũ
+edit.Happy Tambourine	Lắc trống vui
+edit.Maraca Performance	Diễn maraca
+edit.Calisthenics	Thể dục nhịp điệu
+edit.Cheerleading	Cổ vũ
+edit.Dance Steps	Bước nhảy
+edit.Air Guitar	Guitar tưởng tượng
+edit.Air Keyboard	Phím đàn tưởng tượng
+edit.Boxercise	Đấm bốc thể hình
+edit.Guitar	Guitar
+edit.Bass	Bass
+edit.Drums	Trống
+edit.Keyboard	Keyboard
+edit.Violin	Vĩ cầm
+edit.Mic Stand	Chân mic
+edit.None	Không
+edit.Sakura Snow	Mưa hoa anh đào
+edit.Rain	Mưa
+edit.Snow	Tuyết
+edit.Lightning	Chớp
+edit.Fire	Lửa
+edit.Feathers	Lông vũ
+edit.Fireworks	Pháo hoa
+edit.Hearts	Trái tim
+edit.Sparkles	Lấp lánh
+edit.Lens Flare	Lóa ống kính
+edit.Beam of Light	Tia sáng
+edit.Dynamic Focus	Vạch tiêu điểm
+edit.Speed Lines	Vạch tốc độ
+edit.Fade Out	Mờ dần
+edit.Fade In	Hiện dần
+edit.Circular Black Fade Out	Vòng tròn đen
+edit.White Border	Viền trắng
+edit.Autumn Foliage	Lá mùa thu
+edit.Screen Filter	Bộ lọc màn hình
+edit.Balls of Light	Quả cầu sáng
+edit.Flower Petals	Cánh hoa
+edit.Lightning Strike	Sét đánh
+edit.Smoke	Khói
+edit.Sparkler	Pháo bông que
+edit.Falling Shards	Mảnh vỡ rơi
+edit.Mysterious Aurora	Cực quang bí ẩn
+edit.Black Border	Viền đen
+edit.Dancing Embers	Tàn lửa
+edit.Red Light	Ánh đỏ
+edit.Red Band	Dải đỏ
+edit.Shooting Stars	Sao băng
+edit.Top/Bottom Letterboxing	Dải trên/dưới
+edit.Side Letterboxing	Dải hai bên
+edit.Film Grain	Hạt phim
+edit.Violet Light	Ánh tím
+edit.Drifting Clouds	Mây trôi
+edit.Explosion	Vụ nổ
+edit.Static	Nhiễu hình
+edit.Rising Dust	Bụi bốc lên
+edit.Blown Dust	Bụi bay
+edit.Bubbles	Bong bóng
+edit.Pink Miasma	Sương hồng
+edit.Colored Smoke	Khói màu
+edit.Pink Motes	Hạt hồng
+edit.Rising Particles	Hạt bay lên
+edit.Heart Wipe	Màn trái tim
+edit.Color Flare	Lóa màu
+edit.Drifting Flare	Lóa di động
+edit.Beam Flare	Lóa tia
+edit.Spotlight	Đèn rọi
+edit.Sunbeams	Tia nắng
+edit.Flare and Ghosting	Lóa và quầng
+edit.Will-o'-Wisp	Ma trơi
+edit.Blue Light	Ánh xanh
+edit.Flame Wipe	Màn lửa
+edit.Black Square Fade Out	Ô vuông đen
+edit.Black Door Wipe	Cửa đen
+edit.Black Shutter Wipe	Màn cuốn đen
+edit.Black Diagonal Wipe	Màn chéo đen
+edit.Pink Heart Wipe	Trái tim hồng
+edit.Sandstorm	Bão cát
+edit.Sparkle Snow	Tuyết lấp lánh
+edit.Drifting Rose Petals	Cánh hồng bay
+edit.Wafting White Petals	Cánh hoa trắng
+edit.Black Feathers	Lông vũ đen
+edit.Fireflies	Đom đóm
+edit.Confetti	Hoa giấy
+edit.It's Raining Yen	Mưa tiền yên
+edit.Coin Shower	Mưa xu
+edit.Drifting Money	Tiền bay
+edit.Drifting Cards	Lá bài bay
+edit.Heart Burst	Tim nổ tung
+edit.Normal	Bình thường
+edit.Wink	Nháy mắt
+edit.Perky Wink	Nháy mắt vui
+edit.-.-	-.-
+edit.-o-	-o-
+edit.Arched Eyebrow	Nhướng mày
+edit.Forced Smile	Cười gượng
+edit.Discomfited	Bối rối
+edit.Swirly Eyes	Mắt xoáy
+edit.Open Hand	Mở tay
+edit.Closed Hand	Nắm tay
+edit.Peace	Hòa bình
+edit.Holding Leek	Cầm tỏi tây
+edit.Thumbs Up	Giơ ngón cái
+edit.Pointing	Chỉ tay
+edit.Natural	Tự nhiên
+edit.Three Fingers Out	Ba ngón
+edit.Rock	Búa
+edit.Paper	Bao
+edit.Finger Gun	Súng
+edit.Karate Chop	Chặt karate
+edit.OK!	OK!
+edit.Hold	Nắm
+edit.Fox	Cáo
+edit.Scoop	Khum tay
+edit.Spread	Xòe tay
+edit.Up	Lên
+edit.Slightly Up	Hơi lên
+edit.Down	Xuống
+edit.Slightly Down	Hơi xuống
+edit.Right	Phải
+edit.Slightly Right	Hơi phải
+edit.Left	Trái
+edit.Slightly Left	Hơi trái
+edit.Upper Right	Trên phải
+edit.Slightly Upper Right	Hơi trên phải
+edit.Upper Left	Trên trái
+edit.Slightly Upper Left	Hơi trên trái
+edit.Lower Right	Dưới phải
+edit.Slightly Lower Right	Hơi dưới phải
+edit.Lower Left	Dưới trái
+edit.Slightly Lower Left	Hơi dưới trái
+edit.Bangs	Tóc mái
+edit.Nose	Mũi
+edit.Toward Camera	Nhìn camera
+edit.Ah	A
+edit.Ee	I
+edit.Ooh	U
+edit.Ay	E
+edit.Oh	O
+edit.Ahaha	Ha ha ha
+edit.Hehe	Hê hê
+edit.Ohh!	Ồ!
+edit.Amused	Thích thú
+edit.Wow!	Oa!
+edit.Eesh!	Eo ôi!
+edit.Bwuhh?	Hảảả?
+edit.Nyohoho	Hô hô hô
+edit.Mic	Mic
+edit.Leek	Tỏi tây
+edit.Frozen Tuna	Cá ngừ đông lạnh
+edit.Ice Cream	Kem
+edit.Rod	Gậy
+edit.Umbrella	Ô
+edit.Magic Wand	Đũa phép
+edit.Lollipop	Kẹo mút
+edit.Hand Fan	Quạt tròn
+edit.Paintbrush	Cọ vẽ
+edit.Frying Pan	Chảo
+edit.Ladle	Muôi
+edit.Winged Mic	Mic có cánh
+edit.Glowstick	Gậy phát sáng
+edit.Baton	Gậy chỉ huy
+edit.Bouquet	Bó hoa
+edit.Bell	Chuông nhỏ
+edit.Tambourine	Trống lắc
+edit.Paper Fan	Quạt giấy
+edit.Folding Fan	Quạt xếp
+edit.Closed Fan	Quạt đóng
+edit.Video Mic	Mic trong clip
+edit.Plastic Bottle	Chai nhựa
+edit.Juice Box	Hộp nước ép
+edit.Cell Phone	Điện thoại
+edit.Light Sword	Kiếm ánh sáng
+edit.Fish Bones	Xương cá
+edit.Fun-Size Ice Cream	Kem mini
+edit.Fun-Size Ice Cream Bar	Kem que mini
+edit.Pom-Pom	Bông cổ vũ
+edit.Sunflower	Hướng dương
+edit.Rose	Hoa hồng
+edit.Maraca	Maraca
+edit.Megaphone	Loa tay
+edit.Heart Flashlight	Đèn trái tim
+edit.Star Flashlight	Đèn ngôi sao
+edit.Flag	Cờ
+edit.Disco Fan	Quạt disco
+edit.Toy Hammer	Búa đồ chơi
+edit.Baguette	Bánh mì
+edit.Mini-Flashlight	Đèn pin mini
+edit.Announcer's Mic	Mic phát thanh
+edit.Smartphone	Smartphone
+edit.Bullhorn	Loa cầm tay
+edit.Schoolbag	Cặp sách
+edit.Spoon	Thìa
+edit.Fork	Dĩa
+edit.Soda Can	Lon nước
+edit.Drink Cup	Cốc nước
+edit.Ice Cream Cup	Kem cốc
+edit.Guitar Pick	Phím gảy guitar
+edit.Bass Pick	Phím gảy bass
+edit.Drumstick	Dùi trống
+edit.Pinwheel	Chong chóng
+edit.Teddy Bear	Gấu bông
+edit.White Cane	Gậy trắng
+edit.Candy Bar Cell Phone	Điện thoại cũ
+edit.Video Camera	Máy quay
+edit.Miku Wand	Đũa Miku
+edit.Retro Video Camera	Máy quay xưa
+edit.Whisk	Phới
+edit.Small Lollipop	Kẹo mút nhỏ
+edit.Rice Dumplings	Dango
+edit.Cards	Lá bài
+edit.Apple	Táo
+edit.Milk	Sữa
+edit.Sunflower Bouquet	Bó hướng dương
+edit.Tulip Bouquet	Bó tulip
+edit.Daisy Bouquet	Bó cúc
+edit.Onigiri	Onigiri
+edit.Coffee Mug	Cốc cà phê
+edit.(Red Lights)	đèn đỏ
+edit.(Blue Lights)	đèn xanh
+edit.(White Lights)	đèn trắng
+edit.(Right)	phải
+edit.(Left)	trái
+edit.(Reverse)	ngược
+edit.(Back)	sau
+edit.(Sideways)	bên
+edit.(Forward)	tới
+edit.(Backward)	lùi
+edit.(Female)	nữ
+edit.(Male)	nam
+edit.(Up)	lên
+edit.(Down)	xuống
+edit.(White)	trắng
+edit.(Black)	đen
+edit.(Right → Left)	phải → trái
+edit.(Left → Right)	trái → phải
+edit.(Top → Bottom)	trên → dưới
+edit.(Bottom → Top)	dưới → trên
+edit.(Center)	giữa
+edit.(Small)	nhỏ
+edit.(Large)	lớn
+edit.(Red)	đỏ
+edit.(Green)	lục
+edit.(Blue)	lam
+edit.(Yellow)	vàng
+edit.(Pink)	hồng
+edit.(Aqua)	ngọc
+edit.(Underfoot)	dưới chân
+edit.(Top and Bottom)	trên và dưới
+edit.(Left Diagonal)	chéo trái
+edit.(Centered)	chính giữa
+edit.(Right Diagonal)	chéo phải
+edit.(Right/Closed)	phải/nhắm
+edit.(Left/Closed)	trái/nhắm
+edit.(Eyes Closed)	nhắm mắt
+edit.(1 Finger)	1 ngón
+edit.(2 Fingers)	2 ngón
+edit.(Left Hand)	tay trái
+edit.(Right Hand)	tay phải
+edit.(Both Hands)	hai tay
+edit.(Open)	mở
+edit.(White/Red)	trắng/đỏ
+edit.(Red/White)	đỏ/trắng
+edit.(On)	bật
+edit.(Off)	tắt
+edit.Determined	Quyết tâm
+edit.Pained	Đau đớn
+edit.Anguish	Thống khổ
+edit.Eager	Háo hức
+edit.Wonder	Kinh ngạc
+edit.Alert	Cảnh giác
+edit.Perky	Tươi tắn
+edit.Prim	Đoan trang
+edit.Gentle	Dịu dàng
+edit.Relaxed	Thư giãn
+edit.Too Bright	Chói mắt
+edit.Thoughtful	Trầm tư
+edit.Worried	Lo lắng
+edit.Lonely	Cô đơn
+edit.Vacant	Thẫn thờ
+edit.Calm	Bình thản
+edit.Slight Smile	Cười nhẹ
+edit.Happy Grin	Cười hạnh phúc
+edit.Confident	Tự tin
+edit.Weepy	Rưng rưng
+edit.Surprised	Ngạc nhiên
+edit.Serious Shock	Sốc nặng
+edit.Sidelong Glance	Liếc nhìn
+edit.Sexy	Quyến rũ
+edit.Crying (><)	Khóc (><)
+edit.Crying (><) + Shock	Khóc (><) + sốc
+edit.White-Eyed	Mắt trắng dã
+edit.White-Eyed + Shock	Mắt trắng dã + sốc
+edit.Turned Down	Trễ xuống
+edit.Turned Down (Slight)	Trễ xuống (nhẹ)
+edit.Grin	Cười toe
+edit.Smooch	Chu môi hôn
+edit.Toothy	Lộ răng
+edit.Gritted Teeth	Nghiến răng
+edit.Chuckle	Cười khúc khích
+edit.Dumbstruck	Há hốc
+edit.Shouting	La lớn
+edit.Scream	Hét
+edit.Mumbling	Lẩm bẩm
+edit.Big Smile	Cười tươi
+edit.Kittyface	Miệng mèo
+edit.Neutral	Bình thường

@@ -3557,3 +3557,577 @@ room.37469	Amics de la samba
 room.37482	Mou-te amb aquest ritme\nencomanadís i deixa't portar\npels tambors!
 room.37566	Barret màgic (Tako Luka)
 room.37588	Què amaga el barret màgic? Un,\ndos, tres...!\nUna Tako Luka!
+edit.Editing Studio	Estudi d'edició
+edit.Circus Tent	Carpa de circ
+edit.Moonlit Ruins	Ruïnes sota la lluna
+edit.Room with Sofa	Sala amb sofà
+edit.Field	Prat
+edit.Desert	Desert
+edit.School Rooftop	Terrat de l'escola
+edit.City Street	Carrer de la ciutat
+edit.Sunset Riverbank	Riba al capvespre
+edit.Daytime Riverbank	Riba de dia
+edit.Breezy Classroom	Aula amb brisa
+edit.Beach	Platja
+edit.Ice Field	Camp de gel
+edit.Digital Highway	Autopista digital
+edit.Ballroom	Sala de ball
+edit.Disco	Discoteca
+edit.Nightclub	Club nocturn
+edit.Science Zone	Zona científica
+edit.Ruined Tower	Torre en ruïnes
+edit.World Tour	Volta al món
+edit.Triangular Stage	Escenari triangular
+edit.Coastal Railway	Tren costaner
+edit.Music Box Castle	Castell capsa de música
+edit.Studio Apartment	Estudi petit
+edit.Pastel Stage	Escenari pastel
+edit.Podium	Podi
+edit.MMO Stage	Escenari MMO
+edit.Festival Stage	Escenari de festa
+edit.Stage on Fire	Escenari en flames
+edit.Pop Room	Habitació pop
+edit.Evening Sea Stage	Mar al vespre
+edit.Christmas in the Park	Nadal al parc
+edit.Music Factory	Fàbrica de música
+edit.Poolside Resort	Hotel amb piscina
+edit.Desktop	Escriptori de PC
+edit.Neon Stage	Escenari de neó
+edit.Forgotten Promise	Promesa oblidada
+edit.Futuristic Stage	Escenari futurista
+edit.Pixel World	Món de píxels
+edit.Live Arena	Pavelló de concerts
+edit.Stained-Glass Church	Església amb vitralls
+edit.Outer Space	Espai exterior
+edit.Veggie Stage	Escenari de verdures
+edit.Church	Església
+edit.Church (Ruins)	Església (en ruïnes)
+edit.School Fair Stage	Festa de l'escola
+edit.Roadside Stage	Escenari a la carretera
+edit.Street Stage	Escenari al carrer
+edit.Concert Hall	Sala de concerts
+edit.☆ Stage	Escenari ☆
+edit.Lemongrass	Citronel·la
+edit.Keyboard Stage	Escenari de teclat
+edit.Laser Stage	Escenari làser
+edit.Butterfly Stage	Escenari de papallones
+edit.Live in Concert	Concert en directe
+edit.Screen Stage	Escenari de pantalles
+edit.Satellite Stage	Escenari satèl·lit
+edit.Nature Stage	Escenari natural
+edit.Tropical Beach	Platja tropical
+edit.Field of Instruments	Camp d'instruments
+edit.Garden	Jardí
+edit.Hilltop House (Day)	Casa al turó (dia)
+edit.Hilltop House (Night)	Casa al turó (nit)
+edit.Bend in the Road	Revolt del camí
+edit.Classroom	Aula
+edit.Music Room	Aula de música
+edit.Retro Candy Shop	Botiga de dolços retro
+edit.Colony Steps	Escales de la colònia
+edit.Clocktower	Torre del rellotge
+edit.Underground Stage	Escenari subterrani
+edit.At Home	A casa
+edit.Pink Room	Habitació rosa
+edit.Control Room	Sala de control
+edit.Japanese Garden	Jardí japonès
+edit.Japanese Stage	Escenari japonès
+edit.Japanese Palace	Palau japonès
+edit.Japanese Sitting Room	Sala d'estar japonesa
+edit.Fantasy Highway	Autopista de fantasia
+edit.Nighttime Highway	Autopista de nit
+edit.Futuretown	Ciutat del futur
+edit.Giant Streetlights	Fanals gegants
+edit.Cyberspace	Ciberespai
+edit.Nightime Street Curb	Vorera de nit
+edit.Otorii Stage	Escenari del gran torii
+edit.Planetarium	Planetari
+edit.Underpass	Pas subterrani
+edit.White Room	Habitació blanca
+edit.Rin-Lover's Room	Cambra d'un fan de Rin
+edit.Violet Room	Habitació violeta
+edit.Amidst the Grass	Entre l'herba
+edit.Park Steps	Escales del parc
+edit.First Aid Stage	Primers auxilis
+edit.Heart Stage	Escenari de cors
+edit.Railway Car	Vagó de tren
+edit.Central Control Room	Sala de control central
+edit.Space Station	Estació espacial
+edit.Ocean Blue Stage	Escenari blau oceà
+edit.Throne Room	Sala del tron
+edit.Retro Gaming Bridge	Pont retro
+edit.Dome Arena Stage	Escenari de la cúpula
+edit.Lover Stage (Front Side)	Escenari Lover (cara A)
+edit.Lover Stage (Flip Side)	Escenari Lover (cara B)
+edit.Clocktower Interior	Dins del rellotge
+edit.Desolate Monument	Monument desolat
+edit.Ancient Ruins	Ruïnes antigues
+edit.Torii Pathway	Camí de torii
+edit.Old Tatami Room	Sala vella de tatami
+edit.Birdcage	Gàbia d'ocells
+edit.Electroscape	Electropaisatge
+edit.Cherry Blossom Pathway	Passeig de cirerers
+edit.Summer Sky Crosswalk	Pas sota el cel d'estiu
+edit.Nighttime Catwalk Stage	Passarel·la de nit
+edit.Corridor Intersection	Cruïlla de passadissos
+edit.Apartment with Flowers	Pis amb flors
+edit.Clockwork Gear Stage	Escenari d'engranatges
+edit.Lovely Plaza Stage	Plaça encantadora
+edit.Cyber Blue Dome	Cúpula ciberblava
+edit.Verdant Park	Parc frondós
+edit.Office	Oficina
+edit.Atrium	Atri
+edit.Field at Night	Prat de nit
+edit.Fenced-Off Wasteland	Solar tancat
+edit.Schoolyard Stage	Escenari al pati
+edit.School Walkway	Passadís de l'escola
+edit.Blast Furnace	Alt forn
+edit.Dilapidated Room	Habitació ruïnosa
+edit.Lunar Garden	Jardí lunar
+edit.Snowy Field	Camp nevat
+edit.Casino	Casino
+edit.Bedroom	Dormitori
+edit.Suspension Bridge	Pont penjant
+edit.Black Background	Fons negre
+edit.White Background	Fons blanc
+edit.Red Background	Fons vermell
+edit.Green Background	Fons verd
+edit.Blue Background	Fons blau
+edit.Yellow Background	Fons groc
+edit.Pink Background	Fons rosa
+edit.Aqua Background	Fons turquesa
+edit.Pale Red Background	Fons vermell clar
+edit.Pale Green Background	Fons verd clar
+edit.Pale Blue Background	Fons blau clar
+edit.Pale Yellow Background	Fons groc clar
+edit.Pale Pink Background	Fons rosa clar
+edit.Pale Aqua Background	Fons turquesa clar
+edit.Idling	En repòs
+edit.Normal Walk	Caminar normal
+edit.Swagger	Caminar xulesc
+edit.Rhythmic Walk	Caminar amb ritme
+edit.High-Step	Pas alt
+edit.Sultry Walk	Caminar sensual
+edit.Normal Run	Córrer normal
+edit.Airplane Run	Córrer com un avió
+edit.Sneaky Run	Córrer d'amagat
+edit.Over Here!	Per aquí!
+edit.What Do I Do?	Què faig?
+edit.Waving Hands	Saludar amb les mans
+edit.Conducting	Dirigir l'orquestra
+edit.Skipping	Fer saltirons
+edit.Air Crawl	Nedar a l'aire
+edit.Go! Go! Go!	Som-hi! Som-hi!
+edit.Rabbit Ear Dance	Ball del conill
+edit.Interpretive Dance	Dansa expressiva
+edit.Cossack Dance	Dansa cosaca
+edit.Springy Dance	Ball elàstic
+edit.Jumping Dance	Ball a salts
+edit.Tap Dance	Claqué
+edit.Hip-Sway	Remenar malucs
+edit.Hula Dance	Hula
+edit.Happy Dance	Ball alegre
+edit.Monkey Dance	Ball de la mona
+edit.One-Two Step	Pas un-dos
+edit.Sway	Balanceig
+edit.One-Arm Counterclockwise Spin	Gir esquerra, un braç
+edit.Two-Arm Clockwise Spin	Gir dreta, dos braços
+edit.Greeting	Salutació
+edit.Ballad	Balada
+edit.Rhythm	Ritme
+edit.Upper-Body Loop	Bucle del tors
+edit.Looping Motion	Moviment en bucle
+edit.Holding Mic	Amb micròfon
+edit.Ballet	Ballet
+edit.Long Dance	Ball llarg
+edit.Boy Band Dance	Ball de boy band
+edit.Breakdance	Breakdance
+edit.Superstar Dance	Ball de superestrella
+edit.Star Idol Dance	Ball d'idol
+edit.TechPara	TechPara
+edit.Cheer Squad	Animadores
+edit.Forward Punches	Cops de puny
+edit.Original Dance	Ball original
+edit.Masculine Walk	Caminar viril
+edit.Flamenco	Flamenc
+edit.Awa Odori	Awa Odori
+edit.Obon Dance	Dansa Obon
+edit.Comedic Dance	Ball còmic
+edit.Signature Pose	Posa característica
+edit.Performance	Actuació
+edit.Stick Wave	Agitar el bastó
+edit.Stick Twirl	Girar el bastó
+edit.Fan Dance	Dansa del ventall
+edit.Diagonal Sword Slash	Tall diagonal
+edit.Horizontal Sword Slash	Tall horitzontal
+edit.Nod	Fer que sí
+edit.Bow	Reverència
+edit.Happy	Content
+edit.Angry	Enfadat
+edit.Sad	Trist
+edit.Joy	Alegria
+edit.Surprise	Sorpresa
+edit.Laughter	Riure
+edit.Troubled	Torbació
+edit.Phone Call	Trucada
+edit.Present	Regal
+edit.No Way!	Ni parlar-ne!
+edit.Sword Fight	Duel d'espases
+edit.Pop Star Dance	Ball d'estrella pop
+edit.Refusal	Rebuig
+edit.Shoved	Empenta
+edit.Moving and Singing	Cantar en moviment
+edit.Rendezvous	Cita
+edit.Seated	Assegut
+edit.Robot Dance	Ball del robot
+edit.Oklahoma Mixer	Oklahoma Mixer
+edit.Twirling Dance	Ball giratori
+edit.Grandiose Greeting	Gran reverència
+edit.Sitting on the Ground	Seure a terra
+edit.Stage Greeting	Salutació a escena
+edit.Maraca Shuffle	Ball de maraques
+edit.Pump Up the Crowd	Animar el públic
+edit.Semaphore	Semàfor
+edit.Floating	Surar
+edit.Flashlight	Llanterna
+edit.Grand Maestro	Gran mestre
+edit.Secret	Secret
+edit.Hug	Abraçada
+edit.Tuckered Out	Esgotat
+edit.Sitting and Thinking	Assegut i pensatiu
+edit.Sitting and Dozing	Assegut i endormiscat
+edit.Two-Arm Counterclockwise Spin	Gir esquerra, dos braços
+edit.Exercise	Exercici
+edit.Macho Pose	Posa musculosa
+edit.Haka	Haka
+edit.Patty Cake	Joc de mans
+edit.Hand-Holding Twirl	Gir de la mà
+edit.Pose Collection	Recull de poses
+edit.Hop-Step Dance	Ball hop-step
+edit.Twisty Dance	Ball ondulant
+edit.Whirlwind Dance	Ball de remolí
+edit.Para-Para	Para-Para
+edit.Disco Fever	Febre disco
+edit.Smartphone Fiddling	Amb el mòbil
+edit.Quick Dance	Ball ràpid
+edit.Dancing with Mic	Ball amb micròfon
+edit.Stepping Dance	Ball de passets
+edit.Sitting and Singing	Cantar assegut
+edit.Wriggly Dance	Ball serpentejant
+edit.Wiping Away Tears	Eixugar-se les llàgrimes
+edit.Walk and Look Back	Caminar i girar-se
+edit.Oops	Ui
+edit.Gossip at Desk	Xafardejar al pupitre
+edit.Leaning on Desk	Repenjat al pupitre
+edit.Looking Back	Mirar enrere
+edit.Affirming Tilt	Assentir de costat
+edit.Fluttery Dance	Ball voleiant
+edit.Frolic	Saltironar
+edit.Stage Dance	Ball a l'escenari
+edit.Sneaky Filming	Gravar d'amagat
+edit.Alluring Dance	Ball seductor
+edit.Happy Tambourine	Pandereta alegre
+edit.Maraca Performance	Número amb maraques
+edit.Calisthenics	Gimnàstica
+edit.Cheerleading	Animació
+edit.Dance Steps	Passos de ball
+edit.Air Guitar	Guitarra d'aire
+edit.Air Keyboard	Teclat d'aire
+edit.Boxercise	Boxa fitnes
+edit.Guitar	Guitarra
+edit.Bass	Baix
+edit.Drums	Bateria
+edit.Keyboard	Teclat
+edit.Violin	Violí
+edit.Mic Stand	Peu de micròfon
+edit.None	Cap
+edit.Sakura Snow	Pluja de sakura
+edit.Rain	Pluja
+edit.Snow	Neu
+edit.Lightning	Llampecs
+edit.Fire	Foc
+edit.Feathers	Plomes
+edit.Fireworks	Focs artificials
+edit.Hearts	Cors
+edit.Sparkles	Espurnes
+edit.Lens Flare	Reflex de lent
+edit.Beam of Light	Raig de llum
+edit.Dynamic Focus	Línies d'enfocament
+edit.Speed Lines	Línies de velocitat
+edit.Fade Out	Fosa final
+edit.Fade In	Fosa inicial
+edit.Circular Black Fade Out	Cercle negre
+edit.White Border	Vora blanca
+edit.Autumn Foliage	Fulles de tardor
+edit.Screen Filter	Filtre de pantalla
+edit.Balls of Light	Boles de llum
+edit.Flower Petals	Pètals
+edit.Lightning Strike	Llamp
+edit.Smoke	Fum
+edit.Sparkler	Bengala
+edit.Falling Shards	Fragments que cauen
+edit.Mysterious Aurora	Aurora misteriosa
+edit.Black Border	Vora negra
+edit.Dancing Embers	Brases dansaires
+edit.Red Light	Llum vermella
+edit.Red Band	Franja vermella
+edit.Shooting Stars	Estels fugaços
+edit.Top/Bottom Letterboxing	Bandes dalt/baix
+edit.Side Letterboxing	Bandes laterals
+edit.Film Grain	Gra de pel·lícula
+edit.Violet Light	Llum violeta
+edit.Drifting Clouds	Núvols a la deriva
+edit.Explosion	Explosió
+edit.Static	Interferències
+edit.Rising Dust	Pols que puja
+edit.Blown Dust	Pols al vent
+edit.Bubbles	Bombolles
+edit.Pink Miasma	Boirina rosa
+edit.Colored Smoke	Fum de colors
+edit.Pink Motes	Partícules roses
+edit.Rising Particles	Partícules que pugen
+edit.Heart Wipe	Cortina de cor
+edit.Color Flare	Reflex de color
+edit.Drifting Flare	Reflex mòbil
+edit.Beam Flare	Reflex en feix
+edit.Spotlight	Focus
+edit.Sunbeams	Raigs de sol
+edit.Flare and Ghosting	Reflex i halo
+edit.Will-o'-Wisp	Foc follet
+edit.Blue Light	Llum blava
+edit.Flame Wipe	Cortina de flames
+edit.Black Square Fade Out	Quadrat negre
+edit.Black Door Wipe	Porta negra
+edit.Black Shutter Wipe	Persiana negra
+edit.Black Diagonal Wipe	Diagonal negra
+edit.Pink Heart Wipe	Cor rosa
+edit.Sandstorm	Tempesta de sorra
+edit.Sparkle Snow	Neu brillant
+edit.Drifting Rose Petals	Pètals de rosa
+edit.Wafting White Petals	Pètals blancs
+edit.Black Feathers	Plomes negres
+edit.Fireflies	Cuques de llum
+edit.Confetti	Confeti
+edit.It's Raining Yen	Pluja de iens
+edit.Coin Shower	Pluja de monedes
+edit.Drifting Money	Bitllets al vent
+edit.Drifting Cards	Cartes al vent
+edit.Heart Burst	Esclat de cors
+edit.Normal	Normal
+edit.Wink	Picada d'ull
+edit.Perky Wink	Picada d'ull viva
+edit.-.-	-.-
+edit.-o-	-o-
+edit.Arched Eyebrow	Cella alçada
+edit.Forced Smile	Somriure forçat
+edit.Discomfited	Desconcert
+edit.Swirly Eyes	Ulls en espiral
+edit.Open Hand	Mà oberta
+edit.Closed Hand	Puny
+edit.Peace	Pau
+edit.Holding Leek	Amb porro
+edit.Thumbs Up	Polze amunt
+edit.Pointing	Assenyalar
+edit.Natural	Natural
+edit.Three Fingers Out	Tres dits
+edit.Rock	Pedra
+edit.Paper	Paper
+edit.Finger Gun	Pistola
+edit.Karate Chop	Cop de karate
+edit.OK!	OK!
+edit.Hold	Agafar
+edit.Fox	Guineu
+edit.Scoop	Bol
+edit.Spread	Estesa
+edit.Up	Amunt
+edit.Slightly Up	Una mica amunt
+edit.Down	Avall
+edit.Slightly Down	Una mica avall
+edit.Right	Dreta
+edit.Slightly Right	Una mica a la dreta
+edit.Left	Esquerra
+edit.Slightly Left	Una mica a l'esquerra
+edit.Upper Right	Amunt dreta
+edit.Slightly Upper Right	Una mica amunt dreta
+edit.Upper Left	Amunt esquerra
+edit.Slightly Upper Left	Una mica amunt esquerra
+edit.Lower Right	Avall dreta
+edit.Slightly Lower Right	Una mica avall dreta
+edit.Lower Left	Avall esquerra
+edit.Slightly Lower Left	Una mica avall esquerra
+edit.Bangs	Serrell
+edit.Nose	Nas
+edit.Toward Camera	A la càmera
+edit.Ah	A
+edit.Ee	I
+edit.Ooh	U
+edit.Ay	E
+edit.Oh	O
+edit.Ahaha	Hahaha
+edit.Hehe	Hehe
+edit.Ohh!	Oh!
+edit.Amused	Diversió
+edit.Wow!	Uau!
+edit.Eesh!	Ai!
+edit.Bwuhh?	Eeeh?
+edit.Nyohoho	Ho ho ho
+edit.Mic	Micròfon
+edit.Leek	Porro
+edit.Frozen Tuna	Tonyina congelada
+edit.Ice Cream	Gelat
+edit.Rod	Bastó
+edit.Umbrella	Paraigua
+edit.Magic Wand	Vareta màgica
+edit.Lollipop	Piruleta
+edit.Hand Fan	Ventall rodó
+edit.Paintbrush	Pinzell
+edit.Frying Pan	Paella
+edit.Ladle	Cullerot
+edit.Winged Mic	Micròfon alat
+edit.Glowstick	Barra lluminosa
+edit.Baton	Batuta
+edit.Bouquet	Ram
+edit.Bell	Campaneta
+edit.Tambourine	Pandereta
+edit.Paper Fan	Ventall de paper
+edit.Folding Fan	Ventall plegable
+edit.Closed Fan	Ventall tancat
+edit.Video Mic	Micròfon del vídeo
+edit.Plastic Bottle	Ampolla de plàstic
+edit.Juice Box	Suc en bric
+edit.Cell Phone	Telèfon mòbil
+edit.Light Sword	Sabre de llum
+edit.Fish Bones	Espina de peix
+edit.Fun-Size Ice Cream	Mini gelat
+edit.Fun-Size Ice Cream Bar	Mini polo
+edit.Pom-Pom	Pompó
+edit.Sunflower	Gira-sol
+edit.Rose	Rosa
+edit.Maraca	Maraca
+edit.Megaphone	Megàfon
+edit.Heart Flashlight	Llanterna cor
+edit.Star Flashlight	Llanterna estrella
+edit.Flag	Bandera
+edit.Disco Fan	Ventall disco
+edit.Toy Hammer	Martell de joguina
+edit.Baguette	Baguet
+edit.Mini-Flashlight	Mini llanterna
+edit.Announcer's Mic	Micròfon de locutor
+edit.Smartphone	Smartphone
+edit.Bullhorn	Altaveu
+edit.Schoolbag	Cartera escolar
+edit.Spoon	Cullera
+edit.Fork	Forquilla
+edit.Soda Can	Llauna
+edit.Drink Cup	Got
+edit.Ice Cream Cup	Terrina de gelat
+edit.Guitar Pick	Pua de guitarra
+edit.Bass Pick	Pua de baix
+edit.Drumstick	Baqueta
+edit.Pinwheel	Molinet
+edit.Teddy Bear	Osset de peluix
+edit.White Cane	Bastó blanc
+edit.Candy Bar Cell Phone	Mòbil antic
+edit.Video Camera	Videocàmera
+edit.Miku Wand	Vareta de Miku
+edit.Retro Video Camera	Càmera retro
+edit.Whisk	Batedor
+edit.Small Lollipop	Piruleta petita
+edit.Rice Dumplings	Dango
+edit.Cards	Cartes
+edit.Apple	Poma
+edit.Milk	Llet
+edit.Sunflower Bouquet	Ram de gira-sols
+edit.Tulip Bouquet	Ram de tulipes
+edit.Daisy Bouquet	Ram de margarides
+edit.Onigiri	Onigiri
+edit.Coffee Mug	Tassa de cafè
+edit.(Red Lights)	llums vermells
+edit.(Blue Lights)	llums blaus
+edit.(White Lights)	llums blancs
+edit.(Right)	dreta
+edit.(Left)	esquerra
+edit.(Reverse)	invers
+edit.(Back)	enrere
+edit.(Sideways)	de costat
+edit.(Forward)	endavant
+edit.(Backward)	enrere
+edit.(Female)	dona
+edit.(Male)	home
+edit.(Up)	amunt
+edit.(Down)	avall
+edit.(White)	blanc
+edit.(Black)	negre
+edit.(Right → Left)	dreta → esq.
+edit.(Left → Right)	esq. → dreta
+edit.(Top → Bottom)	dalt → baix
+edit.(Bottom → Top)	baix → dalt
+edit.(Center)	centre
+edit.(Small)	petit
+edit.(Large)	gran
+edit.(Red)	vermell
+edit.(Green)	verd
+edit.(Blue)	blau
+edit.(Yellow)	groc
+edit.(Pink)	rosa
+edit.(Aqua)	turquesa
+edit.(Underfoot)	als peus
+edit.(Top and Bottom)	dalt i baix
+edit.(Left Diagonal)	diagonal esq.
+edit.(Centered)	centrat
+edit.(Right Diagonal)	diagonal dreta
+edit.(Right/Closed)	dreta/tancat
+edit.(Left/Closed)	esquerra/tancat
+edit.(Eyes Closed)	ulls tancats
+edit.(1 Finger)	1 dit
+edit.(2 Fingers)	2 dits
+edit.(Left Hand)	mà esquerra
+edit.(Right Hand)	mà dreta
+edit.(Both Hands)	dues mans
+edit.(Open)	obert
+edit.(White/Red)	blanc/vermell
+edit.(Red/White)	vermell/blanc
+edit.(On)	encesa
+edit.(Off)	apagada
+edit.Determined	Determinació
+edit.Pained	Dolor
+edit.Anguish	Angoixa
+edit.Eager	Entusiasme
+edit.Wonder	Meravella
+edit.Alert	Alerta
+edit.Perky	Vivor
+edit.Prim	Modèstia
+edit.Gentle	Dolçor
+edit.Relaxed	Relaxació
+edit.Too Bright	Enlluernament
+edit.Thoughtful	Reflexió
+edit.Worried	Preocupació
+edit.Lonely	Solitud
+edit.Vacant	Mirada perduda
+edit.Calm	Calma
+edit.Slight Smile	Somriure lleu
+edit.Happy Grin	Somriure feliç
+edit.Confident	Confiança
+edit.Weepy	Ploraner
+edit.Surprised	Sorpresa
+edit.Serious Shock	Gran ensurt
+edit.Sidelong Glance	Mirada de cua d'ull
+edit.Sexy	Sexi
+edit.Crying (><)	Plor (><)
+edit.Crying (><) + Shock	Plor (><) + ensurt
+edit.White-Eyed	Ulls en blanc
+edit.White-Eyed + Shock	Ulls en blanc + ensurt
+edit.Turned Down	Cap avall
+edit.Turned Down (Slight)	Cap avall (lleu)
+edit.Grin	Rialla
+edit.Smooch	Petonet
+edit.Toothy	Dents
+edit.Gritted Teeth	Dents serrades
+edit.Chuckle	Rialleta
+edit.Dumbstruck	Bocabadat
+edit.Shouting	Cridar
+edit.Scream	Xiscle
+edit.Mumbling	Murmurar
+edit.Big Smile	Gran somriure
+edit.Kittyface	Boca de gat
+edit.Neutral	Neutra

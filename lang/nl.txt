@@ -3557,3 +3557,577 @@ room.37469	Sambavrienden
 room.37482	Beweeg op het opzwepende ritme\nen laat je meevoeren door de\ntrommels!
 room.37566	Toverhoed (Tako Luka)
 room.37588	Wat komt er uit de toverhoed?\nEén, twee, drie...!\nEen Tako Luka!
+edit.Editing Studio	Bewerkstudio
+edit.Circus Tent	Circustent
+edit.Moonlit Ruins	Ruïnes in maanlicht
+edit.Room with Sofa	Kamer met bank
+edit.Field	Veld
+edit.Desert	Woestijn
+edit.School Rooftop	Schooldak
+edit.City Street	Stadsstraat
+edit.Sunset Riverbank	Rivieroever bij avond
+edit.Daytime Riverbank	Rivieroever overdag
+edit.Breezy Classroom	Winderig klaslokaal
+edit.Beach	Strand
+edit.Ice Field	IJsvlakte
+edit.Digital Highway	Digitale snelweg
+edit.Ballroom	Balzaal
+edit.Disco	Disco
+edit.Nightclub	Nachtclub
+edit.Science Zone	Wetenschapszone
+edit.Ruined Tower	Vervallen toren
+edit.World Tour	Wereldreis
+edit.Triangular Stage	Driehoekig podium
+edit.Coastal Railway	Kustspoor
+edit.Music Box Castle	Muziekdooskasteel
+edit.Studio Apartment	Studio-appartement
+edit.Pastel Stage	Pastelpodium
+edit.Podium	Podium
+edit.MMO Stage	MMO-podium
+edit.Festival Stage	Festivalpodium
+edit.Stage on Fire	Podium in vlammen
+edit.Pop Room	Popkamer
+edit.Evening Sea Stage	Podium aan avondzee
+edit.Christmas in the Park	Kerst in het park
+edit.Music Factory	Muziekfabriek
+edit.Poolside Resort	Resort met zwembad
+edit.Desktop	Bureaublad
+edit.Neon Stage	Neonpodium
+edit.Forgotten Promise	Vergeten belofte
+edit.Futuristic Stage	Futuristisch podium
+edit.Pixel World	Pixelwereld
+edit.Live Arena	Concertarena
+edit.Stained-Glass Church	Glas-in-loodkerk
+edit.Outer Space	De ruimte
+edit.Veggie Stage	Groentepodium
+edit.Church	Kerk
+edit.Church (Ruins)	Kerk (ruïne)
+edit.School Fair Stage	Schoolfeestpodium
+edit.Roadside Stage	Podium langs de weg
+edit.Street Stage	Straatpodium
+edit.Concert Hall	Concertzaal
+edit.☆ Stage	☆-podium
+edit.Lemongrass	Citroengras
+edit.Keyboard Stage	Keyboardpodium
+edit.Laser Stage	Laserpodium
+edit.Butterfly Stage	Vlinderpodium
+edit.Live in Concert	Liveconcert
+edit.Screen Stage	Schermenpodium
+edit.Satellite Stage	Satellietpodium
+edit.Nature Stage	Natuurpodium
+edit.Tropical Beach	Tropisch strand
+edit.Field of Instruments	Veld vol instrumenten
+edit.Garden	Tuin
+edit.Hilltop House (Day)	Huis op de heuvel (dag)
+edit.Hilltop House (Night)	Huis op de heuvel (nacht)
+edit.Bend in the Road	Bocht in de weg
+edit.Classroom	Klaslokaal
+edit.Music Room	Muzieklokaal
+edit.Retro Candy Shop	Retro snoepwinkel
+edit.Colony Steps	Kolonietrap
+edit.Clocktower	Klokkentoren
+edit.Underground Stage	Ondergronds podium
+edit.At Home	Thuis
+edit.Pink Room	Roze kamer
+edit.Control Room	Controlekamer
+edit.Japanese Garden	Japanse tuin
+edit.Japanese Stage	Japans podium
+edit.Japanese Palace	Japans paleis
+edit.Japanese Sitting Room	Japanse woonkamer
+edit.Fantasy Highway	Fantasiesnelweg
+edit.Nighttime Highway	Snelweg bij nacht
+edit.Futuretown	Toekomststad
+edit.Giant Streetlights	Reuzenlantaarns
+edit.Cyberspace	Cyberspace
+edit.Nightime Street Curb	Stoeprand bij nacht
+edit.Otorii Stage	Podium grote torii
+edit.Planetarium	Planetarium
+edit.Underpass	Onderdoorgang
+edit.White Room	Witte kamer
+edit.Rin-Lover's Room	Kamer van een Rin-fan
+edit.Violet Room	Violette kamer
+edit.Amidst the Grass	Tussen het gras
+edit.Park Steps	Parktrap
+edit.First Aid Stage	EHBO-podium
+edit.Heart Stage	Hartenpodium
+edit.Railway Car	Treinwagon
+edit.Central Control Room	Centrale controlekamer
+edit.Space Station	Ruimtestation
+edit.Ocean Blue Stage	Oceaanblauw podium
+edit.Throne Room	Troonzaal
+edit.Retro Gaming Bridge	Retrogamebrug
+edit.Dome Arena Stage	Koepelpodium
+edit.Lover Stage (Front Side)	Lover-podium (kant A)
+edit.Lover Stage (Flip Side)	Lover-podium (kant B)
+edit.Clocktower Interior	In de klokkentoren
+edit.Desolate Monument	Verlaten monument
+edit.Ancient Ruins	Oude ruïnes
+edit.Torii Pathway	Torii-pad
+edit.Old Tatami Room	Oude tatamikamer
+edit.Birdcage	Vogelkooi
+edit.Electroscape	Elektrolandschap
+edit.Cherry Blossom Pathway	Kersenbloesemlaan
+edit.Summer Sky Crosswalk	Zebrapad in de zomer
+edit.Nighttime Catwalk Stage	Catwalk bij nacht
+edit.Corridor Intersection	Gangenkruispunt
+edit.Apartment with Flowers	Appartement met bloemen
+edit.Clockwork Gear Stage	Tandwielpodium
+edit.Lovely Plaza Stage	Lieflijk plein
+edit.Cyber Blue Dome	Cyberblauwe koepel
+edit.Verdant Park	Groen park
+edit.Office	Kantoor
+edit.Atrium	Atrium
+edit.Field at Night	Veld bij nacht
+edit.Fenced-Off Wasteland	Omheind braakland
+edit.Schoolyard Stage	Podium op schoolplein
+edit.School Walkway	Schoolpassage
+edit.Blast Furnace	Hoogoven
+edit.Dilapidated Room	Vervallen kamer
+edit.Lunar Garden	Maantuin
+edit.Snowy Field	Sneeuwveld
+edit.Casino	Casino
+edit.Bedroom	Slaapkamer
+edit.Suspension Bridge	Hangbrug
+edit.Black Background	Zwarte achtergrond
+edit.White Background	Witte achtergrond
+edit.Red Background	Rode achtergrond
+edit.Green Background	Groene achtergrond
+edit.Blue Background	Blauwe achtergrond
+edit.Yellow Background	Gele achtergrond
+edit.Pink Background	Roze achtergrond
+edit.Aqua Background	Turquoise achtergrond
+edit.Pale Red Background	Lichtrode achtergrond
+edit.Pale Green Background	Lichtgroene achtergrond
+edit.Pale Blue Background	Lichtblauwe achtergrond
+edit.Pale Yellow Background	Lichtgele achtergrond
+edit.Pale Pink Background	Lichtroze achtergrond
+edit.Pale Aqua Background	Lichtturquoise achtergrond
+edit.Idling	In rust
+edit.Normal Walk	Gewoon lopen
+edit.Swagger	Stoer lopen
+edit.Rhythmic Walk	Ritmisch lopen
+edit.High-Step	Hoge pas
+edit.Sultry Walk	Sensueel lopen
+edit.Normal Run	Gewoon rennen
+edit.Airplane Run	Vliegtuigje spelen
+edit.Sneaky Run	Stiekem rennen
+edit.Over Here!	Hier is het!
+edit.What Do I Do?	Wat nu?
+edit.Waving Hands	Zwaaien
+edit.Conducting	Dirigeren
+edit.Skipping	Huppelen
+edit.Air Crawl	Zwemmen in de lucht
+edit.Go! Go! Go!	Hup! Hup! Hup!
+edit.Rabbit Ear Dance	Konijnendans
+edit.Interpretive Dance	Expressieve dans
+edit.Cossack Dance	Kozakkendans
+edit.Springy Dance	Verende dans
+edit.Jumping Dance	Springdans
+edit.Tap Dance	Tapdans
+edit.Hip-Sway	Heupwiegen
+edit.Hula Dance	Hula
+edit.Happy Dance	Vrolijke dans
+edit.Monkey Dance	Apendans
+edit.One-Two Step	Een-tweepas
+edit.Sway	Wiegen
+edit.One-Arm Counterclockwise Spin	Draai linksom, één arm
+edit.Two-Arm Clockwise Spin	Draai rechtsom, twee armen
+edit.Greeting	Begroeting
+edit.Ballad	Ballade
+edit.Rhythm	Ritme
+edit.Upper-Body Loop	Bovenlichaam-loop
+edit.Looping Motion	Herhalende beweging
+edit.Holding Mic	Met microfoon
+edit.Ballet	Ballet
+edit.Long Dance	Lange dans
+edit.Boy Band Dance	Boyband-dans
+edit.Breakdance	Breakdance
+edit.Superstar Dance	Superster-dans
+edit.Star Idol Dance	Idol-dans
+edit.TechPara	TechPara
+edit.Cheer Squad	Cheerleaders
+edit.Forward Punches	Vuistslagen
+edit.Original Dance	Originele dans
+edit.Masculine Walk	Mannelijke loop
+edit.Flamenco	Flamenco
+edit.Awa Odori	Awa Odori
+edit.Obon Dance	Obon-dans
+edit.Comedic Dance	Komische dans
+edit.Signature Pose	Kenmerkende pose
+edit.Performance	Optreden
+edit.Stick Wave	Stok zwaaien
+edit.Stick Twirl	Stok draaien
+edit.Fan Dance	Waaierdans
+edit.Diagonal Sword Slash	Schuine zwaardslag
+edit.Horizontal Sword Slash	Horizontale zwaardslag
+edit.Nod	Knikken
+edit.Bow	Buiging
+edit.Happy	Blij
+edit.Angry	Boos
+edit.Sad	Verdrietig
+edit.Joy	Vreugde
+edit.Surprise	Verrassing
+edit.Laughter	Gelach
+edit.Troubled	Verlegen
+edit.Phone Call	Telefoontje
+edit.Present	Cadeau
+edit.No Way!	Echt niet!
+edit.Sword Fight	Zwaardgevecht
+edit.Pop Star Dance	Popster-dans
+edit.Refusal	Weigering
+edit.Shoved	Geduwd
+edit.Moving and Singing	Zingen en bewegen
+edit.Rendezvous	Afspraakje
+edit.Seated	Zittend
+edit.Robot Dance	Robotdans
+edit.Oklahoma Mixer	Oklahoma Mixer
+edit.Twirling Dance	Draaidans
+edit.Grandiose Greeting	Grootse begroeting
+edit.Sitting on the Ground	Op de grond zitten
+edit.Stage Greeting	Podiumgroet
+edit.Maraca Shuffle	Maracasdans
+edit.Pump Up the Crowd	Publiek opzwepen
+edit.Semaphore	Vlaggenalfabet
+edit.Floating	Zweven
+edit.Flashlight	Zaklamp
+edit.Grand Maestro	Grote maestro
+edit.Secret	Geheim
+edit.Hug	Knuffel
+edit.Tuckered Out	Uitgeput
+edit.Sitting and Thinking	Zitten en denken
+edit.Sitting and Dozing	Zitten en dutten
+edit.Two-Arm Counterclockwise Spin	Draai linksom, twee armen
+edit.Exercise	Oefening
+edit.Macho Pose	Spierpose
+edit.Haka	Haka
+edit.Patty Cake	Klapspelletje
+edit.Hand-Holding Twirl	Draai hand in hand
+edit.Pose Collection	Reeks poses
+edit.Hop-Step Dance	Hop-stepdans
+edit.Twisty Dance	Twistdans
+edit.Whirlwind Dance	Wervelwinddans
+edit.Para-Para	Para-Para
+edit.Disco Fever	Discokoorts
+edit.Smartphone Fiddling	Op de smartphone
+edit.Quick Dance	Snelle dans
+edit.Dancing with Mic	Dans met microfoon
+edit.Stepping Dance	Stapjesdans
+edit.Sitting and Singing	Zittend zingen
+edit.Wriggly Dance	Wiebeldans
+edit.Wiping Away Tears	Tranen wegvegen
+edit.Walk and Look Back	Lopen en omkijken
+edit.Oops	Oeps
+edit.Gossip at Desk	Kletsen aan tafel
+edit.Leaning on Desk	Tegen tafel leunen
+edit.Looking Back	Omkijken
+edit.Affirming Tilt	Instemmend knikje
+edit.Fluttery Dance	Fladderdans
+edit.Frolic	Dartelen
+edit.Stage Dance	Podiumdans
+edit.Sneaky Filming	Stiekem filmen
+edit.Alluring Dance	Verleidelijke dans
+edit.Happy Tambourine	Vrolijke tamboerijn
+edit.Maraca Performance	Maracas-optreden
+edit.Calisthenics	Gymnastiek
+edit.Cheerleading	Cheerleading
+edit.Dance Steps	Danspassen
+edit.Air Guitar	Luchtgitaar
+edit.Air Keyboard	Luchtkeyboard
+edit.Boxercise	Boksfitness
+edit.Guitar	Gitaar
+edit.Bass	Bas
+edit.Drums	Drums
+edit.Keyboard	Keyboard
+edit.Violin	Viool
+edit.Mic Stand	Microfoonstandaard
+edit.None	Geen
+edit.Sakura Snow	Bloesemregen
+edit.Rain	Regen
+edit.Snow	Sneeuw
+edit.Lightning	Bliksem
+edit.Fire	Vuur
+edit.Feathers	Veren
+edit.Fireworks	Vuurwerk
+edit.Hearts	Hartjes
+edit.Sparkles	Fonkelingen
+edit.Lens Flare	Lensflare
+edit.Beam of Light	Lichtstraal
+edit.Dynamic Focus	Focuslijnen
+edit.Speed Lines	Snelheidslijnen
+edit.Fade Out	Fade-out
+edit.Fade In	Fade-in
+edit.Circular Black Fade Out	Zwarte cirkel
+edit.White Border	Witte rand
+edit.Autumn Foliage	Herfstbladeren
+edit.Screen Filter	Schermfilter
+edit.Balls of Light	Lichtbollen
+edit.Flower Petals	Bloemblaadjes
+edit.Lightning Strike	Blikseminslag
+edit.Smoke	Rook
+edit.Sparkler	Sterretje
+edit.Falling Shards	Vallende scherven
+edit.Mysterious Aurora	Mysterieus poollicht
+edit.Black Border	Zwarte rand
+edit.Dancing Embers	Dansende vonken
+edit.Red Light	Rood licht
+edit.Red Band	Rode band
+edit.Shooting Stars	Vallende sterren
+edit.Top/Bottom Letterboxing	Balken boven/onder
+edit.Side Letterboxing	Balken opzij
+edit.Film Grain	Filmkorrel
+edit.Violet Light	Violet licht
+edit.Drifting Clouds	Drijvende wolken
+edit.Explosion	Explosie
+edit.Static	Ruis
+edit.Rising Dust	Opstijgend stof
+edit.Blown Dust	Waaiend stof
+edit.Bubbles	Bellen
+edit.Pink Miasma	Roze nevel
+edit.Colored Smoke	Gekleurde rook
+edit.Pink Motes	Roze deeltjes
+edit.Rising Particles	Stijgende deeltjes
+edit.Heart Wipe	Hartovergang
+edit.Color Flare	Kleurflare
+edit.Drifting Flare	Bewegende flare
+edit.Beam Flare	Straalflare
+edit.Spotlight	Spot
+edit.Sunbeams	Zonnestralen
+edit.Flare and Ghosting	Flare en halo
+edit.Will-o'-Wisp	Dwaallicht
+edit.Blue Light	Blauw licht
+edit.Flame Wipe	Vlammenovergang
+edit.Black Square Fade Out	Zwart vierkant
+edit.Black Door Wipe	Deurovergang
+edit.Black Shutter Wipe	Rolluikovergang
+edit.Black Diagonal Wipe	Schuine overgang
+edit.Pink Heart Wipe	Roze hart
+edit.Sandstorm	Zandstorm
+edit.Sparkle Snow	Glinstersneeuw
+edit.Drifting Rose Petals	Rozenblaadjes
+edit.Wafting White Petals	Witte blaadjes
+edit.Black Feathers	Zwarte veren
+edit.Fireflies	Vuurvliegjes
+edit.Confetti	Confetti
+edit.It's Raining Yen	Yenregen
+edit.Coin Shower	Muntenregen
+edit.Drifting Money	Waaiend geld
+edit.Drifting Cards	Waaiende kaarten
+edit.Heart Burst	Hartenregen
+edit.Normal	Normaal
+edit.Wink	Knipoog
+edit.Perky Wink	Vlotte knipoog
+edit.-.-	-.-
+edit.-o-	-o-
+edit.Arched Eyebrow	Wenkbrauw omhoog
+edit.Forced Smile	Geforceerde lach
+edit.Discomfited	Beteuterd
+edit.Swirly Eyes	Spiraalogen
+edit.Open Hand	Open hand
+edit.Closed Hand	Vuist
+edit.Peace	Peace
+edit.Holding Leek	Prei vasthouden
+edit.Thumbs Up	Duim omhoog
+edit.Pointing	Wijzen
+edit.Natural	Natuurlijk
+edit.Three Fingers Out	Drie vingers
+edit.Rock	Steen
+edit.Paper	Papier
+edit.Finger Gun	Pistool
+edit.Karate Chop	Karateslag
+edit.OK!	OK!
+edit.Hold	Vasthouden
+edit.Fox	Vos
+edit.Scoop	Kommetje
+edit.Spread	Gespreid
+edit.Up	Omhoog
+edit.Slightly Up	Iets omhoog
+edit.Down	Omlaag
+edit.Slightly Down	Iets omlaag
+edit.Right	Rechts
+edit.Slightly Right	Iets rechts
+edit.Left	Links
+edit.Slightly Left	Iets links
+edit.Upper Right	Rechtsboven
+edit.Slightly Upper Right	Iets rechtsboven
+edit.Upper Left	Linksboven
+edit.Slightly Upper Left	Iets linksboven
+edit.Lower Right	Rechtsonder
+edit.Slightly Lower Right	Iets rechtsonder
+edit.Lower Left	Linksonder
+edit.Slightly Lower Left	Iets linksonder
+edit.Bangs	Pony
+edit.Nose	Neus
+edit.Toward Camera	Naar de camera
+edit.Ah	A
+edit.Ee	I
+edit.Ooh	Oe
+edit.Ay	E
+edit.Oh	O
+edit.Ahaha	Haha
+edit.Hehe	Hihi
+edit.Ohh!	Oh!
+edit.Amused	Geamuseerd
+edit.Wow!	Wauw!
+edit.Eesh!	Jakkes!
+edit.Bwuhh?	Hèèè?
+edit.Nyohoho	Hohoho
+edit.Mic	Microfoon
+edit.Leek	Prei
+edit.Frozen Tuna	Bevroren tonijn
+edit.Ice Cream	IJsje
+edit.Rod	Stok
+edit.Umbrella	Paraplu
+edit.Magic Wand	Toverstaf
+edit.Lollipop	Lolly
+edit.Hand Fan	Bladwaaier
+edit.Paintbrush	Penseel
+edit.Frying Pan	Koekenpan
+edit.Ladle	Pollepel
+edit.Winged Mic	Vleugelmicrofoon
+edit.Glowstick	Lichtstaaf
+edit.Baton	Baton
+edit.Bouquet	Boeket
+edit.Bell	Belletje
+edit.Tambourine	Tamboerijn
+edit.Paper Fan	Papieren waaier
+edit.Folding Fan	Vouwwaaier
+edit.Closed Fan	Dichte waaier
+edit.Video Mic	Videomicrofoon
+edit.Plastic Bottle	Plastic fles
+edit.Juice Box	Pakje sap
+edit.Cell Phone	Mobieltje
+edit.Light Sword	Lichtzwaard
+edit.Fish Bones	Visgraat
+edit.Fun-Size Ice Cream	Mini-ijsje
+edit.Fun-Size Ice Cream Bar	Mini-ijslolly
+edit.Pom-Pom	Pompon
+edit.Sunflower	Zonnebloem
+edit.Rose	Roos
+edit.Maraca	Maraca
+edit.Megaphone	Megafoon
+edit.Heart Flashlight	Hartlamp
+edit.Star Flashlight	Sterlamp
+edit.Flag	Vlag
+edit.Disco Fan	Discowaaier
+edit.Toy Hammer	Speelgoedhamer
+edit.Baguette	Stokbrood
+edit.Mini-Flashlight	Minilamp
+edit.Announcer's Mic	Omroepmicrofoon
+edit.Smartphone	Smartphone
+edit.Bullhorn	Luidspreker
+edit.Schoolbag	Schooltas
+edit.Spoon	Lepel
+edit.Fork	Vork
+edit.Soda Can	Blikje
+edit.Drink Cup	Beker
+edit.Ice Cream Cup	Bakje ijs
+edit.Guitar Pick	Gitaarplectrum
+edit.Bass Pick	Basplectrum
+edit.Drumstick	Drumstok
+edit.Pinwheel	Windmolentje
+edit.Teddy Bear	Teddybeer
+edit.White Cane	Witte stok
+edit.Candy Bar Cell Phone	Oude mobiel
+edit.Video Camera	Videocamera
+edit.Miku Wand	Miku-staf
+edit.Retro Video Camera	Retro videocamera
+edit.Whisk	Garde
+edit.Small Lollipop	Kleine lolly
+edit.Rice Dumplings	Dango
+edit.Cards	Kaarten
+edit.Apple	Appel
+edit.Milk	Melk
+edit.Sunflower Bouquet	Boeket zonnebloemen
+edit.Tulip Bouquet	Boeket tulpen
+edit.Daisy Bouquet	Boeket margrieten
+edit.Onigiri	Onigiri
+edit.Coffee Mug	Koffiemok
+edit.(Red Lights)	rood licht
+edit.(Blue Lights)	blauw licht
+edit.(White Lights)	wit licht
+edit.(Right)	rechts
+edit.(Left)	links
+edit.(Reverse)	omgekeerd
+edit.(Back)	achter
+edit.(Sideways)	opzij
+edit.(Forward)	vooruit
+edit.(Backward)	achteruit
+edit.(Female)	vrouw
+edit.(Male)	man
+edit.(Up)	omhoog
+edit.(Down)	omlaag
+edit.(White)	wit
+edit.(Black)	zwart
+edit.(Right → Left)	rechts → links
+edit.(Left → Right)	links → rechts
+edit.(Top → Bottom)	boven → onder
+edit.(Bottom → Top)	onder → boven
+edit.(Center)	midden
+edit.(Small)	klein
+edit.(Large)	groot
+edit.(Red)	rood
+edit.(Green)	groen
+edit.(Blue)	blauw
+edit.(Yellow)	geel
+edit.(Pink)	roze
+edit.(Aqua)	turquoise
+edit.(Underfoot)	bij de voeten
+edit.(Top and Bottom)	boven en onder
+edit.(Left Diagonal)	schuin links
+edit.(Centered)	gecentreerd
+edit.(Right Diagonal)	schuin rechts
+edit.(Right/Closed)	rechts/dicht
+edit.(Left/Closed)	links/dicht
+edit.(Eyes Closed)	ogen dicht
+edit.(1 Finger)	1 vinger
+edit.(2 Fingers)	2 vingers
+edit.(Left Hand)	linkerhand
+edit.(Right Hand)	rechterhand
+edit.(Both Hands)	beide handen
+edit.(Open)	open
+edit.(White/Red)	wit/rood
+edit.(Red/White)	rood/wit
+edit.(On)	aan
+edit.(Off)	uit
+edit.Determined	Vastberaden
+edit.Pained	Pijnlijk
+edit.Anguish	Kwelling
+edit.Eager	Gretig
+edit.Wonder	Verwondering
+edit.Alert	Alert
+edit.Perky	Opgewekt
+edit.Prim	Keurig
+edit.Gentle	Zachtaardig
+edit.Relaxed	Ontspannen
+edit.Too Bright	Verblind
+edit.Thoughtful	Bedachtzaam
+edit.Worried	Bezorgd
+edit.Lonely	Eenzaam
+edit.Vacant	Afwezig
+edit.Calm	Kalm
+edit.Slight Smile	Glimlachje
+edit.Happy Grin	Blije grijns
+edit.Confident	Zelfverzekerd
+edit.Weepy	Huilerig
+edit.Surprised	Verrast
+edit.Serious Shock	Enorme schok
+edit.Sidelong Glance	Zijdelingse blik
+edit.Sexy	Sexy
+edit.Crying (><)	Huilen (><)
+edit.Crying (><) + Shock	Huilen (><) + schok
+edit.White-Eyed	Witte ogen
+edit.White-Eyed + Shock	Witte ogen + schok
+edit.Turned Down	Omlaag
+edit.Turned Down (Slight)	Omlaag (licht)
+edit.Grin	Grijns
+edit.Smooch	Kusje
+edit.Toothy	Tanden bloot
+edit.Gritted Teeth	Tanden op elkaar
+edit.Chuckle	Gegrinnik
+edit.Dumbstruck	Sprakeloos
+edit.Shouting	Schreeuwen
+edit.Scream	Gil
+edit.Mumbling	Mompelen
+edit.Big Smile	Brede glimlach
+edit.Kittyface	Kattenmond
+edit.Neutral	Neutraal

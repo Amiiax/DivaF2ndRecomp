@@ -3566,3 +3566,577 @@ room.37469	Přátelé samby
 room.37482	Pohybuj se ve strhujícím rytmu\na nech se unést bubny!
 room.37566	Kouzelný klobouk (Tako Luka)
 room.37588	Co skrývá kouzelný klobouk?\nRaz, dva, tři...!\nTako Luka!
+edit.Editing Studio	Editační studio
+edit.Circus Tent	Cirkusový stan
+edit.Moonlit Ruins	Ruiny v měsíčním svitu
+edit.Room with Sofa	Pokoj s pohovkou
+edit.Field	Louka
+edit.Desert	Poušť
+edit.School Rooftop	Střecha školy
+edit.City Street	Městská ulice
+edit.Sunset Riverbank	Břeh při západu slunce
+edit.Daytime Riverbank	Břeh ve dne
+edit.Breezy Classroom	Třída s vánkem
+edit.Beach	Pláž
+edit.Ice Field	Ledové pole
+edit.Digital Highway	Digitální dálnice
+edit.Ballroom	Taneční sál
+edit.Disco	Diskotéka
+edit.Nightclub	Noční klub
+edit.Science Zone	Zóna vědy
+edit.Ruined Tower	Zřícená věž
+edit.World Tour	Cesta kolem světa
+edit.Triangular Stage	Trojúhelníkové pódium
+edit.Coastal Railway	Pobřežní dráha
+edit.Music Box Castle	Zámek z hrací skříňky
+edit.Studio Apartment	Garsonka
+edit.Pastel Stage	Pastelové pódium
+edit.Podium	Stupínek
+edit.MMO Stage	MMO pódium
+edit.Festival Stage	Festivalové pódium
+edit.Stage on Fire	Pódium v plamenech
+edit.Pop Room	Popový pokoj
+edit.Evening Sea Stage	Pódium u večerního moře
+edit.Christmas in the Park	Vánoce v parku
+edit.Music Factory	Továrna na hudbu
+edit.Poolside Resort	Resort s bazénem
+edit.Desktop	Plocha počítače
+edit.Neon Stage	Neonové pódium
+edit.Forgotten Promise	Zapomenutý slib
+edit.Futuristic Stage	Futuristické pódium
+edit.Pixel World	Pixelový svět
+edit.Live Arena	Koncertní aréna
+edit.Stained-Glass Church	Kostel s vitrážemi
+edit.Outer Space	Vesmír
+edit.Veggie Stage	Zeleninové pódium
+edit.Church	Kostel
+edit.Church (Ruins)	Kostel (ruiny)
+edit.School Fair Stage	Školní slavnost
+edit.Roadside Stage	Pódium u silnice
+edit.Street Stage	Pouliční pódium
+edit.Concert Hall	Koncertní síň
+edit.☆ Stage	Pódium ☆
+edit.Lemongrass	Citronová tráva
+edit.Keyboard Stage	Klávesové pódium
+edit.Laser Stage	Laserové pódium
+edit.Butterfly Stage	Motýlí pódium
+edit.Live in Concert	Živý koncert
+edit.Screen Stage	Pódium s obrazovkami
+edit.Satellite Stage	Satelitní pódium
+edit.Nature Stage	Pódium v přírodě
+edit.Tropical Beach	Tropická pláž
+edit.Field of Instruments	Pole nástrojů
+edit.Garden	Zahrada
+edit.Hilltop House (Day)	Dům na kopci (den)
+edit.Hilltop House (Night)	Dům na kopci (noc)
+edit.Bend in the Road	Zatáčka
+edit.Classroom	Třída
+edit.Music Room	Hudebna
+edit.Retro Candy Shop	Retro cukrárna
+edit.Colony Steps	Schody kolonie
+edit.Clocktower	Hodinová věž
+edit.Underground Stage	Podzemní pódium
+edit.At Home	Doma
+edit.Pink Room	Růžový pokoj
+edit.Control Room	Velín
+edit.Japanese Garden	Japonská zahrada
+edit.Japanese Stage	Japonské pódium
+edit.Japanese Palace	Japonský palác
+edit.Japanese Sitting Room	Japonský pokoj
+edit.Fantasy Highway	Fantastická dálnice
+edit.Nighttime Highway	Noční dálnice
+edit.Futuretown	Město budoucnosti
+edit.Giant Streetlights	Obří lampy
+edit.Cyberspace	Kyberprostor
+edit.Nightime Street Curb	Noční chodník
+edit.Otorii Stage	Pódium s velkým torii
+edit.Planetarium	Planetárium
+edit.Underpass	Podchod
+edit.White Room	Bílý pokoj
+edit.Rin-Lover's Room	Pokoj fanouška Rin
+edit.Violet Room	Fialový pokoj
+edit.Amidst the Grass	Uprostřed trávy
+edit.Park Steps	Schody v parku
+edit.First Aid Stage	Pódium první pomoci
+edit.Heart Stage	Srdcové pódium
+edit.Railway Car	Vagon
+edit.Central Control Room	Řídicí centrum
+edit.Space Station	Vesmírná stanice
+edit.Ocean Blue Stage	Oceánově modré pódium
+edit.Throne Room	Trůnní sál
+edit.Retro Gaming Bridge	Most retro her
+edit.Dome Arena Stage	Pódium pod kupolí
+edit.Lover Stage (Front Side)	Pódium Lover (strana A)
+edit.Lover Stage (Flip Side)	Pódium Lover (strana B)
+edit.Clocktower Interior	Uvnitř hodin
+edit.Desolate Monument	Opuštěný památník
+edit.Ancient Ruins	Dávné ruiny
+edit.Torii Pathway	Alej torii
+edit.Old Tatami Room	Starý pokoj s tatami
+edit.Birdcage	Ptačí klec
+edit.Electroscape	Elektrokrajina
+edit.Cherry Blossom Pathway	Alej sakur
+edit.Summer Sky Crosswalk	Přechod pod nebem
+edit.Nighttime Catwalk Stage	Noční molo
+edit.Corridor Intersection	Křižovatka chodeb
+edit.Apartment with Flowers	Byt s květinami
+edit.Clockwork Gear Stage	Pódium s ozubenými koly
+edit.Lovely Plaza Stage	Půvabné náměstí
+edit.Cyber Blue Dome	Kybermodrá kupole
+edit.Verdant Park	Zelený park
+edit.Office	Kancelář
+edit.Atrium	Atrium
+edit.Field at Night	Louka v noci
+edit.Fenced-Off Wasteland	Oplocená pustina
+edit.Schoolyard Stage	Pódium na dvoře
+edit.School Walkway	Školní chodník
+edit.Blast Furnace	Vysoká pec
+edit.Dilapidated Room	Zchátralý pokoj
+edit.Lunar Garden	Měsíční zahrada
+edit.Snowy Field	Zasněžené pole
+edit.Casino	Kasino
+edit.Bedroom	Ložnice
+edit.Suspension Bridge	Visutý most
+edit.Black Background	Černé pozadí
+edit.White Background	Bílé pozadí
+edit.Red Background	Červené pozadí
+edit.Green Background	Zelené pozadí
+edit.Blue Background	Modré pozadí
+edit.Yellow Background	Žluté pozadí
+edit.Pink Background	Růžové pozadí
+edit.Aqua Background	Tyrkysové pozadí
+edit.Pale Red Background	Světle červené pozadí
+edit.Pale Green Background	Světle zelené pozadí
+edit.Pale Blue Background	Světle modré pozadí
+edit.Pale Yellow Background	Světle žluté pozadí
+edit.Pale Pink Background	Světle růžové pozadí
+edit.Pale Aqua Background	Světle tyrkysové pozadí
+edit.Idling	V klidu
+edit.Normal Walk	Normální chůze
+edit.Swagger	Frajerská chůze
+edit.Rhythmic Walk	Rytmická chůze
+edit.High-Step	Vysoký krok
+edit.Sultry Walk	Smyslná chůze
+edit.Normal Run	Normální běh
+edit.Airplane Run	Běh jako letadlo
+edit.Sneaky Run	Plížení
+edit.Over Here!	Tady jsem!
+edit.What Do I Do?	Co mám dělat?
+edit.Waving Hands	Mávání rukama
+edit.Conducting	Dirigování
+edit.Skipping	Poskakování
+edit.Air Crawl	Plavání ve vzduchu
+edit.Go! Go! Go!	Do toho! Do toho!
+edit.Rabbit Ear Dance	Králičí tanec
+edit.Interpretive Dance	Výrazový tanec
+edit.Cossack Dance	Kozáček
+edit.Springy Dance	Pružný tanec
+edit.Jumping Dance	Skákavý tanec
+edit.Tap Dance	Step
+edit.Hip-Sway	Vlnění boky
+edit.Hula Dance	Hula
+edit.Happy Dance	Veselý tanec
+edit.Monkey Dance	Opičí tanec
+edit.One-Two Step	Krok raz-dva
+edit.Sway	Pohupování
+edit.One-Arm Counterclockwise Spin	Otočka vlevo, jedna ruka
+edit.Two-Arm Clockwise Spin	Otočka vpravo, obě ruce
+edit.Greeting	Pozdrav
+edit.Ballad	Balada
+edit.Rhythm	Rytmus
+edit.Upper-Body Loop	Smyčka trupu
+edit.Looping Motion	Pohyb ve smyčce
+edit.Holding Mic	S mikrofonem
+edit.Ballet	Balet
+edit.Long Dance	Dlouhý tanec
+edit.Boy Band Dance	Tanec boybandu
+edit.Breakdance	Breakdance
+edit.Superstar Dance	Tanec superstar
+edit.Star Idol Dance	Tanec idolu
+edit.TechPara	TechPara
+edit.Cheer Squad	Roztleskávačky
+edit.Forward Punches	Údery vpřed
+edit.Original Dance	Vlastní tanec
+edit.Masculine Walk	Mužná chůze
+edit.Flamenco	Flamenco
+edit.Awa Odori	Awa Odori
+edit.Obon Dance	Tanec Obon
+edit.Comedic Dance	Komický tanec
+edit.Signature Pose	Typická póza
+edit.Performance	Vystoupení
+edit.Stick Wave	Mávání holí
+edit.Stick Twirl	Točení holí
+edit.Fan Dance	Tanec s vějířem
+edit.Diagonal Sword Slash	Šikmý sek mečem
+edit.Horizontal Sword Slash	Vodorovný sek mečem
+edit.Nod	Kývnutí
+edit.Bow	Úklona
+edit.Happy	Radost
+edit.Angry	Vztek
+edit.Sad	Smutek
+edit.Joy	Štěstí
+edit.Surprise	Překvapení
+edit.Laughter	Smích
+edit.Troubled	Rozpaky
+edit.Phone Call	Telefonát
+edit.Present	Dárek
+edit.No Way!	Ani náhodou!
+edit.Sword Fight	Souboj s meči
+edit.Pop Star Dance	Tanec popové hvězdy
+edit.Refusal	Odmítnutí
+edit.Shoved	Strčení
+edit.Moving and Singing	Zpěv v pohybu
+edit.Rendezvous	Schůzka
+edit.Seated	Vsedě
+edit.Robot Dance	Tanec robota
+edit.Oklahoma Mixer	Oklahoma Mixer
+edit.Twirling Dance	Tanec s otočkami
+edit.Grandiose Greeting	Velkolepá úklona
+edit.Sitting on the Ground	Sednout na zem
+edit.Stage Greeting	Pozdrav z pódia
+edit.Maraca Shuffle	Tanec s maracas
+edit.Pump Up the Crowd	Rozproudit publikum
+edit.Semaphore	Semafor
+edit.Floating	Vznášení
+edit.Flashlight	Baterka
+edit.Grand Maestro	Velký maestro
+edit.Secret	Tajemství
+edit.Hug	Objetí
+edit.Tuckered Out	Vyčerpání
+edit.Sitting and Thinking	Vsedě v zamyšlení
+edit.Sitting and Dozing	Vsedě v dřímotě
+edit.Two-Arm Counterclockwise Spin	Otočka vlevo, obě ruce
+edit.Exercise	Cvičení
+edit.Macho Pose	Silácká póza
+edit.Haka	Haka
+edit.Patty Cake	Tleskací hra
+edit.Hand-Holding Twirl	Točení za ruce
+edit.Pose Collection	Sbírka póz
+edit.Hop-Step Dance	Tanec hop-step
+edit.Twisty Dance	Kroutivý tanec
+edit.Whirlwind Dance	Tanec víchru
+edit.Para-Para	Para-Para
+edit.Disco Fever	Disco horečka
+edit.Smartphone Fiddling	Se smartphonem
+edit.Quick Dance	Rychlý tanec
+edit.Dancing with Mic	Tanec s mikrofonem
+edit.Stepping Dance	Krokový tanec
+edit.Sitting and Singing	Zpěv vsedě
+edit.Wriggly Dance	Vlnivý tanec
+edit.Wiping Away Tears	Utírání slz
+edit.Walk and Look Back	Ohlédnutí za chůze
+edit.Oops	Jejda
+edit.Gossip at Desk	Klábosení u lavice
+edit.Leaning on Desk	Opření o lavici
+edit.Looking Back	Ohlédnutí
+edit.Affirming Tilt	Souhlasné kývnutí
+edit.Fluttery Dance	Třepotavý tanec
+edit.Frolic	Dovádění
+edit.Stage Dance	Tanec na pódiu
+edit.Sneaky Filming	Tajné natáčení
+edit.Alluring Dance	Svůdný tanec
+edit.Happy Tambourine	Veselá tamburína
+edit.Maraca Performance	Číslo s maracas
+edit.Calisthenics	Rozcvička
+edit.Cheerleading	Fandění
+edit.Dance Steps	Taneční kroky
+edit.Air Guitar	Vzdušná kytara
+edit.Air Keyboard	Vzdušné klávesy
+edit.Boxercise	Box fitness
+edit.Guitar	Kytara
+edit.Bass	Basa
+edit.Drums	Bicí
+edit.Keyboard	Klávesy
+edit.Violin	Housle
+edit.Mic Stand	Stojan na mikrofon
+edit.None	Žádný
+edit.Sakura Snow	Déšť sakur
+edit.Rain	Déšť
+edit.Snow	Sníh
+edit.Lightning	Blesky
+edit.Fire	Oheň
+edit.Feathers	Peříčka
+edit.Fireworks	Ohňostroj
+edit.Hearts	Srdce
+edit.Sparkles	Třpytky
+edit.Lens Flare	Odlesk
+edit.Beam of Light	Paprsek světla
+edit.Dynamic Focus	Linie ostření
+edit.Speed Lines	Linie rychlosti
+edit.Fade Out	Zatmění
+edit.Fade In	Roztmění
+edit.Circular Black Fade Out	Černý kruh
+edit.White Border	Bílý okraj
+edit.Autumn Foliage	Podzimní listí
+edit.Screen Filter	Filtr obrazu
+edit.Balls of Light	Světelné koule
+edit.Flower Petals	Okvětní lístky
+edit.Lightning Strike	Úder blesku
+edit.Smoke	Kouř
+edit.Sparkler	Prskavka
+edit.Falling Shards	Padající střepy
+edit.Mysterious Aurora	Tajemná záře
+edit.Black Border	Černý okraj
+edit.Dancing Embers	Tančící jiskry
+edit.Red Light	Červené světlo
+edit.Red Band	Červený pruh
+edit.Shooting Stars	Padající hvězdy
+edit.Top/Bottom Letterboxing	Pruhy nahoře/dole
+edit.Side Letterboxing	Pruhy po stranách
+edit.Film Grain	Filmové zrno
+edit.Violet Light	Fialové světlo
+edit.Drifting Clouds	Plující mraky
+edit.Explosion	Výbuch
+edit.Static	Zrnění
+edit.Rising Dust	Prach vzhůru
+edit.Blown Dust	Prach ve větru
+edit.Bubbles	Bubliny
+edit.Pink Miasma	Růžový opar
+edit.Colored Smoke	Barevný kouř
+edit.Pink Motes	Růžové částečky
+edit.Rising Particles	Stoupající částice
+edit.Heart Wipe	Srdcový přechod
+edit.Color Flare	Barevný odlesk
+edit.Drifting Flare	Putující odlesk
+edit.Beam Flare	Paprskový odlesk
+edit.Spotlight	Reflektor
+edit.Sunbeams	Sluneční paprsky
+edit.Flare and Ghosting	Odlesk a halo
+edit.Will-o'-Wisp	Bludička
+edit.Blue Light	Modré světlo
+edit.Flame Wipe	Ohnivý přechod
+edit.Black Square Fade Out	Černý čtverec
+edit.Black Door Wipe	Černé dveře
+edit.Black Shutter Wipe	Černá roleta
+edit.Black Diagonal Wipe	Černá úhlopříčka
+edit.Pink Heart Wipe	Růžové srdce
+edit.Sandstorm	Písečná bouře
+edit.Sparkle Snow	Třpytivý sníh
+edit.Drifting Rose Petals	Růžové plátky
+edit.Wafting White Petals	Bílé plátky
+edit.Black Feathers	Černé peří
+edit.Fireflies	Světlušky
+edit.Confetti	Konfety
+edit.It's Raining Yen	Déšť jenů
+edit.Coin Shower	Déšť mincí
+edit.Drifting Money	Bankovky
+edit.Drifting Cards	Karty
+edit.Heart Burst	Výbuch srdcí
+edit.Normal	Normální
+edit.Wink	Mrknutí
+edit.Perky Wink	Čilé mrknutí
+edit.-.-	-.-
+edit.-o-	-o-
+edit.Arched Eyebrow	Zdvižené obočí
+edit.Forced Smile	Nucený úsměv
+edit.Discomfited	Zaskočení
+edit.Swirly Eyes	Spirálové oči
+edit.Open Hand	Otevřená dlaň
+edit.Closed Hand	Pěst
+edit.Peace	Mír
+edit.Holding Leek	S pórkem
+edit.Thumbs Up	Palec nahoru
+edit.Pointing	Ukazování
+edit.Natural	Přirozená
+edit.Three Fingers Out	Tři prsty
+edit.Rock	Kámen
+edit.Paper	Papír
+edit.Finger Gun	Pistole
+edit.Karate Chop	Úder karate
+edit.OK!	OK!
+edit.Hold	Držení
+edit.Fox	Liška
+edit.Scoop	Miska
+edit.Spread	Roztažená
+edit.Up	Nahoru
+edit.Slightly Up	Trochu nahoru
+edit.Down	Dolů
+edit.Slightly Down	Trochu dolů
+edit.Right	Vpravo
+edit.Slightly Right	Trochu vpravo
+edit.Left	Vlevo
+edit.Slightly Left	Trochu vlevo
+edit.Upper Right	Vpravo nahoru
+edit.Slightly Upper Right	Trochu vpravo nahoru
+edit.Upper Left	Vlevo nahoru
+edit.Slightly Upper Left	Trochu vlevo nahoru
+edit.Lower Right	Vpravo dolů
+edit.Slightly Lower Right	Trochu vpravo dolů
+edit.Lower Left	Vlevo dolů
+edit.Slightly Lower Left	Trochu vlevo dolů
+edit.Bangs	Ofina
+edit.Nose	Nos
+edit.Toward Camera	Do kamery
+edit.Ah	A
+edit.Ee	I
+edit.Ooh	U
+edit.Ay	E
+edit.Oh	O
+edit.Ahaha	Hahaha
+edit.Hehe	Hehe
+edit.Ohh!	Ó!
+edit.Amused	Pobavení
+edit.Wow!	Páni!
+edit.Eesh!	Fuj!
+edit.Bwuhh?	Cože?
+edit.Nyohoho	Ho ho ho
+edit.Mic	Mikrofon
+edit.Leek	Pórek
+edit.Frozen Tuna	Mražený tuňák
+edit.Ice Cream	Zmrzlina
+edit.Rod	Hůl
+edit.Umbrella	Deštník
+edit.Magic Wand	Kouzelná hůlka
+edit.Lollipop	Lízátko
+edit.Hand Fan	Kulatý vějíř
+edit.Paintbrush	Štětec
+edit.Frying Pan	Pánev
+edit.Ladle	Naběračka
+edit.Winged Mic	Okřídlený mikrofon
+edit.Glowstick	Svítící tyčinka
+edit.Baton	Taktovka
+edit.Bouquet	Kytice
+edit.Bell	Zvoneček
+edit.Tambourine	Tamburína
+edit.Paper Fan	Papírový vějíř
+edit.Folding Fan	Skládací vějíř
+edit.Closed Fan	Zavřený vějíř
+edit.Video Mic	Mikrofon z klipu
+edit.Plastic Bottle	Plastová lahev
+edit.Juice Box	Džus v krabičce
+edit.Cell Phone	Mobil
+edit.Light Sword	Světelný meč
+edit.Fish Bones	Rybí kost
+edit.Fun-Size Ice Cream	Mini zmrzlina
+edit.Fun-Size Ice Cream Bar	Mini nanuk
+edit.Pom-Pom	Pompon
+edit.Sunflower	Slunečnice
+edit.Rose	Růže
+edit.Maraca	Maraca
+edit.Megaphone	Megafon
+edit.Heart Flashlight	Baterka srdce
+edit.Star Flashlight	Baterka hvězda
+edit.Flag	Vlajka
+edit.Disco Fan	Disco vějíř
+edit.Toy Hammer	Hračkové kladivo
+edit.Baguette	Bageta
+edit.Mini-Flashlight	Mini baterka
+edit.Announcer's Mic	Mikrofon hlasatele
+edit.Smartphone	Smartphone
+edit.Bullhorn	Hlásná trouba
+edit.Schoolbag	Školní brašna
+edit.Spoon	Lžíce
+edit.Fork	Vidlička
+edit.Soda Can	Plechovka
+edit.Drink Cup	Kelímek
+edit.Ice Cream Cup	Kelímek zmrzliny
+edit.Guitar Pick	Trsátko na kytaru
+edit.Bass Pick	Trsátko na basu
+edit.Drumstick	Palička
+edit.Pinwheel	Větrník
+edit.Teddy Bear	Plyšový medvěd
+edit.White Cane	Bílá hůl
+edit.Candy Bar Cell Phone	Starý mobil
+edit.Video Camera	Videokamera
+edit.Miku Wand	Hůlka Miku
+edit.Retro Video Camera	Retro kamera
+edit.Whisk	Metlička
+edit.Small Lollipop	Malé lízátko
+edit.Rice Dumplings	Dango
+edit.Cards	Karty
+edit.Apple	Jablko
+edit.Milk	Mléko
+edit.Sunflower Bouquet	Kytice slunečnic
+edit.Tulip Bouquet	Kytice tulipánů
+edit.Daisy Bouquet	Kytice kopretin
+edit.Onigiri	Onigiri
+edit.Coffee Mug	Hrnek kávy
+edit.(Red Lights)	červená světla
+edit.(Blue Lights)	modrá světla
+edit.(White Lights)	bílá světla
+edit.(Right)	vpravo
+edit.(Left)	vlevo
+edit.(Reverse)	obráceně
+edit.(Back)	dozadu
+edit.(Sideways)	do boku
+edit.(Forward)	dopředu
+edit.(Backward)	dozadu
+edit.(Female)	žena
+edit.(Male)	muž
+edit.(Up)	nahoru
+edit.(Down)	dolů
+edit.(White)	bílá
+edit.(Black)	černá
+edit.(Right → Left)	zprava doleva
+edit.(Left → Right)	zleva doprava
+edit.(Top → Bottom)	shora dolů
+edit.(Bottom → Top)	zdola nahoru
+edit.(Center)	střed
+edit.(Small)	malé
+edit.(Large)	velké
+edit.(Red)	červená
+edit.(Green)	zelená
+edit.(Blue)	modrá
+edit.(Yellow)	žlutá
+edit.(Pink)	růžová
+edit.(Aqua)	tyrkysová
+edit.(Underfoot)	u nohou
+edit.(Top and Bottom)	nahoře a dole
+edit.(Left Diagonal)	šikmo vlevo
+edit.(Centered)	střed
+edit.(Right Diagonal)	šikmo vpravo
+edit.(Right/Closed)	pravé/zavř.
+edit.(Left/Closed)	levé/zavř.
+edit.(Eyes Closed)	zavřené oči
+edit.(1 Finger)	1 prst
+edit.(2 Fingers)	2 prsty
+edit.(Left Hand)	levá ruka
+edit.(Right Hand)	pravá ruka
+edit.(Both Hands)	obě ruce
+edit.(Open)	otevřený
+edit.(White/Red)	bílá/červená
+edit.(Red/White)	červená/bílá
+edit.(On)	zap.
+edit.(Off)	vyp.
+edit.Determined	Odhodlání
+edit.Pained	Bolest
+edit.Anguish	Muka
+edit.Eager	Dychtivost
+edit.Wonder	Úžas
+edit.Alert	Ostražitost
+edit.Perky	Čilost
+edit.Prim	Způsobně
+edit.Gentle	Něha
+edit.Relaxed	Uvolnění
+edit.Too Bright	Oslnění
+edit.Thoughtful	Zamyšlení
+edit.Worried	Obavy
+edit.Lonely	Osamělost
+edit.Vacant	Nepřítomnost
+edit.Calm	Klid
+edit.Slight Smile	Lehký úsměv
+edit.Happy Grin	Šťastný úsměv
+edit.Confident	Sebejistota
+edit.Weepy	Slzavost
+edit.Surprised	Překvapení
+edit.Serious Shock	Obrovský šok
+edit.Sidelong Glance	Pohled úkosem
+edit.Sexy	Svůdně
+edit.Crying (><)	Pláč (><)
+edit.Crying (><) + Shock	Pláč (><) + šok
+edit.White-Eyed	Bílé oči
+edit.White-Eyed + Shock	Bílé oči + šok
+edit.Turned Down	Koutky dolů
+edit.Turned Down (Slight)	Koutky dolů (mírně)
+edit.Grin	Úšklebek
+edit.Smooch	Pusinka
+edit.Toothy	Zuby
+edit.Gritted Teeth	Zaťaté zuby
+edit.Chuckle	Chichot
+edit.Dumbstruck	Oněmění
+edit.Shouting	Křik
+edit.Scream	Jekot
+edit.Mumbling	Mumlání
+edit.Big Smile	Široký úsměv
+edit.Kittyface	Kočičí pusa
+edit.Neutral	Neutrální

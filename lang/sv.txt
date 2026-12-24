@@ -3559,3 +3559,577 @@ room.37469	Sambavänner
 room.37482	Rör dig till den svängiga\nrytmen och låt trummorna ta\növer!
 room.37566	Trollerihatt (Tako Luka)
 room.37588	Vad döljer sig i\ntrollerihatten? Ett, två,\ntre...!\nEn Tako Luka!
+edit.Editing Studio	Redigeringsstudio
+edit.Circus Tent	Cirkustält
+edit.Moonlit Ruins	Ruiner i månsken
+edit.Room with Sofa	Rum med soffa
+edit.Field	Äng
+edit.Desert	Öken
+edit.School Rooftop	Skolans tak
+edit.City Street	Stadsgata
+edit.Sunset Riverbank	Flodstrand i solnedgång
+edit.Daytime Riverbank	Flodstrand på dagen
+edit.Breezy Classroom	Klassrum med bris
+edit.Beach	Strand
+edit.Ice Field	Isfält
+edit.Digital Highway	Digital motorväg
+edit.Ballroom	Balsal
+edit.Disco	Disko
+edit.Nightclub	Nattklubb
+edit.Science Zone	Vetenskapszon
+edit.Ruined Tower	Raserat torn
+edit.World Tour	Världsturné
+edit.Triangular Stage	Triangelscen
+edit.Coastal Railway	Kustjärnväg
+edit.Music Box Castle	Speldosans slott
+edit.Studio Apartment	Etta
+edit.Pastel Stage	Pastellscen
+edit.Podium	Podium
+edit.MMO Stage	MMO-scen
+edit.Festival Stage	Festivalscen
+edit.Stage on Fire	Scen i lågor
+edit.Pop Room	Poprum
+edit.Evening Sea Stage	Kvällshavets scen
+edit.Christmas in the Park	Jul i parken
+edit.Music Factory	Musikfabrik
+edit.Poolside Resort	Hotell med pool
+edit.Desktop	Skrivbord
+edit.Neon Stage	Neonscen
+edit.Forgotten Promise	Glömt löfte
+edit.Futuristic Stage	Futuristisk scen
+edit.Pixel World	Pixelvärld
+edit.Live Arena	Konsertarena
+edit.Stained-Glass Church	Kyrka med glasmålningar
+edit.Outer Space	Yttre rymden
+edit.Veggie Stage	Grönsaksscen
+edit.Church	Kyrka
+edit.Church (Ruins)	Kyrka (ruin)
+edit.School Fair Stage	Skolfestens scen
+edit.Roadside Stage	Scen vid vägen
+edit.Street Stage	Gatuscen
+edit.Concert Hall	Konserthus
+edit.☆ Stage	☆-scen
+edit.Lemongrass	Citrongräs
+edit.Keyboard Stage	Klaviaturscen
+edit.Laser Stage	Laserscen
+edit.Butterfly Stage	Fjärilsscen
+edit.Live in Concert	Livekonsert
+edit.Screen Stage	Scen med skärmar
+edit.Satellite Stage	Satellitscen
+edit.Nature Stage	Naturscen
+edit.Tropical Beach	Tropisk strand
+edit.Field of Instruments	Fält av instrument
+edit.Garden	Trädgård
+edit.Hilltop House (Day)	Huset på kullen (dag)
+edit.Hilltop House (Night)	Huset på kullen (natt)
+edit.Bend in the Road	Vägkrök
+edit.Classroom	Klassrum
+edit.Music Room	Musiksal
+edit.Retro Candy Shop	Retro godisbutik
+edit.Colony Steps	Kolonins trappor
+edit.Clocktower	Klocktorn
+edit.Underground Stage	Underjordisk scen
+edit.At Home	Hemma
+edit.Pink Room	Rosa rum
+edit.Control Room	Kontrollrum
+edit.Japanese Garden	Japansk trädgård
+edit.Japanese Stage	Japansk scen
+edit.Japanese Palace	Japanskt palats
+edit.Japanese Sitting Room	Japanskt vardagsrum
+edit.Fantasy Highway	Fantasimotorväg
+edit.Nighttime Highway	Motorväg på natten
+edit.Futuretown	Framtidsstad
+edit.Giant Streetlights	Jättelika gatlyktor
+edit.Cyberspace	Cyberrymden
+edit.Nightime Street Curb	Trottoar på natten
+edit.Otorii Stage	Stora toriiscenen
+edit.Planetarium	Planetarium
+edit.Underpass	Gångtunnel
+edit.White Room	Vitt rum
+edit.Rin-Lover's Room	Ett Rin-fans rum
+edit.Violet Room	Violett rum
+edit.Amidst the Grass	Bland gräset
+edit.Park Steps	Parktrappor
+edit.First Aid Stage	Första hjälpen-scen
+edit.Heart Stage	Hjärtscen
+edit.Railway Car	Tågvagn
+edit.Central Control Room	Centralt kontrollrum
+edit.Space Station	Rymdstation
+edit.Ocean Blue Stage	Havsblå scen
+edit.Throne Room	Tronsal
+edit.Retro Gaming Bridge	Retrospelsbron
+edit.Dome Arena Stage	Kupolscen
+edit.Lover Stage (Front Side)	Lover-scen (sida A)
+edit.Lover Stage (Flip Side)	Lover-scen (sida B)
+edit.Clocktower Interior	Inne i klocktornet
+edit.Desolate Monument	Övergivet monument
+edit.Ancient Ruins	Uråldriga ruiner
+edit.Torii Pathway	Toriigång
+edit.Old Tatami Room	Gammalt tatamirum
+edit.Birdcage	Fågelbur
+edit.Electroscape	Elektrolandskap
+edit.Cherry Blossom Pathway	Körsbärsallé
+edit.Summer Sky Crosswalk	Övergång i sommarsol
+edit.Nighttime Catwalk Stage	Catwalk på natten
+edit.Corridor Intersection	Korridorkorsning
+edit.Apartment with Flowers	Lägenhet med blommor
+edit.Clockwork Gear Stage	Kugghjulsscen
+edit.Lovely Plaza Stage	Härligt torg
+edit.Cyber Blue Dome	Cyberblå kupol
+edit.Verdant Park	Grönskande park
+edit.Office	Kontor
+edit.Atrium	Atrium
+edit.Field at Night	Äng på natten
+edit.Fenced-Off Wasteland	Inhägnad ödetomt
+edit.Schoolyard Stage	Skolgårdsscen
+edit.School Walkway	Skolgång
+edit.Blast Furnace	Masugn
+edit.Dilapidated Room	Förfallet rum
+edit.Lunar Garden	Månträdgård
+edit.Snowy Field	Snöfält
+edit.Casino	Kasino
+edit.Bedroom	Sovrum
+edit.Suspension Bridge	Hängbro
+edit.Black Background	Svart bakgrund
+edit.White Background	Vit bakgrund
+edit.Red Background	Röd bakgrund
+edit.Green Background	Grön bakgrund
+edit.Blue Background	Blå bakgrund
+edit.Yellow Background	Gul bakgrund
+edit.Pink Background	Rosa bakgrund
+edit.Aqua Background	Turkos bakgrund
+edit.Pale Red Background	Ljusröd bakgrund
+edit.Pale Green Background	Ljusgrön bakgrund
+edit.Pale Blue Background	Ljusblå bakgrund
+edit.Pale Yellow Background	Ljusgul bakgrund
+edit.Pale Pink Background	Ljusrosa bakgrund
+edit.Pale Aqua Background	Ljusturkos bakgrund
+edit.Idling	Stilla
+edit.Normal Walk	Vanlig gång
+edit.Swagger	Kaxig gång
+edit.Rhythmic Walk	Rytmisk gång
+edit.High-Step	Höga steg
+edit.Sultry Walk	Sensuell gång
+edit.Normal Run	Vanlig löpning
+edit.Airplane Run	Flygplanslöpning
+edit.Sneaky Run	Smygande löpning
+edit.Over Here!	Här borta!
+edit.What Do I Do?	Vad gör jag?
+edit.Waving Hands	Vinkande händer
+edit.Conducting	Dirigera
+edit.Skipping	Skutta
+edit.Air Crawl	Simma i luften
+edit.Go! Go! Go!	Kom igen!
+edit.Rabbit Ear Dance	Kanindans
+edit.Interpretive Dance	Uttrycksfull dans
+edit.Cossack Dance	Kosackdans
+edit.Springy Dance	Fjädrande dans
+edit.Jumping Dance	Hoppdans
+edit.Tap Dance	Stepp
+edit.Hip-Sway	Höftvick
+edit.Hula Dance	Hula
+edit.Happy Dance	Glad dans
+edit.Monkey Dance	Apdans
+edit.One-Two Step	Ett-två-steg
+edit.Sway	Gunga
+edit.One-Arm Counterclockwise Spin	Snurr vänster, en arm
+edit.Two-Arm Clockwise Spin	Snurr höger, två armar
+edit.Greeting	Hälsning
+edit.Ballad	Ballad
+edit.Rhythm	Rytm
+edit.Upper-Body Loop	Överkropp i loop
+edit.Looping Motion	Rörelse i loop
+edit.Holding Mic	Med mikrofon
+edit.Ballet	Balett
+edit.Long Dance	Lång dans
+edit.Boy Band Dance	Pojkbandsdans
+edit.Breakdance	Breakdance
+edit.Superstar Dance	Superstjärnedans
+edit.Star Idol Dance	Idoldans
+edit.TechPara	TechPara
+edit.Cheer Squad	Hejaklack
+edit.Forward Punches	Slag framåt
+edit.Original Dance	Egen dans
+edit.Masculine Walk	Manlig gång
+edit.Flamenco	Flamenco
+edit.Awa Odori	Awa Odori
+edit.Obon Dance	Obondans
+edit.Comedic Dance	Komisk dans
+edit.Signature Pose	Signaturpose
+edit.Performance	Uppträdande
+edit.Stick Wave	Vifta med stav
+edit.Stick Twirl	Snurra stav
+edit.Fan Dance	Solfjädersdans
+edit.Diagonal Sword Slash	Diagonalt svärdshugg
+edit.Horizontal Sword Slash	Vågrätt svärdshugg
+edit.Nod	Nick
+edit.Bow	Bugning
+edit.Happy	Glad
+edit.Angry	Arg
+edit.Sad	Ledsen
+edit.Joy	Glädje
+edit.Surprise	Överraskning
+edit.Laughter	Skratt
+edit.Troubled	Besvärad
+edit.Phone Call	Telefonsamtal
+edit.Present	Present
+edit.No Way!	Aldrig i livet!
+edit.Sword Fight	Svärdsduell
+edit.Pop Star Dance	Popstjärnedans
+edit.Refusal	Vägran
+edit.Shoved	Knuffad
+edit.Moving and Singing	Sjunga i rörelse
+edit.Rendezvous	Träff
+edit.Seated	Sittande
+edit.Robot Dance	Robotdans
+edit.Oklahoma Mixer	Oklahoma Mixer
+edit.Twirling Dance	Snurrdans
+edit.Grandiose Greeting	Storslagen bugning
+edit.Sitting on the Ground	Sitta på marken
+edit.Stage Greeting	Hälsning på scen
+edit.Maraca Shuffle	Maracasdans
+edit.Pump Up the Crowd	Elda på publiken
+edit.Semaphore	Semafor
+edit.Floating	Sväva
+edit.Flashlight	Ficklampa
+edit.Grand Maestro	Stor maestro
+edit.Secret	Hemlighet
+edit.Hug	Kram
+edit.Tuckered Out	Helt slut
+edit.Sitting and Thinking	Sitta och grubbla
+edit.Sitting and Dozing	Sitta och slumra
+edit.Two-Arm Counterclockwise Spin	Snurr vänster, två armar
+edit.Exercise	Gymnastik
+edit.Macho Pose	Muskelpose
+edit.Haka	Haka
+edit.Patty Cake	Klapplek
+edit.Hand-Holding Twirl	Snurr hand i hand
+edit.Pose Collection	Posesamling
+edit.Hop-Step Dance	Hop-step-dans
+edit.Twisty Dance	Vriddans
+edit.Whirlwind Dance	Virvelvindsdans
+edit.Para-Para	Para-Para
+edit.Disco Fever	Diskofeber
+edit.Smartphone Fiddling	Pilla på mobilen
+edit.Quick Dance	Snabb dans
+edit.Dancing with Mic	Dans med mikrofon
+edit.Stepping Dance	Stegdans
+edit.Sitting and Singing	Sitta och sjunga
+edit.Wriggly Dance	Slingrande dans
+edit.Wiping Away Tears	Torka tårar
+edit.Walk and Look Back	Gå och se bakåt
+edit.Oops	Hoppsan
+edit.Gossip at Desk	Skvaller vid bänken
+edit.Leaning on Desk	Luta sig mot bänken
+edit.Looking Back	Blick bakåt
+edit.Affirming Tilt	Nick på sned
+edit.Fluttery Dance	Fladdrande dans
+edit.Frolic	Skutt och lek
+edit.Stage Dance	Scendans
+edit.Sneaky Filming	Smygfilma
+edit.Alluring Dance	Förförisk dans
+edit.Happy Tambourine	Glad tamburin
+edit.Maraca Performance	Maracasnummer
+edit.Calisthenics	Uppvärmning
+edit.Cheerleading	Heja
+edit.Dance Steps	Danssteg
+edit.Air Guitar	Luftgitarr
+edit.Air Keyboard	Luftklaviatur
+edit.Boxercise	Boxfitness
+edit.Guitar	Gitarr
+edit.Bass	Bas
+edit.Drums	Trummor
+edit.Keyboard	Klaviatur
+edit.Violin	Fiol
+edit.Mic Stand	Mikrofonstativ
+edit.None	Ingen
+edit.Sakura Snow	Körsbärsblom
+edit.Rain	Regn
+edit.Snow	Snö
+edit.Lightning	Blixtar
+edit.Fire	Eld
+edit.Feathers	Fjädrar
+edit.Fireworks	Fyrverkeri
+edit.Hearts	Hjärtan
+edit.Sparkles	Glitter
+edit.Lens Flare	Linsljus
+edit.Beam of Light	Ljusstråle
+edit.Dynamic Focus	Fokuslinjer
+edit.Speed Lines	Fartlinjer
+edit.Fade Out	Tona ut
+edit.Fade In	Tona in
+edit.Circular Black Fade Out	Svart cirkel
+edit.White Border	Vit kant
+edit.Autumn Foliage	Höstlöv
+edit.Screen Filter	Skärmfilter
+edit.Balls of Light	Ljusklot
+edit.Flower Petals	Blomblad
+edit.Lightning Strike	Blixtnedslag
+edit.Smoke	Rök
+edit.Sparkler	Tomtebloss
+edit.Falling Shards	Fallande skärvor
+edit.Mysterious Aurora	Mystiskt norrsken
+edit.Black Border	Svart kant
+edit.Dancing Embers	Dansande glöd
+edit.Red Light	Rött ljus
+edit.Red Band	Rött band
+edit.Shooting Stars	Stjärnfall
+edit.Top/Bottom Letterboxing	Fält upptill/nedtill
+edit.Side Letterboxing	Fält på sidorna
+edit.Film Grain	Filmkorn
+edit.Violet Light	Violett ljus
+edit.Drifting Clouds	Drivande moln
+edit.Explosion	Explosion
+edit.Static	Brus
+edit.Rising Dust	Stigande damm
+edit.Blown Dust	Blåsande damm
+edit.Bubbles	Bubblor
+edit.Pink Miasma	Rosa dimma
+edit.Colored Smoke	Färgad rök
+edit.Pink Motes	Rosa stoft
+edit.Rising Particles	Stigande partiklar
+edit.Heart Wipe	Hjärtövergång
+edit.Color Flare	Färgljus
+edit.Drifting Flare	Drivande ljus
+edit.Beam Flare	Strålljus
+edit.Spotlight	Strålkastare
+edit.Sunbeams	Solstrålar
+edit.Flare and Ghosting	Ljus och gloria
+edit.Will-o'-Wisp	Irrbloss
+edit.Blue Light	Blått ljus
+edit.Flame Wipe	Flammövergång
+edit.Black Square Fade Out	Svart fyrkant
+edit.Black Door Wipe	Svart dörr
+edit.Black Shutter Wipe	Svart jalusi
+edit.Black Diagonal Wipe	Svart diagonal
+edit.Pink Heart Wipe	Rosa hjärta
+edit.Sandstorm	Sandstorm
+edit.Sparkle Snow	Glittersnö
+edit.Drifting Rose Petals	Rosenblad
+edit.Wafting White Petals	Vita blomblad
+edit.Black Feathers	Svarta fjädrar
+edit.Fireflies	Eldflugor
+edit.Confetti	Konfetti
+edit.It's Raining Yen	Yenregn
+edit.Coin Shower	Myntregn
+edit.Drifting Money	Flygande sedlar
+edit.Drifting Cards	Flygande kort
+edit.Heart Burst	Hjärtregn
+edit.Normal	Normal
+edit.Wink	Blinkning
+edit.Perky Wink	Pigg blinkning
+edit.-.-	-.-
+edit.-o-	-o-
+edit.Arched Eyebrow	Höjt ögonbryn
+edit.Forced Smile	Ansträngt leende
+edit.Discomfited	Ställd
+edit.Swirly Eyes	Spiralögon
+edit.Open Hand	Öppen hand
+edit.Closed Hand	Knytnäve
+edit.Peace	Fred
+edit.Holding Leek	Med purjolök
+edit.Thumbs Up	Tummen upp
+edit.Pointing	Peka
+edit.Natural	Naturlig
+edit.Three Fingers Out	Tre fingrar
+edit.Rock	Sten
+edit.Paper	Påse
+edit.Finger Gun	Pistol
+edit.Karate Chop	Karateslag
+edit.OK!	OK!
+edit.Hold	Hålla
+edit.Fox	Räv
+edit.Scoop	Skopa
+edit.Spread	Utspärrad
+edit.Up	Upp
+edit.Slightly Up	Lite upp
+edit.Down	Ner
+edit.Slightly Down	Lite ner
+edit.Right	Höger
+edit.Slightly Right	Lite höger
+edit.Left	Vänster
+edit.Slightly Left	Lite vänster
+edit.Upper Right	Upp till höger
+edit.Slightly Upper Right	Lite upp till höger
+edit.Upper Left	Upp till vänster
+edit.Slightly Upper Left	Lite upp till vänster
+edit.Lower Right	Ner till höger
+edit.Slightly Lower Right	Lite ner till höger
+edit.Lower Left	Ner till vänster
+edit.Slightly Lower Left	Lite ner till vänster
+edit.Bangs	Lugg
+edit.Nose	Näsa
+edit.Toward Camera	Mot kameran
+edit.Ah	A
+edit.Ee	I
+edit.Ooh	O
+edit.Ay	E
+edit.Oh	Å
+edit.Ahaha	Hahaha
+edit.Hehe	Hehe
+edit.Ohh!	Oj!
+edit.Amused	Road
+edit.Wow!	Wow!
+edit.Eesh!	Usch!
+edit.Bwuhh?	Vaaa?
+edit.Nyohoho	Hohoho
+edit.Mic	Mikrofon
+edit.Leek	Purjolök
+edit.Frozen Tuna	Fryst tonfisk
+edit.Ice Cream	Glass
+edit.Rod	Käpp
+edit.Umbrella	Paraply
+edit.Magic Wand	Trollspö
+edit.Lollipop	Klubba
+edit.Hand Fan	Rund solfjäder
+edit.Paintbrush	Pensel
+edit.Frying Pan	Stekpanna
+edit.Ladle	Slev
+edit.Winged Mic	Vingmikrofon
+edit.Glowstick	Lysstav
+edit.Baton	Taktpinne
+edit.Bouquet	Bukett
+edit.Bell	Bjällra
+edit.Tambourine	Tamburin
+edit.Paper Fan	Pappersfläkt
+edit.Folding Fan	Vikbar solfjäder
+edit.Closed Fan	Stängd solfjäder
+edit.Video Mic	Videomikrofon
+edit.Plastic Bottle	Plastflaska
+edit.Juice Box	Juicepaket
+edit.Cell Phone	Mobiltelefon
+edit.Light Sword	Ljussvärd
+edit.Fish Bones	Fiskben
+edit.Fun-Size Ice Cream	Miniglass
+edit.Fun-Size Ice Cream Bar	Mini-isglass
+edit.Pom-Pom	Pompong
+edit.Sunflower	Solros
+edit.Rose	Ros
+edit.Maraca	Maraca
+edit.Megaphone	Megafon
+edit.Heart Flashlight	Hjärtlampa
+edit.Star Flashlight	Stjärnlampa
+edit.Flag	Flagga
+edit.Disco Fan	Discosolfjäder
+edit.Toy Hammer	Leksakshammare
+edit.Baguette	Baguette
+edit.Mini-Flashlight	Minilampa
+edit.Announcer's Mic	Hallåmikrofon
+edit.Smartphone	Smartphone
+edit.Bullhorn	Högtalare
+edit.Schoolbag	Skolväska
+edit.Spoon	Sked
+edit.Fork	Gaffel
+edit.Soda Can	Läskburk
+edit.Drink Cup	Mugg
+edit.Ice Cream Cup	Glassbägare
+edit.Guitar Pick	Gitarrplektrum
+edit.Bass Pick	Basplektrum
+edit.Drumstick	Trumpinne
+edit.Pinwheel	Vindsnurra
+edit.Teddy Bear	Nallebjörn
+edit.White Cane	Vit käpp
+edit.Candy Bar Cell Phone	Gammal mobil
+edit.Video Camera	Videokamera
+edit.Miku Wand	Miku-stav
+edit.Retro Video Camera	Retrokamera
+edit.Whisk	Visp
+edit.Small Lollipop	Liten klubba
+edit.Rice Dumplings	Dango
+edit.Cards	Kort
+edit.Apple	Äpple
+edit.Milk	Mjölk
+edit.Sunflower Bouquet	Solrosbukett
+edit.Tulip Bouquet	Tulpanbukett
+edit.Daisy Bouquet	Prästkragar
+edit.Onigiri	Onigiri
+edit.Coffee Mug	Kaffemugg
+edit.(Red Lights)	rött ljus
+edit.(Blue Lights)	blått ljus
+edit.(White Lights)	vitt ljus
+edit.(Right)	höger
+edit.(Left)	vänster
+edit.(Reverse)	omvänt
+edit.(Back)	bakåt
+edit.(Sideways)	åt sidan
+edit.(Forward)	framåt
+edit.(Backward)	bakåt
+edit.(Female)	kvinna
+edit.(Male)	man
+edit.(Up)	upp
+edit.(Down)	ner
+edit.(White)	vit
+edit.(Black)	svart
+edit.(Right → Left)	höger → vänster
+edit.(Left → Right)	vänster → höger
+edit.(Top → Bottom)	upp → ner
+edit.(Bottom → Top)	ner → upp
+edit.(Center)	mitten
+edit.(Small)	liten
+edit.(Large)	stor
+edit.(Red)	röd
+edit.(Green)	grön
+edit.(Blue)	blå
+edit.(Yellow)	gul
+edit.(Pink)	rosa
+edit.(Aqua)	turkos
+edit.(Underfoot)	vid fötterna
+edit.(Top and Bottom)	upptill och nedtill
+edit.(Left Diagonal)	snett vänster
+edit.(Centered)	mitten
+edit.(Right Diagonal)	snett höger
+edit.(Right/Closed)	höger/slutet
+edit.(Left/Closed)	vänster/slutet
+edit.(Eyes Closed)	blundar
+edit.(1 Finger)	1 finger
+edit.(2 Fingers)	2 fingrar
+edit.(Left Hand)	vänster hand
+edit.(Right Hand)	höger hand
+edit.(Both Hands)	båda händerna
+edit.(Open)	öppen
+edit.(White/Red)	vit/röd
+edit.(Red/White)	röd/vit
+edit.(On)	på
+edit.(Off)	av
+edit.Determined	Bestämd
+edit.Pained	Plågad
+edit.Anguish	Kval
+edit.Eager	Ivrig
+edit.Wonder	Förundran
+edit.Alert	Vaksam
+edit.Perky	Pigg
+edit.Prim	Prydlig
+edit.Gentle	Mild
+edit.Relaxed	Avslappnad
+edit.Too Bright	Bländad
+edit.Thoughtful	Fundersam
+edit.Worried	Orolig
+edit.Lonely	Ensam
+edit.Vacant	Frånvarande
+edit.Calm	Lugn
+edit.Slight Smile	Litet leende
+edit.Happy Grin	Glatt flin
+edit.Confident	Självsäker
+edit.Weepy	Gråtfärdig
+edit.Surprised	Förvånad
+edit.Serious Shock	Rejäl chock
+edit.Sidelong Glance	Sidoblick
+edit.Sexy	Sexig
+edit.Crying (><)	Gråt (><)
+edit.Crying (><) + Shock	Gråt (><) + chock
+edit.White-Eyed	Vita ögon
+edit.White-Eyed + Shock	Vita ögon + chock
+edit.Turned Down	Nedåt
+edit.Turned Down (Slight)	Nedåt (lite)
+edit.Grin	Flin
+edit.Smooch	Puss
+edit.Toothy	Tänder
+edit.Gritted Teeth	Sammanbitna tänder
+edit.Chuckle	Fniss
+edit.Dumbstruck	Mållös
+edit.Shouting	Ropar
+edit.Scream	Skrik
+edit.Mumbling	Mumlar
+edit.Big Smile	Stort leende
+edit.Kittyface	Kattmun
+edit.Neutral	Neutral

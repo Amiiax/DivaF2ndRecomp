@@ -3,7 +3,7 @@
 # A string that is not here stays in English. Song names, lyrics and character names are left to the game.
 # "name": as listed in the F1 menu. "menu.<English>": the F1 menu itself. "button.<English>": the pictures of tools/make_buttons.py.
 name	简体中文
-letters	专业东丢两丧为丽举义乌乐书买亚产亲仅仪们优传伤倾关兴军冻减凤击则刚创删别剑剧办动势华单厉压厌发变叠叹吓吗启呐员响哟喽团园围图圆圣场块坚堇墙壶处备复够头夹奋奖妆宁实宫宽宾对寻导岁币帅师带帮庆应废开异张弹强归录忆忧怀总恶恼惊愤懒戏战执扰护报拨择挚挡挥损换捣摄摆摇撑时显晕暂术杂极枪枫柜标树样检樱欢毕毡汉洁浇测渐滚满滤滩灵灿炽烂烦烧烫热爱牵猎玛环现电畅疯盘码确离种积窝竖竞笔签简篮类紧红约级纪纯纵纸纹线练组细织终绍经结绕给络统继续绯绵绿缎编缘缩罗职胀脑脸腾舱艳艺节苍苏荞荧获萨蓝蔷袜裤见观觅视览觉计认讨让议记讶许论设访评识诈词译试诚话诞该详语误诱说请读谁调谎谢谱贝败质购贴贵资赏赛赞赢跃跄车轨转软轴轻载较辅辑输边达过运还这进远连迟适选遗释针钓钟钢钮钱钹铁铃铛铜银销锁锅错锤键镇镖镜长门闪闭问闲间闹闺阅队阳阴阶际隐难雏页项顺须预领颈频颗题颜风飘飞饭饰饶饼馆马驱骄验骗鱼鲑鲜鲨鲷鳍鸟鸡鸣鹤鹰齐齿龙
+letters	专业丛东丝丢两丧为丽举义乌乐书买亚产亲仅仪们优伞传伤侧倾关兴军冻减凤击刘则刚创删别剑剧办动势华单卧卫厅厉压厌厢发变叠叹吓吗启呐员呜响哟喷喽团园围图圆圣场块坚坠堇墙壶处备复够头夹奋奖妆宁实宫宽宾对寻导尘岁币帅师帐带帮庆应废开异张弹强归录忆忧怀总恶恼惊愤懒戏战执扩扬扰护报拥拨择挚挡挥损换捣摄摆摇撑斩时显晕暂术杂极枪枫柜柠标树样桥检樱欢毕毡汉汤洁浇测涡渐滚满滤滩灵灿炽烂烦烧烫热爱牵猎玛环现电畅疯盘码确离种积窝竖竞笔笼签简篮篱类紧红约级纪纯纵纸纹线练组细织终绍经结绕绘给络绝统继续绯绵绿缎编缘缩罗职胀胜胶脑脸腾舱艳艺节苍苏荞荧获萤萨蓝蔷袜裤见观觅视览觉计认讨让议记讲讶许论设访评识诈词译试诚话诞该详语误诱说请读谁调谎谢谱贝败质购贴贵资赌赏赛赞赢跃跄蹑蹦车轨转轮软轴轻载较辅辑输边达过运还这进远连迟适选遗释针钓钞钟钢钮钱钹铁铃铛铜银销锁锅错锤键镇镖镜长门闪闭问闲间闹闺阅队阳阴阶际隐难雏雾页顶项顺须预领颈频颗题颜风飘飞饭饮饰饶饼馆马驱骄验骗鱼鲑鲜鲨鲷鳍鸟鸡鸣鹤鹰麽齐齿龙
 100000	游玩节奏游戏。
 100001	到角色的房间玩。
 100002	购买模组和道具。
@@ -3621,3 +3621,577 @@ room.37469	桑巴夥伴
 room.37482	跟着动感的节奏摆动，让鼓声带领\n你吧！
 room.37566	魔术帽（章鱼流歌）
 room.37588	魔术帽里有什么？一、二、三！\n是章鱼流歌！
+edit.Editing Studio	编辑摄影棚
+edit.Circus Tent	马戏团帐篷
+edit.Moonlit Ruins	月夜遗迹
+edit.Room with Sofa	有沙发的房间
+edit.Field	草原
+edit.Desert	沙漠
+edit.School Rooftop	学校屋顶
+edit.City Street	城市街道
+edit.Sunset Riverbank	夕阳河畔
+edit.Daytime Riverbank	白天河畔
+edit.Breezy Classroom	微风教室
+edit.Beach	海滩
+edit.Ice Field	冰原
+edit.Digital Highway	数码高速公路
+edit.Ballroom	舞厅
+edit.Disco	迪斯科
+edit.Nightclub	夜总会
+edit.Science Zone	科学区
+edit.Ruined Tower	废墟之塔
+edit.World Tour	环游世界
+edit.Triangular Stage	三角舞台
+edit.Coastal Railway	海边铁路
+edit.Music Box Castle	音乐盒城堡
+edit.Studio Apartment	单间公寓
+edit.Pastel Stage	粉彩舞台
+edit.Podium	高台
+edit.MMO Stage	MMO舞台
+edit.Festival Stage	祭典舞台
+edit.Stage on Fire	火焰舞台
+edit.Pop Room	波普风房间
+edit.Evening Sea Stage	黄昏大海舞台
+edit.Christmas in the Park	公园圣诞节
+edit.Music Factory	音乐工厂
+edit.Poolside Resort	泳池度假村
+edit.Desktop	电脑桌面
+edit.Neon Stage	霓虹舞台
+edit.Forgotten Promise	被遗忘的约定
+edit.Futuristic Stage	未来舞台
+edit.Pixel World	像素世界
+edit.Live Arena	演唱会场馆
+edit.Stained-Glass Church	彩绘玻璃教堂
+edit.Outer Space	外太空
+edit.Veggie Stage	蔬菜舞台
+edit.Church	教堂
+edit.Church (Ruins)	教堂（废墟）
+edit.School Fair Stage	校庆舞台
+edit.Roadside Stage	路旁舞台
+edit.Street Stage	街头舞台
+edit.Concert Hall	音乐厅
+edit.☆ Stage	☆舞台
+edit.Lemongrass	柠檬草
+edit.Keyboard Stage	键盘舞台
+edit.Laser Stage	激光舞台
+edit.Butterfly Stage	蝴蝶舞台
+edit.Live in Concert	现场演唱会
+edit.Screen Stage	大屏幕舞台
+edit.Satellite Stage	卫星舞台
+edit.Nature Stage	大自然舞台
+edit.Tropical Beach	热带海滩
+edit.Field of Instruments	乐器原野
+edit.Garden	庭园
+edit.Hilltop House (Day)	山丘上的家（日）
+edit.Hilltop House (Night)	山丘上的家（夜）
+edit.Bend in the Road	弯道
+edit.Classroom	教室
+edit.Music Room	音乐教室
+edit.Retro Candy Shop	怀旧糖果店
+edit.Colony Steps	殖民地阶梯
+edit.Clocktower	钟塔
+edit.Underground Stage	地下舞台
+edit.At Home	家里
+edit.Pink Room	粉色房间
+edit.Control Room	管制室
+edit.Japanese Garden	日式庭园
+edit.Japanese Stage	和风舞台
+edit.Japanese Palace	和风宫殿
+edit.Japanese Sitting Room	和室
+edit.Fantasy Highway	幻想公路
+edit.Nighttime Highway	夜间公路
+edit.Futuretown	未来都市
+edit.Giant Streetlights	巨大路灯
+edit.Cyberspace	网络空间
+edit.Nightime Street Curb	夜晚的路边
+edit.Otorii Stage	大鸟居舞台
+edit.Planetarium	天文馆
+edit.Underpass	地下道
+edit.White Room	白色房间
+edit.Rin-Lover's Room	铃粉丝的房间
+edit.Violet Room	紫色房间
+edit.Amidst the Grass	草丛之中
+edit.Park Steps	公园阶梯
+edit.First Aid Stage	急救舞台
+edit.Heart Stage	爱心舞台
+edit.Railway Car	电车车厢
+edit.Central Control Room	中央管制室
+edit.Space Station	空间站
+edit.Ocean Blue Stage	湛蓝海洋舞台
+edit.Throne Room	王座大厅
+edit.Retro Gaming Bridge	复古游戏桥
+edit.Dome Arena Stage	圆顶舞台
+edit.Lover Stage (Front Side)	Lover舞台（A面）
+edit.Lover Stage (Flip Side)	Lover舞台（B面）
+edit.Clocktower Interior	钟塔内部
+edit.Desolate Monument	荒凉的石碑
+edit.Ancient Ruins	古代遗迹
+edit.Torii Pathway	鸟居小径
+edit.Old Tatami Room	老旧榻榻米房
+edit.Birdcage	鸟笼
+edit.Electroscape	电子风景
+edit.Cherry Blossom Pathway	樱花大道
+edit.Summer Sky Crosswalk	夏日斑马线
+edit.Nighttime Catwalk Stage	夜间T台
+edit.Corridor Intersection	走廊交叉口
+edit.Apartment with Flowers	花香公寓
+edit.Clockwork Gear Stage	齿轮舞台
+edit.Lovely Plaza Stage	迷人广场
+edit.Cyber Blue Dome	电子蓝圆顶
+edit.Verdant Park	翠绿公园
+edit.Office	办公室
+edit.Atrium	中庭
+edit.Field at Night	夜晚草原
+edit.Fenced-Off Wasteland	围篱荒地
+edit.Schoolyard Stage	校园舞台
+edit.School Walkway	学校通道
+edit.Blast Furnace	高炉
+edit.Dilapidated Room	残破的房间
+edit.Lunar Garden	月之庭园
+edit.Snowy Field	雪原
+edit.Casino	赌场
+edit.Bedroom	卧室
+edit.Suspension Bridge	吊桥
+edit.Black Background	黑色背景
+edit.White Background	白色背景
+edit.Red Background	红色背景
+edit.Green Background	绿色背景
+edit.Blue Background	蓝色背景
+edit.Yellow Background	黄色背景
+edit.Pink Background	粉色背景
+edit.Aqua Background	水蓝背景
+edit.Pale Red Background	浅红背景
+edit.Pale Green Background	浅绿背景
+edit.Pale Blue Background	浅蓝背景
+edit.Pale Yellow Background	浅黄背景
+edit.Pale Pink Background	浅粉色背景
+edit.Pale Aqua Background	浅水蓝背景
+edit.Idling	待机
+edit.Normal Walk	普通走路
+edit.Swagger	大摇大摆
+edit.Rhythmic Walk	踩拍走路
+edit.High-Step	抬腿走
+edit.Sultry Walk	性感走路
+edit.Normal Run	普通跑步
+edit.Airplane Run	飞机跑
+edit.Sneaky Run	蹑手蹑脚跑
+edit.Over Here!	在这里！
+edit.What Do I Do?	怎麽办？
+edit.Waving Hands	挥手
+edit.Conducting	指挥
+edit.Skipping	蹦蹦跳跳
+edit.Air Crawl	空中游泳
+edit.Go! Go! Go!	冲冲冲！
+edit.Rabbit Ear Dance	兔子舞
+edit.Interpretive Dance	创作舞
+edit.Cossack Dance	哥萨克舞
+edit.Springy Dance	弹簧舞
+edit.Jumping Dance	跳跃舞
+edit.Tap Dance	踢踏舞
+edit.Hip-Sway	扭腰
+edit.Hula Dance	草裙舞
+edit.Happy Dance	开心舞
+edit.Monkey Dance	猴子舞
+edit.One-Two Step	一二步
+edit.Sway	摇摆
+edit.One-Arm Counterclockwise Spin	单手左转圈
+edit.Two-Arm Clockwise Spin	双手右转圈
+edit.Greeting	打招呼
+edit.Ballad	抒情歌
+edit.Rhythm	节奏
+edit.Upper-Body Loop	上半身循环
+edit.Looping Motion	循环动作
+edit.Holding Mic	拿麦克风
+edit.Ballet	芭蕾
+edit.Long Dance	长舞
+edit.Boy Band Dance	男团舞
+edit.Breakdance	街舞
+edit.Superstar Dance	超级巨星舞
+edit.Star Idol Dance	偶像舞
+edit.TechPara	TechPara
+edit.Cheer Squad	啦啦队
+edit.Forward Punches	正拳
+edit.Original Dance	原创舞
+edit.Masculine Walk	男子汉走路
+edit.Flamenco	弗拉门戈
+edit.Awa Odori	阿波舞
+edit.Obon Dance	盆舞
+edit.Comedic Dance	搞笑舞
+edit.Signature Pose	招牌姿势
+edit.Performance	表演
+edit.Stick Wave	挥棒
+edit.Stick Twirl	转棒
+edit.Fan Dance	扇子舞
+edit.Diagonal Sword Slash	斜斩
+edit.Horizontal Sword Slash	横斩
+edit.Nod	点头
+edit.Bow	鞠躬
+edit.Happy	开心
+edit.Angry	生气
+edit.Sad	难过
+edit.Joy	欢喜
+edit.Surprise	惊讶
+edit.Laughter	大笑
+edit.Troubled	为难
+edit.Phone Call	讲电话
+edit.Present	礼物
+edit.No Way!	怎麽可能！
+edit.Sword Fight	剑斗
+edit.Pop Star Dance	流行巨星舞
+edit.Refusal	拒绝
+edit.Shoved	被推
+edit.Moving and Singing	边动边唱
+edit.Rendezvous	等人
+edit.Seated	坐着
+edit.Robot Dance	机器人舞
+edit.Oklahoma Mixer	俄克拉何马混合舞
+edit.Twirling Dance	转圈舞
+edit.Grandiose Greeting	华丽行礼
+edit.Sitting on the Ground	坐在地上
+edit.Stage Greeting	舞台问候
+edit.Maraca Shuffle	沙槌舞
+edit.Pump Up the Crowd	炒热气氛
+edit.Semaphore	旗语
+edit.Floating	漂浮
+edit.Flashlight	手电筒
+edit.Grand Maestro	大指挥家
+edit.Secret	秘密
+edit.Hug	拥抱
+edit.Tuckered Out	筋疲力尽
+edit.Sitting and Thinking	坐着沉思
+edit.Sitting and Dozing	坐着打瞌睡
+edit.Two-Arm Counterclockwise Spin	双手左转圈
+edit.Exercise	体操
+edit.Macho Pose	肌肉姿势
+edit.Haka	哈卡舞
+edit.Patty Cake	拍手游戏
+edit.Hand-Holding Twirl	牵手转圈
+edit.Pose Collection	姿势合辑
+edit.Hop-Step Dance	跳步舞
+edit.Twisty Dance	扭摆舞
+edit.Whirlwind Dance	旋风舞
+edit.Para-Para	帕拉帕拉
+edit.Disco Fever	迪斯科狂热
+edit.Smartphone Fiddling	玩手机
+edit.Quick Dance	快舞
+edit.Dancing with Mic	拿麦克风跳舞
+edit.Stepping Dance	踏步舞
+edit.Sitting and Singing	坐着唱歌
+edit.Wriggly Dance	扭扭舞
+edit.Wiping Away Tears	擦眼泪
+edit.Walk and Look Back	边走边回头
+edit.Oops	哎呀
+edit.Gossip at Desk	桌边八卦
+edit.Leaning on Desk	靠着桌子
+edit.Looking Back	回头看
+edit.Affirming Tilt	歪头点头
+edit.Fluttery Dance	翩翩舞
+edit.Frolic	嬉闹
+edit.Stage Dance	舞台舞
+edit.Sneaky Filming	偷偷拍摄
+edit.Alluring Dance	诱惑之舞
+edit.Happy Tambourine	欢乐铃鼓
+edit.Maraca Performance	沙槌表演
+edit.Calisthenics	柔软体操
+edit.Cheerleading	加油打气
+edit.Dance Steps	舞步
+edit.Air Guitar	空气吉他
+edit.Air Keyboard	空气键盘
+edit.Boxercise	拳击有氧
+edit.Guitar	吉他
+edit.Bass	贝斯
+edit.Drums	鼓
+edit.Keyboard	键盘
+edit.Violin	小提琴
+edit.Mic Stand	麦克风架
+edit.None	无
+edit.Sakura Snow	樱花雨
+edit.Rain	雨
+edit.Snow	雪
+edit.Lightning	闪电
+edit.Fire	火焰
+edit.Feathers	羽毛
+edit.Fireworks	烟花
+edit.Hearts	爱心
+edit.Sparkles	闪亮
+edit.Lens Flare	镜头光晕
+edit.Beam of Light	光束
+edit.Dynamic Focus	集中线
+edit.Speed Lines	速度线
+edit.Fade Out	淡出
+edit.Fade In	淡入
+edit.Circular Black Fade Out	黑色圆圈
+edit.White Border	白框
+edit.Autumn Foliage	枫叶
+edit.Screen Filter	画面滤镜
+edit.Balls of Light	光球
+edit.Flower Petals	花瓣
+edit.Lightning Strike	落雷
+edit.Smoke	烟雾
+edit.Sparkler	手持烟花
+edit.Falling Shards	坠落碎片
+edit.Mysterious Aurora	神秘极光
+edit.Black Border	黑框
+edit.Dancing Embers	飞舞火星
+edit.Red Light	红光
+edit.Red Band	红色带
+edit.Shooting Stars	流星
+edit.Top/Bottom Letterboxing	上下黑边
+edit.Side Letterboxing	左右黑边
+edit.Film Grain	胶片颗粒
+edit.Violet Light	紫光
+edit.Drifting Clouds	流云
+edit.Explosion	爆炸
+edit.Static	雪花噪点
+edit.Rising Dust	扬起的尘土
+edit.Blown Dust	吹过的尘土
+edit.Bubbles	泡泡
+edit.Pink Miasma	粉色薄雾
+edit.Colored Smoke	彩色烟雾
+edit.Pink Motes	粉色微粒
+edit.Rising Particles	上升粒子
+edit.Heart Wipe	爱心转场
+edit.Color Flare	彩色光晕
+edit.Drifting Flare	流动光晕
+edit.Beam Flare	射线光晕
+edit.Spotlight	聚光灯
+edit.Sunbeams	太阳光芒
+edit.Flare and Ghosting	光晕与光环
+edit.Will-o'-Wisp	鬼火
+edit.Blue Light	蓝光
+edit.Flame Wipe	火焰转场
+edit.Black Square Fade Out	黑色方块
+edit.Black Door Wipe	黑色门
+edit.Black Shutter Wipe	黑色百叶窗
+edit.Black Diagonal Wipe	黑色斜线
+edit.Pink Heart Wipe	粉色爱心
+edit.Sandstorm	沙尘暴
+edit.Sparkle Snow	闪亮的雪
+edit.Drifting Rose Petals	飘舞玫瑰
+edit.Wafting White Petals	飘舞白花瓣
+edit.Black Feathers	黑色羽毛
+edit.Fireflies	萤火虫
+edit.Confetti	彩纸
+edit.It's Raining Yen	钞票雨
+edit.Coin Shower	硬币雨
+edit.Drifting Money	飘舞钞票
+edit.Drifting Cards	飘舞卡片
+edit.Heart Burst	爱心喷发
+edit.Normal	普通
+edit.Wink	眨眼
+edit.Perky Wink	俏皮眨眼
+edit.-.-	-.-
+edit.-o-	-o-
+edit.Arched Eyebrow	挑眉
+edit.Forced Smile	假笑
+edit.Discomfited	慌张
+edit.Swirly Eyes	漩涡眼
+edit.Open Hand	张开手
+edit.Closed Hand	握拳
+edit.Peace	胜利手势
+edit.Holding Leek	拿葱
+edit.Thumbs Up	竖起大拇指
+edit.Pointing	用手指
+edit.Natural	自然
+edit.Three Fingers Out	三根手指
+edit.Rock	石头
+edit.Paper	布
+edit.Finger Gun	手枪
+edit.Karate Chop	手刀
+edit.OK!	OK！
+edit.Hold	抓握
+edit.Fox	狐狸
+edit.Scoop	捧起
+edit.Spread	张开手指
+edit.Up	上
+edit.Slightly Up	稍微上
+edit.Down	下
+edit.Slightly Down	稍微下
+edit.Right	右
+edit.Slightly Right	稍微右
+edit.Left	左
+edit.Slightly Left	稍微左
+edit.Upper Right	右上
+edit.Slightly Upper Right	稍微右上
+edit.Upper Left	左上
+edit.Slightly Upper Left	稍微左上
+edit.Lower Right	右下
+edit.Slightly Lower Right	稍微右下
+edit.Lower Left	左下
+edit.Slightly Lower Left	稍微左下
+edit.Bangs	刘海
+edit.Nose	鼻子
+edit.Toward Camera	看镜头
+edit.Ah	啊
+edit.Ee	咿
+edit.Ooh	呜
+edit.Ay	欸
+edit.Oh	喔
+edit.Ahaha	哈哈哈
+edit.Hehe	嘿嘿
+edit.Ohh!	哦！
+edit.Amused	愉快
+edit.Wow!	哇！
+edit.Eesh!	恶！
+edit.Bwuhh?	什麽？
+edit.Nyohoho	呵呵呵
+edit.Mic	麦克风
+edit.Leek	葱
+edit.Frozen Tuna	冷冻金枪鱼
+edit.Ice Cream	冰激凌
+edit.Rod	手杖
+edit.Umbrella	雨伞
+edit.Magic Wand	魔法棒
+edit.Lollipop	棒棒糖
+edit.Hand Fan	团扇
+edit.Paintbrush	画笔
+edit.Frying Pan	平底锅
+edit.Ladle	汤勺
+edit.Winged Mic	翅膀话筒
+edit.Glowstick	萤光棒
+edit.Baton	指挥棒
+edit.Bouquet	花束
+edit.Bell	铃铛
+edit.Tambourine	铃鼓
+edit.Paper Fan	纸扇
+edit.Folding Fan	摺扇
+edit.Closed Fan	收起的摺扇
+edit.Video Mic	MV话筒
+edit.Plastic Bottle	塑料瓶
+edit.Juice Box	盒装果汁
+edit.Cell Phone	手机
+edit.Light Sword	光剑
+edit.Fish Bones	鱼骨头
+edit.Fun-Size Ice Cream	迷你冰激凌
+edit.Fun-Size Ice Cream Bar	迷你冰棍
+edit.Pom-Pom	彩球
+edit.Sunflower	向日葵
+edit.Rose	玫瑰
+edit.Maraca	沙槌
+edit.Megaphone	喊话筒
+edit.Heart Flashlight	爱心灯
+edit.Star Flashlight	星星灯
+edit.Flag	旗子
+edit.Disco Fan	迪斯科扇
+edit.Toy Hammer	玩具槌
+edit.Baguette	法棍
+edit.Mini-Flashlight	迷你手电筒
+edit.Announcer's Mic	播音话筒
+edit.Smartphone	智能手机
+edit.Bullhorn	扩音器
+edit.Schoolbag	书包
+edit.Spoon	勺子
+edit.Fork	叉子
+edit.Soda Can	罐装饮料
+edit.Drink Cup	饮料杯
+edit.Ice Cream Cup	杯装冰激凌
+edit.Guitar Pick	吉他拨片
+edit.Bass Pick	贝斯拨片
+edit.Drumstick	鼓棒
+edit.Pinwheel	风车
+edit.Teddy Bear	泰迪熊
+edit.White Cane	白手杖
+edit.Candy Bar Cell Phone	翻盖手机
+edit.Video Camera	摄像机
+edit.Miku Wand	初音手杖
+edit.Retro Video Camera	复古摄像机
+edit.Whisk	打蛋器
+edit.Small Lollipop	小棒棒糖
+edit.Rice Dumplings	团子
+edit.Cards	卡片
+edit.Apple	苹果
+edit.Milk	牛奶
+edit.Sunflower Bouquet	向日葵花束
+edit.Tulip Bouquet	郁金香花束
+edit.Daisy Bouquet	雏菊花束
+edit.Onigiri	饭团
+edit.Coffee Mug	咖啡杯
+edit.(Red Lights)	红灯
+edit.(Blue Lights)	蓝灯
+edit.(White Lights)	白灯
+edit.(Right)	右
+edit.(Left)	左
+edit.(Reverse)	反向
+edit.(Back)	向後
+edit.(Sideways)	侧面
+edit.(Forward)	向前
+edit.(Backward)	後退
+edit.(Female)	女
+edit.(Male)	男
+edit.(Up)	上
+edit.(Down)	下
+edit.(White)	白
+edit.(Black)	黑
+edit.(Right → Left)	右→左
+edit.(Left → Right)	左→右
+edit.(Top → Bottom)	上→下
+edit.(Bottom → Top)	下→上
+edit.(Center)	中央
+edit.(Small)	小
+edit.(Large)	大
+edit.(Red)	红
+edit.(Green)	绿
+edit.(Blue)	蓝
+edit.(Yellow)	黄
+edit.(Pink)	粉色
+edit.(Aqua)	水蓝
+edit.(Underfoot)	脚边
+edit.(Top and Bottom)	上下
+edit.(Left Diagonal)	左斜
+edit.(Centered)	置中
+edit.(Right Diagonal)	右斜
+edit.(Right/Closed)	右/闭
+edit.(Left/Closed)	左/闭
+edit.(Eyes Closed)	闭眼
+edit.(1 Finger)	1根
+edit.(2 Fingers)	2根
+edit.(Left Hand)	左手
+edit.(Right Hand)	右手
+edit.(Both Hands)	双手
+edit.(Open)	张开
+edit.(White/Red)	白/红
+edit.(Red/White)	红/白
+edit.(On)	开
+edit.(Off)	关
+edit.Determined	坚定
+edit.Pained	痛苦
+edit.Anguish	苦恼
+edit.Eager	期待
+edit.Wonder	惊叹
+edit.Alert	警觉
+edit.Perky	朝气
+edit.Prim	端庄
+edit.Gentle	温柔
+edit.Relaxed	放松
+edit.Too Bright	刺眼
+edit.Thoughtful	沉思
+edit.Worried	担心
+edit.Lonely	寂寞
+edit.Vacant	空洞
+edit.Calm	平静
+edit.Slight Smile	浅笑
+edit.Happy Grin	开心笑
+edit.Confident	自信
+edit.Weepy	泪汪汪
+edit.Surprised	惊讶
+edit.Serious Shock	超级震惊
+edit.Sidelong Glance	斜眼
+edit.Sexy	性感
+edit.Crying (><)	哭脸（><）
+edit.Crying (><) + Shock	哭脸（><） + 震惊
+edit.White-Eyed	翻白眼
+edit.White-Eyed + Shock	翻白眼 + 震惊
+edit.Turned Down	嘴角下垂
+edit.Turned Down (Slight)	嘴角下垂（轻微）
+edit.Grin	咧嘴笑
+edit.Smooch	亲亲
+edit.Toothy	露齿
+edit.Gritted Teeth	咬紧牙关
+edit.Chuckle	窃笑
+edit.Dumbstruck	目瞪口呆
+edit.Shouting	大喊
+edit.Scream	尖叫
+edit.Mumbling	喃喃自语
+edit.Big Smile	灿烂笑容
+edit.Kittyface	猫嘴
+edit.Neutral	普通

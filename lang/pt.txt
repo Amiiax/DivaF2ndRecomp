@@ -3579,3 +3579,577 @@ room.37469	Amigos do samba
 room.37482	Mexa-se no ritmo contagiante\ndo samba e deixe a batucada\nlevar você!
 room.37566	Cartola mágica (Tako Luka)
 room.37588	O que vai sair da cartola\nmágica? Um, dois, três...\nUma Tako Luka!
+edit.Editing Studio	Estúdio de edição
+edit.Circus Tent	Tenda de circo
+edit.Moonlit Ruins	Ruínas ao luar
+edit.Room with Sofa	Sala com sofá
+edit.Field	Campo
+edit.Desert	Deserto
+edit.School Rooftop	Terraço da escola
+edit.City Street	Rua da cidade
+edit.Sunset Riverbank	Margem ao pôr do sol
+edit.Daytime Riverbank	Margem de dia
+edit.Breezy Classroom	Sala de aula com brisa
+edit.Beach	Praia
+edit.Ice Field	Campo de gelo
+edit.Digital Highway	Rodovia digital
+edit.Ballroom	Salão de baile
+edit.Disco	Discoteca
+edit.Nightclub	Boate
+edit.Science Zone	Zona científica
+edit.Ruined Tower	Torre em ruínas
+edit.World Tour	Volta ao mundo
+edit.Triangular Stage	Palco triangular
+edit.Coastal Railway	Ferrovia costeira
+edit.Music Box Castle	Castelo caixa de música
+edit.Studio Apartment	Quitinete
+edit.Pastel Stage	Palco pastel
+edit.Podium	Pódio
+edit.MMO Stage	Palco MMO
+edit.Festival Stage	Palco de festival
+edit.Stage on Fire	Palco em chamas
+edit.Pop Room	Quarto pop
+edit.Evening Sea Stage	Palco do mar à noite
+edit.Christmas in the Park	Natal no parque
+edit.Music Factory	Fábrica de música
+edit.Poolside Resort	Resort com piscina
+edit.Desktop	Área de trabalho
+edit.Neon Stage	Palco neon
+edit.Forgotten Promise	Promessa esquecida
+edit.Futuristic Stage	Palco futurista
+edit.Pixel World	Mundo de pixels
+edit.Live Arena	Arena de shows
+edit.Stained-Glass Church	Igreja com vitrais
+edit.Outer Space	Espaço sideral
+edit.Veggie Stage	Palco dos vegetais
+edit.Church	Igreja
+edit.Church (Ruins)	Igreja (em ruínas)
+edit.School Fair Stage	Festa da escola
+edit.Roadside Stage	Palco na estrada
+edit.Street Stage	Palco de rua
+edit.Concert Hall	Casa de concertos
+edit.☆ Stage	Palco ☆
+edit.Lemongrass	Capim-limão
+edit.Keyboard Stage	Palco teclado
+edit.Laser Stage	Palco laser
+edit.Butterfly Stage	Palco das borboletas
+edit.Live in Concert	Show ao vivo
+edit.Screen Stage	Palco com telões
+edit.Satellite Stage	Palco satélite
+edit.Nature Stage	Palco na natureza
+edit.Tropical Beach	Praia tropical
+edit.Field of Instruments	Campo de instrumentos
+edit.Garden	Jardim
+edit.Hilltop House (Day)	Casa na colina (dia)
+edit.Hilltop House (Night)	Casa na colina (noite)
+edit.Bend in the Road	Curva da estrada
+edit.Classroom	Sala de aula
+edit.Music Room	Sala de música
+edit.Retro Candy Shop	Loja de doces retrô
+edit.Colony Steps	Escadaria da colônia
+edit.Clocktower	Torre do relógio
+edit.Underground Stage	Palco subterrâneo
+edit.At Home	Em casa
+edit.Pink Room	Quarto rosa
+edit.Control Room	Sala de controle
+edit.Japanese Garden	Jardim japonês
+edit.Japanese Stage	Palco japonês
+edit.Japanese Palace	Palácio japonês
+edit.Japanese Sitting Room	Sala japonesa
+edit.Fantasy Highway	Rodovia de fantasia
+edit.Nighttime Highway	Rodovia à noite
+edit.Futuretown	Cidade do futuro
+edit.Giant Streetlights	Postes gigantes
+edit.Cyberspace	Ciberespaço
+edit.Nightime Street Curb	Calçada à noite
+edit.Otorii Stage	Palco do grande torii
+edit.Planetarium	Planetário
+edit.Underpass	Passagem subterrânea
+edit.White Room	Quarto branco
+edit.Rin-Lover's Room	Quarto de um fã da Rin
+edit.Violet Room	Quarto violeta
+edit.Amidst the Grass	Entre a relva
+edit.Park Steps	Escadaria do parque
+edit.First Aid Stage	Palco primeiros socorros
+edit.Heart Stage	Palco dos corações
+edit.Railway Car	Vagão de trem
+edit.Central Control Room	Sala de controle central
+edit.Space Station	Estação espacial
+edit.Ocean Blue Stage	Palco azul oceano
+edit.Throne Room	Sala do trono
+edit.Retro Gaming Bridge	Ponte retrô
+edit.Dome Arena Stage	Palco da cúpula
+edit.Lover Stage (Front Side)	Palco Lover (lado A)
+edit.Lover Stage (Flip Side)	Palco Lover (lado B)
+edit.Clocktower Interior	Dentro do relógio
+edit.Desolate Monument	Monumento desolado
+edit.Ancient Ruins	Ruínas antigas
+edit.Torii Pathway	Caminho de torii
+edit.Old Tatami Room	Velha sala de tatame
+edit.Birdcage	Gaiola
+edit.Electroscape	Eletropaisagem
+edit.Cherry Blossom Pathway	Alameda de cerejeiras
+edit.Summer Sky Crosswalk	Faixa sob o céu de verão
+edit.Nighttime Catwalk Stage	Passarela noturna
+edit.Corridor Intersection	Cruzamento de corredores
+edit.Apartment with Flowers	Apartamento com flores
+edit.Clockwork Gear Stage	Palco de engrenagens
+edit.Lovely Plaza Stage	Praça encantadora
+edit.Cyber Blue Dome	Cúpula ciberazul
+edit.Verdant Park	Parque verdejante
+edit.Office	Escritório
+edit.Atrium	Átrio
+edit.Field at Night	Campo à noite
+edit.Fenced-Off Wasteland	Terreno baldio cercado
+edit.Schoolyard Stage	Palco no pátio
+edit.School Walkway	Passagem da escola
+edit.Blast Furnace	Alto-forno
+edit.Dilapidated Room	Quarto em ruínas
+edit.Lunar Garden	Jardim lunar
+edit.Snowy Field	Campo nevado
+edit.Casino	Cassino
+edit.Bedroom	Quarto
+edit.Suspension Bridge	Ponte suspensa
+edit.Black Background	Fundo preto
+edit.White Background	Fundo branco
+edit.Red Background	Fundo vermelho
+edit.Green Background	Fundo verde
+edit.Blue Background	Fundo azul
+edit.Yellow Background	Fundo amarelo
+edit.Pink Background	Fundo rosa
+edit.Aqua Background	Fundo turquesa
+edit.Pale Red Background	Fundo vermelho claro
+edit.Pale Green Background	Fundo verde claro
+edit.Pale Blue Background	Fundo azul claro
+edit.Pale Yellow Background	Fundo amarelo claro
+edit.Pale Pink Background	Fundo rosa claro
+edit.Pale Aqua Background	Fundo turquesa claro
+edit.Idling	Em repouso
+edit.Normal Walk	Andar normal
+edit.Swagger	Andar marrento
+edit.Rhythmic Walk	Andar ritmado
+edit.High-Step	Passo alto
+edit.Sultry Walk	Andar sensual
+edit.Normal Run	Corrida normal
+edit.Airplane Run	Corrida de avião
+edit.Sneaky Run	Corrida furtiva
+edit.Over Here!	Por aqui!
+edit.What Do I Do?	O que eu faço?
+edit.Waving Hands	Aceno com as mãos
+edit.Conducting	Reger orquestra
+edit.Skipping	Saltitar
+edit.Air Crawl	Nadar no ar
+edit.Go! Go! Go!	Vai! Vai! Vai!
+edit.Rabbit Ear Dance	Dança do coelho
+edit.Interpretive Dance	Dança expressiva
+edit.Cossack Dance	Dança cossaca
+edit.Springy Dance	Dança elástica
+edit.Jumping Dance	Dança saltada
+edit.Tap Dance	Sapateado
+edit.Hip-Sway	Rebolado
+edit.Hula Dance	Hula
+edit.Happy Dance	Dança alegre
+edit.Monkey Dance	Dança do macaco
+edit.One-Two Step	Passo um-dois
+edit.Sway	Balanço
+edit.One-Arm Counterclockwise Spin	Giro à esquerda, um braço
+edit.Two-Arm Clockwise Spin	Giro à direita, dois braços
+edit.Greeting	Saudação
+edit.Ballad	Balada
+edit.Rhythm	Ritmo
+edit.Upper-Body Loop	Ciclo do tronco
+edit.Looping Motion	Movimento em ciclo
+edit.Holding Mic	Com microfone
+edit.Ballet	Balé
+edit.Long Dance	Dança longa
+edit.Boy Band Dance	Dança de boy band
+edit.Breakdance	Breakdance
+edit.Superstar Dance	Dança de superstar
+edit.Star Idol Dance	Dança de idol
+edit.TechPara	TechPara
+edit.Cheer Squad	Líderes de torcida
+edit.Forward Punches	Socos à frente
+edit.Original Dance	Dança original
+edit.Masculine Walk	Andar masculino
+edit.Flamenco	Flamenco
+edit.Awa Odori	Awa Odori
+edit.Obon Dance	Dança Obon
+edit.Comedic Dance	Dança cômica
+edit.Signature Pose	Pose característica
+edit.Performance	Apresentação
+edit.Stick Wave	Agitar o bastão
+edit.Stick Twirl	Girar o bastão
+edit.Fan Dance	Dança do leque
+edit.Diagonal Sword Slash	Corte diagonal
+edit.Horizontal Sword Slash	Corte horizontal
+edit.Nod	Aceno de cabeça
+edit.Bow	Reverência
+edit.Happy	Alegre
+edit.Angry	Raiva
+edit.Sad	Tristeza
+edit.Joy	Alegria
+edit.Surprise	Surpresa
+edit.Laughter	Risada
+edit.Troubled	Embaraço
+edit.Phone Call	Telefonema
+edit.Present	Presente
+edit.No Way!	De jeito nenhum!
+edit.Sword Fight	Duelo de espadas
+edit.Pop Star Dance	Dança de pop star
+edit.Refusal	Recusa
+edit.Shoved	Empurrão
+edit.Moving and Singing	Cantar em movimento
+edit.Rendezvous	Encontro
+edit.Seated	Sentado
+edit.Robot Dance	Dança do robô
+edit.Oklahoma Mixer	Oklahoma Mixer
+edit.Twirling Dance	Dança rodopiante
+edit.Grandiose Greeting	Grande reverência
+edit.Sitting on the Ground	Sentar no chão
+edit.Stage Greeting	Saudação no palco
+edit.Maraca Shuffle	Dança das maracas
+edit.Pump Up the Crowd	Animar a plateia
+edit.Semaphore	Semáforo
+edit.Floating	Flutuar
+edit.Flashlight	Lanterna
+edit.Grand Maestro	Grande maestro
+edit.Secret	Segredo
+edit.Hug	Abraço
+edit.Tuckered Out	Exausto
+edit.Sitting and Thinking	Sentado e pensativo
+edit.Sitting and Dozing	Sentado e sonolento
+edit.Two-Arm Counterclockwise Spin	Giro à esquerda, dois braços
+edit.Exercise	Exercício
+edit.Macho Pose	Pose musculosa
+edit.Haka	Haka
+edit.Patty Cake	Jogo de palmas
+edit.Hand-Holding Twirl	Giro de mãos dadas
+edit.Pose Collection	Série de poses
+edit.Hop-Step Dance	Dança hop-step
+edit.Twisty Dance	Dança ondulante
+edit.Whirlwind Dance	Dança redemoinho
+edit.Para-Para	Para-Para
+edit.Disco Fever	Febre disco
+edit.Smartphone Fiddling	No smartphone
+edit.Quick Dance	Dança rápida
+edit.Dancing with Mic	Dança com microfone
+edit.Stepping Dance	Dança de passinhos
+edit.Sitting and Singing	Cantar sentado
+edit.Wriggly Dance	Dança serpenteante
+edit.Wiping Away Tears	Enxugar as lágrimas
+edit.Walk and Look Back	Andar e olhar para trás
+edit.Oops	Opa
+edit.Gossip at Desk	Papo na carteira
+edit.Leaning on Desk	Apoio na carteira
+edit.Looking Back	Olhar para trás
+edit.Affirming Tilt	Sim com a cabeça
+edit.Fluttery Dance	Dança esvoaçante
+edit.Frolic	Travessura
+edit.Stage Dance	Dança no palco
+edit.Sneaky Filming	Filmar escondido
+edit.Alluring Dance	Dança sedutora
+edit.Happy Tambourine	Pandeiro alegre
+edit.Maraca Performance	Show de maracas
+edit.Calisthenics	Ginástica
+edit.Cheerleading	Torcida
+edit.Dance Steps	Passos de dança
+edit.Air Guitar	Guitarra imaginária
+edit.Air Keyboard	Teclado imaginário
+edit.Boxercise	Boxe fitness
+edit.Guitar	Guitarra
+edit.Bass	Baixo
+edit.Drums	Bateria
+edit.Keyboard	Teclado
+edit.Violin	Violino
+edit.Mic Stand	Pedestal de microfone
+edit.None	Nenhum
+edit.Sakura Snow	Chuva de sakura
+edit.Rain	Chuva
+edit.Snow	Neve
+edit.Lightning	Relâmpagos
+edit.Fire	Fogo
+edit.Feathers	Penas
+edit.Fireworks	Fogos de artifício
+edit.Hearts	Corações
+edit.Sparkles	Brilhos
+edit.Lens Flare	Reflexo de lente
+edit.Beam of Light	Raio de luz
+edit.Dynamic Focus	Linhas de foco
+edit.Speed Lines	Linhas de velocidade
+edit.Fade Out	Fade-out
+edit.Fade In	Fade-in
+edit.Circular Black Fade Out	Círculo preto
+edit.White Border	Borda branca
+edit.Autumn Foliage	Folhas de outono
+edit.Screen Filter	Filtro de tela
+edit.Balls of Light	Bolas de luz
+edit.Flower Petals	Pétalas
+edit.Lightning Strike	Queda de raio
+edit.Smoke	Fumaça
+edit.Sparkler	Estrelinha
+edit.Falling Shards	Estilhaços caindo
+edit.Mysterious Aurora	Aurora misteriosa
+edit.Black Border	Borda preta
+edit.Dancing Embers	Brasas dançantes
+edit.Red Light	Luz vermelha
+edit.Red Band	Faixa vermelha
+edit.Shooting Stars	Estrelas cadentes
+edit.Top/Bottom Letterboxing	Barras acima/abaixo
+edit.Side Letterboxing	Barras laterais
+edit.Film Grain	Granulação
+edit.Violet Light	Luz violeta
+edit.Drifting Clouds	Nuvens à deriva
+edit.Explosion	Explosão
+edit.Static	Estática
+edit.Rising Dust	Poeira subindo
+edit.Blown Dust	Poeira ao vento
+edit.Bubbles	Bolhas
+edit.Pink Miasma	Névoa rosa
+edit.Colored Smoke	Fumaça colorida
+edit.Pink Motes	Partículas rosas
+edit.Rising Particles	Partículas subindo
+edit.Heart Wipe	Cortina de coração
+edit.Color Flare	Reflexo colorido
+edit.Drifting Flare	Reflexo móvel
+edit.Beam Flare	Reflexo em feixe
+edit.Spotlight	Holofote
+edit.Sunbeams	Raios de sol
+edit.Flare and Ghosting	Reflexo e halo
+edit.Will-o'-Wisp	Fogo-fátuo
+edit.Blue Light	Luz azul
+edit.Flame Wipe	Cortina de chamas
+edit.Black Square Fade Out	Quadrado preto
+edit.Black Door Wipe	Cortina porta
+edit.Black Shutter Wipe	Cortina persiana
+edit.Black Diagonal Wipe	Cortina diagonal
+edit.Pink Heart Wipe	Coração rosa
+edit.Sandstorm	Tempestade de areia
+edit.Sparkle Snow	Neve brilhante
+edit.Drifting Rose Petals	Pétalas de rosa
+edit.Wafting White Petals	Pétalas brancas
+edit.Black Feathers	Penas pretas
+edit.Fireflies	Vaga-lumes
+edit.Confetti	Confete
+edit.It's Raining Yen	Chuva de ienes
+edit.Coin Shower	Chuva de moedas
+edit.Drifting Money	Notas ao vento
+edit.Drifting Cards	Cartas ao vento
+edit.Heart Burst	Rajada de corações
+edit.Normal	Normal
+edit.Wink	Piscadela
+edit.Perky Wink	Piscadela animada
+edit.-.-	-.-
+edit.-o-	-o-
+edit.Arched Eyebrow	Sobrancelha alta
+edit.Forced Smile	Sorriso forçado
+edit.Discomfited	Desconcerto
+edit.Swirly Eyes	Olhos em espiral
+edit.Open Hand	Mão aberta
+edit.Closed Hand	Punho
+edit.Peace	Paz
+edit.Holding Leek	Com alho-poró
+edit.Thumbs Up	Polegar para cima
+edit.Pointing	Apontar
+edit.Natural	Natural
+edit.Three Fingers Out	Três dedos
+edit.Rock	Pedra
+edit.Paper	Papel
+edit.Finger Gun	Pistola
+edit.Karate Chop	Golpe de caratê
+edit.OK!	OK!
+edit.Hold	Segurar
+edit.Fox	Raposa
+edit.Scoop	Concha
+edit.Spread	Aberta
+edit.Up	Cima
+edit.Slightly Up	Pouco acima
+edit.Down	Baixo
+edit.Slightly Down	Pouco abaixo
+edit.Right	Direita
+edit.Slightly Right	Pouco à direita
+edit.Left	Esquerda
+edit.Slightly Left	Pouco à esquerda
+edit.Upper Right	Acima à direita
+edit.Slightly Upper Right	Pouco acima à direita
+edit.Upper Left	Acima à esquerda
+edit.Slightly Upper Left	Pouco acima à esquerda
+edit.Lower Right	Abaixo à direita
+edit.Slightly Lower Right	Pouco abaixo à direita
+edit.Lower Left	Abaixo à esquerda
+edit.Slightly Lower Left	Pouco abaixo à esquerda
+edit.Bangs	Franja
+edit.Nose	Nariz
+edit.Toward Camera	Para a câmera
+edit.Ah	A
+edit.Ee	I
+edit.Ooh	U
+edit.Ay	E
+edit.Oh	O
+edit.Ahaha	Hahaha
+edit.Hehe	Hehe
+edit.Ohh!	Oh!
+edit.Amused	Diversão
+edit.Wow!	Uau!
+edit.Eesh!	Eca!
+edit.Bwuhh?	Hãã?
+edit.Nyohoho	Ho ho ho
+edit.Mic	Microfone
+edit.Leek	Alho-poró
+edit.Frozen Tuna	Atum congelado
+edit.Ice Cream	Sorvete
+edit.Rod	Bengala
+edit.Umbrella	Guarda-chuva
+edit.Magic Wand	Varinha mágica
+edit.Lollipop	Pirulito
+edit.Hand Fan	Leque redondo
+edit.Paintbrush	Pincel
+edit.Frying Pan	Frigideira
+edit.Ladle	Concha
+edit.Winged Mic	Microfone alado
+edit.Glowstick	Bastão luminoso
+edit.Baton	Bastão
+edit.Bouquet	Buquê
+edit.Bell	Sininho
+edit.Tambourine	Pandeiro
+edit.Paper Fan	Leque de papel
+edit.Folding Fan	Leque dobrável
+edit.Closed Fan	Leque fechado
+edit.Video Mic	Microfone do vídeo
+edit.Plastic Bottle	Garrafa plástica
+edit.Juice Box	Suco de caixinha
+edit.Cell Phone	Celular
+edit.Light Sword	Sabre de luz
+edit.Fish Bones	Espinha de peixe
+edit.Fun-Size Ice Cream	Mini sorvete
+edit.Fun-Size Ice Cream Bar	Mini picolé
+edit.Pom-Pom	Pompom
+edit.Sunflower	Girassol
+edit.Rose	Rosa
+edit.Maraca	Maraca
+edit.Megaphone	Megafone
+edit.Heart Flashlight	Lanterna coração
+edit.Star Flashlight	Lanterna estrela
+edit.Flag	Bandeira
+edit.Disco Fan	Leque disco
+edit.Toy Hammer	Martelo de brinquedo
+edit.Baguette	Baguete
+edit.Mini-Flashlight	Mini lanterna
+edit.Announcer's Mic	Microfone de locutor
+edit.Smartphone	Smartphone
+edit.Bullhorn	Alto-falante
+edit.Schoolbag	Mochila
+edit.Spoon	Colher
+edit.Fork	Garfo
+edit.Soda Can	Lata
+edit.Drink Cup	Copo
+edit.Ice Cream Cup	Pote de sorvete
+edit.Guitar Pick	Palheta de guitarra
+edit.Bass Pick	Palheta de baixo
+edit.Drumstick	Baqueta
+edit.Pinwheel	Cata-vento
+edit.Teddy Bear	Urso de pelúcia
+edit.White Cane	Bengala branca
+edit.Candy Bar Cell Phone	Celular antigo
+edit.Video Camera	Filmadora
+edit.Miku Wand	Varinha da Miku
+edit.Retro Video Camera	Filmadora retrô
+edit.Whisk	Batedor
+edit.Small Lollipop	Pirulito pequeno
+edit.Rice Dumplings	Dango
+edit.Cards	Cartas
+edit.Apple	Maçã
+edit.Milk	Leite
+edit.Sunflower Bouquet	Buquê de girassóis
+edit.Tulip Bouquet	Buquê de tulipas
+edit.Daisy Bouquet	Buquê de margaridas
+edit.Onigiri	Onigiri
+edit.Coffee Mug	Caneca de café
+edit.(Red Lights)	luzes vermelhas
+edit.(Blue Lights)	luzes azuis
+edit.(White Lights)	luzes brancas
+edit.(Right)	direita
+edit.(Left)	esquerda
+edit.(Reverse)	inverso
+edit.(Back)	trás
+edit.(Sideways)	lado
+edit.(Forward)	frente
+edit.(Backward)	trás
+edit.(Female)	mulher
+edit.(Male)	homem
+edit.(Up)	cima
+edit.(Down)	baixo
+edit.(White)	branco
+edit.(Black)	preto
+edit.(Right → Left)	dir. → esq.
+edit.(Left → Right)	esq. → dir.
+edit.(Top → Bottom)	cima → baixo
+edit.(Bottom → Top)	baixo → cima
+edit.(Center)	centro
+edit.(Small)	pequeno
+edit.(Large)	grande
+edit.(Red)	vermelho
+edit.(Green)	verde
+edit.(Blue)	azul
+edit.(Yellow)	amarelo
+edit.(Pink)	rosa
+edit.(Aqua)	turquesa
+edit.(Underfoot)	aos pés
+edit.(Top and Bottom)	acima e abaixo
+edit.(Left Diagonal)	diagonal esq.
+edit.(Centered)	centralizado
+edit.(Right Diagonal)	diagonal dir.
+edit.(Right/Closed)	dir./fechado
+edit.(Left/Closed)	esq./fechado
+edit.(Eyes Closed)	olhos fechados
+edit.(1 Finger)	1 dedo
+edit.(2 Fingers)	2 dedos
+edit.(Left Hand)	mão esquerda
+edit.(Right Hand)	mão direita
+edit.(Both Hands)	ambas as mãos
+edit.(Open)	aberto
+edit.(White/Red)	branca/verm.
+edit.(Red/White)	verm./branca
+edit.(On)	acesa
+edit.(Off)	apagada
+edit.Determined	Determinação
+edit.Pained	Dor
+edit.Anguish	Angústia
+edit.Eager	Entusiasmo
+edit.Wonder	Deslumbre
+edit.Alert	Alerta
+edit.Perky	Animação
+edit.Prim	Comportamento
+edit.Gentle	Ternura
+edit.Relaxed	Relaxamento
+edit.Too Bright	Luz forte
+edit.Thoughtful	Reflexão
+edit.Worried	Preocupação
+edit.Lonely	Solidão
+edit.Vacant	Olhar vago
+edit.Calm	Calma
+edit.Slight Smile	Sorriso leve
+edit.Happy Grin	Sorriso feliz
+edit.Confident	Confiança
+edit.Weepy	Choroso
+edit.Surprised	Surpresa
+edit.Serious Shock	Choque total
+edit.Sidelong Glance	Olhar de lado
+edit.Sexy	Sexy
+edit.Crying (><)	Choro (><)
+edit.Crying (><) + Shock	Choro (><) + choque
+edit.White-Eyed	Olhos brancos
+edit.White-Eyed + Shock	Olhos brancos + choque
+edit.Turned Down	Para baixo
+edit.Turned Down (Slight)	Para baixo (leve)
+edit.Grin	Sorriso aberto
+edit.Smooch	Beijinho
+edit.Toothy	Dentes à mostra
+edit.Gritted Teeth	Dentes cerrados
+edit.Chuckle	Risadinha
+edit.Dumbstruck	Boquiaberto
+edit.Shouting	Gritar
+edit.Scream	Berro
+edit.Mumbling	Resmungar
+edit.Big Smile	Sorrisão
+edit.Kittyface	Boca de gato
+edit.Neutral	Neutra

@@ -331,6 +331,70 @@ bool translate_room(std::vector<uint8_t>& file, const char* txt, size_t len)
     return !moved.empty();
 }
 
+/* The Edit mode's names (edit_db.edt): scenes, motions, effects, faces, objects.
+ * EDDB: 16 tables (offset from 0x40, count) at 0x40, of records that start with
+ * the name. "Fan Dance 2", "Leek (Left Hand)": the lines "edit.<English>" give
+ * the name, and "edit.(Left Hand)" what is between brackets. */
+bool translate_edit(std::vector<uint8_t>& file, const char* txt, size_t len)
+{
+    std::map<std::string, std::string> tr;
+    for (size_t a = 0; a < len;) {
+        size_t b = a;
+        while (b < len && txt[b] != '\n') b++;
+        std::string line(txt + a, b - a);
+        a = b + 1;
+        if (!line.empty() && line.back() == '\r') line.pop_back();
+        const size_t tab = line.find('\t');
+        if (!line.compare(0, 5, "edit.") && tab != std::string::npos) tr[line.substr(5, tab - 5)] = line.substr(tab + 1);
+    }
+    if (tr.empty()) return true;
+    if (file.size() < 32 || memcmp(file.data(), "DIVAFILE", 8)) return false;
+    const uint32_t plain = le32(&file[12]);
+    std::vector<uint8_t> d(file.begin() + 16, file.end());
+    if (!aes_ecb(d, false) || plain > d.size() || plain < 0xC0 || memcmp(d.data(), "EDDB", 4)) return false;
+    auto name = [&tr](std::string s) -> std::string {
+        auto t = tr.find(s);
+        if (t != tr.end()) return t->second;
+        std::string more;
+        const size_t o = s.rfind(" (");
+        if (o != std::string::npos && s.back() == ')') {
+            for (size_t a = o + 2; a < s.size();) {
+                size_t b = s.find(", ", a);
+                if (b == std::string::npos) b = s.size() - 1;
+                t = tr.find("(" + s.substr(a, b - a) + ")");
+                if (t == tr.end()) return "";
+                more += (more.empty() ? " (" : ", ") + t->second;
+                a = b + (b + 1 == s.size() ? 1 : 2);
+            }
+            more += ")";
+            s.resize(o);
+            while (!s.empty() && s.back() == ' ') s.pop_back();
+        }
+        const size_t n = s.find_last_not_of("0123456789");   /* a number, or the letter of a series */
+        const size_t cut = n != std::string::npos && n + 1 < s.size() ? n : s.size() > 2 && s[s.size() - 2] == ' ' ? s.size() - 2 : s.size();
+        t = tr.find(s.substr(0, cut));
+        return t == tr.end() ? "" : t->second + s.substr(cut) + more;
+    };
+    static const struct { uint32_t size, cap; } kRec[16] = { { 80, 48 }, { 80, 48 }, { 216, 48 }, { 216, 48 }, { 216, 48 },
+        { 216, 48 }, { 216, 48 }, { 216, 48 }, { 216, 48 }, { 56, 0 }, { 64, 40 }, { 48, 36 }, { 48, 32 }, { 48, 32 }, { 48, 32 }, { 96, 48 } };
+    int done = 0;
+    for (int t = 0; t < 16; t++) {
+        const uint32_t at = 0x40 + le32(&d[0x40 + 8 * t]), count = le32(&d[0x44 + 8 * t]);
+        if (at + (uint64_t)count * kRec[t].size > plain) return false;
+        for (uint32_t i = 0; i < count; i++) {
+            char* rec = (char*)&d[at + i * kRec[t].size];
+            const std::string s = name(std::string(rec, strnlen(rec, kRec[t].cap)));
+            if (s.empty() || s.size() >= kRec[t].cap) continue;      /* no room: in English */
+            memset(rec, 0, kRec[t].cap);
+            memcpy(rec, s.data(), s.size());
+            done++;
+        }
+    }
+    if (!aes_ecb(d, true)) return false;
+    std::copy(d.begin(), d.end(), file.begin() + 16);
+    return done > 0;
+}
+
 extern "C" char* stbi_zlib_decode_noheader_malloc(const char* buffer, int len, int* outlen);
 
 /* A FARC of the game (AES-ECB with the key "project_diva.bin", then gzip) and
@@ -713,6 +777,7 @@ extern "C" void diva_mods_init(const char* root, const char* rom)
         std::vector<LangFile> kFiles = {
             { "str_array_en.str", translate_strings },   /* menus */
             { "diva_room_db.rmrs", translate_room },     /* DIVA Room: objects, themes, events */
+            { "edit_db.edt", translate_edit },           /* Edit mode: scenes, motions, effects, objects */
             { "gm_module_tbl.farc", translate_names },   /* module names */
             { "gm_customize_item_tbl.farc", translate_names },
             { "gm_customize_skin_tbl.farc", translate_names },

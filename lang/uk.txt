@@ -3575,3 +3575,577 @@ room.37469	Друзі самби
 room.37482	Рухайся в запальному ритмі, і\nхай барабани ведуть тебе!
 room.37566	Капелюх (Тако Лука)
 room.37588	Що ховає чарівний капелюх?\nРаз, два, три...!\nТако Лука!
+edit.Editing Studio	Студія
+edit.Circus Tent	Цирк шапіто
+edit.Moonlit Ruins	Руїни під місяцем
+edit.Room with Sofa	Кімната з диваном
+edit.Field	Поле
+edit.Desert	Пустеля
+edit.School Rooftop	Дах школи
+edit.City Street	Вулиця міста
+edit.Sunset Riverbank	Берег на заході
+edit.Daytime Riverbank	Берег удень
+edit.Breezy Classroom	Клас із вітерцем
+edit.Beach	Пляж
+edit.Ice Field	Крижане поле
+edit.Digital Highway	Цифрове шосе
+edit.Ballroom	Бальна зала
+edit.Disco	Диско
+edit.Nightclub	Нічний клуб
+edit.Science Zone	Наукова зона
+edit.Ruined Tower	Зруйнована вежа
+edit.World Tour	Навколосвітня
+edit.Triangular Stage	Трикутна сцена
+edit.Coastal Railway	Берегова колія
+edit.Music Box Castle	Замок-скринька
+edit.Studio Apartment	Квартира-студія
+edit.Pastel Stage	Пастельна сцена
+edit.Podium	Подіум
+edit.MMO Stage	Сцена MMO
+edit.Festival Stage	Сцена фестивалю
+edit.Stage on Fire	Сцена у вогні
+edit.Pop Room	Поп-кімната
+edit.Evening Sea Stage	Сцена біля моря
+edit.Christmas in the Park	Різдво в парку
+edit.Music Factory	Фабрика музики
+edit.Poolside Resort	Готель із басейном
+edit.Desktop	Робочий стіл
+edit.Neon Stage	Неонова сцена
+edit.Forgotten Promise	Забута обіцянка
+edit.Futuristic Stage	Сцена майбутнього
+edit.Pixel World	Піксельний світ
+edit.Live Arena	Концертна арена
+edit.Stained-Glass Church	Церква з вітражами
+edit.Outer Space	Космос
+edit.Veggie Stage	Овочева сцена
+edit.Church	Церква
+edit.Church (Ruins)	Церква (руїни)
+edit.School Fair Stage	Шкільний фестиваль
+edit.Roadside Stage	Сцена край дороги
+edit.Street Stage	Вулична сцена
+edit.Concert Hall	Концертна зала
+edit.☆ Stage	Сцена ☆
+edit.Lemongrass	Лемонграс
+edit.Keyboard Stage	Сцена-клавіатура
+edit.Laser Stage	Лазерна сцена
+edit.Butterfly Stage	Сцена з метеликами
+edit.Live in Concert	Живий концерт
+edit.Screen Stage	Сцена з екранами
+edit.Satellite Stage	Сцена-супутник
+edit.Nature Stage	Сцена на природі
+edit.Tropical Beach	Тропічний пляж
+edit.Field of Instruments	Поле інструментів
+edit.Garden	Сад
+edit.Hilltop House (Day)	Дім на пагорбі (день)
+edit.Hilltop House (Night)	Дім на пагорбі (ніч)
+edit.Bend in the Road	Вигин дороги
+edit.Classroom	Клас
+edit.Music Room	Кабінет музики
+edit.Retro Candy Shop	Ретро-кондитерська
+edit.Colony Steps	Сходи колонії
+edit.Clocktower	Годинникова вежа
+edit.Underground Stage	Підземна сцена
+edit.At Home	Удома
+edit.Pink Room	Рожева кімната
+edit.Control Room	Пульт керування
+edit.Japanese Garden	Японський сад
+edit.Japanese Stage	Японська сцена
+edit.Japanese Palace	Японський палац
+edit.Japanese Sitting Room	Японська вітальня
+edit.Fantasy Highway	Казкове шосе
+edit.Nighttime Highway	Нічне шосе
+edit.Futuretown	Місто майбутнього
+edit.Giant Streetlights	Велетенські ліхтарі
+edit.Cyberspace	Кіберпростір
+edit.Nightime Street Curb	Нічний тротуар
+edit.Otorii Stage	Сцена з торії
+edit.Planetarium	Планетарій
+edit.Underpass	Підземний перехід
+edit.White Room	Біла кімната
+edit.Rin-Lover's Room	Кімната фаната Рін
+edit.Violet Room	Бузкова кімната
+edit.Amidst the Grass	Серед трави
+edit.Park Steps	Сходи в парку
+edit.First Aid Stage	Сцена медпункту
+edit.Heart Stage	Сцена сердець
+edit.Railway Car	Вагон
+edit.Central Control Room	Центр керування
+edit.Space Station	Космостанція
+edit.Ocean Blue Stage	Сцена океану
+edit.Throne Room	Тронна зала
+edit.Retro Gaming Bridge	Ретро-міст
+edit.Dome Arena Stage	Сцена під куполом
+edit.Lover Stage (Front Side)	Сцена Lover (стор. A)
+edit.Lover Stage (Flip Side)	Сцена Lover (стор. B)
+edit.Clocktower Interior	Усередині годинника
+edit.Desolate Monument	Самотній монумент
+edit.Ancient Ruins	Стародавні руїни
+edit.Torii Pathway	Алея торії
+edit.Old Tatami Room	Стара кімната
+edit.Birdcage	Пташина клітка
+edit.Electroscape	Електропейзаж
+edit.Cherry Blossom Pathway	Алея сакури
+edit.Summer Sky Crosswalk	Літнє перехрестя
+edit.Nighttime Catwalk Stage	Нічний поміст
+edit.Corridor Intersection	Розвилка коридорів
+edit.Apartment with Flowers	Квартира з квітами
+edit.Clockwork Gear Stage	Сцена шестерень
+edit.Lovely Plaza Stage	Мила площа
+edit.Cyber Blue Dome	Кіберкупол
+edit.Verdant Park	Зелений парк
+edit.Office	Офіс
+edit.Atrium	Атріум
+edit.Field at Night	Поле вночі
+edit.Fenced-Off Wasteland	Пустир за парканом
+edit.Schoolyard Stage	Сцена на подвір'ї
+edit.School Walkway	Шкільний перехід
+edit.Blast Furnace	Доменна піч
+edit.Dilapidated Room	Стара руїна
+edit.Lunar Garden	Місячний сад
+edit.Snowy Field	Засніжене поле
+edit.Casino	Казино
+edit.Bedroom	Спальня
+edit.Suspension Bridge	Підвісний міст
+edit.Black Background	Чорне тло
+edit.White Background	Біле тло
+edit.Red Background	Червоне тло
+edit.Green Background	Зелене тло
+edit.Blue Background	Синє тло
+edit.Yellow Background	Жовте тло
+edit.Pink Background	Рожеве тло
+edit.Aqua Background	Бірюзове тло
+edit.Pale Red Background	Блідо-червоне тло
+edit.Pale Green Background	Блідо-зелене тло
+edit.Pale Blue Background	Блакитне тло
+edit.Pale Yellow Background	Блідо-жовте тло
+edit.Pale Pink Background	Блідо-рожеве тло
+edit.Pale Aqua Background	Світла бірюза
+edit.Idling	Спокій
+edit.Normal Walk	Хода
+edit.Swagger	Вихиляс
+edit.Rhythmic Walk	Хода в ритм
+edit.High-Step	Карбований крок
+edit.Sultry Walk	Млосна хода
+edit.Normal Run	Біг
+edit.Airplane Run	Біг літачком
+edit.Sneaky Run	Біг крадькома
+edit.Over Here!	Я тут!
+edit.What Do I Do?	Що робити?
+edit.Waving Hands	Помах рукою
+edit.Conducting	Диригент
+edit.Skipping	Підстрибом
+edit.Air Crawl	Плавання в повітрі
+edit.Go! Go! Go!	Уперед! Уперед!
+edit.Rabbit Ear Dance	Танець кролика
+edit.Interpretive Dance	Експресія
+edit.Cossack Dance	Козацький танець
+edit.Springy Dance	Пружинка
+edit.Jumping Dance	Танець у стрибку
+edit.Tap Dance	Чечітка
+edit.Hip-Sway	Погойдування стегон
+edit.Hula Dance	Хула
+edit.Happy Dance	Веселий танець
+edit.Monkey Dance	Танець мавпочки
+edit.One-Two Step	Крок раз-два
+edit.Sway	Погойдування
+edit.One-Arm Counterclockwise Spin	Ліворуч, одна рука
+edit.Two-Arm Clockwise Spin	Праворуч, дві руки
+edit.Greeting	Вітання
+edit.Ballad	Балада
+edit.Rhythm	Ритм
+edit.Upper-Body Loop	Повтор торсом
+edit.Looping Motion	Повтор руху
+edit.Holding Mic	З мікрофоном
+edit.Ballet	Балет
+edit.Long Dance	Довгий танець
+edit.Boy Band Dance	Танець бойз-бенду
+edit.Breakdance	Брейк-данс
+edit.Superstar Dance	Танець суперзірки
+edit.Star Idol Dance	Танець айдола
+edit.TechPara	TechPara
+edit.Cheer Squad	Чирлідери
+edit.Forward Punches	Удари кулаками
+edit.Original Dance	Свій танець
+edit.Masculine Walk	Чоловіча хода
+edit.Flamenco	Фламенко
+edit.Awa Odori	Ава-одорі
+edit.Obon Dance	Танець Обон
+edit.Comedic Dance	Кумедний танець
+edit.Signature Pose	Фірмова поза
+edit.Performance	Номер
+edit.Stick Wave	Помахи палицею
+edit.Stick Twirl	Обертання палиці
+edit.Fan Dance	Танець із віялом
+edit.Diagonal Sword Slash	Косий удар мечем
+edit.Horizontal Sword Slash	Прямий удар мечем
+edit.Nod	Кивок
+edit.Bow	Уклін
+edit.Happy	Радість
+edit.Angry	Злість
+edit.Sad	Смуток
+edit.Joy	Щастя
+edit.Surprise	Подив
+edit.Laughter	Сміх
+edit.Troubled	Збентеження
+edit.Phone Call	Дзвінок
+edit.Present	Подарунок
+edit.No Way!	Нізащо!
+edit.Sword Fight	Бій на мечах
+edit.Pop Star Dance	Танець поп-зірки
+edit.Refusal	Відмова
+edit.Shoved	Поштовх
+edit.Moving and Singing	Спів у русі
+edit.Rendezvous	Побачення
+edit.Seated	Сидячи
+edit.Robot Dance	Танець робота
+edit.Oklahoma Mixer	Oklahoma Mixer
+edit.Twirling Dance	Кружляння
+edit.Grandiose Greeting	Пишний уклін
+edit.Sitting on the Ground	Сісти на підлогу
+edit.Stage Greeting	Привіт зі сцени
+edit.Maraca Shuffle	Танець із маракасами
+edit.Pump Up the Crowd	Завести публіку
+edit.Semaphore	Семафор
+edit.Floating	Ширяння
+edit.Flashlight	Ліхтарик
+edit.Grand Maestro	Великий маестро
+edit.Secret	Секрет
+edit.Hug	Обійми
+edit.Tuckered Out	Без сил
+edit.Sitting and Thinking	Сидячи, у думках
+edit.Sitting and Dozing	Сидячи, у дрімоті
+edit.Two-Arm Counterclockwise Spin	Ліворуч, дві руки
+edit.Exercise	Вправа
+edit.Macho Pose	Силова поза
+edit.Haka	Хака
+edit.Patty Cake	Ладки
+edit.Hand-Holding Twirl	Кружляти за руки
+edit.Pose Collection	Набір поз
+edit.Hop-Step Dance	Танець хоп-степ
+edit.Twisty Dance	Вигини
+edit.Whirlwind Dance	Танець-вихор
+edit.Para-Para	Пара-пара
+edit.Disco Fever	Диско-лихоманка
+edit.Smartphone Fiddling	У смартфоні
+edit.Quick Dance	Швидкий танець
+edit.Dancing with Mic	Танець із мікро
+edit.Stepping Dance	Танець кроками
+edit.Sitting and Singing	Спів сидячи
+edit.Wriggly Dance	Танець хвилею
+edit.Wiping Away Tears	Витерти сльози
+edit.Walk and Look Back	Іти й озирнутися
+edit.Oops	Ой
+edit.Gossip at Desk	Балачка за партою
+edit.Leaning on Desk	Спершись на парту
+edit.Looking Back	Погляд назад
+edit.Affirming Tilt	Кивок убік
+edit.Fluttery Dance	Пурхання
+edit.Frolic	Пустощі
+edit.Stage Dance	Танець на сцені
+edit.Sneaky Filming	Зйомка потай
+edit.Alluring Dance	Звабливий танець
+edit.Happy Tambourine	Веселий бубон
+edit.Maraca Performance	Гра на маракасах
+edit.Calisthenics	Гімнастика
+edit.Cheerleading	Підтримка
+edit.Dance Steps	Танцювальні кроки
+edit.Air Guitar	Гітара в повітрі
+edit.Air Keyboard	Клавіші в повітрі
+edit.Boxercise	Бокс-фітнес
+edit.Guitar	Гітара
+edit.Bass	Бас
+edit.Drums	Ударні
+edit.Keyboard	Клавішні
+edit.Violin	Скрипка
+edit.Mic Stand	Стійка мікрофона
+edit.None	Немає
+edit.Sakura Snow	Пелюстки сакури
+edit.Rain	Дощ
+edit.Snow	Сніг
+edit.Lightning	Блискавки
+edit.Fire	Вогонь
+edit.Feathers	Пір'я
+edit.Fireworks	Феєрверк
+edit.Hearts	Серця
+edit.Sparkles	Блискітки
+edit.Lens Flare	Відблиск
+edit.Beam of Light	Промінь світла
+edit.Dynamic Focus	Лінії фокуса
+edit.Speed Lines	Лінії швидкості
+edit.Fade Out	Зникнення
+edit.Fade In	Поява
+edit.Circular Black Fade Out	Чорне коло
+edit.White Border	Біла рамка
+edit.Autumn Foliage	Осіннє листя
+edit.Screen Filter	Фільтр екрана
+edit.Balls of Light	Кулі світла
+edit.Flower Petals	Пелюстки
+edit.Lightning Strike	Удар блискавки
+edit.Smoke	Дим
+edit.Sparkler	Бенгальський вогонь
+edit.Falling Shards	Уламки
+edit.Mysterious Aurora	Таємне сяйво
+edit.Black Border	Чорна рамка
+edit.Dancing Embers	Танець іскор
+edit.Red Light	Червоне світло
+edit.Red Band	Червона смуга
+edit.Shooting Stars	Падаючі зорі
+edit.Top/Bottom Letterboxing	Смуги зверху
+edit.Side Letterboxing	Смуги збоку
+edit.Film Grain	Зерно плівки
+edit.Violet Light	Бузкове світло
+edit.Drifting Clouds	Плинні хмари
+edit.Explosion	Вибух
+edit.Static	Перешкоди
+edit.Rising Dust	Пил угору
+edit.Blown Dust	Пил на вітрі
+edit.Bubbles	Бульбашки
+edit.Pink Miasma	Рожевий серпанок
+edit.Colored Smoke	Кольоровий дим
+edit.Pink Motes	Рожеві цятки
+edit.Rising Particles	Частинки вгору
+edit.Heart Wipe	Серце
+edit.Color Flare	Кольоровий блиск
+edit.Drifting Flare	Рухомий відблиск
+edit.Beam Flare	Відблиск-промінь
+edit.Spotlight	Прожектор
+edit.Sunbeams	Промені сонця
+edit.Flare and Ghosting	Відблиск і ореол
+edit.Will-o'-Wisp	Блудний вогник
+edit.Blue Light	Синє світло
+edit.Flame Wipe	Полум'я
+edit.Black Square Fade Out	Чорний квадрат
+edit.Black Door Wipe	Чорні двері
+edit.Black Shutter Wipe	Чорні жалюзі
+edit.Black Diagonal Wipe	Чорна діагональ
+edit.Pink Heart Wipe	Рожеве серце
+edit.Sandstorm	Пісок
+edit.Sparkle Snow	Іскристий сніг
+edit.Drifting Rose Petals	Пелюстки троянд
+edit.Wafting White Petals	Білі пелюстки
+edit.Black Feathers	Чорне пір'я
+edit.Fireflies	Світлячки
+edit.Confetti	Конфеті
+edit.It's Raining Yen	Дощ із єн
+edit.Coin Shower	Дощ із монет
+edit.Drifting Money	Купюри
+edit.Drifting Cards	Карти
+edit.Heart Burst	Серця
+edit.Normal	Звичайне
+edit.Wink	Підморгнути
+edit.Perky Wink	Грайливо
+edit.-.-	-.-
+edit.-o-	-o-
+edit.Arched Eyebrow	Брова
+edit.Forced Smile	Силувана усм.
+edit.Discomfited	Розгублен
+edit.Swirly Eyes	Спіралі
+edit.Open Hand	Долоня
+edit.Closed Hand	Кулак
+edit.Peace	Перемога
+edit.Holding Leek	З пореєм
+edit.Thumbs Up	Палець угору
+edit.Pointing	Вказати
+edit.Natural	Природно
+edit.Three Fingers Out	Три пальці
+edit.Rock	Камінь
+edit.Paper	Папір
+edit.Finger Gun	Пістолет
+edit.Karate Chop	Удар карате
+edit.OK!	OK!
+edit.Hold	Тримати
+edit.Fox	Лисиця
+edit.Scoop	Жменею
+edit.Spread	Розчепірити
+edit.Up	Угору
+edit.Slightly Up	Трохи вгору
+edit.Down	Униз
+edit.Slightly Down	Трохи вниз
+edit.Right	Праворуч
+edit.Slightly Right	Трохи правор.
+edit.Left	Ліворуч
+edit.Slightly Left	Трохи лівор.
+edit.Upper Right	Вправо-вгору
+edit.Slightly Upper Right	Трохи вправо ↑
+edit.Upper Left	Вліво-вгору
+edit.Slightly Upper Left	Трохи вліво ↑
+edit.Lower Right	Вправо-вниз
+edit.Slightly Lower Right	Трохи вправо ↓
+edit.Lower Left	Вліво-вниз
+edit.Slightly Lower Left	Трохи вліво ↓
+edit.Bangs	Чубчик
+edit.Nose	Ніс
+edit.Toward Camera	У камеру
+edit.Ah	А
+edit.Ee	І
+edit.Ooh	У
+edit.Ay	Е
+edit.Oh	О
+edit.Ahaha	Ха-ха-ха
+edit.Hehe	Хе-хе
+edit.Ohh!	Ого!
+edit.Amused	Розвага
+edit.Wow!	Вау!
+edit.Eesh!	Фу!
+edit.Bwuhh?	Чого-о?
+edit.Nyohoho	Хо-хо-хо
+edit.Mic	Мікрофон
+edit.Leek	Порей
+edit.Frozen Tuna	Тунець
+edit.Ice Cream	Морозиво
+edit.Rod	Ціпок
+edit.Umbrella	Парасоля
+edit.Magic Wand	Чарівний жезл
+edit.Lollipop	Льодяник
+edit.Hand Fan	Віяло учіва
+edit.Paintbrush	Пензель
+edit.Frying Pan	Пательня
+edit.Ladle	Ополоник
+edit.Winged Mic	Мікро-крила
+edit.Glowstick	Неон
+edit.Baton	Жезл параду
+edit.Bouquet	Букет
+edit.Bell	Дзвіночок
+edit.Tambourine	Бубон
+edit.Paper Fan	Паперове віяло
+edit.Folding Fan	Складане віяло
+edit.Closed Fan	Закрите віяло
+edit.Video Mic	Мікро
+edit.Plastic Bottle	Пляшка
+edit.Juice Box	Сік
+edit.Cell Phone	Телефон
+edit.Light Sword	Лазерний меч
+edit.Fish Bones	Скелет риби
+edit.Fun-Size Ice Cream	Міні-ріжок
+edit.Fun-Size Ice Cream Bar	Міні-ескімо
+edit.Pom-Pom	Помпон
+edit.Sunflower	Соняшник
+edit.Rose	Троянда
+edit.Maraca	Маракас
+edit.Megaphone	Рупор
+edit.Heart Flashlight	Ліхтар-серце
+edit.Star Flashlight	Ліхтар-зірка
+edit.Flag	Прапор
+edit.Disco Fan	Диско-віяло
+edit.Toy Hammer	Молоток
+edit.Baguette	Багет
+edit.Mini-Flashlight	Міні-ліхтар
+edit.Announcer's Mic	Мікро диктора
+edit.Smartphone	Смартфон
+edit.Bullhorn	Мегафон
+edit.Schoolbag	Портфель
+edit.Spoon	Ложка
+edit.Fork	Виделка
+edit.Soda Can	Бляшанка
+edit.Drink Cup	Склянка
+edit.Ice Cream Cup	Пломбір
+edit.Guitar Pick	Медіатор
+edit.Bass Pick	Бас-медіатор
+edit.Drumstick	Паличка
+edit.Pinwheel	Вітрячок
+edit.Teddy Bear	Ведмедик
+edit.White Cane	Біла тростина
+edit.Candy Bar Cell Phone	Старий телефон
+edit.Video Camera	Відеокамера
+edit.Miku Wand	Жезл Міку
+edit.Retro Video Camera	Ретро-камера
+edit.Whisk	Вінчик
+edit.Small Lollipop	Міні-льодяник
+edit.Rice Dumplings	Данго
+edit.Cards	Карти
+edit.Apple	Яблуко
+edit.Milk	Молоко
+edit.Sunflower Bouquet	Соняшники
+edit.Tulip Bouquet	Тюльпани
+edit.Daisy Bouquet	Ромашки
+edit.Onigiri	Онігірі
+edit.Coffee Mug	Кухоль кави
+edit.(Red Lights)	червоний
+edit.(Blue Lights)	синій
+edit.(White Lights)	білий
+edit.(Right)	→
+edit.(Left)	←
+edit.(Reverse)	навпаки
+edit.(Back)	ззаду
+edit.(Sideways)	збоку
+edit.(Forward)	вперед
+edit.(Backward)	назад
+edit.(Female)	жін.
+edit.(Male)	чол.
+edit.(Up)	↑
+edit.(Down)	↓
+edit.(White)	білий
+edit.(Black)	чорний
+edit.(Right → Left)	←
+edit.(Left → Right)	→
+edit.(Top → Bottom)	↓
+edit.(Bottom → Top)	↑
+edit.(Center)	центр
+edit.(Small)	мал.
+edit.(Large)	вел.
+edit.(Red)	червоний
+edit.(Green)	зелений
+edit.(Blue)	синій
+edit.(Yellow)	жовтий
+edit.(Pink)	рожевий
+edit.(Aqua)	бірюза
+edit.(Underfoot)	унизу
+edit.(Top and Bottom)	↑ і ↓
+edit.(Left Diagonal)	зліва
+edit.(Centered)	центр
+edit.(Right Diagonal)	справа
+edit.(Right/Closed)	пр./закр.
+edit.(Left/Closed)	лів./закр.
+edit.(Eyes Closed)	закр.
+edit.(1 Finger)	1
+edit.(2 Fingers)	2
+edit.(Left Hand)	ліва
+edit.(Right Hand)	права
+edit.(Both Hands)	обид.
+edit.(Open)	відкр.
+edit.(White/Red)	біл./чер.
+edit.(Red/White)	чер./біл.
+edit.(On)	увім.
+edit.(Off)	вим.
+edit.Determined	Рішучість
+edit.Pained	Біль
+edit.Anguish	Мука
+edit.Eager	Нетерпіння
+edit.Wonder	Подив
+edit.Alert	Настороженість
+edit.Perky	Бадьорість
+edit.Prim	Скромність
+edit.Gentle	Ніжність
+edit.Relaxed	Розслабленість
+edit.Too Bright	Сліпить очі
+edit.Thoughtful	Задума
+edit.Worried	Тривога
+edit.Lonely	Самотність
+edit.Vacant	Відстороненість
+edit.Calm	Спокій
+edit.Slight Smile	Легка усмішка
+edit.Happy Grin	Щаслива усмішка
+edit.Confident	Упевненість
+edit.Weepy	Плаксивість
+edit.Surprised	Здивування
+edit.Serious Shock	Сильний шок
+edit.Sidelong Glance	Погляд скоса
+edit.Sexy	Спокуса
+edit.Crying (><)	Плач (><)
+edit.Crying (><) + Shock	Плач (><) + шок
+edit.White-Eyed	Білі очі
+edit.White-Eyed + Shock	Білі очі + шок
+edit.Turned Down	Кутики вниз
+edit.Turned Down (Slight)	Кутики ледь униз
+edit.Grin	Шкірення
+edit.Smooch	Поцілунок
+edit.Toothy	Зуби
+edit.Gritted Teeth	Зціплені зуби
+edit.Chuckle	Смішок
+edit.Dumbstruck	Оніміння
+edit.Shouting	Крик
+edit.Scream	Вереск
+edit.Mumbling	Бурмотіння
+edit.Big Smile	Широка усмішка
+edit.Kittyface	Котячий ротик
+edit.Neutral	Нейтрально
