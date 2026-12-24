@@ -52,6 +52,7 @@ static HBRUSH s_bg;
 static int s_accent_y;
 static wchar_t s_root[MAX_PATH];
 static wchar_t s_dlc_done[MAX_PATH];   /* the DLC folder installed last (setup.ini) */
+static unsigned long long s_release;    /* release_mark() of the release installed last (setup.ini), 0: not known */
 static HANDLE s_proc;
 static DWORD s_pid;
 static int s_built, s_stopping, s_current = -1, s_steps_shown, s_log_shown;
@@ -161,6 +162,34 @@ static void mark(HWND l, int tri, const wchar_t *text)
 
 /* ------------------------------------------------------------ live checks */
 static int have_copy(void) { return root_file(L"game\\PS3_GAME\\USRDIR\\EBOOT.BIN"); }
+/* A number for this release's sources, the files Get-SourceHash of tools\Prepare.ps1
+ * reads: another one than at the last install means a newer release was extracted here. */
+static unsigned long long release_mark(void)
+{
+    static const wchar_t *const pats[] = { L"build.cmd", L"patches-ps3recomp.diff", L"tools\\*", L"port\\*",
+                                           L"port\\launcher\\*", L"port\\cmake\\*", L"lang\\*" };
+    unsigned long long sum = 1;                 /* a sum: the order of the files does not count */
+    for (size_t i = 0; i < sizeof pats / sizeof *pats; i++) {
+        wchar_t p[MAX_PATH];
+        WIN32_FIND_DATAW fd;
+        path_join(p, pats[i]);
+        HANDLE h = FindFirstFileW(p, &fd);
+        if (h == INVALID_HANDLE_VALUE) continue;
+        do {
+            if (fd.dwFileAttributes & FILE_ATTRIBUTE_DIRECTORY) continue;
+            swprintf(wcsrchr(p, L'\\') + 1, MAX_PATH - (wcsrchr(p, L'\\') + 1 - p), L"%ls", fd.cFileName);
+            DWORD n = 0;
+            char *buf = read_file(p, &n);
+            unsigned long long f = 14695981039346656037ull;                     /* FNV-1a */
+            for (const wchar_t *c = p + wcslen(s_root); *c; c++) f = (f ^ *c) * 1099511628211ull;
+            for (DWORD k = 0; buf && k < n; k++) f = (f ^ (unsigned char)buf[k]) * 1099511628211ull;
+            free(buf);
+            sum += f;
+        } while (FindNextFileW(h, &fd));
+        FindClose(h);
+    }
+    return sum;
+}
 static int tools_ready(void) { return root_file(L"toolchain\\path.txt"); }
 
 /* The checks the window can make at once; Setup.ps1 still makes the real ones. */
@@ -383,11 +412,14 @@ static void load_paths(void)
             if (!MultiByteToWideChar(CP_UTF8, 0, line + 8, -1, s_dlc_done, MAX_PATH)) s_dlc_done[0] = 0;
             continue;
         }
+        if (!strncmp(line, "release=", 8)) { s_release = strtoull(line + 8, NULL, 16); continue; }
         HWND box = !strncmp(line, "game=", 5) ? s_game : !strncmp(line, "dkey=", 5) ? s_key
                  : !strncmp(line, "dlc=", 4) ? s_dlc : NULL;
         if (!box) continue;
         wchar_t w[MAX_PATH * 2];
-        if (MultiByteToWideChar(CP_UTF8, 0, strchr(line, '=') + 1, -1, w, MAX_PATH * 2)) SetWindowTextW(box, w);
+        if (MultiByteToWideChar(CP_UTF8, 0, strchr(line, '=') + 1, -1, w, MAX_PATH * 2) &&
+            !(have_copy() && GetFileAttributesW(w) == INVALID_FILE_ATTRIBUTES))    /* deleted since, and not needed any more */
+            SetWindowTextW(box, w);
     }
     free(buf);
 }
@@ -399,7 +431,7 @@ static void save_paths(void)
     get_path(s_game, g);
     get_path(s_key, k);
     get_path(s_dlc, d);
-    swprintf(text, MAX_PATH * 4 + 64, L"game=%ls\r\ndkey=%ls\r\ndlc=%ls\r\ndlcdone=%ls\r\n", g, k, d, s_dlc_done);
+    swprintf(text, MAX_PATH * 4 + 64, L"game=%ls\r\ndkey=%ls\r\ndlc=%ls\r\ndlcdone=%ls\r\nrelease=%llx\r\n", g, k, d, s_dlc_done, s_release);
     write_utf8(ini, text);
 }
 
@@ -607,6 +639,7 @@ static void on_exit(DWORD code)
     s_built = code == 0;
     if (s_built) {
         get_path(s_dlc, s_dlc_done);
+        s_release = release_mark();
         save_paths();
         step(NSTEPS);
         SendMessageW(s_bar, PBM_SETPOS, 1000, 0);
@@ -802,6 +835,20 @@ static HFONT font(const wchar_t *face, int pt10, int weight)
     return CreateFontW(px, 0, 0, 0, weight, 0, 0, 0, DEFAULT_CHARSET, 0, 0, CLEARTYPE_QUALITY, 0, face);
 }
 
+/* What the window says when it opens. */
+static void opening(void)
+{
+    load_paths();
+    const int built = root_file(L"port\\build\\prepare.done") && root_file(L"port\\build\\MyGameRecomp.exe");
+    s_built = built && s_release == release_mark();
+    show_report(built);    /* the game's own logs go in the report too */
+    if (s_built) {
+        SendMessageW(s_bar, PBM_SETPOS, 1000, 0);
+        say(L"The game is installed.", TEXT_C);
+    } else if (built) say(L"Press Install to finish the update. Your saves and settings are kept.", TEXT_C);
+    refresh();
+}
+
 int WINAPI wWinMain(HINSTANCE inst, HINSTANCE prev, PWSTR args, int show)
 {
     (void)prev; (void)args;
@@ -835,14 +882,7 @@ int WINAPI wWinMain(HINSTANCE inst, HINSTANCE prev, PWSTR args, int show)
                             CW_USEDEFAULT, CW_USEDEFAULT, 640, 600, NULL, NULL, inst, NULL);
     create_controls();
 
-    load_paths();
-    s_built = root_file(L"port\\build\\prepare.done") && root_file(L"port\\build\\MyGameRecomp.exe");
-    show_report(s_built);    /* the game's own logs go in the report too */
-    if (s_built) {
-        SendMessageW(s_bar, PBM_SETPOS, 1000, 0);
-        say(L"The game is installed. Install again only after an update of this release.", TEXT_C);
-    }
-    refresh();
+    opening();
     if (!root_file(L"tools\\prepare.cmd")) {
         EnableWindow(s_go, FALSE);
         say(L"Start this program from the DivaF2ndRecomp folder: tools\\prepare.cmd is not here.", BAD_C);

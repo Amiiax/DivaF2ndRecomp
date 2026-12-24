@@ -56,7 +56,7 @@ and compiled into a native Windows program, with the PS3 system libraries reimpl
 
 ### Known limitations
 
-- Online features (PSN, sharing edits) are not available: the services are gone.
+- Online features (PSN) are not available: the services are gone. Edits are shared [as files](#sharing-edits) instead.
 - At 60 fps a few short effects may still run faster than at 30 fps; press <kbd>F8</kbd> when you see one (see the FAQ).
 - 120 fps is experimental: some menu decorations run faster than they should (see the FAQ).
 
@@ -81,6 +81,14 @@ If it stops, press **Install** again: it picks up where it stopped. **Report a p
 logs to attach to an issue.
 
 > **Windows says it "protected your PC"?** The setup is not signed: click *More info*, then *Run anyway*.
+
+### Updating
+
+1. Close the game, then extract the new release zip **over the old folder** (replace the files).
+2. Start `DivaF2nd Setup.exe` and press **Install**: it builds the new version from the game files it already has, so
+   the disc image is not needed again.
+
+Your saves, settings, DLC, mods, Edits and photos stay. In a terminal: run `tools\Setup.ps1` (without `-Iso`), then `build.cmd`.
 
 ### In a terminal
 
@@ -168,7 +176,7 @@ ones marked **RESTART**, which apply the next time the game starts.
 | Tab | Settings |
 | --- | --- |
 | △ Display | Display mode (windowed / fullscreen), window size, render resolution (720p to 4K), VSync (Off / On / Smooth), FPS counter, texture filtering (up to 16x anisotropic), HD textures (coming soon), button icons (Auto / PlayStation / Xbox: Xbox icons on the notes, the prompts and the texts), aspect ratio (16:9 or stretch) |
-| ○ Game | Language (26 of them, RESTART). French also covers the tutorial pictures; in the others the menus, help pages, options, dialogs, unlock conditions, Edit Mode, the names of modules, items and skins (only in French, Spanish, German, Italian and Portuguese), the Yes / No and song buttons and the screen titles are translated, the rest stays in English. This menu follows the language too. Songs, lyrics and character names stay as they are, frame rate (60 fps / 30 fps / 120 fps experimental), pause in background, skip the start-up logos (RESTART), live audience (always cheers, or only while you move the right stick as in the original), your birthday (celebrated in the DIVA Room), unlock everything (songs, modules, items, skins, DIVA Room, Art Gallery; load your save first, press twice; your saves are copied to `gamedata\backups\before_unlock_...` before), open the screenshots, photos or save backups folder, restore a save backup (RESTART; the saves it replaces are kept in `gamedata\backups\before_restore_...`) |
+| ○ Game | Language (26 of them, RESTART. The menus, help pages, dialogs, Edit Mode, DIVA Room, tutorial blackboard, buttons, screen titles and most names of modules, items and skins are translated; the grades, the labels of the result screen and the pictures of the help pages stay in English. This menu follows the language too. Songs, lyrics and character names stay as they are), frame rate (60 fps / 30 fps / 120 fps experimental), pause in background, skip the start-up logos (RESTART), live audience (always cheers, or only while you move the right stick as in the original), your birthday (celebrated in the DIVA Room), unlock everything (songs, modules, items, skins, DIVA Room, Art Gallery; load your save first, press twice; your saves are copied to `gamedata\backups\before_unlock_...` before), open the screenshots, photos or save backups folder, restore a save backup (RESTART; the saves it replaces are kept in `gamedata\backups\before_restore_...`) |
 | × Audio | Master volume, mute when the window is in the background |
 | □ Controls | Controller vibration, keyboard key of each PS3 button (press Cross, then the new key), reset to defaults |
 | ◇ Mods | Each mod on or off (RESTART), open the `mods` folder |
@@ -221,7 +229,7 @@ In Edit Mode, Select on the controller is the game's own help: open the port's m
 
 Photos taken in the Photo Studio or a live show go in the `photos` folder next to `DivaF2nd.exe`
 (<kbd>F1</kbd> > Game > **Open the photos folder**). A JPG or PNG file you put there (256x256 to 1920x1080, 10 MB at most)
-can be the Photo Studio's background: Image Setup > XMB photos.
+can be the Photo Studio's background: Image Setup > XMB photos ("My images" in the translated menus).
 
 ## Sharing Edits
 
