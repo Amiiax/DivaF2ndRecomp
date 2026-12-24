@@ -468,8 +468,8 @@ name	Deutsch
 2000037	Lautstärke bei\n\ngeschaffter Chance Time.
 2000038	Scratch-Steuerung im\n\nRhythmusspiel.\n\n"Stick" nutzt den linken\n\nund rechten Stick.
 2100011	Alle entfernen
-2100012	BAD/MISS zählen als SAFE:
-2100013	keine Energie geht verloren,
+2100012	BAD/MISS zählen als SAFE
+2100013	und kosten keine Energie,
 2100014	aber die Wertung
 2100015	ist "SO CLOSE".
 2100016	Sinkt die Energie auf 0,
@@ -1032,27 +1032,27 @@ name	Deutsch
 90000061	"Nano-targeter"
 90000062	(Herausforderung).
 90000063	Schaffe diesen Song mit
-90000064	"Wind-Up Key"
+90000064	"Aufziehschlüssel"
 90000065	(Gegenstand).
-90000067	"Heart" (Gegenstand).
-90000070	"Mechanical Wings"
+90000067	"Herz" (Gegenstand).
+90000070	"Mechanische Flügel"
 90000071	(Gegenstand).
-90000073	"Monocle" (Gegenstand).
-90000076	"Fake Mustache"
+90000073	"Monokel" (Gegenstand).
+90000076	"Falscher Schnurrbart"
 90000077	(Gegenstand).
-90000079	"Bird's Nest"
+90000079	"Vogelnest"
 90000080	(Gegenstand).
-90000082	"White Eyepatch"
+90000082	"Weiße Augenklappe"
 90000083	(Gegenstand).
-90000085	"White Mask"
+90000085	"Mundschutz"
 90000086	(Gegenstand).
-90000088	"Nekomata Tails"
+90000088	"Nekomata-Schwänze"
 90000089	(Gegenstand).
 90000090	Schaffe diesen Song mit
-90000091	"Mini Silk Hat"
+90000091	"Kleiner Seidenhut"
 90000092	(Gegenstand).
-90000094	"Black Bookbag" oder
-90000095	"Red Bookbag" (Gegenstand).
+90000094	"Schwarzer Ranzen" oder
+90000095	"Roter Ranzen" (Gegenstand).
 90000096	Schaffe diesen Song mit einem
 90000097	Gesicht-Gegenstand.
 90000102	Schaffe diesen Song mit 0-mal
@@ -1623,6 +1623,7 @@ name	Deutsch
 1200026	Kein Platz für\nweitere Objekte.
 1200027	Mehr Technical Zones sind nicht\nmöglich. Lösche zuerst eine,\num eine neue zu setzen.
 1200028	Hier geht keine Technical Zone:\nSie liegt zu nah an\neiner anderen.
+1200029	Wenn du die Taktart änderst, werden\nNoten, Chance Time und Technical Zone\nhinter diesem Takt evtl. gelöscht.\n\nAchtung: Das lässt sich nicht\nrückgängig machen.
 1200030	Einige Daten wurden ersetzt,\nweil dir die passenden\nInhalte fehlen.
 1200031	Das Video ist zu groß.\nÄndere Module oder Bühne,\num Platz zu schaffen.
 1200032	Keine Daten gefunden.
@@ -1661,7 +1662,7 @@ name	Deutsch
 1300017	Eine kurze Einführung\nin den einfachen Modus.
 1300018	Eine kurze Einführung\nzu Mikudayo.
 1300019	Eine kurze Einführung\nins Anpassen.
-1300020	Eine kurze Einführung\nins Platzieren der Figuren.
+1300020	Eine kurze Einführung\nzum Aufstellen der\nFiguren.
 1300021	Eine kurze Einführung\nin die Animationen.
 1300022	Eine kurze Einführung\nin die Kameras.
 1300023	Eine kurze Einführung\nin die Noten.
@@ -1675,12 +1676,14 @@ name	Deutsch
 1600000	Laden fehlgeschlagen.\nWähle ein JPG oder PNG mit\n256x256 bis 1920x1080 Pixeln\nund höchstens 10MB.
 1600006	Bild konnte nicht gespeichert werden.\nBitte schaffe etwas Platz.
 1700000	Daten eines anderen Benutzers sind nicht nutzbar.
+1700002	Andere Speicherdaten löschen, um Platz zu schaffen?
 1700013	%s\nkonnte nicht gespeichert werden.\nSpeichern abbrechen?
 1700014	%s\nkonnte nicht geladen werden.\nLaden abbrechen?
 1800003	Installation wird abgebrochen. Bitte warten.
 1800004	Installation läuft. Beende das Spiel nicht.
 1800007	Spieldaten konnten nicht installiert werden.
 1800008	Die Spieldaten sind bereits installiert.
+1800009	Die installierten Spieldaten sind beschädigt.\nDas Spiel startet ohne sie.
 2000016	Gleicht die Verzögerung\n\ndes Fernsehers bei den\n\nSymbolen aus. Gilt nur\n\nfür Edit Play.
 2000033	Der Ausgleich für die\nBildverzögerung wurde berechnet.\nTriffst du alle drei Noten,\nstimmt das Timing.
 2000041	Englische Übersetzung\n\noder japanischer Text in\n\nRomaji. Manche Songs\n\nhaben keine\n\nÜbersetzung.
@@ -1781,6 +1784,7 @@ name	Deutsch
 3002703	In den Bildeinstellungen änderst du den Hintergrund: mit\nBildern aus dem Spiel oder deinen eigenen.
 3002704	Bilder müssen 256x256 bis 1920x1080 groß sein, höchstens\n10MB haben und als JPEG oder PNG vorliegen. Progressive\nJPEGs und Interlaced-PNGs gehen leider nicht.
 3002705	Außerdem müssen mindestens 16MB frei sein, um ein Bild zu\nladen.
+3002706	Verdeckt das Menü die Figur? Mit  verschiebst du es, mit\nSTART blendest du es aus.
 3100101	Willkommen im Rhythmusspiel! Wähle zuerst einen Song und\ndie Schwierigkeit. Unter "Anpassen" änderst du die Module\nder Figuren und den Skin des Spielbildschirms.
 3100103	Streichle den Kopf, um den Herzballon aufzublasen, aber\nlass ihn nicht platzen! Platzt er oder berührst du eine\nfalsche Stelle, wird die Figur etwas sauer. Pass also\nauf!
 3100104	Mit dem richtigen Gefühl bricht bei der Figur vielleicht\ndas Fieber aus! Anstupsen ist sonst keine gute Idee, aber\nim Fieber ist alles erlaubt!
@@ -1800,6 +1804,40 @@ name	Deutsch
 3110101	Für die meisten Songs gibt es englische Untertitel! Sie\neinzuschalten ist kinderleicht.
 3110102	Öffne auf dem Home-Bildschirm das Menü Other und stelle\n"Untertitel-Optionen" auf "English". Sie erscheinen auch\nim Live Studio.
 3110106	Auch im Live Studio gibt es Untertitel! Öffne das Menü\nOther und stelle "Untertitel-Optionen" auf "English".
+11002000	Teaserbild
+11002001	Verpackungsfoto A
+11002002	Verpackungsfoto B
+11002005	Piapro-Gruppenbild
+11050000	Ruhige See
+11050001	Polarlicht
+11050002	Laaauch
+11050003	Miku-Miku-Labyrinth
+11050004	Notenhintergrund
+11050005	Rosa
+11050006	Meer
+11050007	Mecha-Hintergrund
+11050008	Verlassenes Studio
+11050009	Nostalgie
+11050010	VS-Auswahlbildschirm
+11050011	Holzklassenzimmer 2
+11050012	Lichtstrahlen!
+11050013	Strahlend blauer Himmel
+11050014	Hand
+11050015	Kreise
+11050016	Kükenschar
+11050017	Ein Schloss oder so
+11050018	Obstkorb
+11050019	Funkelnd
+11050020	Das gute alte Testbild
+11050021	Computer
+11050022	Mondschein und Musik
+11050023	Sonnenschein
+11050024	Klänge überall
+11050025	Durch den Schneewind
+11050026	Sternenmeer
+11050028	Kampfspiel
+11050029	Verrückter Hintergrund
+11050031	Dunkler Wald
 module.1.name	Hatsune Miku (Space)
 module.2.name	Blauer Himmel
 module.3.name	Lila Schmetterling
@@ -2628,6 +2666,192 @@ cstm_skin.26.name	Pierretta (Zirkus)
 36000509	Kino (Blau)
 36000510	Monochrom
 36000511	Sepia
+37100003	MP3-Titel
+37100100	Takt %04d, Schlag %d.%d\n
+50000500	Pose wählen
+50000501	Anordnung laden
+50000502	Anordnung speichern
+50000503	Anordnung bearbeiten
+50000504	Bildeinstellungen
+50000511	Mund
+50000512	Blickrichtung
+50000513	Schatten
+50000514	Posengruppen
+50000516	Bearbeiten
+50000517	Pose
+50000518	Ausrichtung
+50000520	Gespiegelt
+50000521	Kategorie
+50000523	Startzeitpunkt
+50000524	Instrument
+50000530	Anordnung %02d
+50000532	Umbenennen
+50000535	Anordnung %02d
+50000536	Name der Anordnung
+50000540	Position
+50000541	Helligkeit
+50000542	Farbfilter
+50000543	Datumsanzeige
+50000550	Vorn
+50000551	Hinten
+50000552	Dunkel
+50000554	Hell
+50000556	Retro
+50000557	Sofortbild
+50000558	Weich
+50000559	Kräftig
+50000560	Kontrast
+50000561	Dunkel getönt
+50000562	Hell getönt
+50000563	Kino (Rot)
+50000564	Kino (Blau)
+50000565	Schwarz-Weiß
+50000566	Sepia
+50000568	Unten rechts
+50000569	Unten links
+50000570	Oben rechts
+50000571	Oben links
+50001001	Peace
+50001002	Herz
+50001003	Markenzeichen-Pose
+50001004	Halbes Herz
+50001006	Ganz hoch!
+50001007	Tschüss!
+50001008	Miau♪
+50001009	Schwerelos
+50001010	Verzweifelt
+50001011	Stillgestanden!
+50001012	Sprung!
+50001013	Hey, du!
+50001014	Komm her!
+50001015	Brav
+50001016	Hurra!
+50001017	Hihi♪
+50001018	Geheimnisse
+50001019	Schwungvoll
+50001020	Balancieren
+50001021	Hier drüben!
+50001022	Volle Power!
+50001023	Hin und her
+50001024	Der Denker
+50001025	Hinsetzen
+50001026	Uaah!
+50001027	Nummer eins!
+50001028	Händedruck
+50001029	Was meinst du?
+50001030	Jaaaa!
+50001031	Nö, nö!
+50001032	Was nun...?
+50001033	Doppel-Peace 1
+50001034	Guten Morgen!
+50001035	Stolpern
+50001036	Weinen
+50001037	Ach, weiß nicht!
+50001038	Jep!
+50001039	Nein!
+50001040	Geknickt
+50001041	Genau!
+50001042	Niemals!
+50001043	Bitte, bitte?
+50001044	Doppel-Peace 2
+50001045	Doppel-Peace 3
+50001046	Nickerchen
+50001047	Geschenk geben
+50001048	Arm in Arm 1
+50001049	Arm in Arm 2
+50001050	Händchen halten 1
+50001051	Händchen halten 2
+50001052	Mitziehen
+50001053	Mitgezogen werden
+50001054	Jemanden halten
+50001055	Gehalten werden
+50001056	Peace (sitzend)
+50001057	Schräges Peace (sitzend)
+50001058	Herz (sitzend)
+50001059	Halbes Herz (sitzend)
+50001060	High Ten (sitzend)
+50001061	Angeben (sitzend)
+50001062	Jaaaa! (sitzend)
+50001063	Brav (sitzend)
+50001064	Doppel-Peace (sitzend)
+50001065	Uaah! (sitzend)
+50001066	Der Denker (sitzend)
+50001067	Miau♪ (sitzend)
+50001068	Armkissen
+50001069	Satz
+50001070	Männlich (stehend) 1
+50001071	Männlich (stehend) 2
+50001072	Männlich (sitzend) 1
+50001073	Männlich (sitzend) 2
+50001101	Augen zu
+50001102	Entschlossen
+50001103	Gequält
+50001104	Gequält (Augen zu)
+50001105	Qual
+50001106	Eifrig
+50001107	Staunen
+50001108	Wachsam
+50001109	Munter
+50001110	Brav
+50001111	Sanft
+50001112	Entspannt
+50001113	Geblendet
+50001114	Nachdenklich
+50001115	Besorgt
+50001116	Besorgt (Augen zu)
+50001117	Einsam
+50001118	Abwesend
+50001119	Ruhig
+50001120	Traurig
+50001121	Traurig (Augen zu)
+50001122	Leichtes Lächeln
+50001123	Frohes Grinsen
+50001124	Selbstsicher
+50001125	Selbstsicher (Augen zu)
+50001126	Verlegen
+50001127	Verlegen (Augen zu)
+50001128	Weinerlich
+50001129	Weinerlich (Augen zu)
+50001130	Überrascht
+50001131	Riesenschock
+50001132	Seitenblick
+50001133	Sexy
+50001134	Zwinkern (rechts)
+50001135	Zwinkern (links)
+50001136	Munteres Zwinkern (rechts)
+50001137	Munteres Zwinkern (links)
+50001138	Weinen (><)
+50001139	Weinen (><) + Schock
+50001140	Weiße Augen
+50001141	Weiße Augen + Schock
+50001144	Röte 1
+50001145	Röte 2
+50001146	Röte 3
+50001147	Röte 4
+50001148	Röte 5
+50001149	Röte 6
+50001150	Röte 7
+50001151	Röte 8
+50001152	Tränen 1
+50001153	Tränen 2
+50001154	Tränen 3
+50001155	Tränen 4
+50001206	Überrascht
+50001207	Mundwinkel unten
+50001208	Mundwinkel unten (leicht)
+50001209	Leichtes Lächeln
+50001210	Grinsen
+50001211	Küsschen
+50001212	Zähne
+50001213	Zähne zusammen
+50001214	Kichern
+50001215	Sprachlos
+50001216	Rufen
+50001217	Schrei
+50001218	Murmeln
+50001219	Breites Lächeln
+50001220	Katzenmund
+50001221	Neutral
 51000000	Helligkeit
 51000001	Filter
 51000002	Datum
@@ -2635,6 +2859,13 @@ cstm_skin.26.name	Pierretta (Zirkus)
 51000004	Meine Bilder (Ordner photos)
 51000007	JPEG (hohe Qualität)
 51000008	JPEG (niedrige Qualität)
+70010034	Hole in einem Song genau 39
+70020034	von COOL, GOOD, SAFE, BAD
+70030034	oder MISS.
+70040068	Sieh dir alle Auftritte im
+70040069	Mach 10 Fotos im
+70050068	Live Studio an.
+70050069	Photo Studio.
 80000001	Cyberpod (Miku)
 80000002	Cyberpod (Rin)
 80000003	Cyberpod (Len)

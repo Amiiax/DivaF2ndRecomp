@@ -436,6 +436,7 @@ name	Norsk
 1200026	Ikke plass til\nflere noter.
 1200027	Det er ikke plass til flere\nTechnical Zones. Slett en først.
 1200028	En Technical Zone kan ikke plasseres\nher: den er for nær en annen.
+1200029	Hvis du endrer taktarten, kan noter,\nChance Time og Technical Zone\netter denne takten bli slettet.\n\nObs! Endringen kan ikke angres.
 1200030	Noen data er erstattet fordi de\nnødvendige delene ikke er kjøpt ennå.
 1200031	Det er ikke plass til videoen.\nVelg en annen modul eller scene.
 1200032	Ingen data funnet.
@@ -469,7 +470,7 @@ name	Norsk
 1300002	Om opplåsingslisten.
 1300003	Om spillet med Edits.
 1300008	Om figurenes ønsker.
-1300010	Om kontakten med figurene.
+1300010	Om samvær med figurene.
 1300016	Om redigeringens\nhovedskjerm.
 1300017	Om enkel modus.
 1300018	Om Mikudayo.
@@ -524,6 +525,7 @@ name	Norsk
 1600007	Bildet kunne ikke lagres.
 1700000	En annen brukers lagrede data kan ikke brukes.
 1700001	For lite ledig plass.
+1700002	Slette andre lagringer for å frigjøre plass?
 1700007	Slutte å lagre?
 1700008	Slutte å laste inn?
 1700009	Slutte å slette?
@@ -541,6 +543,7 @@ name	Norsk
 1800006	Ca. %d sekunder igjen...
 1800007	Spillet kunne ikke installeres.
 1800008	Spillet er allerede installert.
+1800009	De installerte dataene er skadet.\nSpillet starter uten dem.
 2000000	Volum for knappelyder\n\ni rytmespillet.
 2000001	Volum for\n\nbakgrunnsmusikk.
 2000002	Volum for lydeffekter.
@@ -554,19 +557,19 @@ name	Norsk
 2000014	★Slett lagring
 2000015	Til tittelskjermen.
 2000016	Tilpass notene til tv-ens\n\nforsinkelse. Gjelder bare\n\nspillet med Edits.
-2000017	Still inn bildets størrelse.
+2000017	Still inn bildestørrelsen.
 2000018	3D i videoer og\n\nLive Studio.
 2000019	Dybden i 3D-bildet.
 2000020	Hvor langt 3D-bildet\n\nstikker ut.
 2000021	3D i videoer og Live\n\nStudio. Krever en 3D-tv.
 2000022	Dybden i 3D-bildet.\n\nKrever en 3D-tv.
-2000023	Hvor langt 3D-bildet stikker\n\nut. Krever en 3D-tv.
+2000023	Hvor langt 3D-bildet\n\nstikker ut.\n\nKrever en 3D-tv.
 2000024	Spillinnstillinger og\n\nsangtekst: japansk\n\nromaji eller engelsk.
 2000025	Lydinnstillinger.
 2000026	Skjerminnstillinger.
 2000027	Juster når notene skal\n\ntreffes i rytmespillet.
 2000028	Installer spilldata\n\npå PlayStation®3.
-2000030	Still inn det sikre området.
+2000030	Still inn sikkert område.
 2000031	Starte justeringen?
 2000032	Tre noter glir sakte over skjermen.\n\nTrykk på  når hver av dem når målet.
 2000033	Rytmespillets forsinkelse er beregnet. Hvis\ndu traff alle tre notene, bør det stemme.
@@ -699,6 +702,7 @@ name	Norsk
 3002703	I bildeinnstillingene bytter du bakgrunn.\nDet kan være et bilde fra spillet eller\nen fil fra lageret på PlayStation®3.
 3002704	Bildet må være 256x256 til 1920x1080, høyst\n10 MB, i JPEG eller PNG. Progressiv JPEG og\nlinjeflettet PNG virker ikke. Beklager!
 3002705	For å laste inn et bilde kreves det minst\n16 MB ledig plass på PlayStation®3, ok?
+3002706	Skjuler menyen figuren? Trykk på  for å flytte den eller\nSTART for å skjule den.
 3100101	Velkommen til rytmespillet! Her er det grunnleggende!\nVelg en sang og et nivå i listen. Under "Stil" velger\ndu figurenes moduler og spillebanens skin!
 3100103	Klapp figuren på hodet, så vokser hjerteballongen, men\nikke la den sprekke! Hvis den sprekker, eller hvis du\nberører feil sted, blir figuren sint. Pass på!
 3100104	Hvis du gjør det bra, kan figuren gå inn i "Fever"! Det\ner sjelden lurt å prikke, men under Fever er alt lov!
@@ -954,8 +958,42 @@ name	Norsk
 6110000	Skin
 11000000	Introfilm
 11001001	Introfilm
+11002000	Teaserbilde
+11002001	Emballasjefoto A
+11002002	Emballasjefoto B
+11002005	Piapros gruppebilde
+11050000	Stille hav
+11050001	Nordlys
+11050002	Purreee
+11050003	Miku-Miku-labyrinten
+11050004	Notebakgrunn
+11050005	Rosa
+11050006	Hav
+11050007	Mecha-bakgrunn
+11050008	Forlatt studio
+11050009	Nostalgi
+11050010	VS-valgskjerm
+11050011	Klasserom i tre 2
+11050012	Lysstråler!
+11050013	Klar blå himmel
+11050014	Hånd
+11050015	Sirkler
+11050016	Kyllingflokk
+11050017	Et slott eller noe sånt
+11050018	Fruktkurv
+11050019	Glitrende
+11050020	Det gode gamle prøvebildet
+11050021	Datamaskin
+11050022	Måneskinn og musikk
+11050023	Solskinn
+11050024	Lyder overalt
+11050025	Gjennom snøvinden
+11050026	Stjernehav
 11050027	Bakgrunn
+11050028	Slåsspill
+11050029	Sprø bakgrunn
 11050030	Rom
+11050031	Mørk skog
 30000000	Vis skygge
 30000001	Velg animasjon
 30000002	Still inn animasjon
@@ -1585,8 +1623,10 @@ name	Norsk
 37100000	Last inn eksempel
 37100001	Skriv passord
 37100002	Ny
+37100003	MP3-tittel
 37100004	Takt
 37100011	Takt %d
+37100100	Takt %04d, slag %d.%d\n
 40000000	Skal vi ikke innrede på nytt?
 40000001	Får jeg skifte klær?
 40000002	Får jeg bytte kanal?
@@ -1791,13 +1831,197 @@ name	Norsk
 40000533	Hurra!
 40000534	Supert!
 40000535	Å jøye meg...
+50000500	Velg positur
+50000501	Last inn oppstilling
+50000502	Lagre oppstilling
+50000503	Endre oppstilling
+50000504	Bildeinnstillinger
 50000505	Stil
 50000510	Mimikk
+50000511	Munn
+50000512	Blikkretning
+50000513	Skygger
+50000514	Positurgrupper
+50000516	Endre
+50000517	Positur
+50000518	Retning
+50000520	Speilvendt
+50000521	Kategori
 50000522	Animasjon
+50000523	Starttid
+50000524	Instrument
+50000530	Oppstilling %02d
 50000531	INGEN DATA
+50000532	Gi nytt navn
 50000533	Rekkefølge
 50000534	Slett
+50000535	Oppstilling %02d
+50000536	Navn på oppstilling
+50000540	Posisjon
+50000541	Lysstyrke
+50000542	Fargefilter
+50000543	Vis dato
+50000550	Foran
+50000551	Bak
+50000552	Mørk
+50000554	Lys
+50000556	Retro
+50000557	Polaroid
+50000558	Myk
+50000559	Livlig
+50000560	Kontrast
+50000561	Mørk tone
+50000562	Lys tone
+50000563	Film (rød)
+50000564	Film (blå)
+50000565	Svart-hvitt
+50000566	Sepia
 50000567	Ingen
+50000568	Nede til høyre
+50000569	Nede til venstre
+50000570	Oppe til høyre
+50000571	Oppe til venstre
+50001001	V-tegn
+50001002	Hjerte
+50001003	Egen positur
+50001004	Halvt hjerte
+50001006	Høyt opp!
+50001007	Ha det!
+50001008	Mjau♪
+50001009	Vektløs
+50001010	Fortvilet
+50001011	Giv akt!
+50001012	Hopp!
+50001013	Hei, du!
+50001014	Kom hit!
+50001015	Pen og pyntelig
+50001016	Hurra!
+50001017	Hihi♪
+50001018	Hemmeligheter
+50001019	Sprek
+50001020	Balanserer
+50001021	Her borte!
+50001022	Full gass!
+50001023	Hit og dit
+50001024	Tenkeren
+50001025	Setter seg
+50001026	Oi oi!
+50001027	Nummer én!
+50001028	Håndtrykk
+50001029	Hva synes du?
+50001030	Jaaaa!
+50001031	Niks!
+50001032	Hva nå...?
+50001033	Dobbelt V-tegn 1
+50001034	God morgen!
+50001035	Snubler
+50001036	Gråter
+50001037	Å, jeg vet ikke!
+50001038	Jepp!
+50001039	Nei!
+50001040	Nedslått
+50001041	Nettopp!
+50001042	Aldri!
+50001043	Vær så snill?
+50001044	Dobbelt V-tegn 2
+50001045	Dobbelt V-tegn 3
+50001046	Blund
+50001047	Gir en gave
+50001048	Arm i arm 1
+50001049	Arm i arm 2
+50001050	Hånd i hånd 1
+50001051	Hånd i hånd 2
+50001052	Drar med seg
+50001053	Blir dratt med
+50001054	Holder om noen
+50001055	Blir holdt
+50001056	V-tegn (sittende)
+50001057	Skrått V-tegn (sittende)
+50001058	Hjerte (sittende)
+50001059	Halvt hjerte (sittende)
+50001060	High ten (sittende)
+50001061	Skryter (sittende)
+50001062	Jaaaa! (sittende)
+50001063	Pen og pyntelig (sittende)
+50001064	Dobbelt V-tegn (sittende)
+50001065	Oi oi! (sittende)
+50001066	Tenkeren (sittende)
+50001067	Mjau♪ (sittende)
+50001068	Armpute
+50001069	Sprang
+50001070	Mandig (stående) 1
+50001071	Mandig (stående) 2
+50001072	Mandig (sittende) 1
+50001073	Mandig (sittende) 2
+50001101	Lukkede øyne
+50001102	Bestemt
+50001103	Forpint
+50001104	Forpint (lukkede øyne)
+50001105	Kval
+50001106	Ivrig
+50001107	Undring
+50001108	Årvåken
+50001109	Kvikk
+50001110	Pen og pyntelig
+50001111	Mild
+50001112	Avslappet
+50001113	Blendet
+50001114	Ettertenksom
+50001115	Bekymret
+50001116	Bekymret (lukkede øyne)
+50001117	Ensom
+50001118	Fraværende
+50001119	Rolig
+50001120	Trist
+50001121	Trist (lukkede øyne)
+50001122	Lite smil
+50001123	Glad glis
+50001124	Selvsikker
+50001125	Selvsikker (lukkede øyne)
+50001126	Forlegen
+50001127	Forlegen (lukkede øyne)
+50001128	Gråtkvalt
+50001129	Gråtkvalt (lukkede øyne)
+50001130	Overrasket
+50001131	Kjempesjokk
+50001132	Sideblikk
+50001133	Sexy
+50001134	Blunk (høyre)
+50001135	Blunk (venstre)
+50001136	Kvikt blunk (høyre)
+50001137	Kvikt blunk (venstre)
+50001138	Gråt (><)
+50001139	Gråt (><) + sjokk
+50001140	Hvite øyne
+50001141	Hvite øyne + sjokk
+50001144	Rødming 1
+50001145	Rødming 2
+50001146	Rødming 3
+50001147	Rødming 4
+50001148	Rødming 5
+50001149	Rødming 6
+50001150	Rødming 7
+50001151	Rødming 8
+50001152	Tårer 1
+50001153	Tårer 2
+50001154	Tårer 3
+50001155	Tårer 4
+50001206	Overrasket
+50001207	Nedover
+50001208	Nedover (litt)
+50001209	Lite smil
+50001210	Glis
+50001211	Kyss
+50001212	Tenner
+50001213	Sammenbitte tenner
+50001214	Fnis
+50001215	Målløs
+50001216	Roper
+50001217	Skrik
+50001218	Mumler
+50001219	Stort smil
+50001220	Kattemunn
+50001221	Nøytral
 51000000	Lysstyrke
 51000001	Fargefilter
 51000002	Vis dato
@@ -1956,6 +2180,7 @@ name	Norsk
 70010031	Klar med 1 SAFE.
 70010032	Klar 39 ganger med 1 SAFE.
 70010033	Klar en sang med SAFE på
+70010034	Få nøyaktig 39 av én av
 70010035	Spill med tre på en gang:
 70010036	Klar alt ved hjelp av
 70010037	Klar alt ved hjelp av
@@ -2039,6 +2264,7 @@ name	Norsk
 70020030	ganger.
 70020032	
 70020033	siste note.
+70020034	COOL/GOOD/SAFE/BAD/MISS i
 70020035	utfordringer.
 70020036	Stealthy Target.
 70020037	Chaos Storm.
@@ -2081,6 +2307,7 @@ name	Norsk
 70030016	rytmespillet.
 70030017	rytmespillet.
 70030028	
+70030034	en sang.
 70030036	
 70030037	
 70030038	
@@ -2088,6 +2315,10 @@ name	Norsk
 70030040	
 70030052	figuren.
 70030070	
+70040068	Se alle opptredener i
+70040069	Ta 10 bilder i Photo
+70050068	Live Studio.
+70050069	Studio.
 80000100	Ta av
 90000000	Klar sangen én gang.
 90000003	Klar sangen 5 ganger.
@@ -2120,27 +2351,27 @@ name	Norsk
 90000061	"Nano-targeter"
 90000062	(gjenstand).
 90000063	Klar en sang med
-90000064	"Wind-Up Key"
+90000064	"Opptrekksnøkkel"
 90000065	(gjenstand).
-90000067	"Heart".
-90000070	"Mechanical Wings"
+90000067	"Hjerte".
+90000070	"Mekaniske vinger"
 90000071	(stilgjenstand).
-90000073	"Monocle".
-90000076	"Fake Mustache"
+90000073	"Monokkel".
+90000076	"Løsbart"
 90000077	(gjenstand).
-90000079	"Bird's Nest"
+90000079	"Fuglerede"
 90000080	(gjenstand).
-90000082	"White Eyepatch"
+90000082	"Hvit øyelapp"
 90000083	(gjenstand).
-90000085	"White Mask"
+90000085	"Munnbind"
 90000086	(gjenstand).
-90000088	"Nekomata Tails"
+90000088	"Nekomata-haler"
 90000089	(gjenstand).
 90000090	Klar en sang med
-90000091	"Mini Silk Hat"
+90000091	"Liten flosshatt"
 90000092	(gjenstand).
-90000094	"Black Bookbag" eller
-90000095	"Red Bookbag".
+90000094	"Skolesekk (svart)" eller
+90000095	"Skolesekk (rød)".
 90000096	Klar sangen med en
 90000097	gjenstand til ansiktet.
 90000102	Klar sangen med 0 av enten

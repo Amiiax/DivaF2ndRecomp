@@ -436,6 +436,7 @@ name	Nederlands
 1200026	Ruimte voor noten\nis vol.
 1200027	Er kunnen geen Technical Zones\nmeer bij. Wis er eerst een die\nje al hebt geplaatst.
 1200028	Hier kan geen Technical Zone:\nhij ligt te dicht bij een\nandere Technical Zone.
+1200029	Als je de maatsoort wijzigt, kunnen\nnoten, Chance Time en Technical Zones\nna deze maat verdwijnen.\n\nLet op: dit kun je niet ongedaan maken.
 1200030	Sommige gegevens zijn vervangen,\nomdat je de bijbehorende\ninhoud nog niet hebt gekocht.
 1200031	De videoruimte is vol.\nKies een andere module of een\nander podium.
 1200032	Geen gegevens gevonden.
@@ -524,6 +525,7 @@ name	Nederlands
 1600007	Afbeelding opslaan mislukt.
 1700000	Opslag van een ander kan niet worden gebruikt.
 1700001	Te weinig ruimte.
+1700002	Andere opslagdata wissen om ruimte te maken?
 1700007	Opslaan annuleren?
 1700008	Laden annuleren?
 1700009	Wissen annuleren?
@@ -541,6 +543,7 @@ name	Nederlands
 1800006	Nog %d seconden...
 1800007	Installeren mislukt.
 1800008	Het spel is al geïnstalleerd.
+1800009	De geïnstalleerde gegevens zijn beschadigd.\nHet spel start zonder die gegevens.
 2000000	Volume van de knoppen\n\ntijdens het ritmespel.
 2000001	Volume van de\n\nachtergrondmuziek.
 2000002	Volume van de effecten.
@@ -699,6 +702,7 @@ name	Nederlands
 3002703	Kies "Afbeelding" voor een andere achtergrond. Neem een\nafbeelding uit het spel of een bestand dat op\nhet PlayStation®3-systeem\nstaat.
 3002704	Afbeeldingen moeten tussen 256x256 en 1920x1080 zijn,\nhoogstens 10 MB, in JPEG of PNG. Progressive JPEG en\ninterlaced PNG werken niet.\nSorry!
 3002705	Om een afbeelding te laden, moet er minstens 16 MB vrij\nzijn op het PlayStation®3-systeem,\noké?
+3002706	Zit het menu voor je personage? Verplaats het met  of\nverberg het met START.
 3100101	Welkom bij het ritmespel! Eerst de basis!\nKies een nummer uit de lijst en een niveau. Bij\n"Aanpassen" kies je de modules van je personage en een\nskin voor het speelveld!
 3100103	Aai het personage over het hoofd en de hartballon groeit,\nmaar laat hem niet knappen! Knapt hij, of raak je een\nverkeerde plek aan, dan wordt het personage\nboos. Pas dus op!
 3100104	Doe je het goed, dan komt je personage misschien in\n"Fever"! Prikken is meestal geen goed idee,\nmaar tijdens Fever mag alles!
@@ -954,8 +958,42 @@ name	Nederlands
 6110000	Skin
 11000000	Openingsfilm
 11001001	Openingsfilm
+11002000	Teaserafbeelding
+11002001	Verpakkingsfoto A
+11002002	Verpakkingsfoto B
+11002005	Piapro-groepsfoto
+11050000	Kalme zee
+11050001	Poollicht
+11050002	Preiii
+11050003	Miku-Miku-doolhof
+11050004	Bladmuziekachtergrond
+11050005	Roze
+11050006	Zee
+11050007	Mecha-achtergrond
+11050008	Verlaten studio
+11050009	Nostalgie
+11050010	VS-keuzescherm
+11050011	Houten klaslokaal 2
+11050012	Lichtstralen!
+11050013	Helderblauwe lucht
+11050014	Hand
+11050015	Cirkels
+11050016	Zwerm kuikentjes
+11050017	Een kasteel of zoiets
+11050018	Fruitmand
+11050019	Fonkelend
+11050020	Het oude vertrouwde testbeeld
+11050021	Computer
+11050022	Maanlicht en muziek
+11050023	Zonneschijn
+11050024	Overal klanken
+11050025	Door de sneeuwwind
+11050026	Sterrenzee
 11050027	Achtergrond
+11050028	Vechtspel
+11050029	Maffe achtergrond
 11050030	Kamer
+11050031	Donker bos
 30000000	Schaduw tonen
 30000001	Animatie kiezen
 30000002	Animatie instellen
@@ -1585,8 +1623,10 @@ name	Nederlands
 37100000	Voorbeeld laden
 37100001	Typ een wachtwoord
 37100002	Nieuw
+37100003	Titel van de mp3
 37100004	Maat
 37100011	Maat %d
+37100100	Maat %04d, tel %d.%d\n
 40000000	Misschien moet het hier eens anders.
 40000001	Vind je het erg als ik me omkleed?
 40000002	Mag ik een andere zender kiezen?
@@ -1791,13 +1831,197 @@ name	Nederlands
 40000533	Joepie!
 40000534	Mooi!
 40000535	O hemel...
+50000500	Pose kiezen
+50000501	Opstelling laden
+50000502	Opstelling opslaan
+50000503	Opstelling bewerken
+50000504	Beeldinstellingen
 50000505	Aanpassen
 50000510	Uitdrukking
+50000511	Mond
+50000512	Kijkrichting
+50000513	Schaduwen
+50000514	Posegroepen
+50000516	Bewerken
+50000517	Pose
+50000518	Richting
+50000520	Gespiegeld
+50000521	Categorie
 50000522	Animatie
+50000523	Starttijd
+50000524	Instrument
+50000530	Opstelling %02d
 50000531	GEEN DATA
+50000532	Naam wijzigen
 50000533	Verplaatsen
 50000534	Wissen
+50000535	Opstelling %02d
+50000536	Naam van de opstelling
+50000540	Positie
+50000541	Helderheid
+50000542	Kleurfilter
+50000543	Datum tonen
+50000550	Voor
+50000551	Achter
+50000552	Donker
+50000554	Licht
+50000556	Retro
+50000557	Polaroid
+50000558	Zacht
+50000559	Levendig
+50000560	Contrast
+50000561	Donker verwassen
+50000562	Licht verwassen
+50000563	Film (rood)
+50000564	Film (blauw)
+50000565	Zwart-wit
+50000566	Sepia
 50000567	Geen
+50000568	Rechtsonder
+50000569	Linksonder
+50000570	Rechtsboven
+50000571	Linksboven
+50001001	Peace
+50001002	Hart
+50001003	Eigen pose
+50001004	Half hart
+50001006	Hoog in de lucht!
+50001007	Doei!
+50001008	Miauw♪
+50001009	Gewichtloos
+50001010	Wanhopig
+50001011	In de houding!
+50001012	Spring!
+50001013	Hé, jij!
+50001014	Kom hier!
+50001015	Keurig
+50001016	Hoera!
+50001017	Hihi♪
+50001018	Geheimpjes
+50001019	Energiek
+50001020	Balanceren
+50001021	Hierheen!
+50001022	Vol gas!
+50001023	Hier en daar
+50001024	De denker
+50001025	Gaan zitten
+50001026	Jemig!
+50001027	Nummer één!
+50001028	Handdruk
+50001029	Wat vind je?
+50001030	Joepie!
+50001031	Echt niet!
+50001032	Wat nu...?
+50001033	Dubbel peace 1
+50001034	Goedemorgen!
+50001035	Struikelen
+50001036	Huilen
+50001037	O, geen idee!
+50001038	Ja!
+50001039	Nee!
+50001040	Sip
+50001041	Precies!
+50001042	Geen sprake van!
+50001043	Alsjeblieft?
+50001044	Dubbel peace 2
+50001045	Dubbel peace 3
+50001046	Dutje
+50001047	Cadeau geven
+50001048	Arm in arm 1
+50001049	Arm in arm 2
+50001050	Hand in hand 1
+50001051	Hand in hand 2
+50001052	Meesleuren
+50001053	Meegesleurd
+50001054	Iemand vasthouden
+50001055	Vastgehouden
+50001056	Peace (zittend)
+50001057	Schuin peace (zittend)
+50001058	Hart (zittend)
+50001059	Half hart (zittend)
+50001060	High ten (zittend)
+50001061	Opscheppen (zittend)
+50001062	Joepie! (zittend)
+50001063	Keurig (zittend)
+50001064	Dubbel peace (zittend)
+50001065	Jemig! (zittend)
+50001066	De denker (zittend)
+50001067	Miauw♪ (zittend)
+50001068	Armkussen
+50001069	Luchtsprong
+50001070	Stoer (staand) 1
+50001071	Stoer (staand) 2
+50001072	Stoer (zittend) 1
+50001073	Stoer (zittend) 2
+50001101	Ogen dicht
+50001102	Vastberaden
+50001103	Pijnlijk
+50001104	Pijnlijk (ogen dicht)
+50001105	Kwelling
+50001106	Gretig
+50001107	Verwondering
+50001108	Alert
+50001109	Opgewekt
+50001110	Keurig
+50001111	Zachtaardig
+50001112	Ontspannen
+50001113	Verblind
+50001114	Bedachtzaam
+50001115	Bezorgd
+50001116	Bezorgd (ogen dicht)
+50001117	Eenzaam
+50001118	Afwezig
+50001119	Kalm
+50001120	Verdrietig
+50001121	Verdrietig (ogen dicht)
+50001122	Glimlachje
+50001123	Blije grijns
+50001124	Zelfverzekerd
+50001125	Zelfverzekerd (ogen dicht)
+50001126	Verlegen
+50001127	Verlegen (ogen dicht)
+50001128	Huilerig
+50001129	Huilerig (ogen dicht)
+50001130	Verrast
+50001131	Enorme schok
+50001132	Zijdelingse blik
+50001133	Sexy
+50001134	Knipoog (rechts)
+50001135	Knipoog (links)
+50001136	Vrolijke knipoog (rechts)
+50001137	Vrolijke knipoog (links)
+50001138	Huilen (><)
+50001139	Huilen (><) + schok
+50001140	Witte ogen
+50001141	Witte ogen + schok
+50001144	Blos 1
+50001145	Blos 2
+50001146	Blos 3
+50001147	Blos 4
+50001148	Blos 5
+50001149	Blos 6
+50001150	Blos 7
+50001151	Blos 8
+50001152	Tranen 1
+50001153	Tranen 2
+50001154	Tranen 3
+50001155	Tranen 4
+50001206	Verrast
+50001207	Omlaag
+50001208	Omlaag (licht)
+50001209	Glimlachje
+50001210	Grijns
+50001211	Kusje
+50001212	Tanden bloot
+50001213	Tanden op elkaar
+50001214	Gegrinnik
+50001215	Sprakeloos
+50001216	Schreeuwen
+50001217	Gil
+50001218	Mompelen
+50001219	Brede glimlach
+50001220	Kattenmond
+50001221	Neutraal
 51000000	Helderheid
 51000001	Kleurfilter
 51000002	Datum tonen
@@ -1956,6 +2180,7 @@ name	Nederlands
 70010031	Haal met 1 SAFE.
 70010032	Haal 39 keer met 1 SAFE.
 70010033	Haal een nummer met SAFE op
+70010034	Haal in een nummer precies
 70010035	Speel een nummer met drie
 70010036	Haal alle nummers met
 70010037	Haal alle nummers met
@@ -2039,6 +2264,7 @@ name	Nederlands
 70020030	keer.
 70020032	
 70020033	de allerlaatste noot.
+70020034	39 keer COOL, GOOD, SAFE,
 70020035	uitdagingsitems tegelijk.
 70020036	Stealthy Target.
 70020037	Chaos Storm.
@@ -2081,6 +2307,7 @@ name	Nederlands
 70030016	ritmespel.
 70030017	het ritmespel.
 70030028	
+70030034	BAD of MISS.
 70030036	
 70030037	
 70030038	
@@ -2088,6 +2315,10 @@ name	Nederlands
 70030040	
 70030052	personage.
 70030070	
+70040068	Bekijk alle optredens in de
+70040069	Maak 10 foto's in de Photo
+70050068	Live Studio.
+70050069	Studio.
 80000100	Weghalen
 90000000	Haal dit nummer een keer.
 90000003	Haal dit nummer 5 keer.
@@ -2120,27 +2351,27 @@ name	Nederlands
 90000061	item "Nano-targeter"
 90000062	Target".
 90000063	Haal dit nummer met het item
-90000064	"Wind-Up Key"
+90000064	"Opwindsleutel"
 90000065	Target".
-90000067	"Heart".
-90000070	"Mechanical Wings"
+90000067	"Hart".
+90000070	"Mechanische vleugels"
 90000071	op de rug.
 90000073	"Monocle".
-90000076	"Fake Mustache"
+90000076	"Nepsnor"
 90000077	Target".
-90000079	"Bird's Nest"
+90000079	"Vogelnest"
 90000080	Target".
-90000082	"White Eyepatch"
+90000082	"Wit ooglapje"
 90000083	Target".
-90000085	"White Mask"
+90000085	"Mondkapje"
 90000086	Target".
-90000088	"Nekomata Tails"
+90000088	"Nekomata-staarten"
 90000089	Target".
 90000090	Haal dit nummer met het item
-90000091	"Mini Silk Hat"
+90000091	"Mini-hoge hoed"
 90000092	Target".
-90000094	"Black Bookbag" of
-90000095	"Red Bookbag".
+90000094	"Schooltas (zwart)" of
+90000095	"Schooltas (rood)".
 90000096	Haal dit nummer met een
 90000097	gezichtsitem.
 90000102	Haal dit nummer met 0 keer

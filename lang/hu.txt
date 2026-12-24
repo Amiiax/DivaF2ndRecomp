@@ -437,6 +437,7 @@ letters	Őőű
 1200026	Nem fér el több hang.
 1200027	Nem fér el több Technical\nZone. Előbb törölj egyet!
 1200028	Ide nem tehetsz Technical Zone-t:\ntúl közel van egy másikhoz.
+1200029	Az ütemmutató módosítása törölheti az\nütem utáni hangjegyeket, a Chance\nTime-ot és a Technical Zone-t.\n\nFigyelem: ez nem vonható vissza.
 1200030	Néhány adat kicserélődött, mert a\nszükséges elemeket még nem vetted meg.
 1200031	Nem fér el a videó. Válassz\nmásik modult vagy színpadot!
 1200032	Nincs adat.
@@ -475,7 +476,7 @@ letters	Őőű
 1300017	A könnyű módról.
 1300018	Mikudayóról.
 1300019	A stílusokról.
-1300020	A karakterek elhelyezéséről.
+1300020	A szereplők elhelyezése.
 1300021	Az animációkról.
 1300022	A kamerákról.
 1300023	A hangokról.
@@ -525,6 +526,7 @@ letters	Őőű
 1600007	Nem sikerült menteni a képet.
 1700000	Más felhasználó mentése nem használható.
 1700001	Nincs elég szabad hely.
+1700002	Törölsz más mentéseket, hogy legyen hely?
 1700007	Leállítod a mentést?
 1700008	Leállítod a betöltést?
 1700009	Leállítod a törlést?
@@ -542,6 +544,7 @@ letters	Őőű
 1800006	Még kb. %d másodperc...
 1800007	Nem sikerült telepíteni a játékot.
 1800008	A játék már telepítve van.
+1800009	A telepített adatok sérültek.\nA játék ezek nélkül indul.
 2000000	A gombok hangereje\n\na ritmusjátékban.
 2000001	A háttérzene hangereje.
 2000002	A hanghatások hangereje.
@@ -562,7 +565,7 @@ letters	Őőű
 2000021	3D a videókban és a\n\nLive Studióban. 3D\n\ntévé kell hozzá.
 2000022	A 3D kép mélysége.\n\n3D tévé kell hozzá.
 2000023	Mennyire lép ki a 3D kép a\n\nsíkból. 3D tévé kell hozzá.
-2000024	Játékbeállítások és dalszöveg:\n\njapán romaji vagy angol.
+2000024	Játékbeállítások és\n\ndalszöveg: japán romaji\n\nvagy angol.
 2000025	Hangbeállítások.
 2000026	Képbeállítások.
 2000027	Mikor kell eltalálni\n\na hangokat a\n\nritmusjátékban.
@@ -700,6 +703,7 @@ letters	Őőű
 3002703	A képbeállításoknál hátteret váltasz. Lehet a játék\negyik képe vagy egy fájl a PlayStation®3 tárhelyéről.
 3002704	A kép 256x256 és 1920x1080 közötti, legfeljebb\n10 MB-os JPEG vagy PNG lehet. A progresszív JPEG\nés a váltottsoros PNG nem működik. Sajnáljuk!
 3002705	Kép betöltéséhez legalább 16 MB szabad\nhely kell a PlayStation®3-on, rendben?
+3002706	A menü eltakarja a karaktert? A  gombbal arrébb teheted,\na START gombbal elrejtheted.
 3100101	Üdv a ritmusjátékban! Itt vannak az alapok! Válassz dalt\nés nehézséget a listából! A "Stílus" pontban választod\nki a karakterek moduljait és a játéktér skinjét!
 3100103	Simogasd meg a karakter fejét, és nő a szívlufi, de\nne hagyd kidurranni! Ha kidurran, vagy rossz helyen\nérsz hozzá, a karakter megharagszik. Vigyázz!
 3100104	Ha ügyes vagy, a karakter "Fever"\nállapotba kerülhet! Bökdösni általában nem\njó ötlet, de Fever alatt mindent szabad!
@@ -955,8 +959,42 @@ letters	Őőű
 6110000	Skin
 11000000	Nyitóvideó
 11001001	Nyitóvideó
+11002000	Előzetes kép
+11002001	Dobozfotó A
+11002002	Dobozfotó B
+11002005	Piapro csoportkép
+11050000	Csendes tenger
+11050001	Sarki fény
+11050002	Póóóré
+11050003	Miku-Miku labirintus
+11050004	Kottás háttér
+11050005	Rózsaszín
+11050006	Tenger
+11050007	Mechás háttér
+11050008	Elhagyott stúdió
+11050009	Nosztalgia
+11050010	VS-választó képernyő
+11050011	Fa tanterem 2
+11050012	Fénynyalábok!
+11050013	Tiszta kék ég
+11050014	Kéz
+11050015	Körök
+11050016	Csibesereg
+11050017	Egy kastély vagy valami
+11050018	Gyümölcskosár
+11050019	Csillogás
+11050020	A jó öreg monoszkóp
+11050021	Számítógép
+11050022	Holdfény és zene
+11050023	Napsütés
+11050024	Hangok mindenütt
+11050025	A havas szélen át
+11050026	Csillagtenger
 11050027	Háttér
+11050028	Verekedős játék
+11050029	Őrült háttér
 11050030	Szoba
+11050031	Sötét erdő
 30000000	Árnyék mutatása
 30000001	Animáció választása
 30000002	Animáció beállítása
@@ -1586,8 +1624,10 @@ letters	Őőű
 37100000	Minta betöltése
 37100001	Írd be a jelszót!
 37100002	Új
+37100003	MP3 címe
 37100004	Ütem
 37100011	%d. ütem
+37100100	%04d. ütem, %d.%d. ütés\n
 40000000	Nem rendezzük át egy kicsit?
 40000001	Átöltözhetek?
 40000002	Elkapcsolhatok?
@@ -1792,13 +1832,197 @@ letters	Őőű
 40000533	Hurrá!
 40000534	Szuper!
 40000535	Jaj, istenem...
+50000500	Póz választása
+50000501	Beállítás betöltése
+50000502	Beállítás mentése
+50000503	Beállítás szerkesztése
+50000504	Képbeállítások
 50000505	Stílus
 50000510	Arckifejezés
+50000511	Száj
+50000512	Tekintet iránya
+50000513	Árnyékok
+50000514	Pózcsoportok
+50000516	Szerkesztés
+50000517	Póz
+50000518	Irány
+50000520	Tükrözött
+50000521	Kategória
 50000522	Animáció
+50000523	Kezdési idő
+50000524	Hangszer
+50000530	%02d. beállítás
 50000531	NINCS ADAT
+50000532	Átnevezés
 50000533	Sorrend
 50000534	Törlés
+50000535	%02d. beállítás
+50000536	A beállítás neve
+50000540	Helyzet
+50000541	Fényerő
+50000542	Színszűrő
+50000543	Dátum mutatása
+50000550	Elöl
+50000551	Hátul
+50000552	Sötét
+50000554	Világos
+50000556	Retró
+50000557	Polaroid
+50000558	Lágy
+50000559	Élénk
+50000560	Kontraszt
+50000561	Sötét árnyalat
+50000562	Világos árnyalat
+50000563	Mozi (piros)
+50000564	Mozi (kék)
+50000565	Fekete-fehér
+50000566	Szépia
 50000567	Nincs
+50000568	Jobbra lent
+50000569	Balra lent
+50000570	Jobbra fent
+50000571	Balra fent
+50001001	Győzelem
+50001002	Szív
+50001003	Jellegzetes póz
+50001004	Fél szív
+50001006	Jó magasra!
+50001007	Pápá!
+50001008	Miau♪
+50001009	Súlytalanság
+50001010	Kétségbeesés
+50001011	Vigyázz!
+50001012	Ugrás!
+50001013	Hé, te!
+50001014	Gyere ide!
+50001015	Illedelmesen
+50001016	Hurrá!
+50001017	Hihi♪
+50001018	Titkok
+50001019	Lendületesen
+50001020	Egyensúlyozás
+50001021	Erre!
+50001022	Teljes gőzzel!
+50001023	Ide-oda
+50001024	A gondolkodó
+50001025	Leülés
+50001026	Jaj!
+50001027	Első vagyok!
+50001028	Kézfogás
+50001029	Na, milyen?
+50001030	Jupííí!
+50001031	Nem-nem!
+50001032	Most mi legyen...?
+50001033	Dupla győzelem 1
+50001034	Jó reggelt!
+50001035	Botlás
+50001036	Sírás
+50001037	Jaj, nem tudom!
+50001038	Aha!
+50001039	Nem!
+50001040	Levertség
+50001041	Pontosan!
+50001042	Szó sem lehet róla!
+50001043	Légyszi?
+50001044	Dupla győzelem 2
+50001045	Dupla győzelem 3
+50001046	Szundi
+50001047	Ajándékozás
+50001048	Karonfogva 1
+50001049	Karonfogva 2
+50001050	Kéz a kézben 1
+50001051	Kéz a kézben 2
+50001052	Húzás
+50001053	Húzva
+50001054	Valakit tartva
+50001055	Karokban
+50001056	Győzelem (ülve)
+50001057	Döntött győzelem (ülve)
+50001058	Szív (ülve)
+50001059	Fél szív (ülve)
+50001060	Csapj bele! (ülve)
+50001061	Felvágás (ülve)
+50001062	Jupííí! (ülve)
+50001063	Illedelmesen (ülve)
+50001064	Dupla győzelem (ülve)
+50001065	Jaj! (ülve)
+50001066	A gondolkodó (ülve)
+50001067	Miau♪ (ülve)
+50001068	Karpárna
+50001069	Szökkenés
+50001070	Férfiasan (állva) 1
+50001071	Férfiasan (állva) 2
+50001072	Férfiasan (ülve) 1
+50001073	Férfiasan (ülve) 2
+50001101	Csukott szem
+50001102	Elszántság
+50001103	Fájdalom
+50001104	Fájdalom (csukott szem)
+50001105	Gyötrelem
+50001106	Buzgóság
+50001107	Ámulat
+50001108	Éberség
+50001109	Élénkség
+50001110	Illedelmesen
+50001111	Gyengédség
+50001112	Nyugalom
+50001113	Elvakítva
+50001114	Töprengés
+50001115	Aggodalom
+50001116	Aggodalom (csukott szem)
+50001117	Magány
+50001118	Révedezés
+50001119	Higgadtság
+50001120	Szomorúság
+50001121	Szomorúság (csukott szem)
+50001122	Halvány mosoly
+50001123	Boldog vigyor
+50001124	Magabiztosság
+50001125	Magabiztosság (csukott szem)
+50001126	Zavar
+50001127	Zavar (csukott szem)
+50001128	Sírósan
+50001129	Sírósan (csukott szem)
+50001130	Meglepetés
+50001131	Óriási sokk
+50001132	Oldalpillantás
+50001133	Szexi
+50001134	Kacsintás (jobb)
+50001135	Kacsintás (bal)
+50001136	Élénk kacsintás (jobb)
+50001137	Élénk kacsintás (bal)
+50001138	Sírás (><)
+50001139	Sírás (><) + sokk
+50001140	Fehér szem
+50001141	Fehér szem + sokk
+50001144	Pirulás 1
+50001145	Pirulás 2
+50001146	Pirulás 3
+50001147	Pirulás 4
+50001148	Pirulás 5
+50001149	Pirulás 6
+50001150	Pirulás 7
+50001151	Pirulás 8
+50001152	Könnyek 1
+50001153	Könnyek 2
+50001154	Könnyek 3
+50001155	Könnyek 4
+50001206	Meglepetés
+50001207	Lefelé
+50001208	Lefelé (kicsit)
+50001209	Halvány mosoly
+50001210	Vigyor
+50001211	Puszi
+50001212	Fogak
+50001213	Összeszorított fogak
+50001214	Kuncogás
+50001215	Elképedés
+50001216	Kiáltás
+50001217	Sikoly
+50001218	Motyogás
+50001219	Széles mosoly
+50001220	Cicaszáj
+50001221	Semleges
 51000000	Fényerő
 51000001	Színszűrő
 51000002	Dátum
@@ -1957,6 +2181,7 @@ letters	Őőű
 70010031	Teljesítsd 1 SAFE-fel!
 70010032	39-szer, 1 SAFE-fel.
 70010033	Teljesítsd SAFE-fel az
+70010034	Szerezz egy dalban pontosan
 70010035	Játssz egyszerre hárommal:
 70010036	Teljesíts mindent ezzel:
 70010037	Teljesíts mindent ezzel:
@@ -2040,6 +2265,7 @@ letters	Őőű
 70020030	-szor.
 70020032	
 70020033	utolsó hangra!
+70020034	39 darab COOL, GOOD, SAFE,
 70020035	kihívástárgyak.
 70020036	Stealthy Target.
 70020037	Chaos Storm.
@@ -2082,6 +2308,7 @@ letters	Őőű
 70030016	ritmusjáték.
 70030017	ritmusjáték.
 70030028	
+70030034	BAD vagy MISS értékelést.
 70030036	
 70030037	
 70030038	
@@ -2089,6 +2316,10 @@ letters	Őőű
 70030040	
 70030052	karakter.
 70030070	
+70040068	Nézd meg az összes fellépést a
+70040069	Készíts 10 fotót a Photo
+70050068	Live Studióban.
+70050069	Studióban.
 80000100	Levesz
 90000000	Teljesítsd a dalt egyszer!
 90000003	Teljesítsd a dalt 5-ször!
@@ -2121,27 +2352,27 @@ letters	Őőű
 90000061	"Nano-targeter"
 90000062	(tárgy).
 90000063	Teljesíts egy dalt ebben:
-90000064	"Wind-Up Key"
+90000064	"Felhúzókulcs"
 90000065	(tárgy).
-90000067	"Heart".
-90000070	"Mechanical Wings"
+90000067	"Szív".
+90000070	"Gépszárny"
 90000071	(kiegészítő).
-90000073	"Monocle".
-90000076	"Fake Mustache"
+90000073	"Monokli".
+90000076	"Álbajusz"
 90000077	(tárgy).
-90000079	"Bird's Nest"
+90000079	"Madárfészek"
 90000080	(tárgy).
-90000082	"White Eyepatch"
+90000082	"Szemkötő (fehér)"
 90000083	(tárgy).
-90000085	"White Mask"
+90000085	"Szájmaszk"
 90000086	(tárgy).
-90000088	"Nekomata Tails"
+90000088	"Nekomata-farkak"
 90000089	(tárgy).
 90000090	Teljesíts egy dalt ebben:
-90000091	"Mini Silk Hat"
+90000091	"Mini cilinder"
 90000092	(tárgy).
-90000094	"Black Bookbag" vagy
-90000095	"Red Bookbag".
+90000094	"Iskolatáska (fekete)" vagy
+90000095	"Iskolatáska (piros)".
 90000096	Teljesítsd a dalt
 90000097	arcra való tárggyal!
 90000102	Teljesítsd úgy, hogy 0 van

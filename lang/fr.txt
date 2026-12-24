@@ -438,13 +438,13 @@ letters	Œœ
 1000118	Sauvegarde introuvable.
 1000119	Sauvegarde trouvée :\nchoisissez la sauvegarde à importer.
 1000120	Temps de jeu （%d:%d:%d）
-1000121	La sauvegarde importée deviendra les données système %d.\nSi les données système %d existent, elles seront écrasées. \nSauvegarder la sauvegarde japonaise de « Hatsune Miku: Project DIVA F 2nd » \ncomme données système %d ?
-1000122	La sauvegarde de la version japonaise de « Hatsune Miku: Project DIVA F 2nd » \na bien été enregistrée.  \nChoisissez-la dans « LOAD GAME » sur \nl'écran titre pour commencer.
+1000121	La sauvegarde importée deviendra les données système %d.\nSi les données système %d existent, elles seront écrasées. \nEnregistrer la sauvegarde japonaise de \n« Hatsune Miku: Project DIVA F 2nd » à cet endroit ?
+1000122	La sauvegarde japonaise de \n« Hatsune Miku: Project DIVA F 2nd » est enregistrée.  \nChoisissez-la dans « LOAD GAME » sur \nl'écran titre pour commencer.
 1000123	Annuler l'importation de la sauvegarde ?
 1100000	Une erreur de connexion s'est produite.
 1100001	La connexion a été perdue.
 1100002	Le délai de connexion est dépassé.
-1100003	Vous êtes déconnecté du « PSN ».\nLes services réseau de cette application sont indisponibles.
+1100003	Vous êtes déconnecté du « PSN ».\nLes services réseau ne sont pas disponibles.
 1100005	Connexion réseau
 1100006	Données publiques
 1100007	Données privées
@@ -565,7 +565,7 @@ letters	Œœ
 1200021	Mot de passe incorrect !\nRetour aux options d'édition.
 1200022	Mot de passe accepté
 1200023	Lancez le morceau avec , puis\nappuyez sur  en rythme\npendant 30 secondes : le BPM\nmoyen sera calculé.
-1200024	Les cibles après cette mesure seront supprimées\net la saisie passera en temps réel.\nSi le BPM ne correspond pas, la chanson\net les cibles peuvent être décalées.\nRemarque : en saisie en temps réel,\n« Annuler » du menu Edit ne pourra\npas défaire les modifications.
+1200024	Les cibles après cette mesure seront\nsupprimées et la saisie passera en temps\nréel. Si le BPM ne correspond pas, la\nchanson et les cibles seront décalées.\nRemarque : en saisie en temps réel,\n« Annuler » du menu Edit ne pourra\npas défaire les modifications.
 1200025	Les cibles dans la boucle seront supprimées\net la saisie passera en temps réel.\nSi le BPM ne correspond pas, la chanson\net les cibles peuvent être décalées.\nRemarque : en saisie en temps réel,\n« Annuler » du menu Edit ne pourra \npas défaire les modifications.
 1200026	Vous avez placé trop\nd'éléments.
 1200027	Impossible de placer d'autres Technical\nZones. Pour en placer, supprimez-en\nune déjà placée.
@@ -665,7 +665,7 @@ letters	Œœ
 1600005	Réinitialiser le fond
 1600006	Échec de l'enregistrement de l'image.\nLibérez de l'espace.
 1600007	Échec de l'enregistrement de l'image.
-1700000	Impossible d'utiliser la sauvegarde d'un autre utilisateur.
+1700000	Cette sauvegarde appartient à un autre utilisateur.
 1700001	Espace insuffisant.
 1700002	Supprimer d'autres sauvegardes pour faire de la place ?
 1700007	Annuler la sauvegarde ?
@@ -687,11 +687,11 @@ letters	Œœ
 1800008	Les données du jeu sont déjà installées.
 1800009	Les données installées sont corrompues.\nLe jeu démarre sans les données installées.\n\nPour régler le problème, quittez le jeu et\nsupprimez les données suivantes :\n« Hatsune Miku: Project DIVA F 2nd Install Data »\n\nVous pouvez réinstaller depuis le menu « Autres ».
 1800010	Échec de l'enregistrement du Classement des Edits.\n\nLes infos de jeu n'apparaîtront pas\nsur les Edits en ligne des autres joueurs.
-1800011	Échec de l'enregistrement des données réseau temporaires.\n\nIl y aura plus de transferts réseau,\nmais la progression n'est pas touchée.
+1800011	Données réseau temporaires non enregistrées.\n\nIl y aura plus de transferts réseau,\nmais la progression n'est pas touchée.
 1800012	Les infos du Classement des Edits sont endommagées.\nSuppression des données endommagées.\n\nLes infos Edit Play sauvegardées n'apparaîtront pas\nsur les Edits en ligne des autres joueurs.
 1800013	Les données réseau temporaires sont endommagées.\nSuppression des données endommagées.\n\nLa progression n'est pas touchée.
 1800014	La liste des morceaux Piapro est endommagée.\nDébut de la réparation.
-1800015	Morceau Piapro endommagé trouvé.\nRéparation impossible. Suppression des données endommagées.
+1800015	Un morceau Piapro endommagé a été trouvé.\nIrréparable : il va être supprimé.
 1800016	Réparation de la liste Piapro.\n%u/%u fichiers terminés
 1800017	Liste des morceaux Piapro réparée.
 1800018	Morceau trouvé hors de la\nliste des morceaux Piapro.\nAjout à la liste...
@@ -699,54 +699,54 @@ letters	Œœ
 1800020	Ajouté à la liste Piapro.
 2000000	Règle le volume du son des\n\ntouches en jeu.
 2000001	Règle le volume de la\n\nmusique.
-2000002	Règle le volume des bruitages.
-2000003	Choisissez comment faire les\n\nscratchs en jeu.\n\n« Écran » : seulement sur\n\nl'écran tactile.
-2000004	Choisissez comment faire les\n\nscratchs en jeu.\n\n« Pavé arrière » : seulement\n\nsur le pavé tactile arrière.
-2000005	Choisissez comment faire les\n\nscratchs en jeu.\n\n« Les deux » : sur l'écran et\n\nsur le pavé tactile arrière.
-2000006	Avance ou retarde les icônes\n\nde mélodie si votre TV affiche\n\nl'image en retard.
-2000007	Si vous ratez une note (MISS),\n\nle chant continue-t-il ou\n\ns'arrête-t-il ?
+2000002	Règle le volume des\n\nbruitages.
+2000003	Choisissez comment faire\n\nles scratchs en jeu.\n\n« Écran » : seulement sur\n\nl'écran tactile.
+2000004	Choisissez comment faire\n\nles scratchs en jeu.\n\n« Pavé arrière » :\n\nseulement sur le pavé\n\ntactile arrière.
+2000005	Choisissez comment faire\n\nles scratchs en jeu.\n\n« Les deux » : sur l'écran\n\net le pavé tactile arrière.
+2000006	Avance ou retarde les\n\nicônes de mélodie si votre\n\nTV affiche l'image en\n\nretard.
+2000007	Si vous ratez une note\n\n(MISS), le chant\n\ncontinue-t-il ou\n\ns'arrête-t-il ?
 2000008	Règle la sensibilité des\n\nscratchs.
-2000009	Règle la sensibilité des coups\n\nde stick.
-2000010	Règle le Cross-Save.\n\n\n\nLe manuel explique ce qui est\n\nsauvegardé, et à quel moment.
+2000009	Règle la sensibilité des\n\ncoups de stick.
+2000010	Règle le Cross-Save.\n\n\n\nLe manuel explique ce qui\n\nest sauvegardé, et quand.
 2000011	Le jeu sauvegarde tout seul\n\nvotre progression.
-2000012	Sauvegarde votre progression.
+2000012	Sauvegarde la progression.
 2000013	★Charger une sauvegarde
 2000014	★Supprimer une sauvegarde
 2000015	Retourne à l'écran titre.
-2000016	Avance ou retarde les icônes\n\nde mélodie si votre TV affiche\n\nl'image en retard. Ne concerne\n\nque le mode Edit Play.
+2000016	Avance ou retarde les\n\nicônes de mélodie si votre\n\nTV affiche l'image en\n\nretard. Ne concerne que le\n\nmode Edit Play.
 2000017	Règle la taille de l'image.
 2000018	Active la 3D pour les clips\n\net le Live Studio.
 2000019	Règle la profondeur de\n\nl'image 3D.
-2000020	Règle à quel point l'image 3D\n\nsort de l'écran.
+2000020	Règle à quel point l'image\n\n3D sort de l'écran.
 2000021	Active la 3D pour les clips\n\net le Live Studio.\n\nIl faut un téléviseur 3D.
 2000022	Règle la profondeur de\n\nl'image 3D. Il faut un\n\ntéléviseur 3D.
-2000023	Règle à quel point l'image 3D\n\nsort de l'écran. Il faut un\n\ntéléviseur 3D.
-2000024	Règle les options de jeu et la\n\nlangue des sous-titres :\n\njaponais en romaji ou\n\nanglais.
+2000023	Règle à quel point l'image\n\n3D sort de l'écran. Il faut\n\nun téléviseur 3D.
+2000024	Règle les options de jeu et\n\nles sous-titres : japonais\n\nen romaji ou anglais.
 2000025	Règle le son.
 2000026	Règle l'affichage.
 2000027	Règle le bon moment pour\n\nappuyer quand une icône\n\narrive sur sa cible.
 2000028	Installe les données du jeu\n\nsur la PlayStation®3.
-2000029	Récupère la sauvegarde du\n\npremier « Project DIVA F/f ».
+2000029	Récupère la sauvegarde du\n\npremier Project DIVA F/f.
 2000030	Règle les bords de l'image.
 2000031	Lancer le calibrage ?
 2000032	Trois icônes de mélodie vont traverser l'écran lentement.\n\nAppuyez sur  quand chacune passe sur sa cible.
 2000033	Le décalage de l'affichage a bien été calculé.\n\nSi vous avez touché les trois cibles,\nle réglage devrait être bon.
-2000034	Calibrer le timing des boutons
+2000034	Calibrer les boutons
 2000035	Refaire
 2000036	Confirmer
 2000037	Règle le volume du son joué\n\nquand vous réussissez le\n\nChance Time.
-2000038	Choisissez comment faire les\n\nscratchs en jeu.\n\n« Stick » : avec les sticks\n\ngauche et droit.
-2000041	Affiche les paroles traduites\n\nen anglais, ou en japonais\n\nécrit en lettres latines.\n\nCertaines chansons n'ont pas\n\nde traduction.
+2000038	Choisissez comment faire\n\nles scratchs en jeu.\n\n« Stick » : avec les\n\nsticks gauche et droit.
+2000041	Affiche les paroles\n\ntraduites en anglais, ou en\n\njaponais écrit en lettres\n\nlatines. Certaines chansons\n\nn'ont pas de traduction.
 2100011	Tout retirer
 2100012	Les BAD et MISS comptent
 2100013	comme des SAFE : pas de
 2100014	perte d'énergie, mais une
 2100015	note « SO CLOSE ».
-2100016	Si votre énergie tombe à 0,
+2100016	Si l'énergie tombe à 0,
 2100017	elle remonte à 100 %.
-2100018	Une seule fois, attention !
-2100020	COOL, GOOD et SAFE sont
-2100021	plus faciles à obtenir : le
+2100018	Mais une seule fois !
+2100020	COOL, GOOD et SAFE
+2100021	sont plus faciles : le
 2100022	timing est moins strict.
 2100024	Fini les cibles doubles
 2100025	et les étoiles
@@ -758,18 +758,18 @@ letters	Œœ
 2100033	avec ///.
 2100036	Jouez les étoiles ☆ avec
 2100037	avec /.
-2100040	Les cibles apparaissent au
-2100041	dernier moment.
+2100040	Les cibles apparaissent
+2100041	au dernier moment.
 2100044	Les GOOD et les SAFE font
-2100045	perdre de l'énergie, et la
-2100046	jauge ne remonte pas
+2100045	perdre de l'énergie, et
+2100046	la jauge ne remonte pas
 2100047	au-delà de la moitié.
-2100048	Les icônes de mélodie vont
-2100049	plus vite que d'habitude.
-2100052	Les icônes de mélodie et les
-2100053	cibles sont toutes petites.
+2100048	Les icônes de mélodie
+2100049	sont plus rapides.
+2100052	Les icônes de mélodie et
+2100053	les cibles sont petites.
 2100056	Les icônes de mélodie
-2100057	arrivent de n'importe où.
+2100057	arrivent de partout.
 2100060	Retire tous les objets
 2100061	équipés.
 2200000	Téléchargez des Edits du\n\nclassement.
@@ -777,13 +777,13 @@ letters	Œœ
 2200002	Cherchez les Edits d'autres\n\njoueurs.
 2200003	Consultez les profils des\n\nauteurs des Edits que vous\n\navez téléchargés.
 2200004	Modifiez votre profil.\n\nLes autres joueurs pourront\n\nle voir.
-2200005	Partagez vos Edits avec tout\n\nle monde sur le « PSN ».
+2200005	Partagez vos Edits avec\n\ntout le monde sur « PSN ».
 2200006	Cherchez un morceau par\n\nmot-clé.
 2200007	Cherchez un morceau par\n\ntag.
 2200008	Choisissez un morceau parmi\n\nles favoris de votre compte\n\nPiapro.
 2200009	Vous avez l'ID d'envoi d'un\n\nEdit ? Téléchargez-le ici.
-2200010	Téléchargez les Edits de vos\n\namis « PSN ».
-2200011	Saisissez l'ID en ligne d'un\n\njoueur pour télécharger les\n\nEdits qu'il a publiés.
+2200010	Téléchargez les Edits de\n\nvos amis « PSN ».
+2200011	Saisissez l'ID en ligne\n\nd'un joueur pour\n\ntélécharger les Edits qu'il\n\na publiés.
 2200012	Cherchez par mot-clé parmi\n\nles Edits publiés sur\n\nPiapro.
 2200013	Cherchez les Edits qui\n\nutilisent un morceau de vos\n\nfavoris Piapro.
 3000201	Retrouvez ici les modules et les objets à débloquer\nen jouant au jeu de rythme.
@@ -911,7 +911,7 @@ letters	Œœ
 3100103	Caressez-lui la tête pour gonfler le ballon coeur, mais\nsans le faire éclater ! Si vous en faites trop, ou si\nvous touchez là où il ne faut pas, il va se fâcher.\nAttention où vous mettez les doigts !
 3100104	Avec un peu de doigté, vous déclencherez la « Fever »\nde l'amitié ! D'habitude, mieux vaut ne pas embêter les\npersonnages, mais pendant la Fever, tout est permis !
 3100105	Pendant la Fever, le ballon coeur n'éclate pas :\nprofitez-en jusqu'à la dernière seconde ! Avec un peu\nd'entraînement, vous deviendrez ami avec tout le monde.
-3100106	Rien que pour vous, une petite astuce !\nTerminez le Chance Time par un double scratch sur la\ndernière étoile ☆ : le clip se jouera sans sa scène bonus.
+3100106	Rien que pour vous, une petite astuce !\nFinissez le Chance Time par un double scratch sur la\ndernière étoile ☆ : le clip se jouera sans scène bonus.
 3101101	Bienvenue dans le jeu de rythme ! Voyons les bases.\nChoisissez d'abord une chanson et une difficulté.\nDans « Personnaliser », changez la tenue des personnages\net l'habillage de l'écran de jeu (le « skin ») !
 3101102	Un conseil important !\nCertains téléviseurs affichent l'image avec un léger\nretard. Si vos appuis vous semblent décalés, réglez le\ntiming des boutons.
 3101103	Pour cela, mettez la partie en pause, choisissez\n« Options », puis « Calibrer le timing des boutons ».\nVous trouverez aussi ce réglage dans les options du jeu,\nau menu Autres.
@@ -923,14 +923,14 @@ letters	Œœ
 3101109	Agitez votre bâton lumineux à coups de stick droit et\nmettez l'ambiance !
 3101110	 et  changent de caméra. Le stick gauche la\ndéplace, les touches directionnelles choisissent ce\nqu'elle regarde, et  et  servent à zoomer.
 3101111	En mode auto, les caméras s'enchaînent toutes seules.\nVous ne pouvez alors plus les diriger, ni avec le stick\ngauche, ni avec les touches directionnelles.
-3101112	Rien que pour vous, une petite astuce !\nTerminez le Chance Time par un coup des deux sticks sur la\ndernière étoile ☆ : le clip se jouera sans sa scène bonus.
+3101112	Rien que pour vous, une petite astuce !\nDonnez un coup des deux sticks sur la dernière étoile ☆\ndu Chance Time : le clip se jouera sans scène bonus.
 3101113	L'icône RA est rouge, à côté de la capacité vidéo ?\nVotre Edit fonctionne aussi en mode AR Live dans\n« Hatsune Miku: Project DIVA F 2nd » sur\nPlayStation®Vita !
 3110101	« Hatsune Miku: Project DIVA F 2nd » propose des\nsous-titres en anglais pour la plupart des chansons.\nLes activer est un jeu d'enfant.
 3110102	Dans le menu Autres, réglez « Sous-titres » sur\n« English ». Ils s'afficheront aussi au Live Studio.
 3110103	Dans « Hatsune Miku: Project DIVA F 2nd », les chansons\npeuvent avoir des sous-titres en anglais.\nLes activer est un jeu d'enfant.
 3110104	Dans le menu Autres, réglez « Sous-titres » sur\n« English ». Ils s'afficheront aussi en mode AR Live.
 3110105	Les sous-titres en anglais existent aussi en mode RA !\nRéglez « Sous-titres » sur « English » dans le menu\nAutres.
-3110106	Les sous-titres en anglais existent aussi au Live Studio !\nRéglez « Sous-titres » sur « English » dans le menu\nAutres.
+3110106	Les sous-titres anglais existent aussi au Live Studio !\nRéglez « Sous-titres » sur « English » dans le menu\nAutres.
 6000000	Oui
 6000001	Non
 6000005	－－－－－
@@ -1095,7 +1095,7 @@ letters	Œœ
 6030028	Morceau d'Edit : clip
 6030029	Morceau d'Edit : MP3
 6030030	Morceau d'Edit : morceau Piapro
-6030031	Télécharger le morceau de cet Edit\ndepuis Piapro ?
+6030031	Télécharger le morceau\nde cet Edit depuis Piapro ?
 6040001	Aléatoire
 6050000	Menu Personnaliser
 6050002	Aléatoire
@@ -1162,7 +1162,7 @@ letters	Œœ
 6080008	Difficulté :
 6080009	Morceau Piapro
 6080010	(Inutilisé)
-6080011	Ces données système sont vides. Chargement impossible.\n Pour une nouvelle partie, sauvegardez dans ces données système.
+6080011	Ces données système sont vides : chargement impossible.\n Pour une nouvelle partie, sauvegardez à cet endroit.
 6080012	Données système
 6080013	Données Edit
 6080014	Miniatures d'Edit
@@ -2459,8 +2459,8 @@ letters	Œœ
 60008309	Données de %s
 60008310	Privé
 60010001	Accès aux données...
-60010002	Téléchargement...\n%3d%% terminé\n\nAppuyez sur  pour annuler.
-60010003	Envoi...\n%3d%% terminé\n\nAppuyez sur  pour annuler.
+60010002	Téléchargement...\n%3d%% terminé\n\n : annuler.
+60010003	Envoi...\n%3d%% terminé\n\n : annuler.
 60010004	Envoi...\n\nVeuillez patienter.
 60010005	Suppression...
 60010006	Mise à jour...

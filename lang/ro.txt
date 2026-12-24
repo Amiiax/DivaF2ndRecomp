@@ -437,6 +437,7 @@ letters	ĂăōȘșȚț
 1200026	Nu mai încap note.
 1200027	Nu mai încap Technical\nZone. Șterge întâi una.
 1200028	Aici nu poți pune o Technical\nZone: e prea aproape de alta.
+1200029	Dacă schimbi măsura, notele, Chance\nTime și Technical Zone de după ea\npot fi șterse.\n\nAtenție: modificarea nu poate fi\nanulată.
 1200030	Unele date au fost înlocuite, fiindcă nu\nai cumpărat încă elementele necesare.
 1200031	Clipul nu încape. Alege\nalt modul sau altă scenă.
 1200032	Nu s-au găsit date.
@@ -469,7 +470,7 @@ letters	ĂăōȘșȚț
 1200064	: Înapoi
 1300002	Lista de deblocare.
 1300003	Jocul cu Edituri.
-1300008	Rugămințile personajelor.
+1300008	Dorințele personajelor.
 1300010	Interacțiunea\ncu personajele.
 1300016	Ecranul principal\nde editare.
 1300017	Modul ușor.
@@ -525,6 +526,7 @@ letters	ĂăōȘșȚț
 1600007	Imaginea nu a putut fi salvată.
 1700000	Nu poți folosi salvarea altui utilizator.
 1700001	Nu e destul spațiu liber.
+1700002	Ștergi alte salvări ca să eliberezi spațiu?
 1700007	Oprești salvarea?
 1700008	Oprești încărcarea?
 1700009	Oprești ștergerea?
@@ -542,6 +544,7 @@ letters	ĂăōȘșȚț
 1800006	Mai durează cam %d s...
 1800007	Jocul nu a putut fi instalat.
 1800008	Jocul e deja instalat.
+1800009	Datele instalate sunt deteriorate.\nJocul va porni fără ele.
 2000000	Volumul butoanelor\n\nîn jocul de ritm.
 2000001	Volumul muzicii\n\nde fundal.
 2000002	Volumul efectelor sonore.
@@ -554,7 +557,7 @@ letters	ĂăōȘșȚț
 2000013	★Încarcă jocul
 2000014	★Șterge jocul
 2000015	Înapoi la ecranul de titlu.
-2000016	Potrivește notele cu\n\nîntârzierea televizorului.\n\nDoar pentru jocul cu Edituri.
+2000016	Potrivește notele cu\n\nîntârzierea televizorului.\n\nDoar pentru jocul cu\n\nEdituri.
 2000017	Reglează mărimea imaginii.
 2000018	3D în clipuri și\n\nîn Live Studio.
 2000019	Adâncimea imaginii 3D.
@@ -700,6 +703,7 @@ letters	ĂăōȘșȚț
 3002703	La setările de imagine schimbi fundalul.\nPoate fi o ilustrație din joc sau un\nfișier din memoria PlayStation®3.
 3002704	Imaginea trebuie să aibă între 256x256 și 1920x1080,\ncel mult 10 MB, în format JPEG sau PNG. JPEG\nprogresiv și PNG întrețesut nu merg. Ne pare rău!
 3002705	Ca să încarci o imagine, îți trebuie cel\npuțin 16 MB liberi pe PlayStation®3, da?
+3002706	Meniul acoperă personajul? Apasă  ca să-l muți sau START\nca să-l ascunzi.
 3100101	Bun venit în jocul de ritm! Uite bazele! Alege din\nlistă melodia și dificultatea. La "Stil" alegi\nmodulele personajelor și skinul ecranului de joc!
 3100103	Mângâie personajul pe cap și balonul în formă de inimă\ncrește, dar nu-l lăsa să se spargă! Dacă se sparge sau\natingi unde nu trebuie, personajul se supără. Ai grijă!
 3100104	Dacă te descurci bine, personajul poate intra\nîn "Fever"! De obicei nu e o idee bună să-l\nînghiontești, dar în Fever totul e permis!
@@ -955,8 +959,42 @@ letters	ĂăōȘșȚț
 6110000	Skin
 11000000	Clipul de început
 11001001	Clipul de început
+11002000	Imagine teaser
+11002001	Poza cutiei A
+11002002	Poza cutiei B
+11002005	Poză de grup Piapro
+11050000	Mare liniștită
+11050001	Auroră
+11050002	Praaaz
+11050003	Labirintul Miku-Miku
+11050004	Fundal cu note
+11050005	Roz
+11050006	Mare
+11050007	Fundal mecha
+11050008	Studio abandonat
+11050009	Nostalgie
+11050010	Ecran de selecție VS
+11050011	Clasă din lemn 2
+11050012	Fascicule de lumină!
+11050013	Cer albastru senin
+11050014	Mână
+11050015	Cercuri
+11050016	Stol de puișori
+11050017	Un castel sau așa ceva
+11050018	Coș cu fructe
+11050019	Scânteietor
+11050020	Vechea miră TV
+11050021	Calculator
+11050022	Clar de lună și muzică
+11050023	Lumina soarelui
+11050024	Sunete peste tot
+11050025	Prin vântul cu zăpadă
+11050026	Mare de stele
 11050027	Fundal
+11050028	Joc de luptă
+11050029	Fundal trăsnit
 11050030	Cameră
+11050031	Pădure întunecată
 30000000	Arată umbra
 30000001	Alege animația
 30000002	Reglează animația
@@ -1586,8 +1624,10 @@ letters	ĂăōȘșȚț
 37100000	Încarcă demo
 37100001	Scrie parola
 37100002	Nou
+37100003	Titlul MP3-ului
 37100004	Măsură
 37100011	Măsura %d
+37100100	Măsura %04d, timpul %d.%d\n
 40000000	Ce-ai zice să reamenajăm un pic?
 40000001	Pot să mă schimb?
 40000002	Pot să schimb canalul?
@@ -1792,13 +1832,197 @@ letters	ĂăōȘșȚț
 40000533	Ura!
 40000534	Super!
 40000535	Vai de mine...
+50000500	Alege poza
+50000501	Încarcă aranjamentul
+50000502	Salvează aranjamentul
+50000503	Editează aranjamentul
+50000504	Setările imaginii
 50000505	Stil
 50000510	Expresie
+50000511	Gură
+50000512	Direcția privirii
+50000513	Umbre
+50000514	Grupuri de poze
+50000516	Editează
+50000517	Poză
+50000518	Orientare
+50000520	Inversat
+50000521	Categorie
 50000522	Animație
+50000523	Momentul de început
+50000524	Instrument
+50000530	Aranjamentul %02d
 50000531	FĂRĂ DATE
+50000532	Redenumește
 50000533	Ordine
 50000534	Șterge
+50000535	Aranjamentul %02d
+50000536	Numele aranjamentului
+50000540	Poziție
+50000541	Luminozitate
+50000542	Filtru de culoare
+50000543	Afișează data
+50000550	În față
+50000551	În spate
+50000552	Întunecat
+50000554	Luminos
+50000556	Retro
+50000557	Polaroid
+50000558	Moale
+50000559	Viu
+50000560	Contrast
+50000561	Nuanță închisă
+50000562	Nuanță deschisă
+50000563	Cinema (roșu)
+50000564	Cinema (albastru)
+50000565	Alb-negru
+50000566	Sepia
 50000567	Nimic
+50000568	Dreapta jos
+50000569	Stânga jos
+50000570	Dreapta sus
+50000571	Stânga sus
+50001001	Victorie
+50001002	Inimă
+50001003	Poză specifică
+50001004	Jumătate de inimă
+50001006	Cât mai sus!
+50001007	Pa, pa!
+50001008	Miau♪
+50001009	Imponderabilitate
+50001010	Disperare
+50001011	Drepți!
+50001012	Săritură!
+50001013	Hei, tu!
+50001014	Vino aici!
+50001015	Cuminte
+50001016	Ura!
+50001017	Hihi♪
+50001018	Secrete
+50001019	Cu avânt
+50001020	În echilibru
+50001021	Pe aici!
+50001022	La maximum!
+50001023	Încoace și încolo
+50001024	Gânditorul
+50001025	Așezare
+50001026	Vai!
+50001027	Numărul unu!
+50001028	Strângere de mână
+50001029	Ce părere ai?
+50001030	Iuhuuu!
+50001031	Nț-nț!
+50001032	Ce mă fac...?
+50001033	Victorie dublă 1
+50001034	Bună dimineața!
+50001035	Împiedicare
+50001036	Plâns
+50001037	Of, nu știu!
+50001038	Da!
+50001039	Nu!
+50001040	Abătut
+50001041	Exact!
+50001042	Nici gând!
+50001043	Te rog?
+50001044	Victorie dublă 2
+50001045	Victorie dublă 3
+50001046	Pui de somn
+50001047	Dăruirea cadoului
+50001048	Braț la braț 1
+50001049	Braț la braț 2
+50001050	Mână în mână 1
+50001051	Mână în mână 2
+50001052	Tras după sine
+50001053	Lăsat tras
+50001054	Ține pe cineva
+50001055	În brațe
+50001056	Victorie (șezând)
+50001057	Victorie înclinată (șezând)
+50001058	Inimă (șezând)
+50001059	Jumătate de inimă (șezând)
+50001060	Bate palma (șezând)
+50001061	Lăudăros (șezând)
+50001062	Iuhuuu! (șezând)
+50001063	Cuminte (șezând)
+50001064	Victorie dublă (șezând)
+50001065	Vai! (șezând)
+50001066	Gânditorul (șezând)
+50001067	Miau♪ (șezând)
+50001068	Braț pernă
+50001069	Salt
+50001070	Bărbătește (în picioare) 1
+50001071	Bărbătește (în picioare) 2
+50001072	Bărbătește (șezând) 1
+50001073	Bărbătește (șezând) 2
+50001101	Ochi închiși
+50001102	Hotărâre
+50001103	Durere
+50001104	Durere (ochi închiși)
+50001105	Chin
+50001106	Nerăbdare
+50001107	Uimire
+50001108	Vigilență
+50001109	Vioiciune
+50001110	Cuminte
+50001111	Blândețe
+50001112	Relaxare
+50001113	Orbit de lumină
+50001114	Gânditor
+50001115	Îngrijorare
+50001116	Îngrijorare (ochi închiși)
+50001117	Singurătate
+50001118	Privire pierdută
+50001119	Calm
+50001120	Tristețe
+50001121	Tristețe (ochi închiși)
+50001122	Zâmbet ușor
+50001123	Zâmbet fericit
+50001124	Încredere
+50001125	Încredere (ochi închiși)
+50001126	Încurcătură
+50001127	Încurcătură (ochi închiși)
+50001128	Plângăcios
+50001129	Plângăcios (ochi închiși)
+50001130	Surpriză
+50001131	Șoc total
+50001132	Privire piezișă
+50001133	Sexy
+50001134	Face cu ochiul (drept)
+50001135	Face cu ochiul (stâng)
+50001136	Face vesel cu ochiul (drept)
+50001137	Face vesel cu ochiul (stâng)
+50001138	Plâns (><)
+50001139	Plâns (><) + șoc
+50001140	Ochi albi
+50001141	Ochi albi + șoc
+50001144	Îmbujorare 1
+50001145	Îmbujorare 2
+50001146	Îmbujorare 3
+50001147	Îmbujorare 4
+50001148	Îmbujorare 5
+50001149	Îmbujorare 6
+50001150	Îmbujorare 7
+50001151	Îmbujorare 8
+50001152	Lacrimi 1
+50001153	Lacrimi 2
+50001154	Lacrimi 3
+50001155	Lacrimi 4
+50001206	Surpriză
+50001207	În jos
+50001208	În jos (ușor)
+50001209	Zâmbet ușor
+50001210	Rânjet
+50001211	Pupic
+50001212	Dinți
+50001213	Dinți strânși
+50001214	Chicot
+50001215	Mut de uimire
+50001216	Strigăt
+50001217	Țipăt
+50001218	Mormăit
+50001219	Zâmbet larg
+50001220	Gură de pisică
+50001221	Neutră
 51000000	Lumină
 51000001	Filtru color
 51000002	Dată
@@ -1957,6 +2181,7 @@ letters	ĂăōȘșȚț
 70010031	Termină cu 1 SAFE.
 70010032	Termină de 39 de ori: 1 SAFE.
 70010033	Termină cu SAFE la
+70010034	Obține exact 39 de COOL,
 70010035	Joacă cu trei deodată:
 70010036	Termină tot folosind
 70010037	Termină tot folosind
@@ -2040,6 +2265,7 @@ letters	ĂăōȘșȚț
 70020030	de ori.
 70020032	
 70020033	ultima notă.
+70020034	GOOD, SAFE, BAD sau MISS
 70020035	obiecte de provocare.
 70020036	Stealthy Target.
 70020037	Chaos Storm.
@@ -2082,6 +2308,7 @@ letters	ĂăōȘșȚț
 70030016	joc de ritm.
 70030017	joc de ritm.
 70030028	
+70030034	într-o melodie.
 70030036	
 70030037	
 70030038	
@@ -2089,6 +2316,10 @@ letters	ĂăōȘșȚț
 70030040	
 70030052	personaj.
 70030070	
+70040068	Vezi toate spectacolele din
+70040069	Fă 10 poze în Photo
+70050068	Live Studio.
+70050069	Studio.
 80000100	Dă jos
 90000000	Termină melodia o dată.
 90000003	Termin-o de 5 ori.
@@ -2121,27 +2352,27 @@ letters	ĂăōȘșȚț
 90000061	"Nano-targeter"
 90000062	(obiect).
 90000063	Termină o melodie purtând
-90000064	"Wind-Up Key"
+90000064	"Cheiță de întors"
 90000065	(obiect).
-90000067	"Heart".
-90000070	"Mechanical Wings"
+90000067	"Inimă".
+90000070	"Aripi mecanice"
 90000071	(accesoriu).
-90000073	"Monocle".
-90000076	"Fake Mustache"
+90000073	"Monoclu".
+90000076	"Mustață falsă"
 90000077	(obiect).
-90000079	"Bird's Nest"
+90000079	"Cuib de pasăre"
 90000080	(obiect).
-90000082	"White Eyepatch"
+90000082	"Petic de ochi (alb)"
 90000083	(obiect).
-90000085	"White Mask"
+90000085	"Mască albă"
 90000086	(obiect).
-90000088	"Nekomata Tails"
+90000088	"Cozi de nekomata"
 90000089	(obiect).
 90000090	Termină o melodie purtând
-90000091	"Mini Silk Hat"
+90000091	"Joben mic"
 90000092	(obiect).
-90000094	"Black Bookbag" sau
-90000095	"Red Bookbag".
+90000094	"Ghiozdan (negru)" sau
+90000095	"Ghiozdan (roșu)".
 90000096	Termină melodia
 90000097	cu un obiect pentru față.
 90000102	Termin-o cu 0 la unul

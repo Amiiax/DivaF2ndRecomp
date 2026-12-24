@@ -3,7 +3,7 @@
 # Song names, lyrics and character names are left to the game.
 # "name": as listed in the F1 menu. "menu.<English>": the F1 menu itself. "button.<English>": the pictures of tools/make_buttons.py.
 name	Tiếng Việt
-letters	ĂăĐđĩũơƯưẠạẢảẤấầẨẩẫậắằẳẵẶặẹẻẽếềểễỆệỉỊịọỏỐốỒồổỗộớỜờỞởỡợụủứỪừửữựỳỷỹ
+letters	ĂăĐđĩũơƯưẠạẢảẤấầẨẩẫậắằẳẵẶặẹẻẽếềểễỆệỉỊịọỏỐốỒồổỗộớỜờỞởỡợụỦủứỪừửữựỳỷỹ
 100000	Chơi game nhịp điệu.
 100001	Ghé thăm phòng của nhân vật.
 100002	Mua module và vật phẩm.
@@ -437,6 +437,7 @@ letters	ĂăĐđĩũơƯưẠạẢảẤấầẨẩẫậắằẳẵẶặẹ
 1200026	Không thêm\nđược nốt nữa.
 1200027	Không thêm được Technical Zone\nnữa. Hãy xóa bớt một cái trước.
 1200028	Không đặt được Technical Zone\nở đây: quá gần cái khác.
+1200029	Nếu đổi nhịp, các nốt, Chance Time và\nTechnical Zone sau ô nhịp này\ncó thể bị xóa.\n\nLưu ý: không thể hoàn tác thay đổi này.
 1200030	Một số dữ liệu đã được thay thế vì\nbạn chưa mua các món cần thiết.
 1200031	Không đủ chỗ cho clip. Hãy chọn\nmodule hoặc sân khấu khác.
 1200032	Không tìm thấy dữ liệu.
@@ -470,7 +471,7 @@ letters	ĂăĐđĩũơƯưẠạẢảẤấầẨẩẫậắằẳẵẶặẹ
 1300002	Về danh sách mở khóa.
 1300003	Về chơi Edit.
 1300008	Về lời nhờ của nhân vật.
-1300010	Về tương tác với nhân vật.
+1300010	Tương tác với nhân vật.
 1300016	Về màn hình\nchỉnh sửa chính.
 1300017	Về chế độ dễ.
 1300018	Về Mikudayo.
@@ -525,6 +526,7 @@ letters	ĂăĐđĩũơƯưẠạẢảẤấầẨẩẫậắằẳẵẶặẹ
 1600007	Không lưu được hình.
 1700000	Không dùng được dữ liệu lưu của người dùng khác.
 1700001	Không đủ dung lượng trống.
+1700002	Xóa dữ liệu lưu khác để giải phóng dung lượng?
 1700007	Ngừng lưu?
 1700008	Ngừng tải?
 1700009	Ngừng xóa?
@@ -542,6 +544,7 @@ letters	ĂăĐđĩũơƯưẠạẢảẤấầẨẩẫậắằẳẵẶặẹ
 1800006	Còn khoảng %d giây...
 1800007	Không cài đặt được game.
 1800008	Game đã được cài rồi.
+1800009	Dữ liệu cài đặt đã bị hỏng.\nTrò chơi sẽ bắt đầu mà không dùng nó.
 2000000	Âm lượng nút trong\n\ngame nhịp điệu.
 2000001	Âm lượng nhạc nền.
 2000002	Âm lượng hiệu ứng âm thanh.
@@ -576,7 +579,7 @@ letters	ĂăĐđĩũơƯưẠạẢảẤấầẨẩẫậắằẳẵẶặẹ
 2000036	Áp dụng
 2000037	Âm lượng khi Chance\n\nTime thành công.
 2000038	Cách chơi scratch trong\n\ngame nhịp điệu. "Cần":\n\ncần trái và cần phải.
-2000041	Lời hát: bản dịch tiếng Anh\n\nhoặc tiếng Nhật viết romaji.\n\nMột số bài không có bản dịch.
+2000041	Lời hát: bản dịch tiếng Anh\n\nhoặc tiếng Nhật viết\n\nromaji. Một số bài không có\n\nbản dịch.
 2100011	Tháo hết
 2100012	BAD/MISS được tính
 2100013	là SAFE: không mất
@@ -700,6 +703,7 @@ letters	ĂăĐđĩũơƯưẠạẢảẤấầẨẩẫậắằẳẵẶặẹ
 3002703	Trong cài đặt hình, bạn đổi phông nền. Có thể dùng\ntranh trong game hoặc file trong bộ nhớ PlayStation®3.
 3002704	Hình phải từ 256x256 đến 1920x1080, tối đa 10\nMB, dạng JPEG hoặc PNG. JPEG progressive và\nPNG interlaced không dùng được. Xin lỗi nhé!
 3002705	Muốn tải hình thì PlayStation®3\ncần còn trống ít nhất 16 MB nhé!
+3002706	Menu che mất nhân vật? Bấm  để dời menu hoặc START để\nẩn đi.
 3100101	Chào mừng đến với game nhịp điệu! Cơ bản là thế này!\nChọn bài và độ khó trong danh sách. Vào "Phong cách"\nđể chọn module cho nhân vật và skin cho màn chơi!
 3100103	Xoa đầu nhân vật thì bong bóng trái tim sẽ to\ndần, nhưng đừng để nó nổ! Nếu nổ hoặc chạm\nsai chỗ, bạn ấy sẽ giận đấy. Cẩn thận nha!
 3100104	Nếu làm tốt, nhân vật có thể vào trạng thái "Fever"! Bình\nthường đừng chọc bạn ấy, nhưng trong Fever thì thoải mái!
@@ -955,8 +959,42 @@ letters	ĂăĐđĩũơƯưẠạẢảẤấầẨẩẫậắằẳẵẶặẹ
 6110000	Skin
 11000000	Video mở đầu
 11001001	Video mở đầu
+11002000	Ảnh nhá hàng
+11002001	Ảnh hộp đĩa A
+11002002	Ảnh hộp đĩa B
+11002005	Ảnh nhóm Piapro
+11050000	Biển lặng
+11050001	Cực quang
+11050002	Hàààành
+11050003	Mê cung Miku-Miku
+11050004	Nền nốt nhạc
+11050005	Hồng
+11050006	Biển
+11050007	Nền mecha
+11050008	Phòng thu bỏ hoang
+11050009	Hoài niệm
+11050010	Màn hình chọn VS
+11050011	Lớp học gỗ 2
+11050012	Chùm sáng!
+11050013	Trời xanh trong
+11050014	Bàn tay
+11050015	Vòng tròn
+11050016	Đàn gà con
+11050017	Lâu đài hay gì đó
+11050018	Giỏ trái cây
+11050019	Lấp lánh
+11050020	Dải màu quen thuộc
+11050021	Máy tính
+11050022	Ánh trăng và âm nhạc
+11050023	Nắng
+11050024	Âm thanh khắp nơi
+11050025	Xuyên qua gió tuyết
+11050026	Biển sao
 11050027	Phông nền
+11050028	Game đối kháng
+11050029	Nền tếu táo
 11050030	Phòng
+11050031	Rừng tối
 30000000	Hiện bóng
 30000001	Chọn động tác
 30000002	Chỉnh động tác
@@ -1586,8 +1624,10 @@ letters	ĂăĐđĩũơƯưẠạẢảẤấầẨẩẫậắằẳẵẶặẹ
 37100000	Tải bản mẫu
 37100001	Nhập mật khẩu
 37100002	Mới
+37100003	Tên bài MP3
 37100004	Ô nhịp
 37100011	Ô nhịp %d
+37100100	Ô nhịp %04d, phách %d.%d\n
 40000000	Mình bày lại phòng chút nhé?
 40000001	Cho mình thay đồ nha?
 40000002	Đổi kênh được không?
@@ -1792,13 +1832,197 @@ letters	ĂăĐđĩũơƯưẠạẢảẤấầẨẩẫậắằẳẵẶặẹ
 40000533	Hoan hô!
 40000534	Siêu!
 40000535	Trời ạ...
+50000500	Chọn tư thế
+50000501	Tải bố cục
+50000502	Lưu bố cục
+50000503	Sửa bố cục
+50000504	Cài đặt hình ảnh
 50000505	Phong cách
 50000510	Biểu cảm
+50000511	Miệng
+50000512	Hướng nhìn
+50000513	Bóng
+50000514	Nhóm tư thế
+50000516	Sửa
+50000517	Tư thế
+50000518	Hướng
+50000520	Đảo ngược
+50000521	Thể loại
 50000522	Động tác
+50000523	Thời điểm bắt đầu
+50000524	Nhạc cụ
+50000530	Bố cục %02d
 50000531	TRỐNG
+50000532	Đổi tên
 50000533	Thứ tự
 50000534	Xóa
+50000535	Bố cục %02d
+50000536	Tên bố cục
+50000540	Vị trí
+50000541	Độ sáng
+50000542	Bộ lọc màu
+50000543	Hiện ngày
+50000550	Trước
+50000551	Sau
+50000552	Tối
+50000554	Sáng
+50000556	Cổ điển
+50000557	Ảnh lấy liền
+50000558	Mềm mại
+50000559	Rực rỡ
+50000560	Tương phản
+50000561	Tông tối
+50000562	Tông sáng
+50000563	Điện ảnh (đỏ)
+50000564	Điện ảnh (xanh)
+50000565	Đen trắng
+50000566	Nâu đỏ
 50000567	Không có
+50000568	Dưới phải
+50000569	Dưới trái
+50000570	Trên phải
+50000571	Trên trái
+50001001	Chữ V
+50001002	Trái tim
+50001003	Tư thế đặc trưng
+50001004	Nửa trái tim
+50001006	Lên thật cao!
+50001007	Tạm biệt!
+50001008	Meo♪
+50001009	Không trọng lực
+50001010	Tuyệt vọng
+50001011	Nghiêm!
+50001012	Nhảy nào!
+50001013	Này, cậu kia!
+50001014	Lại đây!
+50001015	Đoan trang
+50001016	Hoan hô!
+50001017	Hihi♪
+50001018	Thì thầm bí mật
+50001019	Hăng hái
+50001020	Giữ thăng bằng
+50001021	Ở đây này!
+50001022	Quẩy hết mình
+50001023	Chỗ này chỗ kia
+50001024	Người suy tư
+50001025	Ngồi xuống
+50001026	Ối!
+50001027	Số một!
+50001028	Bắt tay
+50001029	Thấy thế nào?
+50001030	Yeeeah!
+50001031	Không đâu!
+50001032	Làm sao đây...?
+50001033	Hai chữ V 1
+50001034	Chào buổi sáng!
+50001035	Vấp ngã
+50001036	Khóc
+50001037	Ôi, chẳng biết nữa!
+50001038	Ừ!
+50001039	Không!
+50001040	Ủ rũ
+50001041	Đúng thế!
+50001042	Đừng hòng!
+50001043	Nha, đi mà?
+50001044	Hai chữ V 2
+50001045	Hai chữ V 3
+50001046	Chợp mắt
+50001047	Tặng quà
+50001048	Khoác tay 1
+50001049	Khoác tay 2
+50001050	Nắm tay 1
+50001051	Nắm tay 2
+50001052	Kéo đi
+50001053	Bị kéo đi
+50001054	Ôm ai đó
+50001055	Được ôm
+50001056	Chữ V (ngồi)
+50001057	Chữ V nghiêng (ngồi)
+50001058	Trái tim (ngồi)
+50001059	Nửa trái tim (ngồi)
+50001060	Đập hai tay (ngồi)
+50001061	Khoe khoang (ngồi)
+50001062	Yeeeah! (ngồi)
+50001063	Đoan trang (ngồi)
+50001064	Hai chữ V (ngồi)
+50001065	Ối! (ngồi)
+50001066	Người suy tư (ngồi)
+50001067	Meo♪ (ngồi)
+50001068	Gối đầu lên tay
+50001069	Bật nhảy
+50001070	Nam tính (đứng) 1
+50001071	Nam tính (đứng) 2
+50001072	Nam tính (ngồi) 1
+50001073	Nam tính (ngồi) 2
+50001101	Nhắm mắt
+50001102	Quyết tâm
+50001103	Đau đớn
+50001104	Đau đớn (nhắm mắt)
+50001105	Thống khổ
+50001106	Háo hức
+50001107	Kinh ngạc
+50001108	Cảnh giác
+50001109	Tươi tắn
+50001110	Đoan trang
+50001111	Dịu dàng
+50001112	Thư giãn
+50001113	Chói mắt
+50001114	Trầm tư
+50001115	Lo lắng
+50001116	Lo lắng (nhắm mắt)
+50001117	Cô đơn
+50001118	Thẫn thờ
+50001119	Bình thản
+50001120	Buồn
+50001121	Buồn (nhắm mắt)
+50001122	Cười nhẹ
+50001123	Cười hạnh phúc
+50001124	Tự tin
+50001125	Tự tin (nhắm mắt)
+50001126	Bối rối
+50001127	Bối rối (nhắm mắt)
+50001128	Rưng rưng
+50001129	Rưng rưng (nhắm mắt)
+50001130	Ngạc nhiên
+50001131	Sốc nặng
+50001132	Liếc nhìn
+50001133	Quyến rũ
+50001134	Nháy mắt (phải)
+50001135	Nháy mắt (trái)
+50001136	Nháy mắt tươi tắn (phải)
+50001137	Nháy mắt tươi tắn (trái)
+50001138	Khóc (><)
+50001139	Khóc (><) + sốc
+50001140	Mắt trắng dã
+50001141	Mắt trắng dã + sốc
+50001144	Đỏ mặt 1
+50001145	Đỏ mặt 2
+50001146	Đỏ mặt 3
+50001147	Đỏ mặt 4
+50001148	Đỏ mặt 5
+50001149	Đỏ mặt 6
+50001150	Đỏ mặt 7
+50001151	Đỏ mặt 8
+50001152	Nước mắt 1
+50001153	Nước mắt 2
+50001154	Nước mắt 3
+50001155	Nước mắt 4
+50001206	Ngạc nhiên
+50001207	Trễ xuống
+50001208	Trễ xuống (nhẹ)
+50001209	Cười nhẹ
+50001210	Cười toe
+50001211	Chu môi hôn
+50001212	Lộ răng
+50001213	Nghiến răng
+50001214	Cười khúc khích
+50001215	Há hốc
+50001216	La lớn
+50001217	Hét
+50001218	Lẩm bẩm
+50001219	Cười tươi
+50001220	Miệng mèo
+50001221	Bình thường
 51000000	Độ sáng
 51000001	Lọc màu
 51000002	Ngày
@@ -1957,6 +2181,7 @@ letters	ĂăĐđĩũơƯưẠạẢảẤấầẨẩẫậắằẳẵẶặẹ
 70010031	Hoàn thành với 1 SAFE.
 70010032	39 lần xong với 1 SAFE.
 70010033	Hoàn thành với SAFE ở
+70010034	Đạt đúng 39 lần một loại:
 70010035	Chơi với ba thứ cùng lúc:
 70010036	Hoàn thành tất cả với
 70010037	Hoàn thành tất cả với
@@ -2040,6 +2265,7 @@ letters	ĂăĐđĩũơƯưẠạẢảẤấầẨẩẫậắằẳẵẶặẹ
 70020030	lần.
 70020032	
 70020033	nốt cuối.
+70020034	COOL/GOOD/SAFE/BAD/MISS trong
 70020035	vật phẩm thử thách.
 70020036	Stealthy Target.
 70020037	Chaos Storm.
@@ -2082,6 +2308,7 @@ letters	ĂăĐđĩũơƯưẠạẢảẤấầẨẩẫậắằẳẵẶặẹ
 70030016	game nhịp điệu.
 70030017	game nhịp điệu.
 70030028	
+70030034	một bài hát.
 70030036	
 70030037	
 70030038	
@@ -2089,6 +2316,10 @@ letters	ĂăĐđĩũơƯưẠạẢảẤấầẨẩẫậắằẳẵẶặẹ
 70030040	
 70030052	nhân vật.
 70030070	
+70040068	Xem mọi màn trình diễn trong
+70040069	Chụp 10 tấm ảnh trong Photo
+70050068	Live Studio.
+70050069	Studio.
 80000100	Tháo
 90000000	Hoàn thành bài một lần.
 90000003	Hoàn thành bài 5 lần.
@@ -2121,27 +2352,27 @@ letters	ĂăĐđĩũơƯưẠạẢảẤấầẨẩẫậắằẳẵẶặẹ
 90000061	"Nano-targeter"
 90000062	(vật phẩm).
 90000063	Hoàn thành một bài, mặc
-90000064	"Wind-Up Key"
+90000064	"Chìa lên dây cót"
 90000065	(vật phẩm).
-90000067	"Heart".
-90000070	"Mechanical Wings"
+90000067	"Trái tim".
+90000070	"Cánh máy"
 90000071	(phụ kiện).
-90000073	"Monocle".
-90000076	"Fake Mustache"
+90000073	"Kính một mắt".
+90000076	"Ria mép giả"
 90000077	(vật phẩm).
-90000079	"Bird's Nest"
+90000079	"Tổ chim"
 90000080	(vật phẩm).
-90000082	"White Eyepatch"
+90000082	"Băng che mắt (trắng)"
 90000083	(vật phẩm).
-90000085	"White Mask"
+90000085	"Khẩu trang trắng"
 90000086	(vật phẩm).
-90000088	"Nekomata Tails"
+90000088	"Đuôi nekomata"
 90000089	(vật phẩm).
 90000090	Hoàn thành một bài, mặc
-90000091	"Mini Silk Hat"
+90000091	"Mũ chóp mini"
 90000092	(vật phẩm).
-90000094	"Black Bookbag" hoặc
-90000095	"Red Bookbag".
+90000094	"Cặp học sinh (đen)" hoặc
+90000095	"Cặp học sinh (đỏ)".
 90000096	Hoàn thành bài với
 90000097	vật phẩm đeo ở mặt.
 90000102	Hoàn thành với 0 lần một

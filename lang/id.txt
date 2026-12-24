@@ -436,6 +436,7 @@ name	Bahasa Indonesia
 1200026	Tidak ada ruang\nuntuk not.
 1200027	Technical Zone sudah\npenuh. Hapus satu dulu.
 1200028	Technical Zone tidak bisa di sini:\nterlalu dekat dengan yang lain.
+1200029	Jika birama diubah, not, Chance Time,\ndan Technical Zone setelah bar ini\nbisa terhapus.\n\nCatatan: perubahan ini tidak bisa\ndibatalkan.
 1200030	Sebagian data diganti karena bagian\nyang diperlukan belum dibeli.
 1200031	Ruang video tidak cukup. Pilih\nmodul atau panggung lain.
 1200032	Data tidak ditemukan.
@@ -468,7 +469,7 @@ name	Bahasa Indonesia
 1200064	: Kembali
 1300002	Soal daftar buka.
 1300003	Soal permainan Edit.
-1300008	Soal permintaan karakter.
+1300008	Permintaan karakter.
 1300010	Soal berinteraksi\ndengan karakter.
 1300016	Soal layar edit utama.
 1300017	Soal mode mudah.
@@ -524,6 +525,7 @@ name	Bahasa Indonesia
 1600007	Gambar gagal disimpan.
 1700000	Data simpanan pengguna lain tidak bisa dipakai.
 1700001	Ruang kosong tidak cukup.
+1700002	Hapus data simpanan lain untuk mengosongkan ruang?
 1700007	Berhenti menyimpan?
 1700008	Berhenti memuat?
 1700009	Berhenti menghapus?
@@ -541,11 +543,12 @@ name	Bahasa Indonesia
 1800006	Sekitar %d detik lagi...
 1800007	Game gagal diinstal.
 1800008	Game sudah terinstal.
+1800009	Data yang terpasang rusak.\nGim akan dimulai tanpa data itu.
 2000000	Volume suara tombol\n\ndi game ritme.
 2000001	Volume musik latar.
 2000002	Volume efek suara.
-2000006	Sesuaikan not dengan jeda TV.
-2000007	Apakah vokal tetap terdengar\n\nsaat not meleset (MISS).
+2000006	Sesuaikan not dengan jeda\n\nTV.
+2000007	Apakah vokal tetap\n\nterdengar saat not meleset\n\n(MISS).
 2000008	Sensitivitas scratch.
 2000009	Sensitivitas flick.
 2000011	Nyalakan atau matikan\n\nsimpan otomatis.
@@ -553,11 +556,11 @@ name	Bahasa Indonesia
 2000013	★Muat data
 2000014	★Hapus data
 2000015	Kembali ke layar judul.
-2000016	Sesuaikan not dengan jeda TV.\n\nHanya untuk permainan Edit.
+2000016	Sesuaikan not dengan jeda\n\nTV. Hanya untuk permainan\n\nEdit.
 2000017	Atur ukuran gambar.
 2000018	3D di video dan\n\nLive Studio.
 2000019	Kedalaman gambar 3D.
-2000020	Seberapa menonjol gambar 3D.
+2000020	Seberapa menonjol efek 3D.
 2000021	3D di video dan Live\n\nStudio. Perlu TV 3D.
 2000022	Kedalaman gambar\n\n3D. Perlu TV 3D.
 2000023	Seberapa menonjol\n\ngambar 3D. Perlu TV 3D.
@@ -574,7 +577,7 @@ name	Bahasa Indonesia
 2000035	Ulangi
 2000036	Terapkan
 2000037	Volume saat Chance\n\nTime berhasil.
-2000038	Cara scratch di game ritme.\n\n"Stik": stik kiri dan kanan.
+2000038	Cara scratch di game ritme.\n\n"Stik": stik kiri dan\n\nkanan.
 2000041	Lirik: terjemahan Inggris\n\natau teks Jepang dalam\n\nromaji. Beberapa lagu\n\ntidak punya terjemahan.
 2100011	Lepas semua
 2100012	BAD/MISS dihitung
@@ -699,6 +702,7 @@ name	Bahasa Indonesia
 3002703	Di pengaturan gambar kamu mengganti latar. Bisa gambar\ndari game atau file dari penyimpanan PlayStation®3.
 3002704	Gambar harus berukuran 256x256 sampai 1920x1080,\nmaksimal 10 MB, format JPEG atau PNG. JPEG progresif\ndan PNG interlace tidak bisa dipakai. Maaf, ya!
 3002705	Untuk memuat gambar, perlu minimal 16\nMB ruang kosong di PlayStation®3, ya?
+3002706	Menunya menutupi karakter? Tekan  untuk memindahkannya\natau START untuk menyembunyikannya.
 3100101	Selamat datang di game ritme! Ini dasarnya! Pilih\nlagu dan kesulitan dari daftar. Di "Gaya" kamu\nmemilih modul karakter dan skin area bermain!
 3100103	Elus kepala karakter dan balon hati akan membesar, tapi\njangan sampai pecah! Kalau pecah, atau kamu menyentuh\ntempat yang salah, karakter bakal marah. Hati-hati!
 3100104	Kalau caranya pas, karakter bisa masuk\n"Fever"! Mencolek biasanya bukan ide\nbagus, tapi selama Fever semuanya boleh!
@@ -954,8 +958,42 @@ name	Bahasa Indonesia
 6110000	Skin
 11000000	Video pembuka
 11001001	Video pembuka
+11002000	Gambar Teaser
+11002001	Foto Kemasan A
+11002002	Foto Kemasan B
+11002005	Foto Bersama Piapro
+11050000	Laut Tenang
+11050001	Aurora
+11050002	Bawaaang
+11050003	Labirin Miku-Miku
+11050004	Latar Partitur
+11050005	Pink
+11050006	Laut
+11050007	Latar Mecha
+11050008	Studio Terbengkalai
+11050009	Nostalgia
+11050010	Layar Pilihan VS
+11050011	Ruang Kelas Kayu 2
+11050012	Sorot Cahaya!
+11050013	Langit Biru Cerah
+11050014	Tangan
+11050015	Lingkaran
+11050016	Kawanan Anak Ayam
+11050017	Kastel atau Semacamnya
+11050018	Keranjang Buah
+11050019	Gemerlap
+11050020	Bilah Warna Klasik
+11050021	Komputer
+11050022	Cahaya Bulan dan Musik
+11050023	Sinar Matahari
+11050024	Suara di Mana-Mana
+11050025	Menembus Angin Salju
+11050026	Lautan Bintang
 11050027	Latar
+11050028	Gim Pertarungan
+11050029	Latar Kocak
 11050030	Kamar
+11050031	Hutan Gelap
 30000000	Tampilkan bayangan
 30000001	Pilih animasi
 30000002	Atur animasi
@@ -1585,8 +1623,10 @@ name	Bahasa Indonesia
 37100000	Muat contoh
 37100001	Isi kata sandi
 37100002	Baru
+37100003	Judul MP3
 37100004	Bar
 37100011	Bar %d
+37100100	Bar %04d, ketuk %d.%d\n
 40000000	Kayaknya kamarnya perlu ditata ulang deh?
 40000001	Boleh ganti baju?
 40000002	Boleh ganti saluran?
@@ -1791,13 +1831,197 @@ name	Bahasa Indonesia
 40000533	Hore!
 40000534	Hebat!
 40000535	Aduh, aduh...
+50000500	Pilih Pose
+50000501	Muat Susunan
+50000502	Simpan Susunan
+50000503	Edit Susunan
+50000504	Pengaturan Gambar
 50000505	Gaya
 50000510	Ekspresi
+50000511	Mulut
+50000512	Arah Pandangan
+50000513	Bayangan
+50000514	Grup Pose
+50000516	Edit
+50000517	Pose
+50000518	Arah
+50000520	Terbalik
+50000521	Kategori
 50000522	Animasi
+50000523	Waktu Mulai
+50000524	Alat Musik
+50000530	Susunan %02d
 50000531	TIDAK ADA DATA
+50000532	Ganti Nama
 50000533	Urutan
 50000534	Hapus
+50000535	Susunan %02d
+50000536	Nama Susunan
+50000540	Posisi
+50000541	Kecerahan
+50000542	Filter Warna
+50000543	Tampilkan Tanggal
+50000550	Depan
+50000551	Belakang
+50000552	Gelap
+50000554	Terang
+50000556	Retro
+50000557	Polaroid
+50000558	Lembut
+50000559	Cerah
+50000560	Kontras
+50000561	Nuansa Gelap
+50000562	Nuansa Terang
+50000563	Sinema (Merah)
+50000564	Sinema (Biru)
+50000565	Hitam Putih
+50000566	Sepia
 50000567	Tanpa
+50000568	Kanan Bawah
+50000569	Kiri Bawah
+50000570	Kanan Atas
+50000571	Kiri Atas
+50001001	Peace
+50001002	Hati
+50001003	Pose Khas
+50001004	Setengah Hati
+50001006	Tinggi-Tinggi!
+50001007	Dadah!
+50001008	Meong♪
+50001009	Tanpa Bobot
+50001010	Putus Asa
+50001011	Siap, Grak!
+50001012	Lompat!
+50001013	Hei, Kamu!
+50001014	Sini!
+50001015	Anggun
+50001016	Hore!
+50001017	Hihi♪
+50001018	Berbagi Rahasia
+50001019	Bersemangat
+50001020	Menjaga Keseimbangan
+50001021	Di Sini!
+50001022	Gaspol!
+50001023	Ke Sana Kemari
+50001024	Sang Pemikir
+50001025	Duduk
+50001026	Waduh!
+50001027	Nomor Satu!
+50001028	Jabat Tangan
+50001029	Bagaimana Menurutmu?
+50001030	Yeeey!
+50001031	Enggak!
+50001032	Gimana Nih...?
+50001033	Peace Ganda 1
+50001034	Selamat Pagi!
+50001035	Tersandung
+50001036	Menangis
+50001037	Ah, Nggak Tahu!
+50001038	Yap!
+50001039	Tidak!
+50001040	Lesu
+50001041	Betul!
+50001042	Mana Mungkin!
+50001043	Boleh, Ya?
+50001044	Peace Ganda 2
+50001045	Peace Ganda 3
+50001046	Tidur Siang
+50001047	Memberi Hadiah
+50001048	Bergandengan Lengan 1
+50001049	Bergandengan Lengan 2
+50001050	Bergandengan Tangan 1
+50001051	Bergandengan Tangan 2
+50001052	Menyeret
+50001053	Diseret
+50001054	Memeluk
+50001055	Dipeluk
+50001056	Peace (Duduk)
+50001057	Peace Miring (Duduk)
+50001058	Hati (Duduk)
+50001059	Setengah Hati (Duduk)
+50001060	Tos Dua Tangan (Duduk)
+50001061	Pamer (Duduk)
+50001062	Yeeey! (Duduk)
+50001063	Anggun (Duduk)
+50001064	Peace Ganda (Duduk)
+50001065	Waduh! (Duduk)
+50001066	Sang Pemikir (Duduk)
+50001067	Meong♪ (Duduk)
+50001068	Berbantal Lengan
+50001069	Loncat
+50001070	Gagah (Berdiri) 1
+50001071	Gagah (Berdiri) 2
+50001072	Gagah (Duduk) 1
+50001073	Gagah (Duduk) 2
+50001101	Mata Terpejam
+50001102	Bertekad
+50001103	Kesakitan
+50001104	Kesakitan (Mata Terpejam)
+50001105	Tersiksa
+50001106	Antusias
+50001107	Takjub
+50001108	Waspada
+50001109	Ceria
+50001110	Anggun
+50001111	Lembut
+50001112	Santai
+50001113	Silau
+50001114	Merenung
+50001115	Khawatir
+50001116	Khawatir (Mata Terpejam)
+50001117	Kesepian
+50001118	Melamun
+50001119	Tenang
+50001120	Sedih
+50001121	Sedih (Mata Terpejam)
+50001122	Senyum Tipis
+50001123	Senyum Gembira
+50001124	Percaya Diri
+50001125	Percaya Diri (Mata Terpejam)
+50001126	Bingung
+50001127	Bingung (Mata Terpejam)
+50001128	Berkaca-kaca
+50001129	Berkaca-kaca (Mata Terpejam)
+50001130	Kaget
+50001131	Syok Berat
+50001132	Lirikan
+50001133	Seksi
+50001134	Kedipan (Kanan)
+50001135	Kedipan (Kiri)
+50001136	Kedipan Ceria (Kanan)
+50001137	Kedipan Ceria (Kiri)
+50001138	Menangis (><)
+50001139	Menangis (><) + Syok
+50001140	Mata Putih
+50001141	Mata Putih + Syok
+50001144	Rona Pipi 1
+50001145	Rona Pipi 2
+50001146	Rona Pipi 3
+50001147	Rona Pipi 4
+50001148	Rona Pipi 5
+50001149	Rona Pipi 6
+50001150	Rona Pipi 7
+50001151	Rona Pipi 8
+50001152	Air Mata 1
+50001153	Air Mata 2
+50001154	Air Mata 3
+50001155	Air Mata 4
+50001206	Kaget
+50001207	Melengkung Turun
+50001208	Melengkung Turun (Sedikit)
+50001209	Senyum Tipis
+50001210	Seringai
+50001211	Kecupan
+50001212	Bergigi
+50001213	Gigi Terkatup
+50001214	Tawa Kecil
+50001215	Tercengang
+50001216	Berteriak
+50001217	Jeritan
+50001218	Bergumam
+50001219	Senyum Lebar
+50001220	Mulut Kucing
+50001221	Netral
 51000000	Kecerahan
 51000001	Filter warna
 51000002	Tanggal
@@ -1956,6 +2180,7 @@ name	Bahasa Indonesia
 70010031	Tamat dengan 1 SAFE.
 70010032	39 kali tamat, 1 SAFE.
 70010033	Tamatkan lagu, SAFE di
+70010034	Dapatkan tepat 39 dari salah
 70010035	Main dengan tiga sekaligus:
 70010036	Tamatkan semua dengan
 70010037	Tamatkan semua dengan
@@ -2039,6 +2264,7 @@ name	Bahasa Indonesia
 70020030	kali.
 70020032	
 70020033	not terakhir.
+70020034	satu COOL/GOOD/SAFE/BAD/MISS
 70020035	item tantangan.
 70020036	Stealthy Target.
 70020037	Chaos Storm.
@@ -2081,6 +2307,7 @@ name	Bahasa Indonesia
 70030016	game ritme.
 70030017	game ritme.
 70030028	
+70030034	dalam satu lagu.
 70030036	
 70030037	
 70030038	
@@ -2088,6 +2315,10 @@ name	Bahasa Indonesia
 70030040	
 70030052	karakter.
 70030070	
+70040068	Tonton semua penampilan di
+70040069	Ambil 10 foto di Photo
+70050068	Live Studio.
+70050069	Studio.
 80000100	Lepas
 90000000	Tamatkan lagu ini sekali.
 90000003	Tamatkan lagu ini 5 kali.
@@ -2120,27 +2351,27 @@ name	Bahasa Indonesia
 90000061	"Nano-targeter"
 90000062	(item).
 90000063	Tamatkan lagu memakai
-90000064	"Wind-Up Key"
+90000064	"Kunci Putar"
 90000065	(item).
-90000067	"Heart".
-90000070	"Mechanical Wings"
+90000067	"Hati".
+90000070	"Sayap Mekanis"
 90000071	(aksesori).
-90000073	"Monocle".
-90000076	"Fake Mustache"
+90000073	"Monokel".
+90000076	"Kumis Palsu"
 90000077	(item).
-90000079	"Bird's Nest"
+90000079	"Sarang Burung"
 90000080	(item).
-90000082	"White Eyepatch"
+90000082	"Penutup Sebelah Mata (Putih)"
 90000083	(item).
-90000085	"White Mask"
+90000085	"Masker Putih"
 90000086	(item).
-90000088	"Nekomata Tails"
+90000088	"Ekor Nekomata"
 90000089	(item).
 90000090	Tamatkan lagu memakai
-90000091	"Mini Silk Hat"
+90000091	"Topi Tinggi Mini"
 90000092	(item).
-90000094	"Black Bookbag" atau
-90000095	"Red Bookbag".
+90000094	"Tas Randoseru (Hitam)" atau
+90000095	"Tas Randoseru (Merah)".
 90000096	Tamatkan lagu ini dengan
 90000097	item di wajah.
 90000102	Tamatkan dengan 0 pada

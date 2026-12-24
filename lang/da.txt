@@ -436,6 +436,7 @@ name	Dansk
 1200026	Ikke plads til\nflere noder.
 1200027	Der er ikke plads til flere\nTechnical Zones. Slet en først.
 1200028	En Technical Zone kan ikke placeres\nher: den er for tæt på en anden.
+1200029	Hvis du ændrer taktarten, kan noder,\nChance Time og Technical Zone\nefter denne takt blive slettet.\n\nBemærk: Det kan ikke fortrydes.
 1200030	Nogle data er erstattet, fordi de\nnødvendige dele ikke er købt endnu.
 1200031	Der er ikke plads til\nvideoen. Vælg et andet\nmodul eller en anden scene.
 1200032	Ingen data fundet.
@@ -524,6 +525,7 @@ name	Dansk
 1600007	Billedet kunne ikke gemmes.
 1700000	En anden brugers gemte data kan ikke bruges.
 1700001	For lidt ledig plads.
+1700002	Slet andre gemte data for at frigøre plads?
 1700007	Holde op med at gemme?
 1700008	Holde op med at indlæse?
 1700009	Holde op med at slette?
@@ -541,6 +543,7 @@ name	Dansk
 1800006	Ca. %d sekunder tilbage
 1800007	Spillet kunne ikke installeres.
 1800008	Spillet er allerede installeret.
+1800009	De installerede data er beskadiget.\nSpillet starter uden dem.
 2000000	Lydstyrke for knaplyde\n\ni rytmespillet.
 2000001	Lydstyrke for\n\nbaggrundsmusik.
 2000002	Lydstyrke for lydeffekter.
@@ -554,13 +557,13 @@ name	Dansk
 2000014	★Slet gemte data
 2000015	Til titelskærmen.
 2000016	Tilpas noderne til tv'ets\n\nforsinkelse. Gælder kun\n\nspillet med Edits.
-2000017	Indstil billedets størrelse.
+2000017	Indstil billedstørrelsen.
 2000018	3D i videoer og\n\nLive Studio.
 2000019	Dybden i 3D-billedet.
 2000020	Hvor langt 3D-billedet\n\nstikker ud.
 2000021	3D i videoer og Live\n\nStudio. Kræver et 3D-tv.
 2000022	Dybden i 3D-billedet.\n\nKræver et 3D-tv.
-2000023	Hvor langt 3D-billedet\n\nstikker ud. Kræver et 3D-tv.
+2000023	Hvor langt 3D-billedet\n\nstikker ud.\n\nKræver et 3D-tv.
 2000024	Spilindstillinger og\n\nsangtekst: japansk\n\nromaji eller engelsk.
 2000025	Lydindstillinger.
 2000026	Skærmindstillinger.
@@ -699,6 +702,7 @@ name	Dansk
 3002703	I billedindstillingerne skifter du baggrund.\nDet kan være et billede fra spillet eller en\nfil fra lageret på PlayStation®3.
 3002704	Billedet skal være 256x256 til 1920x1080,\nhøjst 10 MB, i JPEG eller PNG. Progressiv\nJPEG og interlaced PNG virker ikke. Beklager!
 3002705	For at indlæse et billede kræves der mindst\n16 MB ledig plads på PlayStation®3, okay?
+3002706	Dækker menuen for figuren? Tryk på  for at flytte den\neller START for at skjule den.
 3100101	Velkommen til rytmespillet! Her er det grundlæggende!\nVælg en sang og sværhed på listen. Under "Stil"\nvælger du figurernes moduler og spillebanens skin!
 3100103	Klap figuren på hovedet, så vokser hjerteballonen, men\nlad den ikke springe! Hvis den springer, eller hvis du\nrører et forkert sted, bliver figuren vred. Pas på!
 3100104	Hvis du gør det godt, kan figuren gå i\n"Fever"! Det er sjældent en god idé at\nprikke, men under Fever er alt tilladt!
@@ -954,8 +958,42 @@ name	Dansk
 6110000	Skin
 11000000	Introfilm
 11001001	Introfilm
+11002000	Teaserbillede
+11002001	Emballagefoto A
+11002002	Emballagefoto B
+11002005	Piapros gruppebillede
+11050000	Stille hav
+11050001	Nordlys
+11050002	Porreee
+11050003	Miku-Miku-labyrinten
+11050004	Nodebaggrund
+11050005	Lyserød
+11050006	Hav
+11050007	Mecha-baggrund
+11050008	Forladt studie
+11050009	Nostalgi
+11050010	VS-valgskærm
+11050011	Klasseværelse i træ 2
+11050012	Lysstråler!
+11050013	Klar blå himmel
+11050014	Hånd
+11050015	Cirkler
+11050016	Kyllingeflok
+11050017	Et slot eller sådan noget
+11050018	Frugtkurv
+11050019	Glitrende
+11050020	Det gode gamle prøvebillede
+11050021	Computer
+11050022	Måneskin og musik
+11050023	Solskin
+11050024	Lyde overalt
+11050025	Gennem snevinden
+11050026	Stjernehav
 11050027	Baggrund
+11050028	Kampspil
+11050029	Skør baggrund
 11050030	Rum
+11050031	Mørk skov
 30000000	Vis skygge
 30000001	Vælg animation
 30000002	Indstil animation
@@ -1585,8 +1623,10 @@ name	Dansk
 37100000	Indlæs eksempel
 37100001	Skriv adgangskode
 37100002	Ny
+37100003	MP3-titel
 37100004	Takt
 37100011	Takt %d
+37100100	Takt %04d, slag %d.%d\n
 40000000	Skal vi ikke indrette på ny?
 40000001	Må jeg skifte tøj?
 40000002	Må jeg skifte kanal?
@@ -1791,13 +1831,197 @@ name	Dansk
 40000533	Hurra!
 40000534	Super!
 40000535	Åh gud...
+50000500	Vælg positur
+50000501	Indlæs opstilling
+50000502	Gem opstilling
+50000503	Ret opstilling
+50000504	Billedindstillinger
 50000505	Stil
 50000510	Mimik
+50000511	Mund
+50000512	Blikretning
+50000513	Skygger
+50000514	Positurgrupper
+50000516	Ret
+50000517	Positur
+50000518	Retning
+50000520	Spejlvendt
+50000521	Kategori
 50000522	Animation
+50000523	Starttid
+50000524	Instrument
+50000530	Opstilling %02d
 50000531	INGEN DATA
+50000532	Omdøb
 50000533	Rækkefølge
 50000534	Slet
+50000535	Opstilling %02d
+50000536	Opstillingens navn
+50000540	Position
+50000541	Lysstyrke
+50000542	Farvefilter
+50000543	Vis dato
+50000550	Forrest
+50000551	Bagest
+50000552	Mørk
+50000554	Lys
+50000556	Retro
+50000557	Polaroid
+50000558	Blød
+50000559	Livlig
+50000560	Kontrast
+50000561	Mørk tone
+50000562	Lys tone
+50000563	Film (rød)
+50000564	Film (blå)
+50000565	Sort-hvid
+50000566	Sepia
 50000567	Ingen
+50000568	Nederst til højre
+50000569	Nederst til venstre
+50000570	Øverst til højre
+50000571	Øverst til venstre
+50001001	V-tegn
+50001002	Hjerte
+50001003	Egen positur
+50001004	Halvt hjerte
+50001006	Højt op!
+50001007	Farvel!
+50001008	Miav♪
+50001009	Vægtløs
+50001010	Fortvivlet
+50001011	Ret!
+50001012	Hop!
+50001013	Hey, dig!
+50001014	Kom her!
+50001015	Pæn
+50001016	Hurra!
+50001017	Hihi♪
+50001018	Hemmeligheder
+50001019	Frisk
+50001020	Balancerer
+50001021	Herovre!
+50001022	Fuld skrue!
+50001023	Hist og her
+50001024	Tænkeren
+50001025	Sætter sig
+50001026	Hov hov!
+50001027	Nummer et!
+50001028	Håndtryk
+50001029	Hvad synes du?
+50001030	Jaaaa!
+50001031	Niks!
+50001032	Hvad nu...?
+50001033	Dobbelt V-tegn 1
+50001034	Godmorgen!
+50001035	Snubler
+50001036	Græder
+50001037	Åh, det ved jeg ikke!
+50001038	Jep!
+50001039	Nej!
+50001040	Slukøret
+50001041	Netop!
+50001042	Aldrig!
+50001043	Vil du ikke nok?
+50001044	Dobbelt V-tegn 2
+50001045	Dobbelt V-tegn 3
+50001046	Lur
+50001047	Giver en gave
+50001048	Arm i arm 1
+50001049	Arm i arm 2
+50001050	Hånd i hånd 1
+50001051	Hånd i hånd 2
+50001052	Trækker af sted
+50001053	Bliver trukket
+50001054	Holder om nogen
+50001055	Bliver holdt
+50001056	V-tegn (siddende)
+50001057	Skråt V-tegn (siddende)
+50001058	Hjerte (siddende)
+50001059	Halvt hjerte (siddende)
+50001060	High ten (siddende)
+50001061	Praler (siddende)
+50001062	Jaaaa! (siddende)
+50001063	Pæn (siddende)
+50001064	Dobbelt V-tegn (siddende)
+50001065	Hov hov! (siddende)
+50001066	Tænkeren (siddende)
+50001067	Miav♪ (siddende)
+50001068	Armpude
+50001069	Spring
+50001070	Mandig (stående) 1
+50001071	Mandig (stående) 2
+50001072	Mandig (siddende) 1
+50001073	Mandig (siddende) 2
+50001101	Lukkede øjne
+50001102	Beslutsom
+50001103	Forpint
+50001104	Forpint (lukkede øjne)
+50001105	Kval
+50001106	Ivrig
+50001107	Forundring
+50001108	Årvågen
+50001109	Kvik
+50001110	Pæn
+50001111	Mild
+50001112	Afslappet
+50001113	Blændet
+50001114	Eftertænksom
+50001115	Bekymret
+50001116	Bekymret (lukkede øjne)
+50001117	Ensom
+50001118	Fraværende
+50001119	Rolig
+50001120	Trist
+50001121	Trist (lukkede øjne)
+50001122	Lille smil
+50001123	Glad grin
+50001124	Selvsikker
+50001125	Selvsikker (lukkede øjne)
+50001126	Forlegen
+50001127	Forlegen (lukkede øjne)
+50001128	Grådkvalt
+50001129	Grådkvalt (lukkede øjne)
+50001130	Overrasket
+50001131	Kæmpechok
+50001132	Sideblik
+50001133	Sexet
+50001134	Blink (højre)
+50001135	Blink (venstre)
+50001136	Kvikt blink (højre)
+50001137	Kvikt blink (venstre)
+50001138	Gråd (><)
+50001139	Gråd (><) + chok
+50001140	Hvide øjne
+50001141	Hvide øjne + chok
+50001144	Rødmen 1
+50001145	Rødmen 2
+50001146	Rødmen 3
+50001147	Rødmen 4
+50001148	Rødmen 5
+50001149	Rødmen 6
+50001150	Rødmen 7
+50001151	Rødmen 8
+50001152	Tårer 1
+50001153	Tårer 2
+50001154	Tårer 3
+50001155	Tårer 4
+50001206	Overrasket
+50001207	Nedad
+50001208	Nedad (lidt)
+50001209	Lille smil
+50001210	Grin
+50001211	Kys
+50001212	Tænder
+50001213	Sammenbidte tænder
+50001214	Fnis
+50001215	Målløs
+50001216	Råber
+50001217	Skrig
+50001218	Mumler
+50001219	Stort smil
+50001220	Kattemund
+50001221	Neutral
 51000000	Lysstyrke
 51000001	Farvefilter
 51000002	Vis dato
@@ -1956,6 +2180,7 @@ name	Dansk
 70010031	Klar med 1 SAFE.
 70010032	Klar 39 gange med 1 SAFE.
 70010033	Klar en sang med SAFE på
+70010034	Få præcis 39 af én af
 70010035	Spil med tre på én gang:
 70010036	Klar alt ved hjælp af
 70010037	Klar alt ved hjælp af
@@ -2039,6 +2264,7 @@ name	Dansk
 70020030	gange.
 70020032	
 70020033	sidste node.
+70020034	COOL/GOOD/SAFE/BAD/MISS i
 70020035	udfordringer.
 70020036	Stealthy Target.
 70020037	Chaos Storm.
@@ -2081,6 +2307,7 @@ name	Dansk
 70030016	rytmespillet.
 70030017	rytmespillet.
 70030028	
+70030034	en sang.
 70030036	
 70030037	
 70030038	
@@ -2088,6 +2315,10 @@ name	Dansk
 70030040	
 70030052	figuren.
 70030070	
+70040068	Se alle optrædener i
+70040069	Tag 10 billeder i Photo
+70050068	Live Studio.
+70050069	Studio.
 80000100	Tag af
 90000000	Klar sangen én gang.
 90000003	Klar sangen 5 gange.
@@ -2120,27 +2351,27 @@ name	Dansk
 90000061	"Nano-targeter"
 90000062	(genstand).
 90000063	Klar en sang med
-90000064	"Wind-Up Key"
+90000064	"Optrækningsnøgle"
 90000065	(genstand).
-90000067	"Heart".
-90000070	"Mechanical Wings"
+90000067	"Hjerte".
+90000070	"Mekaniske vinger"
 90000071	(stilgenstand).
-90000073	"Monocle".
-90000076	"Fake Mustache"
+90000073	"Monokel".
+90000076	"Falsk overskæg"
 90000077	(genstand).
-90000079	"Bird's Nest"
+90000079	"Fuglerede"
 90000080	(genstand).
-90000082	"White Eyepatch"
+90000082	"Hvid øjenklap"
 90000083	(genstand).
-90000085	"White Mask"
+90000085	"Mundbind"
 90000086	(genstand).
-90000088	"Nekomata Tails"
+90000088	"Nekomata-haler"
 90000089	(genstand).
 90000090	Klar en sang med
-90000091	"Mini Silk Hat"
+90000091	"Lille høj hat"
 90000092	(genstand).
-90000094	"Black Bookbag" eller
-90000095	"Red Bookbag".
+90000094	"Skoletaske (sort)" eller
+90000095	"Skoletaske (rød)".
 90000096	Klar sangen med en
 90000097	genstand til ansigtet.
 90000102	Klar sangen med 0 af enten

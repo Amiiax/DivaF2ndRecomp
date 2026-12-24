@@ -436,6 +436,7 @@ name	Català
 1200026	No hi caben més notes.
 1200027	No hi caben més Technical\nZones. Esborra'n una abans.
 1200028	Aquí no hi pot anar una Technical\nZone: és massa a prop d'una altra.
+1200029	Si canvies el compàs, es poden\nesborrar les notes, el Chance Time i\nles Technical Zone de després.\n\nAtenció: aquest canvi no es pot desfer.
 1200030	S'han substituït algunes dades\nperquè encara no has comprat\nels elements necessaris.
 1200031	El vídeo no hi cap. Tria\nun altre mòdul o escenari.
 1200032	No s'han trobat dades.
@@ -466,7 +467,7 @@ name	Català
 1200062	Mateixa alçada
 1200063	: Insereix nota
 1200064	: Enrere
-1300002	La llista de desbloqueig.
+1300002	La llista de premis.
 1300003	Com es juguen els Edits.
 1300008	Les peticions\ndels personatges.
 1300010	El contacte amb\nels personatges.
@@ -474,7 +475,7 @@ name	Català
 1300017	El mode fàcil.
 1300018	Qui és Mikudayo.
 1300019	Els estils.
-1300020	Com col·locar els personatges.
+1300020	Com col·locar figures.
 1300021	Les animacions.
 1300022	Les càmeres.
 1300023	Les notes.
@@ -524,6 +525,7 @@ name	Català
 1600007	No s'ha pogut desar la imatge.
 1700000	No es pot fer servir la partida d'un altre usuari.
 1700001	No hi ha prou espai lliure.
+1700002	Vols esborrar altres partides per alliberar espai?
 1700007	Vols deixar de desar?
 1700008	Vols deixar de carregar?
 1700009	Vols deixar d'esborrar?
@@ -541,6 +543,7 @@ name	Català
 1800006	Falten uns %d segons...
 1800007	No s'ha pogut instal·lar el joc.
 1800008	El joc ja està instal·lat.
+1800009	Les dades instal·lades estan malmeses.\nEl joc començarà sense fer-les servir.
 2000000	Volum dels botons\n\nen el joc de ritme.
 2000001	Volum de la\n\nmúsica de fons.
 2000002	Volum dels efectes de so.
@@ -552,12 +555,12 @@ name	Català
 2000012	Desa els teus progressos.
 2000013	★Carrega partida
 2000014	★Esborra partida
-2000015	Torna a la pantalla de títol.
+2000015	Torna al menú del títol.
 2000016	Adapta les notes al retard\n\ndel televisor. Només per\n\nal joc amb Edits.
-2000017	Ajusta la mida de la imatge.
+2000017	Ajusta la mida d'imatge.
 2000018	3D als vídeos i\n\nal Live Studio.
 2000019	Profunditat de\n\nla imatge 3D.
-2000020	Quant sobresurt la imatge 3D.
+2000020	Quant sobresurt el 3D.
 2000021	3D als vídeos i al\n\nLive Studio. Cal\n\nun televisor 3D.
 2000022	Profunditat de la imatge\n\n3D. Cal un televisor 3D.
 2000023	Quant sobresurt la imatge\n\n3D. Cal un televisor 3D.
@@ -699,6 +702,7 @@ name	Català
 3002703	Als ajustos d'imatge canvies el fons.\nPot ser una imatge del joc o un fitxer\nde l'emmagatzematge de la PlayStation®3.
 3002704	La imatge ha de fer de 256x256 a 1920x1080, 10 MB\ncom a màxim, en JPEG o PNG. El JPEG progressiu i\nel PNG entrellaçat no funcionen. Ho sentim!
 3002705	Per carregar una imatge calen com a mínim\n16 MB lliures a la PlayStation®3, d'acord?
+3002706	El menú tapa el personatge? Prem  per moure'l o START per\namagar-lo.
 3100101	Et donem la benvinguda al joc de ritme! Comencem pel\nprincipi! Tria una cançó i la dificultat a la llista.\nA "Estil" tries els mòduls dels personatges i l'skin!
 3100103	Acaricia el cap del personatge i el globus de cor\ncreixerà, però que no exploti! Si explota, o si\ntoques on no toca, el personatge s'enfadarà. Compte!
 3100104	Si ho fas bé, el personatge pot entrar en\n"Fever"! Punxar amb el dit no sol ser bona\nidea, però durant el Fever s'hi val tot!
@@ -954,8 +958,42 @@ name	Català
 6110000	Skin
 11000000	Vídeo d'obertura
 11001001	Vídeo d'obertura
+11002000	Imatge promocional
+11002001	Foto de la capsa A
+11002002	Foto de la capsa B
+11002005	Foto de grup de Piapro
+11050000	Mar en calma
+11050001	Aurora
+11050002	Porrooo
+11050003	Laberint Miku-Miku
+11050004	Fons de partitures
+11050005	Rosa
+11050006	Mar
+11050007	Fons mecha
+11050008	Estudi abandonat
+11050009	Nostàlgia
+11050010	Pantalla de selecció VS
+11050011	Aula de fusta 2
+11050012	Raigs de llum!
+11050013	Cel blau clar
+11050014	Mà
+11050015	Cercles
+11050016	Estol de pollets
+11050017	Un castell o alguna cosa així
+11050018	Cistella de fruita
+11050019	Espurnes
+11050020	La carta d'ajust de sempre
+11050021	Ordinador
+11050022	Lluna i música
+11050023	Sol radiant
+11050024	Sons pertot arreu
+11050025	A través del vent de neu
+11050026	Mar d'estrelles
 11050027	Fons
+11050028	Joc de lluita
+11050029	Fons esbojarrat
 11050030	Casa
+11050031	Bosc fosc
 30000000	Mostra l'ombra
 30000001	Tria animació
 30000002	Ajusta l'animació
@@ -1585,8 +1623,10 @@ name	Català
 37100000	Carrega exemple
 37100001	Contrasenya
 37100002	Nou
+37100003	Títol de l'MP3
 37100004	Compàs
 37100011	Compàs %d
+37100100	Compàs %04d, temps %d.%d\n
 40000000	Per què no canviem la decoració?
 40000001	Em puc canviar de roba?
 40000002	Puc canviar de canal?
@@ -1791,13 +1831,197 @@ name	Català
 40000533	Visca!
 40000534	Genial!
 40000535	Mare de Déu...
+50000500	Tria la postura
+50000501	Carrega la composició
+50000502	Desa la composició
+50000503	Edita la composició
+50000504	Ajustos d'imatge
 50000505	Estil
 50000510	Expressió
+50000511	Boca
+50000512	Direcció de la mirada
+50000513	Ombres
+50000514	Grups de postures
+50000516	Edita
+50000517	Postura
+50000518	Orientació
+50000520	Invertida
+50000521	Categoria
 50000522	Animació
+50000523	Inici de reproducció
+50000524	Instrument
+50000530	Composició %02d
 50000531	SENSE DADES
+50000532	Canvia el nom
 50000533	Ordre
 50000534	Esborra
+50000535	Composició %02d
+50000536	Nom de la composició
+50000540	Posició
+50000541	Brillantor
+50000542	Filtre de color
+50000543	Mostra la data
+50000550	Davant
+50000551	Darrere
+50000552	Fosc
+50000554	Clar
+50000556	Retro
+50000557	Instantània
+50000558	Suau
+50000559	Viu
+50000560	Contrast
+50000561	To fosc
+50000562	To clar
+50000563	Cinema (vermell)
+50000564	Cinema (blau)
+50000565	Blanc i negre
+50000566	Sèpia
 50000567	Cap
+50000568	A baix a la dreta
+50000569	A baix a l'esquerra
+50000570	A dalt a la dreta
+50000571	A dalt a l'esquerra
+50001001	Victòria
+50001002	Cor
+50001003	Postura característica
+50001004	Mig cor
+50001006	Ben amunt!
+50001007	Adeu-siau!
+50001008	Mèu♪
+50001009	Ingravidesa
+50001010	Abatiment
+50001011	Ferms!
+50001012	Salt!
+50001013	Ei, tu!
+50001014	Vine aquí!
+50001015	Modèstia
+50001016	Visca!
+50001017	Hihi♪
+50001018	Secrets
+50001019	Amb empenta
+50001020	En equilibri
+50001021	Per aquí!
+50001022	A tope!
+50001023	D'aquí cap allà
+50001024	El pensador
+50001025	Seure
+50001026	Ai!
+50001027	Número u!
+50001028	Encaixada
+50001029	Què et sembla?
+50001030	Iupiii!
+50001031	Que no!
+50001032	Què faig...?
+50001033	Doble victòria 1
+50001034	Bon dia!
+50001035	Ensopegada
+50001036	Plorar
+50001037	Ai, no ho sé!
+50001038	Sí!
+50001039	No!
+50001040	Desànim
+50001041	Això mateix!
+50001042	Ni parlar-ne!
+50001043	Si us plau?
+50001044	Doble victòria 2
+50001045	Doble victòria 3
+50001046	Migdiada
+50001047	Fer un regal
+50001048	De bracet 1
+50001049	De bracet 2
+50001050	De la mà 1
+50001051	De la mà 2
+50001052	Arrossegar
+50001053	Deixar-se arrossegar
+50001054	Agafar algú
+50001055	En braços
+50001056	Victòria (assegut)
+50001057	Victòria inclinada (assegut)
+50001058	Cor (assegut)
+50001059	Mig cor (assegut)
+50001060	Xoca els deu (assegut)
+50001061	Presumir (assegut)
+50001062	Iupiii! (assegut)
+50001063	Modèstia (assegut)
+50001064	Doble victòria (assegut)
+50001065	Ai! (assegut)
+50001066	El pensador (assegut)
+50001067	Mèu♪ (assegut)
+50001068	Braç de coixí
+50001069	Bot
+50001070	Viril (dempeus) 1
+50001071	Viril (dempeus) 2
+50001072	Viril (assegut) 1
+50001073	Viril (assegut) 2
+50001101	Ulls tancats
+50001102	Determinació
+50001103	Dolor
+50001104	Dolor (ulls tancats)
+50001105	Angoixa
+50001106	Entusiasme
+50001107	Meravella
+50001108	Alerta
+50001109	Vivor
+50001110	Modèstia
+50001111	Dolçor
+50001112	Relaxació
+50001113	Enlluernament
+50001114	Reflexió
+50001115	Preocupació
+50001116	Preocupació (ulls tancats)
+50001117	Solitud
+50001118	Mirada perduda
+50001119	Calma
+50001120	Tristesa
+50001121	Tristesa (ulls tancats)
+50001122	Somriure lleu
+50001123	Somriure feliç
+50001124	Confiança
+50001125	Confiança (ulls tancats)
+50001126	Destret
+50001127	Destret (ulls tancats)
+50001128	Ploraner
+50001129	Ploraner (ulls tancats)
+50001130	Sorpresa
+50001131	Gran ensurt
+50001132	Mirada de cua d'ull
+50001133	Sexi
+50001134	Ullet (dret)
+50001135	Ullet (esquerre)
+50001136	Ullet alegre (dret)
+50001137	Ullet alegre (esquerre)
+50001138	Plor (><)
+50001139	Plor (><) + ensurt
+50001140	Ulls en blanc
+50001141	Ulls en blanc + ensurt
+50001144	Rubor 1
+50001145	Rubor 2
+50001146	Rubor 3
+50001147	Rubor 4
+50001148	Rubor 5
+50001149	Rubor 6
+50001150	Rubor 7
+50001151	Rubor 8
+50001152	Llàgrimes 1
+50001153	Llàgrimes 2
+50001154	Llàgrimes 3
+50001155	Llàgrimes 4
+50001206	Sorpresa
+50001207	Cap avall
+50001208	Cap avall (lleu)
+50001209	Somriure lleu
+50001210	Rialla
+50001211	Petonet
+50001212	Dents
+50001213	Dents serrades
+50001214	Rialleta
+50001215	Bocabadat
+50001216	Cridar
+50001217	Xiscle
+50001218	Murmurar
+50001219	Gran somriure
+50001220	Boca de gat
+50001221	Neutra
 51000000	Brillantor
 51000001	Filtre color
 51000002	Data visible
@@ -1956,6 +2180,7 @@ name	Català
 70010031	Supera-la amb 1 SAFE.
 70010032	Fes-ho 39 cops amb 1 SAFE.
 70010033	Supera una cançó amb SAFE a
+70010034	Aconsegueix exactament 39 d'un
 70010035	Juga amb tres alhora:
 70010036	Supera-ho tot fent servir
 70010037	Supera-ho tot fent servir
@@ -2039,6 +2264,7 @@ name	Català
 70020030	cops.
 70020032	
 70020033	l'última nota.
+70020034	entre COOL/GOOD/SAFE/BAD/MISS
 70020035	els objectes de repte.
 70020036	Stealthy Target.
 70020037	Chaos Storm.
@@ -2081,6 +2307,7 @@ name	Català
 70030016	joc de ritme.
 70030017	joc de ritme.
 70030028	
+70030034	en una cançó.
 70030036	
 70030037	
 70030038	
@@ -2088,6 +2315,10 @@ name	Català
 70030040	
 70030052	personatge.
 70030070	
+70040068	Mira totes les actuacions del
+70040069	Fes 10 fotos al Photo
+70050068	Live Studio.
+70050069	Studio.
 80000100	Treu
 90000000	Supera la cançó un cop.
 90000003	Supera-la 5 cops.
@@ -2120,27 +2351,27 @@ name	Català
 90000061	"Nano-targeter"
 90000062	(objecte).
 90000063	Supera una cançó amb
-90000064	"Wind-Up Key"
+90000064	"Clau de corda"
 90000065	(objecte).
-90000067	"Heart".
-90000070	"Mechanical Wings"
+90000067	"Cor".
+90000070	"Ales mecàniques"
 90000071	(complement).
 90000073	"Monocle".
-90000076	"Fake Mustache"
+90000076	"Bigoti postís"
 90000077	(objecte).
-90000079	"Bird's Nest"
+90000079	"Niu d'ocell"
 90000080	(objecte).
-90000082	"White Eyepatch"
+90000082	"Pegat (blanc)"
 90000083	(objecte).
-90000085	"White Mask"
+90000085	"Mascareta"
 90000086	(objecte).
-90000088	"Nekomata Tails"
+90000088	"Cues de nekomata"
 90000089	(objecte).
 90000090	Supera una cançó amb
-90000091	"Mini Silk Hat"
+90000091	"Minibarret de copa"
 90000092	(objecte).
-90000094	"Black Bookbag" o
-90000095	"Red Bookbag".
+90000094	"Cartera escolar (negra)" o
+90000095	"Cartera escolar (vermella)".
 90000096	Supera la cançó amb un
 90000097	objecte a la cara.
 90000102	Supera la cançó amb 0 d'un

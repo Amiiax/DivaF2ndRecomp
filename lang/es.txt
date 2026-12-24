@@ -469,7 +469,7 @@ name	Español
 2000038	Controles del scratch en\n\nel juego de ritmo.\n\nElige "Stick" para usar\n\nlos sticks.
 2100011	Quitar todo
 2100012	Los BAD/MISS cuentan como
-2100013	SAFE y no pierdes energía,
+2100013	SAFE y no restan energía,
 2100014	pero la nota final
 2100015	será "SO CLOSE".
 2100016	Si tu energía llega a 0,
@@ -1032,27 +1032,27 @@ name	Español
 90000061	"Nano-targeter"
 90000062	(objeto de desafío).
 90000063	Supera esta canción llevando
-90000064	"Wind-Up Key"
+90000064	"Llave para dar cuerda"
 90000065	(objeto).
-90000067	"Heart" (objeto).
-90000070	"Mechanical Wings"
+90000067	"Corazón" (objeto).
+90000070	"Alas mecánicas"
 90000071	(objeto).
-90000073	"Monocle" (objeto).
-90000076	"Fake Mustache"
+90000073	"Monóculo" (objeto).
+90000076	"Bigote falso"
 90000077	(objeto).
-90000079	"Bird's Nest"
+90000079	"Nido de pájaro"
 90000080	(objeto).
-90000082	"White Eyepatch"
+90000082	"Parche blanco"
 90000083	(objeto).
-90000085	"White Mask"
+90000085	"Mascarilla blanca"
 90000086	(objeto).
-90000088	"Nekomata Tails"
+90000088	"Colas de nekomata"
 90000089	(objeto).
 90000090	Supera esta canción llevando
-90000091	"Mini Silk Hat"
+90000091	"Minisombrero de seda"
 90000092	(objeto).
-90000094	"Black Bookbag" o
-90000095	"Red Bookbag" (objeto).
+90000094	"Mochila escolar negra" o
+90000095	"Mochila escolar roja".
 90000096	Supera esta canción con un
 90000097	objeto en la cara.
 90000102	Supera esta canción con 0 en
@@ -1623,6 +1623,7 @@ name	Español
 1200026	No caben\nmás objetos.
 1200027	No puedes poner más Technical\nZones. Para añadir otra, borra\nuna de las que ya hay.
 1200028	No puedes poner aquí una\nTechnical Zone: está demasiado\ncerca de otra.
+1200029	Si cambias el compás, puede que se\nborren las notas, el Chance Time y la\nTechnical Zone que haya después.\n\nOjo: este cambio no se puede deshacer.
 1200030	Algunos datos se han sustituido\nporque no tienes el contenido\ncorrespondiente.
 1200031	El vídeo ocupa demasiado.\nCambia de módulo o de escenario\npara liberar espacio.
 1200032	No hay datos.
@@ -1653,34 +1654,36 @@ name	Español
 1200062	Usar la misma altura
 1200063	: Insertar nota
 1200064	: Atrás
-1300002	Aquí tienes una breve guía\nde los desbloqueos.
-1300003	Aquí tienes una breve guía\nde Edit Play.
-1300008	Aquí tienes una breve guía\nde lo que te piden\nlos personajes.
-1300010	Aquí tienes una breve guía\npara relacionarte con\nlos personajes.
-1300016	Aquí tienes una breve guía\nde la pantalla de edición.
-1300017	Aquí tienes una breve guía\ndel modo sencillo.
-1300018	Aquí tienes una breve guía\nde Mikudayo.
-1300019	Aquí tienes una breve guía\nde la personalización.
-1300020	Aquí tienes una breve guía\npara colocar personajes.
-1300021	Aquí tienes una breve guía\nde las animaciones.
-1300022	Aquí tienes una breve guía\nde las cámaras.
-1300023	Aquí tienes una breve guía\nde las notas.
-1300024	Aquí tienes una breve guía\nde las opciones de Edit.
-1300026	Aquí tienes una breve guía\nde los retratos.
-1300027	Aquí tienes una breve guía\ndel Photo Studio.
-1300028	Aquí tienes una breve guía\npara elegir canciones.
-1300030	Aquí tienes una breve guía\ndel Live Studio.
+1300002	Una breve guía de los\ndesbloqueos.
+1300003	Una breve guía de\nEdit Play.
+1300008	Una breve guía de lo\nque te piden los\npersonajes.
+1300010	Una breve guía para\nrelacionarte con los\npersonajes.
+1300016	Una breve guía de la\npantalla de edición.
+1300017	Una breve guía del\nmodo sencillo.
+1300018	Una breve guía de\nMikudayo.
+1300019	Una breve guía de la\npersonalización.
+1300020	Una breve guía para\ncolocar personajes.
+1300021	Una breve guía de las\nanimaciones.
+1300022	Una breve guía de las\ncámaras.
+1300023	Una breve guía de las\nnotas.
+1300024	Una breve guía de las\nopciones de Edit.
+1300026	Una breve guía de los\nretratos.
+1300027	Una breve guía del\nPhoto Studio.
+1300028	Una breve guía para\nelegir canciones.
+1300030	Una breve guía del\nLive Studio.
 1400021	No se ha podido cargar.\nElige una imagen JPG o PNG de\n256x256 a 1920x1080 y de\n10MB como máximo.
 1500007	No hay espacio. Quita algo\nde tu lista para hacer sitio.
 1600000	No se ha podido cargar.\nElige una imagen JPG o PNG de\n256x256 a 1920x1080 y de\n10MB como máximo.
 1600006	No se ha podido guardar la imagen.\nLibera algo de espacio.
 1700000	No puedes usar los datos de otro usuario.
+1700002	¿Borrar otros datos guardados para liberar espacio?
 1700013	No se ha podido guardar\n%s.\n¿Cancelar?
 1700014	No se ha podido cargar\n%s.\n¿Cancelar?
 1800003	Cancelando la instalación. Espera un momento.
 1800004	Instalando. No cierres el juego.
 1800007	No se han podido instalar los datos del juego.
 1800008	Los datos del juego ya están instalados.
+1800009	Los datos instalados están dañados.\nEl juego empezará sin usarlos.
 2000016	Ajusta el momento de los\n\niconos para compensar el\n\nretraso de la tele. Solo\n\nafecta a Edit Play.
 2000033	Se ha calculado el ajuste para el\nretraso de la pantalla.\nSi aciertas las tres notas,\nel ajuste es correcto.
 2000041	Elige entre la traducción\n\nal inglés y la letra\n\njaponesa en romaji. Hay\n\ncanciones que no tienen\n\ntraducción.
@@ -1781,6 +1784,7 @@ name	Español
 3002703	En los ajustes de imagen puedes cambiar el fondo: con\nimágenes del juego o con las que tengas guardadas.
 3002704	Las imágenes deben medir entre 256x256 y 1920x1080, pesar\n10MB como máximo y ser JPEG o PNG. Los JPEG progresivos y\nlos PNG entrelazados no funcionan.
 3002705	Además, hacen falta al menos 16MB libres para cargar una\nimagen.
+3002706	¿El menú tapa al personaje? Pulsa  para moverlo o START\npara ocultarlo.
 3100101	¡Te damos la bienvenida al juego de ritmo! Primero elige\nuna canción y la dificultad. En "Personalizar" puedes\ncambiar los módulos de los personajes y la skin de la\npantalla de juego.
 3100103	Acaríciale la cabeza para inflar el globo de corazón,\n¡pero sin que explote! Si explota, o si tocas donde no le\ngusta, se enfadará un poco. ¡Cuidado con esos dedos!
 3100104	Si lo haces bien, ¡puede que al personaje le entre la\nfiebre! No suele ser buena idea darle toquecitos, pero\ncon la fiebre todo vale.
@@ -1800,6 +1804,40 @@ name	Español
 3110101	¡Este juego tiene subtítulos en inglés para casi todas\nlas canciones! Activarlos es facilísimo.
 3110102	En la pantalla Home, abre el menú Other y pon "Opciones\nde subtítulos" en "English". También saldrán en Live\nStudio.
 3110106	¡También puedes ver subtítulos en Live Studio! Abre el\nmenú Other y pon "Opciones de subtítulos" en "English".
+11002000	Imagen promocional
+11002001	Foto de la caja A
+11002002	Foto de la caja B
+11002005	Foto de grupo de Piapro
+11050000	Mar en calma
+11050001	Aurora
+11050002	¡Pueeerro!
+11050003	Laberinto Miku-Miku
+11050004	Fondo de partituras
+11050005	Rosa
+11050006	Mar
+11050007	Fondo mecha
+11050008	Estudio abandonado
+11050009	Nostalgia
+11050010	Pantalla de selección VS
+11050011	Aula de madera 2
+11050012	¡Rayos de luz!
+11050013	Cielo azul despejado
+11050014	Mano
+11050015	Círculos
+11050016	Bandada de pollitos
+11050017	Un castillo o algo así
+11050018	Cesta de fruta
+11050019	Destellos
+11050020	La carta de ajuste de siempre
+11050021	Ordenador
+11050022	Luna y música
+11050023	Sol radiante
+11050024	Sonidos por doquier
+11050025	A través del viento nevado
+11050026	Mar de estrellas
+11050028	Juego de lucha
+11050029	Fondo loco
+11050031	Bosque oscuro
 module.1.name	Hatsune Miku Append
 module.2.name	Cielo abierto
 module.3.name	Mariposa violeta
@@ -2628,6 +2666,192 @@ cstm_skin.26.name	Pierretta (circo)
 36000509	Cine (azul)
 36000510	Monocromo
 36000511	Sepia
+37100003	Título del MP3
+37100100	Compás %04d, tiempo %d.%d\n
+50000500	Elegir pose
+50000501	Cargar composición
+50000502	Guardar composición
+50000503	Editar composición
+50000504	Ajustes de imagen
+50000511	Boca
+50000512	Seguimiento ocular
+50000513	Sombras
+50000514	Grupos de poses
+50000516	Editar
+50000517	Pose
+50000518	Orientación
+50000520	Invertida
+50000521	Categoría
+50000523	Inicio de reproducción
+50000524	Instrumento
+50000530	Composición %02d
+50000532	Cambiar nombre
+50000535	Composición %02d
+50000536	Nombre de la composición
+50000540	Posición
+50000541	Brillo
+50000542	Filtro de color
+50000543	Mostrar fecha
+50000550	Delante
+50000551	Detrás
+50000552	Oscuro
+50000554	Claro
+50000556	Retro
+50000557	Instantánea
+50000558	Suave
+50000559	Vivo
+50000560	Contraste
+50000561	Lavado oscuro
+50000562	Lavado claro
+50000563	Cine (rojo)
+50000564	Cine (azul)
+50000565	Blanco y negro
+50000566	Sepia
+50000568	Abajo a la derecha
+50000569	Abajo a la izquierda
+50000570	Arriba a la derecha
+50000571	Arriba a la izquierda
+50001001	Victoria
+50001002	Corazón
+50001003	Pose característica
+50001004	Medio corazón
+50001006	¡Bien alto!
+50001007	¡Adiós!
+50001008	Miau♪
+50001009	Ingravidez
+50001010	Abatimiento
+50001011	¡Firmes!
+50001012	¡Salto!
+50001013	¡Eh, tú!
+50001014	¡Ven aquí!
+50001015	Modosidad
+50001016	¡Hurra!
+50001017	Jiji♪
+50001018	Secretitos
+50001019	Con brío
+50001020	En equilibrio
+50001021	¡Por aquí!
+50001022	¡A tope!
+50001023	De aquí para allá
+50001024	El pensador
+50001025	Sentarse
+50001026	¡Ay!
+50001027	¡Número uno!
+50001028	Apretón de manos
+50001029	¿Qué te parece?
+50001030	¡Yujuuu!
+50001031	¡Que no!
+50001032	¿Qué hago...?
+50001033	Doble victoria 1
+50001034	¡Buenos días!
+50001035	Tropiezo
+50001036	Llorar
+50001037	¡Ay, no sé!
+50001038	¡Sí!
+50001039	¡No!
+50001040	Desánimo
+50001041	¡Eso es!
+50001042	¡Ni hablar!
+50001043	¿Porfa?
+50001044	Doble victoria 2
+50001045	Doble victoria 3
+50001046	Siesta
+50001047	Dar un regalo
+50001048	Del brazo 1
+50001049	Del brazo 2
+50001050	De la mano 1
+50001051	De la mano 2
+50001052	Arrastrar
+50001053	Dejarse arrastrar
+50001054	Sostener a alguien
+50001055	En brazos
+50001056	Victoria (sentado)
+50001057	Victoria ladeada (sentado)
+50001058	Corazón (sentado)
+50001059	Medio corazón (sentado)
+50001060	Choca esos diez (sentado)
+50001061	Presumir (sentado)
+50001062	¡Yujuuu! (sentado)
+50001063	Modosidad (sentado)
+50001064	Doble victoria (sentado)
+50001065	¡Ay! (sentado)
+50001066	El pensador (sentado)
+50001067	Miau♪ (sentado)
+50001068	Brazo de almohada
+50001069	Brinco
+50001070	Varonil (de pie) 1
+50001071	Varonil (de pie) 2
+50001072	Varonil (sentado) 1
+50001073	Varonil (sentado) 2
+50001101	Ojos cerrados
+50001102	Determinación
+50001103	Dolor
+50001104	Dolor (ojos cerrados)
+50001105	Angustia
+50001106	Entusiasmo
+50001107	Asombro
+50001108	Alerta
+50001109	Alegría
+50001110	Modosidad
+50001111	Dulzura
+50001112	Relajación
+50001113	Deslumbre
+50001114	Reflexión
+50001115	Preocupación
+50001116	Preocupación (ojos cerrados)
+50001117	Soledad
+50001118	Mirada perdida
+50001119	Calma
+50001120	Tristeza
+50001121	Tristeza (ojos cerrados)
+50001122	Sonrisa leve
+50001123	Sonrisa feliz
+50001124	Confianza
+50001125	Confianza (ojos cerrados)
+50001126	Apuro
+50001127	Apuro (ojos cerrados)
+50001128	Llanto
+50001129	Llanto (ojos cerrados)
+50001130	Sorpresa
+50001131	Gran susto
+50001132	Mirada de reojo
+50001133	Sexi
+50001134	Guiño (derecha)
+50001135	Guiño (izquierda)
+50001136	Guiño alegre (derecha)
+50001137	Guiño alegre (izquierda)
+50001138	Llanto (><)
+50001139	Llanto (><) + susto
+50001140	Ojos en blanco
+50001141	Ojos en blanco + susto
+50001144	Rubor 1
+50001145	Rubor 2
+50001146	Rubor 3
+50001147	Rubor 4
+50001148	Rubor 5
+50001149	Rubor 6
+50001150	Rubor 7
+50001151	Rubor 8
+50001152	Lágrimas 1
+50001153	Lágrimas 2
+50001154	Lágrimas 3
+50001155	Lágrimas 4
+50001206	Sorpresa
+50001207	Hacia abajo
+50001208	Hacia abajo (leve)
+50001209	Sonrisa leve
+50001210	Sonrisa abierta
+50001211	Besito
+50001212	Dientes
+50001213	Dientes apretados
+50001214	Risita
+50001215	Boquiabierto
+50001216	Gritar
+50001217	Chillido
+50001218	Murmurar
+50001219	Gran sonrisa
+50001220	Boca de gato
+50001221	Neutra
 51000000	Brillo
 51000001	Filtro
 51000002	Fecha
@@ -2635,6 +2859,13 @@ cstm_skin.26.name	Pierretta (circo)
 51000004	Mis imágenes (carpeta photos)
 51000007	JPEG (alta calidad)
 51000008	JPEG (baja calidad)
+70010034	Consigue exactamente 39 de uno
+70020034	entre COOL/GOOD/SAFE/BAD/MISS
+70030034	en una canción.
+70040068	Mira todas las actuaciones del
+70040069	Haz 10 fotos en el Photo
+70050068	Live Studio.
+70050069	Studio.
 80000001	Cibercápsula (Miku)
 80000002	Cibercápsula (Rin)
 80000003	Cibercápsula (Len)

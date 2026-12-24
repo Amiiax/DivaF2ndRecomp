@@ -437,6 +437,7 @@ letters	ĄąĆćĘęŁłńōŚśŹźŻż
 1200026	Brak miejsca\nna nuty.
 1200027	Nie można dodać więcej\nTechnical Zone. Najpierw usuń\njedną z istniejących.
 1200028	Nie można tu postawić\nTechnical Zone: jest za blisko\ninnej.
+1200029	Zmiana metrum może usunąć nuty,\nChance Time i Technical Zone\npo tym takcie.\n\nUwaga: tej zmiany nie można cofnąć.
 1200030	Część danych zastąpiono, bo\nnie kupiono jeszcze\npotrzebnych elementów.
 1200031	Brak miejsca na teledysk.\nWybierz inny moduł lub\nscenę.
 1200032	Nie znaleziono danych.
@@ -525,6 +526,7 @@ letters	ĄąĆćĘęŁłńōŚśŹźŻż
 1600007	Nie udało się zapisać obrazu.
 1700000	Nie można użyć zapisu innej osoby.
 1700001	Za mało miejsca.
+1700002	Usunąć inne zapisy, aby zwolnić miejsce?
 1700007	Anulować zapis?
 1700008	Anulować wczytywanie?
 1700009	Anulować usuwanie?
@@ -542,6 +544,7 @@ letters	ĄąĆćĘęŁłńōŚśŹźŻż
 1800006	Pozostało sekund: %d...
 1800007	Nie udało się zainstalować gry.
 1800008	Gra jest już zainstalowana.
+1800009	Zainstalowane dane są uszkodzone.\nGra uruchomi się bez nich.
 2000000	Głośność przycisków\n\nw grze rytmicznej.
 2000001	Głośność muzyki\n\nw tle.
 2000002	Głośność efektów.
@@ -579,7 +582,7 @@ letters	ĄąĆćĘęŁłńōŚśŹźŻż
 2000041	Napisy: angielskie\n\ntłumaczenie lub\n\njapoński tekst\n\nw romaji. Niektóre\n\nutwory nie mają\n\ntłumaczenia.
 2100011	Usuń wszystko
 2100012	BAD/MISS liczą się jako
-2100013	SAFE: nie tracisz energii,
+2100013	SAFE i nie tracisz sił,
 2100014	ale ocena to
 2100015	"SO CLOSE".
 2100016	Gdy energia spadnie do 0,
@@ -700,6 +703,7 @@ letters	ĄąĆćĘęŁłńōŚśŹźŻż
 3002703	W ustawieniach obrazu zmienisz tło. Może to być obraz\nz gry albo plik z pamięci systemu PlayStation®3.
 3002704	Obraz musi mieć od 256x256 do 1920x1080, do\n10 MB, format JPEG lub PNG. Progresywny JPEG\ni PNG z przeplotem nie działają. Przykro nam!
 3002705	Aby wczytać obraz, potrzeba co najmniej 16 MB\nwolnego miejsca w pamięci PlayStation®3, dobrze?
+3002706	Menu zasłania postać? Naciśnij , aby je przesunąć, albo\nSTART, aby je ukryć.
 3100101	Witaj w grze rytmicznej! Oto podstawy! Wybierz\npiosenkę z listy i poziom. W opcji "Strój"\nwybierzesz moduły postaci oraz skórkę pola gry!
 3100103	Głaszcz postać po głowie, a balon-serce urośnie, ale\nnie pozwól mu pęknąć! Jeśli pęknie albo dotkniesz\nniewłaściwego miejsca, postać się zezłości. Uważaj!
 3100104	Jeśli robisz to dobrze, postać może wpaść w\n"Fever"! Szturchanie zwykle nie jest dobrym\npomysłem, ale podczas Fever wszystko wolno!
@@ -955,8 +959,42 @@ letters	ĄąĆćĘęŁłńōŚśŹźŻż
 6110000	Skórka
 11000000	Intro
 11001001	Intro
+11002000	Grafika zapowiadająca
+11002001	Zdjęcie pudełka A
+11002002	Zdjęcie pudełka B
+11002005	Grupowe zdjęcie Piapro
+11050000	Spokojne morze
+11050001	Zorza polarna
+11050002	Pooor
+11050003	Labirynt Miku-Miku
+11050004	Tło z nutami
+11050005	Róż
+11050006	Morze
+11050007	Tło z mechami
+11050008	Opuszczone studio
+11050009	Nostalgia
+11050010	Ekran wyboru VS
+11050011	Drewniana klasa 2
+11050012	Snopy światła!
+11050013	Czyste błękitne niebo
+11050014	Dłoń
+11050015	Okręgi
+11050016	Stado kurczątek
+11050017	Zamek czy coś takiego
+11050018	Kosz owoców
+11050019	Iskrzące
+11050020	Stary dobry obraz kontrolny
+11050021	Komputer
+11050022	Blask księżyca i muzyka
+11050023	Słońce
+11050024	Dźwięki dookoła
+11050025	Przez śnieżny wiatr
+11050026	Morze gwiazd
 11050027	Tło
+11050028	Bijatyka
+11050029	Zwariowane tło
 11050030	Pokój
+11050031	Ciemny las
 30000000	Pokazywanie cienia
 30000001	Wybór animacji
 30000002	Ustawienia animacji
@@ -1586,8 +1624,10 @@ letters	ĄąĆćĘęŁłńōŚśŹźŻż
 37100000	Wczytaj przykład
 37100001	Wpisz hasło
 37100002	Nowy
+37100003	Tytuł MP3
 37100004	Takt
 37100011	Takt %d
+37100100	Takt %04d, miara %d.%d\n
 40000000	Może czas na nowy wystrój?
 40000001	Mogę się przebrać?
 40000002	Mogę zmienić kanał?
@@ -1792,13 +1832,197 @@ letters	ĄąĆćĘęŁłńōŚśŹźŻż
 40000533	Hura!
 40000534	Super!
 40000535	O matko...
+50000500	Wybierz pozę
+50000501	Wczytaj układ
+50000502	Zapisz układ
+50000503	Edytuj układ
+50000504	Ustawienia obrazu
 50000505	Strój
 50000510	Mimika
+50000511	Usta
+50000512	Kierunek spojrzenia
+50000513	Cienie
+50000514	Grupy póz
+50000516	Edytuj
+50000517	Poza
+50000518	Kierunek
+50000520	Odbicie
+50000521	Kategoria
 50000522	Animacja
+50000523	Moment startu
+50000524	Instrument
+50000530	Układ %02d
 50000531	BRAK DANYCH
+50000532	Zmień nazwę
 50000533	Kolejność
 50000534	Usuń
+50000535	Układ %02d
+50000536	Nazwa układu
+50000540	Położenie
+50000541	Jasność
+50000542	Filtr koloru
+50000543	Pokaż datę
+50000550	Przód
+50000551	Tył
+50000552	Ciemny
+50000554	Jasny
+50000556	Retro
+50000557	Polaroid
+50000558	Miękki
+50000559	Żywy
+50000560	Kontrast
+50000561	Ciemny odcień
+50000562	Jasny odcień
+50000563	Kino (czerwień)
+50000564	Kino (błękit)
+50000565	Czarno-białe
+50000566	Sepia
 50000567	Brak
+50000568	Prawy dolny róg
+50000569	Lewy dolny róg
+50000570	Prawy górny róg
+50000571	Lewy górny róg
+50001001	Znak pokoju
+50001002	Serce
+50001003	Popisowa poza
+50001004	Pół serca
+50001006	Wysoko!
+50001007	Pa, pa!
+50001008	Miau♪
+50001009	Nieważkość
+50001010	Załamanie
+50001011	Baczność!
+50001012	Hop!
+50001013	Hej, ty!
+50001014	Chodź tu!
+50001015	Grzecznie
+50001016	Hura!
+50001017	Hihi♪
+50001018	Sekrety
+50001019	Z werwą
+50001020	Balansowanie
+50001021	Tutaj!
+50001022	Na całego!
+50001023	Tu i tam
+50001024	Myśliciel
+50001025	Siadanie
+50001026	Ojej!
+50001027	Numer jeden!
+50001028	Uścisk dłoni
+50001029	I co myślisz?
+50001030	Jeeeej!
+50001031	Nie-e!
+50001032	Co robić...?
+50001033	Podwójny znak pokoju 1
+50001034	Dzień dobry!
+50001035	Potknięcie
+50001036	Płacz
+50001037	Och, nie wiem!
+50001038	No!
+50001039	Nie!
+50001040	Przygnębienie
+50001041	Zgadza się!
+50001042	Nie ma mowy!
+50001043	Proszę, proszę?
+50001044	Podwójny znak pokoju 2
+50001045	Podwójny znak pokoju 3
+50001046	Drzemka
+50001047	Wręczanie prezentu
+50001048	Pod rękę 1
+50001049	Pod rękę 2
+50001050	Za ręce 1
+50001051	Za ręce 2
+50001052	Ciągnięcie
+50001053	Bycie ciągniętym
+50001054	Trzymanie kogoś
+50001055	W objęciach
+50001056	Znak pokoju (siedząc)
+50001057	Ukośny znak pokoju (siedząc)
+50001058	Serce (siedząc)
+50001059	Pół serca (siedząc)
+50001060	Piątka obiema (siedząc)
+50001061	Popisywanie się (siedząc)
+50001062	Jeeeej! (siedząc)
+50001063	Grzecznie (siedząc)
+50001064	Podwójny znak pokoju (siedząc)
+50001065	Ojej! (siedząc)
+50001066	Myśliciel (siedząc)
+50001067	Miau♪ (siedząc)
+50001068	Ręka pod głową
+50001069	Sus
+50001070	Po męsku (stojąc) 1
+50001071	Po męsku (stojąc) 2
+50001072	Po męsku (siedząc) 1
+50001073	Po męsku (siedząc) 2
+50001101	Zamknięte oczy
+50001102	Determinacja
+50001103	Ból
+50001104	Ból (zamknięte oczy)
+50001105	Udręka
+50001106	Zapał
+50001107	Zachwyt
+50001108	Czujność
+50001109	Radość życia
+50001110	Grzecznie
+50001111	Łagodność
+50001112	Odprężenie
+50001113	Oślepienie
+50001114	Zamyślenie
+50001115	Zmartwienie
+50001116	Zmartwienie (zamknięte oczy)
+50001117	Samotność
+50001118	Nieobecność
+50001119	Spokój
+50001120	Smutek
+50001121	Smutek (zamknięte oczy)
+50001122	Lekki uśmiech
+50001123	Szeroki uśmiech
+50001124	Śmiałość
+50001125	Śmiałość (zamknięte oczy)
+50001126	Zakłopotanie
+50001127	Zakłopotanie (zamknięte oczy)
+50001128	Płaczliwość
+50001129	Płaczliwość (zamknięte oczy)
+50001130	Zaskoczenie
+50001131	Wielki szok
+50001132	Spojrzenie z ukosa
+50001133	Seksownie
+50001134	Oczko (prawe)
+50001135	Oczko (lewe)
+50001136	Radosne oczko (prawe)
+50001137	Radosne oczko (lewe)
+50001138	Płacz (><)
+50001139	Płacz (><) + szok
+50001140	Białe oczy
+50001141	Białe oczy + szok
+50001144	Rumieniec 1
+50001145	Rumieniec 2
+50001146	Rumieniec 3
+50001147	Rumieniec 4
+50001148	Rumieniec 5
+50001149	Rumieniec 6
+50001150	Rumieniec 7
+50001151	Rumieniec 8
+50001152	Łzy 1
+50001153	Łzy 2
+50001154	Łzy 3
+50001155	Łzy 4
+50001206	Zaskoczenie
+50001207	W dół
+50001208	W dół (lekko)
+50001209	Lekki uśmiech
+50001210	Uśmieszek
+50001211	Buziak
+50001212	Zęby
+50001213	Zaciśnięte zęby
+50001214	Chichot
+50001215	Osłupienie
+50001216	Krzyk
+50001217	Wrzask
+50001218	Mamrotanie
+50001219	Wielki uśmiech
+50001220	Koci pyszczek
+50001221	Neutralne
 51000000	Jasność
 51000001	Filtr koloru
 51000002	Pokaż datę
@@ -1957,6 +2181,7 @@ letters	ĄąĆćĘęŁłńōŚśŹźŻż
 70010031	Ukończ z 1 SAFE.
 70010032	Ukończ 39 razy z 1 SAFE.
 70010033	Ukończ piosenkę z SAFE na
+70010034	Zdobądź dokładnie 39 ocen
 70010035	Zagraj z trzema naraz:
 70010036	Ukończ wszystko, używając
 70010037	Ukończ wszystko, używając
@@ -2040,6 +2265,7 @@ letters	ĄąĆćĘęŁłńōŚśŹźŻż
 70020030	razy.
 70020032	
 70020033	ostatniej nucie.
+70020034	COOL, GOOD, SAFE, BAD albo
 70020035	przedmioty wyzwań.
 70020036	Stealthy Target.
 70020037	Chaos Storm.
@@ -2082,6 +2308,7 @@ letters	ĄąĆćĘęŁłńōŚśŹźŻż
 70030016	gra rytmiczna.
 70030017	gra rytmiczna.
 70030028	
+70030034	MISS w jednej piosence.
 70030036	
 70030037	
 70030038	
@@ -2089,6 +2316,10 @@ letters	ĄąĆćĘęŁłńōŚśŹźŻż
 70030040	
 70030052	postacią.
 70030070	
+70040068	Obejrzyj wszystkie występy w
+70040069	Zrób 10 zdjęć w Photo
+70050068	Live Studio.
+70050069	Studio.
 80000100	Zdejmij
 90000000	Ukończ tę piosenkę raz.
 90000003	Ukończ ją 5 razy.
@@ -2121,27 +2352,27 @@ letters	ĄąĆćĘęŁłńōŚśŹźŻż
 90000061	"Nano-targeter"
 90000062	(przedmiot).
 90000063	Ukończ piosenkę, mając
-90000064	"Wind-Up Key"
+90000064	"Kluczyk do nakręcania"
 90000065	(przedmiot).
-90000067	"Heart".
-90000070	"Mechanical Wings"
+90000067	"Serce".
+90000070	"Mechaniczne skrzydła"
 90000071	(element stroju).
-90000073	"Monocle".
-90000076	"Fake Mustache"
+90000073	"Monokl".
+90000076	"Sztuczne wąsy"
 90000077	(przedmiot).
-90000079	"Bird's Nest"
+90000079	"Ptasie gniazdo"
 90000080	(przedmiot).
-90000082	"White Eyepatch"
+90000082	"Przepaska na oko (biała)"
 90000083	(przedmiot).
-90000085	"White Mask"
+90000085	"Maseczka"
 90000086	(przedmiot).
-90000088	"Nekomata Tails"
+90000088	"Ogony nekomaty"
 90000089	(przedmiot).
 90000090	Ukończ piosenkę, mając
-90000091	"Mini Silk Hat"
+90000091	"Mały cylinder"
 90000092	(przedmiot).
-90000094	"Black Bookbag" lub
-90000095	"Red Bookbag".
+90000094	"Tornister (czarny)" lub
+90000095	"Tornister (czerwony)".
 90000096	Ukończ tę piosenkę
 90000097	z przedmiotem na twarzy.
 90000102	Ukończ ją, mając 0 razy

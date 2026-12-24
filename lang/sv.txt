@@ -436,6 +436,7 @@ name	Svenska
 1200026	Ingen plats för\nfler noter.
 1200027	Inga fler Technical Zones\nfår plats. Ta bort en först.
 1200028	En Technical Zone kan inte placeras\nhär: den är för nära en annan.
+1200029	Om du ändrar taktarten kan noter,\nChance Time och Technical Zone\nefter den här takten raderas.\n\nObs! Ändringen går inte att ångra.
 1200030	Vissa data har ersatts eftersom de\ndelar som krävs inte har köpts än.
 1200031	Videon får inte plats. Välj\nen annan modul eller scen.
 1200032	Inga data hittades.
@@ -524,6 +525,7 @@ name	Svenska
 1600007	Det gick inte att spara bilden.
 1700000	En annan användares sparfil kan inte användas.
 1700001	För lite ledigt utrymme.
+1700002	Radera andra sparfiler för att frigöra plats?
 1700007	Sluta spara?
 1700008	Sluta ladda?
 1700009	Sluta ta bort?
@@ -541,6 +543,7 @@ name	Svenska
 1800006	Cirka %d sekunder kvar...
 1800007	Spelet kunde inte installeras.
 1800008	Spelet är redan installerat.
+1800009	De installerade data är skadade.\nSpelet startar utan dem.
 2000000	Volym för knappljuden\n\ni rytmspelet.
 2000001	Volym för\n\nbakgrundsmusiken.
 2000002	Volym för ljudeffekter.
@@ -561,7 +564,7 @@ name	Svenska
 2000021	3D i videor och Live\n\nStudio. Kräver en 3D-tv.
 2000022	Djupet i 3D-bilden.\n\nKräver en 3D-tv.
 2000023	Hur långt 3D-bilden sticker\n\nut. Kräver en 3D-tv.
-2000024	Spelinställningar och låttext:\n\njapansk romaji eller engelska.
+2000024	Spelinställningar och\n\nlåttext: japansk romaji\n\neller engelska.
 2000025	Ljudinställningar.
 2000026	Skärminställningar.
 2000027	Justera när noterna ska\n\nträffas i rytmspelet.
@@ -577,8 +580,8 @@ name	Svenska
 2000038	Styrning av scratch i\n\nrytmspelet. "Spak":\n\nvänster och höger spak.
 2000041	Låttext: engelsk\n\növersättning eller japansk\n\ntext i romaji. Vissa låtar\n\nsaknar översättning.
 2100011	Ta bort alla
-2100012	BAD/MISS räknas som
-2100013	SAFE: ingen energi förloras,
+2100012	BAD/MISS räknas som SAFE
+2100013	och kostar ingen energi,
 2100014	men betyget blir
 2100015	"SO CLOSE".
 2100016	När energin når 0 fyller
@@ -699,6 +702,7 @@ name	Svenska
 3002703	Under bildinställningarna byter du bakgrund.\nDet kan vara en bild från spelet eller en\nfil från lagringen i PlayStation®3.
 3002704	Bilden ska vara 256x256 till 1920x1080, högst\n10 MB, i JPEG eller PNG. Progressiv JPEG och\nsammanflätad PNG fungerar inte. Tyvärr!
 3002705	För att ladda en bild krävs minst 16 MB\nledigt utrymme på PlayStation®3, okej?
+3002706	Skymmer menyn figuren? Tryck på  för att flytta den eller\nSTART för att dölja den.
 3100101	Välkommen till rytmspelet! Här är grunderna! Välj\nen låt och svårighet i listan. Under "Stil" väljer\ndu figurernas moduler och spelplanens skin!
 3100103	Klappa figuren på huvudet så växer hjärtballongen,\nmen låt den inte spricka! Om den spricker eller om\ndu rör vid fel ställe blir figuren arg. Se upp!
 3100104	Om du gör det bra kan figuren hamna i\n"Fever"! Att peta är oftast ingen bra\nidé, men under Fever är allt tillåtet!
@@ -954,8 +958,42 @@ name	Svenska
 6110000	Skin
 11000000	Öppningsfilm
 11001001	Öppningsfilm
+11002000	Teaserbild
+11002001	Förpackningsfoto A
+11002002	Förpackningsfoto B
+11002005	Piapros gruppbild
+11050000	Stilla hav
+11050001	Norrsken
+11050002	Purjooo
+11050003	Miku-Miku-labyrinten
+11050004	Notbakgrund
+11050005	Rosa
+11050006	Hav
+11050007	Mechabakgrund
+11050008	Övergiven studio
+11050009	Nostalgi
+11050010	VS-valskärm
+11050011	Klassrum i trä 2
+11050012	Ljusstrålar!
+11050013	Klarblå himmel
+11050014	Hand
+11050015	Cirklar
+11050016	Kycklingflock
+11050017	Ett slott eller nåt
+11050018	Fruktkorg
+11050019	Glittrande
+11050020	Den gamla vanliga testbilden
+11050021	Dator
+11050022	Månsken och musik
+11050023	Solsken
+11050024	Ljud överallt
+11050025	Genom snövinden
+11050026	Stjärnhav
 11050027	Bakgrund
+11050028	Fightingspel
+11050029	Knasig bakgrund
 11050030	Rum
+11050031	Mörk skog
 30000000	Visa skugga
 30000001	Välj animation
 30000002	Ställ in animation
@@ -1585,8 +1623,10 @@ name	Svenska
 37100000	Ladda exempel
 37100001	Skriv lösenord
 37100002	Ny
+37100003	MP3-titel
 37100004	Takt
 37100011	Takt %d
+37100100	Takt %04d, slag %d.%d\n
 40000000	Ska vi inte möblera om lite?
 40000001	Får jag byta kläder?
 40000002	Får jag byta kanal?
@@ -1791,13 +1831,197 @@ name	Svenska
 40000533	Hurra!
 40000534	Super!
 40000535	Oj oj oj...
+50000500	Välj pose
+50000501	Ladda uppställning
+50000502	Spara uppställning
+50000503	Ändra uppställning
+50000504	Bildinställningar
 50000505	Stil
 50000510	Min
+50000511	Mun
+50000512	Blickriktning
+50000513	Skuggor
+50000514	Posegrupper
+50000516	Ändra
+50000517	Pose
+50000518	Riktning
+50000520	Spegelvänd
+50000521	Kategori
 50000522	Animation
+50000523	Starttid
+50000524	Instrument
+50000530	Uppställning %02d
 50000531	INGA DATA
+50000532	Byt namn
 50000533	Ordning
 50000534	Ta bort
+50000535	Uppställning %02d
+50000536	Uppställningens namn
+50000540	Position
+50000541	Ljusstyrka
+50000542	Färgfilter
+50000543	Visa datum
+50000550	Fram
+50000551	Bak
+50000552	Mörk
+50000554	Ljus
+50000556	Retro
+50000557	Polaroid
+50000558	Mjuk
+50000559	Livfull
+50000560	Kontrast
+50000561	Mörk ton
+50000562	Ljus ton
+50000563	Film (röd)
+50000564	Film (blå)
+50000565	Svartvit
+50000566	Sepia
 50000567	Inget
+50000568	Nere till höger
+50000569	Nere till vänster
+50000570	Uppe till höger
+50000571	Uppe till vänster
+50001001	V-tecken
+50001002	Hjärta
+50001003	Egen pose
+50001004	Halvt hjärta
+50001006	Högt upp!
+50001007	Hejdå!
+50001008	Mjau♪
+50001009	Tyngdlös
+50001010	Förtvivlad
+50001011	Givakt!
+50001012	Hopp!
+50001013	Hallå där!
+50001014	Kom hit!
+50001015	Prydlig
+50001016	Hurra!
+50001017	Hihi♪
+50001018	Hemlisar
+50001019	Pigg
+50001020	Balanserar
+50001021	Här borta!
+50001022	Full fart!
+50001023	Hit och dit
+50001024	Tänkaren
+50001025	Sätter sig
+50001026	Oj oj!
+50001027	Nummer ett!
+50001028	Handslag
+50001029	Vad tycks?
+50001030	Jaaaa!
+50001031	Nähä!
+50001032	Vad göra...?
+50001033	Dubbelt V-tecken 1
+50001034	God morgon!
+50001035	Snubblar
+50001036	Gråter
+50001037	Äh, jag vet inte!
+50001038	Japp!
+50001039	Nej!
+50001040	Nedslagen
+50001041	Just det!
+50001042	Aldrig!
+50001043	Snälla?
+50001044	Dubbelt V-tecken 2
+50001045	Dubbelt V-tecken 3
+50001046	Tupplur
+50001047	Ge en present
+50001048	Arm i arm 1
+50001049	Arm i arm 2
+50001050	Hand i hand 1
+50001051	Hand i hand 2
+50001052	Drar med sig
+50001053	Dras med
+50001054	Håller om någon
+50001055	Blir hållen
+50001056	V-tecken (sittande)
+50001057	Lutat V-tecken (sittande)
+50001058	Hjärta (sittande)
+50001059	Halvt hjärta (sittande)
+50001060	High ten (sittande)
+50001061	Skryter (sittande)
+50001062	Jaaaa! (sittande)
+50001063	Prydlig (sittande)
+50001064	Dubbelt V-tecken (sittande)
+50001065	Oj oj! (sittande)
+50001066	Tänkaren (sittande)
+50001067	Mjau♪ (sittande)
+50001068	Armkudde
+50001069	Språng
+50001070	Manlig (stående) 1
+50001071	Manlig (stående) 2
+50001072	Manlig (sittande) 1
+50001073	Manlig (sittande) 2
+50001101	Blundar
+50001102	Bestämd
+50001103	Plågad
+50001104	Plågad (blundar)
+50001105	Kval
+50001106	Ivrig
+50001107	Förundran
+50001108	Vaksam
+50001109	Pigg
+50001110	Prydlig
+50001111	Mild
+50001112	Avslappnad
+50001113	Bländad
+50001114	Fundersam
+50001115	Orolig
+50001116	Orolig (blundar)
+50001117	Ensam
+50001118	Frånvarande
+50001119	Lugn
+50001120	Ledsen
+50001121	Ledsen (blundar)
+50001122	Litet leende
+50001123	Glatt flin
+50001124	Självsäker
+50001125	Självsäker (blundar)
+50001126	Besvärad
+50001127	Besvärad (blundar)
+50001128	Gråtfärdig
+50001129	Gråtfärdig (blundar)
+50001130	Förvånad
+50001131	Rejäl chock
+50001132	Sidoblick
+50001133	Sexig
+50001134	Blinkning (höger)
+50001135	Blinkning (vänster)
+50001136	Pigg blinkning (höger)
+50001137	Pigg blinkning (vänster)
+50001138	Gråt (><)
+50001139	Gråt (><) + chock
+50001140	Vita ögon
+50001141	Vita ögon + chock
+50001144	Rodnad 1
+50001145	Rodnad 2
+50001146	Rodnad 3
+50001147	Rodnad 4
+50001148	Rodnad 5
+50001149	Rodnad 6
+50001150	Rodnad 7
+50001151	Rodnad 8
+50001152	Tårar 1
+50001153	Tårar 2
+50001154	Tårar 3
+50001155	Tårar 4
+50001206	Förvånad
+50001207	Nedåt
+50001208	Nedåt (lite)
+50001209	Litet leende
+50001210	Flin
+50001211	Puss
+50001212	Tänder
+50001213	Sammanbitna tänder
+50001214	Fniss
+50001215	Mållös
+50001216	Ropar
+50001217	Skrik
+50001218	Mumlar
+50001219	Stort leende
+50001220	Kattmun
+50001221	Neutral
 51000000	Ljusstyrka
 51000001	Färgfilter
 51000002	Visa datum
@@ -1956,6 +2180,7 @@ name	Svenska
 70010031	Klara med 1 SAFE.
 70010032	Klara 39 gånger med 1 SAFE.
 70010033	Klara en låt med SAFE på
+70010034	Få exakt 39 av ett av
 70010035	Spela med tre samtidigt:
 70010036	Klara allt med hjälp av
 70010037	Klara allt med hjälp av
@@ -2039,6 +2264,7 @@ name	Svenska
 70020030	gånger.
 70020032	
 70020033	sista noten.
+70020034	COOL/GOOD/SAFE/BAD/MISS i
 70020035	utmaningsföremål.
 70020036	Stealthy Target.
 70020037	Chaos Storm.
@@ -2081,6 +2307,7 @@ name	Svenska
 70030016	rytmspelet.
 70030017	rytmspelet.
 70030028	
+70030034	en låt.
 70030036	
 70030037	
 70030038	
@@ -2088,6 +2315,10 @@ name	Svenska
 70030040	
 70030052	figuren.
 70030070	
+70040068	Se alla framträdanden i
+70040069	Ta 10 foton i Photo
+70050068	Live Studio.
+70050069	Studio.
 80000100	Ta av
 90000000	Klara låten en gång.
 90000003	Klara låten 5 gånger.
@@ -2120,27 +2351,27 @@ name	Svenska
 90000061	"Nano-targeter"
 90000062	(föremål).
 90000063	Klara en låt med
-90000064	"Wind-Up Key"
+90000064	"Uppdragsnyckel"
 90000065	(föremål).
-90000067	"Heart".
-90000070	"Mechanical Wings"
+90000067	"Hjärta".
+90000070	"Mekaniska vingar"
 90000071	(stilföremål).
-90000073	"Monocle".
-90000076	"Fake Mustache"
+90000073	"Monokel".
+90000076	"Lösmustasch"
 90000077	(föremål).
-90000079	"Bird's Nest"
+90000079	"Fågelbo"
 90000080	(föremål).
-90000082	"White Eyepatch"
+90000082	"Vit ögonlapp"
 90000083	(föremål).
-90000085	"White Mask"
+90000085	"Munskydd"
 90000086	(föremål).
-90000088	"Nekomata Tails"
+90000088	"Nekomata-svansar"
 90000089	(föremål).
 90000090	Klara en låt med
-90000091	"Mini Silk Hat"
+90000091	"Liten hög hatt"
 90000092	(föremål).
-90000094	"Black Bookbag" eller
-90000095	"Red Bookbag".
+90000094	"Skolväska (svart)" eller
+90000095	"Skolväska (röd)".
 90000096	Klara låten med ett
 90000097	föremål för ansiktet.
 90000102	Klara låten med 0 av något

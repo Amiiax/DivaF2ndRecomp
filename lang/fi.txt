@@ -436,6 +436,7 @@ name	Suomi
 1200026	Nuoteille ei\nole enää tilaa.
 1200027	Technical Zoneja ei mahdu\nenempää. Poista ensin yksi.
 1200028	Technical Zone ei sovi tähän:\nse on liian lähellä toista.
+1200029	Jos muutat tahtilajia, tämän tahdin\njälkeiset nuotit, Chance Time ja\nTechnical Zone voivat poistua.\n\nHuom! Muutosta ei voi kumota.
 1200030	Osa tiedoista korvattiin, koska\ntarvittavia osia ei ole vielä ostettu.
 1200031	Video ei mahdu. Valitse\ntoinen moduuli tai lava.
 1200032	Tietoja ei löytynyt.
@@ -466,7 +467,7 @@ name	Suomi
 1200062	Sama pituus
 1200063	: Lisää nuotti
 1200064	: Takaisin
-1300002	Mikä on avattavien lista.
+1300002	Mikä on palkintolista.
 1300003	Mikä on Edit-peli.
 1300008	Hahmojen toiveet.
 1300010	Seurustelu\nhahmojen kanssa.
@@ -524,6 +525,7 @@ name	Suomi
 1600007	Kuvaa ei voitu tallentaa.
 1700000	Toisen käyttäjän tallennusta ei voi käyttää.
 1700001	Vapaa tila ei riitä.
+1700002	Poistetaanko muita tallennuksia tilan vapauttamiseksi?
 1700007	Keskeytetäänkö tallennus?
 1700008	Keskeytetäänkö lataus?
 1700009	Keskeytetäänkö poisto?
@@ -541,6 +543,7 @@ name	Suomi
 1800006	Noin %d s jäljellä...
 1800007	Peliä ei voitu asentaa.
 1800008	Peli on jo asennettu.
+1800009	Asennetut tiedot ovat vioittuneet.\nPeli käynnistyy ilman niitä.
 2000000	Nappien äänet\n\nrytmipelissä.
 2000001	Taustamusiikin\n\nvoimakkuus.
 2000002	Äänitehosteiden voimakkuus.
@@ -561,7 +564,7 @@ name	Suomi
 2000021	3D videoissa ja Live\n\nStudiossa. Vaatii 3D-tv:n.
 2000022	3D-kuvan syvyys.\n\nVaatii 3D-tv:n.
 2000023	Kuinka paljon 3D-kuva\n\ntulee ulos ruudusta.\n\nVaatii 3D-tv:n.
-2000024	Peliasetukset ja sanoitukset:\n\njapani (romaji) tai englanti.
+2000024	Peliasetukset ja sanat:\n\njapani (romaji) tai\n\nenglanti.
 2000025	Ääniasetukset.
 2000026	Näyttöasetukset.
 2000027	Säädä, milloin nuotteihin\n\nosutaan rytmipelissä.
@@ -575,7 +578,7 @@ name	Suomi
 2000036	Käytä
 2000037	Onnistuneen Chance\n\nTimen voimakkuus.
 2000038	Scratchin ohjaus\n\nrytmipelissä. "Sauva":\n\nvasen ja oikea sauva.
-2000041	Sanoitukset:\n\nenglanninkielinen käännös\n\ntai japani romaji-kirjaimin.\n\nJoistakin kappaleista ei ole\n\nkäännöstä.
+2000041	Sanoitukset:\n\nenglanninkielinen käännös\n\ntai japani romajina.\n\nJoistakin kappaleista ei\n\nole käännöstä.
 2100011	Poista kaikki
 2100012	BAD/MISS muuttuu
 2100013	SAFEksi: energiaa ei
@@ -699,6 +702,7 @@ name	Suomi
 3002703	Kuva-asetuksissa vaihdat taustan. Se voi olla\npelin kuva tai tiedosto PlayStation®3:n muistista.
 3002704	Kuvan koon pitää olla 256x256 - 1920x1080, enintään\n10 MB, muoto JPEG tai PNG. Progressiivinen JPEG ja\nlomitettu PNG eivät toimi. Pahoittelut!
 3002705	Kuvan lataamiseen tarvitaan vähintään 16\nMB vapaata tilaa PlayStation®3:lla, ok?
+3002706	Onko valikko hahmon edessä? Siirrä sitä painamalla  tai\npiilota se painamalla START.
 3100101	Tervetuloa rytmipeliin! Tässä perusteet! Valitse\nluettelosta kappale ja vaikeustaso. Kohdassa "Asu"\nvalitset hahmojen moduulit ja pelikentän skinin!
 3100103	Silitä hahmon päätä, niin sydänpallo kasvaa, mutta\nälä anna sen poksahtaa! Jos se poksahtaa tai\nkosket väärään paikkaan, hahmo suuttuu. Varovasti!
 3100104	Jos teet sen hyvin, hahmo voi päästä\n"Fever"-tilaan! Tökkiminen ei yleensä kannata,\nmutta Feverin aikana kaikki on sallittua!
@@ -954,8 +958,42 @@ name	Suomi
 6110000	Skini
 11000000	Alkuvideo
 11001001	Alkuvideo
+11002000	Teaser-kuva
+11002001	Pakkauskuva A
+11002002	Pakkauskuva B
+11002005	Piapron ryhmäkuva
+11050000	Tyyni meri
+11050001	Revontulet
+11050002	Purjooo
+11050003	Miku-Miku-labyrintti
+11050004	Nuottitausta
+11050005	Pinkki
+11050006	Meri
+11050007	Mecha-tausta
+11050008	Hylätty studio
+11050009	Nostalgia
+11050010	VS-valintaruutu
+11050011	Puinen luokkahuone 2
+11050012	Valokiilat!
+11050013	Kirkkaan sininen taivas
+11050014	Käsi
+11050015	Ympyrät
+11050016	Tipuparvi
+11050017	Linna tai jotain
+11050018	Hedelmäkori
+11050019	Kimallus
+11050020	Vanha kunnon testikuva
+11050021	Tietokone
+11050022	Kuutamo ja musiikki
+11050023	Auringonpaiste
+11050024	Ääniä kaikkialla
+11050025	Lumituulen halki
+11050026	Tähtimeri
 11050027	Tausta
+11050028	Taistelupeli
+11050029	Hassu tausta
 11050030	Huone
+11050031	Pimeä metsä
 30000000	Näytä varjo
 30000001	Valitse animaatio
 30000002	Säädä animaatiota
@@ -1585,8 +1623,10 @@ name	Suomi
 37100000	Lataa esimerkki
 37100001	Kirjoita salasana
 37100002	Uusi
+37100003	MP3:n nimi
 37100004	Tahti
 37100011	Tahti %d
+37100100	Tahti %04d, isku %d.%d\n
 40000000	Pitäisikö täällä vähän sisustaa?
 40000001	Saanko vaihtaa vaatteet?
 40000002	Saanko vaihtaa kanavaa?
@@ -1791,13 +1831,197 @@ name	Suomi
 40000533	Hurraa!
 40000534	Upeaa!
 40000535	Voi hyvänen aika...
+50000500	Valitse asento
+50000501	Lataa asetelma
+50000502	Tallenna asetelma
+50000503	Muokkaa asetelmaa
+50000504	Kuva-asetukset
 50000505	Asu
 50000510	Ilme
+50000511	Suu
+50000512	Katseen suunta
+50000513	Varjot
+50000514	Asentoryhmät
+50000516	Muokkaa
+50000517	Asento
+50000518	Suunta
+50000520	Peilikuva
+50000521	Luokka
 50000522	Animaatio
+50000523	Aloituskohta
+50000524	Soitin
+50000530	Asetelma %02d
 50000531	EI DATAA
+50000532	Nimeä uudelleen
 50000533	Järjestys
 50000534	Poista
+50000535	Asetelma %02d
+50000536	Asetelman nimi
+50000540	Sijainti
+50000541	Kirkkaus
+50000542	Värisuodatin
+50000543	Näytä päiväys
+50000550	Edessä
+50000551	Takana
+50000552	Tumma
+50000554	Vaalea
+50000556	Retro
+50000557	Pikakuva
+50000558	Pehmeä
+50000559	Eloisa
+50000560	Kontrasti
+50000561	Tumma sävy
+50000562	Vaalea sävy
+50000563	Elokuva (punainen)
+50000564	Elokuva (sininen)
+50000565	Mustavalkoinen
+50000566	Seepia
 50000567	Ei ole
+50000568	Alhaalla oikealla
+50000569	Alhaalla vasemmalla
+50000570	Ylhäällä oikealla
+50000571	Ylhäällä vasemmalla
+50001001	Rauhanmerkki
+50001002	Sydän
+50001003	Tunnusasento
+50001004	Puolikas sydän
+50001006	Ylös vaan!
+50001007	Heippa!
+50001008	Miau♪
+50001009	Painoton
+50001010	Lannistunut
+50001011	Asento!
+50001012	Hyppy!
+50001013	Hei, sinä!
+50001014	Tule tänne!
+50001015	Siivo
+50001016	Hurraa!
+50001017	Hihi♪
+50001018	Salaisuuksia
+50001019	Reipas
+50001020	Tasapainoilu
+50001021	Täällä näin!
+50001022	Täysillä!
+50001023	Sinne tänne
+50001024	Ajattelija
+50001025	Istuutuminen
+50001026	Iik!
+50001027	Ykkönen!
+50001028	Kättely
+50001029	Mitä mieltä olet?
+50001030	Jeeee!
+50001031	Eipäs!
+50001032	Mitä nyt...?
+50001033	Tuplarauhanmerkki 1
+50001034	Huomenta!
+50001035	Kompastuminen
+50001036	Itku
+50001037	Äh, en tiedä!
+50001038	Jep!
+50001039	Ei!
+50001040	Masentunut
+50001041	Aivan niin!
+50001042	Ei ikinä!
+50001043	Oi, ole kiltti?
+50001044	Tuplarauhanmerkki 2
+50001045	Tuplarauhanmerkki 3
+50001046	Torkut
+50001047	Lahjan antaminen
+50001048	Käsikynkkä 1
+50001049	Käsikynkkä 2
+50001050	Käsi kädessä 1
+50001051	Käsi kädessä 2
+50001052	Raahaa mukaan
+50001053	Raahattavana
+50001054	Pitää sylissä
+50001055	Sylissä
+50001056	Rauhanmerkki (istuen)
+50001057	Vino rauhanmerkki (istuen)
+50001058	Sydän (istuen)
+50001059	Puolikas sydän (istuen)
+50001060	Ylävitoset (istuen)
+50001061	Leveily (istuen)
+50001062	Jeeee! (istuen)
+50001063	Siivo (istuen)
+50001064	Tuplarauhanmerkki (istuen)
+50001065	Iik! (istuen)
+50001066	Ajattelija (istuen)
+50001067	Miau♪ (istuen)
+50001068	Käsityyny
+50001069	Loikka
+50001070	Miehekäs (seisten) 1
+50001071	Miehekäs (seisten) 2
+50001072	Miehekäs (istuen) 1
+50001073	Miehekäs (istuen) 2
+50001101	Silmät kiinni
+50001102	Päättäväinen
+50001103	Tuskainen
+50001104	Tuskainen (silmät kiinni)
+50001105	Ahdistus
+50001106	Innokas
+50001107	Ihmetys
+50001108	Valpas
+50001109	Pirteä
+50001110	Siivo
+50001111	Lempeä
+50001112	Rentoutunut
+50001113	Häikäistynyt
+50001114	Mietteliäs
+50001115	Huolestunut
+50001116	Huolestunut (silmät kiinni)
+50001117	Yksinäinen
+50001118	Poissaoleva
+50001119	Tyyni
+50001120	Surullinen
+50001121	Surullinen (silmät kiinni)
+50001122	Pieni hymy
+50001123	Iloinen virne
+50001124	Itsevarma
+50001125	Itsevarma (silmät kiinni)
+50001126	Vaivaantunut
+50001127	Vaivaantunut (silmät kiinni)
+50001128	Itkuinen
+50001129	Itkuinen (silmät kiinni)
+50001130	Yllättynyt
+50001131	Hirveä järkytys
+50001132	Sivusilmäys
+50001133	Seksikäs
+50001134	Silmänisku (oikea)
+50001135	Silmänisku (vasen)
+50001136	Pirteä silmänisku (oikea)
+50001137	Pirteä silmänisku (vasen)
+50001138	Itku (><)
+50001139	Itku (><) + järkytys
+50001140	Valkoiset silmät
+50001141	Valkoiset silmät + järkytys
+50001144	Puna 1
+50001145	Puna 2
+50001146	Puna 3
+50001147	Puna 4
+50001148	Puna 5
+50001149	Puna 6
+50001150	Puna 7
+50001151	Puna 8
+50001152	Kyyneleet 1
+50001153	Kyyneleet 2
+50001154	Kyyneleet 3
+50001155	Kyyneleet 4
+50001206	Yllättynyt
+50001207	Alaspäin
+50001208	Alaspäin (vähän)
+50001209	Pieni hymy
+50001210	Virne
+50001211	Suukko
+50001212	Hampaat
+50001213	Hampaat irvessä
+50001214	Naurahdus
+50001215	Mykistynyt
+50001216	Huuto
+50001217	Kirkaisu
+50001218	Mutina
+50001219	Leveä hymy
+50001220	Kissansuu
+50001221	Neutraali
 51000000	Kirkkaus
 51000001	Värisuodin
 51000002	Näytä päiväys
@@ -1956,6 +2180,7 @@ name	Suomi
 70010031	Läpäise, 1 SAFE.
 70010032	Läpäise 39 kertaa, 1 SAFE.
 70010033	Läpäise niin, että SAFE on
+70010034	Saa yhdessä kappaleessa tasan
 70010035	Pelaa kolmella yhtä aikaa:
 70010036	Läpäise kaikki, apuna
 70010037	Läpäise kaikki, apuna
@@ -2039,6 +2264,7 @@ name	Suomi
 70020030	kertaa.
 70020032	
 70020033	viimeisellä nuotilla.
+70020034	39 kertaa COOL, GOOD, SAFE,
 70020035	haaste-esineet.
 70020036	Stealthy Target.
 70020037	Chaos Storm.
@@ -2081,6 +2307,7 @@ name	Suomi
 70030016	rytmipeli.
 70030017	rytmipeli.
 70030028	
+70030034	BAD tai MISS.
 70030036	
 70030037	
 70030038	
@@ -2088,6 +2315,10 @@ name	Suomi
 70030040	
 70030052	hahmoa.
 70030070	
+70040068	Katso kaikki esitykset Live
+70040069	Ota 10 kuvaa Photo
+70050068	Studiossa.
+70050069	Studiossa.
 80000100	Riisu
 90000000	Läpäise kappale kerran.
 90000003	Läpäise se 5 kertaa.
@@ -2120,27 +2351,27 @@ name	Suomi
 90000061	"Nano-targeter"
 90000062	(esine).
 90000063	Läpäise kappale, yllä
-90000064	"Wind-Up Key"
+90000064	"Vetoavain"
 90000065	(esine).
-90000067	"Heart".
-90000070	"Mechanical Wings"
+90000067	"Sydän".
+90000070	"Mekaaniset siivet"
 90000071	(asuste).
-90000073	"Monocle".
-90000076	"Fake Mustache"
+90000073	"Monokkeli".
+90000076	"Tekoviikset"
 90000077	(esine).
-90000079	"Bird's Nest"
+90000079	"Linnunpesä"
 90000080	(esine).
-90000082	"White Eyepatch"
+90000082	"Silmälappu (valkoinen)"
 90000083	(esine).
-90000085	"White Mask"
+90000085	"Hengityssuojain"
 90000086	(esine).
-90000088	"Nekomata Tails"
+90000088	"Nekomatan hännät"
 90000089	(esine).
 90000090	Läpäise kappale, yllä
-90000091	"Mini Silk Hat"
+90000091	"Pieni silinterihattu"
 90000092	(esine).
-90000094	"Black Bookbag" tai
-90000095	"Red Bookbag".
+90000094	"Koulureppu (musta)" tai
+90000095	"Koulureppu (punainen)".
 90000096	Läpäise kappale niin, että
 90000097	hahmolla on kasvoesine.
 90000102	Läpäise kappale: 0 kertaa

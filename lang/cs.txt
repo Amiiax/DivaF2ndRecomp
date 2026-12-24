@@ -437,6 +437,7 @@ letters	ČčĎďĚěňŘřŠšťŮůŽž
 1200026	Pro noty už\nnení místo.
 1200027	Víc Technical Zone se nevejde.\nNejdřív jednu smažte.
 1200028	Technical Zone sem dát\nnelze: je moc blízko jiné.
+1200029	Změna taktu může smazat noty,\nChance Time a Technical Zone\nza tímto taktem.\n\nPozor: tuto změnu nelze vrátit zpět.
 1200030	Některá data byla nahrazena, protože\npotřebné části ještě nemáte koupené.
 1200031	Klip se nevejde. Vyberte\njiný modul nebo scénu.
 1200032	Data nenalezena.
@@ -525,6 +526,7 @@ letters	ČčĎďĚěňŘřŠšťŮůŽž
 1600007	Obrázek se nepodařilo uložit.
 1700000	Uloženou hru jiného uživatele nelze použít.
 1700001	Není dost volného místa.
+1700002	Smazat jiné uložené pozice a uvolnit místo?
 1700007	Přestat ukládat?
 1700008	Přestat načítat?
 1700009	Přestat mazat?
@@ -542,6 +544,7 @@ letters	ČčĎďĚěňŘřŠšťŮůŽž
 1800006	Zbývá asi %d s...
 1800007	Hru se nepodařilo nainstalovat.
 1800008	Hra už je nainstalovaná.
+1800009	Nainstalovaná data jsou poškozená.\nHra se spustí bez nich.
 2000000	Hlasitost tlačítek\n\nv rytmické hře.
 2000001	Hlasitost hudby\n\nna pozadí.
 2000002	Hlasitost zvukových efektů.
@@ -553,7 +556,7 @@ letters	ČčĎďĚěňŘřŠšťŮůŽž
 2000012	Uloží váš postup.
 2000013	★Načíst hru
 2000014	★Smazat hru
-2000015	Návrat na titulní obrazovku.
+2000015	Zpět na úvodní obrazovku.
 2000016	Přizpůsobí noty zpoždění\n\ntelevize. Platí jen pro\n\nhru s Edity.
 2000017	Nastaví velikost obrazu.
 2000018	3D v klipech a Live Studiu.
@@ -700,6 +703,7 @@ letters	ČčĎďĚěňŘřŠšťŮůŽž
 3002703	V nastavení obrázku změníte pozadí. Může to být\nobrázek ze hry nebo soubor z úložiště PlayStation®3.
 3002704	Obrázek musí mít 256x256 až 1920x1080, nejvýš\n10 MB, formát JPEG nebo PNG. Progresivní JPEG\na prokládané PNG nefungují. Omlouváme se!
 3002705	K načtení obrázku je na PlayStation®3\npotřeba aspoň 16 MB volného místa, ano?
+3002706	Zakrývá nabídka postavu? Posuňte ji tlačítkem , nebo ji\nskryjte tlačítkem START.
 3100101	Vítejte v rytmické hře! Tady jsou základy! Vyberte\nze seznamu skladbu a obtížnost. Pod "Vzhled"\nzvolíte moduly postav a skin hrací plochy!
 3100103	Hlaďte postavu po hlavě a balónek ve tvaru srdce\nporoste, ale nenechte ho prasknout! Když praskne nebo\nsáhnete jinam, než máte, postava se naštve. Pozor!
 3100104	Když vám to půjde, postava se může dostat\ndo "Fever"! Šťouchat do ní většinou není\ndobrý nápad, ale při Fever je dovoleno vše!
@@ -955,8 +959,42 @@ letters	ČčĎďĚěňŘřŠšťŮůŽž
 6110000	Skin
 11000000	Úvodní video
 11001001	Úvodní video
+11002000	Upoutávka
+11002001	Foto balení A
+11002002	Foto balení B
+11002005	Skupinové foto Piapro
+11050000	Klidné moře
+11050001	Polární záře
+11050002	Póóórek
+11050003	Bludiště Miku-Miku
+11050004	Pozadí z not
+11050005	Růžová
+11050006	Moře
+11050007	Pozadí s mechy
+11050008	Opuštěné studio
+11050009	Nostalgie
+11050010	Obrazovka výběru VS
+11050011	Dřevěná třída 2
+11050012	Paprsky světla!
+11050013	Jasně modrá obloha
+11050014	Ruka
+11050015	Kruhy
+11050016	Hejno kuřátek
+11050017	Hrad nebo něco takového
+11050018	Koš ovoce
+11050019	Jiskření
+11050020	Starý dobrý monoskop
+11050021	Počítač
+11050022	Měsíční svit a hudba
+11050023	Sluneční svit
+11050024	Zvuky všude kolem
+11050025	Sněžným větrem
+11050026	Moře hvězd
 11050027	Pozadí
+11050028	Bojovka
+11050029	Ztřeštěné pozadí
 11050030	Pokoj
+11050031	Temný les
 30000000	Zobrazit stín
 30000001	Vybrat animaci
 30000002	Nastavit animaci
@@ -1586,8 +1624,10 @@ letters	ČčĎďĚěňŘřŠšťŮůŽž
 37100000	Načíst ukázku
 37100001	Zadejte heslo
 37100002	Nový
+37100003	Název MP3
 37100004	Takt
 37100011	Takt %d
+37100100	Takt %04d, doba %d.%d\n
 40000000	Co kdybychom to tu předělali?
 40000001	Můžu se převléct?
 40000002	Můžu přepnout kanál?
@@ -1792,13 +1832,197 @@ letters	ČčĎďĚěňŘřŠšťŮůŽž
 40000533	Hurá!
 40000534	Bezva!
 40000535	Ach jo...
+50000500	Vybrat pózu
+50000501	Načíst sestavu
+50000502	Uložit sestavu
+50000503	Upravit sestavu
+50000504	Nastavení obrázku
 50000505	Vzhled
 50000510	Výraz
+50000511	Ústa
+50000512	Směr pohledu
+50000513	Stíny
+50000514	Skupiny póz
+50000516	Upravit
+50000517	Póza
+50000518	Natočení
+50000520	Zrcadlově
+50000521	Kategorie
 50000522	Animace
+50000523	Čas začátku
+50000524	Nástroj
+50000530	Sestava %02d
 50000531	ŽÁDNÁ DATA
+50000532	Přejmenovat
 50000533	Pořadí
 50000534	Smazat
+50000535	Sestava %02d
+50000536	Název sestavy
+50000540	Umístění
+50000541	Jas
+50000542	Barevný filtr
+50000543	Zobrazit datum
+50000550	Vpředu
+50000551	Vzadu
+50000552	Tmavý
+50000554	Světlý
+50000556	Retro
+50000557	Polaroid
+50000558	Jemný
+50000559	Živý
+50000560	Kontrast
+50000561	Tmavý nádech
+50000562	Světlý nádech
+50000563	Film (červený)
+50000564	Film (modrý)
+50000565	Černobílý
+50000566	Sépie
 50000567	Nic
+50000568	Vpravo dole
+50000569	Vlevo dole
+50000570	Vpravo nahoře
+50000571	Vlevo nahoře
+50001001	Véčko
+50001002	Srdce
+50001003	Typická póza
+50001004	Půl srdce
+50001006	Hezky vysoko!
+50001007	Pá pá!
+50001008	Mňau♪
+50001009	Beztíže
+50001010	Zoufalství
+50001011	Pozor!
+50001012	Skok!
+50001013	Hej, ty!
+50001014	Pojď sem!
+50001015	Způsobně
+50001016	Hurá!
+50001017	Hihi♪
+50001018	Tajnosti
+50001019	S elánem
+50001020	Balancování
+50001021	Tady jsem!
+50001022	Naplno!
+50001023	Sem a tam
+50001024	Myslitel
+50001025	Usednutí
+50001026	Jejda!
+50001027	Jednička!
+50001028	Podání ruky
+50001029	Co myslíš?
+50001030	Jupííí!
+50001031	Ne-e!
+50001032	Co teď...?
+50001033	Dvojité véčko 1
+50001034	Dobré ráno!
+50001035	Zakopnutí
+50001036	Pláč
+50001037	Ach, já nevím!
+50001038	Jo!
+50001039	Ne!
+50001040	Sklíčenost
+50001041	Přesně tak!
+50001042	Ani náhodou!
+50001043	Prosím, prosím?
+50001044	Dvojité véčko 2
+50001045	Dvojité véčko 3
+50001046	Šlofík
+50001047	Předání dárku
+50001048	Ruku v rámě 1
+50001049	Ruku v rámě 2
+50001050	Ruku v ruce 1
+50001051	Ruku v ruce 2
+50001052	Tažení
+50001053	Vlečení
+50001054	Držení někoho
+50001055	V náručí
+50001056	Véčko (vsedě)
+50001057	Šikmé véčko (vsedě)
+50001058	Srdce (vsedě)
+50001059	Půl srdce (vsedě)
+50001060	Plácni oběma (vsedě)
+50001061	Předvádění (vsedě)
+50001062	Jupííí! (vsedě)
+50001063	Způsobně (vsedě)
+50001064	Dvojité véčko (vsedě)
+50001065	Jejda! (vsedě)
+50001066	Myslitel (vsedě)
+50001067	Mňau♪ (vsedě)
+50001068	Ruka pod hlavou
+50001069	Výskok
+50001070	Chlapsky (vestoje) 1
+50001071	Chlapsky (vestoje) 2
+50001072	Chlapsky (vsedě) 1
+50001073	Chlapsky (vsedě) 2
+50001101	Zavřené oči
+50001102	Odhodlání
+50001103	Bolest
+50001104	Bolest (zavřené oči)
+50001105	Muka
+50001106	Dychtivost
+50001107	Úžas
+50001108	Ostražitost
+50001109	Čilost
+50001110	Způsobně
+50001111	Něha
+50001112	Uvolnění
+50001113	Oslnění
+50001114	Zamyšlení
+50001115	Obavy
+50001116	Obavy (zavřené oči)
+50001117	Osamělost
+50001118	Nepřítomnost
+50001119	Klid
+50001120	Smutek
+50001121	Smutek (zavřené oči)
+50001122	Lehký úsměv
+50001123	Šťastný úsměv
+50001124	Sebejistota
+50001125	Sebejistota (zavřené oči)
+50001126	Rozpaky
+50001127	Rozpaky (zavřené oči)
+50001128	Slzavost
+50001129	Slzavost (zavřené oči)
+50001130	Překvapení
+50001131	Obrovský šok
+50001132	Pohled úkosem
+50001133	Svůdně
+50001134	Mrknutí (pravé)
+50001135	Mrknutí (levé)
+50001136	Veselé mrknutí (pravé)
+50001137	Veselé mrknutí (levé)
+50001138	Pláč (><)
+50001139	Pláč (><) + šok
+50001140	Bílé oči
+50001141	Bílé oči + šok
+50001144	Ruměnec 1
+50001145	Ruměnec 2
+50001146	Ruměnec 3
+50001147	Ruměnec 4
+50001148	Ruměnec 5
+50001149	Ruměnec 6
+50001150	Ruměnec 7
+50001151	Ruměnec 8
+50001152	Slzy 1
+50001153	Slzy 2
+50001154	Slzy 3
+50001155	Slzy 4
+50001206	Překvapení
+50001207	Koutky dolů
+50001208	Koutky dolů (mírně)
+50001209	Lehký úsměv
+50001210	Úšklebek
+50001211	Pusinka
+50001212	Zuby
+50001213	Zaťaté zuby
+50001214	Chichot
+50001215	Oněmění
+50001216	Křik
+50001217	Jekot
+50001218	Mumlání
+50001219	Široký úsměv
+50001220	Kočičí pusa
+50001221	Neutrální
 51000000	Jas
 51000001	Barevný filtr
 51000002	Datum
@@ -1957,6 +2181,7 @@ letters	ČčĎďĚěňŘřŠšťŮůŽž
 70010031	Dohrajte s 1 SAFE.
 70010032	Dohrajte 39krát s 1 SAFE.
 70010033	Dohrajte skladbu se SAFE na
+70010034	Získej v jedné písni přesně
 70010035	Hrajte se třemi naráz:
 70010036	Dohrajte vše s pomocí
 70010037	Dohrajte vše s pomocí
@@ -2040,6 +2265,7 @@ letters	ČčĎďĚěňŘřŠšťŮůŽž
 70020030	krát.
 70020032	
 70020033	poslední notě.
+70020034	39 hodnocení COOL, GOOD,
 70020035	předmětů výzev.
 70020036	Stealthy Target.
 70020037	Chaos Storm.
@@ -2082,6 +2308,7 @@ letters	ČčĎďĚěňŘřŠšťŮůŽž
 70030016	rytmická hra.
 70030017	rytmická hra.
 70030028	
+70030034	SAFE, BAD nebo MISS.
 70030036	
 70030037	
 70030038	
@@ -2089,6 +2316,10 @@ letters	ČčĎďĚěňŘřŠšťŮůŽž
 70030040	
 70030052	postavu.
 70030070	
+70040068	Zhlédni všechna vystoupení v
+70040069	Pořiď 10 fotek v Photo
+70050068	Live Studio.
+70050069	Studio.
 80000100	Sundat
 90000000	Dohrajte skladbu jednou.
 90000003	Dohrajte ji 5krát.
@@ -2121,27 +2352,27 @@ letters	ČčĎďĚěňŘřŠšťŮůŽž
 90000061	"Nano-targeter"
 90000062	(předmět).
 90000063	Dohrajte skladbu, nasazeno
-90000064	"Wind-Up Key"
+90000064	"Klíček na natahování"
 90000065	(předmět).
-90000067	"Heart".
-90000070	"Mechanical Wings"
+90000067	"Srdce".
+90000070	"Mechanická křídla"
 90000071	(doplněk).
-90000073	"Monocle".
-90000076	"Fake Mustache"
+90000073	"Monokl".
+90000076	"Falešný knír"
 90000077	(předmět).
-90000079	"Bird's Nest"
+90000079	"Ptačí hnízdo"
 90000080	(předmět).
-90000082	"White Eyepatch"
+90000082	"Páska přes oko (bílá)"
 90000083	(předmět).
-90000085	"White Mask"
+90000085	"Bílá rouška"
 90000086	(předmět).
-90000088	"Nekomata Tails"
+90000088	"Ocasy nekomaty"
 90000089	(předmět).
 90000090	Dohrajte skladbu, nasazeno
-90000091	"Mini Silk Hat"
+90000091	"Malý cylindr"
 90000092	(předmět).
-90000094	"Black Bookbag" nebo
-90000095	"Red Bookbag".
+90000094	"Aktovka (černá)" nebo
+90000095	"Aktovka (červená)".
 90000096	Dohrajte skladbu
 90000097	s předmětem na obličeji.
 90000102	Dohrajte ji s 0krát jedním

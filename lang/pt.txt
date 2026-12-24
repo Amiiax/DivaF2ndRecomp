@@ -1032,27 +1032,27 @@ name	Português
 90000061	"Nano-targeter"
 90000062	(item de desafio).
 90000063	Complete esta música com
-90000064	"Wind-Up Key"
+90000064	"Chave de corda"
 90000065	(item).
-90000067	"Heart" (item).
-90000070	"Mechanical Wings"
+90000067	"Coração" (item).
+90000070	"Asas mecânicas"
 90000071	(item).
-90000073	"Monocle" (item).
-90000076	"Fake Mustache"
+90000073	"Monóculo" (item).
+90000076	"Bigode falso"
 90000077	(item).
-90000079	"Bird's Nest"
+90000079	"Ninho de pássaro"
 90000080	(item).
-90000082	"White Eyepatch"
+90000082	"Tapa-olho branco"
 90000083	(item).
-90000085	"White Mask"
+90000085	"Máscara branca"
 90000086	(item).
-90000088	"Nekomata Tails"
+90000088	"Caudas de nekomata"
 90000089	(item).
 90000090	Complete esta música com
-90000091	"Mini Silk Hat"
+90000091	"Minicartola"
 90000092	(item).
-90000094	"Black Bookbag" ou
-90000095	"Red Bookbag" (item).
+90000094	"Mochila escolar preta" ou
+90000095	"Mochila escolar vermelha".
 90000096	Complete esta música com um
 90000097	item no rosto.
 90000102	Complete esta música com 0 em
@@ -1623,6 +1623,7 @@ name	Português
 1200026	Não cabem\nmais objetos.
 1200027	Não dá para colocar mais Technical\nZones. Para pôr outra, apague\numa das que já existem.
 1200028	Não dá para pôr uma\nTechnical Zone aqui: está perto\ndemais de outra.
+1200029	Se você mudar o compasso, as notas, o\nChance Time e as Technical Zones depois\ndele podem ser apagados.\n\nAtenção: não dá para desfazer essa\nmudança.
 1200030	Alguns dados foram trocados\nporque você não tem o\nconteúdo correspondente.
 1200031	O vídeo está grande demais.\nTroque o módulo ou o palco\npara liberar espaço.
 1200032	Nenhum dado encontrado.
@@ -1661,7 +1662,7 @@ name	Português
 1300017	Aqui vai um guia rápido\ndo modo simples.
 1300018	Aqui vai um guia rápido\nda Mikudayo.
 1300019	Aqui vai um guia rápido\nda personalização.
-1300020	Aqui vai um guia rápido\nda posição dos personagens.
+1300020	Aqui vai um guia rápido\npara posicionar os\npersonagens.
 1300021	Aqui vai um guia rápido\ndas animações.
 1300022	Aqui vai um guia rápido\ndas câmeras.
 1300023	Aqui vai um guia rápido\ndas notas.
@@ -1675,12 +1676,14 @@ name	Português
 1600000	Falha ao carregar.\nEscolha uma imagem JPG ou PNG de\n256x256 a 1920x1080 e de\nno máximo 10MB.
 1600006	Não foi possível salvar a imagem.\nLibere um pouco de espaço.
 1700000	Não dá para usar os dados de outro usuário.
+1700002	Apagar outros dados salvos para liberar espaço?
 1700013	Não foi possível salvar\n%s.\nCancelar?
 1700014	Não foi possível carregar\n%s.\nCancelar?
 1800003	Cancelando a instalação. Aguarde.
 1800004	Instalando. Não feche o jogo.
 1800007	Não foi possível instalar os dados do jogo.
 1800008	Os dados do jogo já estão instalados.
+1800009	Os dados instalados estão corrompidos.\nO jogo vai começar sem eles.
 2000016	Ajusta o tempo dos\n\nícones para compensar o\n\natraso da TV. Só vale\n\npara o Edit Play.
 2000033	O ajuste para o atraso da\ntela foi calculado.\nSe você acertar as três notas,\no tempo está certo.
 2000041	Escolha entre a tradução\n\nem inglês e a letra em\n\njaponês romanizado.\n\nAlgumas músicas não têm\n\ntradução.
@@ -1781,6 +1784,7 @@ name	Português
 3002703	Nos ajustes de imagem você troca o fundo: com imagens do\njogo ou com as suas.
 3002704	As imagens devem ter entre 256x256 e 1920x1080, até 10MB,\nem JPEG ou PNG. JPEG progressivo e PNG entrelaçado não\nfuncionam.
 3002705	Além disso, é preciso ter pelo menos 16MB livres para\ncarregar uma imagem.
+3002706	O menu está cobrindo o personagem? Aperte  para movê-lo\nou START para escondê-lo.
 3100101	Boas-vindas ao jogo de ritmo! Primeiro escolha uma música\ne a dificuldade. Em "Personalizar" você troca os módulos\ndos personagens e a skin da tela de jogo.
 3100103	Faça carinho na cabeça para encher o balão de coração,\nmas não o deixe estourar! Se estourar, ou se você tocar\nonde não deve, ele fica meio bravo. Cuidado com os dedos!
 3100104	Se você tiver jeito, o personagem pode entrar em febre!\nCutucar não costuma ser boa ideia, mas na febre vale\ntudo!
@@ -1800,6 +1804,40 @@ name	Português
 3110101	Quase todas as músicas têm legendas em inglês! Ligar é\nmuito fácil.
 3110102	Na tela Home, abra o menu Other e ponha "Opções de\nlegendas" em "English". Elas também aparecem no Live\nStudio.
 3110106	O Live Studio também tem legendas! Abra o menu Other e\nponha "Opções de legendas" em "English".
+11002000	Imagem teaser
+11002001	Foto da caixa A
+11002002	Foto da caixa B
+11002005	Foto de grupo da Piapro
+11050000	Mar calmo
+11050001	Aurora
+11050002	Alhooo-poró
+11050003	Labirinto Miku-Miku
+11050004	Fundo de partituras
+11050005	Rosa
+11050006	Mar
+11050007	Fundo mecha
+11050008	Estúdio abandonado
+11050009	Nostalgia
+11050010	Tela de seleção VS
+11050011	Sala de aula de madeira 2
+11050012	Raios de luz!
+11050013	Céu azul limpo
+11050014	Mão
+11050015	Círculos
+11050016	Bando de pintinhos
+11050017	Um castelo ou coisa assim
+11050018	Cesta de frutas
+11050019	Cintilante
+11050020	As velhas barras de cor
+11050021	Computador
+11050022	Luar e música
+11050023	Luz do sol
+11050024	Sons por toda parte
+11050025	Pelo vento de neve
+11050026	Mar de estrelas
+11050028	Jogo de luta
+11050029	Fundo maluco
+11050031	Floresta escura
 module.2.name	Céu profundo
 module.3.name	Borboleta violeta
 module.5.name	Garota do laboratório
@@ -2590,6 +2628,192 @@ cstm_skin.26.name	Pierretta (circo)
 36000509	Cinema (azul)
 36000510	Monocromático
 36000511	Sépia
+37100003	Título do MP3
+37100100	Compasso %04d, tempo %d.%d\n
+50000500	Escolher pose
+50000501	Carregar composição
+50000502	Salvar composição
+50000503	Editar composição
+50000504	Ajustes da imagem
+50000511	Boca
+50000512	Direção do olhar
+50000513	Sombras
+50000514	Grupos de poses
+50000516	Editar
+50000517	Pose
+50000518	Orientação
+50000520	Invertida
+50000521	Categoria
+50000523	Início da reprodução
+50000524	Instrumento
+50000530	Composição %02d
+50000532	Renomear
+50000535	Composição %02d
+50000536	Nome da composição
+50000540	Posição
+50000541	Brilho
+50000542	Filtro de cor
+50000543	Mostrar data
+50000550	Frente
+50000551	Atrás
+50000552	Escuro
+50000554	Claro
+50000556	Retrô
+50000557	Instantânea
+50000558	Suave
+50000559	Vibrante
+50000560	Contraste
+50000561	Desbotado escuro
+50000562	Desbotado claro
+50000563	Cinema (vermelho)
+50000564	Cinema (azul)
+50000565	Preto e branco
+50000566	Sépia
+50000568	Embaixo à direita
+50000569	Embaixo à esquerda
+50000570	Em cima à direita
+50000571	Em cima à esquerda
+50001001	Paz e amor
+50001002	Coração
+50001003	Pose característica
+50001004	Meio coração
+50001006	Lá no alto!
+50001007	Tchauzinho!
+50001008	Miau♪
+50001009	Sem gravidade
+50001010	Desânimo
+50001011	Sentido!
+50001012	Pulo!
+50001013	Ei, você!
+50001014	Vem cá!
+50001015	Comportamento
+50001016	Oba!
+50001017	Hihi♪
+50001018	Segredinhos
+50001019	Com energia
+50001020	Equilíbrio
+50001021	Por aqui!
+50001022	No pique!
+50001023	Pra lá e pra cá
+50001024	O pensador
+50001025	Sentar
+50001026	Ai!
+50001027	Número um!
+50001028	Aperto de mão
+50001029	O que acha?
+50001030	Ebaaa!
+50001031	Nada disso!
+50001032	O que fazer...?
+50001033	Paz e amor duplo 1
+50001034	Bom dia!
+50001035	Tropeço
+50001036	Chorar
+50001037	Ah, sei lá!
+50001038	É!
+50001039	Não!
+50001040	Tristeza
+50001041	Isso mesmo!
+50001042	De jeito nenhum!
+50001043	Por favorzinho?
+50001044	Paz e amor duplo 2
+50001045	Paz e amor duplo 3
+50001046	Soneca
+50001047	Dar presente
+50001048	De braços dados 1
+50001049	De braços dados 2
+50001050	De mãos dadas 1
+50001051	De mãos dadas 2
+50001052	Arrastar
+50001053	Ser arrastado
+50001054	Segurar alguém
+50001055	No colo
+50001056	Paz e amor (sentado)
+50001057	Paz e amor de lado (sentado)
+50001058	Coração (sentado)
+50001059	Meio coração (sentado)
+50001060	Toca aqui (sentado)
+50001061	Exibição (sentado)
+50001062	Ebaaa! (sentado)
+50001063	Comportamento (sentado)
+50001064	Paz e amor duplo (sentado)
+50001065	Ai! (sentado)
+50001066	O pensador (sentado)
+50001067	Miau♪ (sentado)
+50001068	Braço de travesseiro
+50001069	Salto
+50001070	Másculo (em pé) 1
+50001071	Másculo (em pé) 2
+50001072	Másculo (sentado) 1
+50001073	Másculo (sentado) 2
+50001101	Olhos fechados
+50001102	Determinação
+50001103	Dor
+50001104	Dor (olhos fechados)
+50001105	Angústia
+50001106	Entusiasmo
+50001107	Deslumbre
+50001108	Alerta
+50001109	Animação
+50001110	Comportamento
+50001111	Ternura
+50001112	Relaxamento
+50001113	Luz forte
+50001114	Reflexão
+50001115	Preocupação
+50001116	Preocupação (olhos fechados)
+50001117	Solidão
+50001118	Olhar vago
+50001119	Calma
+50001120	Tristeza
+50001121	Tristeza (olhos fechados)
+50001122	Sorriso leve
+50001123	Sorriso feliz
+50001124	Confiança
+50001125	Confiança (olhos fechados)
+50001126	Aperto
+50001127	Aperto (olhos fechados)
+50001128	Choroso
+50001129	Choroso (olhos fechados)
+50001130	Surpresa
+50001131	Choque total
+50001132	Olhar de lado
+50001133	Sexy
+50001134	Piscadela (direita)
+50001135	Piscadela (esquerda)
+50001136	Piscadela animada (direita)
+50001137	Piscadela animada (esquerda)
+50001138	Choro (><)
+50001139	Choro (><) + choque
+50001140	Olhos brancos
+50001141	Olhos brancos + choque
+50001144	Rubor 1
+50001145	Rubor 2
+50001146	Rubor 3
+50001147	Rubor 4
+50001148	Rubor 5
+50001149	Rubor 6
+50001150	Rubor 7
+50001151	Rubor 8
+50001152	Lágrimas 1
+50001153	Lágrimas 2
+50001154	Lágrimas 3
+50001155	Lágrimas 4
+50001206	Surpresa
+50001207	Para baixo
+50001208	Para baixo (leve)
+50001209	Sorriso leve
+50001210	Sorriso aberto
+50001211	Beijinho
+50001212	Dentes à mostra
+50001213	Dentes cerrados
+50001214	Risadinha
+50001215	Boquiaberto
+50001216	Gritar
+50001217	Berro
+50001218	Resmungar
+50001219	Sorrisão
+50001220	Boca de gato
+50001221	Neutra
 51000000	Brilho
 51000001	Filtro
 51000002	Data
@@ -2597,6 +2821,13 @@ cstm_skin.26.name	Pierretta (circo)
 51000004	Minhas imagens (pasta photos)
 51000007	JPEG (alta qualidade)
 51000008	JPEG (baixa qualidade)
+70010034	Consiga exatamente 39 de um
+70020034	entre COOL/GOOD/SAFE/BAD/MISS
+70030034	em uma música.
+70040068	Veja todas as apresentações do
+70040069	Tire 10 fotos no Photo
+70050068	Live Studio.
+70050069	Studio.
 80000001	Cyberpod (Miku)
 80000002	Cyberpod (Rin)
 80000003	Cyberpod (Len)

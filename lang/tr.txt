@@ -437,6 +437,7 @@ letters	ĞğİıŞş
 1200026	Daha fazla\nnota sığmıyor.
 1200027	Daha fazla Technical Zone\nsığmıyor. Önce birini sil.
 1200028	Buraya Technical Zone konamaz:\nbaşka birine çok yakın.
+1200029	Ölçüyü değiştirirsen bu ölçüden\nsonraki notalar, Chance Time ve\nTechnical Zone silinebilir.\n\nDikkat: Bu değişiklik geri alınamaz.
 1200030	Gereken parçaları henüz almadığın\niçin bazı veriler değiştirildi.
 1200031	Klip sığmıyor. Başka\nmodül veya sahne seç.
 1200032	Veri bulunamadı.
@@ -475,7 +476,7 @@ letters	ĞğİıŞş
 1300017	Kolay mod hakkında.
 1300018	Mikudayo hakkında.
 1300019	Stiller hakkında.
-1300020	Karakterlerin yeri hakkında.
+1300020	Karakter yerleştirme.
 1300021	Animasyonlar hakkında.
 1300022	Kameralar hakkında.
 1300023	Notalar hakkında.
@@ -525,6 +526,7 @@ letters	ĞğİıŞş
 1600007	Resim kaydedilemedi.
 1700000	Başka bir kullanıcının kaydı kullanılamaz.
 1700001	Yeterli boş alan yok.
+1700002	Yer açmak için diğer kayıtlar silinsin mi?
 1700007	Kaydetme durdurulsun mu?
 1700008	Yükleme durdurulsun mu?
 1700009	Silme durdurulsun mu?
@@ -542,6 +544,7 @@ letters	ĞğİıŞş
 1800006	Yaklaşık %d sn kaldı...
 1800007	Oyun kurulamadı.
 1800008	Oyun zaten kurulu.
+1800009	Yüklü veriler bozuk.\nOyun bu veriler olmadan başlayacak.
 2000000	Ritim oyunundaki\n\ntuş sesleri.
 2000001	Arka plan\n\nmüziğinin sesi.
 2000002	Ses efektlerinin sesi.
@@ -562,7 +565,7 @@ letters	ĞğİıŞş
 2000021	Kliplerde ve Live Studio'da\n\n3D. 3D televizyon gerekir.
 2000022	3D görüntünün derinliği.\n\n3D televizyon gerekir.
 2000023	3D görüntünün ekrandan\n\nne kadar taşacağı. 3D\n\ntelevizyon gerekir.
-2000024	Oyun ve şarkı sözü ayarları:\n\nJaponca romaji veya İngilizce.
+2000024	Oyun ve şarkı sözü\n\nayarları: Japonca romaji\n\nveya İngilizce.
 2000025	Ses ayarları.
 2000026	Görüntü ayarları.
 2000027	Ritim oyununda notalara\n\nbasma zamanını ayarlar.
@@ -576,7 +579,7 @@ letters	ĞğİıŞş
 2000036	Uygula
 2000037	Başarılı bir Chance\n\nTime'daki ses düzeyi.
 2000038	Ritim oyununda scratch\n\nkontrolü. "Çubuk": sol\n\nve sağ çubuk.
-2000041	Sözler: İngilizce çeviri veya\n\nromaji ile Japonca. Bazı\n\nşarkıların çevirisi yok.
+2000041	Sözler: İngilizce çeviri\n\nveya romaji ile Japonca.\n\nBazı şarkıların çevirisi\n\nyok.
 2100011	Hepsini çıkar
 2100012	BAD/MISS yerine SAFE
 2100013	sayılır: enerji gitmez
@@ -700,6 +703,7 @@ letters	ĞğİıŞş
 3002703	Resim ayarlarında arka planı değiştirirsin. Oyundan bir\nçizim veya PlayStation®3 belleğinden bir dosya olabilir.
 3002704	Resim 256x256 ile 1920x1080 arasında, en çok\n10 MB'lık JPEG veya PNG olmalı. Progresif\nJPEG ve geçişmeli PNG çalışmaz. Kusura bakma!
 3002705	Resim yüklemek için PlayStation®3'te en\naz 16 MB boş alan gerekir, tamam mı?
+3002706	Menü karakteri kapatıyor mu? Yerini değiştirmek için 'e,\ngizlemek için START'a bas.
 3100101	Ritim oyununa hoş geldin! İşte temeller! Listeden\nşarkıyı ve zorluğu seç. "Stil"de karakterlerin\nmodüllerini ve oyun ekranının skinini belirlersin!
 3100103	Karakterin başını okşa, kalp balonu büyüsün\nama patlatma! Patlarsa ya da yanlış yere\ndokunursan karakter kızar. Aman dikkat!
 3100104	İyi gidersen karakter "Fever"a girebilir! Onu dürtmek\ngenelde iyi fikir değildir ama Fever'da her şey serbest!
@@ -955,8 +959,42 @@ letters	ĞğİıŞş
 6110000	Skin
 11000000	Açılış videosu
 11001001	Açılış videosu
+11002000	Tanıtım Görseli
+11002001	Kutu Fotoğrafı A
+11002002	Kutu Fotoğrafı B
+11002005	Piapro Grup Fotoğrafı
+11050000	Sakin Deniz
+11050001	Kutup Işıkları
+11050002	Pırasaaa
+11050003	Miku-Miku Labirenti
+11050004	Notalı Arka Plan
+11050005	Pembe
+11050006	Deniz
+11050007	Mecha Arka Planı
+11050008	Terk Edilmiş Stüdyo
+11050009	Nostalji
+11050010	VS Seçim Ekranı
+11050011	Ahşap Sınıf 2
+11050012	Işık Hüzmeleri!
+11050013	Masmavi Gökyüzü
+11050014	El
+11050015	Çemberler
+11050016	Civciv Sürüsü
+11050017	Şato Gibi Bir Şey
+11050018	Meyve Sepeti
+11050019	Parıltı
+11050020	Eski Dost Test Ekranı
+11050021	Bilgisayar
+11050022	Ay Işığı ve Müzik
+11050023	Güneş Işığı
+11050024	Her Yerde Ses
+11050025	Karlı Rüzgârın İçinden
+11050026	Yıldız Denizi
 11050027	Arka plan
+11050028	Dövüş Oyunu
+11050029	Çılgın Arka Plan
 11050030	Oda
+11050031	Karanlık Orman
 30000000	Gölgeyi göster
 30000001	Animasyon seç
 30000002	Animasyonu ayarla
@@ -1586,8 +1624,10 @@ letters	ĞğİıŞş
 37100000	Örnek yükle
 37100001	Şifreyi gir
 37100002	Yeni
+37100003	MP3 Adı
 37100004	Ölçü
 37100011	%d. ölçü
+37100100	Ölçü %04d, vuruş %d.%d\n
 40000000	Odayı biraz değiştirsek mi?
 40000001	Üstümü değiştirebilir miyim?
 40000002	Kanalı değiştirebilir miyim?
@@ -1792,13 +1832,197 @@ letters	ĞğİıŞş
 40000533	Yaşasın!
 40000534	Süper!
 40000535	Ah ya...
+50000500	Poz Seç
+50000501	Düzeni Yükle
+50000502	Düzeni Kaydet
+50000503	Düzeni Değiştir
+50000504	Görüntü Ayarları
 50000505	Stil
 50000510	İfade
+50000511	Ağız
+50000512	Bakış Yönü
+50000513	Gölgeler
+50000514	Poz Grupları
+50000516	Düzenle
+50000517	Poz
+50000518	Yön
+50000520	Ters
+50000521	Kategori
 50000522	Animasyon
+50000523	Başlangıç Anı
+50000524	Çalgı
+50000530	Düzen %02d
 50000531	VERİ YOK
+50000532	Adını Değiştir
 50000533	Sıra
 50000534	Sil
+50000535	Düzen %02d
+50000536	Düzenin Adı
+50000540	Konum
+50000541	Parlaklık
+50000542	Renk Filtresi
+50000543	Tarihi Göster
+50000550	Ön
+50000551	Arka
+50000552	Koyu
+50000554	Açık
+50000556	Retro
+50000557	Polaroid
+50000558	Yumuşak
+50000559	Canlı
+50000560	Kontrast
+50000561	Koyu Ton
+50000562	Açık Ton
+50000563	Sinema (Kırmızı)
+50000564	Sinema (Mavi)
+50000565	Siyah Beyaz
+50000566	Sepya
 50000567	Yok
+50000568	Sağ Alt
+50000569	Sol Alt
+50000570	Sağ Üst
+50000571	Sol Üst
+50001001	Zafer
+50001002	Kalp
+50001003	İmza Pozu
+50001004	Yarım Kalp
+50001006	En Yükseğe!
+50001007	Güle Güle!
+50001008	Miyav♪
+50001009	Yer Çekimsiz
+50001010	Umutsuz
+50001011	Hazır Ol!
+50001012	Zıpla!
+50001013	Hey, Sen!
+50001014	Gel Buraya!
+50001015	Uslu
+50001016	Yaşasın!
+50001017	Hihi♪
+50001018	Sır Paylaşma
+50001019	Hayat Dolu
+50001020	Dengede Durma
+50001021	Buradayım!
+50001022	Tam Gaz!
+50001023	Bir Oraya Bir Buraya
+50001024	Düşünen Adam
+50001025	Oturma
+50001026	Eyvah!
+50001027	Bir Numara!
+50001028	El Sıkışma
+50001029	Ne Dersin?
+50001030	Yaşaaa!
+50001031	Yok Yok!
+50001032	Ne Yapsam...?
+50001033	Çifte Zafer 1
+50001034	Günaydın!
+50001035	Tökezleme
+50001036	Ağlama
+50001037	Ay, Bilmiyorum!
+50001038	Evet!
+50001039	Hayır!
+50001040	Üzgün
+50001041	Aynen Öyle!
+50001042	Asla!
+50001043	Lütfen, Olur mu?
+50001044	Çifte Zafer 2
+50001045	Çifte Zafer 3
+50001046	Şekerleme
+50001047	Hediye Verme
+50001048	Kol Kola 1
+50001049	Kol Kola 2
+50001050	El Ele 1
+50001051	El Ele 2
+50001052	Peşinden Sürükleme
+50001053	Sürüklenme
+50001054	Birini Tutma
+50001055	Kucakta
+50001056	Zafer (Oturarak)
+50001057	Eğik Zafer (Oturarak)
+50001058	Kalp (Oturarak)
+50001059	Yarım Kalp (Oturarak)
+50001060	Çak İki Elle (Oturarak)
+50001061	Hava Atma (Oturarak)
+50001062	Yaşaaa! (Oturarak)
+50001063	Uslu (Oturarak)
+50001064	Çifte Zafer (Oturarak)
+50001065	Eyvah! (Oturarak)
+50001066	Düşünen Adam (Oturarak)
+50001067	Miyav♪ (Oturarak)
+50001068	Kol Yastığı
+50001069	Sıçrayış
+50001070	Erkeksi (Ayakta) 1
+50001071	Erkeksi (Ayakta) 2
+50001072	Erkeksi (Oturarak) 1
+50001073	Erkeksi (Oturarak) 2
+50001101	Gözler Kapalı
+50001102	Kararlı
+50001103	Acılı
+50001104	Acılı (Gözler Kapalı)
+50001105	Izdırap
+50001106	Hevesli
+50001107	Hayret
+50001108	Tetikte
+50001109	Neşeli
+50001110	Uslu
+50001111	Nazik
+50001112	Rahat
+50001113	Gözü Kamaşmış
+50001114	Düşünceli
+50001115	Endişeli
+50001116	Endişeli (Gözler Kapalı)
+50001117	Yalnız
+50001118	Dalgın
+50001119	Sakin
+50001120	Üzgün
+50001121	Üzgün (Gözler Kapalı)
+50001122	Hafif Gülümseme
+50001123	Mutlu Sırıtış
+50001124	Kendinden Emin
+50001125	Kendinden Emin (Gözler Kapalı)
+50001126	Mahcup
+50001127	Mahcup (Gözler Kapalı)
+50001128	Ağlamaklı
+50001129	Ağlamaklı (Gözler Kapalı)
+50001130	Şaşkın
+50001131	Büyük Şok
+50001132	Yan Bakış
+50001133	Seksi
+50001134	Göz Kırpma (Sağ)
+50001135	Göz Kırpma (Sol)
+50001136	Neşeli Göz Kırpma (Sağ)
+50001137	Neşeli Göz Kırpma (Sol)
+50001138	Ağlama (><)
+50001139	Ağlama (><) + Şok
+50001140	Beyaz Gözler
+50001141	Beyaz Gözler + Şok
+50001144	Yüz Kızarması 1
+50001145	Yüz Kızarması 2
+50001146	Yüz Kızarması 3
+50001147	Yüz Kızarması 4
+50001148	Yüz Kızarması 5
+50001149	Yüz Kızarması 6
+50001150	Yüz Kızarması 7
+50001151	Yüz Kızarması 8
+50001152	Gözyaşı 1
+50001153	Gözyaşı 2
+50001154	Gözyaşı 3
+50001155	Gözyaşı 4
+50001206	Şaşkın
+50001207	Aşağı Dönük
+50001208	Aşağı Dönük (Hafif)
+50001209	Hafif Gülümseme
+50001210	Sırıtış
+50001211	Öpücük
+50001212	Dişler Açık
+50001213	Sıkılı Dişler
+50001214	Kıkırdama
+50001215	Ağzı Açık Kalma
+50001216	Bağırma
+50001217	Çığlık
+50001218	Mırıldanma
+50001219	Kocaman Gülümseme
+50001220	Kedi Ağzı
+50001221	Nötr
 51000000	Parlaklık
 51000001	Renk filtresi
 51000002	Tarih
@@ -1957,6 +2181,7 @@ letters	ĞğİıŞş
 70010031	1 SAFE ile bitir.
 70010032	1 SAFE ile 39 kez bitir.
 70010033	SAFE ile bitir:
+70010034	Bir şarkıda COOL, GOOD, SAFE,
 70010035	Aynı anda üçüyle oyna:
 70010036	Her şeyi şununla bitir:
 70010037	Her şeyi şununla bitir:
@@ -2040,6 +2265,7 @@ letters	ĞğİıŞş
 70020030	kez.
 70020032	
 70020033	son nota.
+70020034	BAD veya MISS'ten birini tam
 70020035	meydan okuma eşyaları.
 70020036	Stealthy Target.
 70020037	Chaos Storm.
@@ -2082,6 +2308,7 @@ letters	ĞğİıŞş
 70030016	ritim oyunu.
 70030017	ritim oyunu.
 70030028	
+70030034	39 kez al.
 70030036	
 70030037	
 70030038	
@@ -2089,6 +2316,10 @@ letters	ĞğİıŞş
 70030040	
 70030052	karakter.
 70030070	
+70040068	Live Studio'daki tüm
+70040069	Photo Studio'da 10 fotoğraf
+70050068	gösterileri izle.
+70050069	çek.
 80000100	Çıkar
 90000000	Şarkıyı bir kez bitir.
 90000003	Şarkıyı 5 kez bitir.
@@ -2121,27 +2352,27 @@ letters	ĞğİıŞş
 90000061	"Nano-targeter"
 90000062	(eşya).
 90000063	Bunu giyip bir şarkı bitir:
-90000064	"Wind-Up Key"
+90000064	"Kurma Anahtarı"
 90000065	(eşya).
-90000067	"Heart".
-90000070	"Mechanical Wings"
+90000067	"Kalp".
+90000070	"Mekanik Kanatlar"
 90000071	(aksesuar).
-90000073	"Monocle".
-90000076	"Fake Mustache"
+90000073	"Monokl".
+90000076	"Takma Bıyık"
 90000077	(eşya).
-90000079	"Bird's Nest"
+90000079	"Kuş Yuvası"
 90000080	(eşya).
-90000082	"White Eyepatch"
+90000082	"Göz Bandı (Beyaz)"
 90000083	(eşya).
-90000085	"White Mask"
+90000085	"Beyaz Maske"
 90000086	(eşya).
-90000088	"Nekomata Tails"
+90000088	"Nekomata Kuyrukları"
 90000089	(eşya).
 90000090	Bunu giyip bir şarkı bitir:
-90000091	"Mini Silk Hat"
+90000091	"Mini Silindir Şapka"
 90000092	(eşya).
-90000094	"Black Bookbag" veya
-90000095	"Red Bookbag".
+90000094	"Okul Çantası (Siyah)" veya
+90000095	"Okul Çantası (Kırmızı)".
 90000096	Şarkıyı yüze takılan
 90000097	bir eşyayla bitir.
 90000102	Birinden 0 alarak bitir:
