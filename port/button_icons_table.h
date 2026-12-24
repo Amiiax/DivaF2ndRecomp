@@ -79,6 +79,10 @@ static const ButtonIconSpot kSpots0[] = {
     { 229, 226, 19, 19, 4120 },   /* face_A */
     { 250, 219, 19, 19, 4122 },   /* face_X */
     { 271, 215, 19, 19, 4123 },   /* face_Y */
+    { 11, 80, 28, 28, 4121 },   /* face_B */
+    { 60, 65, 28, 28, 4120 },   /* face_A */
+    { 109, 54, 28, 28, 4122 },   /* face_X */
+    { 161, 43, 27, 27, 4123 },   /* face_Y */
     { 638, 180, 20, 20, 4123 },   /* face_Y */
     { 662, 195, 20, 20, 4121 },   /* face_B */
     { 623, 204, 20, 20, 4122 },   /* face_X */
@@ -328,7 +332,7 @@ static const ButtonIconSpot kSpots43[] = {
     { 1620, 619, 44, 38, 38 },   /* brd_X */
 };
 static const ButtonIconTexture kIconTextures[44] = {
-    { "036445c2_1024x512_77", 10, kSpots0 },
+    { "036445c2_1024x512_77", 14, kSpots0 },
     { "0a7aa0b96ebaa4dd_256x512_28", 21, kSpots1 },
     { "0f929f60_2048x2048_77", 1, kSpots2 },
     { "14cda847_512x256_77", 2, kSpots3 },

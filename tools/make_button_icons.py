@@ -439,6 +439,7 @@ def pictures():
                                     (2008, 1572, 48, "face_B"), (1936, 1580, 48, "face_A"), (1936, 1652, 48, "face_X"), (2008, 1644, 48, "face_Y")],
         # the Play menu: Edit Play's timeline, the Tutorial's board
         ("spr_sel_pvsw.farc", 0): [(217, 241, 19, "face_B"), (238, 235, 19, "face_A"), (259, 228, 19, "face_X"), (280, 224, 19, "face_Y"),
+                                   (25, 94, 28, "face_B"), (74, 79, 28, "face_A"), (123, 68, 28, "face_X"), (174, 56, 27, "face_Y"),   # its targets
                                    (648, 190, 20, "face_Y"), (672, 205, 20, "face_B"), (633, 214, 20, "face_X"), (657, 228, 20, "face_A"),
                                    (746, 139, 24, "face_B"), (612, 98, 26, "chalk_B")],
         # the DIVA Room's "MENU" tag
