@@ -1069,7 +1069,7 @@ letters	Œœ
 6030002	Ajouter
 6030003	Playlist
 6030004	Nom de la playlist
-6030005	Espace utilisé
+6030005	Occupé
 6030006	Réorganiser
 6030007	Bonus Event
 6030008	Supprimer

@@ -637,7 +637,7 @@ name	Español
 6030002	Añadir
 6030003	Lista
 6030004	Nombre de la lista
-6030005	Espacio usado
+6030005	Ocupado
 6030006	Ordenar
 6030007	Evento extra
 6030008	Borrar

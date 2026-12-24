@@ -637,7 +637,7 @@ name	Italiano
 6030002	Aggiungi
 6030003	Playlist
 6030004	Nome della playlist
-6030005	Spazio usato
+6030005	Occupato
 6030006	Riordina
 6030007	Evento bonus
 6030008	Elimina
