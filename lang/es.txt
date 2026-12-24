@@ -151,9 +151,9 @@ name	Español
 200116	: Mover cursor   : OK   : Atrás
 200117	: Mover   : Mover cursor   : OK   : Atrás
 200118	: Mover cursor   : Mover   : Cambiar página   : OK   : Atrás
-200119	: Posición/Trayectoria   : Mover   : Mover rápido   : Menú de edición   : Ver el vídeo   : OK   : Atrás
-200120	: Posición/Trayectoria   : Mover posición   +: Ajuste fino de posición   : OK   : Atrás
-200121	: Posición/Trayectoria   : Ajustes de trayectoria   +: Ajuste fino de trayectoria   : Copiar trayectoria anterior   : OK   : Atrás
+200119	: Posición/Trayecto   : Mover   : Mover rápido   : Menú de edición   : Ver el vídeo   : OK   : Atrás
+200120	: Posición/Trayecto   : Mover posición   +: Ajuste fino de posición   : OK   : Atrás
+200121	: Posición/Trayecto   : Ajustes de trayectoria   +: Ajuste fino de trayectoria   : Copiar trayectoria anterior   : OK   : Atrás
 200122	: Mover cursor   : Mover rápido   : OK   : Atrás
 200123	: Mover cursor   : Mover rápido   : OK   : Atrás
 200124	: Ayuda   : Mover cursor   : OK   : Atrás
@@ -288,7 +288,7 @@ name	Español
 300045	: Mover cursor   : Cambiar página   : OK   : Atrás
 300046	: Mover cursor   : Mover rápido   : OK   : Atrás
 300047	: Mover   : Mover rápido   : Mover cursor   : Cambiar página   : OK   : Atrás
-300048	: Posición/Trayectoria   : Mover   : Mover rápido   : Menú de edición   : Ver el vídeo   : OK   : Atrás
+300048	: Posición/Trayecto   : Mover   : Mover rápido   : Menú de edición   : Ver el vídeo   : OK   : Atrás
 300049	: Mover cursor   : Mover rápido   : OK   : Atrás
 300050	: Mover cursor   : Mover rápido   : OK   : Atrás
 300051	: Mover cursor   : Cambiar página   : Cambiar ajustes   : OK   : Atrás

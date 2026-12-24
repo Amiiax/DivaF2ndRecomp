@@ -173,9 +173,9 @@ letters	Œœ
 200116	: Déplacer   : OK   : Retour
 200117	: Bouger   : Déplacer   : OK   : Retour
 200118	: Déplacer   : Bouger   : Page   : OK   : Retour
-200119	: Position/Trajectoire   : Bouger   : Saut rapide   : Menu Edit   : Aperçu vidéo   : OK   : Retour
-200120	: Position/Trajectoire   : Position   +: Position précise   : OK   : Retour
-200121	: Position/Trajectoire   : Trajectoire   +: Trajectoire précise   : Copier la précédente   : OK   : Retour
+200119	: Position/Trajet   : Bouger   : Saut rapide   : Menu Edit   : Aperçu vidéo   : OK   : Retour
+200120	: Position/Trajet   : Position   +: Position précise   : OK   : Retour
+200121	: Position/Trajet   : Trajet   +: Trajet précis   : Copier le précédent   : OK   : Retour
 200122	: Déplacer   : Saut rapide   : OK   : Retour
 200123	: Déplacer   : Saut rapide   : OK   : Retour
 200124	: Aide   : Déplacer   : OK   : Retour
@@ -310,7 +310,7 @@ letters	Œœ
 300045	: Déplacer   : Page   : OK   : Retour
 300046	: Déplacer   : Saut rapide   : OK   : Retour
 300047	: Bouger   : Saut rapide   : Déplacer   : Page   : OK   : Retour
-300048	: Position/Trajectoire   : Bouger   : Saut rapide   : Menu Edit   : Aperçu vidéo   : OK   : Retour
+300048	: Position/Trajet   : Bouger   : Saut rapide   : Menu Edit   : Aperçu vidéo   : OK   : Retour
 300049	: Déplacer   : Saut rapide   : OK   : Retour
 300050	: Déplacer   : Saut rapide   : OK   : Retour
 300051	: Déplacer   : Page   : Réglages   : OK   : Retour

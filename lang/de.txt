@@ -151,9 +151,9 @@ name	Deutsch
 200116	: Cursor bewegen   : OK   : Zurück
 200117	: Bewegen   : Cursor bewegen   : OK   : Zurück
 200118	: Cursor bewegen   : Bewegen   : Seite blättern   : OK   : Zurück
-200119	: Position/Flugbahn   : Bewegen   : Schnell bewegen   : Editiermenü   : Videovorschau   : OK   : Zurück
-200120	: Position/Flugbahn   : Position bewegen   +: Position fein einstellen   : OK   : Zurück
-200121	: Position/Flugbahn   : Flugbahn einstellen   +: Flugbahn fein einstellen   : Letzte Flugbahn kopieren   : OK   : Zurück
+200119	: Position/Bahn   : Bewegen   : Schnell bewegen   : Editiermenü   : Videovorschau   : OK   : Zurück
+200120	: Position/Bahn   : Position bewegen   +: Position fein einstellen   : OK   : Zurück
+200121	: Position/Bahn   : Flugbahn einstellen   +: Flugbahn fein einstellen   : Letzte Flugbahn kopieren   : OK   : Zurück
 200122	: Cursor bewegen   : Schnell bewegen   : OK   : Zurück
 200123	: Cursor bewegen   : Schnell bewegen   : OK   : Zurück
 200124	: Hilfe   : Cursor bewegen   : OK   : Zurück
@@ -288,7 +288,7 @@ name	Deutsch
 300045	: Cursor bewegen   : Seite blättern   : OK   : Zurück
 300046	: Cursor bewegen   : Schnell bewegen   : OK   : Zurück
 300047	: Bewegen   : Schnell bewegen   : Cursor bewegen   : Seite blättern   : OK   : Zurück
-300048	: Position/Flugbahn   : Bewegen   : Schnell bewegen   : Editiermenü   : Videovorschau   : OK   : Zurück
+300048	: Position/Bahn   : Bewegen   : Schnell bewegen   : Editiermenü   : Videovorschau   : OK   : Zurück
 300049	: Cursor bewegen   : Schnell bewegen   : OK   : Zurück
 300050	: Cursor bewegen   : Schnell bewegen   : OK   : Zurück
 300051	: Cursor bewegen   : Seite blättern   : Einstellung ändern   : OK   : Zurück

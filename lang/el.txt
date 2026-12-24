@@ -2714,7 +2714,7 @@ button.Current DP	Τα DP σου
 button.Editing Options	Επιλογές επεξεργασίας
 button.Change Settings	Αλλαγή ρυθμίσεων
 button.Position	Θέση
-button.Path	Τροχιά
+button.Path	Διαδρομή
 button.Play Info	Στατιστικά
 button.Play Time	Χρόνος παιχνιδιού
 button.Total DIVA Points	Σύνολο DIVA Points

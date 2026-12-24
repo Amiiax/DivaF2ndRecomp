@@ -151,9 +151,9 @@ name	Italiano
 200116	: Muovi cursore   : OK   : Indietro
 200117	: Muovi   : Muovi cursore   : OK   : Indietro
 200118	: Muovi cursore   : Muovi   : Cambia pagina   : OK   : Indietro
-200119	: Posizione/Traiettoria   : Muovi   : Movimento rapido   : Menu di modifica   : Anteprima video   : OK   : Indietro
-200120	: Posizione/Traiettoria   : Muovi posizione   +: Regola posizione   : OK   : Indietro
-200121	: Posizione/Traiettoria   : Impostazioni traiettoria   +: Regola traiettoria   : Copia traiettoria precedente   : OK   : Indietro
+200119	: Posizione/Percorso   : Muovi   : Movimento rapido   : Menu di modifica   : Anteprima video   : OK   : Indietro
+200120	: Posizione/Percorso   : Muovi posizione   +: Regola posizione   : OK   : Indietro
+200121	: Posizione/Percorso   : Impostazioni traiettoria   +: Regola traiettoria   : Copia traiettoria precedente   : OK   : Indietro
 200122	: Muovi cursore   : Movimento rapido   : OK   : Indietro
 200123	: Muovi cursore   : Movimento rapido   : OK   : Indietro
 200124	: Aiuto   : Muovi cursore   : OK   : Indietro
@@ -288,7 +288,7 @@ name	Italiano
 300045	: Muovi cursore   : Cambia pagina   : OK   : Indietro
 300046	: Muovi cursore   : Movimento rapido   : OK   : Indietro
 300047	: Muovi   : Movimento rapido   : Muovi cursore   : Cambia pagina   : OK   : Indietro
-300048	: Posizione/Traiettoria   : Muovi   : Movimento rapido   : Menu di modifica   : Anteprima video   : OK   : Indietro
+300048	: Posizione/Percorso   : Muovi   : Movimento rapido   : Menu di modifica   : Anteprima video   : OK   : Indietro
 300049	: Muovi cursore   : Movimento rapido   : OK   : Indietro
 300050	: Muovi cursore   : Movimento rapido   : OK   : Indietro
 300051	: Muovi cursore   : Cambia pagina   : Cambia impostazioni   : OK   : Indietro

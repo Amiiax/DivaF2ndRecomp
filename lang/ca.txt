@@ -151,9 +151,9 @@ name	Català
 200116	: Mou   : D'acord   : Enrere
 200117	: Mou   : Mou   : D'acord   : Enrere
 200118	: Mou   : Mou   : Pàgina   : D'acord   : Enrere
-200119	: Posició/Trajectòria   : Mou   : Moviment ràpid   : Menú d'edició   : Mira vídeo   : D'acord   : Enrere
-200120	: Posició/Trajectòria   : Mou posició   +: Afina posició   : D'acord   : Enrere
-200121	: Posició/Trajectòria   : Ajusta trajectòria   +: Afina trajectòria   :Copia trajectòria anterior   : D'acord   : Enrere
+200119	: Posició/Trajecte   : Mou   : Moviment ràpid   : Menú d'edició   : Mira vídeo   : D'acord   : Enrere
+200120	: Posició/Trajecte   : Mou posició   +: Afina posició   : D'acord   : Enrere
+200121	: Posició/Trajecte   : Ajusta trajectòria   +: Afina trajectòria   :Copia trajectòria anterior   : D'acord   : Enrere
 200122	: Mou   : Moviment ràpid   : D'acord   : Enrere
 200123	: Mou   : Moviment ràpid   : D'acord   : Enrere
 200124	: Ajuda   : Mou   : D'acord   : Enrere
@@ -288,7 +288,7 @@ name	Català
 300045	: Mou   : Pàgina   : D'acord   : Enrere
 300046	: Mou   : Moviment ràpid   : D'acord   : Enrere
 300047	: Mou   : Moviment ràpid   : Mou   : Pàgina   : D'acord   : Enrere
-300048	: Posició/Trajectòria   : Mou   : Moviment ràpid   : Menú d'edició   : Mira vídeo   : D'acord   : Enrere
+300048	: Posició/Trajecte   : Mou   : Moviment ràpid   : Menú d'edició   : Mira vídeo   : D'acord   : Enrere
 300049	: Mou   : Moviment ràpid   : D'acord   : Enrere
 300050	: Mou   : Moviment ràpid   : D'acord   : Enrere
 300051	: Mou   : Pàgina   : Ajusta   : D'acord   : Enrere

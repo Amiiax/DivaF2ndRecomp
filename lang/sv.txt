@@ -151,9 +151,9 @@ name	Svenska
 200116	: Flytta   : OK   : Tillbaka
 200117	: Flytta   : Flytta   : OK   : Tillbaka
 200118	: Flytta   : Flytta   : Byt sida   : OK   : Tillbaka
-200119	: Läge/Bana   : Flytta   : Snabbflytt   : Redigeringsmeny   : Visa video   : OK   : Tillbaka
-200120	: Läge/Bana   : Flytta läge   +: Finjustera läge   : OK   : Tillbaka
-200121	: Läge/Bana   : Ställ in bana   +: Finjustera bana   :Kopiera förra banan   : OK   : Tillbaka
+200119	: Position/Bana   : Flytta   : Snabbflytt   : Redigeringsmeny   : Visa video   : OK   : Tillbaka
+200120	: Position/Bana   : Flytta läge   +: Finjustera läge   : OK   : Tillbaka
+200121	: Position/Bana   : Ställ in bana   +: Finjustera bana   :Kopiera förra banan   : OK   : Tillbaka
 200122	: Flytta   : Snabbflytt   : OK   : Tillbaka
 200123	: Flytta   : Snabbflytt   : OK   : Tillbaka
 200124	: Hjälp   : Flytta   : OK   : Tillbaka
@@ -288,7 +288,7 @@ name	Svenska
 300045	: Flytta   : Byt sida   : OK   : Tillbaka
 300046	: Flytta   : Snabbflytt   : OK   : Tillbaka
 300047	: Flytta   : Snabbflytt   : Flytta   : Byt sida   : OK   : Tillbaka
-300048	: Läge/Bana   : Flytta   : Snabbflytt   : Redigeringsmeny   : Visa video   : OK   : Tillbaka
+300048	: Position/Bana   : Flytta   : Snabbflytt   : Redigeringsmeny   : Visa video   : OK   : Tillbaka
 300049	: Flytta   : Snabbflytt   : OK   : Tillbaka
 300050	: Flytta   : Snabbflytt   : OK   : Tillbaka
 300051	: Flytta   : Byt sida   : Ställ in   : OK   : Tillbaka

@@ -2714,7 +2714,7 @@ button.Current DP	DP saat ini
 button.Editing Options	Opsi Editor
 button.Change Settings	Ubah Pengaturan
 button.Position	Posisi
-button.Path	Jalur
+button.Path	Lintasan
 button.Play Info	Statistik
 button.Play Time	Waktu main
 button.Total DIVA Points	Total DIVA Points

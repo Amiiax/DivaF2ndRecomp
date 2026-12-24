@@ -2715,7 +2715,7 @@ button.Current DP	DP hiện có
 button.Editing Options	Tùy chọn trình chỉnh sửa
 button.Change Settings	Đổi cài đặt
 button.Position	Vị trí
-button.Path	Quỹ đạo
+button.Path	Đường bay
 button.Play Info	Thống kê
 button.Play Time	Thời gian chơi
 button.Total DIVA Points	Tổng DIVA Points

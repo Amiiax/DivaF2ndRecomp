@@ -151,9 +151,9 @@ name	Português
 200116	: Mover cursor   : OK   : Voltar
 200117	: Mover   : Mover cursor   : OK   : Voltar
 200118	: Mover cursor   : Mover   : Mudar página   : OK   : Voltar
-200119	: Posição/Trajetória   : Mover   : Mover rápido   : Menu de edição   : Prévia do vídeo   : OK   : Voltar
-200120	: Posição/Trajetória   : Mover posição   +: Ajuste fino da posição   : OK   : Voltar
-200121	: Posição/Trajetória   : Ajustes de trajetória   +: Ajuste fino da trajetória   : Copiar trajetória anterior   : OK   : Voltar
+200119	: Posição/Trajeto   : Mover   : Mover rápido   : Menu de edição   : Prévia do vídeo   : OK   : Voltar
+200120	: Posição/Trajeto   : Mover posição   +: Ajuste fino da posição   : OK   : Voltar
+200121	: Posição/Trajeto   : Ajustes de trajetória   +: Ajuste fino da trajetória   : Copiar trajetória anterior   : OK   : Voltar
 200122	: Mover cursor   : Mover rápido   : OK   : Voltar
 200123	: Mover cursor   : Mover rápido   : OK   : Voltar
 200124	: Ajuda   : Mover cursor   : OK   : Voltar
@@ -288,7 +288,7 @@ name	Português
 300045	: Mover cursor   : Mudar página   : OK   : Voltar
 300046	: Mover cursor   : Mover rápido   : OK   : Voltar
 300047	: Mover   : Mover rápido   : Mover cursor   : Mudar página   : OK   : Voltar
-300048	: Posição/Trajetória   : Mover   : Mover rápido   : Menu de edição   : Prévia do vídeo   : OK   : Voltar
+300048	: Posição/Trajeto   : Mover   : Mover rápido   : Menu de edição   : Prévia do vídeo   : OK   : Voltar
 300049	: Mover cursor   : Mover rápido   : OK   : Voltar
 300050	: Mover cursor   : Mover rápido   : OK   : Voltar
 300051	: Mover cursor   : Mudar página   : Mudar ajustes   : OK   : Voltar

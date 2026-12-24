@@ -151,9 +151,9 @@ name	Suomi
 200116	: Siirry   : OK   : Takaisin
 200117	: Siirrä   : Siirry   : OK   : Takaisin
 200118	: Siirry   : Siirrä   : Vaihda sivua   : OK   : Takaisin
-200119	: Paikka/Rata   : Siirrä   : Pikasiirto   : Muokkausvalikko   : Katso video   : OK   : Takaisin
-200120	: Paikka/Rata   : Siirrä paikkaa   +: Hienosäädä paikkaa   : OK   : Takaisin
-200121	: Paikka/Rata   : Säädä rataa   +: Hienosäädä rataa   :Kopioi edellinen rata   : OK   : Takaisin
+200119	: Sijainti/Rata   : Siirrä   : Pikasiirto   : Muokkausvalikko   : Katso video   : OK   : Takaisin
+200120	: Sijainti/Rata   : Siirrä paikkaa   +: Hienosäädä paikkaa   : OK   : Takaisin
+200121	: Sijainti/Rata   : Säädä rataa   +: Hienosäädä rataa   :Kopioi edellinen rata   : OK   : Takaisin
 200122	: Siirry   : Pikasiirto   : OK   : Takaisin
 200123	: Siirry   : Pikasiirto   : OK   : Takaisin
 200124	: Ohje   : Siirry   : OK   : Takaisin
@@ -288,7 +288,7 @@ name	Suomi
 300045	: Siirry   : Vaihda sivua   : OK   : Takaisin
 300046	: Siirry   : Pikasiirto   : OK   : Takaisin
 300047	: Siirrä   : Pikasiirto   : Siirry   : Vaihda sivua   : OK   : Takaisin
-300048	: Paikka/Rata   : Siirrä   : Pikasiirto   : Muokkausvalikko   : Katso video   : OK   : Takaisin
+300048	: Sijainti/Rata   : Siirrä   : Pikasiirto   : Muokkausvalikko   : Katso video   : OK   : Takaisin
 300049	: Siirry   : Pikasiirto   : OK   : Takaisin
 300050	: Siirry   : Pikasiirto   : OK   : Takaisin
 300051	: Siirry   : Vaihda sivua   : Säädä   : OK   : Takaisin

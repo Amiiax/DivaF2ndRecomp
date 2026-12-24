@@ -2715,7 +2715,7 @@ button.Current DP	目前DP
 button.Editing Options	編輯設定
 button.Change Settings	變更設定
 button.Position	位置
-button.Path	軌跡
+button.Path	軌道
 button.Play Info	遊玩資訊
 button.Play Time	遊玩時間
 button.Total DIVA Points	累計DIVA點數
