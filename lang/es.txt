@@ -3122,6 +3122,7 @@ button.mini again2	vez...!
 button.mini look1	Mira
 button.mini look2	allí...!
 button.mini next	Seguir
+button.mini sync	Sincronía
 room.18032	Cibercápsula (Miku)
 room.18090	Cibercápsula (Rin)
 room.18147	Cibercápsula (Len)

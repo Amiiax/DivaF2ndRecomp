@@ -3132,6 +3132,7 @@ button.mini again2	una...!
 button.mini look1	Guarda
 button.mini look2	là...!
 button.mini next	Continua
+button.mini sync	Sincronia
 room.18032	Cyberpod (Miku)
 room.18090	Cyberpod (Rin)
 room.18147	Cyberpod (Len)

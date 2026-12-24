@@ -2760,6 +2760,7 @@ button.mini again2	더...!
 button.mini look1	참,
 button.mini look2	참...!
 button.mini next	계속
+button.mini sync	싱크로율
 module.0.name	하츠네 미쿠 오리지널
 module.1.name	하츠네 미쿠 어펜드
 module.2.name	딥 스카이

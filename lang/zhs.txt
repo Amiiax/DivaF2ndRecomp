@@ -2759,6 +2759,7 @@ button.mini again2	一次...!
 button.mini look1	看
 button.mini look2	那边...!
 button.mini next	继续
+button.mini sync	同步率
 module.0.name	初音未来 原版
 module.1.name	初音未来 APPEND
 module.2.name	深空

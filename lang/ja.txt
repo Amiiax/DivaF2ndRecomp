@@ -2757,6 +2757,7 @@ button.mini again2	こで...!
 button.mini look1	あっち
 button.mini look2	むいて...!
 button.mini next	次へ
+button.mini sync	シンクロ率
 module.0.name	初音ミク オリジナル
 module.1.name	初音ミク アペンド
 module.2.name	ディープスカイ

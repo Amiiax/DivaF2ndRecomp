@@ -2758,6 +2758,7 @@ button.mini again2	μία...!
 button.mini look1	Κοίτα
 button.mini look2	εκεί...!
 button.mini next	Συνέχεια
+button.mini sync	Συγχρονισμός
 module.2.name	Βαθύς ουρανός
 module.3.name	Μοβ πεταλούδα
 module.5.name	Κορίτσι του εργαστηρίου

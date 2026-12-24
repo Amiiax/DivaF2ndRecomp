@@ -487,6 +487,10 @@ def main():
                 x, y, w, h = SYMBOL[word]
                 data += two_channels(key, tex, height, x, y, px[y:y + h, x:x + w], 1)
             n += 1
+        if words.get("mini sync"):                   # the name of the gauge, on its dark plate
+            data += struct.pack(">32s5I", f"{lang}:spr_gam_mini02.spr".encode(), 2, 780 // 4, (1024 - 72 - 24) // 4, 168 // 4, 24 // 4)
+            data += bar([(0, 168, "", words["mini sync"])], 0, 168, 24, 0, [(38, 39, 38, 204)] * 10, font, 4, 18, (228, 246, 246))
+            n += 1
         for x, y, w, h, word in CHANT:
             if words.get("mini " + word):
                 px, key = chant(words["mini " + word], w, h, font), f"{lang}:spr_gam_mini01.spr".encode()

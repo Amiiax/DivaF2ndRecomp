@@ -2758,6 +2758,7 @@ button.mini again2	kerran...!
 button.mini look1	Katso
 button.mini look2	tuonne...!
 button.mini next	Jatka
+button.mini sync	Synkka
 module.2.name	Syvä taivas
 module.3.name	Violetti perhonen
 module.5.name	Laboratoriotyttö

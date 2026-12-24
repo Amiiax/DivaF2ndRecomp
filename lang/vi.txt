@@ -2759,6 +2759,7 @@ button.mini again2	lại...!
 button.mini look1	Nhìn
 button.mini look2	kìa...!
 button.mini next	Tiếp
+button.mini sync	Đồng điệu
 module.2.name	Trời thẳm
 module.3.name	Bướm tím
 module.5.name	Cô gái phòng lab

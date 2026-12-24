@@ -2750,6 +2750,7 @@ button.mini again2	daha...!
 button.mini look1	Bak,
 button.mini look2	orada...!
 button.mini next	Devam
+button.mini sync	Senkron
 module.2.name	Derin Gökyüzü
 module.3.name	Mor Kelebek
 module.5.name	Laboratuvar Kızı

@@ -2748,6 +2748,7 @@ button.mini again2	till...!
 button.mini look1	Titta
 button.mini look2	där...!
 button.mini next	Fortsätt
+button.mini sync	Synk
 module.2.name	Djup himmel
 module.3.name	Violett fjäril
 module.5.name	Labbtjej

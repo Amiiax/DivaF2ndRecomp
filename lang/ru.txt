@@ -2758,6 +2758,7 @@ button.mini again2	разок...!
 button.mini look1	Смотри
 button.mini look2	туда...!
 button.mini next	Далее
+button.mini sync	Синхрон
 module.2.name	Глубокое небо
 module.3.name	Лиловая бабочка
 module.5.name	Лаборантка

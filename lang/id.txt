@@ -2758,6 +2758,7 @@ button.mini again2	lagi...!
 button.mini look1	Lihat
 button.mini look2	sana...!
 button.mini next	Lanjut
+button.mini sync	Sinkron
 module.2.name	Langit Dalam
 module.3.name	Kupu-Kupu Ungu
 module.5.name	Gadis Laboratorium
