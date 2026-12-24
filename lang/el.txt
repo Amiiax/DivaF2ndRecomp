@@ -2,7 +2,6 @@
 # One line per string: game string id, a tab, the text. "\n" is a new line.
 # Song names, lyrics and character names are left to the game.
 # "name": as listed in the F1 menu. "menu.<English>": the F1 menu itself. "button.<English>": the pictures of tools/make_buttons.py.
-# Skins (gm_customize_skin_tbl.farc).
 name	Ελληνικά
 letters	ΆΈΉΊΌΎΏΐΑΒΓΔΕΖΗΘΙΚΛΜΝΞΟΠΡΣΤΥΦΧΨΩάέήίαβγδεζηθικλμνξοπρςστυφχψωόύώ
 100000	Παίξε το παιχνίδι ρυθμού.
@@ -2464,6 +2463,327 @@ button.NAME	ΟΝΟΜΑ
 button.DIFF	ΕΠΙΠ.
 button.CLEARS	ΕΠΙΤΥΧΙΕΣ
 button.Favorites	Αγαπημένα
+module.2.name	Βαθύς ουρανός
+module.3.name	Μοβ πεταλούδα
+module.5.name	Κορίτσι του εργαστηρίου
+module.7.name	Αθώα
+module.8.name	Σκοτεινός άγγελος
+module.9.name	Καλοκαιρινές αναμνήσεις
+module.10.name	Σμαράγδι
+module.11.name	Μοναξιά
+module.12.name	Ιερή θεά
+module.13.name	Στιλ FOnewearl
+module.14.name	Γατίσια κάπα
+module.15.name	Αναταραχή
+module.16.name	Αστρική φωνή
+module.17.name	Χτύπος καρδιάς
+module.18.name	Πανσές
+module.19.name	Racing Miku 2012
+module.20.name	Τύραννος του εργοστασίου
+module.22.name	Πουά μπικίνι
+module.23.name	Μαγιό
+module.24.name	Γιουκάτα
+module.25.name	Miku δρομέας
+module.26.name	Κορίτσι με φιόγκο
+module.29.name	Μελαγχολία
+module.30.name	Πομπός
+module.33.name	Ριγέ μπικίνι
+module.34.name	Σχολικό μαγιό
+module.35.name	Γιουκάτα
+module.36.name	Μαθητευόμενη μάγισσα
+module.37.name	Στιλάτη ενέργεια R
+module.38.name	Παραδοσιακή στολή
+module.41.name	Πυροτέχνημα
+module.42.name	Δέκτης
+module.44.name	Γερανός
+module.46.name	Σορτς μπάνιου
+module.47.name	Γιουκάτα
+module.48.name	Στιλάτη ενέργεια L
+module.49.name	Μαθητικό συμβούλιο
+module.50.name	Χειρίστρια Border Break
+module.52.name	Άνετο ντύσιμο
+module.53.name	Αιώνιο λευκό
+module.55.name	Ρουμπίνι
+module.56.name	Μπικίνι παραλίας
+module.57.name	Αγωνιστικό μαγιό
+module.58.name	Γιουκάτα
+module.59.name	Νύμφη του δάσους
+module.60.name	Βασίλισσα μέλισσα
+module.61.name	Μετά το σχολείο
+module.64.name	Ένοχος
+module.65.name	Στρατηγός
+module.66.name	Μαγιό ως το γόνατο
+module.67.name	Γιουκάτα
+module.68.name	Ιδιοφυΐα
+module.69.name	Στολή★Φούτερ
+module.71.name	Γαλάζιος κρύσταλλος
+module.72.name	Κόκκινα Χριστούγεννα
+module.73.name	Μακρύ παρεό
+module.74.name	Υδατοσφαίριση
+module.75.name	Γιουκάτα
+module.76.name	Σφυρίχτρα
+module.77.name	Απόφοιτη
+module.79.name	= alt.
+module.80.name	Στρατηγός alt.
+module.81.name	Πρώτη σακούρα: άνθος
+module.82.name	Δεύτερη σακούρα: πεταλούδα
+module.83.name	Δεύτερη σακούρα: βεντάλιες
+module.84.name	Τρίτη σακούρα: σφενδάμι
+module.85.name	Σακούρα μηδέν: καμέλια
+module.86.name	Σακούρα μηδέν: γαλάζιο χιόνι
+module.88.name	Ψαλίδι
+module.89.name	Κατεργάρης
+module.90.name	Θαυμαστής Νο 1 της Rin
+module.91.name	Δεύτερη σακούρα: πεταλούδα alt.
+module.92.name	Θαυμαστής Νο 2 της Rin
+module.95.name	Snow Miku 2013 alt.
+module.96.name	Στιλ του μέλλοντος
+module.97.name	Γατούλα
+module.98.name	Ταχυδακτυλουργός
+module.99.name	Κοκκινοσκουφίτσα
+module.100.name	Για βόλτα
+module.101.name	Hatsune Miku: πεταλούδα
+module.102.name	Κυνηγός καρδιών
+module.103.name	Δίλημμα
+module.104.name	Λευκό φόρεμα
+module.105.name	Βίντατζ φόρεμα
+module.106.name	Πολύχρωμη καραμέλα
+module.107.name	Σχολείο
+module.108.name	Τροχιά
+module.109.name	Γοτθικό
+module.110.name	Φυσικό
+module.111.name	Δαίμονες και νεκροί
+module.113.name	Ευγενής
+module.115.name	Υπέρτατος
+module.116.name	Μετεωρίτης
+module.117.name	Διάσταση
+module.121.name	Μετάνοια
+module.122.name	Μαριονέτα alt.
+module.123.name	Σειρήνα
+module.124.name	Πεταλούδα του φεγγαριού
+module.126.name	Ψεύτρα
+module.130.name	Γραμμές ουράνιου τόξου
+module.131.name	Άνθος πορτοκαλιάς
+module.133.name	Rosa Bianca alt.
+module.134.name	Μαριονέτα
+module.135.name	Αφράτο παστέλ
+module.136.name	Chat Noir alt.
+module.138.name	Βατόμουρο
+module.139.name	Βατόμουρο (αλεπού)
+module.143.name	Ηλιοτρόπιο
+module.144.name	Απατεώνας
+module.146.name	Φόρεμα νεράιδας
+module.147.name	Πανκ
+module.149.name	Indigo (αλεπού)
+module.150.name	Σχολική φόρμα
+module.151.name	Παράξενο σκοτάδι
+module.154.name	Ρόδο με αγκάθια
+module.156.name	Λευκή άκρη
+module.157.name	Megurine Luka: άνθος
+module.159.name	Μαγισσούλα
+module.160.name	Κυβερνοέθνος
+module.163.name	Υπεύθυνη προσλήψεων
+module.164.name	Διάδοχος
+module.165.name	Πειρασμός
+module.166.name	Λουλουδάτο
+module.167.name	Κυβερνογάτα
+module.169.name	Βιολέτα
+module.170.name	Λευκό σακάκι
+module.174.name	Rosa Blue alt.
+module.175.name	Διακοπές
+module.176.name	Αφράτο παλτό
+module.178.name	Άλικο
+module.180.name	Νοσταλγία Taisho
+module.181.name	Φλογερή
+module.182.name	Ναυτικές κορδέλες
+module.183.name	Πειρασμός alt.
+cstm_item.0.name	Γυαλιά χωρίς σκελετό (ασημί)
+cstm_item.1.name	Γυαλιά χωρίς σκελετό (κόκκινα)
+cstm_item.2.name	Γυαλιά μισού σκελετού (ασημί)
+cstm_item.3.name	Γυαλιά μισού σκελετού (καφέ)
+cstm_item.4.name	Γυαλιά με σκελετό (πορτοκαλί)
+cstm_item.5.name	Γυαλιά με σκελετό (μαύρα)
+cstm_item.6.name	Γυαλιά κάτω σκελετού (μπλε)
+cstm_item.7.name	Γυαλιά κάτω σκελετού (ροζ)
+cstm_item.8.name	Γυαλιά με σπείρες
+cstm_item.9.name	Μυτερά γυαλιά (μαύρα)
+cstm_item.10.name	Μυτερά γυαλιά (κόκκινα)
+cstm_item.11.name	Γυαλιά ηλίου
+cstm_item.12.name	Προστατευτικά γυαλιά
+cstm_item.13.name	Κυβερνοβίζορ
+cstm_item.14.name	Μονόκλ
+cstm_item.15.name	Μάσκα ύπνου
+cstm_item.16.name	Μάσκα ύπνου (άνιμε)
+cstm_item.17.name	Καλύπτρα ματιού (μαύρη)
+cstm_item.18.name	Καλύπτρα ματιού (πράσινη)
+cstm_item.19.name	Καλύπτρα ματιού (κίτρινη)
+cstm_item.20.name	Καλύπτρα ματιού (πορτοκαλί)
+cstm_item.21.name	Καλύπτρα ματιού (ροζ)
+cstm_item.22.name	Καλύπτρα ματιού (μπλε)
+cstm_item.23.name	Καλύπτρα ματιού (κόκκινη)
+cstm_item.24.name	Καλύπτρα ματιού (λευκή)
+cstm_item.25.name	Μάσκα κινέζικης όπερας (μπλε)
+cstm_item.26.name	Μάσκα κινέζικης όπερας (κόκ.)
+cstm_item.27.name	Μάσκα πεταλούδας
+cstm_item.28.name	Μάσκα χορού
+cstm_item.29.name	Μάσκα φαντάσματος
+cstm_item.30.name	Μάσκα αερίων
+cstm_item.31.name	Μάσκα νο (δαίμονας)
+cstm_item.32.name	Μάσκα νο (γυναίκα)
+cstm_item.33.name	Μάσκα νο (γέρος)
+cstm_item.34.name	Λευκή μάσκα
+cstm_item.35.name	Λευκή μάσκα (με γλώσσα)
+cstm_item.36.name	Λευκή μάσκα (ω)
+cstm_item.37.name	Λευκή μάσκα (ε)
+cstm_item.38.name	Μουστάκια γάτας
+cstm_item.39.name	Φωτοστέφανο
+cstm_item.40.name	Κοτοπουλάκια
+cstm_item.41.name	Σκουφάκι νοσοκόμας
+cstm_item.42.name	Στέκα υπηρέτριας
+cstm_item.43.name	Αυτιά γάτας (μαύρα)
+cstm_item.44.name	Αυτιά γάτας (λευκά)
+cstm_item.45.name	Αυτιά γάτας (πορτοκαλί)
+cstm_item.46.name	Αυτιά κουνελιού (μαύρα)
+cstm_item.47.name	Αυτιά κουνελιού (λευκά)
+cstm_item.48.name	Αυτιά κουνελιού (ροζ)
+cstm_item.49.name	Κέρατο όνι
+cstm_item.50.name	Κέρατα διαβόλου
+cstm_item.51.name	Τσουλούφι (πράσινο)
+cstm_item.52.name	Τσουλούφι (κίτρινο Δ)
+cstm_item.53.name	Τσουλούφι (κίτρινο Α)
+cstm_item.54.name	Τσουλούφι (ροζ)
+cstm_item.55.name	Τσουλούφι (μπλε)
+cstm_item.56.name	Τσουλούφι (καφέ)
+cstm_item.57.name	Παπιγιόν (χρυσό)
+cstm_item.58.name	Παπιγιόν (μαύρο)
+cstm_item.59.name	Παπιγιόν (κόκκινο)
+cstm_item.60.name	Φιόγκος (μπλε)
+cstm_item.61.name	Φιόγκος (κίτρινος)
+cstm_item.62.name	Φιόγκος (ροζ)
+cstm_item.63.name	Κουδουνάκι (χρυσό)
+cstm_item.64.name	Κουδουνάκι (ασημί)
+cstm_item.65.name	Φτερά φωτός
+cstm_item.66.name	Φτερά αγγέλου
+cstm_item.67.name	Φτερά πεταλούδας
+cstm_item.68.name	Φτερά διαβόλου
+cstm_item.69.name	Αρκουδάκι
+cstm_item.70.name	Σακίδιο
+cstm_item.71.name	Μπόγος
+cstm_item.72.name	Σχολική σάκα (μαύρη)
+cstm_item.73.name	Σχολική σάκα (κόκκινη)
+cstm_item.74.name	Τζετ πακ
+cstm_item.75.name	Ουρά γάτας (μαύρη)
+cstm_item.76.name	Ουρά γάτας (λευκή)
+cstm_item.77.name	Ουρά γάτας (ριγέ)
+cstm_item.78.name	Ουρά κουνελιού (μαύρη)
+cstm_item.79.name	Ουρά κουνελιού (λευκή)
+cstm_item.80.name	Ουρά κουνελιού (ροζ)
+cstm_item.81.name	Ουρά αλεπούς
+cstm_item.82.name	Ουρά διαβόλου
+cstm_item.83.name	Σκούφος κόκκινο Puyo
+cstm_item.84.name	Κοκαλάκι πράσινο Puyo
+cstm_item.85.name	Κλειδί κουρδίσματος
+cstm_item.86.name	Χρυσό στέμμα
+cstm_item.87.name	Πλατινένιο στέμμα
+cstm_item.88.name	Κομψά γυαλιά (λουλακί)
+cstm_item.89.name	Κομψά γυαλιά (μοβ)
+cstm_item.90.name	Στρογγυλά γυαλιά (ασημί)
+cstm_item.91.name	Στρογγυλά γυαλιά (καφέ)
+cstm_item.96.name	Μάσκα ύπνου (κόμικ)
+cstm_item.97.name	Κομψά γυαλιά ηλίου
+cstm_item.98.name	Γυαλάκια κολύμβησης
+cstm_item.99.name	Αστεία γυαλιά
+cstm_item.100.name	Μύτη κλόουν
+cstm_item.101.name	Μάσκα αλεπούς
+cstm_item.102.name	Μίνι ημίψηλο
+cstm_item.103.name	Σκούφος σεφ
+cstm_item.106.name	Κονκάρδα
+cstm_item.107.name	Καρτελάκι Miku
+cstm_item.108.name	Καρτελάκι Rin
+cstm_item.109.name	Καρτελάκι Len
+cstm_item.110.name	Καρτελάκι Luka
+cstm_item.111.name	Καρτελάκι Kaito
+cstm_item.112.name	Καρτελάκι Meiko
+cstm_item.113.name	Σακίδιο με αφίσες
+cstm_item.114.name	Σάκα με φλογέρα (μαύρη)
+cstm_item.115.name	Σάκα με φλογέρα (κόκκινη)
+cstm_item.117.name	Ψεύτικο μουστάκι
+cstm_item.118.name	Μαύρη λωρίδα
+cstm_item.119.name	Γυαλιά PD-001
+cstm_item.120.name	Γυαλιά PD-002 κάτω σκελετού
+cstm_item.121.name	Μάσκα ματιών
+cstm_item.122.name	Ράμφος
+cstm_item.123.name	Μισή μάσκα
+cstm_item.124.name	Τεράστια γυαλιά
+cstm_item.125.name	Μάσκα συγκόλλησης
+cstm_item.126.name	Κορδέλα φαντάσματος
+cstm_item.127.name	Αυτιά σκύλου
+cstm_item.128.name	Δορυφορικό πιάτο
+cstm_item.130.name	Βγάζει καπνούς
+cstm_item.131.name	Σταγόνες ιδρώτα (δεξιά)
+cstm_item.132.name	Σταγόνες ιδρώτα (αριστερά)
+cstm_item.133.name	Καρδιά πάνω απ' το κεφάλι
+cstm_item.134.name	Φωλιά πουλιού
+cstm_item.135.name	Φτερά διαβόλου (κεφάλι)
+cstm_item.136.name	Καπέλο πάρτι (κόκκινο)
+cstm_item.137.name	Καπέλο πάρτι (μπλε)
+cstm_item.138.name	Καπέλο πάρτι (κίτρινο)
+cstm_item.139.name	Λευκός καρχαρίας
+cstm_item.140.name	Κεφάλι κολοκύθα
+cstm_item.141.name	Κέρατα κριαριού
+cstm_item.142.name	Κεφάλι χιονάνθρωπου
+cstm_item.143.name	Κεφάλι γελαστού χιονάνθρωπου
+cstm_item.144.name	Φως χρονομέτρου (πράσινο)
+cstm_item.145.name	Φως χρονομέτρου (κόκκινο)
+cstm_item.146.name	Φυσαρμόνικα
+cstm_item.147.name	Αποσπώμενος γιακάς
+cstm_item.148.name	Σήμα αρχάριου
+cstm_item.149.name	Καρδιά
+cstm_item.150.name	Χρυσό μετάλλιο
+cstm_item.151.name	Ασημένιο μετάλλιο
+cstm_item.152.name	Χάλκινο μετάλλιο
+cstm_item.153.name	Σαλιάρα Miku
+cstm_item.154.name	Σαλιάρα Rin
+cstm_item.155.name	Σαλιάρα Len
+cstm_item.156.name	Σαλιάρα Luka
+cstm_item.157.name	Σαλιάρα Kaito
+cstm_item.158.name	Σαλιάρα Meiko
+cstm_item.159.name	Ραγισμένη καρδιά
+cstm_item.160.name	Μηχανικά φτερά
+cstm_item.161.name	Μεγάλο κόκκινο κουμπί
+cstm_item.162.name	Ουρά σκύλου
+cstm_item.163.name	Σχολική τσάντα
+cstm_item.164.name	Κρεμασμένη γάτα
+cstm_item.165.name	Ουρά δεινοσαύρου
+cstm_item.166.name	Ουρές νεκομάτα
+cstm_item.167.name	Εννέα ουρές αλεπούς
+cstm_skin.0.name	Προεπιλεγμένο skin
+cstm_skin.1.name	Χρυσό skin
+cstm_skin.2.name	Πλατινένιο skin
+cstm_skin.3.name	Miku (προσχέδιο)
+cstm_skin.4.name	Rin (προσχέδιο)
+cstm_skin.5.name	Len (προσχέδιο)
+cstm_skin.6.name	Luka (προσχέδιο)
+cstm_skin.7.name	Kaito (προσχέδιο)
+cstm_skin.8.name	Meiko (προσχέδιο)
+cstm_skin.9.name	All Stars (πολύχρωμη μουσική)
+cstm_skin.10.name	Ταξιαρχία Mikudayo
+cstm_skin.11.name	Mikunano (λουλούδια)
+cstm_skin.12.name	Κύρια εικόνα (A)
+cstm_skin.13.name	Κύρια εικόνα (B)
+cstm_skin.14.name	Καλοκαιρινές αναμνήσεις (καφέ)
+cstm_skin.15.name	Γατίσια κάπα (ρίγες)
+cstm_skin.16.name	Miku με γάτες
+cstm_skin.17.name	Rin (κόκκινο και μαύρο)
+cstm_skin.18.name	Len (ουράνιο τόξο)
+cstm_skin.19.name	Rin (στάση γερανού)
+cstm_skin.20.name	Len (στάση τίγρη)
+cstm_skin.21.name	Innocent και Amour (ρόδο)
+cstm_skin.22.name	Luka (λουλούδια)
+cstm_skin.23.name	All Stars (μουσική)
+cstm_skin.24.name	Requiem (κόκκινα ρόδα)
+cstm_skin.25.name	Meiko (ηχείο)
+cstm_skin.26.name	Pierretta (τσίρκο)
 room.18032	Cyberpod (Miku)
 room.18090	Cyberpod (Rin)
 room.18147	Cyberpod (Len)

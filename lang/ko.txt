@@ -2,9 +2,8 @@
 # One line per string: game string id, a tab, the text. "\n" is a new line.
 # Song names, lyrics and character names are left to the game.
 # "name": as listed in the F1 menu. "menu.<English>": the F1 menu itself. "button.<English>": the pictures of tools/make_buttons.py.
-# Skins (gm_customize_skin_tbl.farc).
 name	한국어
-letters	가각간갈감갑값갓갔강같개객갤갯걀거걱건걸검것게겠겨격결경곁계고곡곤골곰곳공과관광괜굉교구굳굴굽궈궤귀규균그근글금급긋기긴길김깃깊까깐깜깝꺼껏께꼬꼭꼼꽂꽃꽉꾸꾼꿀꿉꿍꿔꿨뀌뀝끄끈끌끔끕끝끼낀낌나낚난날남납났낮낯내낸낼냈냉냥너널넘넛넣네년녕노녹놀놈농높놓누눈눌눠뉴느는늘능늦니닉닌님닝다닥단닫달닭답당닿대댄더던덜덧덮데델도독돌동돼됐되된될됨됩두둑둔둘둠둡둥뒤뒷듀듈드득든듣들듬듭등디딕딘딩따딱땀땅때땡떡떤떨떴또똑뚱뛰뜨뜩뜬뜻띄라락란람랍랐랑래랙랜랭량러럭런럴럼럽렇레렉렌려력렬렸례로록론롤롯롱료루룸류륭르른를름릅리릭린릴림립릿링마막만많말맑맙맛망맞맡매맨머먹먼멀멈멋메멘멜멤멧멩며면명몇모목몫몰몸못무문물뭉뭐뭔뭘므미믹민믿밀밍바박밖반받발밝밥방배백밴버번벌범법벗벚베벤벨벽변별병보복볶본볼봉봐봤부북분불붓붕붙뷔브블비빈빌빙빛빠빡빨빼뺐뻐뼉뽑뿅뿐쁜사삭산살삼삽상새색샘생샤서석선설섬섯성세센셀셈셋셔션셨소속손솔솜송수숙순술숨숯숲쉬쉽슈스슬슴습승시식신실싫심십싯싱싶쌀쌍쌓써썰썼쓰쓸씁씨씩씬아악안앉않알앗았앙앞애액앨앰야약얀얍양어억언얻얼엄없었엉에엣여역연열엽였영예옛오옥온올옮옵옷와완왔왕왜외왼요용우운울움웁웃워원월웠위윈유으은을음응의이익인일임입잇있잎자작잔잖잘잠잡장재잭잼저적전절점접정제젠젤져졌조족좀종좋좌죄죠주준줄줌중줘줬즈즉즐지직진질집징짜짝짧째쩐쪄쪽찌찍차착찮찰참찹찻찼창찾채책챌처천첫체쳐초총촬최추축춘출춤춥충춰취츄츠측치칙친칠침칩칭카칵칼캉캐캬커컬컴컵케켓켜켤코콕콘콤콩쿠쿡퀴큐크큰클큼큽키킨킹타탁탔태택탬탭터턴털테텐템토톤통투튀튜튤트특튼틀티틱팁팅파판팔팟패팬팻퍼펄페펙펠펫펴편펼평포폭폰폴표푸풀품풍프플피픽핀필하학한할함합항해핼햄했행향허험헛헤헬현혔형호혼홀홍화확환활황회획효후훌훗훨휘휴흉흐흑흔흘흥흰히힐힘
+letters	가각간갈감갑값갓갔강같개객갤갯걀거걱건걸검것게겠겨격결경곁계고곡곤골곰곳공과관광괜굉교구군굳굴굽궈궤귀규균그극근글금급긋기긴길김깃깊까깐깜깝깨꺼껏께꼬꼭꼼꽂꽃꽉꾸꾼꿀꿈꿉꿍꿔꿨뀌뀝끄끈끌끔끕끝끼낀낌나낚난날남납났낮낯내낸낼냅냈냉냥너널넘넛넣네넥녀년녕노녹놀놈농높놓누눈눌눠뉴느는늘능늦늬니닉닌님닝다닥단닫달닭답당닿대댄더던덜덧덮데델도독돌동돼됐되된될됨됩두둑둔둘둠둡둥뒤뒷듀듈드득든듣들듬듭등디딕딘딥딩따딱땀땅때땡떡떤떨떴또똑뚱뛰뜨뜩뜬뜻띄라락란랄람랍랏랐랑래랙랜랭량러럭런럴럼럽렇레렉렌렐렛려력련렬렸령례로록론롤롭롯롱료룡루룸류륭르른를름릅리릭린릴림립릿링마막만많말맑맙맛망맞맡매맨머먹먼멀멈멋메멘멜멤멧멩며면명몇모목몫몰몸못무문물뭉뭐뭔뭘므미믹민믿밀밍바박밖반받발밝밥방배백밴버번벌범법벗벚베벤벨벽변별병보복볶본볼봉봐봤부북분불붉붓붕붙뷔브블비빈빌빗빙빛빠빡빨빼뺐뻐뼉뽑뿅뿌뿐뿔뿡쁜삐사삭산살삼삽상새색샘생샤서석선설섬섯성세센셀셈셉셋셔션셨셰소속손솔솜송수숙순술숨숯숲쉬쉽슈스슬슴습승시식신실싫심십싯싱싶쌀쌍쌓써썰썼쓰쓸씁씨씩씬아악안앉않알앗았앙앞애액앨앰앵야약얀얍양어억언얻얼엄없었엉에엘엠엣여역연열염엽였영예옐옛오옥온올옮옵옷와완왔왕왜외왼요용우운울움웁웃워원월웠위윈유으은을음응의이익인일임입잇있잎자작잔잖잘잠잡장재잭잼저적전절점접정제젠젤져졌조족좀종좋좌죄죠주준줄줌중줘줬즈즉즐지직진질집징짜짝짧째쩐쪄쪽찌찍차착찮찰참찹찻찼창찾채책챌처천첫체첼쳐초총촬최추축춘출춤춥충춰취츄츠측치칙친칠침칩칫칭카칵칼캉캐캔캣캬커컨컬컴컵케켓켜켤코콕콘콜콤콩쿠쿡쿨퀴퀸큐크큰클큼큽키킨킹타탁탔태택탬탭터턱턴털텀테텐텔템토톤통투튀튜튤트특튼틀티틱팁팅파판팔팝팟패팩팬팻퍼펄펌펑페펙펜펠펫펴편펼평포폭폰폴표푸푹풀품풍퓨프플피픽핀필핑하학한할함합항해핼햄했행향허헌험헛헤헬현혔형호혼홀홍화확환활황회획효후훌훗훨휘휩휴흉흐흑흔흘흥흰히힐힘
 100000	리듬 게임을 플레이합니다.
 100001	캐릭터의 방에 놀러 갑니다.
 100002	모듈과 아이템을 구입합니다.
@@ -2465,6 +2464,383 @@ button.NAME	곡명
 button.DIFF	난이도
 button.CLEARS	클리어
 button.Favorites	즐겨찾기
+module.0.name	하츠네 미쿠 오리지널
+module.1.name	하츠네 미쿠 어펜드
+module.2.name	딥 스카이
+module.3.name	보랏빛 나비
+module.4.name	메모리아
+module.5.name	이과 소녀
+module.6.name	피에렛타
+module.7.name	이노센트
+module.8.name	타악천사
+module.9.name	서머 메모리
+module.10.name	에메랄드
+module.11.name	솔리튜드
+module.12.name	홀리 고디스
+module.13.name	포뉴엘 스타일
+module.14.name	고양이 망토
+module.15.name	아지테이션
+module.16.name	스타 보이스
+module.17.name	하트비트
+module.18.name	팬지
+module.19.name	레이싱 미쿠 2012ver.
+module.20.name	제멋대로 공장장
+module.21.name	Hello, Good night.
+module.22.name	물방울무늬 비키니
+module.23.name	수영복
+module.24.name	유카타 스타일
+module.25.name	러닝 미쿠
+module.26.name	리본 걸
+module.27.name	카가미네 린 오리지널
+module.28.name	카가미네 린 어펜드
+module.29.name	멜랑콜리
+module.30.name	트랜스미터
+module.31.name	카가미네 린 앵월
+module.32.name	카가미네 린 비
+module.33.name	줄무늬 비키니
+module.34.name	학교 수영복
+module.35.name	유카타 스타일
+module.36.name	초보 마도사
+module.37.name	스타일리시 에너지 R
+module.38.name	트래드 스쿨
+module.39.name	카가미네 렌 오리지널
+module.40.name	카가미네 렌 어펜드
+module.41.name	스타마인
+module.42.name	리시버
+module.43.name	카가미네 렌 봉월
+module.44.name	카가미네 렌 학
+module.45.name	배드 보이
+module.46.name	서프 팬츠
+module.47.name	유카타 스타일
+module.48.name	스타일리시 에너지 L
+module.49.name	학생회 간부
+module.50.name	BB 오퍼레이터
+module.51.name	메구리네 루카 오리지널
+module.52.name	소프트 코디
+module.53.name	이터널 화이트
+module.54.name	아무르
+module.55.name	루비
+module.56.name	리조트 비키니
+module.57.name	경기용 수영복
+module.58.name	유카타 스타일
+module.59.name	숲의 요정 공주
+module.60.name	퀸 비
+module.61.name	방과 후 모드
+module.62.name	카이토 오리지널
+module.63.name	레퀴엠
+module.64.name	길티
+module.65.name	제너럴
+module.66.name	하프 스패츠
+module.67.name	유카타 스타일
+module.68.name	지니어스
+module.69.name	교복★파카
+module.70.name	메이코 오리지널
+module.71.name	블루 크리스털
+module.72.name	노엘 루주
+module.73.name	롱 파레오
+module.74.name	수구 스타일
+module.75.name	유카타 스타일
+module.76.name	호루라기
+module.77.name	그래듀에이트
+module.78.name	사키네 메이코 오리지널
+module.79.name	배드 보이 AS
+module.80.name	제너럴 AS
+module.81.name	제1 벚꽃 앵화
+module.82.name	제2 벚꽃 호접
+module.83.name	제2 벚꽃 선무
+module.84.name	제3 벚꽃 풍향
+module.85.name	제0 벚꽃 홍춘
+module.86.name	제0 벚꽃 창설
+module.87.name	링키지
+module.88.name	시저스
+module.89.name	트릭스터
+module.90.name	린 팬클럽 1호
+module.91.name	니노사쿠라 나비 AS
+module.92.name	린 팬클럽 2호
+module.93.name	허니 휩
+module.94.name	유키 미쿠 2013
+module.95.name	유키 미쿠 2013 AS
+module.96.name	퓨처 스타일
+module.97.name	고양이
+module.98.name	매지션
+module.99.name	빨간 모자 미쿠
+module.100.name	산책 스타일
+module.101.name	하츠네 미쿠 나비
+module.102.name	하트 헌터
+module.103.name	컨플릭트
+module.104.name	화이트 드레스
+module.105.name	빈티지 드레스
+module.106.name	컬러풀 드롭
+module.107.name	스쿨
+module.108.name	오빗
+module.109.name	고딕
+module.110.name	내추럴
+module.111.name	나찰과 송장
+module.113.name	노블
+module.114.name	하츠네 미쿠 V3
+module.115.name	슈프림
+module.116.name	메테오라이트
+module.117.name	디멘션
+module.118.name	샤 누아르
+module.119.name	꽃말
+module.120.name	화차
+module.121.name	리그렛
+module.122.name	마리오네트 AS
+module.123.name	사이렌
+module.124.name	월광 나비
+module.125.name	아방가르드
+module.126.name	라이어
+module.127.name	스트리트 팝
+module.128.name	로사 비앙카
+module.129.name	블레스 유
+module.130.name	무지갯빛 라인
+module.131.name	오렌지 블로섬
+module.132.name	매지컬 미라이
+module.133.name	로사 비앙카 AS
+module.134.name	마리오네트
+module.135.name	소프트 파스텔
+module.136.name	샤 누아르 AS
+module.137.name	리액터
+module.138.name	카가미네 린 다홍빛
+module.139.name	카가미네 린 다홍빛 요호
+module.140.name	치어풀 캔디
+module.141.name	아지랑이
+module.142.name	꿈꾸는 판다
+module.143.name	해바라기
+module.144.name	페이커
+module.145.name	솔레유
+module.146.name	페어리 원피스
+module.147.name	펑키시
+module.148.name	카가미네 렌 쪽빛
+module.149.name	카가미네 렌 쪽빛 요호
+module.150.name	학교 운동복
+module.151.name	스트레인지 다크
+module.152.name	사랑하는 백곰
+module.153.name	이레이저
+module.154.name	가시 장미
+module.155.name	시엘
+module.156.name	화이트 에지
+module.157.name	메구리네 루카 꽃
+module.158.name	프로일라인
+module.159.name	메구리네 루카 마녀 Style
+module.160.name	사이버네이션
+module.161.name	하드 록
+module.162.name	VF 슈트
+module.163.name	리쿠르터
+module.164.name	석세서
+module.165.name	템프테이션
+module.166.name	플로럴
+module.167.name	사이버 캣
+module.168.name	가을비
+module.169.name	제비꽃
+module.170.name	카이토 화이트 블레이저
+module.171.name	KAITO V3
+module.172.name	오리지네이터
+module.173.name	로사 블루
+module.174.name	로사 블루 AS
+module.175.name	홀리데이
+module.176.name	푹신푹신 코트
+module.177.name	단풍
+module.178.name	스칼릿
+module.179.name	로렐라이
+module.180.name	메이코 기모노 스타일
+module.181.name	블레이징
+module.182.name	마린 리본
+module.183.name	템프테이션 AS
+cstm_item.0.name	무테 안경(실버)
+cstm_item.1.name	무테 안경(레드)
+cstm_item.2.name	반무테 안경(실버)
+cstm_item.3.name	반무테 안경(브라운)
+cstm_item.4.name	뿔테 안경(오렌지)
+cstm_item.5.name	뿔테 안경(블랙)
+cstm_item.6.name	역반무테 안경(블루)
+cstm_item.7.name	역반무테 안경(핑크)
+cstm_item.8.name	빙글빙글 안경
+cstm_item.9.name	캣아이 안경(블랙)
+cstm_item.10.name	캣아이 안경(레드)
+cstm_item.11.name	선글라스
+cstm_item.12.name	고글
+cstm_item.13.name	사이버 바이저
+cstm_item.14.name	단안경
+cstm_item.15.name	수면 안대
+cstm_item.16.name	반짝 눈 수면 안대
+cstm_item.17.name	안대(블랙)
+cstm_item.18.name	안대(그린)
+cstm_item.19.name	안대(옐로)
+cstm_item.20.name	안대(오렌지)
+cstm_item.21.name	안대(핑크)
+cstm_item.22.name	안대(블루)
+cstm_item.23.name	안대(레드)
+cstm_item.24.name	안대(화이트)
+cstm_item.25.name	경극 가면(블루)
+cstm_item.26.name	경극 가면(레드)
+cstm_item.27.name	나비 가면
+cstm_item.28.name	무도회 가면
+cstm_item.29.name	팬텀 마스크
+cstm_item.30.name	방독면
+cstm_item.31.name	노멘(오니)
+cstm_item.32.name	노멘(여자)
+cstm_item.33.name	노멘(남자 노인)
+cstm_item.34.name	하얀 마스크
+cstm_item.35.name	하얀 마스크(메롱)
+cstm_item.36.name	하얀 마스크(ω)
+cstm_item.37.name	하얀 마스크(ε)
+cstm_item.38.name	고양이 수염
+cstm_item.39.name	천사 링
+cstm_item.40.name	병아리
+cstm_item.41.name	간호사 모자
+cstm_item.42.name	메이드 헤드 드레스
+cstm_item.43.name	고양이 귀(블랙)
+cstm_item.44.name	고양이 귀(화이트)
+cstm_item.45.name	고양이 귀(주황)
+cstm_item.46.name	토끼 귀(블랙)
+cstm_item.47.name	토끼 귀(화이트)
+cstm_item.48.name	토끼 귀(핑크)
+cstm_item.49.name	도깨비 뿔
+cstm_item.50.name	악마 뿔
+cstm_item.51.name	삐친 머리(초록)
+cstm_item.52.name	삐친 머리(노랑, 오른쪽)
+cstm_item.53.name	삐친 머리(노랑, 왼쪽)
+cstm_item.54.name	삐친 머리(핑크)
+cstm_item.55.name	삐친 머리(파랑)
+cstm_item.56.name	삐친 머리(갈색)
+cstm_item.57.name	나비넥타이(골드)
+cstm_item.58.name	나비넥타이(블랙)
+cstm_item.59.name	나비넥타이(레드)
+cstm_item.60.name	리본(블루)
+cstm_item.61.name	리본(옐로)
+cstm_item.62.name	리본(핑크)
+cstm_item.63.name	방울(골드)
+cstm_item.64.name	방울(실버)
+cstm_item.65.name	빛의 날개
+cstm_item.66.name	천사 날개
+cstm_item.67.name	나비 날개
+cstm_item.68.name	악마 날개
+cstm_item.69.name	봉제 인형
+cstm_item.70.name	백팩
+cstm_item.71.name	냅색
+cstm_item.72.name	책가방(블랙)
+cstm_item.73.name	책가방(레드)
+cstm_item.74.name	로켓
+cstm_item.75.name	고양이 꼬리(블랙)
+cstm_item.76.name	고양이 꼬리(화이트)
+cstm_item.77.name	고양이 꼬리(타이거)
+cstm_item.78.name	토끼 꼬리(블랙)
+cstm_item.79.name	토끼 꼬리(화이트)
+cstm_item.80.name	토끼 꼬리(핑크)
+cstm_item.81.name	여우 꼬리
+cstm_item.82.name	악마 꼬리
+cstm_item.83.name	빨강 뿌요 모자
+cstm_item.84.name	초록 뿌요 헤어핀
+cstm_item.85.name	태엽 키
+cstm_item.86.name	골드 크라운
+cstm_item.87.name	플래티넘 크라운
+cstm_item.88.name	세련된 안경(네이비)
+cstm_item.89.name	세련된 안경(퍼플)
+cstm_item.90.name	원형 안경(실버)
+cstm_item.91.name	원형 안경(귀갑)
+cstm_item.92.name	문어 루카
+cstm_item.93.name	시테양요
+cstm_item.94.name	하츄네 미쿠
+cstm_item.95.name	린 유충
+cstm_item.96.name	진지한 눈 수면 안대
+cstm_item.97.name	세련된 선글라스
+cstm_item.98.name	물안경
+cstm_item.99.name	파티 안경
+cstm_item.100.name	피에로 코
+cstm_item.101.name	여우 가면
+cstm_item.102.name	미니 실크 해트
+cstm_item.103.name	셰프 모자
+cstm_item.104.name	에보시
+cstm_item.105.name	미쿠다요
+cstm_item.106.name	배지
+cstm_item.107.name	미쿠 이름표
+cstm_item.108.name	린 이름표
+cstm_item.109.name	렌 이름표
+cstm_item.110.name	루카 이름표
+cstm_item.111.name	카이토 이름표
+cstm_item.112.name	메이코 이름표
+cstm_item.113.name	포스터와 백팩
+cstm_item.114.name	리코더와 책가방(블랙)
+cstm_item.115.name	리코더와 책가방(레드)
+cstm_item.116.name	미쿠다요(미니)
+cstm_item.117.name	가짜 수염
+cstm_item.118.name	눈 모자이크
+cstm_item.119.name	PD-001 안경
+cstm_item.120.name	PD-002 하금테 안경
+cstm_item.121.name	아이 마스커
+cstm_item.122.name	부리
+cstm_item.123.name	반쪽 가면
+cstm_item.124.name	왕안경
+cstm_item.125.name	용접 마스크
+cstm_item.126.name	유령 두건
+cstm_item.127.name	강아지 귀
+cstm_item.128.name	파라볼라 안테나
+cstm_item.130.name	흥칫뿡
+cstm_item.131.name	땀(오른쪽)
+cstm_item.132.name	땀(왼쪽)
+cstm_item.133.name	하트(헤어)
+cstm_item.134.name	새 둥지
+cstm_item.135.name	악마 날개 헤어장식
+cstm_item.136.name	파티 모자(레드)
+cstm_item.137.name	파티 모자(블루)
+cstm_item.138.name	파티 모자(옐로)
+cstm_item.139.name	백상아리
+cstm_item.140.name	펌프킨 헤드
+cstm_item.141.name	양 뿔
+cstm_item.142.name	눈사람 헤드(무표정)
+cstm_item.143.name	눈사람 헤드(웃음)
+cstm_item.144.name	타이머(그린)
+cstm_item.145.name	타이머(레드)
+cstm_item.146.name	하모니카
+cstm_item.147.name	분리형 옷깃
+cstm_item.148.name	초보자 배지
+cstm_item.149.name	하트(가슴)
+cstm_item.150.name	금메달
+cstm_item.151.name	은메달
+cstm_item.152.name	동메달
+cstm_item.153.name	미쿠 턱받이
+cstm_item.154.name	린 턱받이
+cstm_item.155.name	렌 턱받이
+cstm_item.156.name	루카 턱받이
+cstm_item.157.name	카이토 턱받이
+cstm_item.158.name	메이코 턱받이
+cstm_item.159.name	깨진 하트
+cstm_item.160.name	기계 날개
+cstm_item.161.name	빨간 버튼
+cstm_item.162.name	강아지 꼬리
+cstm_item.163.name	새첼백
+cstm_item.164.name	매달린 고양이
+cstm_item.165.name	공룡 꼬리
+cstm_item.166.name	네코마타 꼬리
+cstm_item.167.name	구미호 꼬리
+cstm_skin.0.name	기본 스킨
+cstm_skin.1.name	골드 스킨
+cstm_skin.2.name	플래티넘 스킨
+cstm_skin.3.name	미쿠(콘셉트)
+cstm_skin.4.name	린(콘셉트)
+cstm_skin.5.name	렌(콘셉트)
+cstm_skin.6.name	루카(콘셉트)
+cstm_skin.7.name	카이토(콘셉트)
+cstm_skin.8.name	메이코(콘셉트)
+cstm_skin.9.name	올스타(무지개 음악)
+cstm_skin.10.name	미쿠다요 군단
+cstm_skin.11.name	미쿠나노(꽃)
+cstm_skin.12.name	메인 비주얼(A)
+cstm_skin.13.name	메인 비주얼(B)
+cstm_skin.14.name	서머 메모리(갈색)
+cstm_skin.15.name	고양이 케이프(줄무늬)
+cstm_skin.16.name	미쿠와 고양이
+cstm_skin.17.name	린(빨강과 검정)
+cstm_skin.18.name	렌(무지개)
+cstm_skin.19.name	린(학 자세)
+cstm_skin.20.name	렌(호랑이 자세)
+cstm_skin.21.name	이노센트와 아무르(장미)
+cstm_skin.22.name	루카(꽃)
+cstm_skin.23.name	올스타(음악)
+cstm_skin.24.name	레퀴엠(붉은 장미)
+cstm_skin.25.name	메이코(스피커)
+cstm_skin.26.name	피에레타(서커스)
 room.18032	사이버 포드(미쿠)
 room.18090	사이버 포드(린)
 room.18147	사이버 포드(렌)
@@ -2504,9 +2880,9 @@ room.19492	태피스트리: 메구리네 루카
 room.19513	태피스트리: 메이코
 room.19526	태피스트리: 카이토
 room.19539	태피스트리: 하츄네 미쿠
-room.19559	태피스트리: 시테얀요
-room.19578	태피스트리: 타코 루카
-room.19595	태피스트리: 애벌레 린
+room.19559	태피스트리: 시테양요
+room.19578	태피스트리: 문어 루카
+room.19595	태피스트리: 린 유충
 room.19613	빨간 이타샤
 room.19624	보라 이타샤
 room.19638	미니 로드 롤러
@@ -2569,9 +2945,9 @@ room.20469	10단 아이스크림
 room.20493	사케 세트
 room.20502	마트료시카
 room.20524	펠트 인형: 하츄네 미쿠
-room.20547	펠트 인형: 타코 루카
-room.20567	펠트 인형: 시테얀요
-room.20589	펠트 인형: 애벌레 린
+room.20547	펠트 인형: 문어 루카
+room.20567	펠트 인형: 시테양요
+room.20589	펠트 인형: 린 유충
 room.20610	펠트 인형: 피로리 미쿠
 room.20632	펠트 인형: 피로린
 room.20650	DSLR 카메라
@@ -2859,10 +3235,10 @@ room.30721	마술 모자(꽃)
 room.30741	마술 모자에는 뭐가 있을까?\n하나, 둘, 셋!\n꽃다발!
 room.30850	마술 모자(하츄네 미쿠)
 room.30875	마술 모자에는 뭐가 있을까?\n하나, 둘, 셋!\n하츄네 미쿠!?
-room.30986	마술 모자(시테얀요)
-room.31010	마술 모자에는 뭐가 있을까?\n하나, 둘, 셋!\n시테얀요!?
-room.31120	마술 모자(애벌레 린)
-room.31143	마술 모자에는 뭐가 있을까?\n하나, 둘, 셋!\n애벌레 린!?
+room.30986	마술 모자(시테양요)
+room.31010	마술 모자에는 뭐가 있을까?\n하나, 둘, 셋!\n시테양요!?
+room.31120	마술 모자(린 유충)
+room.31143	마술 모자에는 뭐가 있을까?\n하나, 둘, 셋!\n린 유충!?
 room.31252	마술 모자(피로리 미쿠)
 room.31276	마술 모자에는 뭐가 있을까?\n하나, 둘, 셋!\n피로리 미쿠!
 room.31383	마술 모자(피로린)
@@ -2980,5 +3356,5 @@ room.37366	치어리더
 room.37385	수술을 들고 응원해요! 큰\n소리로 외치고 당당하게 춤춰요!
 room.37469	삼바 친구들
 room.37482	신나는 리듬에 맞춰 북소리에\n몸을 맡겨 봐요!
-room.37566	마술 모자(타코 루카)
-room.37588	마술 모자에는 뭐가 있을까?\n하나, 둘, 셋!\n타코 루카!
+room.37566	마술 모자(문어 루카)
+room.37588	마술 모자에는 뭐가 있을까?\n하나, 둘, 셋!\n문어 루카!

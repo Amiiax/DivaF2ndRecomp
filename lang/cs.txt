@@ -2,9 +2,8 @@
 # One line per string: game string id, a tab, the text. "\n" is a new line.
 # Song names, lyrics and character names are left to the game.
 # "name": as listed in the F1 menu. "menu.<English>": the F1 menu itself. "button.<English>": the pictures of tools/make_buttons.py.
-# Skins (gm_customize_skin_tbl.farc).
 name	Čeština
-letters	ČčďĚěňŘřŠšťŮůŽž
+letters	ČčĎďĚěňŘřŠšťŮůŽž
 100000	Zahrajte si rytmickou hru.
 100001	Navštivte postavu v jejím pokoji.
 100002	Nakupte moduly a předměty.
@@ -2465,6 +2464,327 @@ button.NAME	NÁZEV
 button.DIFF	ÚROV.
 button.CLEARS	ZVLÁDNUTO
 button.Favorites	Oblíbené
+module.2.name	Hluboká obloha
+module.3.name	Fialový motýl
+module.5.name	Laborantka
+module.7.name	Nevinnost
+module.8.name	Temný anděl
+module.9.name	Letní vzpomínky
+module.10.name	Smaragd
+module.11.name	Samota
+module.12.name	Svatá bohyně
+module.13.name	Styl FOnewearl
+module.14.name	Kočičí pláštěnka
+module.15.name	Agitace
+module.16.name	Hvězdný hlas
+module.17.name	Tlukot srdce
+module.18.name	Maceška
+module.19.name	Racing Miku 2012
+module.20.name	Tyranka z továrny
+module.22.name	Puntíkaté bikiny
+module.23.name	Plavky
+module.24.name	Yukata
+module.25.name	Běžkyně Miku
+module.26.name	Dívka s mašlí
+module.29.name	Melancholie
+module.30.name	Vysílač
+module.33.name	Pruhované bikiny
+module.34.name	Školní plavky
+module.35.name	Yukata
+module.36.name	Čarodějova učednice
+module.37.name	Stylová energie R
+module.38.name	Tradiční uniforma
+module.41.name	Ohňostroj
+module.42.name	Přijímač
+module.44.name	Jeřáb
+module.46.name	Koupací šortky
+module.47.name	Yukata
+module.48.name	Stylová energie L
+module.49.name	Studentská rada
+module.50.name	Operátorka Border Break
+module.52.name	Lehce a pohodlně
+module.53.name	Věčná bílá
+module.55.name	Rubín
+module.56.name	Plážové bikiny
+module.57.name	Závodní plavky
+module.58.name	Yukata
+module.59.name	Lesní víla
+module.60.name	Včelí královna
+module.61.name	Po škole
+module.64.name	Vinen
+module.65.name	Generál
+module.66.name	Plavky ke kolenům
+module.67.name	Yukata
+module.68.name	Génius
+module.69.name	Uniforma★Mikina
+module.71.name	Modrý křišťál
+module.72.name	Rudé Vánoce
+module.73.name	Dlouhé pareo
+module.74.name	Vodní pólo
+module.75.name	Yukata
+module.76.name	Píšťalka
+module.77.name	Absolventka
+module.79.name	= alt.
+module.80.name	Generál alt.
+module.81.name	První sakura: květ
+module.82.name	Druhá sakura: motýl
+module.83.name	Druhá sakura: vějířový tanec
+module.84.name	Třetí sakura: javor
+module.85.name	Nultá sakura: kamélie
+module.86.name	Nultá sakura: modrý sníh
+module.88.name	Nůžky
+module.89.name	Šibal
+module.90.name	Fanoušek Rin č. 1
+module.91.name	Druhá sakura: motýl alt.
+module.92.name	Fanoušek Rin č. 2
+module.95.name	Snow Miku 2013 alt.
+module.96.name	Styl budoucnosti
+module.97.name	Kotě
+module.98.name	Kouzelnice
+module.99.name	Červená karkulka
+module.100.name	Na procházku
+module.101.name	Hatsune Miku: motýl
+module.102.name	Lovkyně srdcí
+module.103.name	Rozpolcenost
+module.104.name	Bílé šaty
+module.105.name	Retro šaty
+module.106.name	Barevný bonbon
+module.107.name	Škola
+module.108.name	Oběžná dráha
+module.109.name	Gotika
+module.110.name	Přirozeně
+module.111.name	Démoni a mrtví
+module.113.name	Vznešený
+module.115.name	Svrchovaný
+module.116.name	Meteorit
+module.117.name	Dimenze
+module.121.name	Lítost
+module.122.name	Marioneta alt.
+module.123.name	Siréna
+module.124.name	Měsíční motýl
+module.126.name	Lhářka
+module.130.name	Duhové linky
+module.131.name	Pomerančový květ
+module.133.name	Rosa Bianca alt.
+module.134.name	Marioneta
+module.135.name	Nadýchaný pastel
+module.136.name	Chat Noir alt.
+module.138.name	Malina
+module.139.name	Malina (liška)
+module.143.name	Slunečnice
+module.144.name	Podvodník
+module.146.name	Šaty víly
+module.147.name	Punk
+module.149.name	Indigo (liška)
+module.150.name	Školní tepláková bunda
+module.151.name	Podivně temný
+module.154.name	Trnitá růže
+module.156.name	Bílý okraj
+module.157.name	Megurine Luka: květ
+module.159.name	Čarodějka
+module.160.name	Kybernárod
+module.163.name	Náborářka
+module.164.name	Nástupkyně
+module.165.name	Pokušení
+module.166.name	Květinový
+module.167.name	Kyberkočka
+module.169.name	Fialka
+module.170.name	Bílé sako
+module.174.name	Rosa Blue alt.
+module.175.name	Prázdniny
+module.176.name	Heboučký kabát
+module.178.name	Šarlat
+module.180.name	Nostalgie Taisho
+module.181.name	Planoucí
+module.182.name	Námořnické stuhy
+module.183.name	Pokušení alt.
+cstm_item.0.name	Brýle bez obrouček (stříbrné)
+cstm_item.1.name	Brýle bez obrouček (červené)
+cstm_item.2.name	Brýle s půlrámečkem (stříbrné)
+cstm_item.3.name	Brýle s půlrámečkem (hnědé)
+cstm_item.4.name	Brýle s obroučkami (oranžové)
+cstm_item.5.name	Brýle s obroučkami (černé)
+cstm_item.6.name	Brýle se spodním rámečkem (modré)
+cstm_item.7.name	Brýle se spodním rámečkem (růžové)
+cstm_item.8.name	Spirálové brýle
+cstm_item.9.name	Špičaté brýle (černé)
+cstm_item.10.name	Špičaté brýle (červené)
+cstm_item.11.name	Sluneční brýle
+cstm_item.12.name	Ochranné brýle
+cstm_item.13.name	Kyberhledí
+cstm_item.14.name	Monokl
+cstm_item.15.name	Maska na spaní
+cstm_item.16.name	Maska na spaní (anime)
+cstm_item.17.name	Páska přes oko (černá)
+cstm_item.18.name	Páska přes oko (zelená)
+cstm_item.19.name	Páska přes oko (žlutá)
+cstm_item.20.name	Páska přes oko (oranžová)
+cstm_item.21.name	Páska přes oko (růžová)
+cstm_item.22.name	Páska přes oko (modrá)
+cstm_item.23.name	Páska přes oko (červená)
+cstm_item.24.name	Páska přes oko (bílá)
+cstm_item.25.name	Maska čínské opery (modrá)
+cstm_item.26.name	Maska čínské opery (červená)
+cstm_item.27.name	Motýlí maska
+cstm_item.28.name	Maska na ples
+cstm_item.29.name	Maska fantoma
+cstm_item.30.name	Plynová maska
+cstm_item.31.name	Maska nó (démon)
+cstm_item.32.name	Maska nó (žena)
+cstm_item.33.name	Maska nó (stařec)
+cstm_item.34.name	Bílá rouška
+cstm_item.35.name	Bílá rouška (s jazykem)
+cstm_item.36.name	Bílá rouška (ω)
+cstm_item.37.name	Bílá rouška (ε)
+cstm_item.38.name	Kočičí vousky
+cstm_item.39.name	Svatozář
+cstm_item.40.name	Kuřátka
+cstm_item.41.name	Čepec sestřičky
+cstm_item.42.name	Čelenka služebné
+cstm_item.43.name	Kočičí uši (černé)
+cstm_item.44.name	Kočičí uši (bílé)
+cstm_item.45.name	Kočičí uši (oranžové)
+cstm_item.46.name	Králičí uši (černé)
+cstm_item.47.name	Králičí uši (bílé)
+cstm_item.48.name	Králičí uši (růžové)
+cstm_item.49.name	Roh oni
+cstm_item.50.name	Čertovské rohy
+cstm_item.51.name	Neposlušný pramen (zelený)
+cstm_item.52.name	Neposlušný pramen (žlutý P)
+cstm_item.53.name	Neposlušný pramen (žlutý L)
+cstm_item.54.name	Neposlušný pramen (růžový)
+cstm_item.55.name	Neposlušný pramen (modrý)
+cstm_item.56.name	Neposlušný pramen (hnědý)
+cstm_item.57.name	Motýlek (zlatý)
+cstm_item.58.name	Motýlek (černý)
+cstm_item.59.name	Motýlek (červený)
+cstm_item.60.name	Mašle (modrá)
+cstm_item.61.name	Mašle (žlutá)
+cstm_item.62.name	Mašle (růžová)
+cstm_item.63.name	Rolnička (zlatá)
+cstm_item.64.name	Rolnička (stříbrná)
+cstm_item.65.name	Křídla světla
+cstm_item.66.name	Andělská křídla
+cstm_item.67.name	Motýlí křídla
+cstm_item.68.name	Ďábelská křídla
+cstm_item.69.name	Medvídek
+cstm_item.70.name	Batoh
+cstm_item.71.name	Vak na záda
+cstm_item.72.name	Aktovka (černá)
+cstm_item.73.name	Aktovka (červená)
+cstm_item.74.name	Raketový batoh
+cstm_item.75.name	Kočičí ocas (černý)
+cstm_item.76.name	Kočičí ocas (bílý)
+cstm_item.77.name	Kočičí ocas (mourovatý)
+cstm_item.78.name	Králičí ocásek (černý)
+cstm_item.79.name	Králičí ocásek (bílý)
+cstm_item.80.name	Králičí ocásek (růžový)
+cstm_item.81.name	Liščí ocas
+cstm_item.82.name	Ďábelský ocas
+cstm_item.83.name	Čepice červený Puyo
+cstm_item.84.name	Sponka zelený Puyo
+cstm_item.85.name	Klíček na natahování
+cstm_item.86.name	Zlatá koruna
+cstm_item.87.name	Platinová koruna
+cstm_item.88.name	Elegantní brýle (indigové)
+cstm_item.89.name	Elegantní brýle (fialové)
+cstm_item.90.name	Kulaté brýle (stříbrné)
+cstm_item.91.name	Kulaté brýle (hnědé)
+cstm_item.96.name	Maska na spaní (komiks)
+cstm_item.97.name	Elegantní sluneční brýle
+cstm_item.98.name	Plavecké brýle
+cstm_item.99.name	Legrační brýle
+cstm_item.100.name	Klaunský nos
+cstm_item.101.name	Liščí maska
+cstm_item.102.name	Malý cylindr
+cstm_item.103.name	Kuchařská čepice
+cstm_item.106.name	Odznak
+cstm_item.107.name	Jmenovka: Miku
+cstm_item.108.name	Jmenovka: Rin
+cstm_item.109.name	Jmenovka: Len
+cstm_item.110.name	Jmenovka: Luka
+cstm_item.111.name	Jmenovka: Kaito
+cstm_item.112.name	Jmenovka: Meiko
+cstm_item.113.name	Batoh s plakáty
+cstm_item.114.name	Aktovka s flétnou (černá)
+cstm_item.115.name	Aktovka s flétnou (červená)
+cstm_item.117.name	Falešný knír
+cstm_item.118.name	Cenzurní pruh
+cstm_item.119.name	Brýle PD-001
+cstm_item.120.name	Brýle PD-002 se spodním rámečkem
+cstm_item.121.name	Maska na oči
+cstm_item.122.name	Zobák
+cstm_item.123.name	Půlmaska
+cstm_item.124.name	Obří brýle
+cstm_item.125.name	Svářečská maska
+cstm_item.126.name	Čelenka ducha
+cstm_item.127.name	Psí uši
+cstm_item.128.name	Satelitní anténa
+cstm_item.130.name	Pěna u úst
+cstm_item.131.name	Kapky potu (vpravo)
+cstm_item.132.name	Kapky potu (vlevo)
+cstm_item.133.name	Srdce nad hlavou
+cstm_item.134.name	Ptačí hnízdo
+cstm_item.135.name	Ďábelská křídla (hlava)
+cstm_item.136.name	Párty čepička (červená)
+cstm_item.137.name	Párty čepička (modrá)
+cstm_item.138.name	Párty čepička (žlutá)
+cstm_item.139.name	Velký bílý žralok
+cstm_item.140.name	Dýňová hlava
+cstm_item.141.name	Beraní rohy
+cstm_item.142.name	Hlava sněhuláka
+cstm_item.143.name	Hlava usměvavého sněhuláka
+cstm_item.144.name	Světlo časovače (zelené)
+cstm_item.145.name	Světlo časovače (červené)
+cstm_item.146.name	Harmonika
+cstm_item.147.name	Odnímatelný límeček
+cstm_item.148.name	Odznak začátečníka
+cstm_item.149.name	Srdce
+cstm_item.150.name	Zlatá medaile
+cstm_item.151.name	Stříbrná medaile
+cstm_item.152.name	Bronzová medaile
+cstm_item.153.name	Bryndák: Miku
+cstm_item.154.name	Bryndák: Rin
+cstm_item.155.name	Bryndák: Len
+cstm_item.156.name	Bryndák: Luka
+cstm_item.157.name	Bryndák: Kaito
+cstm_item.158.name	Bryndák: Meiko
+cstm_item.159.name	Zlomené srdce
+cstm_item.160.name	Mechanická křídla
+cstm_item.161.name	Velké červené tlačítko
+cstm_item.162.name	Psí ocas
+cstm_item.163.name	Školní taška
+cstm_item.164.name	Visící kočka
+cstm_item.165.name	Dinosauří ocas
+cstm_item.166.name	Ocasy nekomaty
+cstm_item.167.name	Devět liščích ocasů
+cstm_skin.0.name	Výchozí skin
+cstm_skin.1.name	Zlatý skin
+cstm_skin.2.name	Platinový skin
+cstm_skin.3.name	Miku (koncept)
+cstm_skin.4.name	Rin (koncept)
+cstm_skin.5.name	Len (koncept)
+cstm_skin.6.name	Luka (koncept)
+cstm_skin.7.name	Kaito (koncept)
+cstm_skin.8.name	Meiko (koncept)
+cstm_skin.9.name	All Stars (duhová hudba)
+cstm_skin.10.name	Brigáda Mikudayo
+cstm_skin.11.name	Mikunano (květiny)
+cstm_skin.12.name	Hlavní ilustrace (A)
+cstm_skin.13.name	Hlavní ilustrace (B)
+cstm_skin.14.name	Letní vzpomínky (hnědá)
+cstm_skin.15.name	Kočičí pláštěnka (pruhy)
+cstm_skin.16.name	Miku s kočkami
+cstm_skin.17.name	Rin (červená a černá)
+cstm_skin.18.name	Len (duha)
+cstm_skin.19.name	Rin (postoj jeřába)
+cstm_skin.20.name	Len (postoj tygra)
+cstm_skin.21.name	Innocent a Amour (růže)
+cstm_skin.22.name	Luka (květiny)
+cstm_skin.23.name	All Stars (hudba)
+cstm_skin.24.name	Requiem (rudé růže)
+cstm_skin.25.name	Meiko (reproduktor)
+cstm_skin.26.name	Pierretta (cirkus)
 room.18032	Cyberpod (Miku)
 room.18090	Cyberpod (Rin)
 room.18147	Cyberpod (Len)

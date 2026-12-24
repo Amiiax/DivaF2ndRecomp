@@ -2,7 +2,6 @@
 # One line per string: game string id, a tab, the text. "\n" is a new line.
 # Song names, lyrics and character names are left to the game.
 # "name": as listed in the F1 menu. "menu.<English>": the F1 menu itself. "button.<English>": the pictures of tools/make_buttons.py.
-# Skins (gm_customize_skin_tbl.farc).
 name	Bahasa Indonesia
 100000	Main game ritme.
 100001	Santai di kamar karakter.
@@ -2464,6 +2463,323 @@ button.NAME	NAMA
 button.DIFF	LEVEL
 button.CLEARS	LULUS
 button.Favorites	Favorit
+module.2.name	Langit Dalam
+module.3.name	Kupu-Kupu Ungu
+module.5.name	Gadis Laboratorium
+module.7.name	Polos
+module.8.name	Malaikat Kegelapan
+module.9.name	Kenangan Musim Panas
+module.10.name	Zamrud
+module.11.name	Kesendirian
+module.12.name	Dewi Suci
+module.13.name	Gaya FOnewearl
+module.14.name	Jubah Kucing
+module.15.name	Agitasi
+module.16.name	Suara Bintang
+module.17.name	Detak Jantung
+module.18.name	Bunga Pansy
+module.19.name	Racing Miku 2012
+module.20.name	Tiran Pabrik
+module.22.name	Bikini Polkadot
+module.23.name	Baju Renang
+module.24.name	Yukata
+module.25.name	Miku Pelari
+module.26.name	Gadis Pita
+module.29.name	Melankolis
+module.30.name	Pemancar
+module.33.name	Bikini Garis-Garis
+module.34.name	Baju Renang Sekolah
+module.35.name	Yukata
+module.36.name	Murid Penyihir
+module.37.name	Energi Bergaya R
+module.38.name	Seragam Tradisional
+module.41.name	Kembang Api
+module.42.name	Penerima
+module.44.name	Bangau
+module.45.name	Anak Nakal
+module.46.name	Celana Renang
+module.47.name	Yukata
+module.48.name	Energi Bergaya L
+module.49.name	Pengurus OSIS
+module.50.name	Operator Border Break
+module.52.name	Santai & Nyaman
+module.53.name	Putih Abadi
+module.55.name	Rubi
+module.56.name	Bikini Resor
+module.57.name	Baju Renang Lomba
+module.58.name	Yukata
+module.59.name	Peri Hutan
+module.60.name	Ratu Lebah
+module.61.name	Sepulang Sekolah
+module.64.name	Bersalah
+module.65.name	Jenderal
+module.66.name	Celana Renang Selutut
+module.67.name	Yukata
+module.69.name	Seragam★Hoodie
+module.71.name	Kristal Biru
+module.72.name	Natal Merah
+module.73.name	Pareo Panjang
+module.74.name	Polo Air
+module.75.name	Yukata
+module.76.name	Peluit
+module.77.name	Lulusan
+module.79.name	Anak Nakal alt.
+module.80.name	Jenderal alt.
+module.81.name	Sakura Pertama: Bunga
+module.82.name	Sakura Kedua: Kupu-Kupu
+module.83.name	Sakura Kedua: Tari Kipas
+module.84.name	Sakura Ketiga: Mapel
+module.85.name	Sakura Nol: Kamelia
+module.86.name	Sakura Nol: Salju Biru
+module.88.name	Gunting
+module.89.name	Si Jail
+module.90.name	Fan No. 1 Rin
+module.91.name	Sakura Kedua: Kupu-Kupu alt.
+module.92.name	Fan No. 2 Rin
+module.95.name	Snow Miku 2013 alt.
+module.96.name	Gaya Masa Depan
+module.97.name	Kucing Manis
+module.98.name	Pesulap
+module.99.name	Si Tudung Merah
+module.100.name	Gaya Jalan-Jalan
+module.101.name	Hatsune Miku: Kupu-Kupu
+module.102.name	Pemburu Hati
+module.103.name	Dilema
+module.104.name	Gaun Putih
+module.105.name	Gaun Vintage
+module.106.name	Permen Warna-Warni
+module.107.name	Sekolah
+module.109.name	Gotik
+module.110.name	Alami
+module.111.name	Iblis dan Arwah
+module.113.name	Mulia
+module.115.name	Agung
+module.116.name	Meteorit
+module.117.name	Dimensi
+module.121.name	Penyesalan
+module.122.name	Marionet alt.
+module.124.name	Kupu-Kupu Rembulan
+module.126.name	Pembohong
+module.130.name	Garis Pelangi
+module.131.name	Bunga Jeruk
+module.133.name	Rosa Bianca alt.
+module.134.name	Marionet
+module.135.name	Pastel Lembut
+module.136.name	Chat Noir alt.
+module.138.name	Rasberi
+module.139.name	Rasberi (Rubah)
+module.143.name	Bunga Matahari
+module.144.name	Si Palsu
+module.146.name	Gaun Peri
+module.147.name	Gaya Punk
+module.149.name	Indigo (Rubah)
+module.150.name	Jaket Olahraga Sekolah
+module.151.name	Gelap Misterius
+module.154.name	Mawar Berduri
+module.156.name	Tepi Putih
+module.157.name	Megurine Luka: Bunga
+module.159.name	Gadis Penyihir
+module.160.name	Negara Siber
+module.163.name	Perekrut
+module.164.name	Penerus
+module.165.name	Godaan
+module.166.name	Motif Bunga
+module.167.name	Kucing Siber
+module.169.name	Bunga Violet
+module.170.name	Blazer Putih
+module.174.name	Rosa Blue alt.
+module.175.name	Liburan
+module.176.name	Mantel Empuk
+module.178.name	Merah Tua
+module.180.name	Nostalgia Taisho
+module.181.name	Membara
+module.182.name	Pita Laut
+module.183.name	Godaan alt.
+cstm_item.0.name	Kacamata Tanpa Bingkai (Perak)
+cstm_item.1.name	Kacamata Tanpa Bingkai (Merah)
+cstm_item.2.name	Kacamata Setengah Bingkai (Perak)
+cstm_item.3.name	Kacamata Setengah Bingkai (Cokelat)
+cstm_item.4.name	Kacamata Berbingkai (Oranye)
+cstm_item.5.name	Kacamata Berbingkai (Hitam)
+cstm_item.6.name	Kacamata Bingkai Bawah (Biru)
+cstm_item.7.name	Kacamata Bingkai Bawah (Pink)
+cstm_item.8.name	Kacamata Spiral
+cstm_item.9.name	Kacamata Lancip (Hitam)
+cstm_item.10.name	Kacamata Lancip (Merah)
+cstm_item.11.name	Kacamata Hitam
+cstm_item.12.name	Kacamata Goggle
+cstm_item.13.name	Visor Siber
+cstm_item.14.name	Monokel
+cstm_item.15.name	Penutup Mata Tidur
+cstm_item.16.name	Penutup Mata Tidur (Anime)
+cstm_item.17.name	Penutup Sebelah Mata (Hitam)
+cstm_item.18.name	Penutup Sebelah Mata (Hijau)
+cstm_item.19.name	Penutup Sebelah Mata (Kuning)
+cstm_item.20.name	Penutup Sebelah Mata (Oranye)
+cstm_item.21.name	Penutup Sebelah Mata (Pink)
+cstm_item.22.name	Penutup Sebelah Mata (Biru)
+cstm_item.23.name	Penutup Sebelah Mata (Merah)
+cstm_item.24.name	Penutup Sebelah Mata (Putih)
+cstm_item.25.name	Topeng Opera Tiongkok (Biru)
+cstm_item.26.name	Topeng Opera Tiongkok (Merah)
+cstm_item.27.name	Topeng Kupu-Kupu
+cstm_item.28.name	Topeng Pesta
+cstm_item.29.name	Topeng Hantu
+cstm_item.30.name	Masker Gas
+cstm_item.31.name	Topeng Noh (Iblis)
+cstm_item.32.name	Topeng Noh (Wanita)
+cstm_item.33.name	Topeng Noh (Kakek)
+cstm_item.34.name	Masker Putih
+cstm_item.35.name	Masker Putih (Lidah Terjulur)
+cstm_item.36.name	Masker Putih (ω)
+cstm_item.37.name	Masker Putih (ε)
+cstm_item.38.name	Kumis Kucing
+cstm_item.39.name	Lingkaran Malaikat
+cstm_item.40.name	Anak Ayam
+cstm_item.41.name	Topi Perawat
+cstm_item.42.name	Bando Maid
+cstm_item.43.name	Telinga Kucing (Hitam)
+cstm_item.44.name	Telinga Kucing (Putih)
+cstm_item.45.name	Telinga Kucing (Oranye)
+cstm_item.46.name	Telinga Kelinci (Hitam)
+cstm_item.47.name	Telinga Kelinci (Putih)
+cstm_item.48.name	Telinga Kelinci (Pink)
+cstm_item.49.name	Tanduk Oni
+cstm_item.50.name	Tanduk Iblis
+cstm_item.51.name	Jambul (Hijau)
+cstm_item.52.name	Jambul (Kuning R)
+cstm_item.53.name	Jambul (Kuning L)
+cstm_item.54.name	Jambul (Pink)
+cstm_item.55.name	Jambul (Biru)
+cstm_item.56.name	Jambul (Cokelat)
+cstm_item.57.name	Dasi Kupu-Kupu (Emas)
+cstm_item.58.name	Dasi Kupu-Kupu (Hitam)
+cstm_item.59.name	Dasi Kupu-Kupu (Merah)
+cstm_item.60.name	Pita (Biru)
+cstm_item.61.name	Pita (Kuning)
+cstm_item.62.name	Pita (Pink)
+cstm_item.63.name	Lonceng (Emas)
+cstm_item.64.name	Lonceng (Perak)
+cstm_item.65.name	Sayap Cahaya
+cstm_item.66.name	Sayap Malaikat
+cstm_item.67.name	Sayap Kupu-Kupu
+cstm_item.68.name	Sayap Iblis
+cstm_item.69.name	Boneka Beruang
+cstm_item.70.name	Ransel
+cstm_item.71.name	Tas Punggung
+cstm_item.72.name	Tas Randoseru (Hitam)
+cstm_item.73.name	Tas Randoseru (Merah)
+cstm_item.75.name	Ekor Kucing (Hitam)
+cstm_item.76.name	Ekor Kucing (Putih)
+cstm_item.77.name	Ekor Kucing (Belang)
+cstm_item.78.name	Ekor Kelinci (Hitam)
+cstm_item.79.name	Ekor Kelinci (Putih)
+cstm_item.80.name	Ekor Kelinci (Pink)
+cstm_item.81.name	Ekor Rubah
+cstm_item.82.name	Ekor Iblis
+cstm_item.83.name	Topi Puyo Merah
+cstm_item.84.name	Jepit Rambut Puyo Hijau
+cstm_item.85.name	Kunci Putar
+cstm_item.86.name	Mahkota Emas
+cstm_item.87.name	Mahkota Platina
+cstm_item.88.name	Kacamata Keren (Nila)
+cstm_item.89.name	Kacamata Keren (Ungu)
+cstm_item.90.name	Kacamata Bulat (Perak)
+cstm_item.91.name	Kacamata Bulat (Cokelat)
+cstm_item.96.name	Penutup Mata Tidur (Komik)
+cstm_item.97.name	Kacamata Hitam Keren
+cstm_item.98.name	Kacamata Renang
+cstm_item.99.name	Kacamata Lucu
+cstm_item.100.name	Hidung Badut
+cstm_item.101.name	Topeng Rubah
+cstm_item.102.name	Topi Tinggi Mini
+cstm_item.103.name	Topi Koki
+cstm_item.106.name	Lencana
+cstm_item.107.name	Tanda Nama Miku
+cstm_item.108.name	Tanda Nama Rin
+cstm_item.109.name	Tanda Nama Len
+cstm_item.110.name	Tanda Nama Luka
+cstm_item.111.name	Tanda Nama Kaito
+cstm_item.112.name	Tanda Nama Meiko
+cstm_item.113.name	Ransel dengan Poster
+cstm_item.114.name	Randoseru & Rekorder (Hitam)
+cstm_item.115.name	Randoseru & Rekorder (Merah)
+cstm_item.117.name	Kumis Palsu
+cstm_item.118.name	Garis Sensor
+cstm_item.119.name	Kacamata PD-001
+cstm_item.120.name	Kacamata Bingkai Bawah PD-002
+cstm_item.121.name	Topeng Mata
+cstm_item.122.name	Paruh
+cstm_item.123.name	Topeng Separuh
+cstm_item.124.name	Kacamata Raksasa
+cstm_item.125.name	Topeng Las
+cstm_item.126.name	Ikat Kepala Hantu
+cstm_item.127.name	Telinga Anjing
+cstm_item.128.name	Antena Parabola
+cstm_item.130.name	Naik Pitam
+cstm_item.131.name	Tetes Keringat (Kanan)
+cstm_item.132.name	Tetes Keringat (Kiri)
+cstm_item.133.name	Hati di Atas Kepala
+cstm_item.134.name	Sarang Burung
+cstm_item.135.name	Sayap Iblis (Kepala)
+cstm_item.136.name	Topi Pesta (Merah)
+cstm_item.137.name	Topi Pesta (Biru)
+cstm_item.138.name	Topi Pesta (Kuning)
+cstm_item.139.name	Hiu Putih Besar
+cstm_item.140.name	Kepala Labu
+cstm_item.141.name	Tanduk Domba
+cstm_item.142.name	Kepala Manusia Salju
+cstm_item.143.name	Kepala Manusia Salju Tersenyum
+cstm_item.144.name	Lampu Timer (Hijau)
+cstm_item.145.name	Lampu Timer (Merah)
+cstm_item.146.name	Harmonika
+cstm_item.147.name	Kerah Lepas
+cstm_item.148.name	Lencana Pemula
+cstm_item.149.name	Hati
+cstm_item.150.name	Medali Emas
+cstm_item.151.name	Medali Perak
+cstm_item.152.name	Medali Perunggu
+cstm_item.153.name	Celemek Bayi Miku
+cstm_item.154.name	Celemek Bayi Rin
+cstm_item.155.name	Celemek Bayi Len
+cstm_item.156.name	Celemek Bayi Luka
+cstm_item.157.name	Celemek Bayi Kaito
+cstm_item.158.name	Celemek Bayi Meiko
+cstm_item.159.name	Hati yang Patah
+cstm_item.160.name	Sayap Mekanis
+cstm_item.161.name	Tombol Merah Besar
+cstm_item.162.name	Ekor Anjing
+cstm_item.163.name	Tas Sekolah
+cstm_item.164.name	Kucing Bergelantungan
+cstm_item.165.name	Ekor Dinosaurus
+cstm_item.166.name	Ekor Nekomata
+cstm_item.167.name	Sembilan Ekor Rubah
+cstm_skin.0.name	Skin Default
+cstm_skin.1.name	Skin Emas
+cstm_skin.2.name	Skin Platina
+cstm_skin.3.name	Miku (Konsep)
+cstm_skin.4.name	Rin (Konsep)
+cstm_skin.5.name	Len (Konsep)
+cstm_skin.6.name	Luka (Konsep)
+cstm_skin.7.name	Kaito (Konsep)
+cstm_skin.8.name	Meiko (Konsep)
+cstm_skin.9.name	All Stars (Musik Pelangi)
+cstm_skin.10.name	Brigade Mikudayo
+cstm_skin.11.name	Mikunano (Bunga)
+cstm_skin.12.name	Visual Utama (A)
+cstm_skin.13.name	Visual Utama (B)
+cstm_skin.14.name	Kenangan Musim Panas (Cokelat)
+cstm_skin.15.name	Jubah Kucing (Garis-Garis)
+cstm_skin.16.name	Miku & Kucing
+cstm_skin.17.name	Rin (Merah & Hitam)
+cstm_skin.18.name	Len (Pelangi)
+cstm_skin.19.name	Rin (Kuda-Kuda Bangau)
+cstm_skin.20.name	Len (Kuda-Kuda Harimau)
+cstm_skin.21.name	Innocent & Amour (Mawar)
+cstm_skin.22.name	Luka (Bunga)
+cstm_skin.23.name	All Stars (Musik)
+cstm_skin.24.name	Requiem (Mawar Merah)
+cstm_skin.26.name	Pierretta (Sirkus)
 room.18032	Cyberpod (Miku)
 room.18090	Cyberpod (Rin)
 room.18147	Cyberpod (Len)

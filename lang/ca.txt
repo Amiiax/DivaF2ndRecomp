@@ -2,7 +2,6 @@
 # One line per string: game string id, a tab, the text. "\n" is a new line.
 # Song names, lyrics and character names are left to the game.
 # "name": as listed in the F1 menu. "menu.<English>": the F1 menu itself. "button.<English>": the pictures of tools/make_buttons.py.
-# Skins (gm_customize_skin_tbl.farc).
 name	Català
 100000	Juga al joc de ritme.
 100001	Passa una estona a l'habitació del personatge.
@@ -2463,6 +2462,320 @@ button.NAME	NOM
 button.DIFF	NIVELL
 button.CLEARS	SUPERADES
 button.Favorites	Preferides
+module.2.name	Cel profund
+module.3.name	Papallona violeta
+module.5.name	Noia de laboratori
+module.8.name	Àngel fosc
+module.9.name	Records d'estiu
+module.10.name	Maragda
+module.11.name	Solitud
+module.12.name	Deessa sagrada
+module.13.name	Estil FOnewearl
+module.14.name	Capa de gatet
+module.15.name	Agitació
+module.16.name	Veu estel·lar
+module.17.name	Batec
+module.18.name	Pensament
+module.19.name	Racing Miku 2012
+module.20.name	Tirana de la fàbrica
+module.22.name	Biquini de topos
+module.23.name	Banyador
+module.24.name	Yukata
+module.25.name	Miku corredora
+module.26.name	Noia del llaç
+module.29.name	Malenconia
+module.30.name	Transmissor
+module.33.name	Biquini de ratlles
+module.34.name	Banyador escolar
+module.35.name	Yukata
+module.36.name	Aprenenta de maga
+module.37.name	Energia amb estil R
+module.38.name	Uniforme tradicional
+module.41.name	Focs artificials
+module.42.name	Receptor
+module.44.name	Grua
+module.46.name	Banyador curt
+module.47.name	Yukata
+module.48.name	Energia amb estil L
+module.49.name	Consell estudiantil
+module.50.name	Operadora de Border Break
+module.52.name	Lleuger i informal
+module.53.name	Blanc etern
+module.55.name	Robí
+module.56.name	Biquini de platja
+module.57.name	Banyador de competició
+module.58.name	Yukata
+module.59.name	Nimfa del bosc
+module.60.name	Abella reina
+module.61.name	Després de classe
+module.64.name	Culpable
+module.66.name	Banyador de mitja cama
+module.67.name	Yukata
+module.68.name	Geni
+module.69.name	Uniforme★Dessuadora
+module.71.name	Cristall blau
+module.72.name	Nadal vermell
+module.73.name	Pareo llarg
+module.74.name	Waterpolo
+module.75.name	Yukata
+module.76.name	Xiulet
+module.77.name	Graduada
+module.79.name	= alt.
+module.80.name	General alt.
+module.81.name	Primera sakura: flor
+module.82.name	Segona sakura: papallona
+module.83.name	Segona sakura: ventalls
+module.84.name	Tercera sakura: auró
+module.85.name	Sakura zero: camèlia
+module.86.name	Sakura zero: neu blava
+module.88.name	Tisores
+module.89.name	Murri
+module.90.name	Fan núm. 1 de Rin
+module.91.name	Segona sakura: papallona alt.
+module.92.name	Fan núm. 2 de Rin
+module.95.name	Snow Miku 2013 alt.
+module.96.name	Estil futurista
+module.97.name	Gatet
+module.98.name	Maga
+module.99.name	Caputxeta Vermella
+module.100.name	Estil de passeig
+module.101.name	Hatsune Miku: papallona
+module.102.name	Caçadora de cors
+module.103.name	Dualitat
+module.104.name	Vestit blanc
+module.105.name	Vestit antic
+module.106.name	Caramel de colors
+module.107.name	Escola
+module.108.name	Òrbita
+module.109.name	Gòtic
+module.111.name	Dimonis i morts
+module.115.name	Suprem
+module.116.name	Meteorit
+module.121.name	Penediment
+module.122.name	Marioneta alt.
+module.123.name	Sirena
+module.124.name	Papallona de lluna
+module.126.name	Mentidera
+module.130.name	Línies de colors
+module.131.name	Flor de taronger
+module.133.name	Rosa Bianca alt.
+module.134.name	Marioneta
+module.135.name	Pastel vaporós
+module.136.name	Chat Noir alt.
+module.138.name	Gerd
+module.139.name	Gerd (guineu)
+module.143.name	Gira-sol
+module.144.name	Farsant
+module.146.name	Vestit de fada
+module.147.name	Punk
+module.149.name	Indigo (guineu)
+module.150.name	Xandall escolar
+module.151.name	Estranyament fosc
+module.154.name	Rosa amb espines
+module.156.name	Vora blanca
+module.157.name	Megurine Luka: flor
+module.159.name	Bruixeta
+module.160.name	Cibernació
+module.163.name	Reclutadora
+module.164.name	Successora
+module.165.name	Temptació
+module.167.name	Gat cibernètic
+module.169.name	Violeta
+module.170.name	Americana blanca
+module.174.name	Rosa Blue alt.
+module.175.name	Vacances
+module.176.name	Abric flonjo
+module.178.name	Escarlata
+module.180.name	Nostàlgia Taisho
+module.181.name	Flamejant
+module.182.name	Llaços marins
+module.183.name	Temptació alt.
+cstm_item.0.name	Ulleres sense muntura (plata)
+cstm_item.1.name	Ulleres sense muntura (vermelles)
+cstm_item.2.name	Ulleres de mitja muntura (plata)
+cstm_item.3.name	Ulleres de mitja muntura (marrons)
+cstm_item.4.name	Ulleres de pasta (taronja)
+cstm_item.5.name	Ulleres de pasta (negres)
+cstm_item.6.name	Ulleres de muntura inferior (blaves)
+cstm_item.7.name	Ulleres de muntura inferior (rosa)
+cstm_item.8.name	Ulleres d'espiral
+cstm_item.9.name	Ulleres punxegudes (negres)
+cstm_item.10.name	Ulleres punxegudes (vermelles)
+cstm_item.11.name	Ulleres de sol
+cstm_item.12.name	Ulleres protectores
+cstm_item.13.name	Visera cibernètica
+cstm_item.15.name	Antifaç per dormir
+cstm_item.16.name	Antifaç per dormir (anime)
+cstm_item.17.name	Pegat (negre)
+cstm_item.18.name	Pegat (verd)
+cstm_item.19.name	Pegat (groc)
+cstm_item.20.name	Pegat (taronja)
+cstm_item.21.name	Pegat (rosa)
+cstm_item.22.name	Pegat (blau)
+cstm_item.23.name	Pegat (vermell)
+cstm_item.24.name	Pegat (blanc)
+cstm_item.25.name	Màscara d'òpera xinesa (blava)
+cstm_item.26.name	Màscara d'òpera xinesa (vermella)
+cstm_item.27.name	Màscara de papallona
+cstm_item.28.name	Màscara de ball
+cstm_item.29.name	Màscara de fantasma
+cstm_item.30.name	Màscara de gas
+cstm_item.31.name	Màscara de no (dimoni)
+cstm_item.32.name	Màscara de no (dona)
+cstm_item.33.name	Màscara de no (vell)
+cstm_item.34.name	Mascareta
+cstm_item.35.name	Mascareta (amb llengua)
+cstm_item.36.name	Mascareta (ω)
+cstm_item.37.name	Mascareta (ε)
+cstm_item.38.name	Bigotis de gat
+cstm_item.39.name	Aurèola
+cstm_item.40.name	Pollets
+cstm_item.41.name	Còfia d'infermera
+cstm_item.42.name	Diadema de minyona
+cstm_item.43.name	Orelles de gat (negres)
+cstm_item.44.name	Orelles de gat (blanques)
+cstm_item.45.name	Orelles de gat (taronja)
+cstm_item.46.name	Orelles de conill (negres)
+cstm_item.47.name	Orelles de conill (blanques)
+cstm_item.48.name	Orelles de conill (rosa)
+cstm_item.49.name	Banya d'oni
+cstm_item.50.name	Banyes de dimoni
+cstm_item.51.name	Floc rebel (verd)
+cstm_item.52.name	Floc rebel (groc D)
+cstm_item.53.name	Floc rebel (groc E)
+cstm_item.54.name	Floc rebel (rosa)
+cstm_item.55.name	Floc rebel (blau)
+cstm_item.56.name	Floc rebel (marró)
+cstm_item.57.name	Corbatí (daurat)
+cstm_item.58.name	Corbatí (negre)
+cstm_item.59.name	Corbatí (vermell)
+cstm_item.60.name	Llaç (blau)
+cstm_item.61.name	Llaç (groc)
+cstm_item.62.name	Llaç (rosa)
+cstm_item.63.name	Cascavell (daurat)
+cstm_item.64.name	Cascavell (platejat)
+cstm_item.65.name	Ales de llum
+cstm_item.66.name	Ales d'àngel
+cstm_item.67.name	Ales de papallona
+cstm_item.68.name	Ales de dimoni
+cstm_item.69.name	Osset de peluix
+cstm_item.70.name	Motxilla
+cstm_item.71.name	Sarró
+cstm_item.72.name	Cartera escolar (negra)
+cstm_item.73.name	Cartera escolar (vermella)
+cstm_item.74.name	Propulsor dorsal
+cstm_item.75.name	Cua de gat (negra)
+cstm_item.76.name	Cua de gat (blanca)
+cstm_item.77.name	Cua de gat (ratllada)
+cstm_item.78.name	Cua de conill (negra)
+cstm_item.79.name	Cua de conill (blanca)
+cstm_item.80.name	Cua de conill (rosa)
+cstm_item.81.name	Cua de guineu
+cstm_item.82.name	Cua de dimoni
+cstm_item.83.name	Gorra de Puyo vermell
+cstm_item.84.name	Passador de Puyo verd
+cstm_item.85.name	Clau de corda
+cstm_item.86.name	Corona d'or
+cstm_item.87.name	Corona de platí
+cstm_item.88.name	Ulleres elegants (indi)
+cstm_item.89.name	Ulleres elegants (liles)
+cstm_item.90.name	Ulleres rodones (plata)
+cstm_item.91.name	Ulleres rodones (marrons)
+cstm_item.96.name	Antifaç per dormir (còmic)
+cstm_item.97.name	Ulleres de sol elegants
+cstm_item.98.name	Ulleres de natació
+cstm_item.99.name	Ulleres de broma
+cstm_item.100.name	Nas de pallasso
+cstm_item.101.name	Màscara de guineu
+cstm_item.102.name	Minibarret de copa
+cstm_item.103.name	Barret de xef
+cstm_item.106.name	Insígnia
+cstm_item.107.name	Etiqueta de Miku
+cstm_item.108.name	Etiqueta de Rin
+cstm_item.109.name	Etiqueta de Len
+cstm_item.110.name	Etiqueta de Luka
+cstm_item.111.name	Etiqueta de Kaito
+cstm_item.112.name	Etiqueta de Meiko
+cstm_item.113.name	Motxilla amb pòsters
+cstm_item.114.name	Cartera amb flauta (negra)
+cstm_item.115.name	Cartera amb flauta (vermella)
+cstm_item.117.name	Bigoti postís
+cstm_item.118.name	Tira de censura
+cstm_item.119.name	Ulleres PD-001
+cstm_item.120.name	Ulleres PD-002 (muntura inferior)
+cstm_item.121.name	Màscara d'ulls
+cstm_item.122.name	Bec
+cstm_item.123.name	Mitja màscara
+cstm_item.124.name	Ulleres gegants
+cstm_item.125.name	Màscara de soldador
+cstm_item.126.name	Mocador de fantasma
+cstm_item.127.name	Orelles de gos
+cstm_item.128.name	Antena parabòlica
+cstm_item.130.name	Traient fum
+cstm_item.131.name	Gotes de suor (dreta)
+cstm_item.132.name	Gotes de suor (esquerra)
+cstm_item.133.name	Cor sobre el cap
+cstm_item.134.name	Niu d'ocell
+cstm_item.135.name	Ales de dimoni (cap)
+cstm_item.136.name	Barret de festa (vermell)
+cstm_item.137.name	Barret de festa (blau)
+cstm_item.138.name	Barret de festa (groc)
+cstm_item.139.name	Tauró blanc
+cstm_item.140.name	Cap de carbassa
+cstm_item.141.name	Banyes de moltó
+cstm_item.142.name	Cap de ninot de neu
+cstm_item.143.name	Cap de ninot de neu somrient
+cstm_item.144.name	Llum de temporitzador (verd)
+cstm_item.145.name	Llum de temporitzador (vermell)
+cstm_item.146.name	Harmònica
+cstm_item.147.name	Coll postís
+cstm_item.148.name	Insígnia de principiant
+cstm_item.149.name	Cor
+cstm_item.150.name	Medalla d'or
+cstm_item.151.name	Medalla de plata
+cstm_item.152.name	Medalla de bronze
+cstm_item.153.name	Pitet de Miku
+cstm_item.154.name	Pitet de Rin
+cstm_item.155.name	Pitet de Len
+cstm_item.156.name	Pitet de Luka
+cstm_item.157.name	Pitet de Kaito
+cstm_item.158.name	Pitet de Meiko
+cstm_item.159.name	Cor trencat
+cstm_item.160.name	Ales mecàniques
+cstm_item.161.name	Gran botó vermell
+cstm_item.162.name	Cua de gos
+cstm_item.163.name	Bossa d'escola
+cstm_item.164.name	Gat penjat
+cstm_item.165.name	Cua de dinosaure
+cstm_item.166.name	Cues de nekomata
+cstm_item.167.name	Nou cues de guineu
+cstm_skin.0.name	Skin per defecte
+cstm_skin.1.name	Skin daurat
+cstm_skin.2.name	Skin de platí
+cstm_skin.3.name	Miku (concepte)
+cstm_skin.4.name	Rin (concepte)
+cstm_skin.5.name	Len (concepte)
+cstm_skin.6.name	Luka (concepte)
+cstm_skin.7.name	Kaito (concepte)
+cstm_skin.8.name	Meiko (concepte)
+cstm_skin.9.name	All Stars (música arc de Sant Martí)
+cstm_skin.10.name	Brigada Mikudayo
+cstm_skin.11.name	Mikunano (flors)
+cstm_skin.12.name	Imatge principal (A)
+cstm_skin.13.name	Imatge principal (B)
+cstm_skin.14.name	Records d'estiu (marró)
+cstm_skin.15.name	Capa de gatet (ratlles)
+cstm_skin.16.name	Miku amb gats
+cstm_skin.17.name	Rin (vermell i negre)
+cstm_skin.18.name	Len (arc de Sant Martí)
+cstm_skin.19.name	Rin (postura de la grua)
+cstm_skin.20.name	Len (postura del tigre)
+cstm_skin.21.name	Innocent i Amour (rosa)
+cstm_skin.22.name	Luka (flors)
+cstm_skin.23.name	All Stars (música)
+cstm_skin.24.name	Requiem (roses vermelles)
+cstm_skin.25.name	Meiko (altaveu)
+cstm_skin.26.name	Pierretta (circ)
 room.18032	Cyberpod (Miku)
 room.18090	Cyberpod (Rin)
 room.18147	Cyberpod (Len)

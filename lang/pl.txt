@@ -2,9 +2,8 @@
 # One line per string: game string id, a tab, the text. "\n" is a new line.
 # Song names, lyrics and character names are left to the game.
 # "name": as listed in the F1 menu. "menu.<English>": the F1 menu itself. "button.<English>": the pictures of tools/make_buttons.py.
-# Skins (gm_customize_skin_tbl.farc).
 name	Polski
-letters	ĄąĆćĘęŁłńŚśŹźŻż
+letters	ĄąĆćĘęŁłńōŚśŹźŻż
 100000	Zagraj w grę rytmiczną.
 100001	Spędź czas w pokoju postaci.
 100002	Kupuj moduły i przedmioty.
@@ -2465,6 +2464,327 @@ button.NAME	NAZWA
 button.DIFF	POZIOM
 button.CLEARS	UKOŃCZONE
 button.Favorites	Ulubione
+module.2.name	Głębokie niebo
+module.3.name	Fioletowy motyl
+module.5.name	Laborantka
+module.7.name	Niewinność
+module.8.name	Mroczny anioł
+module.9.name	Letnie wspomnienia
+module.10.name	Szmaragd
+module.11.name	Samotność
+module.12.name	Święta bogini
+module.13.name	Styl FOnewearl
+module.14.name	Kocia pelerynka
+module.15.name	Agitacja
+module.16.name	Gwiezdny głos
+module.17.name	Bicie serca
+module.18.name	Bratek
+module.19.name	Racing Miku 2012
+module.20.name	Tyranka fabryki
+module.22.name	Bikini w kropki
+module.23.name	Strój kąpielowy
+module.24.name	Yukata
+module.25.name	Miku biegaczka
+module.26.name	Dziewczyna z kokardą
+module.29.name	Melancholia
+module.30.name	Nadajnik
+module.33.name	Bikini w paski
+module.34.name	Szkolny strój kąpielowy
+module.35.name	Yukata
+module.36.name	Uczennica czarodzieja
+module.37.name	Stylowa energia R
+module.38.name	Tradycyjny mundurek
+module.41.name	Fajerwerki
+module.42.name	Odbiornik
+module.44.name	Żuraw
+module.46.name	Szorty kąpielowe
+module.47.name	Yukata
+module.48.name	Stylowa energia L
+module.49.name	Samorząd uczniowski
+module.50.name	Operatorka Border Break
+module.52.name	Lekko i na luzie
+module.53.name	Wieczna biel
+module.55.name	Rubin
+module.56.name	Bikini plażowe
+module.57.name	Strój wyścigowy
+module.58.name	Yukata
+module.59.name	Leśna nimfa
+module.60.name	Królowa pszczół
+module.61.name	Po lekcjach
+module.64.name	Winny
+module.65.name	Generał
+module.66.name	Kąpielówki do kolan
+module.67.name	Yukata
+module.68.name	Geniusz
+module.69.name	Mundurek★Bluza
+module.71.name	Błękitny kryształ
+module.72.name	Czerwone święta
+module.73.name	Długie pareo
+module.74.name	Piłka wodna
+module.75.name	Yukata
+module.76.name	Gwizdek
+module.77.name	Absolwentka
+module.79.name	= alt.
+module.80.name	Generał alt.
+module.81.name	Pierwsza sakura: kwiat
+module.82.name	Druga sakura: motyl
+module.83.name	Druga sakura: taniec wachlarzy
+module.84.name	Trzecia sakura: klon
+module.85.name	Zerowa sakura: kamelia
+module.86.name	Zerowa sakura: błękitny śnieg
+module.88.name	Nożyczki
+module.89.name	Psotnik
+module.90.name	Fan Rin nr 1
+module.91.name	Druga sakura: motyl alt.
+module.92.name	Fan Rin nr 2
+module.95.name	Snow Miku 2013 alt.
+module.96.name	Styl przyszłości
+module.97.name	Kotek
+module.98.name	Magik
+module.99.name	Czerwony Kapturek
+module.100.name	Na spacer
+module.101.name	Hatsune Miku: motyl
+module.102.name	Łowczyni serc
+module.103.name	Rozdarcie
+module.104.name	Biała sukienka
+module.105.name	Suknia vintage
+module.106.name	Kolorowy cukierek
+module.107.name	Szkoła
+module.108.name	Orbita
+module.109.name	Gotyk
+module.110.name	Naturalnie
+module.111.name	Demony i umarli
+module.113.name	Szlachetny
+module.115.name	Najwyższy
+module.116.name	Meteoryt
+module.117.name	Wymiar
+module.121.name	Żal
+module.122.name	Marionetka alt.
+module.123.name	Syrena
+module.124.name	Księżycowy motyl
+module.126.name	Kłamczucha
+module.130.name	Tęczowe linie
+module.131.name	Kwiat pomarańczy
+module.133.name	Rosa Bianca alt.
+module.134.name	Marionetka
+module.135.name	Puszyste pastele
+module.136.name	Chat Noir alt.
+module.138.name	Malina
+module.139.name	Malina (lis)
+module.143.name	Słonecznik
+module.144.name	Oszust
+module.146.name	Sukienka wróżki
+module.147.name	W stylu punk
+module.149.name	Indigo (lis)
+module.150.name	Szkolny dres
+module.151.name	Dziwnie mroczny
+module.154.name	Kolczasta róża
+module.156.name	Biały brzeg
+module.157.name	Megurine Luka: kwiat
+module.159.name	Mała czarownica
+module.160.name	Cybernaród
+module.163.name	Rekruterka
+module.164.name	Następczyni
+module.165.name	Pokusa
+module.166.name	Kwiecisty
+module.167.name	Cyberkot
+module.169.name	Fiołek
+module.170.name	Biała marynarka
+module.174.name	Rosa Blue alt.
+module.175.name	Wakacje
+module.176.name	Puszysty płaszcz
+module.178.name	Szkarłat
+module.180.name	Nostalgia Taisho
+module.181.name	Płomienny
+module.182.name	Morskie wstążki
+module.183.name	Pokusa alt.
+cstm_item.0.name	Okulary bez oprawek (srebrne)
+cstm_item.1.name	Okulary bez oprawek (czerwone)
+cstm_item.2.name	Okulary z półramką (srebrne)
+cstm_item.3.name	Okulary z półramką (brązowe)
+cstm_item.4.name	Okulary w oprawkach (pomar.)
+cstm_item.5.name	Okulary w oprawkach (czarne)
+cstm_item.6.name	Okulary z dolną ramką (niebieskie)
+cstm_item.7.name	Okulary z dolną ramką (różowe)
+cstm_item.8.name	Okulary w spiralki
+cstm_item.9.name	Okulary szpiczaste (czarne)
+cstm_item.10.name	Okulary szpiczaste (czerwone)
+cstm_item.11.name	Okulary przeciwsłoneczne
+cstm_item.12.name	Gogle
+cstm_item.13.name	Cyberwizjer
+cstm_item.14.name	Monokl
+cstm_item.15.name	Opaska do spania
+cstm_item.16.name	Opaska do spania (anime)
+cstm_item.17.name	Przepaska na oko (czarna)
+cstm_item.18.name	Przepaska na oko (zielona)
+cstm_item.19.name	Przepaska na oko (żółta)
+cstm_item.20.name	Przepaska na oko (pomarańczowa)
+cstm_item.21.name	Przepaska na oko (różowa)
+cstm_item.22.name	Przepaska na oko (niebieska)
+cstm_item.23.name	Przepaska na oko (czerwona)
+cstm_item.24.name	Przepaska na oko (biała)
+cstm_item.25.name	Maska opery chińskiej (nieb.)
+cstm_item.26.name	Maska opery chińskiej (czerw.)
+cstm_item.27.name	Maska motyla
+cstm_item.28.name	Maska balowa
+cstm_item.29.name	Maska upiora
+cstm_item.30.name	Maska gazowa
+cstm_item.31.name	Maska nō (demon)
+cstm_item.32.name	Maska nō (kobieta)
+cstm_item.33.name	Maska nō (starzec)
+cstm_item.34.name	Maseczka
+cstm_item.35.name	Maseczka (z językiem)
+cstm_item.36.name	Maseczka (ω)
+cstm_item.37.name	Maseczka (ε)
+cstm_item.38.name	Kocie wąsy
+cstm_item.39.name	Aureola
+cstm_item.40.name	Kurczątka
+cstm_item.41.name	Czepek pielęgniarki
+cstm_item.42.name	Opaska pokojówki
+cstm_item.43.name	Kocie uszy (czarne)
+cstm_item.44.name	Kocie uszy (białe)
+cstm_item.45.name	Kocie uszy (pomarańczowe)
+cstm_item.46.name	Królicze uszy (czarne)
+cstm_item.47.name	Królicze uszy (białe)
+cstm_item.48.name	Królicze uszy (różowe)
+cstm_item.49.name	Róg oni
+cstm_item.50.name	Diabelskie rogi
+cstm_item.51.name	Sterczący kosmyk (zielony)
+cstm_item.52.name	Sterczący kosmyk (żółty P)
+cstm_item.53.name	Sterczący kosmyk (żółty L)
+cstm_item.54.name	Sterczący kosmyk (różowy)
+cstm_item.55.name	Sterczący kosmyk (nieb.)
+cstm_item.56.name	Sterczący kosmyk (brązowy)
+cstm_item.57.name	Muszka (złota)
+cstm_item.58.name	Muszka (czarna)
+cstm_item.59.name	Muszka (czerwona)
+cstm_item.60.name	Kokarda (niebieska)
+cstm_item.61.name	Kokarda (żółta)
+cstm_item.62.name	Kokarda (różowa)
+cstm_item.63.name	Dzwoneczek (złoty)
+cstm_item.64.name	Dzwoneczek (srebrny)
+cstm_item.65.name	Skrzydła światła
+cstm_item.66.name	Anielskie skrzydła
+cstm_item.67.name	Skrzydła motyla
+cstm_item.68.name	Diabelskie skrzydła
+cstm_item.69.name	Pluszowy miś
+cstm_item.70.name	Plecak
+cstm_item.71.name	Worek na plecy
+cstm_item.72.name	Tornister (czarny)
+cstm_item.73.name	Tornister (czerwony)
+cstm_item.74.name	Plecak odrzutowy
+cstm_item.75.name	Koci ogon (czarny)
+cstm_item.76.name	Koci ogon (biały)
+cstm_item.77.name	Koci ogon (pręgowany)
+cstm_item.78.name	Króliczy ogonek (czarny)
+cstm_item.79.name	Króliczy ogonek (biały)
+cstm_item.80.name	Króliczy ogonek (różowy)
+cstm_item.81.name	Lisi ogon
+cstm_item.82.name	Diabelski ogon
+cstm_item.83.name	Czapka czerwony Puyo
+cstm_item.84.name	Spinka zielony Puyo
+cstm_item.85.name	Kluczyk do nakręcania
+cstm_item.86.name	Złota korona
+cstm_item.87.name	Platynowa korona
+cstm_item.88.name	Stylowe okulary (indygo)
+cstm_item.89.name	Stylowe okulary (fioletowe)
+cstm_item.90.name	Okrągłe okulary (srebrne)
+cstm_item.91.name	Okrągłe okulary (brązowe)
+cstm_item.96.name	Opaska do spania (komiks)
+cstm_item.97.name	Stylowe okulary przeciwsłoneczne
+cstm_item.98.name	Okularki pływackie
+cstm_item.99.name	Śmieszne okulary
+cstm_item.100.name	Nos klauna
+cstm_item.101.name	Maska lisa
+cstm_item.102.name	Mały cylinder
+cstm_item.103.name	Czapka kucharska
+cstm_item.106.name	Odznaka
+cstm_item.107.name	Identyfikator: Miku
+cstm_item.108.name	Identyfikator: Rin
+cstm_item.109.name	Identyfikator: Len
+cstm_item.110.name	Identyfikator: Luka
+cstm_item.111.name	Identyfikator: Kaito
+cstm_item.112.name	Identyfikator: Meiko
+cstm_item.113.name	Plecak z plakatami
+cstm_item.114.name	Tornister z fletem (czarny)
+cstm_item.115.name	Tornister z fletem (czerwony)
+cstm_item.117.name	Sztuczne wąsy
+cstm_item.118.name	Pasek cenzury
+cstm_item.119.name	Okulary PD-001
+cstm_item.120.name	Okulary PD-002 z dolną ramką
+cstm_item.121.name	Maska na oczy
+cstm_item.122.name	Dziób
+cstm_item.123.name	Półmaska
+cstm_item.124.name	Za duże okulary
+cstm_item.125.name	Maska spawalnicza
+cstm_item.126.name	Opaska ducha
+cstm_item.127.name	Psie uszy
+cstm_item.128.name	Antena satelitarna
+cstm_item.130.name	Wściekłość
+cstm_item.131.name	Krople potu (prawa)
+cstm_item.132.name	Krople potu (lewa)
+cstm_item.133.name	Serce nad głową
+cstm_item.134.name	Ptasie gniazdo
+cstm_item.135.name	Diabelskie skrzydła (głowa)
+cstm_item.136.name	Czapeczka (czerwona)
+cstm_item.137.name	Czapeczka (niebieska)
+cstm_item.138.name	Czapeczka (żółta)
+cstm_item.139.name	Żarłacz biały
+cstm_item.140.name	Głowa z dyni
+cstm_item.141.name	Baranie rogi
+cstm_item.142.name	Głowa bałwana
+cstm_item.143.name	Głowa uśmiechniętego bałwana
+cstm_item.144.name	Światło minutnika (zielone)
+cstm_item.145.name	Światło minutnika (czerwone)
+cstm_item.146.name	Harmonijka
+cstm_item.147.name	Doczepiany kołnierzyk
+cstm_item.148.name	Odznaka nowicjusza
+cstm_item.149.name	Serce
+cstm_item.150.name	Złoty medal
+cstm_item.151.name	Srebrny medal
+cstm_item.152.name	Brązowy medal
+cstm_item.153.name	Śliniak: Miku
+cstm_item.154.name	Śliniak: Rin
+cstm_item.155.name	Śliniak: Len
+cstm_item.156.name	Śliniak: Luka
+cstm_item.157.name	Śliniak: Kaito
+cstm_item.158.name	Śliniak: Meiko
+cstm_item.159.name	Złamane serce
+cstm_item.160.name	Mechaniczne skrzydła
+cstm_item.161.name	Wielki czerwony guzik
+cstm_item.162.name	Psi ogon
+cstm_item.163.name	Torba szkolna
+cstm_item.164.name	Zwisający kot
+cstm_item.165.name	Ogon dinozaura
+cstm_item.166.name	Ogony nekomaty
+cstm_item.167.name	Dziewięć lisich ogonów
+cstm_skin.0.name	Skórka domyślna
+cstm_skin.1.name	Złota skórka
+cstm_skin.2.name	Platynowa skórka
+cstm_skin.3.name	Miku (koncept)
+cstm_skin.4.name	Rin (koncept)
+cstm_skin.5.name	Len (koncept)
+cstm_skin.6.name	Luka (koncept)
+cstm_skin.7.name	Kaito (koncept)
+cstm_skin.8.name	Meiko (koncept)
+cstm_skin.9.name	All Stars (tęczowa muzyka)
+cstm_skin.10.name	Brygada Mikudayo
+cstm_skin.11.name	Mikunano (kwiaty)
+cstm_skin.12.name	Główna grafika (A)
+cstm_skin.13.name	Główna grafika (B)
+cstm_skin.14.name	Letnie wspomnienia (brąz)
+cstm_skin.15.name	Kocia pelerynka (paski)
+cstm_skin.16.name	Miku z kotami
+cstm_skin.17.name	Rin (czerwień i czerń)
+cstm_skin.18.name	Len (tęcza)
+cstm_skin.19.name	Rin (postawa żurawia)
+cstm_skin.20.name	Len (postawa tygrysa)
+cstm_skin.21.name	Innocent i Amour (róża)
+cstm_skin.22.name	Luka (kwiaty)
+cstm_skin.23.name	All Stars (muzyka)
+cstm_skin.24.name	Requiem (czerwone róże)
+cstm_skin.25.name	Meiko (głośnik)
+cstm_skin.26.name	Pierretta (cyrk)
 room.18032	Cyberpod (Miku)
 room.18090	Cyberpod (Rin)
 room.18147	Cyberpod (Len)

@@ -2462,6 +2462,320 @@ button.NAME	NAAM
 button.DIFF	NIVEAU
 button.CLEARS	GEHAALD
 button.Favorites	Favorieten
+module.2.name	Diepe hemel
+module.3.name	Paarse vlinder
+module.5.name	Labmeisje
+module.7.name	Onschuld
+module.8.name	Duistere engel
+module.9.name	Zomerherinneringen
+module.10.name	Smaragd
+module.11.name	Eenzaamheid
+module.12.name	Heilige godin
+module.13.name	FOnewearl-stijl
+module.14.name	Kattencape
+module.15.name	Agitatie
+module.16.name	Sterrenstem
+module.17.name	Hartslag
+module.18.name	Viooltje
+module.19.name	Racing Miku 2012
+module.20.name	Fabriekstiran
+module.22.name	Bikini met stippen
+module.23.name	Badpak
+module.24.name	Yukata
+module.25.name	Hardlopende Miku
+module.26.name	Lintenmeisje
+module.29.name	Melancholie
+module.30.name	Zender
+module.33.name	Gestreepte bikini
+module.34.name	Schoolbadpak
+module.35.name	Yukata
+module.36.name	Leerling-tovenaar
+module.37.name	Stijlvolle energie R
+module.38.name	Klassiek schooluniform
+module.41.name	Vuurwerk
+module.42.name	Ontvanger
+module.44.name	Kraanvogel
+module.46.name	Zwembroek
+module.47.name	Yukata
+module.48.name	Stijlvolle energie L
+module.49.name	Leerlingenraad
+module.50.name	Border Break-operator
+module.52.name	Lekker casual
+module.53.name	Eeuwig wit
+module.55.name	Robijn
+module.56.name	Strandbikini
+module.57.name	Wedstrijdbadpak
+module.58.name	Yukata
+module.59.name	Bosnimf
+module.60.name	Bijenkoningin
+module.61.name	Na schooltijd
+module.64.name	Schuldig
+module.65.name	Generaal
+module.66.name	Halflange zwembroek
+module.67.name	Yukata
+module.68.name	Genie
+module.69.name	Schooluniform★Hoodie
+module.71.name	Blauw kristal
+module.72.name	Rode kerst
+module.73.name	Lange pareo
+module.74.name	Waterpolo
+module.75.name	Yukata
+module.76.name	Fluitje
+module.77.name	Afgestudeerde
+module.79.name	= alt.
+module.80.name	Generaal alt.
+module.81.name	Eerste sakura: bloesem
+module.82.name	Tweede sakura: vlinder
+module.83.name	Tweede sakura: waaierdans
+module.84.name	Derde sakura: esdoorn
+module.85.name	Nulde sakura: camelia
+module.86.name	Nulde sakura: blauwe sneeuw
+module.88.name	Schaar
+module.89.name	Bedrieger
+module.90.name	Rins fan nr. 1
+module.91.name	Tweede sakura: vlinder alt.
+module.92.name	Rins fan nr. 2
+module.95.name	Snow Miku 2013 alt.
+module.96.name	Futuristisch
+module.97.name	Poesje
+module.98.name	Goochelaar
+module.99.name	Roodkapje
+module.100.name	Wandeloutfit
+module.101.name	Hatsune Miku: vlinder
+module.102.name	Hartenjager
+module.103.name	Tweestrijd
+module.104.name	Witte jurk
+module.105.name	Vintagejurk
+module.106.name	Kleurig snoepje
+module.108.name	Omloopbaan
+module.110.name	Naturel
+module.111.name	Demonen en doden
+module.113.name	Edel
+module.115.name	Verheven
+module.116.name	Meteoriet
+module.117.name	Dimensionaal
+module.121.name	Spijt
+module.122.name	Marionet alt.
+module.123.name	Sirene
+module.124.name	Maanlichtvlinder
+module.126.name	Leugenaar
+module.130.name	Regenbooglijnen
+module.131.name	Oranjebloesem
+module.133.name	Rosa Bianca alt.
+module.134.name	Marionet
+module.135.name	Donzig pastel
+module.136.name	Chat Noir alt.
+module.138.name	Framboos
+module.139.name	Framboos (vos)
+module.143.name	Zonnebloem
+module.144.name	Bedrieglijk
+module.146.name	Feeënjurk
+module.147.name	Punk
+module.149.name	Indigo (vos)
+module.150.name	Schooltrainingspak
+module.151.name	Vreemd duister
+module.154.name	Doornroos
+module.156.name	Witte rand
+module.157.name	Megurine Luka: bloem
+module.159.name	Heksenmeisje
+module.160.name	Cybernatie
+module.164.name	Opvolger
+module.165.name	Verleiding
+module.166.name	Bloemig
+module.167.name	Cyberkat
+module.170.name	Witte blazer
+module.174.name	Rosa Blue alt.
+module.175.name	Vakantie
+module.176.name	Pluizige jas
+module.178.name	Scharlaken
+module.180.name	Taisho-nostalgie
+module.181.name	Laaiend
+module.182.name	Marinelinten
+module.183.name	Verleiding alt.
+cstm_item.0.name	Montuurloze bril (zilver)
+cstm_item.1.name	Montuurloze bril (rood)
+cstm_item.2.name	Halfrandbril (zilver)
+cstm_item.3.name	Halfrandbril (bruin)
+cstm_item.4.name	Bril met montuur (oranje)
+cstm_item.5.name	Bril met montuur (zwart)
+cstm_item.6.name	Onderrandbril (blauw)
+cstm_item.7.name	Onderrandbril (roze)
+cstm_item.8.name	Jampotglazen
+cstm_item.9.name	Puntbril (zwart)
+cstm_item.10.name	Puntbril (rood)
+cstm_item.11.name	Zonnebril
+cstm_item.12.name	Veiligheidsbril
+cstm_item.13.name	Cybervizier
+cstm_item.15.name	Slaapmasker
+cstm_item.16.name	Slaapmasker (anime)
+cstm_item.17.name	Zwart ooglapje
+cstm_item.18.name	Groen ooglapje
+cstm_item.19.name	Geel ooglapje
+cstm_item.20.name	Oranje ooglapje
+cstm_item.21.name	Roze ooglapje
+cstm_item.22.name	Blauw ooglapje
+cstm_item.23.name	Rood ooglapje
+cstm_item.24.name	Wit ooglapje
+cstm_item.25.name	Chinees operamasker (blauw)
+cstm_item.26.name	Chinees operamasker (rood)
+cstm_item.27.name	Vlindermasker
+cstm_item.28.name	Gemaskerd-balmasker
+cstm_item.29.name	Spookmasker
+cstm_item.30.name	Gasmasker
+cstm_item.31.name	No-masker (demon)
+cstm_item.32.name	No-masker (vrouw)
+cstm_item.33.name	No-masker (oude man)
+cstm_item.34.name	Mondkapje
+cstm_item.35.name	Mondkapje (met tong)
+cstm_item.36.name	Mondkapje (ω)
+cstm_item.37.name	Mondkapje (ε)
+cstm_item.38.name	Snorharen
+cstm_item.40.name	Kuikentjes
+cstm_item.41.name	Verpleegsterskapje
+cstm_item.42.name	Dienstmeisjeskapje
+cstm_item.43.name	Zwarte kattenoren
+cstm_item.44.name	Witte kattenoren
+cstm_item.45.name	Oranje kattenoren
+cstm_item.46.name	Zwarte konijnenoren
+cstm_item.47.name	Witte konijnenoren
+cstm_item.48.name	Roze konijnenoren
+cstm_item.49.name	Oni-hoorn
+cstm_item.50.name	Duivelshoorns
+cstm_item.51.name	Weerbarstige lok (groen)
+cstm_item.52.name	Weerbarstige lok (geel R)
+cstm_item.53.name	Weerbarstige lok (geel L)
+cstm_item.54.name	Weerbarstige lok (roze)
+cstm_item.55.name	Weerbarstige lok (blauw)
+cstm_item.56.name	Weerbarstige lok (bruin)
+cstm_item.57.name	Vlinderdas (goud)
+cstm_item.58.name	Vlinderdas (zwart)
+cstm_item.59.name	Vlinderdas (rood)
+cstm_item.60.name	Lint (blauw)
+cstm_item.61.name	Lint (geel)
+cstm_item.62.name	Lint (roze)
+cstm_item.63.name	Gouden belletje
+cstm_item.64.name	Zilveren belletje
+cstm_item.65.name	Lichtvleugels
+cstm_item.66.name	Engelenvleugels
+cstm_item.67.name	Vlindervleugels
+cstm_item.68.name	Duivelsvleugels
+cstm_item.69.name	Teddybeer
+cstm_item.70.name	Rugzak
+cstm_item.71.name	Knapzak
+cstm_item.72.name	Schooltas (zwart)
+cstm_item.73.name	Schooltas (rood)
+cstm_item.75.name	Kattenstaart (zwart)
+cstm_item.76.name	Kattenstaart (wit)
+cstm_item.77.name	Kattenstaart (gestreept)
+cstm_item.78.name	Konijnenstaart (zwart)
+cstm_item.79.name	Konijnenstaart (wit)
+cstm_item.80.name	Konijnenstaart (roze)
+cstm_item.81.name	Vossenstaart
+cstm_item.82.name	Duivelsstaart
+cstm_item.83.name	Rode Puyo-muts
+cstm_item.84.name	Groene Puyo-haarspeld
+cstm_item.85.name	Opwindsleutel
+cstm_item.86.name	Gouden kroon
+cstm_item.87.name	Platina kroon
+cstm_item.88.name	Chique bril (indigo)
+cstm_item.89.name	Chique bril (paars)
+cstm_item.90.name	Ronde bril (zilver)
+cstm_item.91.name	Ronde bril (bruin)
+cstm_item.96.name	Slaapmasker (strip)
+cstm_item.97.name	Chique zonnebril
+cstm_item.98.name	Zwembril
+cstm_item.99.name	Feestbril
+cstm_item.100.name	Clownsneus
+cstm_item.101.name	Vossenmasker
+cstm_item.102.name	Mini-hoge hoed
+cstm_item.103.name	Koksmuts
+cstm_item.106.name	Insigne
+cstm_item.107.name	Naamkaartje Miku
+cstm_item.108.name	Naamkaartje Rin
+cstm_item.109.name	Naamkaartje Len
+cstm_item.110.name	Naamkaartje Luka
+cstm_item.111.name	Naamkaartje Kaito
+cstm_item.112.name	Naamkaartje Meiko
+cstm_item.113.name	Rugzak met posters
+cstm_item.114.name	Schooltas met blokfluit (zwart)
+cstm_item.115.name	Schooltas met blokfluit (rood)
+cstm_item.117.name	Nepsnor
+cstm_item.118.name	Zwarte balk
+cstm_item.119.name	PD-001-bril
+cstm_item.120.name	PD-002-onderrandbril
+cstm_item.121.name	Oogmasker
+cstm_item.122.name	Snavel
+cstm_item.123.name	Halfmasker
+cstm_item.124.name	Veel te grote bril
+cstm_item.125.name	Lasmasker
+cstm_item.126.name	Spokenhoofdband
+cstm_item.127.name	Hondenoren
+cstm_item.128.name	Schotelantenne
+cstm_item.130.name	Stoom uit de oren
+cstm_item.131.name	Zweetdruppels (rechts)
+cstm_item.132.name	Zweetdruppels (links)
+cstm_item.133.name	Hart boven het hoofd
+cstm_item.134.name	Vogelnest
+cstm_item.135.name	Duivelsvleugels (hoofd)
+cstm_item.136.name	Feesthoed (rood)
+cstm_item.137.name	Feesthoed (blauw)
+cstm_item.138.name	Feesthoed (geel)
+cstm_item.139.name	Grote witte haai
+cstm_item.140.name	Pompoenhoofd
+cstm_item.141.name	Ramshoorns
+cstm_item.142.name	Sneeuwpophoofd
+cstm_item.143.name	Lachend sneeuwpophoofd
+cstm_item.144.name	Timerlampje (groen)
+cstm_item.145.name	Timerlampje (rood)
+cstm_item.146.name	Mondharmonica
+cstm_item.147.name	Losse kraag
+cstm_item.148.name	Beginnersbadge
+cstm_item.149.name	Hart
+cstm_item.150.name	Gouden medaille
+cstm_item.151.name	Zilveren medaille
+cstm_item.152.name	Bronzen medaille
+cstm_item.153.name	Slab Miku
+cstm_item.154.name	Slab Rin
+cstm_item.155.name	Slab Len
+cstm_item.156.name	Slab Luka
+cstm_item.157.name	Slab Kaito
+cstm_item.158.name	Slab Meiko
+cstm_item.159.name	Gebroken hart
+cstm_item.160.name	Mechanische vleugels
+cstm_item.161.name	Grote rode knop
+cstm_item.162.name	Hondenstaart
+cstm_item.163.name	Boekentas
+cstm_item.164.name	Bungelende kat
+cstm_item.165.name	Dinosaurusstaart
+cstm_item.166.name	Nekomata-staarten
+cstm_item.167.name	Negen vossenstaarten
+cstm_skin.0.name	Standaardskin
+cstm_skin.1.name	Gouden skin
+cstm_skin.2.name	Platina skin
+cstm_skin.3.name	Miku (concept)
+cstm_skin.4.name	Rin (concept)
+cstm_skin.5.name	Len (concept)
+cstm_skin.6.name	Luka (concept)
+cstm_skin.7.name	Kaito (concept)
+cstm_skin.8.name	Meiko (concept)
+cstm_skin.9.name	All Stars (regenboogmuziek)
+cstm_skin.10.name	Mikudayo-brigade
+cstm_skin.11.name	Mikunano (bloemen)
+cstm_skin.12.name	Hoofdillustratie (A)
+cstm_skin.13.name	Hoofdillustratie (B)
+cstm_skin.14.name	Zomerherinneringen (bruin)
+cstm_skin.15.name	Kattencape (strepen)
+cstm_skin.16.name	Miku met katten
+cstm_skin.17.name	Rin (rood en zwart)
+cstm_skin.18.name	Len (regenboog)
+cstm_skin.19.name	Rin (kraanvogelhouding)
+cstm_skin.20.name	Len (tijgerhouding)
+cstm_skin.21.name	Onschuld en Amour (roos)
+cstm_skin.22.name	Luka (bloemen)
+cstm_skin.23.name	All Stars (muziek)
+cstm_skin.24.name	Requiem (rode rozen)
+cstm_skin.25.name	Meiko (luidspreker)
+cstm_skin.26.name	Pierretta (circus)
 room.18032	Cyberpod (Miku)
 room.18090	Cyberpod (Rin)
 room.18147	Cyberpod (Len)

@@ -2,7 +2,6 @@
 # One line per string: game string id, a tab, the text. "\n" is a new line.
 # Song names, lyrics and character names are left to the game.
 # "name": as listed in the F1 menu. "menu.<English>": the F1 menu itself. "button.<English>": the pictures of tools/make_buttons.py.
-# Skins (gm_customize_skin_tbl.farc).
 name	Dansk
 100000	Spil rytmespillet.
 100001	Vær sammen med figuren i dens rum.
@@ -2463,6 +2462,323 @@ button.NAME	NAVN
 button.DIFF	NIVEAU
 button.CLEARS	KLARET
 button.Favorites	Favoritter
+module.2.name	Dyb himmel
+module.3.name	Violet sommerfugl
+module.5.name	Laboratoriepige
+module.7.name	Uskyld
+module.8.name	Mørk engel
+module.9.name	Sommerminder
+module.10.name	Smaragd
+module.11.name	Ensomhed
+module.12.name	Hellig gudinde
+module.13.name	FOnewearl-stil
+module.14.name	Kattekappe
+module.16.name	Stjernestemme
+module.17.name	Hjerteslag
+module.18.name	Stedmoderblomst
+module.19.name	Racing Miku 2012
+module.20.name	Fabrikstyran
+module.22.name	Prikket bikini
+module.23.name	Badedragt
+module.24.name	Yukata
+module.25.name	Løberen Miku
+module.26.name	Sløjfepige
+module.29.name	Melankoli
+module.30.name	Sender
+module.33.name	Stribet bikini
+module.34.name	Skolebadedragt
+module.35.name	Yukata
+module.36.name	Troldmandslærling
+module.37.name	Stilfuld energi R
+module.38.name	Klassisk skoleuniform
+module.41.name	Fyrværkeri
+module.42.name	Modtager
+module.44.name	Trane
+module.46.name	Badeshorts
+module.47.name	Yukata
+module.48.name	Stilfuld energi L
+module.49.name	Elevrådet
+module.50.name	Border Break-operatør
+module.52.name	Let og afslappet
+module.53.name	Evig hvid
+module.55.name	Rubin
+module.56.name	Strandbikini
+module.57.name	Konkurrencebadedragt
+module.58.name	Yukata
+module.59.name	Skovnymfe
+module.60.name	Bidronning
+module.61.name	Efter skole
+module.64.name	Skyldig
+module.66.name	Halvlange badebukser
+module.67.name	Yukata
+module.68.name	Geni
+module.69.name	Skoleuniform★Hættetrøje
+module.71.name	Blå krystal
+module.72.name	Rød jul
+module.73.name	Lang pareo
+module.74.name	Vandpolo
+module.75.name	Yukata
+module.76.name	Fløjte
+module.77.name	Student
+module.79.name	= alt.
+module.80.name	General alt.
+module.81.name	Første sakura: blomst
+module.82.name	Anden sakura: sommerfugl
+module.83.name	Anden sakura: viftedans
+module.84.name	Tredje sakura: ahorn
+module.85.name	Nulte sakura: kamelia
+module.86.name	Nulte sakura: blå sne
+module.88.name	Saks
+module.89.name	Skælm
+module.90.name	Rins fan nr. 1
+module.91.name	Anden sakura: sommerfugl alt.
+module.92.name	Rins fan nr. 2
+module.95.name	Snow Miku 2013 alt.
+module.96.name	Fremtidsstil
+module.97.name	Killing
+module.98.name	Tryllekunstner
+module.99.name	Lille Rødhætte
+module.100.name	Gåturstil
+module.101.name	Hatsune Miku: sommerfugl
+module.102.name	Hjertejæger
+module.103.name	Splittet
+module.104.name	Hvid kjole
+module.105.name	Vintagekjole
+module.106.name	Farverigt bolsje
+module.107.name	Skole
+module.108.name	Kredsløb
+module.109.name	Gotisk
+module.110.name	Naturlig
+module.111.name	Dæmoner og døde
+module.113.name	Ædel
+module.115.name	Ophøjet
+module.116.name	Meteorit
+module.117.name	Dimensionel
+module.121.name	Fortrydelse
+module.122.name	Marionet alt.
+module.123.name	Sirene
+module.124.name	Måneskinssommerfugl
+module.126.name	Løgner
+module.130.name	Regnbuelinjer
+module.131.name	Appelsinblomst
+module.133.name	Rosa Bianca alt.
+module.134.name	Marionet
+module.135.name	Blød pastel
+module.136.name	Chat Noir alt.
+module.138.name	Hindbær
+module.139.name	Hindbær (ræv)
+module.143.name	Solsikke
+module.144.name	Bedrager
+module.146.name	Fekjole
+module.147.name	Punket
+module.149.name	Indigo (ræv)
+module.150.name	Skolens træningsdragt
+module.151.name	Sælsomt mørk
+module.154.name	Tornerose
+module.156.name	Hvid kant
+module.157.name	Megurine Luka: blomst
+module.159.name	Heksepige
+module.163.name	Rekrutter
+module.164.name	Efterfølger
+module.165.name	Fristelse
+module.166.name	Blomstret
+module.167.name	Cyberkat
+module.169.name	Viol
+module.170.name	Hvid blazer
+module.174.name	Rosa Blue alt.
+module.175.name	Ferie
+module.176.name	Blød frakke
+module.178.name	Skarlagen
+module.180.name	Taisho-nostalgi
+module.181.name	Flammende
+module.182.name	Marinebånd
+module.183.name	Fristelse alt.
+cstm_item.0.name	Stelløse briller (sølv)
+cstm_item.1.name	Stelløse briller (røde)
+cstm_item.2.name	Halvrandsbriller (sølv)
+cstm_item.3.name	Halvrandsbriller (brune)
+cstm_item.4.name	Briller med stel (orange)
+cstm_item.5.name	Briller med stel (sorte)
+cstm_item.6.name	Briller med understel (blå)
+cstm_item.7.name	Briller med understel (lyserøde)
+cstm_item.8.name	Hvirvelbriller
+cstm_item.9.name	Spidse briller (sorte)
+cstm_item.10.name	Spidse briller (røde)
+cstm_item.11.name	Solbriller
+cstm_item.12.name	Beskyttelsesbriller
+cstm_item.13.name	Cybervisir
+cstm_item.14.name	Monokel
+cstm_item.15.name	Sovemaske
+cstm_item.16.name	Sovemaske (anime)
+cstm_item.17.name	Sort øjenklap
+cstm_item.18.name	Grøn øjenklap
+cstm_item.19.name	Gul øjenklap
+cstm_item.20.name	Orange øjenklap
+cstm_item.21.name	Lyserød øjenklap
+cstm_item.22.name	Blå øjenklap
+cstm_item.23.name	Rød øjenklap
+cstm_item.24.name	Hvid øjenklap
+cstm_item.25.name	Kinesisk operamaske (blå)
+cstm_item.26.name	Kinesisk operamaske (rød)
+cstm_item.27.name	Sommerfuglemaske
+cstm_item.28.name	Maskeradebalsmaske
+cstm_item.29.name	Fantommaske
+cstm_item.30.name	Gasmaske
+cstm_item.31.name	No-maske (dæmon)
+cstm_item.32.name	No-maske (kvinde)
+cstm_item.33.name	No-maske (gammel mand)
+cstm_item.34.name	Mundbind
+cstm_item.35.name	Mundbind (med tunge)
+cstm_item.36.name	Mundbind (ω)
+cstm_item.37.name	Mundbind (ε)
+cstm_item.38.name	Knurhår
+cstm_item.39.name	Glorie
+cstm_item.40.name	Kyllinger
+cstm_item.41.name	Sygeplejerskekappe
+cstm_item.42.name	Stuepigehårbånd
+cstm_item.43.name	Sorte katteører
+cstm_item.44.name	Hvide katteører
+cstm_item.45.name	Orange katteører
+cstm_item.46.name	Sorte kaninører
+cstm_item.47.name	Hvide kaninører
+cstm_item.48.name	Lyserøde kaninører
+cstm_item.49.name	Onihorn
+cstm_item.50.name	Djævlehorn
+cstm_item.51.name	Strittende tot (grøn)
+cstm_item.52.name	Strittende tot (gul H)
+cstm_item.53.name	Strittende tot (gul V)
+cstm_item.54.name	Strittende tot (lyserød)
+cstm_item.55.name	Strittende tot (blå)
+cstm_item.56.name	Strittende tot (brun)
+cstm_item.57.name	Butterfly (guld)
+cstm_item.58.name	Butterfly (sort)
+cstm_item.59.name	Butterfly (rød)
+cstm_item.60.name	Sløjfe (blå)
+cstm_item.61.name	Sløjfe (gul)
+cstm_item.62.name	Sløjfe (lyserød)
+cstm_item.63.name	Klokke (guld)
+cstm_item.64.name	Klokke (sølv)
+cstm_item.65.name	Lysvinger
+cstm_item.66.name	Englevinger
+cstm_item.67.name	Sommerfuglevinger
+cstm_item.68.name	Djævlevinger
+cstm_item.69.name	Bamse
+cstm_item.70.name	Rygsæk
+cstm_item.71.name	Randsel
+cstm_item.72.name	Skoletaske (sort)
+cstm_item.73.name	Skoletaske (rød)
+cstm_item.75.name	Kattehale (sort)
+cstm_item.76.name	Kattehale (hvid)
+cstm_item.77.name	Kattehale (stribet)
+cstm_item.78.name	Kaninhale (sort)
+cstm_item.79.name	Kaninhale (hvid)
+cstm_item.80.name	Kaninhale (lyserød)
+cstm_item.81.name	Rævehale
+cstm_item.82.name	Djævlehale
+cstm_item.83.name	Rød Puyo-hue
+cstm_item.84.name	Grønt Puyo-hårspænde
+cstm_item.85.name	Optrækningsnøgle
+cstm_item.86.name	Guldkrone
+cstm_item.87.name	Platinkrone
+cstm_item.88.name	Smarte briller (indigo)
+cstm_item.89.name	Smarte briller (lilla)
+cstm_item.90.name	Runde briller (sølv)
+cstm_item.91.name	Runde briller (brune)
+cstm_item.96.name	Sovemaske (tegneserie)
+cstm_item.97.name	Smarte solbriller
+cstm_item.98.name	Svømmebriller
+cstm_item.99.name	Sjove briller
+cstm_item.100.name	Klovnenæse
+cstm_item.101.name	Rævemaske
+cstm_item.102.name	Lille høj hat
+cstm_item.103.name	Kokkehue
+cstm_item.106.name	Emblem
+cstm_item.107.name	Navneskilt Miku
+cstm_item.108.name	Navneskilt Rin
+cstm_item.109.name	Navneskilt Len
+cstm_item.110.name	Navneskilt Luka
+cstm_item.111.name	Navneskilt Kaito
+cstm_item.112.name	Navneskilt Meiko
+cstm_item.113.name	Rygsæk med plakater
+cstm_item.114.name	Skoletaske med blokfløjte (sort)
+cstm_item.115.name	Skoletaske med blokfløjte (rød)
+cstm_item.117.name	Falsk overskæg
+cstm_item.118.name	Censurbjælke
+cstm_item.119.name	PD-001-briller
+cstm_item.120.name	PD-002-briller (understel)
+cstm_item.121.name	Øjenmaske
+cstm_item.122.name	Næb
+cstm_item.123.name	Halvmaske
+cstm_item.124.name	Kæmpebriller
+cstm_item.125.name	Svejsemaske
+cstm_item.126.name	Spøgelsespandebånd
+cstm_item.127.name	Hundeører
+cstm_item.128.name	Parabolantenne
+cstm_item.130.name	Rygende gal
+cstm_item.131.name	Sveddråber (højre)
+cstm_item.132.name	Sveddråber (venstre)
+cstm_item.133.name	Hjerte over hovedet
+cstm_item.134.name	Fuglerede
+cstm_item.135.name	Djævlevinger (hoved)
+cstm_item.136.name	Festhat (rød)
+cstm_item.137.name	Festhat (blå)
+cstm_item.138.name	Festhat (gul)
+cstm_item.139.name	Stor hvid haj
+cstm_item.140.name	Græskarhoved
+cstm_item.141.name	Vædderhorn
+cstm_item.142.name	Snemandshoved
+cstm_item.143.name	Smilende snemandshoved
+cstm_item.144.name	Timerlys (grønt)
+cstm_item.145.name	Timerlys (rødt)
+cstm_item.146.name	Mundharmonika
+cstm_item.147.name	Løs krave
+cstm_item.148.name	Begyndermærke
+cstm_item.149.name	Hjerte
+cstm_item.150.name	Guldmedalje
+cstm_item.151.name	Sølvmedalje
+cstm_item.152.name	Bronzemedalje
+cstm_item.153.name	Hagesmæk Miku
+cstm_item.154.name	Hagesmæk Rin
+cstm_item.155.name	Hagesmæk Len
+cstm_item.156.name	Hagesmæk Luka
+cstm_item.157.name	Hagesmæk Kaito
+cstm_item.158.name	Hagesmæk Meiko
+cstm_item.159.name	Knust hjerte
+cstm_item.160.name	Mekaniske vinger
+cstm_item.161.name	Stor rød knap
+cstm_item.162.name	Hundehale
+cstm_item.163.name	Skuldertaske
+cstm_item.164.name	Dinglende kat
+cstm_item.165.name	Dinosaurhale
+cstm_item.166.name	Nekomata-haler
+cstm_item.167.name	Ni rævehaler
+cstm_skin.0.name	Standardskin
+cstm_skin.1.name	Guldskin
+cstm_skin.2.name	Platinskin
+cstm_skin.3.name	Miku (koncept)
+cstm_skin.4.name	Rin (koncept)
+cstm_skin.5.name	Len (koncept)
+cstm_skin.6.name	Luka (koncept)
+cstm_skin.7.name	Kaito (koncept)
+cstm_skin.8.name	Meiko (koncept)
+cstm_skin.9.name	All Stars (regnbuemusik)
+cstm_skin.10.name	Mikudayo-brigaden
+cstm_skin.11.name	Mikunano (blomster)
+cstm_skin.12.name	Hovedillustration (A)
+cstm_skin.13.name	Hovedillustration (B)
+cstm_skin.14.name	Sommerminder (brun)
+cstm_skin.15.name	Kattekappe (striber)
+cstm_skin.16.name	Miku med katte
+cstm_skin.17.name	Rin (rød og sort)
+cstm_skin.18.name	Len (regnbue)
+cstm_skin.19.name	Rin (tranestilling)
+cstm_skin.20.name	Len (tigerstilling)
+cstm_skin.21.name	Uskyld og Amour (rose)
+cstm_skin.22.name	Luka (blomster)
+cstm_skin.23.name	All Stars (musik)
+cstm_skin.24.name	Requiem (røde roser)
+cstm_skin.25.name	Meiko (højttaler)
+cstm_skin.26.name	Pierretta (cirkus)
 room.18032	Cyberpod (Miku)
 room.18090	Cyberpod (Rin)
 room.18147	Cyberpod (Len)

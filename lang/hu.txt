@@ -2,7 +2,6 @@
 # One line per string: game string id, a tab, the text. "\n" is a new line.
 # Song names, lyrics and character names are left to the game.
 # "name": as listed in the F1 menu. "menu.<English>": the F1 menu itself. "button.<English>": the pictures of tools/make_buttons.py.
-# Skins (gm_customize_skin_tbl.farc).
 name	Magyar
 letters	Őőű
 100000	Játssz a ritmusjátékkal!
@@ -2465,6 +2464,327 @@ button.NAME	NÉV
 button.DIFF	SZINT
 button.CLEARS	TELJESÍTVE
 button.Favorites	Kedvencek
+module.2.name	Mély ég
+module.3.name	Lila pillangó
+module.5.name	Laborlány
+module.7.name	Ártatlan
+module.8.name	Sötét angyal
+module.9.name	Nyári emlékek
+module.10.name	Smaragd
+module.11.name	Magány
+module.12.name	Szent istennő
+module.13.name	FOnewearl-stílus
+module.14.name	Cicás köpeny
+module.15.name	Lázítás
+module.16.name	Csillaghang
+module.17.name	Szívdobbanás
+module.18.name	Árvácska
+module.19.name	Racing Miku 2012
+module.20.name	A gyár zsarnoka
+module.22.name	Pöttyös bikini
+module.23.name	Fürdőruha
+module.24.name	Yukata
+module.25.name	Futó Miku
+module.26.name	Masnis lány
+module.29.name	Melankólia
+module.30.name	Adó
+module.33.name	Csíkos bikini
+module.34.name	Iskolai fürdőruha
+module.35.name	Yukata
+module.36.name	Varázslótanonc
+module.37.name	Stílusos energia R
+module.38.name	Hagyományos egyenruha
+module.41.name	Tűzijáték
+module.42.name	Vevő
+module.44.name	Daru
+module.46.name	Fürdősort
+module.47.name	Yukata
+module.48.name	Stílusos energia L
+module.49.name	Diáktanács
+module.50.name	Border Break-operátor
+module.52.name	Laza és kényelmes
+module.53.name	Örök fehér
+module.55.name	Rubin
+module.56.name	Strandbikini
+module.57.name	Versenyúszódressz
+module.58.name	Yukata
+module.59.name	Erdei nimfa
+module.60.name	Méhkirálynő
+module.61.name	Tanítás után
+module.64.name	Bűnös
+module.65.name	Tábornok
+module.66.name	Térdig érő úszónadrág
+module.67.name	Yukata
+module.68.name	Zseni
+module.69.name	Egyenruha★Kapucnis
+module.71.name	Kék kristály
+module.72.name	Vörös karácsony
+module.73.name	Hosszú pareo
+module.74.name	Vízilabda
+module.75.name	Yukata
+module.76.name	Síp
+module.77.name	Diplomás
+module.79.name	= alt.
+module.80.name	Tábornok alt.
+module.81.name	Első szakura: virág
+module.82.name	Második szakura: pillangó
+module.83.name	Második szakura: legyezőtánc
+module.84.name	Harmadik szakura: juhar
+module.85.name	Nulladik szakura: kamélia
+module.86.name	Nulladik szakura: kék hó
+module.88.name	Olló
+module.89.name	Szélhámos
+module.90.name	Rin 1. számú rajongója
+module.91.name	Második szakura: pillangó alt.
+module.92.name	Rin 2. számú rajongója
+module.95.name	Snow Miku 2013 alt.
+module.96.name	Jövőbeli stílus
+module.97.name	Kiscica
+module.98.name	Bűvész
+module.99.name	Piroska
+module.100.name	Sétaruha
+module.101.name	Hatsune Miku: pillangó
+module.102.name	Szívvadász
+module.103.name	Kettősség
+module.104.name	Fehér ruha
+module.105.name	Vintage ruha
+module.106.name	Színes cukorka
+module.107.name	Iskola
+module.108.name	Keringés
+module.109.name	Gótikus
+module.110.name	Természetes
+module.111.name	Démonok és holtak
+module.113.name	Nemes
+module.115.name	Fenséges
+module.116.name	Meteorit
+module.117.name	Dimenzió
+module.121.name	Megbánás
+module.122.name	Marionett alt.
+module.123.name	Szirén
+module.124.name	Holdfénypillangó
+module.126.name	Hazug
+module.130.name	Szivárványvonalak
+module.131.name	Narancsvirág
+module.133.name	Rosa Bianca alt.
+module.134.name	Marionett
+module.135.name	Pihe-puha pasztell
+module.136.name	Chat Noir alt.
+module.138.name	Málna
+module.139.name	Málna (róka)
+module.143.name	Napraforgó
+module.144.name	Csaló
+module.146.name	Tündérruha
+module.147.name	Punkos
+module.149.name	Indigo (róka)
+module.150.name	Iskolai melegítő
+module.151.name	Különös sötétség
+module.154.name	Tüskés rózsa
+module.156.name	Fehér szegély
+module.157.name	Megurine Luka: virág
+module.159.name	Boszorkánylány
+module.160.name	Kibernemzet
+module.163.name	Toborzó
+module.164.name	Utód
+module.165.name	Kísértés
+module.166.name	Virágos
+module.167.name	Kibermacska
+module.169.name	Ibolya
+module.170.name	Fehér blézer
+module.174.name	Rosa Blue alt.
+module.175.name	Vakáció
+module.176.name	Puha kabát
+module.178.name	Skarlát
+module.180.name	Taisho-nosztalgia
+module.181.name	Lángoló
+module.182.name	Tengerészszalagok
+module.183.name	Kísértés alt.
+cstm_item.0.name	Keret nélküli szemüveg (ezüst)
+cstm_item.1.name	Keret nélküli szemüveg (piros)
+cstm_item.2.name	Félkeretes szemüveg (ezüst)
+cstm_item.3.name	Félkeretes szemüveg (barna)
+cstm_item.4.name	Keretes szemüveg (narancs)
+cstm_item.5.name	Keretes szemüveg (fekete)
+cstm_item.6.name	Alsó keretes szemüveg (kék)
+cstm_item.7.name	Alsó keretes szemüveg (rózsaszín)
+cstm_item.8.name	Örvényes szemüveg
+cstm_item.9.name	Hegyes szemüveg (fekete)
+cstm_item.10.name	Hegyes szemüveg (piros)
+cstm_item.11.name	Napszemüveg
+cstm_item.12.name	Védőszemüveg
+cstm_item.13.name	Kibervizor
+cstm_item.14.name	Monokli
+cstm_item.15.name	Alvómaszk
+cstm_item.16.name	Alvómaszk (anime)
+cstm_item.17.name	Szemkötő (fekete)
+cstm_item.18.name	Szemkötő (zöld)
+cstm_item.19.name	Szemkötő (sárga)
+cstm_item.20.name	Szemkötő (narancs)
+cstm_item.21.name	Szemkötő (rózsaszín)
+cstm_item.22.name	Szemkötő (kék)
+cstm_item.23.name	Szemkötő (piros)
+cstm_item.24.name	Szemkötő (fehér)
+cstm_item.25.name	Kínai operamaszk (kék)
+cstm_item.26.name	Kínai operamaszk (piros)
+cstm_item.27.name	Pillangómaszk
+cstm_item.28.name	Bálmaszk
+cstm_item.29.name	Fantommaszk
+cstm_item.30.name	Gázmaszk
+cstm_item.31.name	Nó-maszk (démon)
+cstm_item.32.name	Nó-maszk (nő)
+cstm_item.33.name	Nó-maszk (öregember)
+cstm_item.34.name	Szájmaszk
+cstm_item.35.name	Szájmaszk (nyelvvel)
+cstm_item.36.name	Szájmaszk (ω)
+cstm_item.37.name	Szájmaszk (ε)
+cstm_item.38.name	Macskabajusz
+cstm_item.39.name	Glória
+cstm_item.40.name	Kiscsibék
+cstm_item.41.name	Ápolónősapka
+cstm_item.42.name	Szobalányfejdísz
+cstm_item.43.name	Macskafül (fekete)
+cstm_item.44.name	Macskafül (fehér)
+cstm_item.45.name	Macskafül (narancs)
+cstm_item.46.name	Nyuszifül (fekete)
+cstm_item.47.name	Nyuszifül (fehér)
+cstm_item.48.name	Nyuszifül (rózsaszín)
+cstm_item.49.name	Oni-szarv
+cstm_item.50.name	Ördögszarv
+cstm_item.51.name	Kunkori tincs (zöld)
+cstm_item.52.name	Kunkori tincs (sárga J)
+cstm_item.53.name	Kunkori tincs (sárga B)
+cstm_item.54.name	Kunkori tincs (rózsaszín)
+cstm_item.55.name	Kunkori tincs (kék)
+cstm_item.56.name	Kunkori tincs (barna)
+cstm_item.57.name	Csokornyakkendő (arany)
+cstm_item.58.name	Csokornyakkendő (fekete)
+cstm_item.59.name	Csokornyakkendő (piros)
+cstm_item.60.name	Masni (kék)
+cstm_item.61.name	Masni (sárga)
+cstm_item.62.name	Masni (rózsaszín)
+cstm_item.63.name	Csengő (arany)
+cstm_item.64.name	Csengő (ezüst)
+cstm_item.65.name	Fényszárny
+cstm_item.66.name	Angyalszárny
+cstm_item.67.name	Pillangószárny
+cstm_item.68.name	Ördögszárny
+cstm_item.69.name	Plüssmaci
+cstm_item.70.name	Hátizsák
+cstm_item.71.name	Batyu
+cstm_item.72.name	Iskolatáska (fekete)
+cstm_item.73.name	Iskolatáska (piros)
+cstm_item.74.name	Rakétahátizsák
+cstm_item.75.name	Macskafarok (fekete)
+cstm_item.76.name	Macskafarok (fehér)
+cstm_item.77.name	Macskafarok (cirmos)
+cstm_item.78.name	Nyuszifarok (fekete)
+cstm_item.79.name	Nyuszifarok (fehér)
+cstm_item.80.name	Nyuszifarok (rózsaszín)
+cstm_item.81.name	Rókafarok
+cstm_item.82.name	Ördögfarok
+cstm_item.83.name	Piros Puyo-sapka
+cstm_item.84.name	Zöld Puyo-hajcsat
+cstm_item.85.name	Felhúzókulcs
+cstm_item.86.name	Aranykorona
+cstm_item.87.name	Platinakorona
+cstm_item.88.name	Elegáns szemüveg (indigó)
+cstm_item.89.name	Elegáns szemüveg (lila)
+cstm_item.90.name	Kerek szemüveg (ezüst)
+cstm_item.91.name	Kerek szemüveg (barna)
+cstm_item.96.name	Alvómaszk (képregény)
+cstm_item.97.name	Elegáns napszemüveg
+cstm_item.98.name	Úszószemüveg
+cstm_item.99.name	Bolondos szemüveg
+cstm_item.100.name	Klónorr
+cstm_item.101.name	Rókamaszk
+cstm_item.102.name	Mini cilinder
+cstm_item.103.name	Szakácssapka
+cstm_item.106.name	Jelvény
+cstm_item.107.name	Névtábla: Miku
+cstm_item.108.name	Névtábla: Rin
+cstm_item.109.name	Névtábla: Len
+cstm_item.110.name	Névtábla: Luka
+cstm_item.111.name	Névtábla: Kaito
+cstm_item.112.name	Névtábla: Meiko
+cstm_item.113.name	Hátizsák poszterekkel
+cstm_item.114.name	Iskolatáska furulyával (fekete)
+cstm_item.115.name	Iskolatáska furulyával (piros)
+cstm_item.117.name	Álbajusz
+cstm_item.118.name	Cenzúracsík
+cstm_item.119.name	PD-001 szemüveg
+cstm_item.120.name	PD-002 alsó keretes szemüveg
+cstm_item.121.name	Szemmaszk
+cstm_item.122.name	Csőr
+cstm_item.123.name	Félmaszk
+cstm_item.124.name	Óriásszemüveg
+cstm_item.125.name	Hegesztőmaszk
+cstm_item.126.name	Kísértetfejpánt
+cstm_item.127.name	Kutyafül
+cstm_item.128.name	Parabolaantenna
+cstm_item.130.name	Füstölgő düh
+cstm_item.131.name	Izzadságcseppek (jobb)
+cstm_item.132.name	Izzadságcseppek (bal)
+cstm_item.133.name	Szív a fej fölött
+cstm_item.134.name	Madárfészek
+cstm_item.135.name	Ördögszárny (fej)
+cstm_item.136.name	Partisapka (piros)
+cstm_item.137.name	Partisapka (kék)
+cstm_item.138.name	Partisapka (sárga)
+cstm_item.139.name	Nagy fehér cápa
+cstm_item.140.name	Tökfej
+cstm_item.141.name	Kosszarv
+cstm_item.142.name	Hóemberfej
+cstm_item.143.name	Mosolygó hóemberfej
+cstm_item.144.name	Időzítőlámpa (zöld)
+cstm_item.145.name	Időzítőlámpa (piros)
+cstm_item.146.name	Szájharmonika
+cstm_item.147.name	Levehető gallér
+cstm_item.148.name	Kezdőjelvény
+cstm_item.149.name	Szív
+cstm_item.150.name	Aranyérem
+cstm_item.151.name	Ezüstérem
+cstm_item.152.name	Bronzérem
+cstm_item.153.name	Előke: Miku
+cstm_item.154.name	Előke: Rin
+cstm_item.155.name	Előke: Len
+cstm_item.156.name	Előke: Luka
+cstm_item.157.name	Előke: Kaito
+cstm_item.158.name	Előke: Meiko
+cstm_item.159.name	Összetört szív
+cstm_item.160.name	Gépszárny
+cstm_item.161.name	Nagy piros gomb
+cstm_item.162.name	Kutyafarok
+cstm_item.163.name	Iskolai táska
+cstm_item.164.name	Csüngő cica
+cstm_item.165.name	Dinófarok
+cstm_item.166.name	Nekomata-farkak
+cstm_item.167.name	Kilenc rókafarok
+cstm_skin.0.name	Alap skin
+cstm_skin.1.name	Arany skin
+cstm_skin.2.name	Platina skin
+cstm_skin.3.name	Miku (koncepció)
+cstm_skin.4.name	Rin (koncepció)
+cstm_skin.5.name	Len (koncepció)
+cstm_skin.6.name	Luka (koncepció)
+cstm_skin.7.name	Kaito (koncepció)
+cstm_skin.8.name	Meiko (koncepció)
+cstm_skin.9.name	All Stars (szivárványzene)
+cstm_skin.10.name	Mikudayo-brigád
+cstm_skin.11.name	Mikunano (virágok)
+cstm_skin.12.name	Fő illusztráció (A)
+cstm_skin.13.name	Fő illusztráció (B)
+cstm_skin.14.name	Nyári emlékek (barna)
+cstm_skin.15.name	Cicás köpeny (csíkos)
+cstm_skin.16.name	Miku macskákkal
+cstm_skin.17.name	Rin (piros-fekete)
+cstm_skin.18.name	Len (szivárvány)
+cstm_skin.19.name	Rin (darupóz)
+cstm_skin.20.name	Len (tigrispóz)
+cstm_skin.21.name	Innocent és Amour (rózsa)
+cstm_skin.22.name	Luka (virágok)
+cstm_skin.23.name	All Stars (zene)
+cstm_skin.24.name	Requiem (vörös rózsák)
+cstm_skin.25.name	Meiko (hangszóró)
+cstm_skin.26.name	Pierretta (cirkusz)
 room.18032	Cyberpod (Miku)
 room.18090	Cyberpod (Rin)
 room.18147	Cyberpod (Len)

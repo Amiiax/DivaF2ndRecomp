@@ -2,9 +2,8 @@
 # One line per string: game string id, a tab, the text. "\n" is a new line.
 # Song names, lyrics and character names are left to the game.
 # "name": as listed in the F1 menu. "menu.<English>": the F1 menu itself. "button.<English>": the pictures of tools/make_buttons.py.
-# Skins (gm_customize_skin_tbl.farc).
 name	Română
-letters	ĂăȘșȚț
+letters	ĂăōȘșȚț
 100000	Joacă jocul de ritm.
 100001	Vizitează camera unui personaj.
 100002	Cumpără module și obiecte.
@@ -2465,6 +2464,322 @@ button.NAME	NUME
 button.DIFF	NIVEL
 button.CLEARS	TERMINATE
 button.Favorites	Favorite
+module.2.name	Cer adânc
+module.3.name	Fluture violet
+module.5.name	Fata din laborator
+module.7.name	Inocență
+module.8.name	Înger întunecat
+module.9.name	Amintiri de vară
+module.10.name	Smarald
+module.11.name	Singurătate
+module.12.name	Zeiță sacră
+module.13.name	Stil FOnewearl
+module.14.name	Pelerină de pisicuță
+module.15.name	Agitație
+module.16.name	Voce stelară
+module.17.name	Bătăi de inimă
+module.18.name	Panseluță
+module.19.name	Racing Miku 2012
+module.20.name	Tirana fabricii
+module.22.name	Bikini cu buline
+module.23.name	Costum de baie
+module.24.name	Yukata
+module.25.name	Miku alergătoarea
+module.26.name	Fata cu fundă
+module.29.name	Melancolie
+module.30.name	Emițător
+module.33.name	Bikini cu dungi
+module.34.name	Costum de baie școlar
+module.35.name	Yukata
+module.36.name	Ucenică vrăjitoare
+module.37.name	Energie cu stil R
+module.38.name	Uniformă tradițională
+module.41.name	Artificii
+module.42.name	Receptor
+module.44.name	Cocor
+module.46.name	Șort de baie
+module.47.name	Yukata
+module.48.name	Energie cu stil L
+module.49.name	Consiliul elevilor
+module.50.name	Operatoare Border Break
+module.52.name	Lejer și comod
+module.53.name	Alb etern
+module.55.name	Rubin
+module.56.name	Bikini de plajă
+module.57.name	Costum de înot sportiv
+module.58.name	Yukata
+module.59.name	Nimfă a pădurii
+module.60.name	Regina albinelor
+module.61.name	După ore
+module.64.name	Vinovat
+module.66.name	Slip lung de înot
+module.67.name	Yukata
+module.68.name	Geniu
+module.69.name	Uniformă★Hanorac
+module.71.name	Cristal albastru
+module.72.name	Crăciun roșu
+module.73.name	Pareo lung
+module.74.name	Polo pe apă
+module.75.name	Yukata
+module.76.name	Fluier
+module.77.name	Absolventă
+module.79.name	= alt.
+module.80.name	General alt.
+module.81.name	Prima sakura: floare
+module.82.name	A doua sakura: fluture
+module.83.name	A doua sakura: dansul evantaielor
+module.84.name	A treia sakura: arțar
+module.85.name	Sakura zero: camelie
+module.86.name	Sakura zero: zăpadă albastră
+module.88.name	Foarfecă
+module.89.name	Șmecher
+module.90.name	Fanul nr. 1 al lui Rin
+module.91.name	A doua sakura: fluture alt.
+module.92.name	Fanul nr. 2 al lui Rin
+module.95.name	Snow Miku 2013 alt.
+module.96.name	Stil futurist
+module.97.name	Pisicuță
+module.98.name	Magiciană
+module.99.name	Scufița Roșie
+module.100.name	Ținută de plimbare
+module.101.name	Hatsune Miku: fluture
+module.102.name	Vânătoare de inimi
+module.103.name	Dualitate
+module.104.name	Rochie albă
+module.105.name	Rochie vintage
+module.106.name	Bomboană colorată
+module.107.name	Școală
+module.108.name	Orbită
+module.109.name	Gotic
+module.111.name	Demoni și morți
+module.113.name	Nobil
+module.115.name	Suprem
+module.116.name	Meteorit
+module.122.name	Marionetă alt.
+module.123.name	Sirenă
+module.124.name	Fluture de lună
+module.126.name	Mincinoasă
+module.130.name	Linii curcubeu
+module.131.name	Floare de portocal
+module.133.name	Rosa Bianca alt.
+module.134.name	Marionetă
+module.135.name	Pastel pufos
+module.136.name	Chat Noir alt.
+module.138.name	Zmeură
+module.139.name	Zmeură (vulpe)
+module.143.name	Floarea-soarelui
+module.144.name	Impostor
+module.146.name	Rochie de zână
+module.147.name	Punk
+module.149.name	Indigo (vulpe)
+module.150.name	Trening școlar
+module.151.name	Straniu de întunecat
+module.154.name	Trandafir cu spini
+module.156.name	Margine albă
+module.157.name	Megurine Luka: floare
+module.159.name	Vrăjitoare mică
+module.160.name	Cibernație
+module.163.name	Recrutoare
+module.164.name	Succesoare
+module.165.name	Tentație
+module.167.name	Pisică cibernetică
+module.169.name	Violetă
+module.170.name	Sacou alb
+module.174.name	Rosa Blue alt.
+module.175.name	Vacanță
+module.176.name	Palton pufos
+module.178.name	Stacojiu
+module.180.name	Nostalgie Taisho
+module.181.name	În flăcări
+module.182.name	Funde marinărești
+module.183.name	Tentație alt.
+cstm_item.0.name	Ochelari fără ramă (argintii)
+cstm_item.1.name	Ochelari fără ramă (roșii)
+cstm_item.2.name	Ochelari cu semiramă (argintii)
+cstm_item.3.name	Ochelari cu semiramă (maro)
+cstm_item.4.name	Ochelari cu ramă (portocalii)
+cstm_item.5.name	Ochelari cu ramă (negri)
+cstm_item.6.name	Ochelari cu ramă jos (albaștri)
+cstm_item.7.name	Ochelari cu ramă jos (roz)
+cstm_item.8.name	Ochelari cu spirale
+cstm_item.9.name	Ochelari ascuțiți (negri)
+cstm_item.10.name	Ochelari ascuțiți (roșii)
+cstm_item.11.name	Ochelari de soare
+cstm_item.12.name	Ochelari de protecție
+cstm_item.13.name	Vizor cibernetic
+cstm_item.14.name	Monoclu
+cstm_item.15.name	Mască de somn
+cstm_item.16.name	Mască de somn (anime)
+cstm_item.17.name	Petic de ochi (negru)
+cstm_item.18.name	Petic de ochi (verde)
+cstm_item.19.name	Petic de ochi (galben)
+cstm_item.20.name	Petic de ochi (portocaliu)
+cstm_item.21.name	Petic de ochi (roz)
+cstm_item.22.name	Petic de ochi (albastru)
+cstm_item.23.name	Petic de ochi (roșu)
+cstm_item.24.name	Petic de ochi (alb)
+cstm_item.25.name	Mască de operă chineză (albastră)
+cstm_item.26.name	Mască de operă chineză (roșie)
+cstm_item.27.name	Mască de fluture
+cstm_item.28.name	Mască de bal
+cstm_item.29.name	Mască de fantomă
+cstm_item.30.name	Mască de gaze
+cstm_item.31.name	Mască nō (demon)
+cstm_item.32.name	Mască nō (femeie)
+cstm_item.33.name	Mască nō (bătrân)
+cstm_item.34.name	Mască albă
+cstm_item.35.name	Mască albă (cu limbă)
+cstm_item.36.name	Mască albă (ω)
+cstm_item.37.name	Mască albă (ε)
+cstm_item.38.name	Mustăți de pisică
+cstm_item.39.name	Aureolă
+cstm_item.40.name	Puișori
+cstm_item.41.name	Bonetă de infirmieră
+cstm_item.42.name	Bentiță de menajeră
+cstm_item.43.name	Urechi de pisică (negre)
+cstm_item.44.name	Urechi de pisică (albe)
+cstm_item.45.name	Urechi de pisică (portocalii)
+cstm_item.46.name	Urechi de iepure (negre)
+cstm_item.47.name	Urechi de iepure (albe)
+cstm_item.48.name	Urechi de iepure (roz)
+cstm_item.49.name	Corn de oni
+cstm_item.50.name	Coarne de diavol
+cstm_item.51.name	Smoc rebel (verde)
+cstm_item.52.name	Smoc rebel (galben D)
+cstm_item.53.name	Smoc rebel (galben S)
+cstm_item.54.name	Smoc rebel (roz)
+cstm_item.55.name	Smoc rebel (albastru)
+cstm_item.56.name	Smoc rebel (maro)
+cstm_item.57.name	Papion (auriu)
+cstm_item.58.name	Papion (negru)
+cstm_item.59.name	Papion (roșu)
+cstm_item.60.name	Fundă (albastră)
+cstm_item.61.name	Fundă (galbenă)
+cstm_item.62.name	Fundă (roz)
+cstm_item.63.name	Clopoțel (auriu)
+cstm_item.64.name	Clopoțel (argintiu)
+cstm_item.65.name	Aripi de lumină
+cstm_item.66.name	Aripi de înger
+cstm_item.67.name	Aripi de fluture
+cstm_item.68.name	Aripi de diavol
+cstm_item.69.name	Ursuleț de pluș
+cstm_item.70.name	Rucsac
+cstm_item.71.name	Raniță
+cstm_item.72.name	Ghiozdan (negru)
+cstm_item.73.name	Ghiozdan (roșu)
+cstm_item.74.name	Rucsac-rachetă
+cstm_item.75.name	Coadă de pisică (neagră)
+cstm_item.76.name	Coadă de pisică (albă)
+cstm_item.77.name	Coadă de pisică (vărgată)
+cstm_item.78.name	Coadă de iepure (neagră)
+cstm_item.79.name	Coadă de iepure (albă)
+cstm_item.80.name	Coadă de iepure (roz)
+cstm_item.81.name	Coadă de vulpe
+cstm_item.82.name	Coadă de diavol
+cstm_item.83.name	Șapcă Puyo roșu
+cstm_item.84.name	Agrafă Puyo verde
+cstm_item.85.name	Cheiță de întors
+cstm_item.86.name	Coroană de aur
+cstm_item.87.name	Coroană de platină
+cstm_item.88.name	Ochelari eleganți (indigo)
+cstm_item.89.name	Ochelari eleganți (mov)
+cstm_item.90.name	Ochelari rotunzi (argintii)
+cstm_item.91.name	Ochelari rotunzi (maro)
+cstm_item.96.name	Mască de somn (benzi desenate)
+cstm_item.97.name	Ochelari de soare eleganți
+cstm_item.98.name	Ochelari de înot
+cstm_item.99.name	Ochelari hazlii
+cstm_item.100.name	Nas de clovn
+cstm_item.101.name	Mască de vulpe
+cstm_item.102.name	Joben mic
+cstm_item.103.name	Bonetă de bucătar
+cstm_item.106.name	Insignă
+cstm_item.107.name	Ecuson Miku
+cstm_item.108.name	Ecuson Rin
+cstm_item.109.name	Ecuson Len
+cstm_item.110.name	Ecuson Luka
+cstm_item.111.name	Ecuson Kaito
+cstm_item.112.name	Ecuson Meiko
+cstm_item.113.name	Rucsac cu afișe
+cstm_item.114.name	Ghiozdan cu flaut (negru)
+cstm_item.115.name	Ghiozdan cu flaut (roșu)
+cstm_item.117.name	Mustață falsă
+cstm_item.118.name	Bandă de cenzură
+cstm_item.119.name	Ochelari PD-001
+cstm_item.120.name	Ochelari PD-002 (ramă inferioară)
+cstm_item.121.name	Mască pentru ochi
+cstm_item.122.name	Cioc
+cstm_item.123.name	Semimască
+cstm_item.124.name	Ochelari uriași
+cstm_item.125.name	Mască de sudură
+cstm_item.126.name	Bentiță de fantomă
+cstm_item.127.name	Urechi de câine
+cstm_item.128.name	Antenă parabolică
+cstm_item.130.name	Fierbe de furie
+cstm_item.131.name	Picături de sudoare (dreapta)
+cstm_item.132.name	Picături de sudoare (stânga)
+cstm_item.133.name	Inimă deasupra capului
+cstm_item.134.name	Cuib de pasăre
+cstm_item.135.name	Aripi de diavol (cap)
+cstm_item.136.name	Coif de petrecere (roșu)
+cstm_item.137.name	Coif de petrecere (albastru)
+cstm_item.138.name	Coif de petrecere (galben)
+cstm_item.139.name	Marele rechin alb
+cstm_item.140.name	Cap de dovleac
+cstm_item.141.name	Coarne de berbec
+cstm_item.142.name	Cap de om de zăpadă
+cstm_item.143.name	Cap de om de zăpadă zâmbitor
+cstm_item.144.name	Lumină de cronometru (verde)
+cstm_item.145.name	Lumină de cronometru (roșie)
+cstm_item.146.name	Muzicuță
+cstm_item.147.name	Guler detașabil
+cstm_item.148.name	Insignă de începător
+cstm_item.149.name	Inimă
+cstm_item.150.name	Medalie de aur
+cstm_item.151.name	Medalie de argint
+cstm_item.152.name	Medalie de bronz
+cstm_item.153.name	Bavetă Miku
+cstm_item.154.name	Bavetă Rin
+cstm_item.155.name	Bavetă Len
+cstm_item.156.name	Bavetă Luka
+cstm_item.157.name	Bavetă Kaito
+cstm_item.158.name	Bavetă Meiko
+cstm_item.159.name	Inimă frântă
+cstm_item.160.name	Aripi mecanice
+cstm_item.161.name	Butonul mare și roșu
+cstm_item.162.name	Coadă de câine
+cstm_item.163.name	Geantă de școală
+cstm_item.164.name	Pisică atârnată
+cstm_item.165.name	Coadă de dinozaur
+cstm_item.166.name	Cozi de nekomata
+cstm_item.167.name	Nouă cozi de vulpe
+cstm_skin.0.name	Skin implicit
+cstm_skin.1.name	Skin auriu
+cstm_skin.2.name	Skin de platină
+cstm_skin.3.name	Miku (concept)
+cstm_skin.4.name	Rin (concept)
+cstm_skin.5.name	Len (concept)
+cstm_skin.6.name	Luka (concept)
+cstm_skin.7.name	Kaito (concept)
+cstm_skin.8.name	Meiko (concept)
+cstm_skin.9.name	All Stars (muzică curcubeu)
+cstm_skin.10.name	Brigada Mikudayo
+cstm_skin.11.name	Mikunano (flori)
+cstm_skin.12.name	Ilustrația principală (A)
+cstm_skin.13.name	Ilustrația principală (B)
+cstm_skin.14.name	Amintiri de vară (maro)
+cstm_skin.15.name	Pelerină de pisicuță (dungi)
+cstm_skin.16.name	Miku cu pisici
+cstm_skin.17.name	Rin (roșu și negru)
+cstm_skin.18.name	Len (curcubeu)
+cstm_skin.19.name	Rin (poziția cocorului)
+cstm_skin.20.name	Len (poziția tigrului)
+cstm_skin.21.name	Innocent și Amour (trandafir)
+cstm_skin.22.name	Luka (flori)
+cstm_skin.23.name	All Stars (muzică)
+cstm_skin.24.name	Requiem (trandafiri roșii)
+cstm_skin.25.name	Meiko (difuzor)
+cstm_skin.26.name	Pierretta (circ)
 room.18032	Cyberpod (Miku)
 room.18090	Cyberpod (Rin)
 room.18147	Cyberpod (Len)

@@ -2,7 +2,6 @@
 # One line per string: game string id, a tab, the text. "\n" is a new line.
 # Song names, lyrics and character names are left to the game.
 # "name": as listed in the F1 menu. "menu.<English>": the F1 menu itself. "button.<English>": the pictures of tools/make_buttons.py.
-# Skins (gm_customize_skin_tbl.farc).
 name	Svenska
 100000	Spela rytmspelet.
 100001	Umgås i figurens rum.
@@ -2463,6 +2462,322 @@ button.NAME	NAMN
 button.DIFF	NIVÅ
 button.CLEARS	KLARADE
 button.Favorites	Favoriter
+module.2.name	Djup himmel
+module.3.name	Violett fjäril
+module.5.name	Labbtjej
+module.7.name	Oskuld
+module.8.name	Mörk ängel
+module.9.name	Sommarminnen
+module.10.name	Smaragd
+module.11.name	Ensamhet
+module.12.name	Helig gudinna
+module.13.name	FOnewearl-stil
+module.14.name	Kattcape
+module.16.name	Stjärnröst
+module.17.name	Hjärtslag
+module.18.name	Pensé
+module.19.name	Racing Miku 2012
+module.20.name	Fabrikstyrann
+module.22.name	Prickig bikini
+module.23.name	Baddräkt
+module.24.name	Yukata
+module.25.name	Löparen Miku
+module.26.name	Bandflicka
+module.29.name	Melankoli
+module.30.name	Sändare
+module.33.name	Randig bikini
+module.34.name	Skolbaddräkt
+module.35.name	Yukata
+module.36.name	Trollkarlslärling
+module.37.name	Stilfull energi R
+module.38.name	Klassisk skoluniform
+module.41.name	Fyrverkeri
+module.42.name	Mottagare
+module.44.name	Trana
+module.46.name	Badshorts
+module.47.name	Yukata
+module.48.name	Stilfull energi L
+module.49.name	Elevrådet
+module.50.name	Border Break-operatör
+module.52.name	Skönt och ledigt
+module.53.name	Evigt vit
+module.55.name	Rubin
+module.56.name	Strandbikini
+module.57.name	Tävlingsbaddräkt
+module.58.name	Yukata
+module.59.name	Skogsnymf
+module.60.name	Bidrottning
+module.61.name	Efter skolan
+module.64.name	Skyldig
+module.66.name	Halvlånga badbyxor
+module.67.name	Yukata
+module.68.name	Geni
+module.69.name	Skoluniform★Hoodie
+module.71.name	Blå kristall
+module.72.name	Röd jul
+module.73.name	Lång pareo
+module.74.name	Vattenpolo
+module.75.name	Yukata
+module.76.name	Visselpipa
+module.77.name	Student
+module.79.name	= alt.
+module.80.name	General alt.
+module.81.name	Första sakura: blom
+module.82.name	Andra sakura: fjäril
+module.83.name	Andra sakura: solfjädersdans
+module.84.name	Tredje sakura: lönn
+module.85.name	Nollte sakura: kamelia
+module.86.name	Nollte sakura: blå snö
+module.88.name	Sax
+module.89.name	Lurifax
+module.90.name	Rins fan nr 1
+module.91.name	Andra sakura: fjäril alt.
+module.92.name	Rins fan nr 2
+module.95.name	Snow Miku 2013 alt.
+module.96.name	Framtidsstil
+module.97.name	Kattunge
+module.98.name	Magiker
+module.99.name	Rödluvan
+module.100.name	Promenadstil
+module.101.name	Hatsune Miku: fjäril
+module.102.name	Hjärtejägare
+module.103.name	Kluven
+module.104.name	Vit klänning
+module.105.name	Vintageklänning
+module.106.name	Färgglad karamell
+module.107.name	Skola
+module.108.name	Omloppsbana
+module.109.name	Gotisk
+module.110.name	Naturlig
+module.111.name	Demoner och döda
+module.113.name	Ädel
+module.115.name	Upphöjd
+module.116.name	Meteorit
+module.117.name	Dimensionell
+module.121.name	Ånger
+module.122.name	Marionett alt.
+module.124.name	Månskensfjäril
+module.126.name	Lögnare
+module.130.name	Regnbågslinjer
+module.131.name	Apelsinblom
+module.133.name	Rosa Bianca alt.
+module.134.name	Marionett
+module.135.name	Fluffig pastell
+module.136.name	Chat Noir alt.
+module.138.name	Hallon
+module.139.name	Hallon (räv)
+module.143.name	Solros
+module.144.name	Bluffmakare
+module.146.name	Feklänning
+module.147.name	Punkig
+module.149.name	Indigo (räv)
+module.150.name	Skolans träningsoverall
+module.151.name	Märkligt mörk
+module.154.name	Törnros
+module.156.name	Vit kant
+module.157.name	Megurine Luka: blom
+module.159.name	Häxflicka
+module.163.name	Rekryterare
+module.164.name	Efterträdare
+module.165.name	Frestelse
+module.166.name	Blommig
+module.167.name	Cyberkatt
+module.169.name	Viol
+module.170.name	Vit blazer
+module.174.name	Rosa Blue alt.
+module.175.name	Semester
+module.176.name	Fluffig kappa
+module.178.name	Scharlakan
+module.180.name	Taisho-nostalgi
+module.181.name	Flammande
+module.182.name	Marina band
+module.183.name	Frestelse alt.
+cstm_item.0.name	Båglösa glasögon (silver)
+cstm_item.1.name	Båglösa glasögon (röda)
+cstm_item.2.name	Halvbågade glasögon (silver)
+cstm_item.3.name	Halvbågade glasögon (bruna)
+cstm_item.4.name	Glasögon med båge (orange)
+cstm_item.5.name	Glasögon med båge (svarta)
+cstm_item.6.name	Underbågade glasögon (blå)
+cstm_item.7.name	Underbågade glasögon (rosa)
+cstm_item.8.name	Virvelglasögon
+cstm_item.9.name	Spetsiga glasögon (svarta)
+cstm_item.10.name	Spetsiga glasögon (röda)
+cstm_item.11.name	Solglasögon
+cstm_item.12.name	Skyddsglasögon
+cstm_item.13.name	Cybervisir
+cstm_item.14.name	Monokel
+cstm_item.15.name	Sovmask
+cstm_item.16.name	Sovmask (anime)
+cstm_item.17.name	Svart ögonlapp
+cstm_item.18.name	Grön ögonlapp
+cstm_item.19.name	Gul ögonlapp
+cstm_item.20.name	Orange ögonlapp
+cstm_item.21.name	Rosa ögonlapp
+cstm_item.22.name	Blå ögonlapp
+cstm_item.23.name	Röd ögonlapp
+cstm_item.24.name	Vit ögonlapp
+cstm_item.25.name	Kinesisk operamask (blå)
+cstm_item.26.name	Kinesisk operamask (röd)
+cstm_item.27.name	Fjärilsmask
+cstm_item.28.name	Maskeradmask
+cstm_item.29.name	Fantommask
+cstm_item.30.name	Gasmask
+cstm_item.31.name	No-mask (demon)
+cstm_item.32.name	No-mask (kvinna)
+cstm_item.33.name	No-mask (gammal man)
+cstm_item.34.name	Munskydd
+cstm_item.35.name	Munskydd (med tunga)
+cstm_item.36.name	Munskydd (ω)
+cstm_item.37.name	Munskydd (ε)
+cstm_item.38.name	Morrhår
+cstm_item.39.name	Gloria
+cstm_item.40.name	Kycklingar
+cstm_item.41.name	Sjuksköterskemössa
+cstm_item.42.name	Hårband för husa
+cstm_item.43.name	Svarta kattöron
+cstm_item.44.name	Vita kattöron
+cstm_item.45.name	Orange kattöron
+cstm_item.46.name	Svarta kaninöron
+cstm_item.47.name	Vita kaninöron
+cstm_item.48.name	Rosa kaninöron
+cstm_item.49.name	Onihorn
+cstm_item.50.name	Djävulshorn
+cstm_item.51.name	Rufstofs (grön)
+cstm_item.52.name	Rufstofs (gul H)
+cstm_item.53.name	Rufstofs (gul V)
+cstm_item.54.name	Rufstofs (rosa)
+cstm_item.55.name	Rufstofs (blå)
+cstm_item.56.name	Rufstofs (brun)
+cstm_item.57.name	Fluga (guld)
+cstm_item.58.name	Fluga (svart)
+cstm_item.59.name	Fluga (röd)
+cstm_item.60.name	Rosett (blå)
+cstm_item.61.name	Rosett (gul)
+cstm_item.62.name	Rosett (rosa)
+cstm_item.63.name	Bjällra (guld)
+cstm_item.64.name	Bjällra (silver)
+cstm_item.65.name	Ljusvingar
+cstm_item.66.name	Änglavingar
+cstm_item.67.name	Fjärilsvingar
+cstm_item.68.name	Djävulsvingar
+cstm_item.69.name	Nalle
+cstm_item.70.name	Ryggsäck
+cstm_item.71.name	Ränsel
+cstm_item.72.name	Skolväska (svart)
+cstm_item.73.name	Skolväska (röd)
+cstm_item.75.name	Kattsvans (svart)
+cstm_item.76.name	Kattsvans (vit)
+cstm_item.77.name	Kattsvans (randig)
+cstm_item.78.name	Kaninsvans (svart)
+cstm_item.79.name	Kaninsvans (vit)
+cstm_item.80.name	Kaninsvans (rosa)
+cstm_item.81.name	Rävsvans
+cstm_item.82.name	Djävulssvans
+cstm_item.83.name	Röd Puyo-mössa
+cstm_item.84.name	Grönt Puyo-hårspänne
+cstm_item.85.name	Uppdragsnyckel
+cstm_item.86.name	Guldkrona
+cstm_item.87.name	Platinakrona
+cstm_item.88.name	Stilrena glasögon (indigo)
+cstm_item.89.name	Stilrena glasögon (lila)
+cstm_item.90.name	Runda glasögon (silver)
+cstm_item.91.name	Runda glasögon (bruna)
+cstm_item.96.name	Sovmask (serie)
+cstm_item.97.name	Stilrena solglasögon
+cstm_item.98.name	Simglasögon
+cstm_item.99.name	Skojglasögon
+cstm_item.100.name	Clownnäsa
+cstm_item.101.name	Rävmask
+cstm_item.102.name	Liten hög hatt
+cstm_item.103.name	Kockmössa
+cstm_item.106.name	Märke
+cstm_item.107.name	Namnskylt Miku
+cstm_item.108.name	Namnskylt Rin
+cstm_item.109.name	Namnskylt Len
+cstm_item.110.name	Namnskylt Luka
+cstm_item.111.name	Namnskylt Kaito
+cstm_item.112.name	Namnskylt Meiko
+cstm_item.113.name	Ryggsäck med affischer
+cstm_item.114.name	Skolväska med blockflöjt (svart)
+cstm_item.115.name	Skolväska med blockflöjt (röd)
+cstm_item.117.name	Lösmustasch
+cstm_item.118.name	Svart censurbalk
+cstm_item.119.name	PD-001-glasögon
+cstm_item.120.name	PD-002-glasögon (underbåge)
+cstm_item.121.name	Ögonmask
+cstm_item.122.name	Näbb
+cstm_item.123.name	Halvmask
+cstm_item.124.name	Jätteglasögon
+cstm_item.125.name	Svetsmask
+cstm_item.126.name	Spökpannband
+cstm_item.127.name	Hundöron
+cstm_item.128.name	Parabolantenn
+cstm_item.130.name	Rykande arg
+cstm_item.131.name	Svettdroppar (höger)
+cstm_item.132.name	Svettdroppar (vänster)
+cstm_item.133.name	Hjärta ovanför huvudet
+cstm_item.134.name	Fågelbo
+cstm_item.135.name	Djävulsvingar (huvud)
+cstm_item.136.name	Partyhatt (röd)
+cstm_item.137.name	Partyhatt (blå)
+cstm_item.138.name	Partyhatt (gul)
+cstm_item.139.name	Vithaj
+cstm_item.140.name	Pumpahuvud
+cstm_item.141.name	Bagghorn
+cstm_item.142.name	Snögubbshuvud
+cstm_item.143.name	Leende snögubbshuvud
+cstm_item.144.name	Timerlampa (grön)
+cstm_item.145.name	Timerlampa (röd)
+cstm_item.146.name	Munspel
+cstm_item.147.name	Löskrage
+cstm_item.148.name	Nybörjarmärke
+cstm_item.149.name	Hjärta
+cstm_item.150.name	Guldmedalj
+cstm_item.151.name	Silvermedalj
+cstm_item.152.name	Bronsmedalj
+cstm_item.153.name	Haklapp Miku
+cstm_item.154.name	Haklapp Rin
+cstm_item.155.name	Haklapp Len
+cstm_item.156.name	Haklapp Luka
+cstm_item.157.name	Haklapp Kaito
+cstm_item.158.name	Haklapp Meiko
+cstm_item.159.name	Brustet hjärta
+cstm_item.160.name	Mekaniska vingar
+cstm_item.161.name	Stor röd knapp
+cstm_item.162.name	Hundsvans
+cstm_item.163.name	Skolbag
+cstm_item.164.name	Hängande katt
+cstm_item.165.name	Dinosauriesvans
+cstm_item.166.name	Nekomata-svansar
+cstm_item.167.name	Nio rävsvansar
+cstm_skin.0.name	Standardskin
+cstm_skin.1.name	Guldskin
+cstm_skin.2.name	Platinaskin
+cstm_skin.3.name	Miku (koncept)
+cstm_skin.4.name	Rin (koncept)
+cstm_skin.5.name	Len (koncept)
+cstm_skin.6.name	Luka (koncept)
+cstm_skin.7.name	Kaito (koncept)
+cstm_skin.8.name	Meiko (koncept)
+cstm_skin.9.name	All Stars (regnbågsmusik)
+cstm_skin.10.name	Mikudayo-brigaden
+cstm_skin.11.name	Mikunano (blommor)
+cstm_skin.12.name	Huvudbild (A)
+cstm_skin.13.name	Huvudbild (B)
+cstm_skin.14.name	Sommarminnen (brun)
+cstm_skin.15.name	Kattcape (ränder)
+cstm_skin.16.name	Miku med katter
+cstm_skin.17.name	Rin (röd och svart)
+cstm_skin.18.name	Len (regnbåge)
+cstm_skin.19.name	Rin (tranans ställning)
+cstm_skin.20.name	Len (tigerns ställning)
+cstm_skin.21.name	Oskuld och Amour (ros)
+cstm_skin.22.name	Luka (blommor)
+cstm_skin.23.name	All Stars (musik)
+cstm_skin.24.name	Requiem (röda rosor)
+cstm_skin.25.name	Meiko (högtalare)
+cstm_skin.26.name	Pierretta (cirkus)
 room.18032	Cyberpod (Miku)
 room.18090	Cyberpod (Rin)
 room.18147	Cyberpod (Len)

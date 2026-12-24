@@ -3271,7 +3271,7 @@ cstm_item.61.name	Ruban jaune
 cstm_item.62.name	Ruban rose
 cstm_item.63.name	Clochette dorée
 cstm_item.64.name	Clochette argentée
-cstm_item.65.name	Ailes légères
+cstm_item.65.name	Ailes de lumière
 cstm_item.66.name	Ailes d'ange
 cstm_item.67.name	Ailes de papillon
 cstm_item.68.name	Ailes de démon
@@ -3303,7 +3303,7 @@ cstm_item.93.name	Shiteyan'yo
 cstm_item.94.name	Hachune Miku
 cstm_item.95.name	Larval Rin
 cstm_item.96.name	Masque de sommeil (comics)
-cstm_item.97.name	Lunettes chic
+cstm_item.97.name	Lunettes de soleil chic
 cstm_item.98.name	Lunettes de natation
 cstm_item.99.name	Lunettes amusantes
 cstm_item.100.name	Nez de clown

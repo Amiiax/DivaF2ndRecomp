@@ -2463,6 +2463,336 @@ button.NAME	ИМЯ
 button.DIFF	УРОВ.
 button.CLEARS	ПРОЙДЕНО
 button.Favorites	Избранное
+module.2.name	Глубокое небо
+module.3.name	Лиловая бабочка
+module.5.name	Лаборантка
+module.7.name	Невинность
+module.8.name	Тёмный ангел
+module.9.name	Летние воспоминания
+module.10.name	Изумруд
+module.11.name	Одиночество
+module.12.name	Святая богиня
+module.13.name	Стиль FOnewearl
+module.14.name	Кошачья накидка
+module.15.name	Агитация
+module.16.name	Звёздный голос
+module.17.name	Сердцебиение
+module.18.name	Анютины глазки
+module.19.name	Racing Miku 2012
+module.20.name	Тиран фабрики
+module.22.name	Бикини в горошек
+module.23.name	Купальник
+module.24.name	Юката
+module.25.name	Мику-бегунья
+module.26.name	Девушка с бантом
+module.29.name	Меланхолия
+module.30.name	Передатчик
+module.33.name	Полосатое бикини
+module.34.name	Школьный купальник
+module.35.name	Юката
+module.36.name	Ученица чародея
+module.37.name	Стильная энергия R
+module.38.name	Классическая форма
+module.41.name	Фейерверк
+module.42.name	Приёмник
+module.44.name	Журавль
+module.45.name	Плохой парень
+module.46.name	Плавательные шорты
+module.47.name	Юката
+module.48.name	Стильная энергия L
+module.49.name	Школьный совет
+module.50.name	Оператор Border Break
+module.52.name	Легко и уютно
+module.53.name	Вечная белизна
+module.55.name	Рубин
+module.56.name	Пляжное бикини
+module.57.name	Спортивный купальник
+module.58.name	Юката
+module.59.name	Лесная нимфа
+module.60.name	Пчелиная матка
+module.61.name	После уроков
+module.64.name	Виновен
+module.65.name	Генерал
+module.66.name	Плавки до колен
+module.67.name	Юката
+module.68.name	Гений
+module.69.name	Форма★Худи
+module.71.name	Синий кристалл
+module.72.name	Красное Рождество
+module.73.name	Длинное парео
+module.74.name	Водное поло
+module.75.name	Юката
+module.76.name	Свисток
+module.77.name	Выпускница
+module.79.name	Плохой парень alt.
+module.80.name	Генерал alt.
+module.81.name	Первая сакура: цветок
+module.82.name	Вторая сакура: бабочка
+module.83.name	Вторая сакура: танец вееров
+module.84.name	Третья сакура: клён
+module.85.name	Нулевая сакура: камелия
+module.86.name	Нулевая сакура: синий снег
+module.88.name	Ножницы
+module.89.name	Плут
+module.90.name	Фанат Рин № 1
+module.91.name	Вторая сакура: бабочка alt.
+module.92.name	Фанат Рин № 2
+module.95.name	Snow Miku 2013 alt.
+module.96.name	Стиль будущего
+module.97.name	Котёнок
+module.98.name	Фокусница
+module.99.name	Красная Шапочка
+module.100.name	На прогулку
+module.101.name	Hatsune Miku: бабочка
+module.102.name	Охотница за сердцами
+module.103.name	Разлад
+module.104.name	Белое платье
+module.105.name	Винтажное платье
+module.106.name	Цветной леденец
+module.107.name	Школа
+module.108.name	Орбита
+module.109.name	Готика
+module.110.name	Естественность
+module.111.name	Демоны и мертвецы
+module.113.name	Благородство
+module.115.name	Превосходство
+module.116.name	Метеорит
+module.117.name	Измерение
+module.121.name	Сожаление
+module.122.name	Марионетка alt.
+module.123.name	Сирена
+module.124.name	Лунная бабочка
+module.126.name	Лгунья
+module.130.name	Радужные линии
+module.131.name	Цветок апельсина
+module.133.name	Rosa Bianca alt.
+module.134.name	Марионетка
+module.135.name	Пушистая пастель
+module.136.name	Chat Noir alt.
+module.137.name	Реактор
+module.138.name	Малина
+module.139.name	Малина (лиса)
+module.143.name	Подсолнух
+module.144.name	Обманщик
+module.146.name	Платье феи
+module.147.name	Панк
+module.149.name	Indigo (лиса)
+module.150.name	Школьная олимпийка
+module.151.name	Странная тьма
+module.154.name	Роза с шипами
+module.156.name	Белая грань
+module.157.name	Megurine Luka: цветок
+module.159.name	Ведьмочка
+module.160.name	Кибернация
+module.163.name	Вербовщица
+module.164.name	Наследница
+module.165.name	Искушение
+module.166.name	Цветочный
+module.167.name	Киберкот
+module.169.name	Фиалка
+module.170.name	Белый блейзер
+module.174.name	Rosa Blue alt.
+module.175.name	Каникулы
+module.176.name	Пушистое пальто
+module.178.name	Алый
+module.180.name	Ностальгия Тайсё
+module.181.name	Пламя
+module.182.name	Морские ленты
+module.183.name	Искушение alt.
+cstm_item.0.name	Очки без оправы (серебро)
+cstm_item.1.name	Очки без оправы (красные)
+cstm_item.2.name	Очки в полуоправе (серебро)
+cstm_item.3.name	Очки в полуоправе (коричневые)
+cstm_item.4.name	Очки в оправе (оранжевые)
+cstm_item.5.name	Очки в оправе (чёрные)
+cstm_item.6.name	Очки с нижней оправой (синие)
+cstm_item.7.name	Очки с нижней оправой (розовые)
+cstm_item.8.name	Очки-спирали
+cstm_item.9.name	Острые очки (чёрные)
+cstm_item.10.name	Острые очки (красные)
+cstm_item.11.name	Тёмные очки
+cstm_item.12.name	Защитные очки
+cstm_item.13.name	Кибервизор
+cstm_item.14.name	Монокль
+cstm_item.15.name	Маска для сна
+cstm_item.16.name	Маска для сна (аниме)
+cstm_item.17.name	Повязка на глаз (чёрная)
+cstm_item.18.name	Повязка на глаз (зелёная)
+cstm_item.19.name	Повязка на глаз (жёлтая)
+cstm_item.20.name	Повязка на глаз (оранжевая)
+cstm_item.21.name	Повязка на глаз (розовая)
+cstm_item.22.name	Повязка на глаз (синяя)
+cstm_item.23.name	Повязка на глаз (красная)
+cstm_item.24.name	Повязка на глаз (белая)
+cstm_item.25.name	Маска китайской оперы (синяя)
+cstm_item.26.name	Маска китайской оперы (красная)
+cstm_item.27.name	Маска бабочки
+cstm_item.28.name	Маскарадная маска
+cstm_item.29.name	Маска призрака
+cstm_item.30.name	Противогаз
+cstm_item.31.name	Маска но (демон)
+cstm_item.32.name	Маска но (женщина)
+cstm_item.33.name	Маска но (старик)
+cstm_item.34.name	Белая маска
+cstm_item.35.name	Белая маска (с языком)
+cstm_item.36.name	Белая маска (ω)
+cstm_item.37.name	Белая маска (ε)
+cstm_item.38.name	Кошачьи усы
+cstm_item.39.name	Нимб
+cstm_item.40.name	Цыплята
+cstm_item.41.name	Чепчик медсестры
+cstm_item.42.name	Ободок горничной
+cstm_item.43.name	Кошачьи ушки (чёрные)
+cstm_item.44.name	Кошачьи ушки (белые)
+cstm_item.45.name	Кошачьи ушки (рыжие)
+cstm_item.46.name	Кроличьи ушки (чёрные)
+cstm_item.47.name	Кроличьи ушки (белые)
+cstm_item.48.name	Кроличьи ушки (розовые)
+cstm_item.49.name	Рог они
+cstm_item.50.name	Рога дьявола
+cstm_item.51.name	Вихор (зелёный)
+cstm_item.52.name	Вихор (жёлтый П)
+cstm_item.53.name	Вихор (жёлтый Л)
+cstm_item.54.name	Вихор (розовый)
+cstm_item.55.name	Вихор (синий)
+cstm_item.56.name	Вихор (коричневый)
+cstm_item.57.name	Бабочка на шею (золотая)
+cstm_item.58.name	Бабочка на шею (чёрная)
+cstm_item.59.name	Бабочка на шею (красная)
+cstm_item.60.name	Бант (синий)
+cstm_item.61.name	Бант (жёлтый)
+cstm_item.62.name	Бант (розовый)
+cstm_item.63.name	Бубенчик (золотой)
+cstm_item.64.name	Бубенчик (серебряный)
+cstm_item.65.name	Крылья света
+cstm_item.66.name	Крылья ангела
+cstm_item.67.name	Крылья бабочки
+cstm_item.68.name	Крылья дьявола
+cstm_item.69.name	Плюшевый мишка
+cstm_item.70.name	Рюкзак
+cstm_item.71.name	Котомка
+cstm_item.72.name	Ранец (чёрный)
+cstm_item.73.name	Ранец (красный)
+cstm_item.74.name	Реактивный ранец
+cstm_item.75.name	Кошачий хвост (чёрный)
+cstm_item.76.name	Кошачий хвост (белый)
+cstm_item.77.name	Кошачий хвост (полосатый)
+cstm_item.78.name	Кроличий хвостик (чёрный)
+cstm_item.79.name	Кроличий хвостик (белый)
+cstm_item.80.name	Кроличий хвостик (розовый)
+cstm_item.81.name	Лисий хвост
+cstm_item.82.name	Хвост дьявола
+cstm_item.83.name	Шапка "Красный Пуё"
+cstm_item.84.name	Заколка "Зелёный Пуё"
+cstm_item.85.name	Заводной ключ
+cstm_item.86.name	Золотая корона
+cstm_item.87.name	Платиновая корона
+cstm_item.88.name	Модные очки (индиго)
+cstm_item.89.name	Модные очки (лиловые)
+cstm_item.90.name	Круглые очки (серебро)
+cstm_item.91.name	Круглые очки (коричневые)
+cstm_item.92.name	Тако Лука
+cstm_item.93.name	Ситэянъё
+cstm_item.94.name	Хатюнэ Мику
+cstm_item.95.name	Личинка Рин
+cstm_item.96.name	Маска для сна (комикс)
+cstm_item.97.name	Модные тёмные очки
+cstm_item.98.name	Очки для плавания
+cstm_item.99.name	Шуточные очки
+cstm_item.100.name	Клоунский нос
+cstm_item.101.name	Маска лисы
+cstm_item.102.name	Мини-цилиндр
+cstm_item.103.name	Поварской колпак
+cstm_item.104.name	Эбоси
+cstm_item.105.name	Микудайо
+cstm_item.106.name	Значок
+cstm_item.107.name	Бейдж: Мику
+cstm_item.108.name	Бейдж: Рин
+cstm_item.109.name	Бейдж: Лен
+cstm_item.110.name	Бейдж: Лука
+cstm_item.111.name	Бейдж: Кайто
+cstm_item.112.name	Бейдж: Мейко
+cstm_item.113.name	Рюкзак с плакатами
+cstm_item.114.name	Ранец с флейтой (чёрный)
+cstm_item.115.name	Ранец с флейтой (красный)
+cstm_item.116.name	Микудайо (мини)
+cstm_item.117.name	Накладные усы
+cstm_item.118.name	Чёрная полоска
+cstm_item.119.name	Очки PD-001
+cstm_item.120.name	Очки PD-002 с нижней оправой
+cstm_item.121.name	Маска для глаз
+cstm_item.122.name	Клюв
+cstm_item.123.name	Полумаска
+cstm_item.124.name	Огромные очки
+cstm_item.125.name	Маска сварщика
+cstm_item.126.name	Повязка призрака
+cstm_item.127.name	Собачьи ушки
+cstm_item.128.name	Спутниковая тарелка
+cstm_item.130.name	Пар из ушей
+cstm_item.131.name	Капли пота (справа)
+cstm_item.132.name	Капли пота (слева)
+cstm_item.133.name	Сердце над головой
+cstm_item.134.name	Птичье гнездо
+cstm_item.135.name	Крылья дьявола (голова)
+cstm_item.136.name	Праздничный колпак (красный)
+cstm_item.137.name	Праздничный колпак (синий)
+cstm_item.138.name	Праздничный колпак (жёлтый)
+cstm_item.139.name	Белая акула
+cstm_item.140.name	Голова-тыква
+cstm_item.141.name	Рога барана
+cstm_item.142.name	Голова снеговика
+cstm_item.143.name	Голова весёлого снеговика
+cstm_item.144.name	Лампа таймера (зелёная)
+cstm_item.145.name	Лампа таймера (красная)
+cstm_item.146.name	Губная гармошка
+cstm_item.147.name	Съёмный воротник
+cstm_item.148.name	Значок новичка
+cstm_item.149.name	Сердце
+cstm_item.150.name	Золотая медаль
+cstm_item.151.name	Серебряная медаль
+cstm_item.152.name	Бронзовая медаль
+cstm_item.153.name	Слюнявчик: Мику
+cstm_item.154.name	Слюнявчик: Рин
+cstm_item.155.name	Слюнявчик: Лен
+cstm_item.156.name	Слюнявчик: Лука
+cstm_item.157.name	Слюнявчик: Кайто
+cstm_item.158.name	Слюнявчик: Мейко
+cstm_item.159.name	Разбитое сердце
+cstm_item.160.name	Механические крылья
+cstm_item.161.name	Большая красная кнопка
+cstm_item.162.name	Собачий хвост
+cstm_item.163.name	Школьная сумка
+cstm_item.164.name	Висящий кот
+cstm_item.165.name	Хвост динозавра
+cstm_item.166.name	Хвосты нэкоматы
+cstm_item.167.name	Девять лисьих хвостов
+cstm_skin.0.name	Обычный облик
+cstm_skin.1.name	Золотой облик
+cstm_skin.2.name	Платиновый облик
+cstm_skin.3.name	Мику (концепт)
+cstm_skin.4.name	Рин (концепт)
+cstm_skin.5.name	Лен (концепт)
+cstm_skin.6.name	Лука (концепт)
+cstm_skin.7.name	Кайто (концепт)
+cstm_skin.8.name	Мейко (концепт)
+cstm_skin.9.name	All Stars (радужная музыка)
+cstm_skin.10.name	Отряд Микудайо
+cstm_skin.11.name	Mikunano (цветы)
+cstm_skin.12.name	Главный арт (A)
+cstm_skin.13.name	Главный арт (B)
+cstm_skin.14.name	Летние воспоминания (коричневый)
+cstm_skin.15.name	Кошачья накидка (полоски)
+cstm_skin.16.name	Мику с котами
+cstm_skin.17.name	Рин (красный и чёрный)
+cstm_skin.18.name	Лен (радуга)
+cstm_skin.19.name	Рин (стойка журавля)
+cstm_skin.20.name	Лен (стойка тигра)
+cstm_skin.21.name	Innocent и Amour (роза)
+cstm_skin.22.name	Лука (цветы)
+cstm_skin.23.name	All Stars (музыка)
+cstm_skin.24.name	Requiem (красные розы)
+cstm_skin.25.name	Мейко (динамик)
+cstm_skin.26.name	Pierretta (цирк)
 room.18032	Киберпод (Мику)
 room.18090	Киберпод (Рин)
 room.18147	Киберпод (Лен)

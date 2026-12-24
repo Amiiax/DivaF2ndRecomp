@@ -2,9 +2,8 @@
 # One line per string: game string id, a tab, the text. "\n" is a new line.
 # Song names, lyrics and character names are left to the game.
 # "name": as listed in the F1 menu. "menu.<English>": the F1 menu itself. "button.<English>": the pictures of tools/make_buttons.py.
-# Skins (gm_customize_skin_tbl.farc).
 name	Tiếng Việt
-letters	ĂăĐđĩũơƯưẠạẢảẤấầẨẩẫậắằẳẵẶặẹẻẽếềểễỆệỉỊịọỏỐốỒồổỗộớỜờỞởỡợụủứỪừửữựỷỹ
+letters	ĂăĐđĩũơƯưẠạẢảẤấầẨẩẫậắằẳẵẶặẹẻẽếềểễỆệỉỊịọỏỐốỒồổỗộớỜờỞởỡợụủứỪừửữựỳỷỹ
 100000	Chơi game nhịp điệu.
 100001	Ghé thăm phòng của nhân vật.
 100002	Mua module và vật phẩm.
@@ -2465,6 +2464,327 @@ button.NAME	TÊN
 button.DIFF	ĐỘ KHÓ
 button.CLEARS	ĐÃ QUA
 button.Favorites	Yêu thích
+module.2.name	Trời thẳm
+module.3.name	Bướm tím
+module.5.name	Cô gái phòng lab
+module.7.name	Ngây thơ
+module.8.name	Thiên thần bóng tối
+module.9.name	Ký ức mùa hè
+module.10.name	Ngọc lục bảo
+module.11.name	Cô độc
+module.12.name	Nữ thần thánh khiết
+module.13.name	Phong cách FOnewearl
+module.14.name	Áo choàng mèo
+module.15.name	Kích động
+module.16.name	Giọng ca vì sao
+module.17.name	Nhịp tim
+module.18.name	Hoa păng-xê
+module.19.name	Racing Miku 2012
+module.20.name	Bạo chúa nhà máy
+module.22.name	Bikini chấm bi
+module.23.name	Đồ bơi
+module.24.name	Yukata
+module.25.name	Miku chạy bộ
+module.26.name	Cô gái ruy băng
+module.29.name	U sầu
+module.30.name	Máy phát
+module.33.name	Bikini kẻ sọc
+module.34.name	Đồ bơi học sinh
+module.35.name	Yukata
+module.36.name	Phù thủy tập sự
+module.37.name	Năng lượng phong cách R
+module.38.name	Đồng phục truyền thống
+module.41.name	Pháo hoa
+module.42.name	Máy thu
+module.44.name	Hạc
+module.45.name	Trai hư
+module.46.name	Quần đùi bơi
+module.47.name	Yukata
+module.48.name	Năng lượng phong cách L
+module.49.name	Hội học sinh
+module.50.name	Điều phối viên Border Break
+module.52.name	Nhẹ nhàng thoải mái
+module.53.name	Trắng vĩnh cửu
+module.55.name	Hồng ngọc
+module.56.name	Bikini nghỉ dưỡng
+module.57.name	Đồ bơi thi đấu
+module.58.name	Yukata
+module.59.name	Tiên rừng
+module.60.name	Ong chúa
+module.61.name	Sau giờ học
+module.64.name	Tội lỗi
+module.65.name	Tướng quân
+module.66.name	Quần bơi lửng
+module.67.name	Yukata
+module.68.name	Thiên tài
+module.69.name	Đồng phục★Hoodie
+module.71.name	Pha lê xanh
+module.72.name	Giáng sinh đỏ
+module.73.name	Pareo dài
+module.74.name	Bóng nước
+module.75.name	Yukata
+module.76.name	Còi
+module.77.name	Cử nhân
+module.79.name	Trai hư alt.
+module.80.name	Tướng quân alt.
+module.81.name	Sakura thứ nhất: hoa
+module.82.name	Sakura thứ hai: bướm
+module.83.name	Sakura thứ hai: múa quạt
+module.84.name	Sakura thứ ba: lá phong
+module.85.name	Sakura số không: hoa trà
+module.86.name	Sakura số không: tuyết xanh
+module.88.name	Kéo
+module.89.name	Kẻ tinh quái
+module.90.name	Fan số 1 của Rin
+module.91.name	Sakura thứ hai: bướm alt.
+module.92.name	Fan số 2 của Rin
+module.95.name	Snow Miku 2013 alt.
+module.96.name	Phong cách tương lai
+module.97.name	Mèo con
+module.98.name	Ảo thuật gia
+module.99.name	Cô bé quàng khăn đỏ
+module.100.name	Đồ đi dạo
+module.101.name	Hatsune Miku: bướm
+module.102.name	Thợ săn trái tim
+module.103.name	Giằng xé
+module.104.name	Váy trắng
+module.105.name	Váy cổ điển
+module.106.name	Kẹo sắc màu
+module.107.name	Trường học
+module.108.name	Quỹ đạo
+module.110.name	Tự nhiên
+module.111.name	Quỷ dữ và xác sống
+module.113.name	Cao quý
+module.115.name	Tối thượng
+module.116.name	Thiên thạch
+module.117.name	Chiều không gian
+module.121.name	Hối tiếc
+module.122.name	Con rối alt.
+module.123.name	Tiên cá Siren
+module.124.name	Bướm đêm trăng
+module.126.name	Kẻ nói dối
+module.130.name	Đường nét cầu vồng
+module.131.name	Hoa cam
+module.133.name	Rosa Bianca alt.
+module.134.name	Con rối
+module.135.name	Pastel bồng bềnh
+module.136.name	Chat Noir alt.
+module.138.name	Mâm xôi
+module.139.name	Mâm xôi (cáo)
+module.143.name	Hoa hướng dương
+module.144.name	Kẻ giả mạo
+module.146.name	Váy tiên
+module.147.name	Chất punk
+module.149.name	Indigo (cáo)
+module.150.name	Áo khoác thể dục
+module.151.name	Bóng tối kỳ lạ
+module.154.name	Hồng gai
+module.156.name	Viền trắng
+module.157.name	Megurine Luka: hoa
+module.159.name	Cô bé phù thủy
+module.160.name	Quốc gia mạng
+module.163.name	Nhà tuyển dụng
+module.164.name	Người kế vị
+module.165.name	Cám dỗ
+module.166.name	Sắc hoa
+module.167.name	Mèo cyber
+module.169.name	Hoa violet
+module.170.name	Blazer trắng
+module.174.name	Rosa Blue alt.
+module.175.name	Kỳ nghỉ
+module.176.name	Áo khoác bông
+module.178.name	Đỏ tươi
+module.180.name	Hoài niệm Taisho
+module.181.name	Rực cháy
+module.182.name	Ruy băng biển
+module.183.name	Cám dỗ alt.
+cstm_item.0.name	Kính không gọng (bạc)
+cstm_item.1.name	Kính không gọng (đỏ)
+cstm_item.2.name	Kính nửa gọng (bạc)
+cstm_item.3.name	Kính nửa gọng (nâu)
+cstm_item.4.name	Kính có gọng (cam)
+cstm_item.5.name	Kính có gọng (đen)
+cstm_item.6.name	Kính gọng dưới (xanh)
+cstm_item.7.name	Kính gọng dưới (hồng)
+cstm_item.8.name	Kính xoáy ốc
+cstm_item.9.name	Kính nhọn (đen)
+cstm_item.10.name	Kính nhọn (đỏ)
+cstm_item.11.name	Kính râm
+cstm_item.12.name	Kính bảo hộ
+cstm_item.13.name	Kính cyber
+cstm_item.14.name	Kính một mắt
+cstm_item.15.name	Bịt mắt ngủ
+cstm_item.16.name	Bịt mắt ngủ (anime)
+cstm_item.17.name	Băng che mắt (đen)
+cstm_item.18.name	Băng che mắt (xanh lá)
+cstm_item.19.name	Băng che mắt (vàng)
+cstm_item.20.name	Băng che mắt (cam)
+cstm_item.21.name	Băng che mắt (hồng)
+cstm_item.22.name	Băng che mắt (xanh dương)
+cstm_item.23.name	Băng che mắt (đỏ)
+cstm_item.24.name	Băng che mắt (trắng)
+cstm_item.25.name	Mặt nạ kinh kịch (xanh)
+cstm_item.26.name	Mặt nạ kinh kịch (đỏ)
+cstm_item.27.name	Mặt nạ bướm
+cstm_item.28.name	Mặt nạ vũ hội
+cstm_item.29.name	Mặt nạ bóng ma
+cstm_item.30.name	Mặt nạ phòng độc
+cstm_item.31.name	Mặt nạ Noh (quỷ)
+cstm_item.32.name	Mặt nạ Noh (thiếu nữ)
+cstm_item.33.name	Mặt nạ Noh (ông lão)
+cstm_item.34.name	Khẩu trang trắng
+cstm_item.35.name	Khẩu trang trắng (lè lưỡi)
+cstm_item.36.name	Khẩu trang trắng (ω)
+cstm_item.37.name	Khẩu trang trắng (ε)
+cstm_item.38.name	Ria mèo
+cstm_item.39.name	Vầng hào quang
+cstm_item.40.name	Gà con
+cstm_item.41.name	Mũ y tá
+cstm_item.42.name	Băng đô hầu gái
+cstm_item.43.name	Tai mèo (đen)
+cstm_item.44.name	Tai mèo (trắng)
+cstm_item.45.name	Tai mèo (cam)
+cstm_item.46.name	Tai thỏ (đen)
+cstm_item.47.name	Tai thỏ (trắng)
+cstm_item.48.name	Tai thỏ (hồng)
+cstm_item.49.name	Sừng oni
+cstm_item.50.name	Sừng quỷ
+cstm_item.51.name	Chỏm tóc vểnh (xanh lá)
+cstm_item.52.name	Chỏm tóc vểnh (vàng P)
+cstm_item.53.name	Chỏm tóc vểnh (vàng T)
+cstm_item.54.name	Chỏm tóc vểnh (hồng)
+cstm_item.55.name	Chỏm tóc vểnh (xanh dương)
+cstm_item.56.name	Chỏm tóc vểnh (nâu)
+cstm_item.57.name	Nơ cổ (vàng kim)
+cstm_item.58.name	Nơ cổ (đen)
+cstm_item.59.name	Nơ cổ (đỏ)
+cstm_item.60.name	Ruy băng (xanh)
+cstm_item.61.name	Ruy băng (vàng)
+cstm_item.62.name	Ruy băng (hồng)
+cstm_item.63.name	Chuông (vàng)
+cstm_item.64.name	Chuông (bạc)
+cstm_item.65.name	Cánh ánh sáng
+cstm_item.66.name	Cánh thiên thần
+cstm_item.67.name	Cánh bướm
+cstm_item.68.name	Cánh quỷ
+cstm_item.69.name	Gấu bông
+cstm_item.70.name	Ba lô
+cstm_item.71.name	Túi rút
+cstm_item.72.name	Cặp học sinh (đen)
+cstm_item.73.name	Cặp học sinh (đỏ)
+cstm_item.74.name	Ba lô phản lực
+cstm_item.75.name	Đuôi mèo (đen)
+cstm_item.76.name	Đuôi mèo (trắng)
+cstm_item.77.name	Đuôi mèo (vằn)
+cstm_item.78.name	Đuôi thỏ (đen)
+cstm_item.79.name	Đuôi thỏ (trắng)
+cstm_item.80.name	Đuôi thỏ (hồng)
+cstm_item.81.name	Đuôi cáo
+cstm_item.82.name	Đuôi quỷ
+cstm_item.83.name	Mũ Puyo đỏ
+cstm_item.84.name	Kẹp tóc Puyo xanh
+cstm_item.85.name	Chìa lên dây cót
+cstm_item.86.name	Vương miện vàng
+cstm_item.87.name	Vương miện bạch kim
+cstm_item.88.name	Kính sành điệu (chàm)
+cstm_item.89.name	Kính sành điệu (tím)
+cstm_item.90.name	Kính tròn (bạc)
+cstm_item.91.name	Kính tròn (nâu)
+cstm_item.96.name	Bịt mắt ngủ (truyện tranh)
+cstm_item.97.name	Kính râm sành điệu
+cstm_item.98.name	Kính bơi
+cstm_item.99.name	Kính gây cười
+cstm_item.100.name	Mũi chú hề
+cstm_item.101.name	Mặt nạ cáo
+cstm_item.102.name	Mũ chóp mini
+cstm_item.103.name	Mũ đầu bếp
+cstm_item.106.name	Huy hiệu
+cstm_item.107.name	Bảng tên Miku
+cstm_item.108.name	Bảng tên Rin
+cstm_item.109.name	Bảng tên Len
+cstm_item.110.name	Bảng tên Luka
+cstm_item.111.name	Bảng tên Kaito
+cstm_item.112.name	Bảng tên Meiko
+cstm_item.113.name	Ba lô cắm áp phích
+cstm_item.114.name	Cặp cắm sáo (đen)
+cstm_item.115.name	Cặp cắm sáo (đỏ)
+cstm_item.117.name	Ria mép giả
+cstm_item.118.name	Dải đen che mắt
+cstm_item.119.name	Kính PD-001
+cstm_item.120.name	Kính gọng dưới PD-002
+cstm_item.121.name	Mặt nạ che mắt
+cstm_item.122.name	Mỏ chim
+cstm_item.123.name	Mặt nạ nửa mặt
+cstm_item.124.name	Kính khổng lồ
+cstm_item.125.name	Mặt nạ hàn
+cstm_item.126.name	Khăn tam giác hồn ma
+cstm_item.127.name	Tai chó
+cstm_item.128.name	Chảo vệ tinh
+cstm_item.130.name	Tức xì khói
+cstm_item.131.name	Giọt mồ hôi (phải)
+cstm_item.132.name	Giọt mồ hôi (trái)
+cstm_item.133.name	Trái tim trên đầu
+cstm_item.134.name	Tổ chim
+cstm_item.135.name	Cánh quỷ trên đầu
+cstm_item.136.name	Mũ tiệc (đỏ)
+cstm_item.137.name	Mũ tiệc (xanh)
+cstm_item.138.name	Mũ tiệc (vàng)
+cstm_item.139.name	Cá mập trắng lớn
+cstm_item.140.name	Đầu bí ngô
+cstm_item.141.name	Sừng cừu
+cstm_item.142.name	Đầu người tuyết
+cstm_item.143.name	Đầu người tuyết cười
+cstm_item.144.name	Đèn hẹn giờ (xanh)
+cstm_item.145.name	Đèn hẹn giờ (đỏ)
+cstm_item.146.name	Kèn harmonica
+cstm_item.147.name	Cổ áo rời
+cstm_item.148.name	Huy hiệu người mới
+cstm_item.149.name	Trái tim
+cstm_item.150.name	Huy chương vàng
+cstm_item.151.name	Huy chương bạc
+cstm_item.152.name	Huy chương đồng
+cstm_item.153.name	Yếm Miku
+cstm_item.154.name	Yếm Rin
+cstm_item.155.name	Yếm Len
+cstm_item.156.name	Yếm Luka
+cstm_item.157.name	Yếm Kaito
+cstm_item.158.name	Yếm Meiko
+cstm_item.159.name	Trái tim tan vỡ
+cstm_item.160.name	Cánh máy
+cstm_item.161.name	Nút đỏ to
+cstm_item.162.name	Đuôi chó
+cstm_item.163.name	Cặp đi học
+cstm_item.164.name	Mèo đu đưa
+cstm_item.165.name	Đuôi khủng long
+cstm_item.166.name	Đuôi nekomata
+cstm_item.167.name	Chín đuôi cáo
+cstm_skin.0.name	Skin mặc định
+cstm_skin.1.name	Skin vàng
+cstm_skin.2.name	Skin bạch kim
+cstm_skin.3.name	Miku (phác thảo)
+cstm_skin.4.name	Rin (phác thảo)
+cstm_skin.5.name	Len (phác thảo)
+cstm_skin.6.name	Luka (phác thảo)
+cstm_skin.7.name	Kaito (phác thảo)
+cstm_skin.8.name	Meiko (phác thảo)
+cstm_skin.9.name	All Stars (âm nhạc cầu vồng)
+cstm_skin.10.name	Lữ đoàn Mikudayo
+cstm_skin.11.name	Mikunano (hoa)
+cstm_skin.12.name	Hình ảnh chính (A)
+cstm_skin.13.name	Hình ảnh chính (B)
+cstm_skin.14.name	Ký ức mùa hè (nâu)
+cstm_skin.15.name	Áo choàng mèo (kẻ sọc)
+cstm_skin.16.name	Miku và những chú mèo
+cstm_skin.17.name	Rin (đỏ và đen)
+cstm_skin.18.name	Len (cầu vồng)
+cstm_skin.19.name	Rin (thế hạc)
+cstm_skin.20.name	Len (thế hổ)
+cstm_skin.21.name	Innocent và Amour (hồng)
+cstm_skin.22.name	Luka (hoa)
+cstm_skin.23.name	All Stars (âm nhạc)
+cstm_skin.24.name	Requiem (hồng đỏ)
+cstm_skin.25.name	Meiko (loa)
+cstm_skin.26.name	Pierretta (rạp xiếc)
 room.18032	Cyberpod (Miku)
 room.18090	Cyberpod (Rin)
 room.18147	Cyberpod (Len)

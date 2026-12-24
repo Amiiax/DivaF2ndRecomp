@@ -3,7 +3,7 @@
 # A string that is not here stays in English. Song names, lyrics and character names are left to the game.
 # "name": as listed in the F1 menu. "menu.<English>": the F1 menu itself. "button.<English>": the pictures of tools/make_buttons.py.
 name	简体中文
-letters	专业东丢两为丽义乐书买亚产亲仅仪们优传伤倾关兴冻减击则刚创删别剑剧办动势华单厉压厌发变叠叹吓吗启呐员响喽团园围图圆圣场块墙壶处备复够头夹奋奖妆实宽宾对寻导岁币帅师带帮庆应开弹强归录怀总恼惊愤懒戏战扰报拨择挚挥损换捣摄摆摇撑时显暂术杂极枪柜标树样检樱欢毡汉浇测渐滚满滤滩灵烦烧烫热爱玛环现电畅疯盘码确离种积笔签简篮类红约级纸线练组细织终绍经结绕给络统继续绯绿编缘缩罗职胀脸腾舱艺节苏荞荧获萨蓝袜见观视览觉计认讨让议记许论设访评识词译试诚话诞该详语误说请谁调谢谱贝败质购贴资赏赞赢车轨转软轴载较辅辑输边达过运还这进远连迟适选遗针钓钟钢钮钱钹铃银销锁锅错锤键镖镜长门闪闭问间闹闺队阴阶隐难雏页项顺须预领颈频题颜风飘飞饭饰饶饼馆马骄验鱼鲑鲜鲷鳍鸟鸡鸣鹰齐齿龙
+letters	专业东丢两为丽义乌乐书买亚产亲仅仪们优传伤倾关兴军冻减凤击则刚创删别剑剧办动势华单厉压厌发变叠叹吓吗启呐员响哟喽团园围图圆圣场块堇墙壶处备复够头夹奋奖妆实宽宾对寻导岁币帅师带帮庆应开异弹强归录忆忧怀总恶恼惊愤懒戏战执扰护报拨择挚挥损换捣摄摆摇撑时显晕暂术杂极枪枫柜标树样检樱欢毕毡汉洁浇测渐滚满滤滩灵炽烦烧烫热爱猎玛环现电畅疯盘码确离种积窝竖竞笔签简篮类红约级纪纯纵纸纹线练组细织终绍经结绕给络统继续绯绵绿缎编缘缩罗职胀脸腾舱艺节苍苏荞荧获萨蓝蔷袜裤见观觅视览觉计认讨让议记许论设访评识诈词译试诚话诞该详语误诱说请谁调谎谢谱贝败质购贴贵资赏赛赞赢车轨转软轴载较辅辑输边达过运还这进远连迟适选遗针钓钟钢钮钱钹铁铃铛铜银销锁锅错锤键镇镖镜长门闪闭问闲间闹闺队阳阴阶际隐难雏页项顺须预领颈频题颜风飘飞饭饰饶饼馆马驱骄验骗鱼鲑鲜鲨鲷鳍鸟鸡鸣鹤鹰齐齿龙
 100000	游玩节奏游戏。
 100001	到角色的房间玩。
 100002	购买模组和道具。
@@ -2464,6 +2464,382 @@ button.NAME	曲名
 button.DIFF	难度
 button.CLEARS	通关
 button.Favorites	收藏
+module.0.name	初音未来 原版
+module.1.name	初音未来 APPEND
+module.2.name	深空
+module.3.name	紫凤蝶
+module.4.name	旧日记忆
+module.5.name	理科少女
+module.6.name	马戏小丑
+module.7.name	纯真
+module.8.name	堕恶天使
+module.9.name	夏日回忆
+module.10.name	祖母绿
+module.11.name	独处
+module.12.name	圣洁女神
+module.13.name	新人类女术士风格
+module.14.name	猫猫披肩
+module.15.name	煽动者
+module.16.name	星之声
+module.17.name	心跳
+module.18.name	三色堇
+module.19.name	赛车未来2012ver.
+module.20.name	骄纵的工厂管理
+module.21.name	Hello，Good night.
+module.22.name	波点比基尼
+module.23.name	泳装
+module.24.name	浴衣风格
+module.25.name	运动未来
+module.26.name	缎带少女
+module.27.name	镜音铃 原版
+module.28.name	镜音铃 APPEND
+module.29.name	忧郁症
+module.30.name	发送器
+module.31.name	镜音铃 樱月
+module.32.name	镜音铃 雨
+module.33.name	条纹比基尼
+module.34.name	学校泳装
+module.35.name	浴衣风格
+module.36.name	未来的魔导师
+module.37.name	个性能量 右
+module.38.name	旧式学生服
+module.39.name	镜音连 原版
+module.40.name	镜音连 APPEND
+module.41.name	倾盆烟花
+module.42.name	接收器
+module.43.name	镜音连 凤月
+module.44.name	镜音连 鹤
+module.45.name	坏小子
+module.46.name	沙滩裤
+module.47.name	浴衣风格
+module.48.name	个性能量 左
+module.49.name	学生会执行部
+module.50.name	BORDER BREAK播报员
+module.51.name	巡音流歌 原版
+module.52.name	软绵绵穿搭
+module.53.name	永恒纯白
+module.54.name	爱意
+module.55.name	红宝石
+module.56.name	度假比基尼
+module.57.name	竞赛泳装
+module.58.name	浴衣风格
+module.59.name	林中的妖精公主
+module.60.name	啦啦队长
+module.61.name	放学之后
+module.62.name	KAITO 原版
+module.63.name	镇魂歌
+module.64.name	罪恶
+module.65.name	将军
+module.66.name	五分泳裤
+module.67.name	浴衣风格
+module.68.name	天才
+module.69.name	学生服套★帽衫
+module.70.name	MEIKO 原版
+module.71.name	湛蓝水晶
+module.72.name	赤红圣诞
+module.73.name	长款沙滩裙
+module.74.name	水球泳装
+module.75.name	浴衣风格
+module.76.name	响亮哨声
+module.77.name	毕业生
+module.78.name	咲音MEIKO 原版
+module.79.name	坏小子 AS
+module.80.name	将军 AS
+module.81.name	一之樱 樱花
+module.82.name	二之樱 蝴蝶
+module.83.name	二之樱 扇舞
+module.84.name	三之樱 枫香
+module.85.name	零之樱 红椿
+module.86.name	零之樱 苍雪
+module.87.name	连接
+module.88.name	剪刀
+module.89.name	欺诈者
+module.90.name	单推铃应援队1号
+module.91.name	二之樱 蝴蝶 AS
+module.92.name	单推铃应援队2号
+module.93.name	甜蜜鞭笞
+module.94.name	雪初音 2013
+module.95.name	雪初音 2013 AS
+module.96.name	未来风格
+module.97.name	猫咪
+module.98.name	魔术师
+module.99.name	小红帽未来
+module.100.name	散步风格
+module.101.name	初音未来 蝶
+module.102.name	觅心猎手
+module.103.name	矛盾
+module.104.name	洁白裙摆
+module.105.name	古韵长裙
+module.106.name	光彩糖果
+module.107.name	登校
+module.108.name	星轨
+module.109.name	哥特风
+module.110.name	自然休闲
+module.111.name	罗刹与骨骸
+module.113.name	高贵
+module.114.name	初音未来 V3
+module.115.name	无上之选
+module.116.name	天际流星
+module.117.name	次元
+module.118.name	黑猫
+module.119.name	花词
+module.120.name	华车
+module.121.name	遗憾
+module.122.name	提线木偶 AS
+module.123.name	塞壬
+module.124.name	月光凤蝶
+module.125.name	先驱者
+module.126.name	谎言
+module.127.name	街头流行
+module.128.name	白色蔷薇
+module.129.name	祝福之息
+module.130.name	七色亮线
+module.131.name	橙花盛开
+module.132.name	魔法未来
+module.133.name	白色蔷薇 AS
+module.134.name	提线木偶
+module.135.name	暖呼呼彩粉
+module.136.name	黑猫 AS
+module.137.name	反应炉
+module.138.name	镜音铃 苏芳
+module.139.name	镜音铃 苏芳妖狐
+module.140.name	欢呼软糖
+module.141.name	海市蜃楼
+module.142.name	做梦的熊猫
+module.143.name	向日葵
+module.144.name	欺骗
+module.145.name	太阳
+module.146.name	妖精的连衣裙
+module.147.name	朋克风
+module.148.name	镜音连 蓝铁
+module.149.name	镜音连 蓝铁妖狐
+module.150.name	校园外套
+module.151.name	奇异魅影
+module.152.name	恋爱的白熊
+module.153.name	抹消者
+module.154.name	彩咲
+module.155.name	晴空
+module.156.name	白色衣角
+module.157.name	巡音流歌 华
+module.158.name	贵族千金
+module.159.name	巡音流歌 小魔女风格
+module.160.name	网络王国
+module.161.name	硬摇滚
+module.162.name	VR战士装束
+module.163.name	应聘员工
+module.164.name	后继者
+module.165.name	诱惑
+module.166.name	花香
+module.167.name	电子猫
+module.168.name	时雨
+module.169.name	堇
+module.170.name	KAITO 白西装
+module.171.name	KAITO V3
+module.172.name	创造者
+module.173.name	蓝色蔷薇
+module.174.name	蓝色蔷薇 AS
+module.175.name	假日时光
+module.176.name	软绵绵外套
+module.177.name	红叶
+module.178.name	绯红
+module.179.name	美声女妖
+module.180.name	MEIKO 大正浪漫
+module.181.name	炽焰
+module.182.name	缎带海军裙
+module.183.name	诱惑 AS
+cstm_item.0.name	无框眼镜（银）
+cstm_item.1.name	无框眼镜（红）
+cstm_item.2.name	上半框眼镜（银）
+cstm_item.3.name	上半框眼镜（褐）
+cstm_item.4.name	全框眼镜（橙）
+cstm_item.5.name	全框眼镜（黑）
+cstm_item.6.name	下半框眼镜（蓝）
+cstm_item.7.name	下半框眼镜（粉）
+cstm_item.8.name	晕乎乎眼镜
+cstm_item.9.name	三角眼镜（黑）
+cstm_item.10.name	三角眼镜（红）
+cstm_item.11.name	太阳镜
+cstm_item.12.name	风镜
+cstm_item.13.name	电子面罩
+cstm_item.14.name	单边眼镜
+cstm_item.15.name	眼罩
+cstm_item.16.name	闪亮亮眼罩
+cstm_item.17.name	医用眼罩（黑）
+cstm_item.18.name	医用眼罩（绿）
+cstm_item.19.name	医用眼罩（黄）
+cstm_item.20.name	医用眼罩（橙）
+cstm_item.21.name	医用眼罩（粉）
+cstm_item.22.name	医用眼罩（蓝）
+cstm_item.23.name	医用眼罩（红）
+cstm_item.24.name	医用眼罩（白）
+cstm_item.25.name	京剧面罩（蓝）
+cstm_item.26.name	京剧面罩（红）
+cstm_item.27.name	蝴蝶面具
+cstm_item.28.name	舞会面具
+cstm_item.29.name	魅影面具
+cstm_item.30.name	氧气面罩
+cstm_item.31.name	能乐面具（般若）
+cstm_item.32.name	能乐面具（女性）
+cstm_item.33.name	能乐面具（老翁）
+cstm_item.34.name	白口罩
+cstm_item.35.name	白口罩（吐舌）
+cstm_item.36.name	白口罩（ω）
+cstm_item.37.name	白口罩（ε）
+cstm_item.38.name	猫胡须
+cstm_item.39.name	天使头环
+cstm_item.40.name	小鸡
+cstm_item.41.name	护士帽
+cstm_item.42.name	女仆头饰
+cstm_item.43.name	猫耳（黑）
+cstm_item.44.name	猫耳（白）
+cstm_item.45.name	猫耳（橙）
+cstm_item.46.name	兔耳（黑）
+cstm_item.47.name	兔耳（白）
+cstm_item.48.name	兔耳（粉）
+cstm_item.49.name	独角
+cstm_item.50.name	恶魔角
+cstm_item.51.name	呆毛（绿）
+cstm_item.52.name	呆毛（黄・右）
+cstm_item.53.name	呆毛（黄・左）
+cstm_item.54.name	呆毛（粉）
+cstm_item.55.name	呆毛（蓝）
+cstm_item.56.name	呆毛（褐）
+cstm_item.57.name	蝴蝶领带（金）
+cstm_item.58.name	蝴蝶领带（黑）
+cstm_item.59.name	蝴蝶领带（红）
+cstm_item.60.name	缎带（蓝）
+cstm_item.61.name	缎带（黄）
+cstm_item.62.name	缎带（粉）
+cstm_item.63.name	铃铛（金）
+cstm_item.64.name	铃铛（银）
+cstm_item.65.name	发光翅膀
+cstm_item.66.name	天使翅膀
+cstm_item.67.name	蝴蝶翅膀
+cstm_item.68.name	恶魔翅膀
+cstm_item.69.name	玩偶
+cstm_item.70.name	登山包
+cstm_item.71.name	背包
+cstm_item.72.name	学生书包（黑）
+cstm_item.73.name	学生书包（红）
+cstm_item.74.name	火箭
+cstm_item.75.name	猫尾（黑）
+cstm_item.76.name	猫尾（白）
+cstm_item.77.name	猫尾（虎纹）
+cstm_item.78.name	兔尾（黑）
+cstm_item.79.name	兔尾（白）
+cstm_item.80.name	兔尾（粉）
+cstm_item.81.name	狐尾
+cstm_item.82.name	恶魔尾
+cstm_item.83.name	红噗哟帽子
+cstm_item.84.name	绿噗哟发卡
+cstm_item.85.name	发条
+cstm_item.86.name	金冠
+cstm_item.87.name	白金冠
+cstm_item.88.name	尖框眼镜（蓝）
+cstm_item.89.name	尖框眼镜（紫）
+cstm_item.90.name	圆眼镜（银）
+cstm_item.91.name	圆眼镜（玳瑁）
+cstm_item.92.name	章鱼流歌
+cstm_item.93.name	腿音
+cstm_item.94.name	粗音未来
+cstm_item.95.name	铃的幼虫
+cstm_item.96.name	剧画面罩
+cstm_item.97.name	尖框太阳镜
+cstm_item.98.name	泳镜
+cstm_item.99.name	派对眼镜
+cstm_item.100.name	小丑鼻子
+cstm_item.101.name	狐狸面具
+cstm_item.102.name	小礼帽
+cstm_item.103.name	大厨帽
+cstm_item.104.name	乌帽
+cstm_item.106.name	纪念章
+cstm_item.107.name	初音名牌
+cstm_item.108.name	铃名牌
+cstm_item.109.name	连名牌
+cstm_item.110.name	流歌名牌
+cstm_item.111.name	KAITO名牌
+cstm_item.112.name	MEIKO名牌
+cstm_item.113.name	带海报的登山包
+cstm_item.114.name	带竖笛袋的小学生书包（黑）
+cstm_item.115.name	带竖笛袋的小学生书包（红）
+cstm_item.116.name	Mikudayo（小）
+cstm_item.117.name	假胡子
+cstm_item.118.name	遮眼黑线
+cstm_item.119.name	PD-001眼镜
+cstm_item.120.name	PD-002下半框眼镜
+cstm_item.121.name	眼部面具
+cstm_item.122.name	口喙
+cstm_item.123.name	半脸面具
+cstm_item.124.name	大号眼镜
+cstm_item.125.name	焊接面罩
+cstm_item.126.name	幽灵三角巾
+cstm_item.127.name	狗耳
+cstm_item.128.name	碟形天线
+cstm_item.130.name	生气
+cstm_item.131.name	汗（右）
+cstm_item.132.name	汗（左）
+cstm_item.133.name	爱心（头）
+cstm_item.134.name	鸟窝
+cstm_item.135.name	头部恶魔翅膀
+cstm_item.136.name	派对帽（红）
+cstm_item.137.name	派对帽（蓝）
+cstm_item.138.name	派对帽（黄）
+cstm_item.139.name	大白鲨
+cstm_item.140.name	南瓜头
+cstm_item.141.name	羊角
+cstm_item.142.name	雪人头（平常）
+cstm_item.143.name	雪人头（笑脸）
+cstm_item.144.name	计时器（绿）
+cstm_item.145.name	计时器（红）
+cstm_item.146.name	口琴
+cstm_item.147.name	衣领
+cstm_item.148.name	新手标志
+cstm_item.149.name	爱心（胸）
+cstm_item.150.name	金牌
+cstm_item.151.name	银牌
+cstm_item.152.name	铜牌
+cstm_item.153.name	初音围兜
+cstm_item.154.name	铃围兜
+cstm_item.155.name	连围兜
+cstm_item.156.name	流歌围兜
+cstm_item.157.name	KAITO围兜
+cstm_item.158.name	MEIKO围兜
+cstm_item.159.name	失恋的心
+cstm_item.160.name	机械翅膀
+cstm_item.161.name	按压按键
+cstm_item.162.name	狗尾
+cstm_item.163.name	书包
+cstm_item.164.name	挂着的猫
+cstm_item.165.name	恐龙尾
+cstm_item.166.name	猫妖尾
+cstm_item.167.name	九尾
+cstm_skin.0.name	默认面板
+cstm_skin.1.name	黄金面板
+cstm_skin.2.name	白金面板
+cstm_skin.3.name	初音（概念图）
+cstm_skin.4.name	铃（概念图）
+cstm_skin.5.name	连（概念图）
+cstm_skin.6.name	流歌（概念图）
+cstm_skin.7.name	KAITO（概念图）
+cstm_skin.8.name	MEIKO（概念图）
+cstm_skin.9.name	全明星（彩虹音乐）
+cstm_skin.10.name	Mikudayo军团
+cstm_skin.11.name	Mikunano（花）
+cstm_skin.12.name	主视觉（A）
+cstm_skin.13.name	主视觉（B）
+cstm_skin.14.name	夏日回忆（褐）
+cstm_skin.15.name	猫猫披肩（条纹）
+cstm_skin.16.name	初音与猫
+cstm_skin.17.name	铃（红与黑）
+cstm_skin.18.name	连（彩虹）
+cstm_skin.19.name	铃（鹤之架势）
+cstm_skin.20.name	连（虎之架势）
+cstm_skin.21.name	纯真与爱意（玫瑰）
+cstm_skin.22.name	流歌（花）
+cstm_skin.23.name	全明星（音乐）
+cstm_skin.24.name	镇魂歌（红玫瑰）
+cstm_skin.25.name	MEIKO（音箱）
+cstm_skin.26.name	马戏小丑（马戏团）
 room.18032	电子舱（初音）
 room.18090	电子舱（铃）
 room.18147	电子舱（连）
@@ -2502,15 +2878,15 @@ room.19472	挂旗：镜音连
 room.19492	挂旗：巡音流歌
 room.19513	挂旗：MEIKO
 room.19526	挂旗：KAITO
-room.19539	挂旗：Hachune Miku
-room.19559	挂旗：Shiteyan'yo
+room.19539	挂旗：粗音未来
+room.19559	挂旗：腿音
 room.19578	挂旗：章鱼流歌
-room.19595	挂旗：幼虫铃
+room.19595	挂旗：铃的幼虫
 room.19613	红色痛车
 room.19624	紫色痛车
 room.19638	迷你压路机
 room.19655	金枪鱼抱枕
-room.19672	奔跑的Hachune Miku
+room.19672	奔跑的粗音未来
 room.19692	白色吉他
 room.19705	电子琴
 room.19714	麦克风
@@ -2567,10 +2943,10 @@ room.20451	冰淇淋机
 room.20469	十球冰淇淋
 room.20493	清酒组
 room.20502	俄罗斯娃娃
-room.20524	毛毡：Hachune Miku
+room.20524	毛毡：粗音未来
 room.20547	毛毡：章鱼流歌
-room.20567	毛毡：Shiteyan'yo
-room.20589	毛毡：幼虫铃
+room.20567	毛毡：腿音
+room.20589	毛毡：铃的幼虫
 room.20610	毛毡：Pylori Miku
 room.20632	毛毡：PyloRin
 room.20650	单反相机
@@ -2856,12 +3232,12 @@ room.30656	祝你生日快乐！
 room.30679	衷心祝你生日快乐！派对时间到了！
 room.30721	魔术帽（花）
 room.30741	魔术帽里有什么？一、二、三！\n是花束！
-room.30850	魔术帽（Hachune Miku）
-room.30875	魔术帽里有什么？一、二、三！\n是Hachune Miku！？
-room.30986	魔术帽（Shiteyan'yo）
-room.31010	魔术帽里有什么？一、二、三！\n是Shiteyan'yo！？
-room.31120	魔术帽（幼虫铃）
-room.31143	魔术帽里有什么？一、二、三！\n是幼虫铃！？
+room.30850	魔术帽（粗音未来）
+room.30875	魔术帽里有什么？一、二、三！\n是粗音未来！？
+room.30986	魔术帽（腿音）
+room.31010	魔术帽里有什么？一、二、三！\n是腿音！？
+room.31120	魔术帽（铃的幼虫）
+room.31143	魔术帽里有什么？一、二、三！\n是铃的幼虫！？
 room.31252	魔术帽（Pylori Miku）
 room.31276	魔术帽里有什么？一、二、三！\n是Pylori Miku！
 room.31383	魔术帽（PyloRin）

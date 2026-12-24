@@ -2,7 +2,6 @@
 # One line per string: game string id, a tab, the text. "\n" is a new line.
 # Song names, lyrics and character names are left to the game.
 # "name": as listed in the F1 menu. "menu.<English>": the F1 menu itself. "button.<English>": the pictures of tools/make_buttons.py.
-# Skins (gm_customize_skin_tbl.farc).
 name	Türkçe
 letters	ĞğİıŞş
 100000	Ritim oyununu oyna.
@@ -2465,6 +2464,324 @@ button.NAME	AD
 button.DIFF	SEVİYE
 button.CLEARS	GEÇİLEN
 button.Favorites	Favoriler
+module.2.name	Derin Gökyüzü
+module.3.name	Mor Kelebek
+module.5.name	Laboratuvar Kızı
+module.7.name	Masum
+module.8.name	Karanlık Melek
+module.9.name	Yaz Anıları
+module.10.name	Zümrüt
+module.11.name	Yalnızlık
+module.12.name	Kutsal Tanrıça
+module.13.name	FOnewearl Tarzı
+module.14.name	Kedicik Pelerini
+module.15.name	Ajitasyon
+module.16.name	Yıldız Sesi
+module.17.name	Kalp Atışı
+module.18.name	Hercai Menekşe
+module.19.name	Racing Miku 2012
+module.20.name	Fabrika Zorbası
+module.22.name	Puantiyeli Bikini
+module.23.name	Mayo
+module.24.name	Yukata
+module.25.name	Koşucu Miku
+module.26.name	Kurdeleli Kız
+module.29.name	Melankoli
+module.30.name	Verici
+module.33.name	Çizgili Bikini
+module.34.name	Okul Mayosu
+module.35.name	Yukata
+module.36.name	Büyücü Çırağı
+module.37.name	Şık Enerji R
+module.38.name	Geleneksel Okul Forması
+module.41.name	Havai Fişek
+module.42.name	Alıcı
+module.44.name	Turna
+module.46.name	Şort Mayo
+module.47.name	Yukata
+module.48.name	Şık Enerji L
+module.49.name	Öğrenci Konseyi
+module.50.name	Border Break Operatörü
+module.52.name	Hafif ve Rahat
+module.53.name	Sonsuz Beyaz
+module.55.name	Yakut
+module.56.name	Plaj Bikinisi
+module.57.name	Yarış Mayosu
+module.58.name	Yukata
+module.59.name	Orman Perisi
+module.60.name	Kraliçe Arı
+module.61.name	Okul Çıkışı
+module.64.name	Suçlu
+module.66.name	Uzun Şort Mayo
+module.67.name	Yukata
+module.68.name	Dâhi
+module.69.name	Okul Forması★Kapüşonlu
+module.71.name	Mavi Kristal
+module.72.name	Kırmızı Noel
+module.73.name	Uzun Pareo
+module.74.name	Su Topu
+module.75.name	Yukata
+module.76.name	Düdük
+module.77.name	Mezun
+module.79.name	= alt.
+module.80.name	General alt.
+module.81.name	Birinci Sakura: Çiçek
+module.82.name	İkinci Sakura: Kelebek
+module.83.name	İkinci Sakura: Yelpaze Dansı
+module.84.name	Üçüncü Sakura: Akçaağaç
+module.85.name	Sıfırıncı Sakura: Kamelya
+module.86.name	Sıfırıncı Sakura: Mavi Kar
+module.88.name	Makas
+module.89.name	Hilebaz
+module.90.name	Rin'in 1 Numaralı Hayranı
+module.91.name	İkinci Sakura: Kelebek alt.
+module.92.name	Rin'in 2 Numaralı Hayranı
+module.95.name	Snow Miku 2013 alt.
+module.96.name	Gelecek Tarzı
+module.97.name	Pisicik
+module.98.name	Sihirbaz
+module.99.name	Kırmızı Başlıklı Kız
+module.100.name	Gezinti Tarzı
+module.101.name	Hatsune Miku: Kelebek
+module.102.name	Kalp Avcısı
+module.103.name	İkilem
+module.104.name	Beyaz Elbise
+module.105.name	Vintage Elbise
+module.106.name	Renkli Şekerleme
+module.107.name	Okul
+module.108.name	Yörünge
+module.109.name	Gotik
+module.110.name	Doğal
+module.111.name	İblisler ve Ölüler
+module.113.name	Asil
+module.115.name	Yüce
+module.116.name	Göktaşı
+module.117.name	Boyutsal
+module.121.name	Pişmanlık
+module.122.name	Kukla alt.
+module.124.name	Ay Işığı Kelebeği
+module.126.name	Yalancı
+module.130.name	Gökkuşağı Çizgileri
+module.131.name	Portakal Çiçeği
+module.133.name	Rosa Bianca alt.
+module.134.name	Kukla
+module.135.name	Yumuşacık Pastel
+module.136.name	Chat Noir alt.
+module.138.name	Ahududu
+module.139.name	Ahududu (Tilki)
+module.143.name	Ayçiçeği
+module.144.name	Sahtekâr
+module.146.name	Peri Elbisesi
+module.147.name	Punk Tarzı
+module.149.name	Indigo (Tilki)
+module.150.name	Okul Eşofmanı
+module.151.name	Tuhaf Karanlık
+module.154.name	Dikenli Gül
+module.156.name	Beyaz Kenar
+module.157.name	Megurine Luka: Çiçek
+module.159.name	Cadı Kız
+module.160.name	Siber Ulus
+module.163.name	İşe Alımcı
+module.164.name	Halef
+module.165.name	Baştan Çıkarma
+module.166.name	Çiçekli
+module.167.name	Siber Kedi
+module.169.name	Menekşe
+module.170.name	Beyaz Blazer
+module.174.name	Rosa Blue alt.
+module.175.name	Tatil
+module.176.name	Pofuduk Palto
+module.178.name	Al
+module.180.name	Taisho Nostaljisi
+module.181.name	Alev Alev
+module.182.name	Denizci Kurdeleleri
+module.183.name	Baştan Çıkarma alt.
+cstm_item.0.name	Çerçevesiz Gözlük (Gümüş)
+cstm_item.1.name	Çerçevesiz Gözlük (Kırmızı)
+cstm_item.2.name	Yarım Çerçeveli Gözlük (Gümüş)
+cstm_item.3.name	Yarım Çerçeveli Gözlük (Kahve)
+cstm_item.4.name	Çerçeveli Gözlük (Turuncu)
+cstm_item.5.name	Çerçeveli Gözlük (Siyah)
+cstm_item.6.name	Alttan Çerçeveli Gözlük (Mavi)
+cstm_item.7.name	Alttan Çerçeveli Gözlük (Pembe)
+cstm_item.8.name	Girdaplı Gözlük
+cstm_item.9.name	Sivri Gözlük (Siyah)
+cstm_item.10.name	Sivri Gözlük (Kırmızı)
+cstm_item.11.name	Güneş Gözlüğü
+cstm_item.12.name	Koruyucu Gözlük
+cstm_item.13.name	Siber Vizör
+cstm_item.14.name	Monokl
+cstm_item.15.name	Uyku Bandı
+cstm_item.16.name	Uyku Bandı (Anime)
+cstm_item.17.name	Göz Bandı (Siyah)
+cstm_item.18.name	Göz Bandı (Yeşil)
+cstm_item.19.name	Göz Bandı (Sarı)
+cstm_item.20.name	Göz Bandı (Turuncu)
+cstm_item.21.name	Göz Bandı (Pembe)
+cstm_item.22.name	Göz Bandı (Mavi)
+cstm_item.23.name	Göz Bandı (Kırmızı)
+cstm_item.24.name	Göz Bandı (Beyaz)
+cstm_item.25.name	Çin Operası Maskesi (Mavi)
+cstm_item.26.name	Çin Operası Maskesi (Kırmızı)
+cstm_item.27.name	Kelebek Maskesi
+cstm_item.28.name	Balo Maskesi
+cstm_item.29.name	Hayalet Maskesi
+cstm_item.30.name	Gaz Maskesi
+cstm_item.31.name	No Maskesi (İblis)
+cstm_item.32.name	No Maskesi (Kadın)
+cstm_item.33.name	No Maskesi (Yaşlı Adam)
+cstm_item.34.name	Beyaz Maske
+cstm_item.35.name	Beyaz Maske (Dilli)
+cstm_item.36.name	Beyaz Maske (ω)
+cstm_item.37.name	Beyaz Maske (ε)
+cstm_item.38.name	Kedi Bıyığı
+cstm_item.39.name	Hale
+cstm_item.40.name	Civcivler
+cstm_item.41.name	Hemşire Kepi
+cstm_item.42.name	Hizmetçi Tacı
+cstm_item.43.name	Kedi Kulakları (Siyah)
+cstm_item.44.name	Kedi Kulakları (Beyaz)
+cstm_item.45.name	Kedi Kulakları (Turuncu)
+cstm_item.46.name	Tavşan Kulakları (Siyah)
+cstm_item.47.name	Tavşan Kulakları (Beyaz)
+cstm_item.48.name	Tavşan Kulakları (Pembe)
+cstm_item.49.name	Oni Boynuzu
+cstm_item.50.name	Şeytan Boynuzları
+cstm_item.51.name	Asi Perçem (Yeşil)
+cstm_item.52.name	Asi Perçem (Sarı Sağ)
+cstm_item.53.name	Asi Perçem (Sarı Sol)
+cstm_item.54.name	Asi Perçem (Pembe)
+cstm_item.55.name	Asi Perçem (Mavi)
+cstm_item.56.name	Asi Perçem (Kahve)
+cstm_item.57.name	Papyon (Altın)
+cstm_item.58.name	Papyon (Siyah)
+cstm_item.59.name	Papyon (Kırmızı)
+cstm_item.60.name	Kurdele (Mavi)
+cstm_item.61.name	Kurdele (Sarı)
+cstm_item.62.name	Kurdele (Pembe)
+cstm_item.63.name	Çan (Altın)
+cstm_item.64.name	Çan (Gümüş)
+cstm_item.65.name	Işık Kanatları
+cstm_item.66.name	Melek Kanatları
+cstm_item.67.name	Kelebek Kanatları
+cstm_item.68.name	Şeytan Kanatları
+cstm_item.69.name	Oyuncak Ayı
+cstm_item.70.name	Sırt Çantası
+cstm_item.71.name	Azık Çantası
+cstm_item.72.name	Okul Çantası (Siyah)
+cstm_item.73.name	Okul Çantası (Kırmızı)
+cstm_item.75.name	Kedi Kuyruğu (Siyah)
+cstm_item.76.name	Kedi Kuyruğu (Beyaz)
+cstm_item.77.name	Kedi Kuyruğu (Tekir)
+cstm_item.78.name	Tavşan Kuyruğu (Siyah)
+cstm_item.79.name	Tavşan Kuyruğu (Beyaz)
+cstm_item.80.name	Tavşan Kuyruğu (Pembe)
+cstm_item.81.name	Tilki Kuyruğu
+cstm_item.82.name	Şeytan Kuyruğu
+cstm_item.83.name	Kırmızı Puyo Şapkası
+cstm_item.84.name	Yeşil Puyo Tokası
+cstm_item.85.name	Kurma Anahtarı
+cstm_item.86.name	Altın Taç
+cstm_item.87.name	Platin Taç
+cstm_item.88.name	Şık Gözlük (Çivit)
+cstm_item.89.name	Şık Gözlük (Mor)
+cstm_item.90.name	Yuvarlak Gözlük (Gümüş)
+cstm_item.91.name	Yuvarlak Gözlük (Kahve)
+cstm_item.96.name	Uyku Bandı (Çizgi Roman)
+cstm_item.97.name	Şık Güneş Gözlüğü
+cstm_item.98.name	Yüzücü Gözlüğü
+cstm_item.99.name	Şaka Gözlüğü
+cstm_item.100.name	Palyaço Burnu
+cstm_item.101.name	Tilki Maskesi
+cstm_item.102.name	Mini Silindir Şapka
+cstm_item.103.name	Aşçı Şapkası
+cstm_item.106.name	Rozet
+cstm_item.107.name	Miku İsimliği
+cstm_item.108.name	Rin İsimliği
+cstm_item.109.name	Len İsimliği
+cstm_item.110.name	Luka İsimliği
+cstm_item.111.name	Kaito İsimliği
+cstm_item.112.name	Meiko İsimliği
+cstm_item.113.name	Posterli Sırt Çantası
+cstm_item.114.name	Flütlü Okul Çantası (Siyah)
+cstm_item.115.name	Flütlü Okul Çantası (Kırmızı)
+cstm_item.117.name	Takma Bıyık
+cstm_item.118.name	Sansür Bandı
+cstm_item.119.name	PD-001 Gözlük
+cstm_item.120.name	PD-002 Alttan Çerçeveli Gözlük
+cstm_item.121.name	Göz Maskesi
+cstm_item.122.name	Gaga
+cstm_item.123.name	Yarım Maske
+cstm_item.124.name	Kocaman Gözlük
+cstm_item.125.name	Kaynakçı Maskesi
+cstm_item.126.name	Hayalet Alın Bandı
+cstm_item.127.name	Köpek Kulakları
+cstm_item.128.name	Çanak Anten
+cstm_item.130.name	Burnundan Soluyan
+cstm_item.131.name	Ter Damlaları (Sağ)
+cstm_item.132.name	Ter Damlaları (Sol)
+cstm_item.133.name	Baş Üstünde Kalp
+cstm_item.134.name	Kuş Yuvası
+cstm_item.135.name	Şeytan Kanatları (Baş)
+cstm_item.136.name	Parti Şapkası (Kırmızı)
+cstm_item.137.name	Parti Şapkası (Mavi)
+cstm_item.138.name	Parti Şapkası (Sarı)
+cstm_item.139.name	Büyük Beyaz Köpek Balığı
+cstm_item.140.name	Balkabağı Kafa
+cstm_item.141.name	Koç Boynuzları
+cstm_item.142.name	Kardan Adam Kafası
+cstm_item.143.name	Gülen Kardan Adam Kafası
+cstm_item.144.name	Zamanlayıcı Işığı (Yeşil)
+cstm_item.145.name	Zamanlayıcı Işığı (Kırmızı)
+cstm_item.146.name	Mızıka
+cstm_item.147.name	Takma Yaka
+cstm_item.148.name	Acemi Rozeti
+cstm_item.149.name	Kalp
+cstm_item.150.name	Altın Madalya
+cstm_item.151.name	Gümüş Madalya
+cstm_item.152.name	Bronz Madalya
+cstm_item.153.name	Miku Önlüğü
+cstm_item.154.name	Rin Önlüğü
+cstm_item.155.name	Len Önlüğü
+cstm_item.156.name	Luka Önlüğü
+cstm_item.157.name	Kaito Önlüğü
+cstm_item.158.name	Meiko Önlüğü
+cstm_item.159.name	Kırık Kalp
+cstm_item.160.name	Mekanik Kanatlar
+cstm_item.161.name	Büyük Kırmızı Düğme
+cstm_item.162.name	Köpek Kuyruğu
+cstm_item.163.name	Okul Omuz Çantası
+cstm_item.164.name	Sarkan Kedi
+cstm_item.165.name	Dinozor Kuyruğu
+cstm_item.166.name	Nekomata Kuyrukları
+cstm_item.167.name	Dokuz Tilki Kuyruğu
+cstm_skin.0.name	Varsayılan Skin
+cstm_skin.1.name	Altın Skin
+cstm_skin.2.name	Platin Skin
+cstm_skin.3.name	Miku (Konsept)
+cstm_skin.4.name	Rin (Konsept)
+cstm_skin.5.name	Len (Konsept)
+cstm_skin.6.name	Luka (Konsept)
+cstm_skin.7.name	Kaito (Konsept)
+cstm_skin.8.name	Meiko (Konsept)
+cstm_skin.9.name	All Stars (Gökkuşağı Müziği)
+cstm_skin.10.name	Mikudayo Tugayı
+cstm_skin.11.name	Mikunano (Çiçekler)
+cstm_skin.12.name	Ana Görsel (A)
+cstm_skin.13.name	Ana Görsel (B)
+cstm_skin.14.name	Yaz Anıları (Kahverengi)
+cstm_skin.15.name	Kedicik Pelerini (Çizgili)
+cstm_skin.16.name	Miku ve Kediler
+cstm_skin.17.name	Rin (Kırmızı-Siyah)
+cstm_skin.18.name	Len (Gökkuşağı)
+cstm_skin.19.name	Rin (Turna Duruşu)
+cstm_skin.20.name	Len (Kaplan Duruşu)
+cstm_skin.21.name	Innocent ve Amour (Gül)
+cstm_skin.22.name	Luka (Çiçekler)
+cstm_skin.23.name	All Stars (Müzik)
+cstm_skin.24.name	Requiem (Kırmızı Güller)
+cstm_skin.25.name	Meiko (Hoparlör)
+cstm_skin.26.name	Pierretta (Sirk)
 room.18032	Cyberpod (Miku)
 room.18090	Cyberpod (Rin)
 room.18147	Cyberpod (Len)

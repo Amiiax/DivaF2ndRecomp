@@ -2,7 +2,6 @@
 # One line per string: game string id, a tab, the text. "\n" is a new line.
 # Song names, lyrics and character names are left to the game.
 # "name": as listed in the F1 menu. "menu.<English>": the F1 menu itself. "button.<English>": the pictures of tools/make_buttons.py.
-# Skins (gm_customize_skin_tbl.farc).
 name	Suomi
 100000	Pelaa rytmipeliä.
 100001	Vietä aikaa hahmon huoneessa.
@@ -2464,6 +2463,327 @@ button.NAME	NIMI
 button.DIFF	TASO
 button.CLEARS	LÄPÄISTY
 button.Favorites	Suosikit
+module.2.name	Syvä taivas
+module.3.name	Violetti perhonen
+module.5.name	Laboratoriotyttö
+module.7.name	Viattomuus
+module.8.name	Pimeä enkeli
+module.9.name	Kesämuistot
+module.10.name	Smaragdi
+module.11.name	Yksinäisyys
+module.12.name	Pyhä jumalatar
+module.13.name	FOnewearl-tyyli
+module.14.name	Kissaviitta
+module.15.name	Kiihotus
+module.16.name	Tähtiääni
+module.17.name	Sydämenlyönti
+module.18.name	Orvokki
+module.19.name	Racing Miku 2012
+module.20.name	Tehtaan tyranni
+module.22.name	Pilkulliset bikinit
+module.23.name	Uimapuku
+module.24.name	Yukata
+module.25.name	Juoksija-Miku
+module.26.name	Nauhatyttö
+module.29.name	Melankolia
+module.30.name	Lähetin
+module.33.name	Raidalliset bikinit
+module.34.name	Koulun uimapuku
+module.35.name	Yukata
+module.36.name	Velhon oppipoika
+module.37.name	Tyylikäs energia R
+module.38.name	Perinteinen koulupuku
+module.41.name	Ilotulitus
+module.42.name	Vastaanotin
+module.44.name	Kurki
+module.46.name	Uimashortsit
+module.47.name	Yukata
+module.48.name	Tyylikäs energia L
+module.49.name	Oppilaskunnan hallitus
+module.50.name	Border Break -operaattori
+module.52.name	Kevyt ja rento
+module.53.name	Ikuinen valkoinen
+module.55.name	Rubiini
+module.56.name	Rantabikinit
+module.57.name	Kilpauimapuku
+module.58.name	Yukata
+module.59.name	Metsänneito
+module.60.name	Kuningatarmehiläinen
+module.61.name	Koulun jälkeen
+module.64.name	Syyllinen
+module.65.name	Kenraali
+module.66.name	Puolipitkät uimahousut
+module.67.name	Yukata
+module.68.name	Nero
+module.69.name	Koulupuku★Huppari
+module.71.name	Sininen kristalli
+module.72.name	Punainen joulu
+module.73.name	Pitkä pareo
+module.74.name	Vesipallo
+module.75.name	Yukata
+module.76.name	Pilli
+module.77.name	Ylioppilas
+module.79.name	= alt.
+module.80.name	Kenraali alt.
+module.81.name	Ensimmäinen sakura: kukka
+module.82.name	Toinen sakura: perhonen
+module.83.name	Toinen sakura: viuhkatanssi
+module.84.name	Kolmas sakura: vaahtera
+module.85.name	Nollas sakura: kamelia
+module.86.name	Nollas sakura: sininen lumi
+module.88.name	Sakset
+module.89.name	Veijari
+module.90.name	Rinin fani nro 1
+module.91.name	Toinen sakura: perhonen alt.
+module.92.name	Rinin fani nro 2
+module.95.name	Snow Miku 2013 alt.
+module.96.name	Tulevaisuuden tyyli
+module.97.name	Kisu
+module.98.name	Taikuri
+module.99.name	Punahilkka
+module.100.name	Kävelyasu
+module.101.name	Hatsune Miku: perhonen
+module.102.name	Sydäntenmetsästäjä
+module.103.name	Ristiriitainen
+module.104.name	Valkoinen mekko
+module.105.name	Vintage-mekko
+module.106.name	Värikäs karkki
+module.107.name	Koulu
+module.108.name	Kiertorata
+module.109.name	Goottityyli
+module.110.name	Luonnollinen
+module.111.name	Demonit ja vainajat
+module.113.name	Jalo
+module.115.name	Ylivertainen
+module.116.name	Meteoriitti
+module.117.name	Ulottuvuus
+module.121.name	Katumus
+module.122.name	Marionetti alt.
+module.123.name	Seireeni
+module.124.name	Kuutamoperhonen
+module.126.name	Valehtelija
+module.130.name	Sateenkaaren viivat
+module.131.name	Appelsiinin kukka
+module.133.name	Rosa Bianca alt.
+module.134.name	Marionetti
+module.135.name	Pehmeä pastelli
+module.136.name	Chat Noir alt.
+module.138.name	Vadelma
+module.139.name	Vadelma (kettu)
+module.143.name	Auringonkukka
+module.144.name	Huijari
+module.146.name	Keijumekko
+module.147.name	Punkahtava
+module.149.name	Indigo (kettu)
+module.150.name	Koulun verkkarit
+module.151.name	Oudon tumma
+module.154.name	Piikkiruusu
+module.156.name	Valkoinen reuna
+module.157.name	Megurine Luka: kukka
+module.159.name	Noitatyttö
+module.160.name	Kybervaltio
+module.163.name	Rekrytoija
+module.164.name	Seuraaja
+module.165.name	Kiusaus
+module.166.name	Kukallinen
+module.167.name	Kyberkissa
+module.169.name	Orvokinsininen
+module.170.name	Valkoinen bleiseri
+module.174.name	Rosa Blue alt.
+module.175.name	Loma
+module.176.name	Pehmoinen takki
+module.178.name	Tulipunainen
+module.180.name	Taisho-nostalgia
+module.181.name	Roihuava
+module.182.name	Merelliset nauhat
+module.183.name	Kiusaus alt.
+cstm_item.0.name	Kehyksettömät silmälasit (hopea)
+cstm_item.1.name	Kehyksettömät silmälasit (punainen)
+cstm_item.2.name	Puolikehyslasit (hopea)
+cstm_item.3.name	Puolikehyslasit (ruskea)
+cstm_item.4.name	Kehykselliset lasit (oranssi)
+cstm_item.5.name	Kehykselliset lasit (musta)
+cstm_item.6.name	Alakehyslasit (sininen)
+cstm_item.7.name	Alakehyslasit (pinkki)
+cstm_item.8.name	Pyörrelasit
+cstm_item.9.name	Suippolasit (musta)
+cstm_item.10.name	Suippolasit (punainen)
+cstm_item.11.name	Aurinkolasit
+cstm_item.12.name	Suojalasit
+cstm_item.13.name	Kybervisiiri
+cstm_item.14.name	Monokkeli
+cstm_item.15.name	Unimaski
+cstm_item.16.name	Unimaski (anime)
+cstm_item.17.name	Silmälappu (musta)
+cstm_item.18.name	Silmälappu (vihreä)
+cstm_item.19.name	Silmälappu (keltainen)
+cstm_item.20.name	Silmälappu (oranssi)
+cstm_item.21.name	Silmälappu (pinkki)
+cstm_item.22.name	Silmälappu (sininen)
+cstm_item.23.name	Silmälappu (punainen)
+cstm_item.24.name	Silmälappu (valkoinen)
+cstm_item.25.name	Kiinalainen oopperanaamio (sin.)
+cstm_item.26.name	Kiinalainen oopperanaamio (pun.)
+cstm_item.27.name	Perhosnaamio
+cstm_item.28.name	Naamiaisnaamio
+cstm_item.29.name	Kummitusnaamio
+cstm_item.30.name	Kaasunaamari
+cstm_item.31.name	No-naamio (demoni)
+cstm_item.32.name	No-naamio (nainen)
+cstm_item.33.name	No-naamio (vanhus)
+cstm_item.34.name	Hengityssuojain
+cstm_item.35.name	Hengityssuojain (kieli ulkona)
+cstm_item.36.name	Hengityssuojain (ω)
+cstm_item.37.name	Hengityssuojain (ε)
+cstm_item.38.name	Kissan viikset
+cstm_item.39.name	Sädekehä
+cstm_item.40.name	Tiput
+cstm_item.41.name	Sairaanhoitajan myssy
+cstm_item.42.name	Sisäkön hiuspanta
+cstm_item.43.name	Kissankorvat (musta)
+cstm_item.44.name	Kissankorvat (valkoinen)
+cstm_item.45.name	Kissankorvat (oranssi)
+cstm_item.46.name	Pupunkorvat (musta)
+cstm_item.47.name	Pupunkorvat (valkoinen)
+cstm_item.48.name	Pupunkorvat (pinkki)
+cstm_item.49.name	Onin sarvi
+cstm_item.50.name	Paholaisen sarvet
+cstm_item.51.name	Hiustöyhtö (vihreä)
+cstm_item.52.name	Hiustöyhtö (kelt. O)
+cstm_item.53.name	Hiustöyhtö (kelt. V)
+cstm_item.54.name	Hiustöyhtö (pinkki)
+cstm_item.55.name	Hiustöyhtö (sininen)
+cstm_item.56.name	Hiustöyhtö (ruskea)
+cstm_item.57.name	Rusetti (kulta)
+cstm_item.58.name	Rusetti (musta)
+cstm_item.59.name	Rusetti (punainen)
+cstm_item.60.name	Nauha (sininen)
+cstm_item.61.name	Nauha (keltainen)
+cstm_item.62.name	Nauha (pinkki)
+cstm_item.63.name	Tiuku (kulta)
+cstm_item.64.name	Tiuku (hopea)
+cstm_item.65.name	Valosiivet
+cstm_item.66.name	Enkelinsiivet
+cstm_item.67.name	Perhosensiivet
+cstm_item.68.name	Paholaisen siivet
+cstm_item.69.name	Nalle
+cstm_item.70.name	Rinkka
+cstm_item.71.name	Selkäreppu
+cstm_item.72.name	Koulureppu (musta)
+cstm_item.73.name	Koulureppu (punainen)
+cstm_item.74.name	Rakettireppu
+cstm_item.75.name	Kissanhäntä (musta)
+cstm_item.76.name	Kissanhäntä (valkoinen)
+cstm_item.77.name	Kissanhäntä (raidallinen)
+cstm_item.78.name	Pupunhäntä (musta)
+cstm_item.79.name	Pupunhäntä (valkoinen)
+cstm_item.80.name	Pupunhäntä (pinkki)
+cstm_item.81.name	Ketunhäntä
+cstm_item.82.name	Paholaisen häntä
+cstm_item.83.name	Punainen Puyo-lakki
+cstm_item.84.name	Vihreä Puyo-pinni
+cstm_item.85.name	Vetoavain
+cstm_item.86.name	Kultakruunu
+cstm_item.87.name	Platinakruunu
+cstm_item.88.name	Tyylikkäät lasit (indigo)
+cstm_item.89.name	Tyylikkäät lasit (violetti)
+cstm_item.90.name	Pyöreät lasit (hopea)
+cstm_item.91.name	Pyöreät lasit (ruskea)
+cstm_item.96.name	Unimaski (sarjakuva)
+cstm_item.97.name	Tyylikkäät aurinkolasit
+cstm_item.98.name	Uimalasit
+cstm_item.99.name	Pilailulasit
+cstm_item.100.name	Klovnin nenä
+cstm_item.101.name	Kettunaamio
+cstm_item.102.name	Pieni silinterihattu
+cstm_item.103.name	Kokinhattu
+cstm_item.106.name	Merkki
+cstm_item.107.name	Nimikyltti: Miku
+cstm_item.108.name	Nimikyltti: Rin
+cstm_item.109.name	Nimikyltti: Len
+cstm_item.110.name	Nimikyltti: Luka
+cstm_item.111.name	Nimikyltti: Kaito
+cstm_item.112.name	Nimikyltti: Meiko
+cstm_item.113.name	Reppu ja julisteet
+cstm_item.114.name	Koulureppu ja nokkahuilu (musta)
+cstm_item.115.name	Koulureppu ja nokkahuilu (pun.)
+cstm_item.117.name	Tekoviikset
+cstm_item.118.name	Sensuuripalkki
+cstm_item.119.name	PD-001-lasit
+cstm_item.120.name	PD-002-alakehyslasit
+cstm_item.121.name	Silmänaamio
+cstm_item.122.name	Nokka
+cstm_item.123.name	Puolinaamio
+cstm_item.124.name	Jättilasit
+cstm_item.125.name	Hitsausmaski
+cstm_item.126.name	Aaveen otsanauha
+cstm_item.127.name	Koirankorvat
+cstm_item.128.name	Lautasantenni
+cstm_item.130.name	Savu nousee korvista
+cstm_item.131.name	Hikipisarat (oikea)
+cstm_item.132.name	Hikipisarat (vasen)
+cstm_item.133.name	Sydän pään päällä
+cstm_item.134.name	Linnunpesä
+cstm_item.135.name	Paholaisen siivet (pää)
+cstm_item.136.name	Juhlahattu (punainen)
+cstm_item.137.name	Juhlahattu (sininen)
+cstm_item.138.name	Juhlahattu (keltainen)
+cstm_item.139.name	Valkohai
+cstm_item.140.name	Kurpitsapää
+cstm_item.141.name	Pässinsarvet
+cstm_item.142.name	Lumiukon pää
+cstm_item.143.name	Hymyilevä lumiukon pää
+cstm_item.144.name	Ajastinvalo (vihreä)
+cstm_item.145.name	Ajastinvalo (punainen)
+cstm_item.146.name	Huuliharppu
+cstm_item.147.name	Irtokaulus
+cstm_item.148.name	Aloittelijan merkki
+cstm_item.149.name	Sydän
+cstm_item.150.name	Kultamitali
+cstm_item.151.name	Hopeamitali
+cstm_item.152.name	Pronssimitali
+cstm_item.153.name	Ruokalappu: Miku
+cstm_item.154.name	Ruokalappu: Rin
+cstm_item.155.name	Ruokalappu: Len
+cstm_item.156.name	Ruokalappu: Luka
+cstm_item.157.name	Ruokalappu: Kaito
+cstm_item.158.name	Ruokalappu: Meiko
+cstm_item.159.name	Särkynyt sydän
+cstm_item.160.name	Mekaaniset siivet
+cstm_item.161.name	Iso punainen nappi
+cstm_item.162.name	Koiranhäntä
+cstm_item.163.name	Koululaukku
+cstm_item.164.name	Roikkuva kissa
+cstm_item.165.name	Dinosauruksen häntä
+cstm_item.166.name	Nekomatan hännät
+cstm_item.167.name	Yhdeksän ketunhäntää
+cstm_skin.0.name	Oletusskini
+cstm_skin.1.name	Kultainen skini
+cstm_skin.2.name	Platinaskini
+cstm_skin.3.name	Miku (konsepti)
+cstm_skin.4.name	Rin (konsepti)
+cstm_skin.5.name	Len (konsepti)
+cstm_skin.6.name	Luka (konsepti)
+cstm_skin.7.name	Kaito (konsepti)
+cstm_skin.8.name	Meiko (konsepti)
+cstm_skin.9.name	All Stars (sateenkaarimusiikki)
+cstm_skin.10.name	Mikudayo-prikaati
+cstm_skin.11.name	Mikunano (kukat)
+cstm_skin.12.name	Pääkuva (A)
+cstm_skin.13.name	Pääkuva (B)
+cstm_skin.14.name	Kesämuistot (ruskea)
+cstm_skin.15.name	Kissaviitta (raidat)
+cstm_skin.16.name	Miku ja kissat
+cstm_skin.17.name	Rin (puna-musta)
+cstm_skin.18.name	Len (sateenkaari)
+cstm_skin.19.name	Rin (kurkiasento)
+cstm_skin.20.name	Len (tiikeriasento)
+cstm_skin.21.name	Viattomuus ja Amour (ruusu)
+cstm_skin.22.name	Luka (kukat)
+cstm_skin.23.name	All Stars (musiikki)
+cstm_skin.24.name	Requiem (punaiset ruusut)
+cstm_skin.25.name	Meiko (kaiutin)
+cstm_skin.26.name	Pierretta (sirkus)
 room.18032	Cyberpod (Miku)
 room.18090	Cyberpod (Rin)
 room.18147	Cyberpod (Len)
