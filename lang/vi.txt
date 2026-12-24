@@ -2431,3 +2431,8 @@ button.Owned	Đã có
 button.Skins	Skin
 button.Modules/Customization Items	Module/Vật phẩm
 button.Room Items	Đồ trong phòng
+button.DEFAULT	MẶC ĐỊNH
+button.NAME	TÊN
+button.DIFF	ĐỘ KHÓ
+button.CLEARS	ĐÃ QUA
+button.Favorites	Yêu thích

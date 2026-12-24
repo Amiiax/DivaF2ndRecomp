@@ -2429,3 +2429,8 @@ button.Purchased	Antall
 button.Owned	Eier
 button.Modules/Customization Items	Moduler/Gjenstander
 button.Room Items	Romgjenstander
+button.DEFAULT	STANDARD
+button.NAME	NAVN
+button.DIFF	NIVÅ
+button.CLEARS	KLART
+button.Favorites	Favoritter

@@ -2429,3 +2429,8 @@ button.Purchased	Antal
 button.Owned	Ejer
 button.Modules/Customization Items	Moduler/Genstande
 button.Room Items	Rumgenstande
+button.DEFAULT	STANDARD
+button.NAME	NAVN
+button.DIFF	NIVEAU
+button.CLEARS	KLARET
+button.Favorites	Favoritter

@@ -2430,3 +2430,8 @@ button.Purchased	Ποσότητα
 button.Owned	Έχεις
 button.Modules/Customization Items	Modules/Αντικείμενα
 button.Room Items	Για το δωμάτιο
+button.DEFAULT	ΚΑΝΟΝΙΚΗ
+button.NAME	ΟΝΟΜΑ
+button.DIFF	ΕΠΙΠ.
+button.CLEARS	ΕΠΙΤΥΧΙΕΣ
+button.Favorites	Αγαπημένα

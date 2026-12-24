@@ -2431,3 +2431,8 @@ button.Owned	Megvan
 button.Skins	Skinek
 button.Modules/Customization Items	Modulok/Tárgyak
 button.Room Items	Szobatárgyak
+button.DEFAULT	ALAP
+button.NAME	NÉV
+button.DIFF	SZINT
+button.CLEARS	TELJESÍTVE
+button.Favorites	Kedvencek

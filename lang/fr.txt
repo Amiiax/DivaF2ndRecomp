@@ -3565,3 +3565,8 @@ button.Purchased	Quantité
 button.Owned	Possédés
 button.Modules/Customization Items	Modules/Personnalisation
 button.Room Items	Objets de chambre
+button.DEFAULT	DÉFAUT
+button.NAME	NOM
+button.DIFF	NIVEAU
+button.CLEARS	RÉUSSITES
+button.Favorites	Favoris

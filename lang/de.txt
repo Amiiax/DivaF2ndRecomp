@@ -2800,3 +2800,8 @@ button.Purchased	Anzahl
 button.Owned	Besitz
 button.Modules/Customization Items	Module und Anpassung
 button.Room Items	Zimmerobjekte
+button.DEFAULT	STANDARD
+button.NAME	NAME
+button.DIFF	STUFE
+button.CLEARS	GESCHAFFT
+button.Favorites	Favoriten

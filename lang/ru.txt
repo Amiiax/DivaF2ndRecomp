@@ -2429,3 +2429,8 @@ button.Owned	Есть
 button.Skins	Облики
 button.Modules/Customization Items	Модули/Предметы
 button.Room Items	Предметы комнаты
+button.DEFAULT	ОБЫЧНАЯ
+button.NAME	ИМЯ
+button.DIFF	УРОВ.
+button.CLEARS	ПРОЙДЕНО
+button.Favorites	Избранное

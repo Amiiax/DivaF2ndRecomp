@@ -2431,3 +2431,8 @@ button.Owned	Máte
 button.Skins	Skiny
 button.Modules/Customization Items	Moduly/Předměty
 button.Room Items	Věci do pokoje
+button.DEFAULT	VÝCHOZÍ
+button.NAME	NÁZEV
+button.DIFF	ÚROV.
+button.CLEARS	ZVLÁDNUTO
+button.Favorites	Oblíbené

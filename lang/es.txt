@@ -2802,3 +2802,8 @@ button.Purchased	Cantidad
 button.Owned	Tienes
 button.Modules/Customization Items	Módulos y objetos
 button.Room Items	Objetos de sala
+button.DEFAULT	NORMAL
+button.NAME	TÍTULO
+button.DIFF	NIVEL
+button.CLEARS	SUPERADAS
+button.Favorites	Favoritas

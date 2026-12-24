@@ -2429,3 +2429,8 @@ button.Purchased	Antal
 button.Owned	Äger
 button.Modules/Customization Items	Moduler/Föremål
 button.Room Items	Rumsföremål
+button.DEFAULT	STANDARD
+button.NAME	NAMN
+button.DIFF	NIVÅ
+button.CLEARS	KLARADE
+button.Favorites	Favoriter

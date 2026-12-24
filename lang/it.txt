@@ -2803,3 +2803,8 @@ button.Owned	Posseduti
 button.Skins	Skin
 button.Modules/Customization Items	Moduli e oggetti
 button.Room Items	Oggetti da stanza
+button.DEFAULT	NORMALE
+button.NAME	NOME
+button.DIFF	LIVELLO
+button.CLEARS	SUPERATE
+button.Favorites	Preferiti

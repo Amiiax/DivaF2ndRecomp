@@ -2431,3 +2431,8 @@ button.Owned	Sende
 button.Skins	Skinler
 button.Modules/Customization Items	Modüller/Eşyalar
 button.Room Items	Oda eşyaları
+button.DEFAULT	NORMAL
+button.NAME	AD
+button.DIFF	SEVİYE
+button.CLEARS	GEÇİLEN
+button.Favorites	Favoriler

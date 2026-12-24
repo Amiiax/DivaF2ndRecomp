@@ -2431,3 +2431,8 @@ button.Owned	Masz
 button.Skins	Skórki
 button.Modules/Customization Items	Moduły/Przedmioty
 button.Room Items	Przedmioty pokoju
+button.DEFAULT	DOMYŚLNE
+button.NAME	NAZWA
+button.DIFF	POZIOM
+button.CLEARS	UKOŃCZONE
+button.Favorites	Ulubione

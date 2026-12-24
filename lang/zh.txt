@@ -2429,3 +2429,8 @@ button.Owned	持有
 button.Skins	面板
 button.Modules/Customization Items	模組/造型道具
 button.Room Items	房間道具
+button.DEFAULT	預設
+button.NAME	曲名
+button.DIFF	難度
+button.CLEARS	通關
+button.Favorites	收藏

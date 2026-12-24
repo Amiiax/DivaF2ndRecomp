@@ -2427,3 +2427,8 @@ button.Owned	所持数
 button.Skins	スキン
 button.Modules/Customization Items	モジュール/アイテム
 button.Room Items	ルームアイテム
+button.DEFAULT	標準
+button.NAME	曲名
+button.DIFF	難易度
+button.CLEARS	クリア
+button.Favorites	お気に入り

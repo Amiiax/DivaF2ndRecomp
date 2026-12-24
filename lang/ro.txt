@@ -2431,3 +2431,8 @@ button.Owned	Ai
 button.Skins	Skinuri
 button.Modules/Customization Items	Module/Obiecte
 button.Room Items	Obiecte de cameră
+button.DEFAULT	IMPLICIT
+button.NAME	NUME
+button.DIFF	NIVEL
+button.CLEARS	TERMINATE
+button.Favorites	Favorite

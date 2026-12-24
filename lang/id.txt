@@ -2430,3 +2430,8 @@ button.Owned	Dimiliki
 button.Skins	Skin
 button.Modules/Customization Items	Modul/Item
 button.Room Items	Item kamar
+button.DEFAULT	STANDAR
+button.NAME	NAMA
+button.DIFF	LEVEL
+button.CLEARS	LULUS
+button.Favorites	Favorit

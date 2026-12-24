@@ -2429,3 +2429,8 @@ button.Purchased	Quantitat
 button.Owned	Tens
 button.Modules/Customization Items	Mòduls/Objectes
 button.Room Items	Objectes de casa
+button.DEFAULT	NORMAL
+button.NAME	NOM
+button.DIFF	NIVELL
+button.CLEARS	SUPERADES
+button.Favorites	Preferides

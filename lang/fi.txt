@@ -2430,3 +2430,8 @@ button.Owned	Omistat
 button.Skins	Skinit
 button.Modules/Customization Items	Moduulit/Esineet
 button.Room Items	Huone-esineet
+button.DEFAULT	OLETUS
+button.NAME	NIMI
+button.DIFF	TASO
+button.CLEARS	LÄPÄISTY
+button.Favorites	Suosikit

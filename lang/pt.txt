@@ -2764,3 +2764,8 @@ button.Purchased	Quantidade
 button.Owned	Possui
 button.Modules/Customization Items	Módulos e itens
 button.Room Items	Itens de quarto
+button.DEFAULT	PADRÃO
+button.NAME	NOME
+button.DIFF	NÍVEL
+button.CLEARS	CONCLUÍDAS
+button.Favorites	Favoritas

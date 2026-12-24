@@ -2431,3 +2431,8 @@ button.Owned	보유
 button.Skins	스킨
 button.Modules/Customization Items	모듈/아이템
 button.Room Items	룸 아이템
+button.DEFAULT	기본
+button.NAME	곡명
+button.DIFF	난이도
+button.CLEARS	클리어
+button.Favorites	즐겨찾기

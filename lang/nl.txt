@@ -2428,3 +2428,8 @@ button.Purchased	Aantal
 button.Owned	In bezit
 button.Modules/Customization Items	Modules/Items
 button.Room Items	Kameritems
+button.DEFAULT	STANDAARD
+button.NAME	NAAM
+button.DIFF	NIVEAU
+button.CLEARS	GEHAALD
+button.Favorites	Favorieten

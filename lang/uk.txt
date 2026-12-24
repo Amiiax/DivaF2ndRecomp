@@ -2431,3 +2431,8 @@ button.Owned	Є
 button.Skins	Скіни
 button.Modules/Customization Items	Модулі/Предмети
 button.Room Items	Предмети кімнати
+button.DEFAULT	ЗВИЧАЙНЕ
+button.NAME	НАЗВА
+button.DIFF	РІВЕНЬ
+button.CLEARS	ПРОЙДЕНО
+button.Favorites	Улюблене
