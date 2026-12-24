@@ -2039,8 +2039,8 @@ name	Bahasa Indonesia
 51000004	Foto XMB (TM)
 51000005	Gambar 2D
 51000006	Reset latar
-51000007	JPEG (kualitas tinggi)
-51000008	JPEG (kualitas rendah)
+51000007	JPEG kualitas tinggi
+51000008	JPEG kualitas rendah
 60000000	TIDAK ADA DATA
 60000002	Data sistem perlu disimpan. Lanjutkan?
 60001004	Daftar profil
@@ -2280,7 +2280,7 @@ name	Bahasa Indonesia
 70020037	Chaos Storm.
 70020038	Overclocker.
 70020039	Cool Perfectionist+.
-70020040	Nanotargetter.
+70020040	Nano-targeter.
 70020041	daftar buka.
 70020044	permainan Edit.
 70020045	di DIVA Room.

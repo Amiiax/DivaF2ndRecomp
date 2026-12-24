@@ -2280,7 +2280,7 @@ name	Suomi
 70020037	Chaos Storm.
 70020038	Overclocker.
 70020039	Cool Perfectionist+.
-70020040	Nanotargetter.
+70020040	Nano-targeter.
 70020041	avattavien lista.
 70020044	Edit-peli.
 70020045	DIVA Roomissa.

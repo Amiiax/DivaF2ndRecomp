@@ -2031,8 +2031,8 @@ letters	ĂăōȘșȚț
 51000004	Poze XMB (TM)
 51000005	Imagini 2D
 51000006	Resetează fundalul
-51000007	JPEG (calitate înaltă)
-51000008	JPEG (calitate redusă)
+51000007	JPEG calitate înaltă
+51000008	JPEG calitate redusă
 60000000	FĂRĂ DATE
 60000002	Trebuie salvate datele\nde sistem. Continui?
 60001004	Profiluri
@@ -2272,7 +2272,7 @@ letters	ĂăōȘșȚț
 70020037	Chaos Storm.
 70020038	Overclocker.
 70020039	Cool Perfectionist+.
-70020040	Nanotargetter.
+70020040	Nano-targeter.
 70020041	lista de deblocare.
 70020044	joc cu Edituri.
 70020045	în DIVA Room.

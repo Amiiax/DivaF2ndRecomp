@@ -2281,7 +2281,7 @@ name	日本語
 70020037	Chaos Storm
 70020038	Overclocker
 70020039	Cool Perfectionist+
-70020040	Nanotargetter
+70020040	Nano-targeter
 70020041	解放条件の画面
 70020044	エディットプレイ
 70020045	DIVAルーム

@@ -2030,8 +2030,8 @@ name	Català
 51000004	Fotos de l'XMB (TM)
 51000005	Imatges 2D
 51000006	Reinicia el fons
-51000007	JPEG (qualitat alta)
-51000008	JPEG (qualitat baixa)
+51000007	JPEG qualitat alta
+51000008	JPEG qualitat baixa
 60000000	SENSE DADES
 60000002	Cal desar les dades del\nsistema. Vols continuar?
 60001004	Perfils
@@ -2271,7 +2271,7 @@ name	Català
 70020037	Chaos Storm.
 70020038	Overclocker.
 70020039	Cool Perfectionist+.
-70020040	Nanotargetter.
+70020040	Nano-targeter.
 70020041	llista de desbloqueig.
 70020044	joc amb Edits.
 70020045	a la DIVA Room.

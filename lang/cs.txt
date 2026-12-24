@@ -2040,8 +2040,8 @@ letters	ČčĎďĚěňŘřŠšťŮůŽž
 51000004	Fotky XMB (TM)
 51000005	2D obrázky
 51000006	Obnovit pozadí
-51000007	JPEG (vysoká kvalita)
-51000008	JPEG (nízká kvalita)
+51000007	JPEG vysoká kvalita
+51000008	JPEG nízká kvalita
 60000000	ŽÁDNÁ DATA
 60000002	Je třeba uložit systémová\ndata. Pokračovat?
 60001004	Profily
@@ -2281,7 +2281,7 @@ letters	ČčĎďĚěňŘřŠšťŮůŽž
 70020037	Chaos Storm.
 70020038	Overclocker.
 70020039	Cool Perfectionist+.
-70020040	Nanotargetter.
+70020040	Nano-targeter.
 70020041	seznam odemykání.
 70020044	hra s Edity.
 70020045	v DIVA Room.

@@ -2136,7 +2136,7 @@ letters	Œœ
 50000564	Cinéma (bleu)
 50000565	Monochrome
 50000566	Sépia
-50000567	Aucun
+50000567	Sans
 50000568	En bas à droite
 50000569	En bas à gauche
 50000570	En haut à droite
@@ -2289,8 +2289,8 @@ letters	Œœ
 51000004	Mes images (dossier photos)
 51000005	Images 2D
 51000006	Réinitialiser le fond
-51000007	JPEG (haute qualité)
-51000008	JPEG (basse qualité)
+51000007	JPEG haute qualité
+51000008	JPEG basse qualité
 60000000	AUCUNE DONNÉE
 60000001	Se connecter au « PSN » ?
 60000002	Les données système doivent être\nsauvegardées. Continuer ?
@@ -2747,11 +2747,11 @@ letters	Œœ
 70020037	avec Chaos Storm.
 70020038	avec Overclocker.
 70020039	avec Cool Perfectionist+.
-70020040	avec Nanotargetter.
+70020040	avec Nano-targeter.
 70020041	dans l'écran des déblocages.
 70020042	
 70020043	
-70020044	dans Edit Play.
+70020044	dans « Jouer un Edit ».
 70020045	de chaque personnage.
 70020046	avec Hatsune Miku.
 70020047	avec Kagamine Rin.

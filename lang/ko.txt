@@ -2282,7 +2282,7 @@ letters	가각간갈감갑값갓갔강같개객갤갯갱갸걀거걱건걷걸검
 70020037	Chaos Storm.
 70020038	Overclocker.
 70020039	Cool Perfectionist+.
-70020040	Nanotargetter.
+70020040	Nano-targeter.
 70020041	해금 목록.
 70020044	에디트 플레이.
 70020045	DIVA Room.

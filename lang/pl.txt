@@ -2040,8 +2040,8 @@ letters	ĄąĆćĘęŁłńōŚśŹźŻż
 51000004	Zdjęcia XMB (TM)
 51000005	Obrazy 2D
 51000006	Resetuj tło
-51000007	JPEG (wysoka jakość)
-51000008	JPEG (niska jakość)
+51000007	JPEG wysoka jakość
+51000008	JPEG niska jakość
 60000000	BRAK DANYCH
 60000002	Trzeba zapisać dane systemowe.\nKontynuować?
 60001004	Lista profili
@@ -2281,7 +2281,7 @@ letters	ĄąĆćĘęŁłńōŚśŹźŻż
 70020037	Chaos Storm.
 70020038	Overclocker.
 70020039	Cool Perfectionist+.
-70020040	Nanotargetter.
+70020040	Nano-targeter.
 70020041	lista odblokowywania.
 70020044	gra w Edity.
 70020045	w DIVA Room.

@@ -2031,8 +2031,8 @@ letters	ĞğİıŞş
 51000004	XMB (TM) fotoları
 51000005	2D çizimler
 51000006	Arka planı sıfırla
-51000007	JPEG (yüksek kalite)
-51000008	JPEG (düşük kalite)
+51000007	JPEG yüksek kalite
+51000008	JPEG düşük kalite
 60000000	VERİ YOK
 60000002	Sistem verisi kaydedilmeli.\nDevam edilsin mi?
 60001004	Profiller
@@ -2272,7 +2272,7 @@ letters	ĞğİıŞş
 70020037	Chaos Storm.
 70020038	Overclocker.
 70020039	Cool Perfectionist+.
-70020040	Nanotargetter.
+70020040	Nano-targeter.
 70020041	kilit listesi.
 70020044	Edit oyunu.
 70020045	DIVA Room'da.

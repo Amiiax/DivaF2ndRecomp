@@ -2271,7 +2271,7 @@ name	Svenska
 70020037	Chaos Storm.
 70020038	Overclocker.
 70020039	Cool Perfectionist+.
-70020040	Nanotargetter.
+70020040	Nano-targeter.
 70020041	upplåsningslistan.
 70020044	spelet med Edits.
 70020045	i DIVA Room.

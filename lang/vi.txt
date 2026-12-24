@@ -2040,8 +2040,8 @@ letters	ĂăĐđĩũơƯưẠạẢảẤấầẨẩẫậắằẳẵẶặẹ
 51000004	Ảnh XMB (TM)
 51000005	Tranh 2D
 51000006	Đặt lại phông nền
-51000007	JPEG (chất lượng cao)
-51000008	JPEG (chất lượng thấp)
+51000007	JPEG chất lượng cao
+51000008	JPEG chất lượng thấp
 60000000	TRỐNG
 60000002	Cần lưu dữ liệu hệ thống. Tiếp tục?
 60001004	Hồ sơ
@@ -2281,7 +2281,7 @@ letters	ĂăĐđĩũơƯưẠạẢảẤấầẨẩẫậắằẳẵẶặẹ
 70020037	Chaos Storm.
 70020038	Overclocker.
 70020039	Cool Perfectionist+.
-70020040	Nanotargetter.
+70020040	Nano-targeter.
 70020041	danh sách mở khóa.
 70020044	chơi Edit.
 70020045	trong DIVA Room.

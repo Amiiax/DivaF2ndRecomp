@@ -2281,7 +2281,7 @@ letters	专业丛东丝丢两丧为丽举义乌乐书买亚产亲仅仪们优伞
 70020037	Chaos Storm
 70020038	Overclocker
 70020039	Cool Perfectionist+
-70020040	Nanotargetter
+70020040	Nano-targeter
 70020041	解锁列表画面
 70020044	游玩Edit
 70020045	DIVA房间

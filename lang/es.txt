@@ -922,7 +922,7 @@ name	Español
 50000531	SIN DATOS
 50000533	Ordenar
 50000534	Borrar
-50000567	Ninguno
+50000567	Sin
 51000005	Imágenes 2D
 51000006	Restablecer fondo
 60000000	SIN DATOS
@@ -1533,7 +1533,7 @@ name	Español
 70020037	Chaos Storm.
 70020038	Overclocker.
 70020039	Cool Perfectionist+.
-70020040	Nanotargetter.
+70020040	Nano-targeter.
 70020041	pantalla de desbloqueos.
 70020046	Hatsune Miku.
 70020047	Kagamine Rin.

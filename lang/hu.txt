@@ -2040,8 +2040,8 @@ letters	ŐőŰű
 51000004	XMB (TM) fotók
 51000005	2D képek
 51000006	Háttér visszaállítása
-51000007	JPEG (jó minőség)
-51000008	JPEG (gyenge minőség)
+51000007	JPEG jó minőség
+51000008	JPEG gyenge minőség
 60000000	NINCS ADAT
 60000002	Menteni kell a\nrendszeradatokat. Folytatod?
 60001004	Profilok
@@ -2281,7 +2281,7 @@ letters	ŐőŰű
 70020037	Chaos Storm.
 70020038	Overclocker.
 70020039	Cool Perfectionist+.
-70020040	Nanotargetter.
+70020040	Nano-targeter.
 70020041	a feloldási lista.
 70020044	Edit-játék.
 70020045	a DIVA Roomban.

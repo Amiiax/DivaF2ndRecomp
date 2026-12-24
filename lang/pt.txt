@@ -922,7 +922,7 @@ name	Português
 50000531	SEM DADOS
 50000533	Reordenar
 50000534	Apagar
-50000567	Nenhum
+50000567	Sem
 51000005	Imagens 2D
 51000006	Redefinir fundo
 60000000	SEM DADOS
@@ -1533,7 +1533,7 @@ name	Português
 70020037	Chaos Storm.
 70020038	Overclocker.
 70020039	Cool Perfectionist+.
-70020040	Nanotargetter.
+70020040	Nano-targeter.
 70020041	tela de desbloqueios.
 70020046	Hatsune Miku.
 70020047	Kagamine Rin.
@@ -2820,8 +2820,8 @@ cstm_skin.26.name	Pierretta (circo)
 51000002	Data
 51000003	Formato da imagem
 51000004	Minhas imagens (pasta photos)
-51000007	JPEG (alta qualidade)
-51000008	JPEG (baixa qualidade)
+51000007	JPEG alta qualidade
+51000008	JPEG baixa qualidade
 70010034	Consiga exatamente 39 de um
 70020034	entre COOL/GOOD/SAFE/BAD/MISS
 70030034	em uma música.

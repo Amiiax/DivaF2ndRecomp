@@ -2281,7 +2281,7 @@ letters	噁掰搧糰豔蹦鏢雞餵鬍鱉麵
 70020037	Chaos Storm
 70020038	Overclocker
 70020039	Cool Perfectionist+
-70020040	Nanotargetter
+70020040	Nano-targeter
 70020041	解鎖清單畫面
 70020044	遊玩Edit
 70020045	DIVA房間
