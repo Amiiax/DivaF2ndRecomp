@@ -4152,3 +4152,49 @@ edit.Mumbling	Mamrotanie
 edit.Big Smile	Wielki uśmiech
 edit.Kittyface	Koci pyszczek
 edit.Neutral	Neutralne
+
+# The tutorials' blackboard (pictures: tools/make_tutorial.py); | = next line, _ = a button's symbol, drawn by the game
+board.0	No dobrze, klaso, podstawy!|Wciśnij właściwy przycisk, gdy|ikona doleci do celu!
+board.1	Przyciski kierunkowe też działają:|użyj tego, który leży|w tym samym miejscu!
+board.2	Leci ikona _! Wciśnij|lub przycisk|w chwili, gdy trafi w cel!
+board.8	Ikona w kształcie strzałki?|Wciśnij razem przycisk kierunkowy|i pasujący przycisk akcji.|„W” znaczy: podwójnie!
+board.9	Wciśnij _i przycisk|jednocześnie, gdy ikona|trafi w cel!
+board.10	Ikona z długim ogonem?|Przytrzymaj przycisk|i puść go na samym końcu!
+board.11	Wciśnij _w odpowiedniej|chwili i trzymaj|aż do końca ogona!
+board.12	Gwiazdki ☆ to bułka z masłem!|Szybki ruch gałką|i po sprawie!
+board.13	Lewa gałka czy prawa,|w dowolną stronę:|wszystko wolno!
+board.14	Zalicz gwiazdki ☆ połączone linią,|a dostaniesz premię!|Celuj w COOL, by pobić rekord!
+board.15	Leci gwiazdka ☆!|Gałka w gotowości...|Wyczuj moment!
+board.16	Lecą gwiazdki ☆!|Gałka w gotowości...|I trzymaj rytm!
+board.17	Gwiazdka ☆ z literą „W”?|Rusz obiema gałkami|jednocześnie!
+board.18	Podwójna gwiazdka ☆!|Obie gałki naraz!|Wyczuj moment!
+board.19	Oj! A to co takiego?!
+board.20	Ten znak w lewym górnym rogu|zapowiada Technical Zone!|Czy uda się trafić wszystkie nuty|bez przerwania combo?
+board.21	Technical Zone zaliczysz tylko|bez ani jednej pomyłki!
+board.22	Znów lecą ikony!|Trzymaj combo! Bach, bach!
+board.23	Wynik zobaczysz na końcu|Technical Zone.
+board.24	Udało się? Zobaczysz|zielony napis „COMPLETED!”
+board.25	Sukces podbija Grade Gauge,|więc łatwiej będzie|ukończyć piosenkę!
+board.26	Czarne pasy na górze|i na dole ekranu?|To Chance Time!
+board.27	Graj w rytm i napełnij wskaźnik|w lewym dolnym rogu,|zanim skończy się Chance Time!
+board.28	A na koniec Chance Time|rusz gałką w dobrym momencie|i traf wielką gwiazdkę ☆!
+board.29	Pełny wskaźnik i trafiona wielka|gwiazdka? Na końcu teledysku|czeka dodatkowa scena!
+board.x0	Ktoś tu się rozkręcił, co?|To teraz na poważnie. Spokojnie,|energia tutaj nie spada.
+board.x1	Nawet na trudnym poziomie|podstawy są te same:|wciskaj w rytm!
+board.x2	Ikona z długim ogonem?|Trzymaj właściwy przycisk|i puść go w dobrym momencie!
+board.x3	Mnóstwo gwiazdek?|Przydadzą się obie gałki!
+board.x4	Podwójne gwiazdki trafisz,|ruszając obiema gałkami naraz!
+board.x5	Połączone gwiazdki są podstępne.|Daj się prowadzić muzyce!
+board.x6	O rany, ile gwiazdek!|Złap tempo i strącaj je|celnymi ruchami gałki!
+board.x7	Strzałki sprawiają kłopot? Trzymaj|jeden przycisk i wciśnij drugi.
+board.x8	Układy na EXTREME|potrafią być wredne...
+board.x9	Każda piosenka ma swój rytm.|Poświęć czas, by go poznać.
+board.x10	Przyciski kierunkowe działają|tak samo jak pozostałe.|Używaj obu!
+board.x11	Ikony sypią się jak grad?|Bębnij oboma kciukami!
+board.x12	Wypróbuj to na tych celach:|lewy przycisk kierunkowy|i przycisk □!
+board.x13	Od teraz będzie naprawdę|EXTREME. Wszystko gotowe?!
+board.x14	Wykorzystaj wszystko z lekcji!
+board.x15	Ojej... Kręci mi się w głowie...
+board.x16	Udało ci się dotrzeć aż tu?!|Chyba uczę aż za dobrze...
+board.x17	Tak trzymaj, a EXTREME|wkrótce nie będzie ci straszny!
+board.x18	KONIEC

@@ -4134,3 +4134,49 @@ edit.Mumbling	Murmurar
 edit.Big Smile	Gran somriure
 edit.Kittyface	Boca de gat
 edit.Neutral	Neutra
+
+# The tutorials' blackboard (pictures: tools/make_tutorial.py); | = next line, _ = a button's symbol, drawn by the game
+board.0	Vinga, classe, el més bàsic!|Prem el botó que toca quan|la icona arribi a l'objectiu!
+board.1	També valen els botons|de direcció: fes servir el que|és a la mateixa posició!
+board.2	Una icona _! Prem el botó|o el botó|just quan arribi a l'objectiu!
+board.8	Una icona en forma de fletxa?|Prem alhora la fletxa|i el botó corresponent.|La «W» vol dir doble!
+board.9	Prem _i el botó|alhora quan la icona|arribi a l'objectiu!
+board.10	Una icona amb una cua llarga?|Mantén premut el botó|i deixa'l anar just al final!
+board.11	Prem _al moment just|i no el deixis anar|fins al final de la cua!
+board.12	Les estrelles ☆ són bufar i fer|ampolles! Un copet d'estic|i llestos!
+board.13	L'estic esquerre o el dret,|en la direcció que vulguis:|tot s'hi val!
+board.14	Encadena les estrelles ☆ unides|per una línia i guanya punts extra!|Fes COOL per batre el rècord!
+board.15	Ve una estrella ☆!|Prepara l'estic...|Espera el moment!
+board.16	Vénen unes quantes estrelles ☆!|Prepara l'estic...|I no perdis el ritme!
+board.17	Una estrella ☆ amb una «W»?|Mou els dos estics|alhora!
+board.18	Una estrella ☆ doble!|Els dos estics alhora!|Espera el moment!
+board.19	Oh! I això què és?!
+board.20	Aquest senyal a dalt a l'esquerra|anuncia una Technical Zone!|Podràs encertar totes les notes|sense trencar el combo?
+board.21	Per superar una Technical Zone,|no fallis ni una sola nota!
+board.22	Tornen les icones!|Fes combo! Pim, pam!
+board.23	El resultat surt al final|de la Technical Zone.
+board.24	Si te'n surts, hi veuràs|«COMPLETED!» en verd!
+board.25	Si ho encertes, puja la Grade Gauge|i costarà una mica menys|acabar la cançó!
+board.26	Surten bandes negres|a dalt i a baix de la pantalla?|És el Chance Time!
+board.27	Segueix el ritme i omple el mesurador|de baix a l'esquerra abans|que s'acabi el Chance Time!
+board.28	I al final del Chance Time,|mou l'estic al moment just|per encertar l'estrella gran ☆!
+board.29	Mesurador ple i estrella gran|encertada? T'espera una escena|extra al final del vídeo!
+board.x0	Així que anem de valents, eh?|Doncs ara va de debò. Tranquils:|aquí l'energia no baixa.
+board.x1	Per difícil que sigui,|la base és la mateixa:|prem seguint el ritme!
+board.x2	Una icona amb la cua llarga?|Mantén premut el botó que toca|i deixa'l anar al moment just!
+board.x3	Un munt d'estrelles?|Et caldran els dos estics!
+board.x4	Per a les estrelles dobles,|mou els dos estics alhora!
+board.x5	Les estrelles unides tenen truc.|Deixa't portar per la música!
+board.x6	Ostres, quantes estrelles!|Segueix el tempo i vés-hi|a cops d'estic!
+board.x7	Les fletxes se't resisteixen? Mantén|un botó i després prem l'altre.
+board.x8	A EXTREME, els patrons|poden ser ben cruels...
+board.x9	Cada cançó té el seu ritme:|dedica-hi temps.
+board.x10	Els botons de direcció valen|igual que els altres.|Fes servir tots dos!
+board.x11	Et plouen les icones?|Tamborineja amb els dos polzes!
+board.x12	Prova-ho amb aquests objectius:|el botó de direcció esquerre|i el botó □!
+board.x13	A partir d'aquí la cosa es posa|ben EXTREME. Tot a punt?!
+board.x14	Fes servir tot el que has après!
+board.x15	Uuuf... Quin mareig...
+board.x16	Has arribat fins aquí?!|Potser ensenyo massa bé...
+board.x17	Continua així i aviat|l'EXTREME no tindrà secrets!
+board.x18	FI

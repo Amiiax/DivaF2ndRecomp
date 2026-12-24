@@ -4139,3 +4139,49 @@ edit.Mumbling	Mumler
 edit.Big Smile	Stort smil
 edit.Kittyface	Kattemunn
 edit.Neutral	Nøytral
+
+# The tutorials' blackboard (pictures: tools/make_tutorial.py); | = next line, _ = a button's symbol, drawn by the game
+board.0	Da så, klasse, det grunnleggende!|Trykk på riktig knapp når|ikonet treffer målet!
+board.1	Retningsknappene går også an:|ta den som sitter|på samme plass!
+board.2	Et ikon _! Trykk på|eller på|akkurat når det treffer målet!
+board.8	Et ikon formet som en pil?|Trykk på retningsknappen og|riktig knapp samtidig.|"W" betyr dobbelt!
+board.9	Trykk på _og på|samtidig når ikonet|treffer målet!
+board.10	Et ikon med lang hale?|Hold knappen nede,|og slipp først til slutt!
+board.11	Trykk på _i rett øyeblikk,|og ikke slipp før|halen er slutt!
+board.12	Stjerner ☆ er barnemat!|Et lite dytt på spaken,|og ferdig!
+board.13	Venstre eller høyre spak,|i den retningen du vil:|alt er lov!
+board.14	Ta alle stjerner ☆ på en linje|og få bonuspoeng!|Gå for COOL og få høy poengsum!
+board.15	Her kommer en stjerne ☆!|Hold spaken klar...|Vent på øyeblikket!
+board.16	Her kommer flere stjerner ☆!|Hold spaken klar...|Og hold takten!
+board.17	En stjerne ☆ med en "W"?|Dytt på begge spakene|samtidig!
+board.18	En dobbel stjerne ☆!|Begge spakene på én gang!|Vent på øyeblikket!
+board.19	Oi! Hva er dette da?!
+board.20	Dette tegnet øverst til venstre|varsler en Technical Zone!|Klarer du å treffe alle notene|uten å miste komboen?
+board.21	En Technical Zone klarer du bare|uten å bomme på en eneste note!
+board.22	Der er ikonene igjen!|Hold komboen! Pang, pang!
+board.23	Resultatet vises etter|Technical Zone.
+board.24	Klarte du den, står det|"COMPLETED!" i grønt!
+board.25	Da stiger din Grade Gauge,|og det blir litt lettere|å klare sangen!
+board.26	Svarte felt øverst|og nederst på skjermen?|Da er det Chance Time!
+board.27	Hold takten og fyll måleren|nede til venstre før|Chance Time er over!
+board.28	Og til slutt i Chance Time:|dytt på spaken i rett øyeblikk|og ta den store stjernen ☆!
+board.29	Full måler og truffet den store|stjernen? Da venter en bonusscene|på slutten av videoen!
+board.x0	Litt kjepphøye, er vi?|Da blir det alvor. Bare rolig,|energien synker ikke her.
+board.x1	Selv når det blir vanskeligere,|er grunnlaget det samme:|trykk i takt!
+board.x2	Et ikon med lang hale?|Hold riktig knapp nede,|og slipp i rett øyeblikk!
+board.x3	Massevis av stjerner?|Da trengs begge spakene!
+board.x4	Doble stjerner tar du ved å|dytte på begge spakene samtidig!
+board.x5	Sammenkoblede stjerner er lumske.|La musikken lede deg!
+board.x6	Oi, så mange stjerner!|Følg tempoet og ta dem|med presise dytt!
+board.x7	Er pilene vanskelige? Hold én knapp|nede, og trykk så på den andre.
+board.x8	Mønstrene på EXTREME|kan være ganske slemme...
+board.x9	Hver sang har sin egen rytme.|Ta deg tid til å lære den.
+board.x10	Retningsknappene virker|akkurat som de andre.|Bruk begge deler!
+board.x11	Regner det ikoner?|Tromm med begge tomlene!
+board.x12	Prøv det på disse målene:|venstre retningsknapp|og □-knappen!
+board.x13	Fra nå av blir det skikkelig|EXTREME. Er du klar?!
+board.x14	Bruk alt jeg har lært deg!
+board.x15	Uuuh... Så svimmel jeg er...
+board.x16	Har du kommet helt hit?!|Kanskje jeg er for flink til dette...
+board.x17	Fortsett sånn, så er du snart|klar for EXTREME!
+board.x18	SLUTT

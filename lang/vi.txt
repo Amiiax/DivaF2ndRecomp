@@ -4152,3 +4152,49 @@ edit.Mumbling	Lẩm bẩm
 edit.Big Smile	Cười tươi
 edit.Kittyface	Miệng mèo
 edit.Neutral	Bình thường
+
+# The tutorials' blackboard (pictures: tools/make_tutorial.py); | = next line, _ = a button's symbol, drawn by the game
+board.0	Nào cả lớp, cơ bản trước nhé!|Nhấn đúng nút khi|biểu tượng bay tới đích!
+board.1	Dùng phím hướng cũng được:|nhấn phím nằm ở|cùng vị trí!
+board.2	Có nút _kìa! Nhấn|hoặc nhấn|đúng lúc nó chạm đích!
+board.8	Biểu tượng hình mũi tên?|Nhấn phím hướng cùng lúc|với nút tương ứng.|Chữ "W" nghĩa là gấp đôi!
+board.9	Nhấn _cùng với nút|ngay khi biểu tượng|chạm đích!
+board.10	Biểu tượng có đuôi dài?|Giữ nút và chỉ thả ra|khi hết đuôi!
+board.11	Nhấn _thật đúng lúc|và giữ cho tới|khi hết đuôi!
+board.12	Ngôi sao ☆ dễ ợt!|Gạt nhẹ cần một cái|là xong!
+board.13	Cần trái hay cần phải,|gạt hướng nào cũng được:|thoải mái đi!
+board.14	Gạt liên tiếp các sao ☆ nối nhau|bằng đường kẻ để được thưởng!|Đạt COOL để có điểm cao!
+board.15	Một ngôi sao ☆ đang tới!|Sẵn sàng gạt cần...|Chờ đúng lúc!
+board.16	Nhiều ngôi sao ☆ đang tới!|Sẵn sàng gạt cần...|Và giữ nhịp nhé!
+board.17	Sao ☆ có chữ "W"?|Gạt cả hai cần|cùng một lúc!
+board.18	Sao ☆ đôi tới rồi!|Gạt cả hai cần!|Chờ đúng lúc!
+board.19	Ơ! Cái gì đây?!
+board.20	Thấy dấu này ở góc trên bên trái|là sắp tới Technical Zone!|Bạn có thể trúng mọi nốt|mà không đứt combo không?
+board.21	Muốn qua Technical Zone,|đừng trượt nốt nào!
+board.22	Biểu tượng lại tới rồi!|Giữ combo nào! Bùm, bùm!
+board.23	Kết quả sẽ hiện ra khi|Technical Zone kết thúc.
+board.24	Nếu thành công, sẽ hiện chữ|"COMPLETED!" màu xanh!
+board.25	Thành công sẽ tăng Grade Gauge,|giúp bạn qua bài|dễ hơn một chút!
+board.26	Có dải đen ở trên|và dưới màn hình?|Đó là Chance Time!
+board.27	Nhấn đúng nhịp để làm đầy thanh|ở góc dưới bên trái trước khi|hết Chance Time!
+board.28	Cuối Chance Time,|gạt cần thật đúng lúc|để trúng ngôi sao lớn ☆!
+board.29	Thanh đầy và trúng sao lớn?|Một cảnh thưởng đang chờ|ở cuối video!
+board.x0	Tự tin ghê ta?|Vậy thì nghiêm túc nào. Yên tâm,|ở đây không bị trừ năng lượng.
+board.x1	Dù khó hơn|thì cơ bản vẫn vậy:|nhấn theo nhịp!
+board.x2	Biểu tượng có đuôi dài?|Giữ đúng nút|và thả ra đúng lúc!
+board.x3	Nhiều sao quá?|Phải dùng cả hai cần thôi!
+board.x4	Muốn trúng sao đôi thì gạt|cả hai cần cùng một lúc!
+board.x5	Các sao nối nhau khó lắm.|Hãy để âm nhạc dẫn lối!
+board.x6	Trời ơi, nhiều sao quá!|Theo nhịp và hạ hết chúng|bằng những cú gạt chuẩn!
+board.x7	Mũi tên khó à? Giữ một nút trước|rồi hãy nhấn nút còn lại.
+board.x8	Các kiểu nốt ở EXTREME|có thể rất ác...
+board.x9	Mỗi bài có nhịp riêng.|Hãy dành thời gian làm quen.
+board.x10	Phím hướng có tác dụng|như các nút khác.|Dùng cả hai nhé!
+board.x11	Biểu tượng rơi như mưa?|Gõ bằng cả hai ngón cái!
+board.x12	Thử với các đích này nhé:|phím hướng trái|và nút □!
+board.x13	Từ đây mới thật sự là|EXTREME. Sẵn sàng chưa?!
+board.x14	Dùng hết những gì đã học nhé!
+board.x15	Ui... Chóng mặt quá...
+board.x16	Bạn tới được tận đây?!|Chắc tại mình dạy giỏi quá...
+board.x17	Cứ thế này thì chẳng mấy chốc|bạn sẽ chinh phục được EXTREME!
+board.x18	HẾT

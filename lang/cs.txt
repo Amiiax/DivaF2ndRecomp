@@ -4152,3 +4152,49 @@ edit.Mumbling	Mumlání
 edit.Big Smile	Široký úsměv
 edit.Kittyface	Kočičí pusa
 edit.Neutral	Neutrální
+
+# The tutorials' blackboard (pictures: tools/make_tutorial.py); | = next line, _ = a button's symbol, drawn by the game
+board.0	Tak jo, třído, základy!|Stiskni správné tlačítko, až|ikona doletí k cíli!
+board.1	Směrová tlačítka fungují taky:|použij to, které je|na stejném místě!
+board.2	Letí ikona _! Stiskni|nebo stiskni|přesně když zasáhne cíl!
+board.8	Ikona ve tvaru šipky?|Stiskni směrové tlačítko spolu|s odpovídajícím tlačítkem.|„W“ znamená dvojitě!
+board.9	Stiskni _a tlačítko|zároveň, když ikona|zasáhne cíl!
+board.10	Ikona s dlouhým ocasem?|Podrž tlačítko|a pusť ho až na konci!
+board.11	Stiskni _ve správnou chvíli|a drž až do|konce ocasu!
+board.12	Hvězdy ☆ jsou hračka!|Malé švihnutí páčkou|a je to!
+board.13	Levá páčka, nebo pravá,|libovolným směrem:|všechno je dovoleno!
+board.14	Trefuj hvězdy ☆ spojené čárou|a získáš bonus!|Za COOL bude vysoké skóre!
+board.15	Letí hvězda ☆!|Připrav páčku...|Počkej na správnou chvíli!
+board.16	Letí hvězdy ☆!|Připrav páčku...|A drž rytmus!
+board.17	Hvězda ☆ s písmenem „W“?|Švihni oběma páčkami|zároveň!
+board.18	Letí dvojitá hvězda ☆!|Obě páčky najednou!|Počkej na správnou chvíli!
+board.19	Jé! A co je tohle?!
+board.20	Tahle značka vlevo nahoře|ohlašuje Technical Zone!|Zvládneš trefit všechny noty|a neztratit combo?
+board.21	Technical Zone zvládneš jen|bez jediné chyby!
+board.22	Ikony jsou zpátky!|Drž combo! Prásk, bum!
+board.23	Výsledek uvidíš na konci|Technical Zone.
+board.24	Když se to povede, uvidíš|zelené „COMPLETED!“
+board.25	Úspěch zvedne Grade Gauge|a dohrát skladbu|bude o něco snazší!
+board.26	Černé pruhy nahoře|a dole na obrazovce?|To je Chance Time!
+board.27	Hraj do rytmu a naplň ukazatel|vlevo dole, než|Chance Time skončí!
+board.28	A na konci Chance Time|švihni páčkou ve správnou chvíli|a tref velkou hvězdu ☆!
+board.29	Plný ukazatel a velká hvězda|v kapse? Na konci klipu|čeká bonusová scéna!
+board.x0	Tak my si troufáme, jo?|Teď to bude vážné. Klid,|energie tady neklesá.
+board.x1	I když je to těžší,|základy zůstávají:|mačkej do rytmu!
+board.x2	Ikona s dlouhým ocasem?|Drž správné tlačítko|a pusť ho včas!
+board.x3	Spousta hvězd?|Budou potřeba obě páčky!
+board.x4	Dvojité hvězdy trefíš, když|švihneš oběma páčkami zároveň!
+board.x5	Spojené hvězdy jsou záludné.|Nech se vést hudbou!
+board.x6	Páni, tolik hvězd!|Drž tempo a sestřeluj je|přesnými švihy!
+board.x7	Zlobí tě šipky? Podrž jedno|tlačítko a pak stiskni druhé.
+board.x8	Vzory na EXTREME|umí být pěkně zákeřné...
+board.x9	Každá skladba má svůj rytmus.|Dej si čas a nauč se ho.
+board.x10	Směrová tlačítka fungují|stejně jako ostatní.|Používej obojí!
+board.x11	Ikony padají jako kroupy?|Bubnuj oběma palci!
+board.x12	Zkus to na těchhle cílech:|levé směrové tlačítko|a tlačítko □!
+board.x13	Odteď to bude opravdu|EXTREME. Můžeme?!
+board.x14	Použij všechno, co už umíš!
+board.x15	Uuuh... Motá se mi hlava...
+board.x16	Tak daleko to došlo?!|Asi učím až moc dobře...
+board.x17	Jen tak dál a EXTREME|ti brzy půjde levou zadní!
+board.x18	KONEC

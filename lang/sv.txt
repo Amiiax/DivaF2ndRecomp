@@ -4136,3 +4136,49 @@ edit.Mumbling	Mumlar
 edit.Big Smile	Stort leende
 edit.Kittyface	Kattmun
 edit.Neutral	Neutral
+
+# The tutorials' blackboard (pictures: tools/make_tutorial.py); | = next line, _ = a button's symbol, drawn by the game
+board.0	Då så, klassen, grunderna!|Tryck på rätt knapp när|ikonen träffar målet!
+board.1	Riktningsknapparna funkar också:|ta den som sitter|på samma plats!
+board.2	En ikon _! Tryck på|eller på|just när den träffar målet!
+board.8	En ikon formad som en pil?|Tryck på riktningsknappen och|rätt handlingsknapp samtidigt.|"W" betyder dubbelt!
+board.9	Tryck på _och på|samtidigt när ikonen|träffar målet!
+board.10	En ikon med lång svans?|Håll knappen nere och|släpp först i slutet!
+board.11	Tryck på _i rätt ögonblick|och släpp inte förrän|svansen tar slut!
+board.12	Stjärnor ☆ är barnlek!|En liten knuff på spaken,|och klart!
+board.13	Vänster eller höger spak,|åt vilket håll du vill:|allt är tillåtet!
+board.14	Ta alla stjärnor ☆ på en linje|så får du bonuspoäng!|Sikta på COOL för högsta poäng!
+board.15	Här kommer en stjärna ☆!|Håll spaken redo...|Vänta in rätt läge!
+board.16	Här kommer flera stjärnor ☆!|Håll spaken redo...|Och håll takten!
+board.17	En stjärna ☆ med ett "W"?|För båda spakarna|samtidigt!
+board.18	En dubbel stjärna ☆!|Båda spakarna på en gång!|Vänta in rätt läge!
+board.19	Oj! Vad är det här då?!
+board.20	Det här tecknet uppe till vänster|betyder Technical Zone!|Kan du träffa alla noter|utan att tappa din combo?
+board.21	För att klara en Technical Zone|får du inte missa en enda not!
+board.22	Där är ikonerna igen!|Håll din combo! Pang, pang!
+board.23	Resultatet visas efter|Technical Zone.
+board.24	Klarade du den står det|"COMPLETED!" i grönt!
+board.25	Då stiger din Grade Gauge,|och det blir lite lättare|att klara låten!
+board.26	Svarta fält högst upp|och längst ner på skärmen?|Då är det Chance Time!
+board.27	Håll takten och fyll mätaren|nere till vänster innan|Chance Time är slut!
+board.28	Och i slutet av Chance Time:|för spaken i rätt ögonblick|och ta den stora stjärnan ☆!
+board.29	Full mätare och stora stjärnan|tagen? Då väntar en bonusscen|i slutet av videon!
+board.x0	Kaxiga, är vi?|Då blir det allvar. Lugn bara,|energin sjunker inte här.
+board.x1	Även när det blir svårare|är grunderna desamma:|tryck i takt!
+board.x2	En ikon med lång svans?|Håll rätt knapp nere|och släpp i rätt ögonblick!
+board.x3	Massor av stjärnor?|Då behövs båda spakarna!
+board.x4	Dubbla stjärnor tar du genom att|föra båda spakarna samtidigt!
+board.x5	Sammanlänkade stjärnor är luriga.|Låt musiken leda dig!
+board.x6	Oj, så många stjärnor!|Följ tempot och ta dem|med välriktade knuffar!
+board.x7	Är pilarna svåra? Håll en knapp|nere och tryck sedan på den andra.
+board.x8	Mönstren på EXTREME|kan vara riktigt elaka...
+board.x9	Varje låt har sin egen rytm.|Ta dig tid att lära dig den.
+board.x10	Riktningsknapparna funkar|precis som de andra.|Använd båda!
+board.x11	Regnar det ikoner?|Trumma med båda tummarna!
+board.x12	Testa på de här målen:|vänster riktningsknapp|och □-knappen!
+board.x13	Från och med nu blir det riktigt|EXTREME. Är du redo?!
+board.x14	Använd allt jag har lärt dig!
+board.x15	Uuuh... Så yr jag är...
+board.x16	Har du kommit ända hit?!|Jag kanske är för bra på det här...
+board.x17	Fortsätt så, snart är du|redo för EXTREME!
+board.x18	SLUT

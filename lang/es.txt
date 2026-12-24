@@ -4194,3 +4194,49 @@ edit.Mumbling	Murmurar
 edit.Big Smile	Gran sonrisa
 edit.Kittyface	Boca de gato
 edit.Neutral	Neutra
+
+# The tutorials' blackboard (pictures: tools/make_tutorial.py); | = next line, _ = a button's symbol, drawn by the game
+board.0	¡Venga, clase, lo básico!|Pulsa el botón que toca cuando|el icono llegue al objetivo.
+board.1	También valen los botones|de dirección: usa el que esté|en la misma posición.
+board.2	¡Un icono _! Pulsa el botón|o el botón|justo cuando llegue al objetivo.
+board.8	¿Un icono con forma de flecha?|Pulsa a la vez la flecha|y el botón correspondiente.|¡La «W» quiere decir doble!
+board.9	Pulsa _y el botón|a la vez cuando el icono|llegue al objetivo.
+board.10	¿Un icono con una cola larga?|¡Mantén pulsado el botón|y suéltalo justo al final!
+board.11	Pulsa _en el momento justo|y no lo sueltes hasta|el final de la cola.
+board.12	¡Las estrellas ☆ son pan comido!|Un toquecito de stick ¡y listo!|¡Así de fácil!
+board.13	El stick izquierdo o el derecho,|en la dirección que quieras:|¡todo vale!
+board.14	¡Encadena las estrellas ☆ unidas por|una línea y ganarás puntos extra!|¡Saca COOL para lograr un gran récord!
+board.15	¡Viene una estrella ☆!|Prepara el stick...|¡Espera el momento!
+board.16	¡Vienen varias estrellas ☆!|Prepara el stick...|¡Y no pierdas el ritmo!
+board.17	¿Una estrella ☆ con una «W»?|¡Mueve los dos sticks|a la vez!
+board.18	¡Una estrella ☆ doble!|¡Los dos sticks a la vez!|¡Espera el momento!
+board.19	¡Oh! ¿Y esto qué es?
+board.20	Esta señal arriba a la izquierda|anuncia una Technical Zone.|¿Podrás acertar todas las notas|sin romper el combo?
+board.21	Para superar una Technical Zone,|¡no falles ni una sola nota!
+board.22	¡Aquí vuelven los iconos!|¡Haz combo! ¡Pim, pam!
+board.23	El resultado sale al acabar|la Technical Zone.
+board.24	Si lo consigues, verás|«COMPLETED!» en verde.
+board.25	Si aciertas, sube tu Grade Gauge|y será un poco más fácil|completar la canción.
+board.26	Cuando salen bandas negras|arriba y abajo en la pantalla,|¡es el Chance Time!
+board.27	Sigue el ritmo y llena el medidor|de abajo a la izquierda|¡antes de que acabe el Chance Time!
+board.28	Y al final del Chance Time,|¡dale al stick en el momento justo|para acertar la estrella grande ☆!
+board.29	Con el medidor lleno y la estrella|grande acertada, ¡verás una escena|extra al final del vídeo!
+board.x0	¿Conque vamos de listos?|Pues ahora va en serio. Tranquilo todo|el mundo: aquí la energía no baja.
+board.x1	Por difícil que sea,|la base es la misma:|¡pulsa siguiendo el ritmo!
+board.x2	¿Un icono con la cola larga?|Mantén el botón pulsado|¡y suéltalo en el momento justo!
+board.x3	¿Un montón de estrellas?|¡Te harán falta los dos sticks!
+board.x4	Para las estrellas dobles,|¡mueve los dos sticks a la vez!
+board.x5	Las estrellas unidas tienen truco.|¡Síguelas al ritmo de la música!
+board.x6	¡Madre mía, cuántas estrellas!|¡Sigue el tempo y ve a por ellas|a golpe de stick!
+board.x7	¿Se te resisten las flechas? Mantén|un botón y luego pulsa el otro.
+board.x8	En EXTREME, los patrones|pueden ser muy crueles...
+board.x9	Cada canción tiene su ritmo:|dedícale tiempo.
+board.x10	Los botones de dirección valen|igual que los de acción.|¡Usa los dos!
+board.x11	¿Te llueven los iconos?|¡Tamborilea con los dos pulgares!
+board.x12	Pruébalo con estas notas:|¡el botón de dirección izquierdo|y el botón □!
+board.x13	A partir de aquí la cosa se pone|muy EXTREME. ¿Todo a punto?
+board.x14	¡Usa todo lo que te he enseñado!
+board.x15	Uuuf... Qué mareo...
+board.x16	¡¿Has llegado hasta aquí?!|Igual enseño demasiado bien...
+board.x17	Sigue así y pronto|¡el EXTREME no tendrá secretos!
+board.x18	FIN

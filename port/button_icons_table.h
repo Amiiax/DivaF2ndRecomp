@@ -63,7 +63,7 @@ static const ButtonIconCell kIconCells[51] = {
     { 256, 768, 128, 128, 100, 100, 256, 768, 122, 90 },   /* hold_X_b */
 };
 
-static const int kCrossCount = 18;   /* sources (crosses, trails) for icon & 0x2000 / 0x4000 */
+static const int kCrossCount = 17;   /* sources (crosses, trails) for icon & 0x2000 / 0x4000 */
 
 /* icon & 0x8000: recolour the symbol to kRecolor[icon & 0xFF] */
 /* (r, g, b, mode, whiteness power x10, light r, g, b). mode 0: the colour
@@ -138,28 +138,49 @@ static const ButtonIconSpot kSpots2[] = {
     { 218, 2, 20, 56, 32770 },   /* recolour to (254, 181, 4) */
 };
 static const ButtonIconSpot kSpots3[] = {
+    { 1501, 617, 44, 41, 38 },   /* brd_X */
+};
+static const ButtonIconSpot kSpots4[] = {
     { 422, 78, 64, 66, 1 },   /* note_B */
     { 394, 2, 72, 72, 9 },   /* tgt_B */
 };
-static const ButtonIconSpot kSpots4[] = {
-    { 1730, 614, 48, 50, 38 },   /* brd_X */
-};
 static const ButtonIconSpot kSpots5[] = {
+    { 1707, 619, 44, 38, 38 },   /* brd_X */
+};
+static const ButtonIconSpot kSpots6[] = {
+    { 1755, 619, 44, 38, 38 },   /* brd_X */
+};
+static const ButtonIconSpot kSpots7[] = {
     { 0, 0, 128, 64, 8203 },   /* keep source 11 */
     { 0, 0, 128, 64, 16393 },   /* draw source 9 */
 };
-static const ButtonIconSpot kSpots6[] = {
+static const ButtonIconSpot kSpots8[] = {
     { 0, 0, 128, 64, 8202 },   /* keep source 10 */
     { 0, 0, 128, 64, 16392 },   /* draw source 8 */
 };
-static const ButtonIconSpot kSpots7[] = {
+static const ButtonIconSpot kSpots9[] = {
     { 0, 0, 128, 64, 16395 },   /* draw source 11 */
 };
-static const ButtonIconSpot kSpots8[] = {
+static const ButtonIconSpot kSpots10[] = {
+    { 1712, 619, 44, 38, 38 },   /* brd_X */
+};
+static const ButtonIconSpot kSpots11[] = {
     { 0, 0, 128, 64, 8201 },   /* keep source 9 */
     { 0, 0, 128, 64, 16397 },   /* draw source 13 */
 };
-static const ButtonIconSpot kSpots9[] = {
+static const ButtonIconSpot kSpots12[] = {
+    { 1711, 619, 44, 38, 38 },   /* brd_X */
+};
+static const ButtonIconSpot kSpots13[] = {
+    { 1718, 619, 44, 38, 38 },   /* brd_X */
+};
+static const ButtonIconSpot kSpots14[] = {
+    { 1684, 619, 44, 38, 38 },   /* brd_X */
+};
+static const ButtonIconSpot kSpots15[] = {
+    { 1720, 619, 44, 38, 38 },   /* brd_X */
+};
+static const ButtonIconSpot kSpots16[] = {
     { 0, 0, 24, 24, 25 },   /* face_B */
     { 50, 0, 24, 24, 24 },   /* face_A */
     { 100, 0, 24, 24, 27 },   /* face_Y */
@@ -173,13 +194,28 @@ static const ButtonIconSpot kSpots9[] = {
     { 750, 0, 24, 24, 32 },   /* LS */
     { 800, 0, 24, 24, 33 },   /* RS */
 };
-static const ButtonIconSpot kSpots10[] = {
+static const ButtonIconSpot kSpots17[] = {
     { 0, 0, 128, 64, 8205 },   /* keep source 13 */
 };
-static const ButtonIconSpot kSpots11[] = {
+static const ButtonIconSpot kSpots18[] = {
+    { 1570, 619, 44, 38, 38 },   /* brd_X */
+};
+static const ButtonIconSpot kSpots19[] = {
+    { 1560, 619, 44, 38, 38 },   /* brd_X */
+};
+static const ButtonIconSpot kSpots20[] = {
     { 0, 0, 128, 64, 8204 },   /* keep source 12 */
 };
-static const ButtonIconSpot kSpots12[] = {
+static const ButtonIconSpot kSpots21[] = {
+    { 1577, 619, 44, 38, 38 },   /* brd_X */
+};
+static const ButtonIconSpot kSpots22[] = {
+    { 1702, 619, 44, 38, 38 },   /* brd_X */
+};
+static const ButtonIconSpot kSpots23[] = {
+    { 1703, 619, 44, 38, 38 },   /* brd_X */
+};
+static const ButtonIconSpot kSpots24[] = {
     { 1781, 1588, 48, 48, 4123 },   /* face_Y */
     { 1830, 1637, 48, 48, 4121 },   /* face_B */
     { 1781, 1686, 48, 48, 4120 },   /* face_A */
@@ -188,7 +224,7 @@ static const ButtonIconSpot kSpots12[] = {
     { 1912, 1556, 48, 48, 4120 },   /* face_A */
     { 1912, 1628, 48, 48, 4122 },   /* face_X */
     { 1984, 1620, 48, 48, 4123 },   /* face_Y */
-    { 200, 1930, 66, 68, 8209 },   /* keep source 17 */
+    { 200, 1930, 66, 68, 8208 },   /* keep source 16 */
     { 2, 1930, 360, 76, 42 },   /* blank */
     { 2, 1930, 74, 70, 4099 },   /* note_Y */
     { 106, 1930, 72, 70, 4097 },   /* note_B */
@@ -197,12 +233,12 @@ static const ButtonIconSpot kSpots12[] = {
     { 1990, 482, 48, 52, 36 },   /* brd_A */
     { 1990, 422, 52, 56, 38 },   /* brd_X */
     { 1990, 362, 56, 56, 39 },   /* brd_Y */
-    { 296, 1930, 66, 68, 16401 },   /* draw source 17 */
+    { 296, 1930, 66, 68, 16400 },   /* draw source 16 */
     { 1478, 1810, 90, 88, 32770 },   /* recolour to (254, 181, 4) */
     { 1662, 1810, 90, 88, 32771 },   /* recolour to (0, 175, 58) */
     { 1754, 1810, 90, 88, 32772 },   /* recolour to (0, 115, 250) */
 };
-static const ButtonIconSpot kSpots13[] = {
+static const ButtonIconSpot kSpots25[] = {
     { 82, 318, 76, 76, 17 },   /* sdw_B */
     { 322, 306, 74, 70, 19 },   /* sdw_Y */
     { 242, 318, 76, 76, 21 },   /* wht_B */
@@ -222,24 +258,42 @@ static const ButtonIconSpot kSpots13[] = {
     { 334, 222, 76, 80, 32769 },   /* recolour to (0, 110, 220) */
     { 86, 238, 78, 76, 32770 },   /* recolour to (254, 181, 4) */
 };
-static const ButtonIconSpot kSpots14[] = {
+static const ButtonIconSpot kSpots26[] = {
     { 1618, 610, 52, 52, 38 },   /* brd_X */
 };
-static const ButtonIconSpot kSpots15[] = {
+static const ButtonIconSpot kSpots27[] = {
+    { 1730, 619, 44, 38, 38 },   /* brd_X */
+};
+static const ButtonIconSpot kSpots28[] = {
+    { 1582, 619, 44, 38, 38 },   /* brd_X */
+};
+static const ButtonIconSpot kSpots29[] = {
     { 78, 2, 64, 66, 1 },   /* note_B */
     { 2, 2, 72, 72, 9 },   /* tgt_B */
 };
-static const ButtonIconSpot kSpots16[] = {
+static const ButtonIconSpot kSpots30[] = {
     { 14, 100, 18, 18, 4123 },   /* face_Y */
 };
-static const ButtonIconSpot kSpots17[] = {
+static const ButtonIconSpot kSpots31[] = {
     { 0, 0, 128, 64, 16394 },   /* draw source 10 */
 };
-static const ButtonIconSpot kSpots18[] = {
+static const ButtonIconSpot kSpots32[] = {
+    { 1716, 619, 44, 38, 38 },   /* brd_X */
+};
+static const ButtonIconSpot kSpots33[] = {
     { 1530, 858, 48, 48, 1 },   /* note_B */
     { 1593, 862, 32, 32, 4137 },   /* disc_B */
 };
-static const ButtonIconSpot kSpots19[] = {
+static const ButtonIconSpot kSpots34[] = {
+    { 1563, 619, 44, 38, 38 },   /* brd_X */
+};
+static const ButtonIconSpot kSpots35[] = {
+    { 1715, 619, 44, 38, 38 },   /* brd_X */
+};
+static const ButtonIconSpot kSpots36[] = {
+    { 1586, 617, 44, 41, 38 },   /* brd_X */
+};
+static const ButtonIconSpot kSpots37[] = {
     { 1454, 190, 488, 180, 42 },   /* blank */
     { 1454, 190, 122, 90, 4139 },   /* hold_Y_t */
     { 1454, 280, 122, 90, 4140 },   /* hold_Y_b */
@@ -250,30 +304,64 @@ static const ButtonIconSpot kSpots19[] = {
     { 1820, 190, 122, 90, 4145 },   /* hold_X_t */
     { 1820, 280, 122, 90, 4146 },   /* hold_X_b */
 };
-static const ButtonIconSpot kSpots20[] = {
+static const ButtonIconSpot kSpots38[] = {
+    { 1632, 619, 44, 38, 38 },   /* brd_X */
+};
+static const ButtonIconSpot kSpots39[] = {
     { 0, 0, 128, 64, 8200 },   /* keep source 8 */
     { 0, 0, 128, 64, 16396 },   /* draw source 12 */
 };
-static const ButtonIconTexture kIconTextures[21] = {
+static const ButtonIconSpot kSpots40[] = {
+    { 1428, 619, 44, 38, 38 },   /* brd_X */
+};
+static const ButtonIconSpot kSpots41[] = {
+    { 1732, 619, 44, 38, 38 },   /* brd_X */
+};
+static const ButtonIconSpot kSpots42[] = {
+    { 1620, 619, 44, 38, 38 },   /* brd_X */
+};
+static const ButtonIconTexture kIconTextures[43] = {
     { "01114a9d8cd77ac7_1024x256_28", 26, kSpots0 },
     { "036445c2_1024x512_77", 10, kSpots1 },
     { "0a7aa0b96ebaa4dd_256x512_28", 21, kSpots2 },
-    { "14cda847_512x256_77", 2, kSpots3 },
-    { "1bd382b3_2048x2048_77", 1, kSpots4 },
-    { "27dc47ad5e037d29_128x64_28", 2, kSpots5 },
-    { "280f573a8bf38c12_128x64_28", 2, kSpots6 },
-    { "31e07e767e5fd243_128x64_28", 1, kSpots7 },
-    { "36526afda0a0dcce_128x64_28", 2, kSpots8 },
-    { "44e1d2cd276b57f6_1024x32_28", 12, kSpots9 },
-    { "49b8ef7b9cb6db05_128x64_28", 1, kSpots10 },
-    { "58993a1c10eb303f_128x64_28", 1, kSpots11 },
-    { "672a8a42_2048x2048_77", 21, kSpots12 },
-    { "6baae21a72af5163_512x512_28", 18, kSpots13 },
-    { "70b98bef_2048x2048_77", 1, kSpots14 },
-    { "8ce94bd4c6dc9249_256x128_28", 2, kSpots15 },
-    { "a07e261e_512x128_77", 1, kSpots16 },
-    { "a6920c418d45984e_128x64_28", 1, kSpots17 },
-    { "bfceddbb_2048x1024_77", 2, kSpots18 },
-    { "cff1f279_2048x1024_77", 9, kSpots19 },
-    { "e2e1158698f688e5_128x64_28", 2, kSpots20 },
+    { "0f929f60_2048x2048_77", 1, kSpots3 },
+    { "14cda847_512x256_77", 2, kSpots4 },
+    { "253d977f_2048x2048_77", 1, kSpots5 },
+    { "2669980a_2048x2048_77", 1, kSpots6 },
+    { "27dc47ad5e037d29_128x64_28", 2, kSpots7 },
+    { "280f573a8bf38c12_128x64_28", 2, kSpots8 },
+    { "31e07e767e5fd243_128x64_28", 1, kSpots9 },
+    { "34699b0d_2048x2048_77", 1, kSpots10 },
+    { "36526afda0a0dcce_128x64_28", 2, kSpots11 },
+    { "3ee66ca2_2048x2048_77", 1, kSpots12 },
+    { "4290fc9f_2048x2048_77", 1, kSpots13 },
+    { "4400904b_2048x2048_77", 1, kSpots14 },
+    { "4400904b_2048x2048_77", 1, kSpots15 },
+    { "44e1d2cd276b57f6_1024x32_28", 12, kSpots16 },
+    { "49b8ef7b9cb6db05_128x64_28", 1, kSpots17 },
+    { "4ac60e80_2048x2048_77", 1, kSpots18 },
+    { "57adbfd8_2048x2048_77", 1, kSpots19 },
+    { "58993a1c10eb303f_128x64_28", 1, kSpots20 },
+    { "5b65d6db_2048x2048_77", 1, kSpots21 },
+    { "5edfb17e_2048x2048_77", 1, kSpots22 },
+    { "5ffe857a_2048x2048_77", 1, kSpots23 },
+    { "672a8a42_2048x2048_77", 21, kSpots24 },
+    { "6baae21a72af5163_512x512_28", 18, kSpots25 },
+    { "70b98bef_2048x2048_77", 1, kSpots26 },
+    { "826c2ed4_2048x2048_77", 1, kSpots27 },
+    { "84f7fd6e_2048x2048_77", 1, kSpots28 },
+    { "8ce94bd4c6dc9249_256x128_28", 2, kSpots29 },
+    { "a07e261e_512x128_77", 1, kSpots30 },
+    { "a6920c418d45984e_128x64_28", 1, kSpots31 },
+    { "abf6cc61_2048x2048_77", 1, kSpots32 },
+    { "bfceddbb_2048x1024_77", 2, kSpots33 },
+    { "c51a0013_2048x2048_77", 1, kSpots34 },
+    { "cdde0cc1_2048x2048_77", 1, kSpots35 },
+    { "ce76c434_2048x2048_77", 1, kSpots36 },
+    { "cff1f279_2048x1024_77", 9, kSpots37 },
+    { "d239136b_2048x2048_77", 1, kSpots38 },
+    { "e2e1158698f688e5_128x64_28", 2, kSpots39 },
+    { "e581ee25_2048x2048_77", 1, kSpots40 },
+    { "e9d8c1bc_2048x2048_77", 1, kSpots41 },
+    { "f02e34ce_2048x2048_77", 1, kSpots42 },
 };

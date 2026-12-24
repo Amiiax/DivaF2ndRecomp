@@ -4204,3 +4204,49 @@ edit.Mumbling	Borbottare
 edit.Big Smile	Gran sorriso
 edit.Kittyface	Bocca da gatto
 edit.Neutral	Neutra
+
+# The tutorials' blackboard (pictures: tools/make_tutorial.py); | = next line, _ = a button's symbol, drawn by the game
+board.0	Forza, ragazzi, le basi!|Premi il tasto giusto quando|l'icona arriva sul bersaglio!
+board.1	Vanno bene anche i tasti|direzionali: usa quello che sta|nella stessa posizione!
+board.2	Un'icona _! Premi il tasto|o il tasto|quando arriva sul bersaglio!
+board.8	Un'icona a forma di freccia?|Premi insieme la freccia|e il tasto corrispondente.|La «W» vuol dire doppio!
+board.9	Premi _e il tasto|insieme quando l'icona|arriva sul bersaglio!
+board.10	Un'icona con una lunga scia?|Tieni premuto il tasto|e lascialo proprio alla fine!
+board.11	Premi _al momento giusto|e non lasciarlo fino|alla fine della scia!
+board.12	Le stelle ☆ sono una passeggiata!|Un colpetto di levetta e via!|Facile, no?
+board.13	Levetta sinistra o destra,|nella direzione che vuoi:|vale tutto!
+board.14	Prendi in fila le stelle ☆ unite|da una linea per un bonus!|Punta ai COOL per un gran punteggio!
+board.15	Arriva una stella ☆!|Prepara la levetta...|Aspetta il momento!
+board.16	Ecco un po' di stelle ☆!|Prepara la levetta...|E tieni il ritmo!
+board.17	Una stella ☆ con la «W»?|Muovi le due levette|nello stesso momento!
+board.18	Ecco una stella ☆ doppia!|Tutte e due le levette!|Aspetta il momento!
+board.19	Oh! E questo cos'è?!
+board.20	Questo simbolo in alto a sinistra|annuncia una Technical Zone!|Riuscirai a prendere tutte le note|senza rompere la combo?
+board.21	Per superare una Technical Zone|non sbagliare nemmeno una nota!
+board.22	Rieccole, le icone!|Tieni la combo! Bim, bam!
+board.23	L'esito appare alla fine|della Technical Zone.
+board.24	Se ce la fai, vedrai|«COMPLETED!» in verde!
+board.25	Così sale la tua Grade Gauge|e finire la canzone|diventa un po' più facile!
+board.26	Compaiono delle bande nere|in alto e in basso?|È il Chance Time!
+board.27	Vai a tempo e riempi l'indicatore|in basso a sinistra prima|che finisca il Chance Time!
+board.28	E alla fine del Chance Time|muovi la levetta al momento giusto|per la grande stella ☆!
+board.29	Indicatore pieno e stella grande|presa? Ti aspetta una scena bonus|alla fine del video!
+board.x0	Facciamo i furbi, eh?|Allora si fa sul serio. Tranquilli:|qui l'energia non cala.
+board.x1	Anche se è più difficile,|le basi non cambiano:|premi a ritmo!
+board.x2	Un'icona con la scia lunga?|Tieni premuto il tasto|e lascialo al momento giusto!
+board.x3	Un sacco di stelle?|Ti servono tutte e due le levette!
+board.x4	Per le stelle doppie muovi|le due levette insieme!
+board.x5	Le stelle unite sono insidiose.|Lasciati guidare dalla musica!
+board.x6	Mamma mia, quante stelle!|Segui il tempo e prendile tutte|a colpi di levetta!
+board.x7	Le frecce ti danno noia? Tieni premuto|un tasto, poi premi l'altro.
+board.x8	In EXTREME gli schemi|sanno essere davvero cattivi...
+board.x9	Ogni canzone ha il suo ritmo:|prenditi il tempo per impararlo.
+board.x10	I tasti direzionali valgono|quanto gli altri.|Usali tutti!
+board.x11	Piovono icone?|Tamburella con tutti e due i pollici!
+board.x12	Prova con questi bersagli:|la freccia sinistra|e il tasto □!
+board.x13	Da qui in poi si fa davvero|EXTREME. Tutto pronto?!
+board.x14	Usa tutto quello che hai imparato!
+board.x15	Uuugh... Mi gira la testa...
+board.x16	Siamo già arrivati qui?!|Forse insegno troppo bene...
+board.x17	Continua così e presto|l'EXTREME non ti farà paura!
+board.x18	FINE

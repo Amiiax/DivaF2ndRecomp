@@ -53,7 +53,7 @@ Creative Commons Zero (CC0). Thanks to Kenney (www.kenney.nl).
 
 ## M PLUS Rounded 1c
 
-The French sentences of the tutorials (lang/tutorial_fr.bin, made by tools/make_tutorial_fr.py)
+The translated sentences of the tutorials (lang/tutorial.bin, made by tools/make_tutorial.py)
 are drawn with the font M PLUS Rounded 1c (https://fonts.google.com/specimen/M+PLUS+Rounded+1c),
 SIL Open Font License 1.1. The font itself is not included.
 

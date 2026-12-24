@@ -3,7 +3,7 @@
 Draws our words at the places of the English ones into lang/buttons.bin, which
 is embedded in the exe; port/mods.cpp writes them into the player's own copy of
 the textures. Our drawings and positions only, nothing of the game's pictures.
-Same format as lang/tutorial_fr.bin (see make_tutorial_fr.py), each name with
+Same format as lang/tutorial.bin (see make_tutorial.py), each name with
 its language in front: "fr:spr_gam_win.spr".
 
 Usage: python tools/make_buttons.py FONT.ttf KR.ttf SC.ttf [--preview FILE.png]
@@ -19,7 +19,7 @@ import numpy as np
 from PIL import Image, ImageDraw, ImageFilter, ImageFont
 
 from make_font import languages
-from make_tutorial_fr import ROOT, dxt5
+from make_tutorial import ROOT, dxt5
 
 SS = 8
 ORANGE = (255, 196, 41)

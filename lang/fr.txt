@@ -4697,3 +4697,49 @@ edit.Mumbling	Marmonner
 edit.Big Smile	Grand sourire
 edit.Kittyface	Bouche de chat
 edit.Neutral	Neutre
+
+# The tutorials' blackboard (pictures: tools/make_tutorial.py); | = next line, _ = a button's symbol, drawn by the game
+board.0	Allez, la classe, on commence !|Appuyez sur la touche indiquée|quand l'icône arrive sur la cible !
+board.1	Les touches directionnelles|marchent aussi : prenez celle|qui est du même côté !
+board.2	Voici l'icône_! Appuyez sur|ou sur la touche|dès qu'elle atteint la cible !
+board.8	Une icône en forme de flèche ?|Appuyez à la fois sur la flèche|et sur la touche correspondante.|« W », ça veut dire double !
+board.9	Appuyez sur_et sur la touche|dès que l'icône arrive|sur la cible !
+board.10	Une icône avec une longue traîne ?|Gardez la touche enfoncée et|relâchez tout au bout !
+board.11	Appuyez sur_au bon moment|et ne relâchez pas avant|la fin de la traîne !
+board.12	Les étoiles ☆, c'est du gâteau !|Un petit coup de stick, et hop !|C'est tout bête !
+board.13	Stick gauche ou stick droit,|dans le sens que vous voulez :|tout est permis !
+board.14	Enchaînez les étoiles ☆ reliées par|une ligne pour gagner un bonus !|Visez les COOL pour un gros score !
+board.15	Une étoile ☆ arrive !|Préparez le stick...|Attendez le bon moment !
+board.16	Voilà plein d'étoiles ☆ !|Préparez le stick...|Et gardez le rythme !
+board.17	Une étoile ☆ marquée « W » ?|Donnez un coup avec les deux|sticks en même temps !
+board.18	Voilà une étoile ☆ double !|Les deux sticks à la fois !|Attendez le bon moment !
+board.19	Oh ! C'est quoi, ça ?!
+board.20	Ce symbole en haut à gauche annonce|une Technical Zone !|Réussirez-vous toutes les cibles|sans casser le combo ?
+board.21	Pour réussir une Technical Zone,|ne ratez aucune note !
+board.22	Revoilà les icônes !|Tenez le combo ! Bim, bam !
+board.23	Le verdict tombe à la fin|de la Technical Zone.
+board.24	« COMPLETED! » en vert ?|C'est gagné !
+board.25	Un succès fait grimper la|Grade Gauge : de quoi finir|la chanson plus facilement !
+board.26	Des bandes noires apparaissent|en haut et en bas de l'écran ?|C'est le Chance Time !
+board.27	Jouez en rythme pour remplir|la jauge en bas à gauche|avant la fin du Chance Time !
+board.28	Et à la fin du Chance Time,|un bon coup de stick pour|décrocher la grande étoile ☆ !
+board.29	Jauge pleine et grande étoile|décrochée ? Une scène bonus vous|attend à la fin du clip !
+board.x0	On fait les malins, hein ?|Alors, passons aux choses sérieuses.|Rassurez-vous, la jauge ne baisse pas.
+board.x1	Plus dur ou pas, le principe|reste le même :|jouez en rythme !
+board.x2	Une icône à longue traîne ? Gardez|la touche enfoncée et relâchez-la|au bon moment !
+board.x3	Une pluie d'étoiles ?|Il va falloir les deux sticks !
+board.x4	Pour une étoile double, donnez un coup|des deux sticks en même temps !
+board.x5	Les étoiles reliées sont coriaces.|Laissez-vous guider par la musique !
+board.x6	Oh là là, que d'étoiles !|Suivez le tempo et dégommez-les|à coups de stick !
+board.x7	Les flèches vous embêtent ? Gardez une|touche enfoncée, puis pressez l'autre.
+board.x8	En EXTREME, les enchaînements|peuvent être vraiment sadiques...
+board.x9	Chaque chanson a son rythme :|prenez le temps de l'apprendre.
+board.x10	Les touches directionnelles et|les autres, c'est pareil :|servez-vous des deux !
+board.x11	Ça tombe de partout ?|Tambourinez avec les deux pouces !
+board.x12	Essayez donc sur ces cibles,|avec la touche de gauche|et la touche □ !
+board.x13	Maintenant, ça devient vraiment|EXTREME. Vous êtes prêts ?!
+board.x14	Mettez mes leçons en pratique !
+board.x15	Gnnn... J'ai le tournis...
+board.x16	Vous avez tenu jusqu'ici ?!|J'enseigne peut-être trop bien...
+board.x17	Continuez comme ça et l'EXTREME|n'aura bientôt plus de secrets !
+board.x18	FIN

@@ -3,7 +3,7 @@
 # A string that is not here stays in English. Song names, lyrics and character names are left to the game.
 # "name": as listed in the F1 menu. "menu.<English>": the F1 menu itself. "button.<English>": the pictures of tools/make_buttons.py.
 name	简体中文
-letters	专业丛东丝丢两丧为丽举义乌乐书买亚产亲仅仪们优伞传伤侧倾关兴军冻减凤击刘则刚创删别剑剧办动势华单卧卫厅厉压厌厢发变叠叹吓吗启呐员呜响哟喷喽团园围图圆圣场块坚坠堇墙壶处备复够头夹奋奖妆宁实宫宽宾对寻导尘岁币帅师帐带帮庆应废开异张弹强归录忆忧怀总恶恼惊愤懒戏战执扩扬扰护报拥拨择挚挡挥损换捣摄摆摇撑斩时显晕暂术杂极枪枫柜柠标树样桥检樱欢毕毡汉汤洁浇测涡渐滚满滤滩灵灿炽烂烦烧烫热爱牵猎玛环现电畅疯盘码确离种积窝竖竞笔笼签简篮篱类紧红约级纪纯纵纸纹线练组细织终绍经结绕绘给络绝统继续绯绵绿缎编缘缩罗职胀胜胶脑脸腾舱艳艺节苍苏荞荧获萤萨蓝蔷袜裤见观觅视览觉计认讨让议记讲讶许论设访评识诈词译试诚话诞该详语误诱说请读谁调谎谢谱贝败质购贴贵资赌赏赛赞赢跃跄蹑蹦车轨转轮软轴轻载较辅辑输边达过运还这进远连迟适选遗释针钓钞钟钢钮钱钹铁铃铛铜银销锁锅错锤键镇镖镜长门闪闭问闲间闹闺阅队阳阴阶际隐难雏雾页顶项顺须预领颈频颗题颜风飘飞饭饮饰饶饼馆马驱骄验骗鱼鲑鲜鲨鲷鳍鸟鸡鸣鹤鹰麽齐齿龙
+letters	专业丛东丝丢两丧为丽举义乌乐书买亚产亲仅仪们优伞传伤侧倾关兴军冻减凤击刘则刚创删别剑剧办动势华单卧卫厅厉压厌厢发变叠叹吓吗启呐员呜响哟喷喽团园围图圆圣场块坚坠堇墙壶处备复够头夹奋奖妆宁实宫宽宾对寻导尘岁币帅师帐带帮庆应废开异张弹强归录忆忧怀总恶恼惊愤懒戏战执扩扬扰护报拥拨择挚挡挥损换捣摄摆摇撑斩时显晕暂术杂极枪枫柜柠标树样桥检樱欢毕毡汉汤洁浇测涡渐滚满滤滩灵灿炽烂烦烧烫热爱牵猎玛环现电畅疯盘码确离种积窝竖竞笔笼签简篮篱类紧红约级纪纯纵纸纹线练组细织终绍经结绕绘给络绝统继续绯绵绿缎编缘缩罗职胀胜胶脑脸腾舱艳艺节苍苏荞荧获萤萨蓝蔷袜裤见观觅视览觉计认讨让议记讲讶许论设访评识诈词译试诚话诞该详语误诱说请读谁调谎谢谱贝败质购贴贵资赌赏赛赞赢跃跄蹑蹦车轨转轮软轴轻载较辅辑输边达过运还这进远连迟适选遗释针钓钞钟钢钮钱钹铁铃铛铜银销锁锅错锤键镇镖镜长门闪闭问闲间闹闺阅队阳阴阶际隐难雏雾页顶项顺须预领颈频颗题颜风飘飞饭饮饰饶饼馆马驱骄验骗鱼鲑鲜鲨鲷鳍鸟鸡鸣鹤鹰齐齿龙
 100000	游玩节奏游戏。
 100001	到角色的房间玩。
 100002	购买模组和道具。
@@ -3788,7 +3788,7 @@ edit.Normal Run	普通跑步
 edit.Airplane Run	飞机跑
 edit.Sneaky Run	蹑手蹑脚跑
 edit.Over Here!	在这里！
-edit.What Do I Do?	怎麽办？
+edit.What Do I Do?	怎么办？
 edit.Waving Hands	挥手
 edit.Conducting	指挥
 edit.Skipping	蹦蹦跳跳
@@ -3847,7 +3847,7 @@ edit.Laughter	大笑
 edit.Troubled	为难
 edit.Phone Call	讲电话
 edit.Present	礼物
-edit.No Way!	怎麽可能！
+edit.No Way!	怎么可能！
 edit.Sword Fight	剑斗
 edit.Pop Star Dance	流行巨星舞
 edit.Refusal	拒绝
@@ -4045,7 +4045,7 @@ edit.Ohh!	哦！
 edit.Amused	愉快
 edit.Wow!	哇！
 edit.Eesh!	恶！
-edit.Bwuhh?	什麽？
+edit.Bwuhh?	什么？
 edit.Nyohoho	呵呵呵
 edit.Mic	麦克风
 edit.Leek	葱
@@ -4124,10 +4124,10 @@ edit.(White Lights)	白灯
 edit.(Right)	右
 edit.(Left)	左
 edit.(Reverse)	反向
-edit.(Back)	向後
+edit.(Back)	向后
 edit.(Sideways)	侧面
 edit.(Forward)	向前
-edit.(Backward)	後退
+edit.(Backward)	后退
 edit.(Female)	女
 edit.(Male)	男
 edit.(Up)	上
@@ -4207,3 +4207,49 @@ edit.Mumbling	喃喃自语
 edit.Big Smile	灿烂笑容
 edit.Kittyface	猫嘴
 edit.Neutral	普通
+
+# The tutorials' blackboard (pictures: tools/make_tutorial.py); | = next line, _ = a button's symbol, drawn by the game
+board.0	同学们，先来复习基本功！|图标飞到目标时，|按下相同的按钮！
+board.1	也可以用方向键！|按下和按钮|位置相同的方向键！
+board.2	来了，_图标！请按|按钮或|在它碰到目标时按下！
+board.8	看到箭头形状的图标，|就要同时按下方向键|和对应的按钮。|「W」就是双重的意思！
+board.9	请按_按钮和|两个一起按！就在图标|碰到目标的时候！
+board.10	带着长尾巴的图标，|要按住按钮不放，|到尾巴结束再放开！
+board.11	看准_按钮的时机|按下去，一直按到|尾巴结束为止！
+board.12	☆图标超简单！|轻轻拨一下摇杆，|就这样！
+board.13	左摇杆或右摇杆都行，|往哪个方向拨|都可以！
+board.14	连续击中用线相连的☆，|就能拿到额外分数！|多拿COOL，挑战高分！
+board.15	☆图标要来了！|准备拨摇杆...|看准时机！
+board.16	来了好多☆图标！|准备拨摇杆...|跟上节奏！
+board.17	标着「W」的☆，|要把两根摇杆|同时拨一下！
+board.18	双重☆图标来了！|两根摇杆一起拨！|看准时机！
+board.19	咦？这是什么？！
+board.20	左上角出现这个标志，|就是Technical Zone！|你能不能全部击中，|达成完整连击呢？
+board.21	Technical Zone里的音符|全部连上才算成功！
+board.22	图标又来了！|连起来吧！砰、砰！
+board.23	Technical Zone结束后|就会显示结果。
+board.24	成功的话，会出现|绿色的「COMPLETED!」！
+board.25	成功的话，Grade Gauge|会有加成，过关也会|轻松一点！
+board.26	画面上下|出现黑条时，|就是Chance Time！
+board.27	看准时机按下按钮，|在Chance Time结束前|把左下角的计量条集满！
+board.28	Chance Time的最后，|看准时机拨摇杆，|击中大大的☆！
+board.29	计量条集满，又击中大☆的话，|视频最后就能看到|一小段特别桥段！
+board.x0	哦？挺有自信的嘛？|那就来真的啦。放心，|这里的计量条不会减少。
+board.x1	就算难度变高，|基本功还是一样，|跟着节奏按就对了！
+board.x2	尾巴很长的图标，|要按住对应的按钮，|放开时也要看准时机！
+board.x3	星星很多的时候，|两根摇杆都要用上！
+board.x4	同时拨左右两根摇杆，|就能击中双重星星！
+board.x5	相连的星星不好对付，|跟着音乐拨就对了！
+board.x6	哇，好多星星！|跟着拍子，|把它们一个个拨掉！
+board.x7	箭头很难吗？先按住一个键，|再按另一个试试看。
+board.x8	EXTREME的谱面|可是很刁钻的...
+board.x9	每首歌的节奏都不同，|要花点时间熟悉哦。
+board.x10	方向键和按钮的|作用是一样的，|两边都用吧！
+board.x11	图标一下子来很多时，|用两手拇指连打！
+board.x12	用这些目标练习看看：|左方向键|和□按钮！
+board.x13	接下来就是真正的|EXTREME了。准备好了吗？！
+board.x14	把我教的全都用上吧！
+board.x15	呜呜...头好晕...
+board.x16	你居然撑到这里了？！|该不会是我教得太好了...
+board.x17	继续加油，EXTREME|很快就难不倒你了！
+board.x18	完

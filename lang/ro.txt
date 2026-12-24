@@ -4138,3 +4138,49 @@ edit.Mumbling	Mormăit
 edit.Big Smile	Zâmbet larg
 edit.Kittyface	Gură de pisică
 edit.Neutral	Neutră
+
+# The tutorials' blackboard (pictures: tools/make_tutorial.py); | = next line, _ = a button's symbol, drawn by the game
+board.0	Așa, clasă, noțiunile de bază!|Apasă butonul potrivit când|pictograma ajunge la țintă!
+board.1	Merg și butoanele direcționale:|folosește-l pe cel care e|în aceeași poziție!
+board.2	O pictogramă _! Apasă|sau butonul|exact când ajunge la țintă!
+board.8	O pictogramă în formă de săgeată?|Apasă împreună butonul direcțional|și butonul potrivit.|„W” înseamnă dublu!
+board.9	Apasă _și butonul|împreună când pictograma|ajunge la țintă!
+board.10	O pictogramă cu coadă lungă?|Ține butonul apăsat|și dă-i drumul abia la final!
+board.11	Apasă _la momentul potrivit|și nu-i da drumul până|la capătul cozii!
+board.12	Stelele ☆ sunt floare la ureche!|O mișcare scurtă de stick|și gata!
+board.13	Stickul stâng sau cel drept,|în orice direcție vrei:|totul e permis!
+board.14	Prinde la rând stelele ☆ unite|de o linie și primești bonus!|Țintește COOL pentru un scor mare!
+board.15	Vine o stea ☆!|Pregătește stickul...|Așteaptă momentul!
+board.16	Vin mai multe stele ☆!|Pregătește stickul...|Și ține ritmul!
+board.17	O stea ☆ cu „W”?|Mișcă ambele stickuri|în același timp!
+board.18	O stea ☆ dublă!|Ambele stickuri deodată!|Așteaptă momentul!
+board.19	O! Ce-i asta?!
+board.20	Semnul din stânga sus|anunță o Technical Zone!|Poți nimeri toate notele|fără să rupi comboul?
+board.21	Ca să treci de Technical Zone,|nu rata nicio notă!
+board.22	Vin din nou pictogramele!|Ține comboul! Pac, pac!
+board.23	Rezultatul apare la finalul|Technical Zone.
+board.24	Dacă reușești, apare|„COMPLETED!” cu verde!
+board.25	Reușita ridică Grade Gauge|și îți va fi mai ușor|să termini piesa!
+board.26	Apar benzi negre sus|și jos pe ecran?|E Chance Time!
+board.27	Ține ritmul și umple indicatorul|din stânga jos înainte|să se termine Chance Time!
+board.28	Iar la finalul Chance Time,|mișcă stickul la momentul potrivit|și prinde steaua mare ☆!
+board.29	Indicatorul e plin și steaua mare|e prinsă? Te așteaptă o scenă|bonus la finalul clipului!
+board.x0	Ne-am făcut curajoși, nu?|Atunci trecem la treabă. Stai calm,|energia nu scade aici.
+board.x1	Chiar dacă e mai greu,|baza e aceeași:|apasă în ritm!
+board.x2	O pictogramă cu coadă lungă?|Ține apăsat butonul potrivit|și dă-i drumul la timp!
+board.x3	O mulțime de stele?|Ai nevoie de ambele stickuri!
+board.x4	Stelele duble le prinzi mișcând|ambele stickuri în același timp!
+board.x5	Stelele unite sunt înșelătoare.|Lasă-te condus de muzică!
+board.x6	Vai, câte stele!|Urmează tempoul și doboară-le|cu mișcări precise!
+board.x7	Te încurcă săgețile? Ține apăsat|un buton, apoi apasă-l pe celălalt.
+board.x8	Modelele de pe EXTREME|pot fi destul de crude...
+board.x9	Fiecare piesă are ritmul ei.|Fă-ți timp să-l înveți.
+board.x10	Butoanele direcționale merg|la fel ca celelalte.|Folosește-le pe toate!
+board.x11	Plouă cu pictograme?|Bate toba cu ambele degete mari!
+board.x12	Încearcă pe aceste ținte:|butonul direcțional stânga|și butonul □!
+board.x13	De aici încolo chiar devine|EXTREME. Totul e pregătit?!
+board.x14	Folosește tot ce ai învățat!
+board.x15	Uuuh... Ce amețeală...
+board.x16	Ai ajuns până aici?!|Poate că predau prea bine...
+board.x17	Ține-o tot așa și în curând|EXTREME va fi un fleac!
+board.x18	SFÂRȘIT

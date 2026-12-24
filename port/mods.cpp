@@ -42,8 +42,8 @@ extern "C" const unsigned char g_buttons[];           /* lang/buttons.bin, embed
 extern "C" const unsigned int g_buttons_size;
 extern "C" const unsigned char g_font[];              /* lang/font.bin, embedded */
 extern "C" const unsigned int g_font_size;
-extern "C" const unsigned char g_tutorial_fr[];       /* lang/tutorial_fr.bin, embedded */
-extern "C" const unsigned int g_tutorial_fr_size;
+extern "C" const unsigned char g_tutorial[];       /* lang/tutorial.bin, embedded */
+extern "C" const unsigned int g_tutorial_size;
 
 namespace {
 
@@ -502,11 +502,50 @@ bool translate_names(std::vector<uint8_t>& farc, const char* txt, size_t len)
     return done > 0;
 }
 
-/* Pictures of words: the tutorials' blackboard (lang/tutorial_fr.bin, see
- * tools/make_tutorial_fr.py), the buttons and screen titles (lang/buttons.bin,
- * see tools/make_buttons.py; names start with the language: "fr:..."). Write
- * ours over them in the textures of the .spr. */
-bool translate_pictures(std::vector<uint8_t>& farc, const unsigned char* bin, unsigned size, const std::string& prefix)
+/* The blackboard's sentences come as letters alone (DXT5 colour words, rows
+ * bottom first): their blocks, with 3 px of outline and a soft shadow. Same
+ * whole numbers as expand() in tools/make_tutorial.py: the button icons know
+ * the picture by its blocks. */
+std::vector<uint8_t> expand_board(const uint8_t* words, int bw, int bh)
+{
+    static const int kLetter[4] = { 255, 0, 170, 85 }, kBlur[11] = { 2, 7, 17, 31, 45, 52, 45, 31, 17, 7, 2 };
+    const int w = bw * 4, h = bh * 4;
+    typedef std::vector<int> Plane;
+    Plane fill(w * h), edge(w * h), soft(w * h), shade(w * h);
+    auto at = [&](const Plane& p, int x, int y) { return x < 0 || y < 0 || x >= w || y >= h ? 0 : p[y * w + x]; };
+    auto each = [&](Plane& out, auto f) { for (int y = 0; y < h; y++) for (int x = 0; x < w; x++) out[y * w + x] = f(x, y); };
+    each(fill, [&](int x, int y) { return kLetter[words[(y / 4 * bw + x / 4) * 4 + y % 4] >> x % 4 * 2 & 3]; });
+    for (int y = 0; y < h; y++) for (int x = 0; x < w; x++)
+        if (const int v = fill[y * w + x])
+            for (int dy = -3; dy <= 3; dy++) for (int dx = -3; dx <= 3; dx++) {
+                const int d = dx * dx + dy * dy, X = x + dx, Y = y + dy;
+                if (d <= 10 && X >= 0 && Y >= 0 && X < w && Y < h) edge[Y * w + X] = (std::max)(edge[Y * w + X], d < 10 ? v : v * 86 >> 8);
+            }
+    /* 2 px right and down (down is up here) */
+    each(soft, [&](int x, int y) { int s = 0; for (int i = 0; i < 11; i++) s += kBlur[i] * at(edge, x - 7 + i, y); return s >> 8; });
+    each(shade, [&](int x, int y) { int s = 0; for (int i = 0; i < 11; i++) s += kBlur[i] * at(soft, x, y - 3 + i); return s >> 8; });
+    std::vector<uint8_t> out((size_t)bw * bh * 16);
+    for (int b = 0; b < bw * bh; b++) {
+        uint64_t bits = 0;
+        for (int i = 0; i < 16; i++) {
+            const int p = (b / bw * 4 + i / 4) * w + b % bw * 4 + i % 4;
+            const uint64_t a = ((255 - (std::max)(edge[p], shade[p] * 115 >> 8)) * 7 + 127) / 255;   /* 0 = opaque ... 7 = clear */
+            bits |= (a == 0 ? 0 : a == 7 ? 1 : a + 1) << 3 * i;
+        }
+        uint8_t* o = &out[(size_t)b * 16];
+        o[0] = 255; o[1] = 0;                                        /* alpha ends */
+        for (int i = 0; i < 6; i++) o[2 + i] = (uint8_t)(bits >> 8 * i);
+        o[8] = o[9] = 0xFF; o[10] = 0x80; o[11] = 0x01;              /* white, the outline's green */
+        memcpy(o + 12, words + (size_t)b * 4, 4);
+    }
+    return out;
+}
+
+/* Pictures of words: the tutorials' blackboard (lang/tutorial.bin, see
+ * tools/make_tutorial.py: letters only), the buttons and screen titles
+ * (lang/buttons.bin, see tools/make_buttons.py). Names start with the language:
+ * "fr:...". Write ours over them in the textures of the .spr. */
+bool translate_pictures(std::vector<uint8_t>& farc, const unsigned char* bin, unsigned size, const std::string& prefix, bool letters = false)
 {
     std::vector<FarcFile> files;
     if (size < 8 || memcmp(bin, "TBFR", 4) || !farc_read(farc, files)) return false;
@@ -520,7 +559,7 @@ bool translate_pictures(std::vector<uint8_t>& farc, const unsigned char* bin, un
         const std::string name((const char*)&b[p], strnlen((const char*)&b[p], 32));
         const uint64_t tex = be(&b[p + 32], 4), bx = be(&b[p + 36], 4), by = be(&b[p + 40], 4), bw = be(&b[p + 44], 4), bh = be(&b[p + 48], 4);
         const size_t src = p + 52;
-        p = src + bw * bh * 16;
+        p = src + bw * bh * (letters ? 4 : 16);
         if (p > b.size()) return false;
         auto f = std::find_if(files.begin(), files.end(), [&](const FarcFile& x) { return prefix + x.name == name; });
         if (f == files.end()) continue;          /* another archive or language */
@@ -537,20 +576,21 @@ bool translate_pictures(std::vector<uint8_t>& farc, const unsigned char* bin, un
         const uint64_t t = set + u32(set + 12 + 4 * (tex & 0xFFFF)), m = t + u32(t + 12 + 4 * (tex >> 16));
         const uint64_t fmt = u32(m + 12), w = u32(m + 4) / 4, h = u32(m + 8) / (fmt == 2 ? 1 : 4);
         if ((fmt != 9 && fmt != 2 && fmt != 11) || (tex >> 16 && fmt != 11) || tex >> 17 || bx + bw > w || by + bh > h || m + 24 + w * h * 16 > d.size()) return false;
+        const std::vector<uint8_t> board = letters ? expand_board(&b[src], (int)bw, (int)bh) : std::vector<uint8_t>();
         for (uint64_t y = 0; y < bh; y++)
-            memcpy(&d[m + 24 + ((by + y) * w + bx) * 16], &b[src + y * bw * 16], bw * 16);
+            memcpy(&d[m + 24 + ((by + y) * w + bx) * 16], (letters ? board.data() : &b[src]) + y * bw * 16, bw * 16);
         done++;
     }
     farc = farc_write(files);
     return done > 0;
 }
 
+const char* s_lang_code = "";     /* the language being built */
 bool translate_board(std::vector<uint8_t>& farc, const char*, size_t)
 {
-    return translate_pictures(farc, g_tutorial_fr, g_tutorial_fr_size, "");
+    return translate_pictures(farc, g_tutorial, g_tutorial_size, std::string(s_lang_code) + ":", true);
 }
 
-const char* s_lang_code = "";     /* the language being built */
 bool translate_buttons(std::vector<uint8_t>& farc, const char*, size_t)
 {
     return translate_pictures(farc, g_buttons, g_buttons_size, std::string(s_lang_code) + ":");
@@ -795,11 +835,9 @@ extern "C" void diva_mods_init(const char* root, const char* rom)
             { "spr_sel_record.farc", translate_buttons },
             { "spr_edit_cmn.farc", translate_buttons },  /* Edit mode */
             { "spr_edit_menu.farc", translate_buttons },
+            { "spr_gam_pv700.farc", translate_board },      /* tutorial blackboard */
+            { "spr_gam_pv741.farc", translate_board },      /* ... and the EXTREME one */
         };
-        if (lang == 1) {
-            kFiles.push_back({ "spr_gam_pv700.farc", translate_board });   /* tutorial blackboard */
-            kFiles.push_back({ "spr_gam_pv741.farc", translate_board });   /* ... and the EXTREME one */
-        }
         if (!lang_line((const char*)lg.txt, lg.size, "letters").empty()) {
             kFiles.push_back({ "spr_fnt_24.farc", translate_font });
             kFiles.push_back({ "fontmap_fnm.farc", translate_letters });
@@ -812,7 +850,7 @@ extern "C" void diva_mods_init(const char* root, const char* rom)
         for (unsigned i = 0; i < lg.size; i++) hash = (hash ^ lg.txt[i]) * 16777619u;
         for (unsigned i = 0; i < g_buttons_size; i++) hash = (hash ^ g_buttons[i]) * 16777619u;
         for (unsigned i = 0; i < g_font_size; i++) hash = (hash ^ g_font[i]) * 16777619u;
-        if (lang == 1) for (unsigned i = 0; i < g_tutorial_fr_size; i++) hash = (hash ^ g_tutorial_fr[i]) * 16777619u;
+        for (unsigned i = 0; i < g_tutorial_size; i++) hash = (hash ^ g_tutorial[i]) * 16777619u;
         WIN32_FILE_ATTRIBUTE_DATA a;
         char key[64];
         snprintf(key, sizeof key, "%08x|%u|%llu", hash, lg.size,

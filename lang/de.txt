@@ -4192,3 +4192,49 @@ edit.Mumbling	Murmeln
 edit.Big Smile	Breites Lächeln
 edit.Kittyface	Katzenmund
 edit.Neutral	Neutral
+
+# The tutorials' blackboard (pictures: tools/make_tutorial.py); | = next line, _ = a button's symbol, drawn by the game
+board.0	Also, Klasse, die Grundlagen!|Drück die passende Taste, wenn|das Symbol das Ziel erreicht!
+board.1	Die Richtungstasten gehen auch:|Nimm die, die an derselben|Stelle liegt!
+board.2	Ein Symbol _! Drück die Taste|oder die Taste|genau dann, wenn es das Ziel trifft!
+board.8	Ein Symbol in Pfeilform?|Drück die Richtungstaste und|die passende Aktionstaste zusammen.|Das „W“ heißt: doppelt!
+board.9	Drück _und die Taste|gleichzeitig, sobald das Symbol|das Ziel trifft!
+board.10	Ein Symbol mit langem Schweif?|Halt die Taste gedrückt und|lass sie erst am Ende los!
+board.11	Drück _im richtigen Moment|und halt die Taste, bis|der Schweif zu Ende ist!
+board.12	Die ☆ sind ein Kinderspiel!|Ein kleiner Stups am Stick,|und fertig!
+board.13	Linker oder rechter Stick,|egal in welche Richtung:|Alles ist erlaubt!
+board.14	Verbundene ☆ bringen Bonuspunkte,|wenn du sie alle erwischst!|Mit COOLs knackst du den Rekord!
+board.15	Da kommt ein ☆!|Stick bereithalten...|Warte auf den Moment!
+board.16	Da kommen ein paar ☆!|Stick bereithalten...|Und im Takt bleiben!
+board.17	Ein ☆ mit einem „W“?|Beweg beide Sticks|gleichzeitig!
+board.18	Da kommt ein doppelter ☆!|Beide Sticks auf einmal!|Warte auf den Moment!
+board.19	Oh! Was ist das denn?!
+board.20	Dieses Zeichen oben links|kündigt eine Technical Zone an!|Schaffst du alle Noten,|ohne die Combo zu verlieren?
+board.21	Für die Technical Zone gilt:|keine einzige Note verpassen!
+board.22	Da sind die Symbole wieder!|Halt die Combo! Zack, zack!
+board.23	Das Ergebnis siehst du am Ende|der Technical Zone.
+board.24	Bei Erfolg steht da|„COMPLETED!“ in Grün!
+board.25	Das füllt deine Grade Gauge,|und du schaffst den Song|ein bisschen leichter!
+board.26	Oben und unten im Bild|erscheinen schwarze Balken?|Dann ist Chance Time!
+board.27	Triff den Takt und füll die Leiste|unten links, bevor die|Chance Time vorbei ist!
+board.28	Und am Ende der Chance Time:|Stick im richtigen Moment bewegen|und den großen ☆ holen!
+board.29	Leiste voll und großen Stern|getroffen? Dann gibt's am Ende|des Clips eine Bonusszene!
+board.x0	Ganz schön frech, was?|Dann wird's jetzt ernst. Keine Angst,|die Leiste sinkt hier nicht.
+board.x1	Auch wenn es schwerer wird:|Die Grundlagen bleiben gleich.|Drück im Takt!
+board.x2	Symbole mit langem Schweif:|Halt die passende Taste gedrückt|und lass im richtigen Moment los!
+board.x3	Jede Menge Sterne?|Da brauchst du beide Sticks!
+board.x4	Doppelsterne triffst du, wenn du|beide Sticks gleichzeitig bewegst!
+board.x5	Verbundene Sterne sind knifflig.|Lass dich von der Musik führen!
+board.x6	Puh, so viele Sterne!|Folge dem Tempo und hol sie dir|mit gut getimten Stick-Stupsern!
+board.x7	Pfeile sind knifflig? Halt eine Taste|gedrückt und drück dann die andere.
+board.x8	Auf EXTREME können die Muster|richtig fies werden...
+board.x9	Jeder Song hat seinen Rhythmus.|Nimm dir Zeit, ihn zu lernen.
+board.x10	Richtungstasten zählen genauso|wie die Aktionstasten.|Nutz beide!
+board.x11	Es prasselt nur so Symbole?|Trommel mit beiden Daumen!
+board.x12	Probier es an diesen Zielen aus:|mit der linken Richtungstaste|und der □-Taste!
+board.x13	Ab hier wird es so richtig|EXTREME. Bist du bereit?!
+board.x14	Zeig alles, was du gelernt hast!
+board.x15	Uff... Mir ist schwindlig...
+board.x16	So weit hast du's geschafft?!|Bin ich etwa zu gut im Erklären...
+board.x17	Weiter so, dann bist du bald|bereit für EXTREME!
+board.x18	ENDE

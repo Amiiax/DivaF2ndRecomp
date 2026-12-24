@@ -4143,3 +4143,49 @@ edit.Mumbling	Mompelen
 edit.Big Smile	Brede glimlach
 edit.Kittyface	Kattenmond
 edit.Neutral	Neutraal
+
+# The tutorials' blackboard (pictures: tools/make_tutorial.py); | = next line, _ = a button's symbol, drawn by the game
+board.0	Oké, klas, de basis!|Druk op de juiste knop zodra|het icoon het doel raakt!
+board.1	De richtingsknoppen mogen ook:|neem de knop die op|dezelfde plek zit!
+board.2	Een icoon _! Druk op|of op de knop|zodra het icoon het doel raakt!
+board.8	Een icoon in de vorm van een pijl?|Druk de richtingsknop en|de juiste actieknop samen in.|De 'W' betekent: dubbel!
+board.9	Druk _en de knop|tegelijk in zodra het icoon|het doel raakt!
+board.10	Een icoon met een lange staart?|Houd de knop ingedrukt|en laat pas aan het eind los!
+board.11	Druk _op het juiste moment|in en houd vast tot|het eind van de staart!
+board.12	Sterren ☆ zijn een makkie!|Even tikken met de stick|en klaar!
+board.13	Linker- of rechterstick,|elke richting die je wilt:|alles mag!
+board.14	Pak alle sterren ☆ aan een lijn|voor bonuspunten!|Met COOL's haal je een topscore!
+board.15	Daar komt een ster ☆!|Houd de stick klaar...|Wacht op het moment!
+board.16	Daar komen sterren ☆!|Houd de stick klaar...|En blijf in de maat!
+board.17	Een ster ☆ met een 'W'?|Beweeg beide sticks|tegelijk!
+board.18	Daar is een dubbele ster ☆!|Beide sticks tegelijk!|Wacht op het moment!
+board.19	Hé! Wat is dit nou?!
+board.20	Dit teken linksboven betekent:|er komt een Technical Zone aan!|Lukt het je om alle noten te raken|zonder je combo te verliezen?
+board.21	Een Technical Zone haal je alleen|als je geen enkele noot mist!
+board.22	Daar zijn de iconen weer!|Houd de combo vast! Pats, boem!
+board.23	De uitslag zie je na|de Technical Zone.
+board.24	Gelukt? Dan staat er|'COMPLETED!' in het groen!
+board.25	Dat vult je Grade Gauge,|en zo haal je het nummer|een stukje makkelijker!
+board.26	Zie je zwarte balken|boven en onder in beeld?|Dan is het Chance Time!
+board.27	Blijf in de maat en vul de meter|linksonder voordat|de Chance Time voorbij is!
+board.28	En aan het eind van Chance Time:|tik de stick op het juiste moment|voor de grote ster ☆!
+board.29	Meter vol en de grote ster geraakt?|Dan krijg je een bonusscène|aan het eind van de clip!
+board.x0	Zo, durf hebben we wel, hè?|Dan nu menens. Geen zorgen:|je energie daalt hier niet.
+board.x1	Ook als het moeilijker wordt,|blijft de basis hetzelfde:|druk op de maat!
+board.x2	Een icoon met een lange staart?|Houd de juiste knop vast|en laat op tijd los!
+board.x3	Een heleboel sterren?|Dan heb je beide sticks nodig!
+board.x4	Dubbele sterren raak je door|beide sticks tegelijk te bewegen!
+board.x5	Verbonden sterren zijn lastig.|Laat de muziek je leiden!
+board.x6	Wauw, wat een sterren!|Volg het tempo en pak ze|met goed getimede tikken!
+board.x7	Pijlen lastig? Houd één knop vast|en druk dan pas op de andere.
+board.x8	Op EXTREME kunnen de patronen|behoorlijk gemeen zijn...
+board.x9	Elk nummer heeft zijn ritme.|Neem de tijd om het te leren.
+board.x10	Richtingsknoppen werken net|als de actieknoppen.|Gebruik ze allebei!
+board.x11	Regent het iconen?|Trommel met beide duimen!
+board.x12	Probeer het op deze doelen:|met de linkerrichtingsknop|en de □-knop!
+board.x13	Vanaf hier wordt het echt|EXTREME. Klaar voor?!
+board.x14	Gebruik alles wat je geleerd hebt!
+board.x15	Oef... Alles draait...
+board.x16	Ben je zo ver gekomen?!|Misschien leg ik het te goed uit...
+board.x17	Ga zo door en je bent|zo klaar voor EXTREME!
+board.x18	EINDE

@@ -4156,3 +4156,49 @@ edit.Mumbling	Resmungar
 edit.Big Smile	Sorrisão
 edit.Kittyface	Boca de gato
 edit.Neutral	Neutra
+
+# The tutorials' blackboard (pictures: tools/make_tutorial.py); | = next line, _ = a button's symbol, drawn by the game
+board.0	Vamos lá, turma, o básico!|Aperte o botão certo quando|o ícone chegar no alvo!
+board.1	Os botões direcionais também|valem: use o que fica|na mesma posição!
+board.2	Um ícone _! Aperte o botão|ou o botão|bem na hora em que chegar no alvo!
+board.8	Um ícone em forma de seta?|Aperte juntos o direcional|e o botão correspondente.|O "W" quer dizer duplo!
+board.9	Aperte _e o botão|juntos quando o ícone|chegar no alvo!
+board.10	Um ícone com uma cauda longa?|Segure o botão|e solte só no final!
+board.11	Aperte _na hora certa|e segure até|o fim da cauda!
+board.12	As estrelas ☆ são moleza!|Um toquinho no analógico e pronto!|Fácil assim!
+board.13	Analógico esquerdo ou direito,|na direção que quiser:|vale tudo!
+board.14	Acerte em sequência as estrelas ☆|ligadas por uma linha e ganhe bônus!|Faça COOLs para um recorde!
+board.15	Lá vem uma estrela ☆!|Prepare o analógico...|Espere a hora certa!
+board.16	Lá vêm várias estrelas ☆!|Prepare o analógico...|E não perca o ritmo!
+board.17	Uma estrela ☆ com um "W"?|Mova os dois analógicos|ao mesmo tempo!
+board.18	Uma estrela ☆ dupla!|Os dois analógicos juntos!|Espere a hora certa!
+board.19	Opa! O que é isso?!
+board.20	Este sinal no canto de cima|avisa: vem aí uma Technical Zone!|Consegue acertar todas as notas|sem perder o combo?
+board.21	Para vencer a Technical Zone,|não erre nenhuma nota!
+board.22	Lá vêm os ícones de novo!|Segure o combo! Pá, pum!
+board.23	O resultado sai no fim|da Technical Zone.
+board.24	Se der certo, aparece|"COMPLETED!" em verde!
+board.25	O sucesso enche a sua Grade Gauge|e fica um pouco mais fácil|terminar a música!
+board.26	Faixas pretas em cima|e embaixo da tela?|É o Chance Time!
+board.27	Siga o ritmo e encha o medidor|embaixo à esquerda antes|que o Chance Time acabe!
+board.28	E no fim do Chance Time,|mova o analógico na hora certa|e pegue a estrela grande ☆!
+board.29	Medidor cheio e estrela grande|na mão? Uma cena bônus espera|você no fim do vídeo!
+board.x0	Todo mundo se achando, né?|Então agora é sério. Calma:|aqui a energia não cai.
+board.x1	Mesmo mais difícil,|o básico não muda:|aperte no ritmo!
+board.x2	Um ícone com a cauda longa?|Segure o botão certo|e solte na hora exata!
+board.x3	Um monte de estrelas?|Você vai precisar dos dois analógicos!
+board.x4	Nas estrelas duplas, mova|os dois analógicos ao mesmo tempo!
+board.x5	Estrelas ligadas são traiçoeiras.|Deixe a música guiar você!
+board.x6	Nossa, quanta estrela!|Siga o tempo e acerte todas|com bons toques no analógico!
+board.x7	As setas atrapalham? Segure um botão|e depois aperte o outro.
+board.x8	No EXTREME, as sequências|podem ser bem cruéis...
+board.x9	Cada música tem seu ritmo:|reserve um tempo para aprender.
+board.x10	Os botões direcionais valem|tanto quanto os outros.|Use os dois!
+board.x11	Chuva de ícones?|Batuque com os dois polegares!
+board.x12	Teste nestes alvos:|o direcional esquerdo|e o botão □!
+board.x13	Daqui em diante a coisa fica|bem EXTREME. Tudo pronto?!
+board.x14	Use tudo o que eu ensinei!
+board.x15	Aaai... Que tontura...
+board.x16	Você chegou até aqui?!|Acho que ensino bem demais...
+board.x17	Continue assim e logo|o EXTREME vai ser moleza!
+board.x18	FIM

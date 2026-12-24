@@ -4151,3 +4151,49 @@ edit.Mumbling	Mutina
 edit.Big Smile	Leveä hymy
 edit.Kittyface	Kissansuu
 edit.Neutral	Neutraali
+
+# The tutorials' blackboard (pictures: tools/make_tutorial.py); | = next line, _ = a button's symbol, drawn by the game
+board.0	No niin, luokka, perusteet!|Paina oikeaa nappia, kun|kuvake osuu maaliin!
+board.1	Suuntanapitkin käyvät:|käytä sitä, joka on|samassa kohdassa!
+board.2	Kuvake _! Paina|tai paina|juuri kun se osuu maaliin!
+board.8	Nuolen muotoinen kuvake?|Paina suuntanappia ja|vastaavaa nappia yhdessä.|"W" tarkoittaa tuplaa!
+board.9	Paina _ja|yhtä aikaa, kun kuvake|osuu maaliin!
+board.10	Kuvakkeella on pitkä häntä?|Pidä nappia pohjassa|ja päästä irti vasta lopussa!
+board.11	Paina _oikealla hetkellä|ja pidä pohjassa|hännän loppuun asti!
+board.12	Tähdet ☆ ovat lastenleikkiä!|Pieni näpäytys tatista,|ja valmista!
+board.13	Vasen tai oikea tatti,|mihin suuntaan vain:|kaikki käy!
+board.14	Nappaa viivalla yhdistetyt tähdet ☆|putkeen, niin saat lisäpisteitä!|Tavoittele COOLeja!
+board.15	Täältä tulee tähti ☆!|Tatti valmiina...|Odota oikeaa hetkeä!
+board.16	Täältä tulee tähtiä ☆!|Tatti valmiina...|Ja pysy rytmissä!
+board.17	Tähdessä ☆ on "W"?|Näpäytä molempia tatteja|yhtä aikaa!
+board.18	Tuplatähti ☆ tulossa!|Molemmat tatit kerralla!|Odota oikeaa hetkeä!
+board.19	Oho! Mikäs tämä on?!
+board.20	Tämä merkki vasemmalla ylhäällä|kertoo: Technical Zone tulossa!|Osutko kaikkiin nuotteihin|ilman että combo katkeaa?
+board.21	Technical Zonen läpäiset vain|ilman yhtäkään hutia!
+board.22	Kuvakkeet tulevat taas!|Pidä combo! Pim, pam!
+board.23	Tulos näkyy lopuksi|Technical Zonen jälkeen.
+board.24	Jos onnistut, näet vihreän|tekstin "COMPLETED!"
+board.25	Onnistuminen nostaa Grade Gaugea,|ja kappaleen läpäisy|on hiukan helpompaa!
+board.26	Mustat palkit ruudun|ylä- ja alareunassa?|Se on Chance Time!
+board.27	Pysy rytmissä ja täytä mittari|vasemmalla alhaalla ennen kuin|Chance Time loppuu!
+board.28	Ja Chance Timen lopussa|näpäytä tattia oikealla hetkellä|ja nappaa iso tähti ☆!
+board.29	Mittari täynnä ja iso tähti|napattu? Videon lopussa|odottaa bonuskohtaus!
+board.x0	Vai että ihan villinä ollaan?|Sitten tosissaan. Ei hätää,|energia ei täällä laske.
+board.x1	Vaikka vaikeutuu,|perusteet ovat samat:|paina rytmissä!
+board.x2	Kuvakkeella on pitkä häntä?|Pidä oikeaa nappia pohjassa|ja päästä irti ajallaan!
+board.x3	Paljon tähtiä?|Nyt tarvitaan molempia tatteja!
+board.x4	Tuplatähtiin osut näpäyttämällä|molempia tatteja yhtä aikaa!
+board.x5	Yhdistetyt tähdet ovat kinkkisiä.|Anna musiikin johdattaa!
+board.x6	Huh, miten paljon tähtiä!|Seuraa tempoa ja nappaa ne|tarkoilla näpäytyksillä!
+board.x7	Ovatko nuolet hankalia? Pidä yhtä|nappia pohjassa ja paina sitten toista.
+board.x8	EXTREMEn kuviot osaavat|olla aika ilkeitä...
+board.x9	Joka kappaleella on oma rytminsä.|Opettele se rauhassa.
+board.x10	Suuntanapit toimivat|kuten muutkin napit.|Käytä molempia!
+board.x11	Sataako kuvakkeita?|Rummuta molemmilla peukaloilla!
+board.x12	Kokeile näihin maaleihin:|vasen suuntanappi|ja □-nappi!
+board.x13	Tästä eteenpäin meno on todella|EXTREME. Oletko valmis?!
+board.x14	Käytä kaikkea oppimaasi!
+board.x15	Uuuh... Päässä pyörii...
+board.x16	Pääsit tänne asti?!|Taidan opettaa liian hyvin...
+board.x17	Jatka samaan malliin, niin EXTREME|sujuu sinulta hetkessä!
+board.x18	LOPPU

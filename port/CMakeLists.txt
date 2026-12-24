@@ -267,10 +267,10 @@ if(WIN32)
     string(APPEND _lang_src "const struct DivaLang { const char* code; const unsigned char* txt; unsigned int size; } g_langs[] = {\n${_lang_tab}};\nconst unsigned int g_lang_count = sizeof g_langs / sizeof g_langs[0];\n")
     file(CONFIGURE OUTPUT "${_lang_c}" CONTENT "${_lang_src}" @ONLY)
     target_sources(${PROJECT_NAME} PRIVATE "${_lang_c}")
-    # Pictures of words, embedded: the French tutorial blackboard (tools/make_tutorial_fr.py),
+    # Pictures of words, embedded: the tutorials' blackboard (tools/make_tutorial.py),
     # the buttons and titles in every language (tools/make_buttons.py), the letters
     # the game's font lacks (tools/make_font.py).
-    foreach(_pic tutorial_fr buttons font)
+    foreach(_pic tutorial buttons font)
         set(_pic_bin "${CMAKE_CURRENT_SOURCE_DIR}/../lang/${_pic}.bin")
         set(_pic_c "${CMAKE_CURRENT_BINARY_DIR}/${_pic}_bin.c")
         set_property(DIRECTORY APPEND PROPERTY CMAKE_CONFIGURE_DEPENDS "${_pic_bin}")

@@ -4152,3 +4152,49 @@ edit.Mumbling	Motyogás
 edit.Big Smile	Széles mosoly
 edit.Kittyface	Cicaszáj
 edit.Neutral	Semleges
+
+# The tutorials' blackboard (pictures: tools/make_tutorial.py); | = next line, _ = a button's symbol, drawn by the game
+board.0	Nos, osztály, az alapok!|Nyomd meg a megfelelő gombot,|amikor az ikon célba ér!
+board.1	Az iránygombok is jók:|azt használd, amelyik|ugyanott van!
+board.2	Jön a _ikon! Nyomd meg:|vagy ezt:|pont, amikor célba ér!
+board.8	Nyíl alakú ikon?|Nyomd meg együtt az iránygombot|és a hozzá tartozó gombot.|A „W” duplát jelent!
+board.9	Nyomd: _és ezt is:|egyszerre, amikor az ikon|célba ér!
+board.10	Hosszú csóvás ikon?|Tartsd nyomva a gombot,|és csak a végén engedd el!
+board.11	Nyomd: _a jó pillanatban,|és tartsd nyomva|a csóva végéig!
+board.12	A csillag ☆ gyerekjáték!|Egy kis pöccintés a karral,|és kész!
+board.13	Bal kar vagy jobb kar,|bármelyik irányba:|minden szabad!
+board.14	A vonallal összekötött csillagokért ☆|sorban bónusz jár!|A COOL hozza a magas pontszámot!
+board.15	Jön egy csillag ☆!|Készülj a karral...|Várd ki a pillanatot!
+board.16	Jönnek a csillagok ☆!|Készülj a karral...|És tartsd a ritmust!
+board.17	„W” van a csillagon ☆?|Pöccintsd meg mindkét kart|egyszerre!
+board.18	Itt egy dupla csillag ☆!|Mindkét kart egyszerre!|Várd ki a pillanatot!
+board.19	Ó! Hát ez meg mi?!
+board.20	Ez a jel a bal felső sarokban|Technical Zone-t jelez!|El tudod találni az összes hangot|a combo megszakítása nélkül?
+board.21	A Technical Zone csak akkor sikerül,|ha egy hangot sem hibázol el!
+board.22	Újra itt vannak az ikonok!|Tartsd a combót! Bumm, bumm!
+board.23	Az eredményt a végén látod,|a Technical Zone után.
+board.24	Ha sikerül, zölden megjelenik:|„COMPLETED!”
+board.25	A siker tölti a Grade Gauge-et,|és kicsit könnyebb lesz|teljesíteni a dalt!
+board.26	Fekete sávok a képernyő|tetején és alján?|Ez a Chance Time!
+board.27	Tartsd a ritmust, és töltsd fel|a bal alsó mérőt, mielőtt|véget ér a Chance Time!
+board.28	És a Chance Time végén|pöccints a jó pillanatban,|és tiéd a nagy csillag ☆!
+board.29	Tele a mérő, és megvan a nagy|csillag? A videó végén|bónuszjelenet vár!
+board.x0	Nocsak, milyen bátrak vagyunk!|Akkor most komolyan. Nyugi,|itt nem fogy az energia.
+board.x1	Ha nehezebb is,|az alapok ugyanazok:|nyomd a ritmusra!
+board.x2	Hosszú csóvás ikon?|Tartsd nyomva a jó gombot,|és időben engedd el!
+board.x3	Rengeteg csillag?|Mindkét karra szükség lesz!
+board.x4	A dupla csillaghoz pöccintsd meg|mindkét kart egyszerre!
+board.x5	Az összekötött csillagok trükkösek.|Hagyd, hogy a zene vezessen!
+board.x6	Te jó ég, mennyi csillag!|Kövesd a tempót, és kapd el őket|pontos pöccintésekkel!
+board.x7	Nehezek a nyilak? Tartsd nyomva|az egyik gombot, aztán jöhet a másik.
+board.x8	Az EXTREME mintái|elég gonoszak tudnak lenni...
+board.x9	Minden dalnak saját ritmusa van.|Szánj időt a megtanulására.
+board.x10	Az iránygombok ugyanúgy|működnek, mint a többi.|Használd mindkettőt!
+board.x11	Záporoznak az ikonok?|Dobolj mindkét hüvelykujjaddal!
+board.x12	Próbáld ki ezeken a célokon:|a bal iránygombbal|és a □ gombbal!
+board.x13	Innentől tényleg|EXTREME lesz. Készen állsz?!
+board.x14	Vess be mindent, amit tanultál!
+board.x15	Úúú... Szédülök...
+board.x16	Eljutottál idáig?!|Lehet, hogy túl jól tanítok...
+board.x17	Csak így tovább, és hamarosan|az EXTREME sem lesz akadály!
+board.x18	VÉGE

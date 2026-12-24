@@ -4147,3 +4147,49 @@ edit.Mumbling	Bergumam
 edit.Big Smile	Senyum Lebar
 edit.Kittyface	Mulut Kucing
 edit.Neutral	Netral
+
+# The tutorials' blackboard (pictures: tools/make_tutorial.py); | = next line, _ = a button's symbol, drawn by the game
+board.0	Oke, anak-anak, dasarnya dulu!|Tekan tombol yang cocok saat|ikonnya sampai di target!
+board.1	Tombol arah juga bisa:|pakai yang posisinya|sama!
+board.2	Ada ikon _! Tekan|atau tombol|tepat saat ikon kena target!
+board.8	Ada ikon berbentuk panah?|Tekan tombol arah bersama|tombol yang sesuai.|"W" artinya ganda!
+board.9	Tekan _dan tombol|bersamaan saat ikonnya|kena target!
+board.10	Ikonnya berekor panjang?|Tahan tombolnya, lalu|lepas di ujung ekornya!
+board.11	Tekan _di saat yang pas|dan tahan sampai|ekornya habis!
+board.12	Bintang ☆ itu gampang!|Sentil saja stiknya,|beres!
+board.13	Stik kiri atau kanan,|ke arah mana saja:|semuanya boleh!
+board.14	Sambung bintang ☆ yang terhubung|garis untuk dapat bonus skor!|Kejar COOL demi skor tinggi!
+board.15	Ada bintang ☆ datang!|Siapkan stiknya...|Tunggu saat yang pas!
+board.16	Bintang ☆ berdatangan!|Siapkan stiknya...|Jaga iramanya!
+board.17	Bintang ☆ dengan tanda "W"?|Sentil kedua stik|bersamaan!
+board.18	Ada bintang ☆ ganda!|Dua stik sekaligus!|Tunggu saat yang pas!
+board.19	Oh! Apa ini?!
+board.20	Tanda di kiri atas ini berarti|Technical Zone akan mulai!|Bisakah kamu kena semua not|tanpa memutus combo?
+board.21	Untuk lolos dari Technical Zone,|jangan meleset satu not pun!
+board.22	Ikonnya datang lagi!|Jaga combo-nya! Dor, dor!
+board.23	Hasilnya muncul setelah|Technical Zone selesai.
+board.24	Kalau berhasil, muncul|"COMPLETED!" warna hijau!
+board.25	Kalau berhasil, Grade Gauge naik|dan lagunya jadi sedikit|lebih mudah diselesaikan!
+board.26	Ada pita hitam di atas|dan di bawah layar?|Itu Chance Time!
+board.27	Ikuti irama dan isi meteran|di kiri bawah sebelum|Chance Time habis!
+board.28	Di akhir Chance Time,|sentil stik di saat yang pas|dan kena bintang besar ☆!
+board.29	Meteran penuh dan bintang besar|kena? Ada adegan bonus|di akhir video!
+board.x0	Wah, sudah percaya diri, ya?|Kalau begitu, serius! Tenang,|energi tidak turun di sini.
+board.x1	Walau makin sulit,|dasarnya tetap sama:|tekan ikuti irama!
+board.x2	Ikonnya berekor panjang?|Tahan tombol yang cocok|dan lepas di saat yang pas!
+board.x3	Bintangnya banyak?|Kamu perlu kedua stik!
+board.x4	Bintang ganda kena kalau|kedua stik disentil bersamaan!
+board.x5	Bintang yang terhubung itu licik.|Biarkan musik memandumu!
+board.x6	Aduh, banyak sekali bintangnya!|Ikuti tempo dan hajar semua|dengan sentilan yang pas!
+board.x7	Panahnya sulit? Tahan satu tombol|dulu, baru tekan yang lain.
+board.x8	Pola target di EXTREME|bisa sangat kejam...
+board.x9	Tiap lagu punya iramanya.|Luangkan waktu untuk belajar.
+board.x10	Tombol arah berfungsi|sama seperti yang lain.|Pakai dua-duanya!
+board.x11	Ikonnya datang bertubi-tubi?|Tabuh dengan kedua jempol!
+board.x12	Coba di target-target ini:|tombol arah kiri|dan tombol □!
+board.x13	Mulai dari sini benar-benar|EXTREME. Sudah siap?!
+board.x14	Pakai semua yang kuajarkan!
+board.x15	Uuuh... Pusingnya...
+board.x16	Kamu bisa sampai sini?!|Apa aku terlalu jago mengajar...
+board.x17	Terus begini, sebentar lagi|EXTREME pun bisa kamu taklukkan!
+board.x18	TAMAT

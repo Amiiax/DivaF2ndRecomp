@@ -20,7 +20,7 @@ from Crypto.Cipher import AES
 from PIL import Image, ImageDraw, ImageFont
 
 from hd_textures import FARC_KEY, farc_entries, psarc_files
-from make_tutorial_fr import ROOT, dxt5
+from make_tutorial import ROOT, dxt5
 
 COLS, ROWS, CELL, HEIGHT = 157, 78, 26, 2048      # as in port/mods.cpp
 SS = 8

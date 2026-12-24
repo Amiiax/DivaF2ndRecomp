@@ -4140,3 +4140,49 @@ edit.Mumbling	Mırıldanma
 edit.Big Smile	Kocaman Gülümseme
 edit.Kittyface	Kedi Ağzı
 edit.Neutral	Nötr
+
+# The tutorials' blackboard (pictures: tools/make_tutorial.py); | = next line, _ = a button's symbol, drawn by the game
+board.0	Evet sınıf, temel bilgiler!|İkon hedefe ulaşınca|aynı düğmeye bas!
+board.1	Yön tuşları da olur:|aynı konumda olanı|kullan!
+board.2	Bir _ikonu! Bas:|ya da bas:|tam hedefe geldiği anda!
+board.8	Ok şeklinde bir ikon mu?|Yön tuşuna ve eşleşen|düğmeye birlikte bas.|"W", çift demek!
+board.9	Hem _hem de şuna bas:|ikisine birlikte, ikon|hedefe geldiğinde!
+board.10	Uzun kuyruklu bir ikon mu?|Düğmeyi basılı tut,|tam sonunda bırak!
+board.11	Şimdi _tam zamanında bas|ve kuyruk bitene kadar|bırakma!
+board.12	Yıldızlar ☆ çocuk oyuncağı!|Çubuğa küçük bir fiske,|hepsi bu!
+board.13	Sol çubuk ya da sağ çubuk,|istediğin yöne:|hepsi olur!
+board.14	Çizgiyle bağlı yıldızları ☆|art arda vur, bonus kazan!|Yüksek skor için COOL yap!
+board.15	Bir yıldız ☆ geliyor!|Çubuğu hazırla...|Doğru anı bekle!
+board.16	Yıldızlar ☆ geliyor!|Çubuğu hazırla...|Ritmi kaçırma!
+board.17	"W" işaretli yıldız ☆ mı?|İki çubuğu da|aynı anda oynat!
+board.18	Çift yıldız ☆ geliyor!|İki çubuk birden!|Doğru anı bekle!
+board.19	Aa! Bu da ne?!
+board.20	Sol üstteki bu işaret|Technical Zone demek!|Kombon bozulmadan bütün notaları|vurabilecek misin?
+board.21	Technical Zone'u geçmek için|tek bir nota bile kaçırma!
+board.22	İkonlar yine geliyor!|Komboyu sürdür! Bam, bam!
+board.23	Sonuç, Technical Zone|bitince görünür.
+board.24	Başarırsan yeşil renkte|"COMPLETED!" yazar!
+board.25	Başarırsan Grade Gauge dolar|ve şarkıyı bitirmek|biraz kolaylaşır!
+board.26	Ekranın üstünde ve altında|siyah şeritler mi var?|Bu, Chance Time!
+board.27	Ritme uy ve sol alttaki|göstergeyi Chance Time|bitmeden doldur!
+board.28	Chance Time'ın sonunda|çubuğu tam zamanında oynat,|büyük yıldızı ☆ yakala!
+board.29	Gösterge dolu, büyük yıldız da|tamam mı? Klibin sonunda|bonus sahne seni bekliyor!
+board.x0	Bakıyorum kendine güvenin tam!|O zaman ciddileşelim. Merak etme,|burada enerjin düşmez.
+board.x1	Zorluk artsa da|temel kural aynı:|ritme göre bas!
+board.x2	Uzun kuyruklu bir ikon mu?|Doğru düğmeyi basılı tut,|zamanında bırak!
+board.x3	Bir sürü yıldız mı?|İki çubuk da gerekecek!
+board.x4	Çift yıldızlar için iki çubuğu|aynı anda oynat!
+board.x5	Bağlı yıldızlar zorludur.|Bırak, müzik sana yol göstersin!
+board.x6	Vay canına, ne çok yıldız!|Tempoya uy, hepsini|tam zamanında vur!
+board.x7	Oklar zor mu? Önce bir düğmeyi|basılı tut, sonra diğerine bas.
+board.x8	EXTREME'deki dizilimler|çok acımasız olabilir...
+board.x9	Her şarkının ritmi farklıdır.|Öğrenmek için zaman ayır.
+board.x10	Yön tuşları da diğer|düğmeler gibi çalışır.|İkisini de kullan!
+board.x11	İkonlar yağmur gibi mi yağıyor?|İki başparmağınla davul çal!
+board.x12	Bu hedeflerde dene:|sol yön tuşu|ve □ düğmesi!
+board.x13	Bundan sonrası gerçekten|EXTREME. Hazır mısın?!
+board.x14	Öğrettiğim her şeyi kullan!
+board.x15	Offf... Başım dönüyor...
+board.x16	Buraya kadar geldin mi?!|Galiba fazla iyi öğretiyorum...
+board.x17	Böyle devam et, yakında|EXTREME sana vız gelir!
+board.x18	SON
