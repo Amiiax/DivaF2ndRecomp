@@ -538,7 +538,7 @@ name	Dansk
 1800001	Annullere installationen?
 1800002	Installationen er færdig.
 1800003	Annullerer installationen. Vent.
-1800004	Installerer. Sluk ikke PlayStation®3.
+1800004	Installerer. Luk ikke spillet.
 1800005	Ca. %d minutter tilbage
 1800006	Ca. %d sekunder tilbage
 1800007	Spillet kunne ikke installeres.
@@ -569,7 +569,7 @@ name	Dansk
 2000025	Lydindstillinger.
 2000026	Skærmindstillinger.
 2000027	Juster, hvornår\n\nnoderne skal rammes\n\ni rytmespillet.
-2000028	Installer spildata\n\npå PlayStation®3.
+2000028	Installer spildata.
 2000030	Indstil det sikre område.
 2000031	Starte justeringen?
 2000032	Tre noder glider langsomt over skærmen.\n\nTryk på , når hver af dem når målet.
@@ -642,7 +642,7 @@ name	Dansk
 3001101	Skal vi høre lidt musik? Vælg et nummer, og spil det!
 3001102	En spilleliste er dit eget album. Vælg "Ny\nspilleliste" for at føje den til listen til venstre.
 3001103	Vælg en spilleliste med : i menuen kan du redigere\nden, omdøbe den, skifte rækkefølge eller slette den.
-3001104	Vælg at redigere og så "Tilføj" for at tilføje\nen sang. Det kan være en sang med video i\nspillet eller en MP3 fra systemets lager.
+3001104	Vælg at redigere og så "Tilføj" for at tilføje\nen sang. Det kan være en sang med video i\nspillet eller en af dine egne MP3-filer.
 3001105	I listen til højre skifter du rækkefølge og sletter\nnumre. Når "Brugt" når 100 %, er der ikke plads til\nmere. Pladsen deles af alle spillelister.
 3001106	Tilføj numre, og lyt! Du kan blande og gentage.\nSæt "Rum" til "ON", så spiller listen i DIVA Room.
 3001201	Vil du se en video?\nVælg en, og afspil den!
@@ -700,9 +700,9 @@ name	Dansk
 3002407	Edits gemmes IKKE automatisk! Gem, før du\nafslutter, ellers forsvinder alt! Husk det!
 3002701	Så er der fotografering! Flyt figurerne med\nretningsknapperne, drej med højre pind, og\nzoom med venstre.  skifter figur.
 3002702	Tryk på  for at åbne menuen. Her vælger du\npositur, mimik og mere. Når alt er klar, tager\n fotoet. Yndlingsindstillinger kan gemmes!
-3002703	I billedindstillingerne skifter du baggrund.\nDet kan være et billede fra spillet eller en\nfil fra lageret på PlayStation®3.
+3002703	I billedindstillingerne skifter du baggrund.\nDet kan være et billede fra spillet eller et\naf dine egne fra mappen "photos".
 3002704	Billedet skal være 256x256 til 1920x1080,\nhøjst 10 MB, i JPEG eller PNG. Progressiv\nJPEG og interlaced PNG virker ikke. Beklager!
-3002705	For at indlæse et billede kræves der mindst\n16 MB ledig plads på PlayStation®3, okay?
+3002705	For at indlæse et billede kræves der mindst\n16 MB ledig plads på disken, okay?
 3002706	Dækker menuen for figuren? Tryk på  for at flytte den\neller START for at skjule den.
 3100101	Velkommen til rytmespillet! Her er det grundlæggende!\nVælg en sang og sværhed på listen. Under "Stil"\nvælger du figurernes moduler og spillebanens skin!
 3100103	Klap figuren på hovedet, så vokser hjerteballonen, men\nlad den ikke springe! Hvis den springer, eller hvis du\nrører et forkert sted, bliver figuren vred. Pas på!
@@ -2027,7 +2027,7 @@ name	Dansk
 51000001	Farvefilter
 51000002	Vis dato
 51000003	Billedformat
-51000004	XMB (TM)-fotos
+51000004	Mine billeder (mappen photos)
 51000005	2D-billeder
 51000006	Nulstil baggrund
 51000007	JPEG (høj kvalitet)

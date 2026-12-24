@@ -538,7 +538,7 @@ name	Norsk
 1800001	Avbryte installasjonen?
 1800002	Installasjonen er ferdig.
 1800003	Avbryter installasjonen. Vent litt.
-1800004	Installerer. Ikke slå av PlayStation®3.
+1800004	Installerer. Ikke lukk spillet.
 1800005	Ca. %d minutter igjen...
 1800006	Ca. %d sekunder igjen...
 1800007	Spillet kunne ikke installeres.
@@ -569,7 +569,7 @@ name	Norsk
 2000025	Lydinnstillinger.
 2000026	Skjerminnstillinger.
 2000027	Juster når notene skal\n\ntreffes i rytmespillet.
-2000028	Installer spilldata\n\npå PlayStation®3.
+2000028	Installer spilldata.
 2000030	Still inn sikkert område.
 2000031	Starte justeringen?
 2000032	Tre noter glir sakte over skjermen.\n\nTrykk på  når hver av dem når målet.
@@ -642,7 +642,7 @@ name	Norsk
 3001101	Skal vi høre på litt musikk?\nVelg et spor og spill det!
 3001102	En spilleliste er ditt eget album. Velg "Ny\nspilleliste" for å legge den til i listen til venstre.
 3001103	Velg en spilleliste med : i menyen\nkan du redigere den, gi den nytt navn,\nendre rekkefølge eller slette den.
-3001104	Velg å redigere og så "Legg til" for å legge\ntil en sang. Det kan være en sang med video\ni spillet eller en MP3 fra systemets lager.
+3001104	Velg å redigere og så "Legg til" for å legge\ntil en sang. Det kan være en sang med video\ni spillet eller en av dine egne MP3-filer.
 3001105	I listen til høyre endrer du rekkefølge og sletter\nspor. Når "Brukt" når 100 %, er det ikke plass til\nmer. Plassen deles av alle spillelistene.
 3001106	Legg til spor og lytt! Du kan blande og gjenta.\nSett "Rom" til "ON", så spilles listen i DIVA Room.
 3001201	Vil du se en video? Velg\nen og spill den av!
@@ -700,9 +700,9 @@ name	Norsk
 3002407	Edits lagres IKKE automatisk! Lagre før du\navslutter, ellers forsvinner alt! Husk det!
 3002701	Klar for fotografering! Flytt figurene\nmed retningsknappene, roter med høyre\nspak og zoom med venstre.  bytter figur.
 3002702	Trykk på  for å åpne menyen. Her velger du\npositur, mimikk og mer. Når alt er klart, tar\n bildet. Favorittinnstillinger kan lagres!
-3002703	I bildeinnstillingene bytter du bakgrunn.\nDet kan være et bilde fra spillet eller\nen fil fra lageret på PlayStation®3.
+3002703	I bildeinnstillingene bytter du bakgrunn.\nDet kan være et bilde fra spillet eller et\nav dine egne fra mappen "photos".
 3002704	Bildet må være 256x256 til 1920x1080, høyst\n10 MB, i JPEG eller PNG. Progressiv JPEG og\nlinjeflettet PNG virker ikke. Beklager!
-3002705	For å laste inn et bilde kreves det minst\n16 MB ledig plass på PlayStation®3, ok?
+3002705	For å laste inn et bilde kreves det minst\n16 MB ledig plass på disken, ok?
 3002706	Skjuler menyen figuren? Trykk på  for å flytte den\neller START for å skjule den.
 3100101	Velkommen til rytmespillet! Her er det grunnleggende!\nVelg en sang og et nivå i listen. Under "Stil" velger\ndu figurenes moduler og spillebanens skin!
 3100103	Klapp figuren på hodet, så vokser hjerteballongen, men\nikke la den sprekke! Hvis den sprekker, eller hvis du\nberører feil sted, blir figuren sint. Pass på!
@@ -2027,7 +2027,7 @@ name	Norsk
 51000001	Fargefilter
 51000002	Vis dato
 51000003	Bildeformat
-51000004	XMB (TM)-bilder
+51000004	Mine bilder (mappen photos)
 51000005	2D-bilder
 51000006	Nullstill bakgrunn
 51000007	JPEG (høy kvalitet)

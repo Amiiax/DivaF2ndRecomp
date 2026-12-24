@@ -538,7 +538,7 @@ name	Nederlands
 1800001	Installatie annuleren?
 1800002	De installatie is voltooid.
 1800003	Installatie wordt gestopt. Even geduld.
-1800004	Bezig met installeren. Zet de PlayStation®3 niet uit.
+1800004	Bezig met installeren. Sluit het spel niet af.
 1800005	Nog %d minuten...
 1800006	Nog %d seconden...
 1800007	Installeren mislukt.
@@ -569,7 +569,7 @@ name	Nederlands
 2000025	Geluidsinstellingen.
 2000026	Beeldinstellingen.
 2000027	Stel de timing af voor\n\nhet raken van noten in\n\nhet ritmespel.
-2000028	Installeer de gegevens van\n\nhet spel op het\n\nPlayStation®3-systeem.
+2000028	Installeer de gegevens\n\nvan het spel.
 2000030	Pas het veilige gebied aan.
 2000031	Kalibratie starten?
 2000032	Drie noten zweven langzaam over het scherm.\n\nDruk op  zodra elke noot op het doel ligt.
@@ -642,7 +642,7 @@ name	Nederlands
 3001101	Hé, zin in muziek?\nKies een nummer en zet het op!
 3001102	Met afspeellijsten maak je je eigen albums. Kies\n"Nieuwe afspeellijst" om links een lijst toe te\nvoegen.
 3001103	Kies een afspeellijst met  voor een menu waarin je\nde lijst kunt bewerken, hernoemen, verplaatsen\nof wissen.
-3001104	Kies "Bewerken" en dan "Toevoegen" voor een nieuw\nnummer. Dat kan elk nummer met een video in het spel\nzijn, of een MP3 op je systeem.
+3001104	Kies "Bewerken" en dan "Toevoegen" voor een nieuw\nnummer. Dat kan elk nummer met een video in het spel\nzijn, of een van je eigen MP3's.
 3001105	In de lijst rechts verplaats of wis je nummers. Staat\n"In gebruik" op 100%, dan kan er niets meer bij.\nAlle afspeellijsten delen\ndeze ruimte.
 3001106	Zet nummers in je lijst en luister! Je kunt shuffelen en\nherhalen. Zet "Kamer" op "ON" en de lijst klinkt ook\nin de DIVA\nRoom.
 3001201	Zin in een video?\nKies er een en kijk!
@@ -700,9 +700,9 @@ name	Nederlands
 3002407	Edits worden NIET automatisch opgeslagen! Sla dus op\nvoordat je stopt, anders ben je alles kwijt!\nNiet vergeten!
 3002701	Een fotoshoot met je personages! Beweeg ze met de\nrichtingsknoppen, draai met de rechter stick en zoom met\nde linker stick. Met \nwissel je van personage.
 3002702	Druk op  voor het menu. Bij "Pose kiezen" vind je de\npose, uitdrukking en meer. Staat alles goed, maak dan\nmet  een foto. Je favoriete opstellingen kun je\nook bewaren!
-3002703	Kies "Beeldinstellingen" voor een andere achtergrond.\nNeem een afbeelding uit het spel of een bestand dat\nop het PlayStation®3-systeem staat.
+3002703	Kies "Beeldinstellingen" voor een andere achtergrond.\nNeem een afbeelding uit het spel of een van jezelf\nuit de map "photos".
 3002704	Afbeeldingen moeten tussen 256x256 en 1920x1080 zijn,\nhoogstens 10 MB, in JPEG of PNG. Progressive JPEG en\ninterlaced PNG werken niet.\nSorry!
-3002705	Om een afbeelding te laden, moet er minstens 16 MB vrij\nzijn op het PlayStation®3-systeem,\noké?
+3002705	Om een afbeelding te laden, moet er minstens 16 MB vrij\nzijn op je schijf, oké?
 3002706	Zit het menu voor je personage? Verplaats het met  of\nverberg het met START.
 3100101	Welkom bij het ritmespel! Eerst de basis!\nKies een nummer uit de lijst en een niveau. Bij\n"Aanpassen" kies je de modules van je personage en een\nskin voor het speelveld!
 3100103	Aai het personage over het hoofd en de hartballon groeit,\nmaar laat hem niet knappen! Knapt hij, of raak je een\nverkeerde plek aan, dan wordt het personage\nboos. Pas dus op!
@@ -2036,7 +2036,7 @@ name	Nederlands
 51000001	Kleurfilter
 51000002	Datum tonen
 51000003	Bestandstype
-51000004	XMB (TM)-foto's
+51000004	Mijn afbeeldingen (map photos)
 51000005	2D-afbeeldingen
 51000006	Achtergrond herstellen
 51000007	JPEG hoge kwaliteit

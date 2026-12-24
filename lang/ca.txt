@@ -538,7 +538,7 @@ name	Català
 1800001	Cancel·lar la instal·lació?
 1800002	Instal·lació acabada.
 1800003	S'està cancel·lant la instal·lació. Espera.
-1800004	S'està instal·lant. No apaguis la PlayStation®3.
+1800004	S'està instal·lant. No tanquis el joc.
 1800005	Falten uns %d minuts...
 1800006	Falten uns %d segons...
 1800007	No s'ha pogut instal·lar el joc.
@@ -569,7 +569,7 @@ name	Català
 2000025	Ajustos de so.
 2000026	Ajustos de pantalla.
 2000027	Ajusta el moment\n\nd'encertar les notes\n\nen el joc de ritme.
-2000028	Instal·la les dades del\n\njoc a la PlayStation®3.
+2000028	Instal·la les dades\n\ndel joc.
 2000030	Ajusta l'àrea segura.
 2000031	Començar el calibratge?
 2000032	Tres notes travessaran la pantalla a poc a poc.\n\nPrem  quan cadascuna arribi a l'objectiu.
@@ -642,7 +642,7 @@ name	Català
 3001101	Escoltem una mica de música? Tria\nuna pista i dona-li al play!
 3001102	Una llista és com el teu propi àlbum. Tria\n"Llista nova" i apareixerà a l'esquerra.
 3001103	Tria una llista amb : al menú la pots editar,\ncanviar-li el nom o l'ordre, o esborrar-la.
-3001104	Entra a editar i tria "Afegeix" per posar-hi\nuna cançó. Pot ser una cançó amb vídeo del\njoc o un MP3 de l'emmagatzematge del sistema.
+3001104	Entra a editar i tria "Afegeix" per posar-hi\nuna cançó. Pot ser una cançó amb vídeo del\njoc o un dels teus MP3.
 3001105	A la llista de la dreta canvies l'ordre i esborres\npistes. Quan "Ocupat" arriba al 100 %, no hi cap res\nmés. L'espai és compartit per totes les llistes.
 3001106	Afegeix pistes i escolta! Pots reproduir en\nordre aleatori i repetir. Si poses "Casa"\nen "ON", la llista sonarà a la DIVA Room.
 3001201	Vols veure un vídeo? Tria'n\nun i dona-li al play!
@@ -700,9 +700,9 @@ name	Català
 3002407	Els Edits NO es desen sols! Desa abans\nde sortir o ho perdràs tot! Recorda-ho!
 3002701	Sessió de fotos! Mou els personatges amb els\nbotons de direcció, gira amb la palanca dreta i\nfes zoom amb l'esquerra.  canvia de personatge.
 3002702	Prem  per obrir el menú. Allà tries la pose,\nl'expressió i més coses. Quan ho tinguis a punt, \nfa la foto. Pots desar els teus ajustos preferits!
-3002703	Als ajustos d'imatge canvies el fons.\nPot ser una imatge del joc o un fitxer\nde l'emmagatzematge de la PlayStation®3.
+3002703	Als ajustos d'imatge canvies el fons.\nPot ser una imatge del joc o una de teva,\nde la carpeta "photos".
 3002704	La imatge ha de fer de 256x256 a 1920x1080, 10 MB\ncom a màxim, en JPEG o PNG. El JPEG progressiu i\nel PNG entrellaçat no funcionen. Ho sentim!
-3002705	Per carregar una imatge calen com a mínim\n16 MB lliures a la PlayStation®3, d'acord?
+3002705	Per carregar una imatge calen com a mínim\n16 MB lliures al disc, d'acord?
 3002706	El menú tapa el personatge? Prem  per moure'l o START\nper amagar-lo.
 3100101	Et donem la benvinguda al joc de ritme! Comencem pel\nprincipi! Tria una cançó i la dificultat a la llista.\nA "Estil" tries els mòduls dels personatges i l'skin!
 3100103	Acaricia el cap del personatge i el globus de cor\ncreixerà, però que no exploti! Si explota, o si\ntoques on no toca, el personatge s'enfadarà. Compte!
@@ -2027,7 +2027,7 @@ name	Català
 51000001	Filtre color
 51000002	Data visible
 51000003	Format d'imatge
-51000004	Fotos de l'XMB (TM)
+51000004	Les meves imatges (photos)
 51000005	Imatges 2D
 51000006	Reinicia el fons
 51000007	JPEG qualitat alta

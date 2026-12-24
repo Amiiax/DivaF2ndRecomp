@@ -458,7 +458,7 @@ name	Português
 2000025	Ajusta o som.
 2000026	Ajusta a tela.
 2000027	Calibra o tempo das\n\nnotas no jogo de ritmo.
-2000028	Instala os dados do jogo\n\nna PlayStation®3.
+2000028	Instala os dados\n\ndo jogo.
 2000030	Ajusta a área segura.
 2000031	Iniciar a calibração?
 2000032	Três ícones vão cruzar a tela devagar.\n\nAperte  quando cada um estiver sobre a nota.
@@ -1782,7 +1782,7 @@ name	Português
 3002407	Os Edits NÃO são salvos sozinhos! Salve sempre antes de\nsair, ou você perde tudo. Não esqueça!
 3002701	Faça uma sessão de fotos com seus personagens! Mova-os\ncom os direcionais, gire com o analógico direito e use o\nesquerdo para o zoom.  troca de personagem.
 3002702	Aperte  para abrir o menu e escolher pose, expressão e\nmais. Quando estiver perfeito, tire a foto com . Dá\npara salvar suas composições também!
-3002703	Nos ajustes de imagem você troca o fundo: com imagens do\njogo ou com as suas.
+3002703	Nos ajustes de imagem você troca o fundo: com imagens do\njogo ou com as suas, na pasta "photos".
 3002704	As imagens devem ter entre 256x256 e 1920x1080, até 10MB,\nem JPEG ou PNG. JPEG progressivo e PNG entrelaçado não\nfuncionam.
 3002705	Além disso, é preciso ter pelo menos 16MB livres para\ncarregar uma imagem.
 3002706	O menu está cobrindo o personagem? Aperte  para movê-lo\nou START para escondê-lo.

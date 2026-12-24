@@ -539,7 +539,7 @@ letters	ĄąĆćĘęŁłńōŚśŹźŻż
 1800001	Anulować instalację?
 1800002	Instalacja zakończona.
 1800003	Przerywanie instalacji. Proszę czekać.
-1800004	Instalowanie. Nie wyłączaj PlayStation®3.
+1800004	Instalowanie. Nie zamykaj gry.
 1800005	Pozostało minut: %d...
 1800006	Pozostało sekund: %d...
 1800007	Nie udało się zainstalować gry.
@@ -570,7 +570,7 @@ letters	ĄąĆćĘęŁłńōŚśŹźŻż
 2000025	Ustawienia dźwięku.
 2000026	Ustawienia ekranu.
 2000027	Dopasuj moment\n\ntrafiania w nuty\n\nw grze rytmicznej.
-2000028	Zainstaluj dane gry\n\nna PlayStation®3.
+2000028	Zainstaluj dane gry.
 2000030	Ustaw bezpieczny obszar.
 2000031	Rozpocząć kalibrację?
 2000032	Trzy nuty powoli przepłyną przez ekran.\n\nNaciśnij , gdy każda z nich trafi w cel.
@@ -643,7 +643,7 @@ letters	ĄąĆćĘęŁłńōŚśŹźŻż
 3001101	Hej, posłuchamy muzyki? Wybierz utwór i włącz go!
 3001102	Playlista to twój własny album. Wybierz "Nowa\nplaylista", aby dodać ją do listy po lewej.
 3001103	Wybierz playlistę przyciskiem : w menu możesz ją\nedytować, zmienić nazwę, kolejność lub usunąć.
-3001104	Wybierz edycję, a potem "Dodaj", aby dodać\npiosenkę. Może to być utwór z teledyskiem\nw grze albo MP3 z pamięci systemu.
+3001104	Wybierz edycję, a potem "Dodaj", aby dodać\npiosenkę. Może to być utwór z teledyskiem\nw grze albo własny plik MP3.
 3001105	Na liście po prawej zmienisz kolejność i usuniesz\nutwory. Gdy "Zajęte" dojdzie do 100%, nic już nie\ndodasz. To miejsce jest wspólne dla wszystkich playlist.
 3001106	Dodaj utwory i słuchaj! Możesz odtwarzać\nlosowo i w kółko. Ustaw "Pokój" na "ON",\na playlista zagra w DIVA Room.
 3001201	Chcesz obejrzeć teledysk?\nWybierz i włącz!
@@ -701,9 +701,9 @@ letters	ĄąĆćĘęŁłńōŚśŹźŻż
 3002407	Edity NIE zapisują się same! Zapisz dane przed\nwyjściem, bo wszystko przepadnie! Pamiętaj!
 3002701	Zrób sesję zdjęciową! Przesuwaj postacie\nprzyciskami kierunkowymi, obracaj prawą gałką,\na zoom zmieniaj lewą.  zmienia postać.
 3002702	Naciśnij , aby otworzyć menu. W ustawieniach pozy\nwybierzesz pozę, mimikę i nie tylko. Gdy wszystko gotowe,\n zrobi zdjęcie. Ulubione ustawienia można zapisać!
-3002703	W ustawieniach obrazu zmienisz tło. Może to być obraz\nz gry albo plik z pamięci systemu PlayStation®3.
+3002703	W ustawieniach obrazu zmienisz tło. Może to być obraz\nz gry albo własny z folderu "photos".
 3002704	Obraz musi mieć od 256x256 do 1920x1080, do\n10 MB, format JPEG lub PNG. Progresywny JPEG\ni PNG z przeplotem nie działają. Przykro nam!
-3002705	Aby wczytać obraz, potrzeba co najmniej 16 MB\nwolnego miejsca w pamięci PlayStation®3, dobrze?
+3002705	Aby wczytać obraz, potrzeba co najmniej 16 MB\nwolnego miejsca na dysku, dobrze?
 3002706	Menu zasłania postać? Naciśnij , aby je przesunąć, albo\nSTART, aby je ukryć.
 3100101	Witaj w grze rytmicznej! Oto podstawy! Wybierz\npiosenkę z listy i poziom. W opcji "Strój"\nwybierzesz moduły postaci oraz skórkę pola gry!
 3100103	Głaszcz postać po głowie, a balon-serce urośnie, ale\nnie pozwól mu pęknąć! Jeśli pęknie albo dotkniesz\nniewłaściwego miejsca, postać się zezłości. Uważaj!
@@ -2037,7 +2037,7 @@ letters	ĄąĆćĘęŁłńōŚśŹźŻż
 51000001	Filtr koloru
 51000002	Pokaż datę
 51000003	Format obrazu
-51000004	Zdjęcia XMB (TM)
+51000004	Moje obrazy (folder photos)
 51000005	Obrazy 2D
 51000006	Resetuj tło
 51000007	JPEG wysoka jakość

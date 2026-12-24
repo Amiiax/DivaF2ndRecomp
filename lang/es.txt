@@ -458,7 +458,7 @@ name	Español
 2000025	Ajusta el sonido.
 2000026	Ajusta la pantalla.
 2000027	Calibra el momento de\n\npulsar las notas en el\n\njuego de ritmo.
-2000028	Instala los datos del\n\njuego en la PlayStation®3.
+2000028	Instala los datos\n\ndel juego.
 2000030	Ajusta el área segura.
 2000031	¿Empezar la calibración?
 2000032	Tres iconos cruzarán la pantalla despacio.\n\nPulsa  cuando cada uno esté sobre la nota.
@@ -1782,7 +1782,7 @@ name	Español
 3002407	¡Los Edits NO se guardan solos! Guarda siempre tu trabajo\nantes de salir, o lo perderás. ¡Que no se te olvide!
 3002701	¡Haz una sesión de fotos con tus personajes! Muévelos con\nlos botones de dirección, gíralos con el stick derecho y\nacércate con el izquierdo. Con  cambias de personaje.
 3002702	Pulsa  para abrir el menú y elegir la pose, la\nexpresión y más. Cuando esté perfecto, pulsa  para\nhacer la foto. ¡También puedes guardar tus composiciones!
-3002703	En los ajustes de imagen puedes cambiar el fondo: con\nimágenes del juego o con las que tengas guardadas.
+3002703	En los ajustes de imagen puedes cambiar el fondo: con\nimágenes del juego o con las tuyas, en la carpeta\n"photos".
 3002704	Las imágenes deben medir entre 256x256 y 1920x1080, pesar\n10MB como máximo y ser JPEG o PNG. Los JPEG progresivos y\nlos PNG entrelazados no funcionan.
 3002705	Además, hacen falta al menos 16MB libres para cargar una\nimagen.
 3002706	¿El menú tapa al personaje? Pulsa  para moverlo o START\npara ocultarlo.

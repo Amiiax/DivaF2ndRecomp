@@ -539,7 +539,7 @@ letters	ĂăōȘșȚț
 1800001	Anulezi instalarea?
 1800002	Instalare terminată.
 1800003	Se anulează instalarea. Așteaptă.
-1800004	Se instalează. Nu opri PlayStation®3.
+1800004	Se instalează. Nu închide jocul.
 1800005	Mai sunt cam %d min...
 1800006	Mai durează cam %d s...
 1800007	Jocul nu a putut fi instalat.
@@ -570,7 +570,7 @@ letters	ĂăōȘșȚț
 2000025	Setări de sunet.
 2000026	Setări de imagine.
 2000027	Reglează momentul în\n\ncare se lovesc notele.
-2000028	Instalează datele jocului\n\npe PlayStation®3.
+2000028	Instalează datele\n\njocului.
 2000030	Reglează zona sigură.
 2000031	Pornești calibrarea?
 2000032	Trei note vor traversa încet ecranul.\n\nApasă  când fiecare ajunge la țintă.
@@ -643,7 +643,7 @@ letters	ĂăōȘșȚț
 3001101	Ascultăm puțină muzică? Alege o piesă și dă-i drumul!
 3001102	Un playlist e ca un album făcut de tine.\nAlege "Playlist nou" și îți apare în stânga.
 3001103	Cu  alegi un playlist: din meniu îl\npoți edita, redenumi, muta sau șterge.
-3001104	Alege editarea, apoi "Adaugă". Poți adăuga o melodie\ncare are clip în joc sau un MP3 din memoria sistemului.
+3001104	Alege editarea, apoi "Adaugă". Poți adăuga o melodie\ncare are clip în joc sau un MP3 de-al tău.
 3001105	În lista din dreapta schimbi ordinea și ștergi\npiese. Când "Ocupat" ajunge la 100%, nu mai încape\nnimic. Spațiul e comun tuturor playlisturilor.
 3001106	Adaugă piese și ascultă! Merge și aleatoriu, și în buclă.\nCu "Cameră" pe "ON", playlistul se aude în DIVA Room.
 3001201	Vrei să vezi un clip?\nAlege unul și dă-i drumul!
@@ -701,9 +701,9 @@ letters	ĂăōȘșȚț
 3002407	Editurile NU se salvează singure! Salvează\nînainte să ieși, altfel pierzi tot! Nu uita!
 3002701	E timpul pentru poze! Muți personajele cu butoanele\ndirecționale, le rotești cu stickul drept, iar\nzoomul e pe cel stâng.  schimbă personajul.
 3002702	Apasă  și deschizi meniul. Acolo alegi poza,\nexpresia și altele. Când totul e gata,  face\nfotografia. Setările favorite se pot salva!
-3002703	La setările de imagine schimbi fundalul.\nPoate fi o ilustrație din joc sau un\nfișier din memoria PlayStation®3.
+3002703	La setările de imagine schimbi fundalul.\nPoate fi o ilustrație din joc sau una de-a\nta din dosarul "photos".
 3002704	Imaginea trebuie să aibă între 256x256 și 1920x1080,\ncel mult 10 MB, în format JPEG sau PNG. JPEG\nprogresiv și PNG întrețesut nu merg. Ne pare rău!
-3002705	Ca să încarci o imagine, îți trebuie cel\npuțin 16 MB liberi pe PlayStation®3, da?
+3002705	Ca să încarci o imagine, îți trebuie cel\npuțin 16 MB liberi pe disc, da?
 3002706	Meniul acoperă personajul? Apasă  ca să-l muți sau\nSTART ca să-l ascunzi.
 3100101	Bun venit în jocul de ritm! Uite bazele! Alege din\nlistă melodia și dificultatea. La "Stil" alegi\nmodulele personajelor și skinul ecranului de joc!
 3100103	Mângâie personajul pe cap și balonul în formă de inimă\ncrește, dar nu-l lăsa să se spargă! Dacă se sparge sau\natingi unde nu trebuie, personajul se supără. Ai grijă!
@@ -2028,7 +2028,7 @@ letters	ĂăōȘșȚț
 51000001	Filtru color
 51000002	Dată
 51000003	Formatul imaginii
-51000004	Poze XMB (TM)
+51000004	Imaginile mele (dosarul photos)
 51000005	Imagini 2D
 51000006	Resetează fundalul
 51000007	JPEG calitate înaltă

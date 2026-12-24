@@ -458,7 +458,7 @@ name	Italiano
 2000025	Regola l'audio.
 2000026	Regola lo schermo.
 2000027	Calibra il tempo delle\n\nnote nel gioco musicale.
-2000028	Installa i dati del gioco\n\nsulla PlayStation®3.
+2000028	Installa i dati\n\ndel gioco.
 2000030	Regola l'area sicura.
 2000031	Avviare la calibrazione?
 2000032	Tre icone attraverseranno lentamente lo schermo.\n\nPremi  quando ognuna è sopra la nota.
@@ -1782,7 +1782,7 @@ name	Italiano
 3002407	Gli Edit NON si salvano da soli! Salva sempre il tuo\nlavoro prima di uscire, o lo perderai. Non dimenticarlo!
 3002701	Fai un servizio fotografico ai tuoi personaggi! Spostali\ncon i tasti direzionali, ruotali con la levetta destra e\nusa la sinistra per lo zoom. Con  cambi personaggio.
 3002702	Premi  per aprire il menu e scegliere posa,\nespressione e altro. Quando è tutto perfetto, scatta con\n. Puoi anche salvare le tue composizioni!
-3002703	Nelle impostazioni immagine puoi cambiare lo sfondo: con\nimmagini del gioco o con le tue.
+3002703	Nelle impostazioni immagine puoi cambiare lo sfondo: con\nimmagini del gioco o con le tue, nella cartella "photos".
 3002704	Le immagini devono essere tra 256x256 e 1920x1080, di\n10MB al massimo, in JPEG o PNG. I JPEG progressivi e i\nPNG interlacciati non funzionano.
 3002705	Inoltre servono almeno 16MB liberi per caricare\nun'immagine.
 3002706	Il menu copre il personaggio? Premi  per spostarlo o\nSTART per nasconderlo.

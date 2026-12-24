@@ -539,7 +539,7 @@ letters	ĞğİıŞş
 1800001	Kurulum iptal edilsin mi?
 1800002	Kurulum tamamlandı.
 1800003	Kurulum iptal ediliyor. Lütfen bekle.
-1800004	Kuruluyor. PlayStation®3'ü kapatma.
+1800004	Kuruluyor. Oyunu kapatma.
 1800005	Yaklaşık %d dk kaldı...
 1800006	Yaklaşık %d sn kaldı...
 1800007	Oyun kurulamadı.
@@ -570,7 +570,7 @@ letters	ĞğİıŞş
 2000025	Ses ayarları.
 2000026	Görüntü ayarları.
 2000027	Ritim oyununda notalara\n\nbasma zamanını ayarlar.
-2000028	Oyun verilerini\n\nPlayStation®3'e kurar.
+2000028	Oyun verilerini kurar.
 2000030	Güvenli alanı ayarlar.
 2000031	Kalibrasyon başlasın mı?
 2000032	Ekrandan yavaşça üç nota geçecek.\n\nHer biri hedefe varınca  tuşuna bas.
@@ -643,7 +643,7 @@ letters	ĞğİıŞş
 3001101	Biraz müzik dinleyelim mi? Bir parça seç ve başlat!
 3001102	Çalma listesi kendi albümün gibidir.\n"Yeni liste"yi seç, solda belirsin.
 3001103	 ile listeyi seç: menüden düzenler,\nadını değiştirir, taşır veya silersin.
-3001104	Önce düzenlemeyi, sonra "Ekle"yi seç.\nOyunda klibi olan bir şarkıyı veya sistem\nbelleğindeki bir MP3'ü ekleyebilirsin.
+3001104	Önce düzenlemeyi, sonra "Ekle"yi seç.\nOyunda klibi olan bir şarkıyı veya kendi\nMP3'lerinden birini ekleyebilirsin.
 3001105	Sağdaki listede sırayı değiştirir, şarkı silersin.\n"Dolu" göstergesi yüzde 100 olunca başka şey\nsığmaz. Bu alan bütün listeler için ortaktır.
 3001106	Parça ekle ve dinle! Karışık veya tekrarlı çalabilirsin.\n"Oda" ayarı "ON" ise liste DIVA Room'da çalar.
 3001201	Klip izleyelim mi?\nBirini seç ve başlat!
@@ -701,9 +701,9 @@ letters	ĞğİıŞş
 3002407	Editler KENDİLİĞİNDEN KAYDEDİLMEZ! Çıkmadan\nkaydet, yoksa hepsi gider! Sakın unutma!
 3002701	Fotoğraf zamanı! Karakterleri yön tuşlarıyla\ntaşır, sağ çubukla döndürür, sol çubukla\nyakınlaştırırsın.  karakteri değiştirir.
 3002702	 menüyü açar. Pozu, ifadeyi ve diğerlerini\noradan seçersin. Her şey hazırsa  ile çek.\nSevdiğin ayarları kaydedebilirsin!
-3002703	Resim ayarlarında arka planı değiştirirsin. Oyundan bir\nçizim veya PlayStation®3 belleğinden bir dosya olabilir.
+3002703	Resim ayarlarında arka planı değiştirirsin. Oyundan bir\nçizim veya "photos" klasöründeki kendi resmin olabilir.
 3002704	Resim 256x256 ile 1920x1080 arasında, en çok\n10 MB'lık JPEG veya PNG olmalı. Progresif\nJPEG ve geçişmeli PNG çalışmaz. Kusura bakma!
-3002705	Resim yüklemek için PlayStation®3'te en\naz 16 MB boş alan gerekir, tamam mı?
+3002705	Resim yüklemek için diskte en az\n16 MB boş alan gerekir, tamam mı?
 3002706	Menü karakteri kapatıyor mu? Yerini değiştirmek için\n'e, gizlemek için START'a bas.
 3100101	Ritim oyununa hoş geldin! İşte temeller! Listeden\nşarkıyı ve zorluğu seç. "Stil"de karakterlerin\nmodüllerini ve oyun ekranının skinini belirlersin!
 3100103	Karakterin başını okşa, kalp balonu büyüsün\nama patlatma! Patlarsa ya da yanlış yere\ndokunursan karakter kızar. Aman dikkat!
@@ -2028,7 +2028,7 @@ letters	ĞğİıŞş
 51000001	Renk filtresi
 51000002	Tarih
 51000003	Resim biçimi
-51000004	XMB (TM) fotoları
+51000004	Resimlerim (photos klasörü)
 51000005	2D çizimler
 51000006	Arka planı sıfırla
 51000007	JPEG yüksek kalite

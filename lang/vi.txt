@@ -539,7 +539,7 @@ letters	ĂăĐđĩũơƯưẠạẢảẤấầẨẩẫậắằẳẵẶặẹ
 1800001	Hủy cài đặt?
 1800002	Đã cài đặt xong.
 1800003	Đang hủy cài đặt. Vui lòng chờ.
-1800004	Đang cài đặt. Đừng tắt PlayStation®3.
+1800004	Đang cài đặt. Đừng tắt game.
 1800005	Còn khoảng %d phút...
 1800006	Còn khoảng %d giây...
 1800007	Không cài đặt được game.
@@ -570,7 +570,7 @@ letters	ĂăĐđĩũơƯưẠạẢảẤấầẨẩẫậắằẳẵẶặẹ
 2000025	Cài đặt âm thanh.
 2000026	Cài đặt hình ảnh.
 2000027	Chỉnh thời điểm bấm nốt\n\ntrong game nhịp điệu.
-2000028	Cài dữ liệu game\n\nvào PlayStation®3.
+2000028	Cài dữ liệu game.
 2000030	Chỉnh vùng an toàn.
 2000031	Bắt đầu cân chỉnh?
 2000032	Ba nốt sẽ từ từ lướt qua màn hình.\n\nBấm  khi từng nốt chạm đích nhé.
@@ -643,7 +643,7 @@ letters	ĂăĐđĩũơƯưẠạẢảẤấầẨẩẫậắằẳẵẶặẹ
 3001101	Nghe chút nhạc nhé? Chọn một bài rồi phát thôi!
 3001102	Playlist giống như album của riêng bạn.\nChọn "Playlist mới" và nó sẽ hiện bên trái.
 3001103	Bấm  để chọn playlist: trong menu,\nbạn có thể sửa, đổi tên, dời hoặc xóa.
-3001104	Chọn phần sửa, rồi "Thêm". Bạn có thể thêm bài có\nclip trong game hoặc file MP3 trong bộ nhớ máy.
+3001104	Chọn phần sửa, rồi "Thêm". Bạn có thể thêm bài có\nclip trong game hoặc file MP3 của bạn.
 3001105	Danh sách bên phải để đổi thứ tự và xóa bài.\nKhi "Đã dùng" lên 100% thì hết chỗ. Mọi\nplaylist dùng chung phần dung lượng này.
 3001106	Thêm bài rồi nghe thôi! Có thể trộn bài hoặc lặp lại. Nếu\nđặt "Phòng" là "ON", playlist sẽ phát trong DIVA Room.
 3001201	Muốn xem clip không? Chọn\nmột cái rồi phát thôi!
@@ -701,9 +701,9 @@ letters	ĂăĐđĩũơƯưẠạẢảẤấầẨẩẫậắằẳẵẶặẹ
 3002407	Edit KHÔNG tự lưu đâu! Hãy lưu trước khi\nthoát, không là mất sạch đấy! Nhớ nhé!
 3002701	Chụp ảnh thôi! Dời nhân vật bằng phím hướng, xoay\nbằng cần phải, zoom bằng cần trái.  để đổi nhân vật.
 3002702	Bấm  để mở menu. Ở đó bạn chọn tư thế, biểu\ncảm và nhiều thứ khác. Xong xuôi thì bấm \nđể chụp. Có thể lưu lại cài đặt yêu thích!
-3002703	Trong cài đặt hình, bạn đổi phông nền. Có thể dùng\ntranh trong game hoặc file trong bộ nhớ PlayStation®3.
+3002703	Trong cài đặt hình, bạn đổi phông nền. Có thể dùng\ntranh trong game hoặc hình của bạn trong thư mục\n"photos".
 3002704	Hình phải từ 256x256 đến 1920x1080, tối đa 10\nMB, dạng JPEG hoặc PNG. JPEG progressive và\nPNG interlaced không dùng được. Xin lỗi nhé!
-3002705	Muốn tải hình thì PlayStation®3\ncần còn trống ít nhất 16 MB nhé!
+3002705	Muốn tải hình thì ổ đĩa\ncần còn trống ít nhất 16 MB nhé!
 3002706	Menu che mất nhân vật? Bấm  để dời menu hoặc START để\nẩn đi.
 3100101	Chào mừng đến với game nhịp điệu! Cơ bản là thế này!\nChọn bài và độ khó trong danh sách. Vào "Phong cách"\nđể chọn module cho nhân vật và skin cho màn chơi!
 3100103	Xoa đầu nhân vật thì bong bóng trái tim sẽ to\ndần, nhưng đừng để nó nổ! Nếu nổ hoặc chạm\nsai chỗ, bạn ấy sẽ giận đấy. Cẩn thận nha!
@@ -2037,7 +2037,7 @@ letters	ĂăĐđĩũơƯưẠạẢảẤấầẨẩẫậắằẳẵẶặẹ
 51000001	Lọc màu
 51000002	Ngày
 51000003	Định dạng hình
-51000004	Ảnh XMB (TM)
+51000004	Hình của tôi (thư mục photos)
 51000005	Tranh 2D
 51000006	Đặt lại phông nền
 51000007	JPEG chất lượng cao

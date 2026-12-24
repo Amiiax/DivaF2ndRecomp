@@ -538,7 +538,7 @@ name	Bahasa Indonesia
 1800001	Batalkan instalasi?
 1800002	Instalasi selesai.
 1800003	Membatalkan instalasi. Mohon tunggu.
-1800004	Menginstal. Jangan matikan PlayStation®3.
+1800004	Menginstal. Jangan tutup gamenya.
 1800005	Sekitar %d menit lagi...
 1800006	Sekitar %d detik lagi...
 1800007	Game gagal diinstal.
@@ -569,7 +569,7 @@ name	Bahasa Indonesia
 2000025	Pengaturan suara.
 2000026	Pengaturan layar.
 2000027	Atur waktu menekan\n\nnot di game ritme.
-2000028	Instal data game\n\nke PlayStation®3.
+2000028	Instal data game.
 2000030	Atur area aman.
 2000031	Mulai kalibrasi?
 2000032	Tiga not akan melintas pelan di layar.\n\nTekan  saat tiap not tiba di target.
@@ -642,7 +642,7 @@ name	Bahasa Indonesia
 3001101	Dengar musik, yuk? Pilih trek dan putar!
 3001102	Playlist itu album buatanmu sendiri. Pilih "Playlist\nbaru" untuk menambahkannya ke daftar di kiri.
 3001103	Pilih playlist dengan : di menu kamu bisa mengedit,\nmengganti nama, mengubah urutan, atau menghapusnya.
-3001104	Pilih edit, lalu "Tambah" untuk memasukkan\nlagu. Bisa lagu yang punya video di game\natau MP3 dari penyimpanan sistem.
+3001104	Pilih edit, lalu "Tambah" untuk memasukkan\nlagu. Bisa lagu yang punya video di game\natau MP3 milikmu sendiri.
 3001105	Di daftar kanan kamu bisa mengubah urutan dan menghapus\ntrek. Kalau "Terpakai" sudah 100 %, tidak bisa ditambah\nlagi. Kapasitas ini dipakai bersama oleh semua playlist.
 3001106	Tambahkan trek dan dengarkan! Bisa acak\ndan bisa diulang. Kalau "Kamar" diatur ke\n"ON", playlist akan diputar di DIVA Room.
 3001201	Mau nonton video?\nPilih satu dan putar!
@@ -700,9 +700,9 @@ name	Bahasa Indonesia
 3002407	Edit TIDAK tersimpan otomatis! Simpan sebelum\nkeluar, kalau tidak semuanya hilang! Ingat, ya!
 3002701	Saatnya sesi foto! Geser karakter dengan\ntombol arah, putar dengan stik kanan, zoom\ndengan stik kiri.  mengganti karakter.
 3002702	Tekan  untuk membuka menu. Di situ kamu memilih\npose, ekspresi, dan lainnya. Kalau sudah siap, \nmemotret. Pengaturan favorit bisa disimpan!
-3002703	Di pengaturan gambar kamu mengganti latar. Bisa gambar\ndari game atau file dari penyimpanan PlayStation®3.
+3002703	Di pengaturan gambar kamu mengganti latar. Bisa gambar\ndari game atau gambarmu sendiri di folder "photos".
 3002704	Gambar harus berukuran 256x256 sampai 1920x1080,\nmaksimal 10 MB, format JPEG atau PNG. JPEG progresif\ndan PNG interlace tidak bisa dipakai. Maaf, ya!
-3002705	Untuk memuat gambar, perlu minimal 16\nMB ruang kosong di PlayStation®3, ya?
+3002705	Untuk memuat gambar, perlu minimal\n16 MB ruang kosong di disk, ya?
 3002706	Menunya menutupi karakter? Tekan  untuk memindahkannya\natau START untuk menyembunyikannya.
 3100101	Selamat datang di game ritme! Ini dasarnya! Pilih\nlagu dan kesulitan dari daftar. Di "Gaya" kamu\nmemilih modul karakter dan skin area bermain!
 3100103	Elus kepala karakter dan balon hati akan membesar, tapi\njangan sampai pecah! Kalau pecah, atau kamu menyentuh\ntempat yang salah, karakter bakal marah. Hati-hati!
@@ -2036,7 +2036,7 @@ name	Bahasa Indonesia
 51000001	Filter warna
 51000002	Tanggal
 51000003	Format gambar
-51000004	Foto XMB (TM)
+51000004	Gambar saya (folder photos)
 51000005	Gambar 2D
 51000006	Reset latar
 51000007	JPEG kualitas tinggi

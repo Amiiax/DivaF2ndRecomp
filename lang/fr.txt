@@ -680,7 +680,7 @@ letters	Œœ
 1800001	Annuler l'installation ?
 1800002	Installation terminée.
 1800003	Arrêt de l'installation. Veuillez patienter.
-1800004	Installation en cours. N'éteignez pas la PlayStation®3.
+1800004	Installation en cours. Ne fermez pas le jeu.
 1800005	Encore %d minutes...
 1800006	Encore %d secondes...
 1800007	Échec de l'installation des données du jeu.
@@ -725,7 +725,7 @@ letters	Œœ
 2000025	Règle le son.
 2000026	Règle l'affichage.
 2000027	Règle le bon moment pour\n\nappuyer quand une icône\n\narrive sur sa cible.
-2000028	Installe les données du jeu\n\nsur la PlayStation®3.
+2000028	Installe les données\n\ndu jeu.
 2000029	Récupère la sauvegarde du\n\npremier Project DIVA F/f.
 2000030	Règle les bords de l'image.
 2000031	Lancer le calibrage ?
@@ -813,7 +813,7 @@ letters	Œœ
 3001101	Un peu de musique ?\nChoisissez un morceau et lancez-le !
 3001102	Avec les playlists, composez vos propres petits albums.\nPour commencer, choisissez « Nouvelle playlist » : elle\ns'ajoutera à la liste de gauche.
 3001103	Appuyez sur  sur une playlist pour la « Modifier »,\nla « Renommer », la « Réorganiser » ou la\n« Supprimer ».
-3001104	« Modifier », puis « Ajouter » : votre playlist gagne une\nchanson. Au choix, un titre du jeu qui a son clip, ou un\nMP3 enregistré sur votre console.
+3001104	« Modifier », puis « Ajouter » : votre playlist gagne une\nchanson. Au choix, un titre du jeu qui a son clip, ou un\nde vos MP3.
 3001105	Dans la liste de droite, vous pouvez « Réorganiser » ou\n« Supprimer » les morceaux. Quand « Espace utilisé »\natteint 100 %, c'est plein ! Et attention, cet espace\nest partagé entre toutes vos playlists.
 3001106	Votre playlist est prête ? Écoutez-la, dans l'ordre,\nau hasard ou en boucle. Mettez « Chambre » sur « ON »\npour qu'elle résonne aussi dans la DIVA Room.
 3001201	Envie de regarder un clip ?\nIl n'y a qu'à choisir !
@@ -881,9 +881,9 @@ letters	Œœ
 3002603	Le menu cache le personnage ? Appuyez sur  pour le\ndéplacer, ou sur START pour le faire disparaître.
 3002701	Place à la séance photo ! Les touches directionnelles\ndéplacent les personnages, le stick droit les tourne et\nle stick gauche zoome. Pour changer de personnage,\nappuyez sur .
 3002702	 ouvre le menu. Pose, expression, regard... Tout est\ndans « Choisir la pose ». Quand c'est parfait, appuyez\nsur  : souriez ! Vos mises en scène préférées se\nsauvegardent aussi.
-3002703	« Réglages de l'image » change le fond. Prenez une image\ndu jeu, ou l'une de celles enregistrées sur votre\nPlayStation®3.
+3002703	« Réglages de l'image » change le fond. Prenez une image\ndu jeu, ou l'une des vôtres, rangées dans le dossier\n« photos ».
 3002704	Il faut des images JPEG ou PNG de 256x256 à 1920x1080,\nde 10 Mo au maximum. Les JPEG progressifs et les PNG\nentrelacés ne passent pas, désolé !
-3002705	Dernier détail : gardez au moins 16 Mo d'espace libre sur\nvotre PlayStation®3, sinon l'image ne se chargera pas.
+3002705	Dernier détail : gardez au moins 16 Mo d'espace libre sur\nvotre disque, sinon l'image ne se chargera pas.
 3002706	Le menu cache le personnage ? Appuyez sur  pour le\ndéplacer, ou sur START pour le faire disparaître.
 3002801	Choisissez la musique de votre Edit. En vous connectant\nau « PSN », vous pouvez aussi télécharger des morceaux\ndepuis Piapro.
 3002802	Piapro est le site de Crypton Future Media, Inc., les\ncréateurs de Hatsune Miku. Les fans y partagent leurs\ncréations : une vraie caverne d'Ali Baba !

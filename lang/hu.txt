@@ -539,7 +539,7 @@ letters	ŐőŰű
 1800001	Megszakítod a telepítést?
 1800002	A telepítés kész.
 1800003	Telepítés megszakítása. Kérlek, várj.
-1800004	Telepítés. Ne kapcsold ki a PlayStation®3-at!
+1800004	Telepítés. Ne zárd be a játékot!
 1800005	Még kb. %d perc...
 1800006	Még kb. %d másodperc...
 1800007	Nem sikerült telepíteni a játékot.
@@ -570,7 +570,7 @@ letters	ŐőŰű
 2000025	Hangbeállítások.
 2000026	Képbeállítások.
 2000027	Mikor kell eltalálni\n\na hangokat a\n\nritmusjátékban.
-2000028	A játék adatainak\n\ntelepítése a\n\nPlayStation®3-ra.
+2000028	A játék adatainak\n\ntelepítése.
 2000030	Biztonságos terület.
 2000031	Kezdjük a kalibrálást?
 2000032	Három hang úszik át lassan a képernyőn.\n\nNyomd meg: , amikor célba érnek!
@@ -643,7 +643,7 @@ letters	ŐőŰű
 3001101	Hallgassunk egy kis zenét? Válassz\negy számot, és indítsd el!
 3001102	A lejátszási lista olyan, mint a saját albumod. Válaszd\naz "Új lista" pontot, és megjelenik bal oldalt.
 3001103	Listát ezzel választasz: . A menüben szerkesztheted,\nátnevezheted, átrakhatod vagy törölheted.
-3001104	Válaszd a szerkesztést, majd a "Hozzáad" pontot!\nOlyan dalt vehetsz fel, amelynek van videója a\njátékban, vagy MP3-at a rendszer tárhelyéről.
+3001104	Válaszd a szerkesztést, majd a "Hozzáad" pontot!\nOlyan dalt vehetsz fel, amelynek van videója a\njátékban, vagy egy saját MP3-at.
 3001105	A jobb oldali listában módosítod a sorrendet\nés törölsz. Ha a "Foglalt" eléri a 100%-ot,\nnem fér több. A hely minden listára közös.
 3001106	Vegyél fel számokat, és hallgasd őket!\nKeverve és ismételve is mehet. Ha a "Szoba"\n"ON", a lista a DIVA Roomban is szól.
 3001201	Megnézünk egy videót? Válassz\negyet, és indítsd el!
@@ -701,9 +701,9 @@ letters	ŐőŰű
 3002407	Az Editek NEM mentődnek maguktól! Ments, mielőtt\nkilépsz, különben minden elveszik! Ne felejtsd el!
 3002701	Fotózásra fel! A karaktereket az iránygombokkal\nmozgatod, a jobb karral forgatod, a ballal\nzoomolsz. Karakterváltás: .
 3002702	A menüt ez nyitja: . Ott választasz pózt,\narckifejezést és egyebet. Ha minden kész, kattints:\n. A kedvenc beállításaidat el is mentheted!
-3002703	A képbeállításoknál hátteret váltasz. Lehet a játék\negyik képe vagy egy fájl a PlayStation®3 tárhelyéről.
+3002703	A képbeállításoknál hátteret váltasz. Lehet a játék\negyik képe vagy egy saját kép a "photos" mappából.
 3002704	A kép 256x256 és 1920x1080 közötti, legfeljebb\n10 MB-os JPEG vagy PNG lehet. A progresszív JPEG\nés a váltottsoros PNG nem működik. Sajnáljuk!
-3002705	Kép betöltéséhez legalább 16 MB szabad\nhely kell a PlayStation®3-on, rendben?
+3002705	Kép betöltéséhez legalább 16 MB szabad\nhely kell a lemezen, rendben?
 3002706	A menü eltakarja a karaktert? A  gombbal arrébb\nteheted, a START gombbal elrejtheted.
 3100101	Üdv a ritmusjátékban! Itt vannak az alapok! Válassz dalt\nés nehézséget a listából! A "Stílus" pontban választod\nki a karakterek moduljait és a játéktér skinjét!
 3100103	Simogasd meg a karakter fejét, és nő a szívlufi, de\nne hagyd kidurranni! Ha kidurran, vagy rossz helyen\nérsz hozzá, a karakter megharagszik. Vigyázz!
@@ -2037,7 +2037,7 @@ letters	ŐőŰű
 51000001	Színszűrő
 51000002	Dátum
 51000003	Képformátum
-51000004	XMB (TM) fotók
+51000004	Saját képek (photos mappa)
 51000005	2D képek
 51000006	Háttér visszaállítása
 51000007	JPEG jó minőség

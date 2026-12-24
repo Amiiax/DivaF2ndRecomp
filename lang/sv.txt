@@ -538,7 +538,7 @@ name	Svenska
 1800001	Avbryta installationen?
 1800002	Installationen är klar.
 1800003	Avbryter installationen. Vänta.
-1800004	Installerar. Stäng inte av PlayStation®3.
+1800004	Installerar. Stäng inte spelet.
 1800005	Cirka %d minuter kvar...
 1800006	Cirka %d sekunder kvar...
 1800007	Spelet kunde inte installeras.
@@ -569,7 +569,7 @@ name	Svenska
 2000025	Ljudinställningar.
 2000026	Skärminställningar.
 2000027	Justera när noterna ska\n\nträffas i rytmspelet.
-2000028	Installera speldata\n\npå PlayStation®3.
+2000028	Installera speldata.
 2000030	Ställ in det säkra området.
 2000031	Starta justeringen?
 2000032	Tre noter glider långsamt över skärmen.\n\nTryck på  när var och en når målet.
@@ -642,7 +642,7 @@ name	Svenska
 3001101	Ska vi lyssna på lite musik?\nVälj ett spår och spela det!
 3001102	En spellista är ditt eget album. Välj "Ny spellista"\nför att lägga till den i listan till vänster.
 3001103	Välj en spellista med : i menyn kan du redigera\nden, byta namn, ändra ordning eller ta bort den.
-3001104	Välj att redigera och sedan "Lägg till" för att\nlägga till en låt. Det kan vara en låt med video\ni spelet eller en MP3 från systemets lagring.
+3001104	Välj att redigera och sedan "Lägg till" för att\nlägga till en låt. Det kan vara en låt med video\ni spelet eller en av dina egna MP3-filer.
 3001105	I listan till höger ändrar du ordning och tar\nbort spår. När "Använt" når 100 % får inget\nmer plats. Utrymmet delas av alla spellistor.
 3001106	Lägg till spår och lyssna! Du kan blanda och upprepa.\nSätt "Rum" till "ON" så spelas listan i DIVA Room.
 3001201	Vill du se en video? Välj\nen och spela upp den!
@@ -700,9 +700,9 @@ name	Svenska
 3002407	Edits sparas INTE automatiskt! Spara innan du\navslutar, annars försvinner allt! Kom ihåg det!
 3002701	Dags för fotografering! Flytta figurerna\nmed riktningsknapparna, rotera med höger\nspak och zooma med vänster.  byter figur.
 3002702	Tryck på  för att öppna menyn. Under posen\nväljer du pose, min och mer. När allt är klart\ntar  fotot. Favoritinställningar kan sparas!
-3002703	Under bildinställningarna byter du bakgrund.\nDet kan vara en bild från spelet eller en\nfil från lagringen i PlayStation®3.
+3002703	Under bildinställningarna byter du bakgrund.\nDet kan vara en bild från spelet eller en av\ndina egna från mappen "photos".
 3002704	Bilden ska vara 256x256 till 1920x1080, högst\n10 MB, i JPEG eller PNG. Progressiv JPEG och\nsammanflätad PNG fungerar inte. Tyvärr!
-3002705	För att ladda en bild krävs minst 16 MB\nledigt utrymme på PlayStation®3, okej?
+3002705	För att ladda en bild krävs minst 16 MB\nledigt utrymme på disken, okej?
 3002706	Skymmer menyn figuren? Tryck på  för att flytta den\neller START för att dölja den.
 3100101	Välkommen till rytmspelet! Här är grunderna! Välj\nen låt och svårighet i listan. Under "Stil" väljer\ndu figurernas moduler och spelplanens skin!
 3100103	Klappa figuren på huvudet så växer hjärtballongen,\nmen låt den inte spricka! Om den spricker eller om\ndu rör vid fel ställe blir figuren arg. Se upp!
@@ -2027,7 +2027,7 @@ name	Svenska
 51000001	Färgfilter
 51000002	Visa datum
 51000003	Bildformat
-51000004	XMB (TM)-foton
+51000004	Mina bilder (mappen photos)
 51000005	2D-bilder
 51000006	Återställ bakgrund
 51000007	JPEG (hög kvalitet)

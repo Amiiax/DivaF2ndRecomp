@@ -538,7 +538,7 @@ name	Suomi
 1800001	Perutaanko asennus?
 1800002	Asennus on valmis.
 1800003	Asennusta perutaan. Odota hetki.
-1800004	Asennetaan. Älä sammuta PlayStation®3:a.
+1800004	Asennetaan. Älä sulje peliä.
 1800005	Noin %d min jäljellä...
 1800006	Noin %d s jäljellä...
 1800007	Peliä ei voitu asentaa.
@@ -569,7 +569,7 @@ name	Suomi
 2000025	Ääniasetukset.
 2000026	Näyttöasetukset.
 2000027	Säädä, milloin nuotteihin\n\nosutaan rytmipelissä.
-2000028	Asenna pelin tiedot\n\nPlayStation®3:lle.
+2000028	Asenna pelin tiedot.
 2000030	Aseta turva-alue.
 2000031	Aloitetaanko säätö?
 2000032	Kolme nuottia liukuu hitaasti ruudun poikki.\n\nPaina , kun kukin osuu maaliin.
@@ -642,7 +642,7 @@ name	Suomi
 3001101	Kuunneltaisiinko musiikkia?\nValitse kappale ja laita soimaan!
 3001102	Soittolista on kuin oma albumisi.\nValitse "Uusi soittolista", niin se\nilmestyy vasemmalla olevaan luetteloon.
 3001103	Valitse soittolista painamalla : valikossa\nvoit muokata sitä, nimetä sen uudelleen,\nmuuttaa järjestystä tai poistaa sen.
-3001104	Valitse muokkaus ja sitten "Lisää". Voit\nlisätä pelin kappaleita, joissa on video,\ntai MP3-tiedostoja järjestelmän muistista.
+3001104	Valitse muokkaus ja sitten "Lisää". Voit\nlisätä pelin kappaleita, joissa on video,\ntai omia MP3-tiedostojasi.
 3001105	Oikeanpuoleisessa luettelossa muutat järjestystä ja\npoistat kappaleita. Kun "Käytetty" on 100 %, lisää\nei mahdu. Tila on yhteinen kaikille soittolistoille.
 3001106	Lisää kappaleita ja kuuntele! Voit sekoittaa ja toistaa\nuudelleen. Kun "Huone" on "ON", lista soi DIVA Roomissa.
 3001201	Katsottaisiinko video?\nValitse ja paina toistoa!
@@ -700,9 +700,9 @@ name	Suomi
 3002407	Editit EIVÄT tallennu itsestään! Tallenna ennen\nkuin lopetat, muuten kaikki katoaa! Muista!
 3002701	Aika kuvata! Siirrä hahmoja suuntanapeilla, käännä\noikealla sauvalla ja zoomaa vasemmalla.  vaihtaa\nhahmoa.
 3002702	Avaa valikko painamalla . Siellä valitset\nasennon, ilmeen ja muuta. Kun kaikki on valmista,\n ottaa kuvan. Suosikkiasetukset voi tallentaa!
-3002703	Kuva-asetuksissa vaihdat taustan. Se voi olla\npelin kuva tai tiedosto PlayStation®3:n muistista.
+3002703	Kuva-asetuksissa vaihdat taustan. Se voi olla\npelin kuva tai oma kuvasi "photos"-kansiosta.
 3002704	Kuvan koon pitää olla 256x256 - 1920x1080, enintään\n10 MB, muoto JPEG tai PNG. Progressiivinen JPEG ja\nlomitettu PNG eivät toimi. Pahoittelut!
-3002705	Kuvan lataamiseen tarvitaan vähintään 16\nMB vapaata tilaa PlayStation®3:lla, ok?
+3002705	Kuvan lataamiseen tarvitaan vähintään\n16 MB vapaata levytilaa, ok?
 3002706	Onko valikko hahmon edessä? Siirrä sitä painamalla  tai\npiilota se painamalla START.
 3100101	Tervetuloa rytmipeliin! Tässä perusteet! Valitse\nluettelosta kappale ja vaikeustaso. Kohdassa "Asu"\nvalitset hahmojen moduulit ja pelikentän skinin!
 3100103	Silitä hahmon päätä, niin sydänpallo kasvaa, mutta\nälä anna sen poksahtaa! Jos se poksahtaa tai\nkosket väärään paikkaan, hahmo suuttuu. Varovasti!
@@ -2036,7 +2036,7 @@ name	Suomi
 51000001	Värisuodin
 51000002	Näytä päiväys
 51000003	Kuvamuoto
-51000004	XMB (TM) -kuvat
+51000004	Omat kuvat (photos-kansio)
 51000005	2D-kuvat
 51000006	Palauta tausta
 51000007	JPEG (hyvä laatu)

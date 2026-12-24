@@ -458,7 +458,7 @@ name	Deutsch
 2000025	Toneinstellungen.
 2000026	Bildeinstellungen.
 2000027	Kalibriert das Timing der\n\nNoten im Rhythmusspiel.
-2000028	Installiert Spieldaten auf\n\nder PlayStation®3.
+2000028	Installiert die Spieldaten.
 2000030	Sicheren Bereich anpassen.
 2000031	Kalibrierung starten?
 2000032	Drei Symbole ziehen langsam über den Bildschirm.\n\nDrücke , wenn sie genau auf der Note liegen.
@@ -1782,7 +1782,7 @@ name	Deutsch
 3002407	Edits werden NICHT automatisch gespeichert! Speichere\nimmer, bevor du aufhörst, sonst ist alles weg. Nicht\nvergessen!
 3002701	Mach ein Fotoshooting mit deinen Figuren! Bewege sie mit\nden Richtungstasten, drehe sie mit dem rechten Stick und\nzoome mit dem linken.  wechselt die Figur.
 3002702	Mit  öffnest du das Menü für Pose, Mimik und mehr.\nWenn alles sitzt, machst du mit  das Foto. Deine\nArrangements kannst du auch speichern!
-3002703	In den Bildeinstellungen änderst du den Hintergrund: mit\nBildern aus dem Spiel oder deinen eigenen.
+3002703	In den Bildeinstellungen änderst du den Hintergrund: mit\nBildern aus dem Spiel oder deinen eigenen aus dem Ordner\n"photos".
 3002704	Bilder müssen 256x256 bis 1920x1080 groß sein, höchstens\n10MB haben und als JPEG oder PNG vorliegen. Progressive\nJPEGs und Interlaced-PNGs gehen leider nicht.
 3002705	Außerdem müssen mindestens 16MB frei sein, um ein Bild zu\nladen.
 3002706	Verdeckt das Menü die Figur? Mit  verschiebst du es,\nmit START blendest du es aus.

@@ -539,7 +539,7 @@ letters	ČčĎďĚěňŘřŠšťŮůŽž
 1800001	Zrušit instalaci?
 1800002	Instalace dokončena.
 1800003	Instalace se ruší. Čekejte.
-1800004	Probíhá instalace. Nevypínejte PlayStation®3.
+1800004	Probíhá instalace. Nevypínejte hru.
 1800005	Zbývá asi %d min...
 1800006	Zbývá asi %d s...
 1800007	Hru se nepodařilo nainstalovat.
@@ -570,7 +570,7 @@ letters	ČčĎďĚěňŘřŠšťŮůŽž
 2000025	Nastavení zvuku.
 2000026	Nastavení obrazu.
 2000027	Upraví, kdy se noty v\n\nrytmické hře trefují.
-2000028	Nainstaluje data hry\n\nna PlayStation®3.
+2000028	Nainstaluje data hry.
 2000030	Nastaví bezpečnou oblast.
 2000031	Spustit kalibraci?
 2000032	Obrazovkou pomalu proplují tři noty.\n\nStiskněte , až každá dorazí do cíle.
@@ -643,7 +643,7 @@ letters	ČčĎďĚěňŘřŠšťŮůŽž
 3001101	Pustíme si hudbu? Vyberte skladbu a spusťte ji!
 3001102	Seznam je jako vaše vlastní album.\nVyberte "Nový seznam" a objeví se vlevo.
 3001103	Tlačítkem  vyberte seznam: v menu ho můžete\nupravit, přejmenovat, přesunout nebo smazat.
-3001104	Zvolte úpravy a pak "Přidat". Přidat lze skladbu,\nkterá má ve hře klip, nebo MP3 z úložiště systému.
+3001104	Zvolte úpravy a pak "Přidat". Přidat lze skladbu,\nkterá má ve hře klip, nebo vlastní MP3.
 3001105	V seznamu vpravo měníte pořadí a mažete\nskladby. Když "Zaplněno" dosáhne 100 %, víc\nuž se nevejde. Místo sdílejí všechny seznamy.
 3001106	Přidejte skladby a poslouchejte! Můžete\nhrát náhodně i dokola. Když dáte "Pokoj"\nna "ON", seznam bude hrát v DIVA Room.
 3001201	Chcete se podívat na klip?\nVyberte ho a spusťte!
@@ -701,9 +701,9 @@ letters	ČčĎďĚěňŘřŠšťŮůŽž
 3002407	Edity se NEUKLÁDAJÍ samy! Uložte je, než\nskončíte, jinak je vše pryč! Nezapomeňte!
 3002701	Jde se fotit! Postavy posunete směrovými tlačítky,\notočíte pravou páčkou a zoom je na levé.  mění postavu.
 3002702	Stiskem  otevřete menu. Tam vyberete pózu,\nvýraz a další. Až bude vše hotové,  vyfotí.\nOblíbené nastavení si můžete uložit!
-3002703	V nastavení obrázku změníte pozadí. Může to být\nobrázek ze hry nebo soubor z úložiště PlayStation®3.
+3002703	V nastavení obrázku změníte pozadí. Může to být\nobrázek ze hry nebo vlastní ze složky "photos".
 3002704	Obrázek musí mít 256x256 až 1920x1080, nejvýš\n10 MB, formát JPEG nebo PNG. Progresivní JPEG\na prokládané PNG nefungují. Omlouváme se!
-3002705	K načtení obrázku je na PlayStation®3\npotřeba aspoň 16 MB volného místa, ano?
+3002705	K načtení obrázku je na disku\npotřeba aspoň 16 MB volného místa, ano?
 3002706	Zakrývá nabídka postavu? Posuňte ji tlačítkem , nebo ji\nskryjte tlačítkem START.
 3100101	Vítejte v rytmické hře! Tady jsou základy! Vyberte\nze seznamu skladbu a obtížnost. Pod "Vzhled"\nzvolíte moduly postav a skin hrací plochy!
 3100103	Hlaďte postavu po hlavě a balónek ve tvaru srdce\nporoste, ale nenechte ho prasknout! Když praskne nebo\nsáhnete jinam, než máte, postava se naštve. Pozor!
@@ -2037,7 +2037,7 @@ letters	ČčĎďĚěňŘřŠšťŮůŽž
 51000001	Barevný filtr
 51000002	Datum
 51000003	Formát obrázku
-51000004	Fotky XMB (TM)
+51000004	Moje obrázky (složka photos)
 51000005	2D obrázky
 51000006	Obnovit pozadí
 51000007	JPEG vysoká kvalita
