@@ -2749,6 +2749,22 @@ button.mini look1	Mira
 button.mini look2	allà...!
 button.mini next	Continua
 button.mini sync	Sincronia
+button.Live Tracks	Concerts
+button.REPEAT	REPETEIX
+button.SHUFFLE	ALEATORI
+button.START	COMENÇA
+button.Menu	Menú
+button.SHUTTER	FOTO
+button.Playlist	Llista
+button.Edit	Edita
+button.Change Name	Canvia el nom
+button.Reorder	Ordre
+button.Delete	Esborra
+button.Pose Setup	Tria la postura
+button.Load Arrangement	Carrega la composició
+button.Save Arrangement	Desa la composició
+button.Edit Arrangement	Edita la composició
+button.Image Setup	Ajustos d'imatge
 module.2.name	Cel profund
 module.3.name	Papallona violeta
 module.5.name	Noia de laboratori

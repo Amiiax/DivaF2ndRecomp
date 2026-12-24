@@ -2761,6 +2761,22 @@ button.mini look1	참,
 button.mini look2	참...!
 button.mini next	계속
 button.mini sync	싱크로율
+button.Live Tracks	라이브 곡
+button.REPEAT	반복
+button.SHUFFLE	셔플
+button.START	시작
+button.Menu	메뉴
+button.SHUTTER	촬영
+button.Playlist	재생 목록
+button.Edit	편집
+button.Change Name	이름 변경
+button.Reorder	순서
+button.Delete	삭제
+button.Pose Setup	포즈 설정
+button.Load Arrangement	배치 불러오기
+button.Save Arrangement	배치 저장
+button.Edit Arrangement	배치 편집
+button.Image Setup	이미지 설정
 module.0.name	하츠네 미쿠 오리지널
 module.1.name	하츠네 미쿠 어펜드
 module.2.name	딥 스카이

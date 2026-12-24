@@ -2749,6 +2749,22 @@ button.mini look1	Se
 button.mini look2	der...!
 button.mini next	Fortsett
 button.mini sync	Synk
+button.Live Tracks	Konserter
+button.REPEAT	GJENTA
+button.SHUFFLE	BLAND
+button.START	START
+button.Menu	Meny
+button.SHUTTER	FOTO
+button.Playlist	Liste
+button.Edit	Endre
+button.Change Name	Gi nytt navn
+button.Reorder	Rekkefølge
+button.Delete	Slett
+button.Pose Setup	Velg positur
+button.Load Arrangement	Last inn oppstilling
+button.Save Arrangement	Lagre oppstilling
+button.Edit Arrangement	Endre oppstilling
+button.Image Setup	Bildeinnstillinger
 module.2.name	Dyp himmel
 module.3.name	Fiolett sommerfugl
 module.5.name	Labjente

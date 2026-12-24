@@ -2760,6 +2760,22 @@ button.mini look1	Дивись
 button.mini look2	туди...!
 button.mini next	Далі
 button.mini sync	Синхрон
+button.Live Tracks	Концерти
+button.REPEAT	ПОВТОР
+button.SHUFFLE	ВИПАДКОВО
+button.START	ПОЧАТИ
+button.Menu	Меню
+button.SHUTTER	ФОТО
+button.Playlist	Плейлист
+button.Edit	Змінити
+button.Change Name	Перейменувати
+button.Reorder	Порядок
+button.Delete	Видалити
+button.Pose Setup	Обрати позу
+button.Load Arrangement	Завантажити композицію
+button.Save Arrangement	Зберегти композицію
+button.Edit Arrangement	Змінити композицію
+button.Image Setup	Налаштування зображення
 module.2.name	Глибоке небо
 module.3.name	Фіолетовий метелик
 module.5.name	Лаборантка

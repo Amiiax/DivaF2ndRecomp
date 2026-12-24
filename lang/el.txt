@@ -2759,6 +2759,22 @@ button.mini look1	Κοίτα
 button.mini look2	εκεί...!
 button.mini next	Συνέχεια
 button.mini sync	Συγχρονισμός
+button.Live Tracks	Συναυλίες
+button.REPEAT	ΞΑΝΑ
+button.SHUFFLE	ΤΥΧΑΙΑ
+button.START	ΕΝΑΡΞΗ
+button.Menu	Μενού
+button.SHUTTER	ΦΩΤΟ
+button.Playlist	Λίστα
+button.Edit	Αλλαγή
+button.Change Name	Μετονομασία
+button.Reorder	Σειρά
+button.Delete	Διαγραφή
+button.Pose Setup	Διάλεξε πόζα
+button.Load Arrangement	Φόρτωση σύνθεσης
+button.Save Arrangement	Αποθήκευση σύνθεσης
+button.Edit Arrangement	Αλλαγή σύνθεσης
+button.Image Setup	Ρυθμίσεις εικόνας
 module.2.name	Βαθύς ουρανός
 module.3.name	Μοβ πεταλούδα
 module.5.name	Κορίτσι του εργαστηρίου

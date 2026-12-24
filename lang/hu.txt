@@ -2760,6 +2760,22 @@ button.mini look1	Nézz
 button.mini look2	oda...!
 button.mini next	Tovább
 button.mini sync	Szinkron
+button.Live Tracks	Koncertek
+button.REPEAT	ISMÉTLÉS
+button.SHUFFLE	KEVERÉS
+button.START	INDÍTÁS
+button.Menu	Menü
+button.SHUTTER	FOTÓ
+button.Playlist	Lista
+button.Edit	Szerk.
+button.Change Name	Átnevezés
+button.Reorder	Sorrend
+button.Delete	Törlés
+button.Pose Setup	Póz választása
+button.Load Arrangement	Beállítás betöltése
+button.Save Arrangement	Beállítás mentése
+button.Edit Arrangement	Beállítás szerkesztése
+button.Image Setup	Képbeállítások
 module.2.name	Mély ég
 module.3.name	Lila pillangó
 module.5.name	Laborlány

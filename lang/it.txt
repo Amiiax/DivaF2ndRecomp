@@ -3133,6 +3133,22 @@ button.mini look1	Guarda
 button.mini look2	là...!
 button.mini next	Continua
 button.mini sync	Sincronia
+button.Live Tracks	Concerti
+button.REPEAT	RIPETI
+button.SHUFFLE	CASUALE
+button.START	INIZIA
+button.Menu	Menu
+button.SHUTTER	FOTO
+button.Playlist	Playlist
+button.Edit	Modifica
+button.Change Name	Rinomina
+button.Reorder	Riordina
+button.Delete	Elimina
+button.Pose Setup	Scegli posa
+button.Load Arrangement	Carica composizione
+button.Save Arrangement	Salva composizione
+button.Edit Arrangement	Modifica composizione
+button.Image Setup	Impostazioni immagine
 room.18032	Cyberpod (Miku)
 room.18090	Cyberpod (Rin)
 room.18147	Cyberpod (Len)

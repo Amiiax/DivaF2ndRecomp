@@ -2760,6 +2760,22 @@ button.mini look1	Patrz
 button.mini look2	tam...!
 button.mini next	Dalej
 button.mini sync	Synchro
+button.Live Tracks	Koncerty
+button.REPEAT	POWTÓRZ
+button.SHUFFLE	LOSOWO
+button.START	START
+button.Menu	Menu
+button.SHUTTER	ZDJĘCIE
+button.Playlist	Playlista
+button.Edit	Edytuj
+button.Change Name	Zmień nazwę
+button.Reorder	Kolejność
+button.Delete	Usuń
+button.Pose Setup	Wybierz pozę
+button.Load Arrangement	Wczytaj układ
+button.Save Arrangement	Zapisz układ
+button.Edit Arrangement	Edytuj układ
+button.Image Setup	Ustawienia obrazu
 module.2.name	Głębokie niebo
 module.3.name	Fioletowy motyl
 module.5.name	Laborantka

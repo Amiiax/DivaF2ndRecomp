@@ -835,6 +835,8 @@ extern "C" void diva_mods_init(const char* root, const char* rom)
             { "spr_sel_record.farc", translate_buttons },
             { "spr_edit_cmn.farc", translate_buttons },  /* Edit mode */
             { "spr_edit_menu.farc", translate_buttons },
+            { "spr_gam_gadget02vr.farc", translate_buttons }, /* Live Studio */
+            { "spr_vr_win.farc", translate_buttons },         /* Photo Studio */
             { "spr_gam_mini01.farc", translate_buttons },     /* the two mini-games of the DIVA Room */
             { "spr_gam_mini01rule.farc", translate_buttons },
             { "spr_gam_mini02.farc", translate_buttons },

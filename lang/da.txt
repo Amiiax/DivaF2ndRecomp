@@ -2749,6 +2749,22 @@ button.mini look1	Se
 button.mini look2	der...!
 button.mini next	Fortsæt
 button.mini sync	Synk
+button.Live Tracks	Koncerter
+button.REPEAT	GENTAG
+button.SHUFFLE	BLAND
+button.START	START
+button.Menu	Menu
+button.SHUTTER	FOTO
+button.Playlist	Liste
+button.Edit	Ret
+button.Change Name	Omdøb
+button.Reorder	Rækkefølge
+button.Delete	Slet
+button.Pose Setup	Vælg positur
+button.Load Arrangement	Indlæs opstilling
+button.Save Arrangement	Gem opstilling
+button.Edit Arrangement	Ret opstilling
+button.Image Setup	Billedindstillinger
 module.2.name	Dyb himmel
 module.3.name	Violet sommerfugl
 module.5.name	Laboratoriepige

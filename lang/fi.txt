@@ -2759,6 +2759,22 @@ button.mini look1	Katso
 button.mini look2	tuonne...!
 button.mini next	Jatka
 button.mini sync	Synkka
+button.Live Tracks	Keikat
+button.REPEAT	TOISTA
+button.SHUFFLE	SEKOITA
+button.START	ALOITA
+button.Menu	Valikko
+button.SHUTTER	KUVA
+button.Playlist	Lista
+button.Edit	Muokkaa
+button.Change Name	Nimeä uudelleen
+button.Reorder	Järjestys
+button.Delete	Poista
+button.Pose Setup	Valitse asento
+button.Load Arrangement	Lataa asetelma
+button.Save Arrangement	Tallenna asetelma
+button.Edit Arrangement	Muokkaa asetelmaa
+button.Image Setup	Kuva-asetukset
 module.2.name	Syvä taivas
 module.3.name	Violetti perhonen
 module.5.name	Laboratoriotyttö

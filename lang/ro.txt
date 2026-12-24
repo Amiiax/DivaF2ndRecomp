@@ -2751,6 +2751,22 @@ button.mini look1	Uite
 button.mini look2	acolo...!
 button.mini next	Continuă
 button.mini sync	Sincron
+button.Live Tracks	Concerte
+button.REPEAT	REPETĂ
+button.SHUFFLE	ALEATORIU
+button.START	START
+button.Menu	Meniu
+button.SHUTTER	FOTO
+button.Playlist	Playlist
+button.Edit	Editare
+button.Change Name	Redenumește
+button.Reorder	Ordine
+button.Delete	Șterge
+button.Pose Setup	Alege poza
+button.Load Arrangement	Încarcă aranjamentul
+button.Save Arrangement	Salvează aranjamentul
+button.Edit Arrangement	Editează aranjamentul
+button.Image Setup	Setările imaginii
 module.2.name	Cer adânc
 module.3.name	Fluture violet
 module.5.name	Fata din laborator

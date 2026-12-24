@@ -2760,6 +2760,22 @@ button.mini look1	Nhìn
 button.mini look2	kìa...!
 button.mini next	Tiếp
 button.mini sync	Đồng điệu
+button.Live Tracks	Nhạc live
+button.REPEAT	LẶP LẠI
+button.SHUFFLE	NGẪU NHIÊN
+button.START	BẮT ĐẦU
+button.Menu	Menu
+button.SHUTTER	CHỤP
+button.Playlist	Playlist
+button.Edit	Sửa
+button.Change Name	Đổi tên
+button.Reorder	Thứ tự
+button.Delete	Xóa
+button.Pose Setup	Chọn tư thế
+button.Load Arrangement	Tải bố cục
+button.Save Arrangement	Lưu bố cục
+button.Edit Arrangement	Sửa bố cục
+button.Image Setup	Cài đặt hình ảnh
 module.2.name	Trời thẳm
 module.3.name	Bướm tím
 module.5.name	Cô gái phòng lab

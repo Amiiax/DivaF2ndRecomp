@@ -2758,6 +2758,22 @@ button.mini look1	あっち
 button.mini look2	むいて...!
 button.mini next	次へ
 button.mini sync	シンクロ率
+button.Live Tracks	ライブ曲
+button.REPEAT	リピート
+button.SHUFFLE	シャッフル
+button.START	スタート
+button.Menu	メニュー
+button.SHUTTER	撮影
+button.Playlist	リスト
+button.Edit	編集
+button.Change Name	名前を変更
+button.Reorder	並べ替え
+button.Delete	削除
+button.Pose Setup	ポーズ設定
+button.Load Arrangement	配置をロード
+button.Save Arrangement	配置をセーブ
+button.Edit Arrangement	配置を編集
+button.Image Setup	画像設定
 module.0.name	初音ミク オリジナル
 module.1.name	初音ミク アペンド
 module.2.name	ディープスカイ

@@ -2751,6 +2751,22 @@ button.mini look1	Bak,
 button.mini look2	orada...!
 button.mini next	Devam
 button.mini sync	Senkron
+button.Live Tracks	Konserler
+button.REPEAT	TEKRAR
+button.SHUFFLE	KARIŞIK
+button.START	BAŞLAT
+button.Menu	Menü
+button.SHUTTER	FOTO
+button.Playlist	Liste
+button.Edit	Düzenle
+button.Change Name	Adını Değiştir
+button.Reorder	Sıra
+button.Delete	Sil
+button.Pose Setup	Poz Seç
+button.Load Arrangement	Düzeni Yükle
+button.Save Arrangement	Düzeni Kaydet
+button.Edit Arrangement	Düzeni Değiştir
+button.Image Setup	Görüntü Ayarları
 module.2.name	Derin Gökyüzü
 module.3.name	Mor Kelebek
 module.5.name	Laboratuvar Kızı

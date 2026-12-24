@@ -3121,6 +3121,22 @@ button.mini look1	Schau
 button.mini look2	mal...!
 button.mini next	Weiter
 button.mini sync	Synchro
+button.Live Tracks	Live-Songs
+button.REPEAT	SCHLEIFE
+button.SHUFFLE	ZUFALL
+button.START	START
+button.Menu	Menü
+button.SHUTTER	FOTO
+button.Playlist	Playlist
+button.Edit	Ändern
+button.Change Name	Umbenennen
+button.Reorder	Verschieben
+button.Delete	Löschen
+button.Pose Setup	Pose wählen
+button.Load Arrangement	Anordnung laden
+button.Save Arrangement	Anordnung speichern
+button.Edit Arrangement	Anordnung bearbeiten
+button.Image Setup	Bildeinstellungen
 room.18032	Cyberpod (Miku)
 room.18090	Cyberpod (Rin)
 room.18147	Cyberpod (Len)

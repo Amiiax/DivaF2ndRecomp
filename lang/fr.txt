@@ -877,10 +877,10 @@ letters	Œœ
 3002505	Pendant le concert, restez près de l'endroit choisi. Si\nvous vous éloignez trop, revenez cadrer le marqueur.\nEt n'oubliez pas les photos, avec la touche R !
 3002506	Avec un Edit, ni décor ni notes à l'écran, mais les\nposes du personnage, les jeux de lumière et le reste\nsont bien là !
 3002601	Place à la séance photo ! Faites glisser les personnages\ndu doigt ou avec les touches directionnelles. Les sticks\nservent à zoomer et à tourner, la touche L à changer de\npersonnage.
-3002602	Pose, expression, regard... Tout est dans « Réglage de la\npose ». Quand c'est parfait, appuyez sur R : souriez !\nVos mises en scène préférées se sauvegardent aussi.
+3002602	Pose, expression, regard... Tout est dans « Choisir la\npose ». Quand c'est parfait, appuyez sur R : souriez !\nVos mises en scène préférées se sauvegardent aussi.
 3002603	Le menu cache le personnage ? Appuyez sur  pour le\ndéplacer, ou sur START pour le faire disparaître.
 3002701	Place à la séance photo ! Les touches directionnelles\ndéplacent les personnages, le stick droit les tourne et\nle stick gauche zoome. Pour changer de personnage,\nappuyez sur .
-3002702	 ouvre le menu. Pose, expression, regard... Tout est\ndans « Réglage de la pose ». Quand c'est parfait, appuyez\nsur  : souriez ! Vos mises en scène préférées se\nsauvegardent aussi.
+3002702	 ouvre le menu. Pose, expression, regard... Tout est\ndans « Choisir la pose ». Quand c'est parfait, appuyez\nsur  : souriez ! Vos mises en scène préférées se\nsauvegardent aussi.
 3002703	« Réglages de l'image » change le fond. Prenez une image\ndu jeu, ou l'une de celles enregistrées sur votre\nPlayStation®3.
 3002704	Il faut des images JPEG ou PNG de 256x256 à 1920x1080,\nde 10 Mo au maximum. Les JPEG progressifs et les PNG\nentrelacés ne passent pas, désolé !
 3002705	Dernier détail : gardez au moins 16 Mo d'espace libre sur\nvotre PlayStation®3, sinon l'image ne se chargera pas.
@@ -3626,6 +3626,22 @@ button.mini look1	Regarde
 button.mini look2	là...!
 button.mini next	Continuer
 button.mini sync	Synchro
+button.Live Tracks	Concerts
+button.REPEAT	RÉPÉTER
+button.SHUFFLE	ALÉATOIRE
+button.START	LANCER
+button.Menu	Menu
+button.SHUTTER	PHOTO
+button.Playlist	Playlist
+button.Edit	Éditer
+button.Change Name	Renommer
+button.Reorder	Réorganiser
+button.Delete	Supprimer
+button.Pose Setup	Choisir la pose
+button.Load Arrangement	Charger la disposition
+button.Save Arrangement	Sauvegarder la disposition
+button.Edit Arrangement	Modifier la disposition
+button.Image Setup	Réglages de l'image
 room.18032	Cyberpod (Miku)
 room.18090	Cyberpod (Rin)
 room.18147	Cyberpod (Len)

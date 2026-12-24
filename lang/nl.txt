@@ -699,8 +699,8 @@ name	Nederlands
 3002406	Met "Muziekgegevens importeren" neem je de noten over\nuit een andere Edit die je hebt gedownload.
 3002407	Edits worden NIET automatisch opgeslagen! Sla dus op\nvoordat je stopt, anders ben je alles kwijt!\nNiet vergeten!
 3002701	Een fotoshoot met je personages! Beweeg ze met de\nrichtingsknoppen, draai met de rechter stick en zoom met\nde linker stick. Met \nwissel je van personage.
-3002702	Druk op  voor het menu. Bij "Pose" kies je de pose, de\nuitdrukking en meer. Staat alles goed, maak dan met \neen foto. Je favoriete opstellingen kun je\nook bewaren!
-3002703	Kies "Afbeelding" voor een andere achtergrond. Neem een\nafbeelding uit het spel of een bestand dat op\nhet PlayStation®3-systeem\nstaat.
+3002702	Druk op  voor het menu. Bij "Pose kiezen" vind je de\npose, uitdrukking en meer. Staat alles goed, maak dan\nmet  een foto. Je favoriete opstellingen kun je\nook bewaren!
+3002703	Kies "Beeldinstellingen" voor een andere achtergrond.\nNeem een afbeelding uit het spel of een bestand dat\nop het PlayStation®3-systeem staat.
 3002704	Afbeeldingen moeten tussen 256x256 en 1920x1080 zijn,\nhoogstens 10 MB, in JPEG of PNG. Progressive JPEG en\ninterlaced PNG werken niet.\nSorry!
 3002705	Om een afbeelding te laden, moet er minstens 16 MB vrij\nzijn op het PlayStation®3-systeem,\noké?
 3002706	Zit het menu voor je personage? Verplaats het met  of\nverberg het met START.
@@ -2758,6 +2758,22 @@ button.mini look1	Kijk
 button.mini look2	daar...!
 button.mini next	Verder
 button.mini sync	Synchroon
+button.Live Tracks	Concerten
+button.REPEAT	HERHAAL
+button.SHUFFLE	SHUFFLE
+button.START	START
+button.Menu	Menu
+button.SHUTTER	FOTO
+button.Playlist	Afspeellijst
+button.Edit	Bewerk
+button.Change Name	Naam wijzigen
+button.Reorder	Verplaatsen
+button.Delete	Wissen
+button.Pose Setup	Pose kiezen
+button.Load Arrangement	Opstelling laden
+button.Save Arrangement	Opstelling opslaan
+button.Edit Arrangement	Opstelling bewerken
+button.Image Setup	Beeldinstellingen
 module.2.name	Diepe hemel
 module.3.name	Paarse vlinder
 module.5.name	Labmeisje

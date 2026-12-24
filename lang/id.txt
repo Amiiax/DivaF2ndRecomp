@@ -2759,6 +2759,22 @@ button.mini look1	Lihat
 button.mini look2	sana...!
 button.mini next	Lanjut
 button.mini sync	Sinkron
+button.Live Tracks	Lagu Live
+button.REPEAT	ULANGI
+button.SHUFFLE	ACAK
+button.START	MULAI
+button.Menu	Menu
+button.SHUTTER	FOTO
+button.Playlist	Playlist
+button.Edit	Edit
+button.Change Name	Ganti Nama
+button.Reorder	Urutan
+button.Delete	Hapus
+button.Pose Setup	Pilih Pose
+button.Load Arrangement	Muat Susunan
+button.Save Arrangement	Simpan Susunan
+button.Edit Arrangement	Edit Susunan
+button.Image Setup	Pengaturan Gambar
 module.2.name	Langit Dalam
 module.3.name	Kupu-Kupu Ungu
 module.5.name	Gadis Laboratorium

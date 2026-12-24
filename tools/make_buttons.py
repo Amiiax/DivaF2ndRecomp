@@ -128,6 +128,38 @@ SHEETS = {
         (1882, 86, 154, 20, 2, 17, "Challenge Items"),
         (1986, 50, 48, 20, 1, 16, "Plays"),
     ],
+    ("spr_gam_gadget02vr", 1, 512, 255, ""): [        # Live Studio
+        (594, 382, 104, 22, 2, 20, "CUSTOMIZE"),
+        (594, 478, 62, 20, 2, 17, "REPEAT"),
+        (514, 478, 74, 20, 2, 17, "SHUFFLE"),
+        (186, 478, 78, 26, 2, 23, "START"),
+        (2, 478, 178, 26, 3, 22, "Live Tracks"),
+        (838, 478, 122, 30, 3, 22, "Playlist"),
+        (698, 478, 136, 32, 3, 21, "Customize"),
+    ],
+    ("spr_gam_gadget02vr", 1, 512, 62, ""): [         # its tabs when they are not chosen
+        (294, 382, 174, 24, 1, 20, "Live Tracks"),
+        (474, 382, 116, 24, 1, 20, "Playlist"),
+    ],
+    ("spr_gam_gadget02vr", 2, 512, 255, ""): [        # what to do with a playlist
+        (174, 470, 112, 32, 3, 21, "Reorder"),
+        (410, 402, 92, 36, 3, 21, "Delete"),
+        (290, 466, 60, 32, 3, 21, "Edit"),
+        (2, 470, 168, 36, 3, 21, "Change Name"),
+    ],
+    ("spr_vr_win", 3, 256, 255, ""): [            # Photo Studio
+        (190, 174, 172, 28, 2, 20, "Image Setup"),
+        (158, 214, 72, 20, 1, 18, "Menu"),
+    ],
+    ("spr_vr_win", 2, 512, 255, ""): [
+        (234, 474, 158, 24, 2, 20, "Pose Setup"),
+        (2, 474, 228, 24, 2, 20, "Load Arrangement"),
+        (238, 442, 222, 26, 2, 20, "Edit Arrangement"),
+        (2, 442, 232, 26, 2, 20, "Save Arrangement"),
+    ],
+    ("spr_vr_win", 2, 512, (16, 195, 206), ""): [
+        (398, 474, 82, 20, 1, 17, "SHUTTER"),
+    ],
     ("spr_cmn_info", 2, 512, 0, "left"): [
         (2, 114, 228, 30, 1, 28, "Unlockables"),
         (322, 2, 160, 30, 1, 28, "Network"),
@@ -428,7 +460,7 @@ def main():
                     data += px[::-1].round().astype(np.uint8).tobytes()
                     continue
                 b = np.frombuffer(dxt5(px[::-1]), np.uint8).reshape(-1, 16).copy()
-                r, g, l = ink if ink == ORANGE else (ink,) * 3      # one colour
+                r, g, l = ink if isinstance(ink, tuple) else (ink,) * 3      # one colour
                 b[:, 8:12] = np.frombuffer(struct.pack("<H", r >> 3 << 11 | g >> 2 << 5 | l >> 3) * 2, np.uint8)
                 b[:, 12:16] = 0
                 by = height // 4 - (y - 2) // 4 - H // 4
@@ -519,7 +551,7 @@ def main():
             c = list(langs).index(lang)
             row, last = row + (c <= last), c
             m = Image.fromarray(a.astype(np.uint8))
-            sheet.paste(ink if ink == ORANGE else (ink,) * 3, (c * 330 + 4, row * 40 + 2), m)
+            sheet.paste(ink if isinstance(ink, tuple) else (ink,) * 3, (c * 330 + 4, row * 40 + 2), m)
         sheet.save(sys.argv[-1])
     out = ROOT / "lang" / "buttons.bin"
     out.write_bytes(b"TBFR" + struct.pack(">I", len(data)) + zlib.compress(data, 9))

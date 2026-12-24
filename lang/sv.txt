@@ -2749,6 +2749,22 @@ button.mini look1	Titta
 button.mini look2	där...!
 button.mini next	Fortsätt
 button.mini sync	Synk
+button.Live Tracks	Konserter
+button.REPEAT	REPETERA
+button.SHUFFLE	BLANDA
+button.START	STARTA
+button.Menu	Meny
+button.SHUTTER	FOTO
+button.Playlist	Spellista
+button.Edit	Ändra
+button.Change Name	Byt namn
+button.Reorder	Ordning
+button.Delete	Ta bort
+button.Pose Setup	Välj pose
+button.Load Arrangement	Ladda uppställning
+button.Save Arrangement	Spara uppställning
+button.Edit Arrangement	Ändra uppställning
+button.Image Setup	Bildinställningar
 module.2.name	Djup himmel
 module.3.name	Violett fjäril
 module.5.name	Labbtjej
