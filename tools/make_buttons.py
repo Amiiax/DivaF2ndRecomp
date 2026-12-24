@@ -268,7 +268,12 @@ TITLE = [
 TITLE_STYLE = {
     "start": ((230, 244, 245, 220), (71, 184, 192, 250), 2, 230, 3), "halo": ((55, 188, 193, 35), (167, 233, 236, 46), 3, 60, 12),
     "on": ((255, 255, 255, 255), (68, 207, 211, 255), 2.6, 50, 12), "off": ((74, 94, 99, 255), (255, 255, 255, 102), 3, 0, 1),
+    "demo": ((255, 255, 255, 255), (28, 32, 46, 110), 1.5, 90, 2),
 }
+# ... during the demo (spr_adv_demo, texture 0, 512 x 128): the word stands on a stroke with two dashes
+DEMO = (2, 2, 312, 34, 6, 0, 260, 34, 4, 18, "demo", "PRESS START BUTTON")
+STROKE = [[(0, 20.5), (200, 20), (272, 23.5), (271, 28), (0, 28)], [(278, 24), (281, 24), (279, 28), (276, 28)],
+          [(284, 24), (287, 24), (285, 28), (282, 28)], [(291, 24.5), (301, 25), (300, 28), (289, 28)], [(304, 26), (306, 26), (305, 28), (303, 28)]]
 
 # Words on a flat colour, in textures of format 11: the colour is drawn again with the word on it.
 # Colours: Y, Cb, Cr, alpha.
@@ -542,6 +547,11 @@ def title(text, w, h, x, y, tw, th, top, foot, style, font):
     t = alpha(text, tw, th, top, foot, font, "")[2:, 2:] / 255
     t = t[:H - y - 2, :W - x - 2]
     a[y + 2:y + 2 + t.shape[0], x + 2:x + 2 + t.shape[1]] = t
+    if style == "demo":
+        s = Image.new("L", (W * SS, H * SS))
+        for p in STROKE:
+            ImageDraw.Draw(s).polygon([((i + 2) * SS, (j + 2) * SS) for i, j in p], 255)
+        a = np.maximum(a, np.asarray(s.resize((W, H), Image.BOX), np.float32) / 255)
     ring = [(width * r * np.sin(k * np.pi / 12), width * r * np.cos(k * np.pi / 12)) for k in range(24) for r in (0.5, 1)]
     edge = np.maximum(a, np.max([np.roll(a, (round(i), round(j)), (0, 1)) for i, j in ring], 0))
     soft = np.asarray(Image.fromarray((edge * 255).astype(np.uint8)).filter(ImageFilter.GaussianBlur(blur)), np.float32) / 255
@@ -706,10 +716,11 @@ def main():
                 px = px[y0 - y + 2:, x0 - x + 2:]
                 data += two_channels(key, 0, 1024, x0, y0, px[:px.shape[0] // 8 * 8, :px.shape[1] // 8 * 8], 1)
                 n += 1
-        for x, y, w, h, tx, ty, tw, th, top, low, style, word in TITLE:
+        for x, y, w, h, tx, ty, tw, th, top, low, style, word in TITLE + [DEMO]:
             if words.get(word):
                 W, H, b = title(words[word], w, h, tx, ty, tw, th, top, low, style, font)
-                data += struct.pack(">32s5I", f"{lang}:spr_adv_cmn.spr".encode(), 1, (x - 2) // 4, (2048 - y + 2 - H) // 4, W // 4, H // 4) + b
+                data += struct.pack(">32s5I", f"{lang}:spr_adv_{'demo' if style == 'demo' else 'cmn'}.spr".encode(), int(style != "demo"),
+                                    (x - 2) // 4, ((128 if style == "demo" else 2048) - y + 2 - H) // 4, W // 4, H // 4) + b
                 n += 1
         if words.get("card"):
             runs = {}

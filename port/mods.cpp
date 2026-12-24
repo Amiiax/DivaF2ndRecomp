@@ -867,6 +867,7 @@ extern "C" void diva_mods_init(const char* root, const char* rom)
             { "gm_customize_item_tbl.farc", translate_names },
             { "gm_customize_skin_tbl.farc", translate_names },
             { "spr_adv_cmn.farc", translate_buttons },   /* title screen */
+            { "spr_adv_demo.farc", translate_buttons },  /* ... during the demo */
             { "spr_gam_win.farc", translate_buttons },   /* Yes / No */
             { "spr_shop_cmn.farc", translate_buttons },
             { "spr_sel_shopsw.farc", translate_buttons },
