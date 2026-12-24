@@ -4806,3 +4806,7 @@ dlc.Blue Moon	Lune bleue
 dlc.Rin & Len (Buddies)	Rin et Len (complices)
 dlc.Butterfly & Blossom (SLV)	Papillon et fleur (argent)
 dlc.Chinese Debut	Débuts en Chine
+button.PRESS START BUTTON	APPUYEZ SUR START
+button.LOAD GAME	CHARGER LA PARTIE
+button.NEW GAME	NOUVELLE PARTIE
+button.IMPORT	IMPORTER

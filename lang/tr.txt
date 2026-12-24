@@ -4249,3 +4249,7 @@ dlc.Blue Moon	Mavi Ay
 dlc.Rin & Len (Buddies)	Rin ve Len (Kankalar)
 dlc.Butterfly & Blossom (SLV)	Kelebek ve Çiçek (Gümüş)
 dlc.Chinese Debut	Çin'de İlk Sahne
+button.PRESS START BUTTON	START'A BAS
+button.LOAD GAME	OYUNU YÜKLE
+button.NEW GAME	YENİ OYUN
+button.IMPORT	AKTAR

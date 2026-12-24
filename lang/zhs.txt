@@ -4316,3 +4316,7 @@ dlc.Blue Moon	蓝月
 dlc.Rin & Len (Buddies)	铃与连（好伙伴）
 dlc.Butterfly & Blossom (SLV)	蝶与花（银）
 dlc.Chinese Debut	中国风初登场
+button.PRESS START BUTTON	请按START
+button.LOAD GAME	读取进度
+button.NEW GAME	新游戏
+button.IMPORT	导入

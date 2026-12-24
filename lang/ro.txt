@@ -4247,3 +4247,7 @@ dlc.Blue Moon	Luna albastră
 dlc.Rin & Len (Buddies)	Rin și Len (prieteni)
 dlc.Butterfly & Blossom (SLV)	Fluture și floare (argint)
 dlc.Chinese Debut	Debut în China
+button.PRESS START BUTTON	APASĂ START
+button.LOAD GAME	ÎNCARCĂ JOCUL
+button.NEW GAME	JOC NOU
+button.IMPORT	IMPORTĂ

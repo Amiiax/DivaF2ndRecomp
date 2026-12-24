@@ -4243,3 +4243,7 @@ dlc.Blue Moon	Lluna blava
 dlc.Rin & Len (Buddies)	Rin i Len (companys)
 dlc.Butterfly & Blossom (SLV)	Papallona i flor (plata)
 dlc.Chinese Debut	Debut a la Xina
+button.PRESS START BUTTON	PREM START
+button.LOAD GAME	CARREGA PARTIDA
+button.NEW GAME	PARTIDA NOVA
+button.IMPORT	IMPORTA

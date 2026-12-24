@@ -4311,3 +4311,7 @@ dlc.Blue Moon	Luna blu
 dlc.Rin & Len (Buddies)	Rin e Len (amiconi)
 dlc.Butterfly & Blossom (SLV)	Farfalla e fiore (argento)
 dlc.Chinese Debut	Debutto in Cina
+button.PRESS START BUTTON	PREMI START
+button.LOAD GAME	CARICA PARTITA
+button.NEW GAME	NUOVA PARTITA
+button.IMPORT	IMPORTA

@@ -4261,3 +4261,7 @@ dlc.Blue Moon	Kék hold
 dlc.Rin & Len (Buddies)	Rin és Len (pajtások)
 dlc.Butterfly & Blossom (SLV)	Pillangó és virág (ezüst)
 dlc.Chinese Debut	Debütálás Kínában
+button.PRESS START BUTTON	NYOMD MEG A STARTOT
+button.LOAD GAME	BETÖLTÉS
+button.NEW GAME	ÚJ JÁTÉK
+button.IMPORT	IMPORT

@@ -4270,3 +4270,7 @@ dlc.Blue Moon	Блакитний місяць
 dlc.Rin & Len (Buddies)	Рін і Лен (друзі)
 dlc.Butterfly & Blossom (SLV)	Метелик і квітка (срібло)
 dlc.Chinese Debut	Дебют у Китаї
+button.PRESS START BUTTON	НАТИСНІТЬ START
+button.LOAD GAME	ПРОДОВЖИТИ
+button.NEW GAME	НОВА ГРА
+button.IMPORT	ІМПОРТ

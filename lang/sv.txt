@@ -4245,3 +4245,7 @@ dlc.Blue Moon	Blå måne
 dlc.Rin & Len (Buddies)	Rin & Len (kompisar)
 dlc.Butterfly & Blossom (SLV)	Fjäril & blomma (silver)
 dlc.Chinese Debut	Debut i Kina
+button.PRESS START BUTTON	TRYCK PÅ START
+button.LOAD GAME	LADDA SPEL
+button.NEW GAME	NYTT SPEL
+button.IMPORT	IMPORTERA

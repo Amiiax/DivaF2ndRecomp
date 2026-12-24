@@ -4252,3 +4252,7 @@ dlc.Blue Moon	Blauwe maan
 dlc.Rin & Len (Buddies)	Rin & Len (maatjes)
 dlc.Butterfly & Blossom (SLV)	Vlinder & bloesem (zilver)
 dlc.Chinese Debut	Debuut in China
+button.PRESS START BUTTON	DRUK OP START
+button.LOAD GAME	SPEL LADEN
+button.NEW GAME	NIEUW SPEL
+button.IMPORT	IMPORT

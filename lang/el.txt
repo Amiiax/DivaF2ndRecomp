@@ -4260,3 +4260,7 @@ dlc.Blue Moon	Μπλε φεγγάρι
 dlc.Rin & Len (Buddies)	Rin και Len (φιλαράκια)
 dlc.Butterfly & Blossom (SLV)	Πεταλούδα και άνθος (ασημί)
 dlc.Chinese Debut	Ντεμπούτο στην Κίνα
+button.PRESS START BUTTON	ΠΑΤΑ START
+button.LOAD GAME	ΦΟΡΤΩΣΗ
+button.NEW GAME	ΝΕΟ ΠΑΙΧΝΙΔΙ
+button.IMPORT	ΕΙΣΑΓΩΓΗ

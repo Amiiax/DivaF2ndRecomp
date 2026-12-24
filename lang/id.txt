@@ -4256,3 +4256,7 @@ dlc.Blue Moon	Bulan Biru
 dlc.Rin & Len (Buddies)	Rin & Len (Sahabat)
 dlc.Butterfly & Blossom (SLV)	Kupu-kupu & Bunga (Perak)
 dlc.Chinese Debut	Debut di Tiongkok
+button.PRESS START BUTTON	TEKAN START
+button.LOAD GAME	MUAT GAME
+button.NEW GAME	GAME BARU
+button.IMPORT	IMPOR

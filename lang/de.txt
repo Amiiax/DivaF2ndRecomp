@@ -4299,3 +4299,7 @@ dlc.Blue Moon	Blauer Mond
 dlc.Rin & Len (Buddies)	Rin & Len (Kumpel)
 dlc.Butterfly & Blossom (SLV)	Falter & Blüte (Silber)
 dlc.Chinese Debut	China-Debüt
+button.PRESS START BUTTON	START DRÜCKEN
+button.LOAD GAME	SPIEL LADEN
+button.NEW GAME	NEUES SPIEL
+button.IMPORT	IMPORT

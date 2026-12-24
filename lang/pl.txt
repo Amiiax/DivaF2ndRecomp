@@ -4261,3 +4261,7 @@ dlc.Blue Moon	Błękitny księżyc
 dlc.Rin & Len (Buddies)	Rin i Len (kumple)
 dlc.Butterfly & Blossom (SLV)	Motyl i kwiat (srebro)
 dlc.Chinese Debut	Debiut w Chinach
+button.PRESS START BUTTON	NACIŚNIJ START
+button.LOAD GAME	WCZYTAJ GRĘ
+button.NEW GAME	NOWA GRA
+button.IMPORT	IMPORT

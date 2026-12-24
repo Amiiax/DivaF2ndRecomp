@@ -4260,3 +4260,7 @@ dlc.Blue Moon	Sininen kuu
 dlc.Rin & Len (Buddies)	Rin ja Len (kaverukset)
 dlc.Butterfly & Blossom (SLV)	Perhonen ja kukka (hopea)
 dlc.Chinese Debut	Debyytti Kiinassa
+button.PRESS START BUTTON	PAINA START
+button.LOAD GAME	LATAA PELI
+button.NEW GAME	UUSI PELI
+button.IMPORT	TUO

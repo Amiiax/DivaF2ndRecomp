@@ -4269,3 +4269,7 @@ dlc.Blue Moon	Голубая луна
 dlc.Rin & Len (Buddies)	Рин и Лен (друзья)
 dlc.Butterfly & Blossom (SLV)	Бабочка и цветок (серебро)
 dlc.Chinese Debut	Дебют в Китае
+button.PRESS START BUTTON	НАЖМИТЕ START
+button.LOAD GAME	ПРОДОЛЖИТЬ
+button.NEW GAME	НОВАЯ ИГРА
+button.IMPORT	ИМПОРТ

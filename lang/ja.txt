@@ -4315,3 +4315,7 @@ dlc.Blue Moon	ブルームーン
 dlc.Rin & Len (Buddies)	リン＆レン（なかよし）
 dlc.Butterfly & Blossom (SLV)	蝶と花（銀）
 dlc.Chinese Debut	チャイナデビュー
+button.PRESS START BUTTON	STARTボタンを押してね
+button.LOAD GAME	つづきから
+button.NEW GAME	はじめから
+button.IMPORT	引き継ぎ

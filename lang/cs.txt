@@ -4261,3 +4261,7 @@ dlc.Blue Moon	Modrý měsíc
 dlc.Rin & Len (Buddies)	Rin a Len (parťáci)
 dlc.Butterfly & Blossom (SLV)	Motýl a květ (stříbrná)
 dlc.Chinese Debut	Debut v Číně
+button.PRESS START BUTTON	STISKNĚTE START
+button.LOAD GAME	NAČÍST HRU
+button.NEW GAME	NOVÁ HRA
+button.IMPORT	IMPORT

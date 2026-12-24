@@ -249,6 +249,21 @@ HOME = [
     (51, 108, 48, 7, 30, (164, 234, 65), (48, 111, 64), "Shop"),
 ]
 
+# The title screen (spr_adv_cmn, texture 1, 2048 high): (x, y, w, h, x and y of the word, its w and h, top and foot of
+# the capitals, style, word)
+TITLE = [
+    (1334, 982, 676, 60, 6, 2, 664, 54, 7, 45, "start", "PRESS START BUTTON"),
+    (1030, 762, 728, 108, 32, 29, 664, 54, 7, 45, "halo", "PRESS START BUTTON"),
+    (1502, 874, 324, 96, 32, 31, 260, 32, 3, 30, "on", "LOAD GAME"), (1642, 642, 268, 36, 4, 2, 260, 32, 3, 30, "off", "LOAD GAME"),
+    (1030, 982, 300, 96, 32, 32, 236, 32, 3, 30, "on", "NEW GAME"), (1762, 758, 242, 36, 3, 2, 236, 32, 3, 30, "off", "NEW GAME"),
+    (1642, 538, 230, 98, 32, 32, 166, 32, 3, 30, "on", "IMPORT"), (1746, 206, 172, 38, 3, 2, 166, 32, 3, 30, "off", "IMPORT"),
+]
+# ... a style: colour and alpha of the letters, of the edge, its width; alpha and width of the soft light around
+TITLE_STYLE = {
+    "start": ((230, 244, 245, 220), (71, 184, 192, 250), 2, 230, 3), "halo": ((55, 188, 193, 35), (167, 233, 236, 46), 3, 60, 12),
+    "on": ((255, 255, 255, 255), (68, 207, 211, 255), 2.6, 50, 12), "off": ((74, 94, 99, 255), (255, 255, 255, 102), 3, 0, 1),
+}
+
 # Words on a flat colour, in textures of format 11: the colour is drawn again with the word on it.
 # Colours: Y, Cb, Cr, alpha.
 GREEN, FADED, RED, WHITE = (110, 148, 58, 212), (118, 134, 105, 212), (34, 130, 200, 212), (240, 129, 126, 251)
@@ -466,6 +481,35 @@ def home(text, w, h, top, foot, ink, shade, font):
     return np.dstack((rgb, out * 255)).round().clip(0, 255).astype(np.uint8)
 
 
+def title(text, w, h, x, y, tw, th, top, foot, style, font):
+    """A word of the title screen in its edge and its light, with the 2 px margin: DXT5 blocks, bottom row first."""
+    ink, line, width, light, blur = TITLE_STYLE[style]
+    W, H = (w + 5) // 4 * 4, (h + 5) // 4 * 4
+    a = np.zeros((H, W), np.float32)
+    t = alpha(text, tw, th, top, foot, font, "")[2:, 2:] / 255
+    t = t[:H - y - 2, :W - x - 2]
+    a[y + 2:y + 2 + t.shape[0], x + 2:x + 2 + t.shape[1]] = t
+    ring = [(width * r * np.sin(k * np.pi / 12), width * r * np.cos(k * np.pi / 12)) for k in range(24) for r in (0.5, 1)]
+    edge = np.maximum(a, np.max([np.roll(a, (round(i), round(j)), (0, 1)) for i, j in ring], 0))
+    soft = np.asarray(Image.fromarray((edge * 255).astype(np.uint8)).filter(ImageFilter.GaussianBlur(blur)), np.float32) / 255
+    A = np.maximum(np.maximum(line[3] * edge, light * soft) * (1 - a) + ink[3] * a, 0)
+    if style == "halo":
+        A = np.minimum(light * soft, line[3]) * (1 - a) + ink[3] * a
+    A[:2] = A[-2:] = 0
+    blocks = lambda p: p[::-1].reshape(H // 4, 4, W // 4, 4).transpose(0, 2, 1, 3).reshape(-1, 16)
+    code = np.array([0, 2, 3, 1])[np.rint(blocks(a) * 3).astype(int)]           # 0 = the edge ... 1 = the letters
+    if style != "off":
+        code = np.where((blocks(edge) < 0.3) & (style == "on"), 2, code)         # the light: paler than the edge
+    out = np.zeros((len(code), 16), np.uint8)
+    out[:, :8] = bc4(A[::-1])
+    ends = [c[0] >> 3 << 11 | c[1] >> 2 << 5 | c[2] >> 3 for c in (line, ink)]
+    if ends[0] < ends[1]:                    # the first end must be the greater one
+        ends, code = ends[::-1], np.array([1, 0, 3, 2])[code]
+    out[:, 8:12] = np.frombuffer(struct.pack("<HH", *ends), np.uint8)
+    out[:, 12:] = (code.astype(np.uint32) << (2 * np.arange(16, dtype=np.uint32))).sum(1, dtype=np.uint32).astype("<u4").view(np.uint8).reshape(-1, 4)
+    return W, H, out.tobytes()
+
+
 def alpha(text, w, h, top, foot, font, side):
     """The word's coverage, capitals from top to foot, centred or on a side, in whole 4x4 blocks with the 2 px margin."""
     W, H = (w + 5) // 4 * 4, (h + 5) // 4 * 4
@@ -608,6 +652,11 @@ def main():
                 x0, y0 = -(-(x - 2) // 8) * 8, -(-(y - 2) // 8) * 8      # the colours: whole cells of 8 of this picture
                 px = px[y0 - y + 2:, x0 - x + 2:]
                 data += two_channels(key, 0, 1024, x0, y0, px[:px.shape[0] // 8 * 8, :px.shape[1] // 8 * 8], 1)
+                n += 1
+        for x, y, w, h, tx, ty, tw, th, top, low, style, word in TITLE:
+            if words.get(word):
+                W, H, b = title(words[word], w, h, tx, ty, tw, th, top, low, style, font)
+                data += struct.pack(">32s5I", f"{lang}:spr_adv_cmn.spr".encode(), 1, (x - 2) // 4, (2048 - y + 2 - H) // 4, W // 4, H // 4) + b
                 n += 1
     homes = []
     for tex, w, h, top, foot, ink, shade, word in HOME:
