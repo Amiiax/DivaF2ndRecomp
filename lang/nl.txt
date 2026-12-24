@@ -2088,7 +2088,6 @@ name	Nederlands
 70030040	
 70030052	personage.
 70030070	
-80000025	Personage
 80000100	Weghalen
 90000000	Haal dit nummer een keer.
 90000003	Haal dit nummer 5 keer.
@@ -2262,6 +2261,36 @@ name	Nederlands
 90000433	nummer in totaal.
 90000435	Combo van 860 noten bij dit
 90000436	nummer in totaal.
+80000001	Cyberpod (Miku)
+80000002	Cyberpod (Rin)
+80000003	Cyberpod (Len)
+80000004	Cyberpod (Luka)
+80000005	Cyberpod (Meiko)
+80000006	Cyberpod (Kaito)
+80000007	Hangende tuinen
+80000008	Laatste schooljaar
+80000009	Meisjeskamer
+80000010	Blauw kasteel
+80000011	Onder de kersenbloesem
+80000012	Zomerstrand
+80000013	Karmozijnen dagen
+80000014	Kerstfeest
+80000015	Snoep of je leven
+80000016	Klassiek café
+80000018	Aziatisch
+80000019	Blokhut
+80000020	Gotisch
+80000021	Bosstijl
+80000022	Natuurlijk
+80000023	Minimalistisch
+80000024	Speelgoedfabriek
+80000025	Personage
+80000026	Kattenkamer
+80000027	39.000 mijlen
+80000028	Boomhut
+80000029	Nachtclub
+80000030	Muzikale ruïnes
+80000031	Ouderwets Japan
 menu.Display	Beeld
 menu.Game	Spel
 menu.Controls	Besturing
@@ -2433,3 +2462,520 @@ button.NAME	NAAM
 button.DIFF	NIVEAU
 button.CLEARS	GEHAALD
 button.Favorites	Favorieten
+room.18032	Cyberpod (Miku)
+room.18090	Cyberpod (Rin)
+room.18147	Cyberpod (Len)
+room.18204	Cyberpod (Luka)
+room.18262	Cyberpod (Kaito)
+room.18321	Cyberpod (Meiko)
+room.18380	Onder de kersenbloesem
+room.18439	Zomerstrand
+room.18494	Karmozijnen dagen
+room.18549	Snoep of je leven
+room.18606	Kerstfeest
+room.18664	Meisjeskamer
+room.18718	Hangende tuinen
+room.18776	Klassiek café
+room.18831	Laatste schooljaar
+room.18885	Blauw kasteel
+room.18993	Kattenkamer
+room.19046	Ouderwets Japan
+room.19106	Nachtclub
+room.19158	39.000 mijlen
+room.19215	Boomhut
+room.19267	Muzikale ruïnes
+room.19323	Aziatisch
+room.19329	Natuurlijk
+room.19337	Minimalistisch
+room.19348	Blokhut
+room.19358	Gotisch
+room.19365	Bosstijl
+room.19374	Speelgoedfabriek
+room.19386	Personage
+room.19396	Jukebox
+room.19404	Project DIVA-speelkast
+room.19432	Banier van Hatsune Miku
+room.19452	Banier van Kagamine Rin
+room.19472	Banier van Kagamine Len
+room.19492	Banier van Megurine Luka
+room.19513	Banier van Meiko
+room.19526	Banier van Kaito
+room.19539	Banier van Hachune Miku
+room.19559	Banier van Shiteyan'yo
+room.19578	Banier van Tako Luka
+room.19595	Banier van Larval Rin
+room.19613	Rode itasha
+room.19624	Paarse itasha
+room.19638	Mini-stoomwals
+room.19655	Tonijnkussen
+room.19672	Rijdende Hachune Miku
+room.19692	Witte gitaar
+room.19705	Keyboard
+room.19714	Microfoon
+room.19725	Speakers
+room.19734	Sierplant
+room.19751	Totempaal
+room.19762	Strandbal
+room.19773	Offerkist
+room.19787	Gouden harnas
+room.19806	Zilveren harnas
+room.19827	Daruma otoshi: Miku
+room.19848	Daruma otoshi: Rin
+room.19868	Daruma otoshi: Len
+room.19888	Daruma otoshi: Luka
+room.19909	Daruma otoshi: Kaito
+room.19931	Daruma otoshi: Meiko
+room.19953	Dartbord
+room.19963	Appelboom
+room.19974	Snaredrum
+room.19985	Conga's
+room.19997	Octopuspot
+room.20009	Houten bank
+room.20022	Tanabata-versiering
+room.20040	Kaito-sneeuwpop
+room.20054	Koelkast
+room.20067	Wasmachine
+room.20083	Doos prei
+room.20096	Telescoop
+room.20106	Basketbalring
+room.20122	Hobbelpaard
+room.20136	Ventilator
+room.20149	Cactus
+room.20156	Gitaarversterker
+room.20167	Fiets
+room.20175	Zwarte gitaar
+room.20188	Basgitaar
+room.20200	Graphy Collection-standee
+room.20226	Miku-promostandee
+room.20245	Miku-muziekboekstandee
+room.20269	Wekker
+room.20281	Kookwekker
+room.20295	Mini-tv
+room.20303	Galerijboek
+room.20320	Beeldje van Miku
+room.20334	Beeldje van Rin
+room.20347	Beeldje van Len
+room.20360	Beeldje van Luka
+room.20374	Beeldje van Kaito
+room.20389	Beeldje van Meiko
+room.20404	Preialarm!
+room.20417	Rackets van Rin en Len
+room.20435	Speelgoedhengel
+room.20451	IJsmachine
+room.20469	IJsje met 10 bollen
+room.20493	Sakeset
+room.20502	Matroesjka's
+room.20524	Vilten pop: Hachune Miku
+room.20547	Vilten pop: Tako Luka
+room.20567	Vilten pop: Shiteyan'yo
+room.20589	Vilten pop: Larval Rin
+room.20610	Vilten pop: Pylori Miku
+room.20632	Vilten pop: PyloRin
+room.20650	Spiegelreflexcamera
+room.20661	Draagbare console
+room.20683	Gebaksassortiment
+room.20699	Theeservies
+room.20707	Zeevruchtenstoofpot
+room.20720	Voorspellingendoos
+room.20732	Halloweenpompoen
+room.20747	Kerstsok
+room.20766	Groene bloemenvaas
+room.20784	Gele bloemenvaas
+room.20803	Roze bloemenvaas
+room.20820	Viskom (rode vis)
+room.20840	Viskom (zwarte vis)
+room.20862	Viskom (witte vis)
+room.20884	Hoge hoed
+room.20893	Bakplaat
+room.20903	Next-gen console
+room.20925	Trompet
+room.20933	Pompons
+room.20942	Quizborden
+room.20961	Eindeloze soba
+room.20978	Preizwaard
+room.20988	Hina-poppen Rin en Len
+room.21009	Metronoom
+room.21019	Magnetron
+room.21029	Zwarte telefoon
+room.21045	Bonsai
+room.21057	Xylofoon
+room.21067	Pianica
+room.21075	Bollen wol
+room.21089	Mengpaneel
+room.21102	Kompas
+room.21110	Glazen lantaarn
+room.21124	Oude radio
+room.21141	Tsukimi-balletjes
+room.21159	Speelgoedhamer
+room.21250	Beeldje van Mikudayo
+room.21268	Prikbord
+room.21278	Digitaal bord
+room.21291	Hangende pannen
+room.21304	Miku-weerpop
+room.21322	Omgekeerde weerpop
+room.21343	Koekoeksklok
+room.21356	Hertenkop
+room.21374	Berenkop
+room.21392	Personagekrans
+room.21409	Luidspreker
+room.21417	Schatkaart
+room.21430	Kattenspeeltjes
+room.21439	Sticker van Miku
+room.21450	Sticker van Rin
+room.21460	Sticker van Len
+room.21470	Sticker van Luka
+room.21481	Sticker van Kaito
+room.21493	Sticker van Meiko
+room.21505	'Kosmische diva'
+room.21519	'99 procent Rin'
+room.21536	'Len-timenteel'
+room.21560	'De taaljuf'
+room.21585	'Een beetje tipsy'
+room.21601	'IJsje V3'
+room.21616	'Knettergekke maker'
+room.21632	'Een echte engel dayo'
+room.21652	'Regel 1: wees schattig'
+room.21681	'Onze 39e jaarvergadering'
+room.21707	Poster van Miku
+room.21719	Poster van Rin
+room.21730	Poster van Len
+room.21741	Poster van Luka
+room.21753	Poster van Kaito
+room.21766	Poster van Meiko
+room.21779	Premiumposter van Miku
+room.21800	Premiumposter van Rin
+room.21819	Premiumposter van Len
+room.21838	Premiumposter van Luka
+room.21858	Premiumposter van Kaito
+room.21879	Premiumposter van Meiko
+room.21900	Magical Mirai-poster 01
+room.21924	Magical Mirai-poster 02
+room.21948	Lied voor de zomerlucht
+room.21978	KARENT-poster
+room.21992	'Gastvrijheid'
+room.22006	Groentesap
+room.22022	Melk
+room.22027	Frisdrank met ijs
+room.22038	Sinaasappelsap
+room.22051	IJskoffie
+room.22063	Meloenfris
+room.22074	Taiyaki
+room.22082	Macarons
+room.22091	Koekjes
+room.22099	Donuts
+room.22106	Tonijnsushi
+room.22117	Omurice
+room.22129	Taart (speler)
+room.22152	Taart (Miku)
+room.22173	Taart (Rin en Len)
+room.22199	Taart (Luka)
+room.22220	Taart (Kaito)
+room.22242	Taart (Meiko)
+room.22264	Zangbundel
+room.22274	Waaier
+room.22283	Zonnebloemen
+room.22294	Tulpen
+room.22301	Madeliefjes
+room.22309	Knuffelbeer
+room.22322	Knuffelkonijn
+room.22337	Knuffelkat
+room.22349	Papieren waaier
+room.22359	Duveltje in een doosje
+room.22375	Sambaballen
+room.22383	Tamboerijn
+room.22394	Kalligrafiepapier
+room.22412	Schetsboek
+room.22423	Baal rijst
+room.22436	Vleesbroodjes
+room.22446	Takoyaki
+room.22455	Schaafijs
+room.22466	Pizza
+room.22472	Spaghetti
+room.22482	Hamburger
+room.22492	Soezentoren
+room.22509	Peperkoekhuisje
+room.22527	Kip-preispies
+room.22549	Sinaasappelgelei
+room.22562	Bananenmuffin
+room.22576	Tonijncarpaccio
+room.22591	Beker ijs
+room.22605	Likeurbonbons
+room.22624	Eén roos
+room.22636	Kookgerei
+room.22645	Breiset
+room.22658	Jongleerballen
+room.22676	Bouwblokken
+room.22692	Barbecue
+room.22707	Vingers op de toetsen
+room.22728	Die toetsen smeekten erom\nbespeeld te worden, en ja\nhoor: overal zoete melodieën!
+room.22834	Waanzinnige gitaarsolo
+room.22851	Wie houdt er nou niet van een\ngoede gitaarsolo? Al dat\noefenen was niet voor niets!
+room.22933	Groene vingers
+room.22945	Praat tegen je planten als je\nze water geeft. Misschien\ngroeien ze je wel boven het\nhoofd!
+room.23029	Strijd in harnas (goud)
+room.23054	Een echte krijger herken je\naan zijn harnas. Gouden\nharnas, maak je borst maar\nnat!
+room.23147	Strijd in harnas (zilver)
+room.23174	Een echte krijger herken je\naan zijn harnas. Zilveren\nharnas, maak je borst maar\nnat!
+room.23269	Ruik die bloemen! (groene vaas)
+room.23301	Bloemengeur is zo rustgevend!\nHoe zouden deze mooie blauwe\nbloemen ruiken?
+room.23384	Ruik die bloemen! (gele vaas)
+room.23417	Bloemengeur is zo rustgevend!\nHoe zouden deze mooie gele\nbloemen ruiken?
+room.23502	Ruik die bloemen! (roze vaas)
+room.23533	Bloemengeur is zo rustgevend!\nHoe zouden deze mooie roze\nbloemen ruiken?
+room.23616	Hallo visje! (rood)
+room.23646	Maak kennis met onze nieuwe\nrode goudvis. Het lijkt wel of\nhij zwaait met zijn vinnen.
+room.23732	Hallo visje! (zwart)
+room.23764	Maak kennis met onze nieuwe\nzwarte goudvis. Het lijkt wel\nof hij zwaait met zijn vinnen.
+room.23853	Hallo visje! (wit)
+room.23885	Maak kennis met onze nieuwe\nwitte goudvis. Het lijkt wel\nof hij zwaait met zijn vinnen.
+room.23973	Miku onder de loep
+room.24002	Het beeldje van Miku staat op\nzijn plek: tijd om het eens\ngoed te bekijken.
+room.24070	Rin onder de loep
+room.24098	Het beeldje van Rin staat op\nzijn plek: tijd om het eens\ngoed te bekijken.
+room.24164	Len onder de loep
+room.24192	Het beeldje van Len staat op\nzijn plek: tijd om het eens\ngoed te bekijken.
+room.24258	Luka onder de loep
+room.24287	Het beeldje van Luka staat op\nzijn plek: tijd om het eens\ngoed te bekijken.
+room.24354	Kaito onder de loep
+room.24384	Het beeldje van Kaito staat op\nzijn plek: tijd om het eens\ngoed te bekijken.
+room.24452	Meiko onder de loep
+room.24482	Het beeldje van Meiko staat op\nzijn plek: tijd om het eens\ngoed te bekijken.
+room.24550	Je geluk vandaag: BAR SLECHT!
+room.24582	Vandaag: BAR SLECHT! Ach, het\nkan alleen maar beter worden.\nZet hem op!
+room.24663	Je geluk vandaag: ZOZO
+room.24697	Vandaag: ZOZO! Misschien wordt\nhet later op de dag nog wat\nbeter.
+room.24777	Je geluk vandaag: GEWELDIG!
+room.24810	Vandaag: GEWELDIG!\nGefeliciteerd, er wacht je een\ntopdag!
+room.24900	Open podium
+room.24909	Bij een goed optreden wil\nniemand zijn plek midden op\nhet podium afstaan!
+room.24982	Nog één prei dan!
+room.25000	Stop er zoveel mogelijk prei\nin, maar springt de pop eruit,\ndan ben je af! Wie heeft\ngeluk?
+room.25109	Wie krijgt welk stuk?
+room.25131	'Iene, miene, mutte... oeps!'\nWe kozen hetzelfde taartje!\nNog een keer dan...
+room.25216	Strijd zonder genade
+room.25249	Let je bij het gamen één\nseconde niet op, dan maakt je\ntegenstander je in!
+room.25346	Klokslag twaalf
+room.25356	Als twee revolverhelden in het\nWilde Westen: trekken doe je\nmet stijl!
+room.25450	En, hoe smaakt het?
+room.25470	Deze zwarte thee is gezet met\nde allerbeste blaadjes. Wat\nvinden jullie ervan?
+room.25549	Zeg eens 'cheeeese'!
+room.25576	Tijd voor een foto! Kom op, je\nmoet wel wat harder rennen!
+room.25637	Laat mij maar!
+room.25655	Er is altijd wel iemand die de\npan inpikt en voor iedereen\nopschept.
+room.25750	Sambabalgekte
+room.25765	Als de beat losbarst, schud\ndan zo hard je kunt en hou\nvooral niet op!
+room.25847	Kop of staart?
+room.25863	Begin je bij een taiyaki met\nde kop of met de staart? Wat\neen heerlijk dilemma!
+room.25958	Sushi aan één stuk door
+room.25973	Sushi is lekker, maar eet\nrustig aan. Het loopt heus\nniet weg.
+room.26070	Sporten met een waaier
+room.26087	Met zo'n waaier moet je wel\nblijven wapperen. Wapper,\nwapper, wapper!
+room.26175	Zeg eens 'aaah'!
+room.26186	Omurice smaakt nog lekkerder\nals je hem deelt met iemand\ndie je leuk vindt. Zeg eens\n'aaah'!
+room.26280	Kat in de doos
+room.26295	Wat zit er in de doos? O, een\nwit katje! Schattig, maar wat\neen verrassing!
+room.26390	Dat smaakt! (sinaasappelsap)
+room.26425	Een lekker koud glas\nsinaasappelsap tovert altijd\neen lach op je gezicht.
+room.26497	Dat smaakt! (ijskoffie)
+room.26531	Een lekker koud glas ijskoffie\ntovert altijd een lach op je\ngezicht.
+room.26602	Dat smaakt! (meloenfris)
+room.26635	Een lekker koud glas\nmeloenfris tovert altijd een\nlach op je gezicht.
+room.26704	Snoeptijd (macarons)
+room.26726	Soms heb je iets zoets nodig,\nzoals een macaron, om helemaal\ntot rust te komen.
+room.26805	Snoeptijd (koekjes)
+room.26826	Soms heb je iets zoets nodig,\nzoals een koekje, om helemaal\ntot rust te komen.
+room.26904	Snoeptijd (donuts)
+room.26924	Soms heb je iets zoets nodig,\nzoals een donut, om helemaal\ntot rust te komen.
+room.27001	Zeg het met bloemen (zonnebloemen)
+room.27034	Een boeket tovert altijd een\nlach! Zonnebloemen staan voor\nbewondering.
+room.27113	Zeg het met bloemen (tulpen)
+room.27142	Een boeket tovert altijd een\nlach! Tulpen staan voor\nmedeleven.
+room.27219	Zeg het met bloemen (madeliefjes)
+room.27249	Een boeket tovert altijd een\nlach! Madeliefjes staan voor\noprechtheid.
+room.27325	Pluizig vriendje (beer)
+room.27349	Een knuffel laat zelfs het\nkoudste hart smelten. Is deze\nbeer niet schattig?
+room.27434	Pluizig vriendje (konijn)
+room.27460	Een knuffel laat zelfs het\nkoudste hart smelten. Is dit\nkonijn niet schattig?
+room.27548	Pluizig vriendje (kat)
+room.27571	Een knuffel laat zelfs het\nkoudste hart smelten. Is deze\nkat niet schattig?
+room.27656	Kalligrafie 1e dan: Koopje!
+room.27691	Kom tot rust en laat je hart\nhet penseel leiden. Wat zegt\nde inkt?\n'Koopje!'
+room.27789	Kalligrafie 2e dan: Huismus
+room.27827	Kom tot rust en laat je hart\nhet penseel leiden. Wat zegt\nde inkt?\n'Huismus'
+room.27928	Kalligrafie 3e dan: Ik zing graag
+room.27964	Kom tot rust en laat je hart\nhet penseel leiden. Wat zegt\nde inkt?\n'Ik zing graag'
+room.28063	Kalligrafie 4e dan: Een engel!
+room.28098	Kom tot rust en laat je hart\nhet penseel leiden. Wat zegt\nde inkt?\n'Een engel!'
+room.28196	Kalligrafie 5e dan: Verfilmd
+room.28234	Kom tot rust en laat je hart\nhet penseel leiden. Wat zegt\nde inkt?\n'Verfilmd'
+room.28335	Kalligrafie 6e dan: Eregalerij
+room.28370	Kom tot rust en laat je hart\nhet penseel leiden. Wat zegt\nde inkt?\n'Eregalerij'
+room.28468	Tamboerijntweeling
+room.28485	Voor de tamboerijn zijn twee\nhoofden en twee paar handen\nveel beter dan één.
+room.28586	Volg de maestro
+room.28605	Het had een koor moeten\nworden, maar nu zingt de\ndirigent een solo!
+room.28696	Vrees de waaier!
+room.28710	Goede raad: probeer die\ntaiyaki NIET van tafel te\npikken...
+room.28798	Kunstzinnig (gelukt): Miku
+room.28834	Eens kijken hoe kunstzinnig we\nzijn! Lijkt dit niet sprekend\nop Miku?
+room.28908	Kunstzinnig (mislukt): Miku
+room.28943	Eens kijken hoe kunstzinnig we\nzijn! Eh... het heeft wel iets\nvan Miku, toch?
+room.29025	Kunstzinnig (gelukt): Rin
+room.29060	Eens kijken hoe kunstzinnig we\nzijn! Lijkt dit niet sprekend\nop Rin?
+room.29133	Kunstzinnig (mislukt): Rin
+room.29167	Eens kijken hoe kunstzinnig we\nzijn! Eh... het heeft wel iets\nvan Rin, toch?
+room.29248	Kunstzinnig (gelukt): Len
+room.29283	Eens kijken hoe kunstzinnig we\nzijn! Lijkt dit niet sprekend\nop Len?
+room.29356	Kunstzinnig (mislukt): Len
+room.29390	Eens kijken hoe kunstzinnig we\nzijn! Eh... het heeft wel iets\nvan Len, toch?
+room.29471	Kunstzinnig (gelukt): Luka
+room.29507	Eens kijken hoe kunstzinnig we\nzijn! Lijkt dit niet sprekend\nop Luka?
+room.29581	Kunstzinnig (mislukt): Luka
+room.29616	Eens kijken hoe kunstzinnig we\nzijn! Eh... het heeft wel iets\nvan Luka, toch?
+room.29698	Kunstzinnig (gelukt): Kaito
+room.29735	Eens kijken hoe kunstzinnig we\nzijn! Lijkt dit niet sprekend\nop Kaito?
+room.29810	Kunstzinnig (mislukt): Kaito
+room.29846	Eens kijken hoe kunstzinnig we\nzijn! Eh... het heeft wel iets\nvan Kaito, toch?
+room.29929	Kunstzinnig (gelukt): Meiko
+room.29966	Eens kijken hoe kunstzinnig we\nzijn! Lijkt dit niet sprekend\nop Meiko?
+room.30041	Kunstzinnig (mislukt): Meiko
+room.30077	Eens kijken hoe kunstzinnig we\nzijn! Eh... het heeft wel iets\nvan Meiko, toch?
+room.30160	Gefeliciteerd, Miku!
+room.30181	Miku is jarig op 31 augustus!\nLaten we het vieren met deze\nprachtige taart!
+room.30253	Gefeliciteerd, Rin en Len!
+room.30281	Rin en Len zijn jarig op 27\ndecember! Laten we het vieren\nmet deze prachtige taart!
+room.30365	Gefeliciteerd, Luka!
+room.30386	Luka is jarig op 30 januari!\nLaten we het vieren met deze\nprachtige taart!
+room.30460	Gefeliciteerd, Kaito!
+room.30482	Kaito is jarig op 17 februari!\nLaten we het vieren met deze\nprachtige taart!
+room.30558	Gefeliciteerd, Meiko!
+room.30580	Meiko is jarig op 5 november!\nLaten we het vieren met deze\nprachtige taart!
+room.30656	Gefeliciteerd met je verjaardag!
+room.30679	Hartelijk gefeliciteerd! Tijd\nvoor een feestje!
+room.30721	Toverhoed (bloemen)
+room.30741	Wat komt er uit de toverhoed?\nEén, twee, drie...!\nEen bos bloemen!
+room.30850	Toverhoed (Hachune Miku)
+room.30875	Wat komt er uit de toverhoed?\nEén, twee, drie...!\nEen Hachune Miku!?
+room.30986	Toverhoed (Shiteyan'yo)
+room.31010	Wat komt er uit de toverhoed?\nEén, twee, drie...!\nEen Shiteyan'yo!?
+room.31120	Toverhoed (Larval Rin)
+room.31143	Wat komt er uit de toverhoed?\nEén, twee, drie...!\nEen Larval Rin!?
+room.31252	Toverhoed (Pylori Miku)
+room.31276	Wat komt er uit de toverhoed?\nEén, twee, drie...!\nEen Pylori Miku!
+room.31383	Toverhoed (PyloRin)
+room.31403	Wat komt er uit de toverhoed?\nEén, twee, drie...!\nEen PyloRin!
+room.31506	Trompetmars
+room.31520	Blaas er flink op los en\nmarcheer! En haal aan het eind\ndie hoge noot.
+room.31600	Okonomiyaki omdraaien
+room.31621	Voor het omdraaien van een\nokonomiyaki moet je je goed\nconcentreren.\nHop, goed gedaan!
+room.31714	Pannenkoek omdraaien
+room.31731	Voor het omdraaien van een\npannenkoek moet je je goed\nconcentreren.\nHop, goed gedaan!
+room.31820	Spiegelei omdraaien
+room.31839	Voor het omdraaien van een\nspiegelei moet je je goed\nconcentreren.\nHop, goed gedaan!
+room.31927	Okonomiyaki kwijt
+room.31952	Voor het omdraaien van een\nokonomiyaki moet je je goed\nconcentreren.\nHè? Waar is hij gebleven?
+room.32044	Pannenkoek kwijt
+room.32065	Voor het omdraaien van een\npannenkoek moet je je goed\nconcentreren.\nHè? Waar is hij gebleven?
+room.32153	Spiegelei kwijt
+room.32176	Voor het omdraaien van een\nspiegelei moet je je goed\nconcentreren.\nHè? Waar is hij gebleven?
+room.32263	Sla de blokken van Miku één\nvoor één weg tot alleen het\nhoofd overblijft! Eén, twee,\ndrie!\nJoepie!
+room.32359	Daruma otoshi: Miku (mis!)
+room.32389	Goed geprobeerd met die\nblokken van Miku. Jammer dat\nje missloeg...
+room.32462	Sla de blokken van Rin één\nvoor één weg tot alleen het\nhoofd overblijft! Eén, twee,\ndrie!\nJoepie!
+room.32557	Daruma otoshi: Rin (mis!)
+room.32586	Goed geprobeerd met die\nblokken van Rin. Jammer dat je\nmissloeg...
+room.32658	Sla de blokken van Len één\nvoor één weg tot alleen het\nhoofd overblijft! Eén, twee,\ndrie!\nJoepie!
+room.32753	Daruma otoshi: Len (mis!)
+room.32782	Goed geprobeerd met die\nblokken van Len. Jammer dat je\nmissloeg...
+room.32854	Sla de blokken van Luka één\nvoor één weg tot alleen het\nhoofd overblijft! Eén, twee,\ndrie!\nJoepie!
+room.32950	Daruma otoshi: Luka (mis!)
+room.32980	Goed geprobeerd met die\nblokken van Luka. Jammer dat\nje missloeg...
+room.33053	Sla de blokken van Kaito één\nvoor één weg tot alleen het\nhoofd overblijft! Eén, twee,\ndrie!\nJoepie!
+room.33150	Daruma otoshi: Kaito (mis!)
+room.33181	Goed geprobeerd met die\nblokken van Kaito. Jammer dat\nje missloeg...
+room.33255	Sla de blokken van Meiko één\nvoor één weg tot alleen het\nhoofd overblijft! Eén, twee,\ndrie!\nJoepie!
+room.33352	Daruma otoshi: Meiko (mis!)
+room.33383	Goed geprobeerd met die\nblokken van Meiko. Jammer dat\nje missloeg...
+room.33457	Dartwedstrijd
+room.33472	Mik goed voordat je gooit...\nIn de roos! 393 punten!
+room.33573	Dartwedstrijd (mis)
+room.33599	Mik goed voordat je gooit...\nOeps! Volgende keer beter.
+room.33701	Doe een wens!
+room.33714	Doe een wens en gooi een munt\nin de kist. Zou hij uitkomen?
+room.33786	Doe een wens! (gul)
+room.33813	Gooi een HELEBOEL munten in de\nkist en doe een wens! Die komt\nvast uit! Eh... toch?
+room.33908	Flamenco
+room.33917	Laat je gaan en dans de\nflamenco! En sluit af met een\nluid '¡Olé!'.
+room.34004	Flamenco (roos gevallen)
+room.34028	Laat je gaan en dans de\nflamenco! Alleen de roos kon\nhet niet bijhouden.
+room.34124	Eigen keuken (gebakken rijst)
+room.34155	We eten gebakken rijst met\nprei! Het geheime ingrediënt?\nLiefde! Mmm, wat ziet dat er\nlekker uit!
+room.34241	Eigen keuken (cakerol)
+room.34272	Het toetje is een cakerol met\nfruit! Het geheime ingrediënt?\nLiefde! Mmm, wat ziet dat er\nlekker uit!
+room.34354	Eigen keuken (pudding)
+room.34388	Het toetje is pudding à la\nmode! Het geheime ingrediënt?\nLiefde! Mmm, wat ziet dat er\nlekker uit!
+room.34471	Verse onigiri (zalm)
+room.34494	De beste rijst geeft de beste\nonigiri. Deze met zalm is vers\ngemaakt, speciaal voor jou!
+room.34588	Verse onigiri (yukari)
+room.34611	De beste rijst geeft de beste\nonigiri. Deze met rode shiso\nis vers gemaakt, speciaal voor\njou!
+room.34714	Verse onigiri (takana)
+room.34737	De beste rijst geeft de beste\nonigiri. Deze met ingelegde\ngroente is vers gemaakt,\nspeciaal voor jou!
+room.34845	Zelf gebreid (sjaal)
+room.34862	Speciaal voor jou gebreid: een\ngloednieuwe sjaal! Hopelijk\nvind je het mooi!
+room.34946	Zelf gebreid (handschoenen)
+room.34964	Speciaal voor jou gebreid: een\npaar handschoenen! Hopelijk\nvind je het mooi!
+room.35059	Zelf gebreid (muts)
+room.35079	Speciaal voor jou gebreid: een\nwollen muts! Hopelijk vind je\nhet mooi!
+room.35166	Laten we jongleren! Eentje\nhoog de lucht in en... mooi\ngevangen!
+room.35234	Jongleerballen (oeps!)
+room.35262	Laten we jongleren! Eentje\nhoog de lucht in en... o nee,\nmislukt!
+room.35333	Bouwen met blokken
+room.35354	Laat je blokken niet omvallen!\nKijk eens wat een toffe giraf!
+room.35434	Bouwen met blokken (omgevallen)
+room.35462	Laat je blokken niet omvallen!\nTja... dat was dat.
+room.35538	Sap voor twee
+room.35552	Hé... eh... zullen we dit sap\ndelen? Mmm! Lekker, hè?
+room.35614	Hete vleesbroodjes
+room.35628	Deze vleesbroodjes komen net\nuit de stomer en zijn gloeiend\nheet! Zullen we er een delen?
+room.35715	Takoyakitijd
+room.35729	Takoyaki gevoerd krijgen\nverwarmt lichaam en ziel.
+room.35801	Koning van de barbecue
+room.35819	Laat het grillen maar aan mij\nover! Hier is jouw deel, van\nde koning van de barbecue.
+room.35900	Tromgeroffel graag!
+room.35918	De bekkens moeten precies op\ntijd klinken, dus niet\nverslappen op die trom!
+room.36002	Steen, papier, BOEM!
+room.36014	Eerst steen, papier, schaar.\nDe winnaar slaat met de\nspeelgoedhamer voordat de\nander een helm op heeft!
+room.36154	Soba tot je erbij neervalt
+room.36177	Onbeperkt soba, heerlijk! Maar\nneem niet meer dan je op kunt!
+room.36309	Jamsessie
+room.36321	De hele band is bij elkaar om\nte knallen, compleet met coole\nposes!
+room.36388	Muziekquiz 01
+room.36401	Tijd voor de quiz!\nEen vraag over dynamiek!\nWeet jij het antwoord?
+room.36486	Muziekquiz 02
+room.36499	Tijd voor de quiz!\nEen vraag over noten optellen!\nWeet jij het antwoord?
+room.36588	Muziekquiz 03
+room.36601	Tijd voor de quiz!\nEen vraag over sleutels!\nWeet jij het antwoord?
+room.36675	Muziekquiz 04
+room.36688	Tijd voor de quiz!\nEen vraag over toonladders!\nWeet jij het antwoord?
+room.36771	Muziekquiz 05
+room.36784	Tijd voor de quiz!\nEen vraag over verjaardagen\nvan personages!\nWeet jij het antwoord?
+room.36872	Muziekquiz 06
+room.36885	Tijd voor de quiz!\nEen vraag over de lengte van\npersonages!\nWeet jij het antwoord?
+room.36970	Muziekquiz 07
+room.36983	Tijd voor de quiz!\nEen vraag over het favoriete\ntempo van personages!\nWeet jij het antwoord?
+room.37084	Muziekquiz 08
+room.37097	Tijd voor de quiz!\nWelk voorwerp is dit silhouet?\nWeet jij het antwoord?
+room.37181	Muziekquiz 09
+room.37194	Muziekquiz 10
+room.37207	Muziekquiz 11
+room.37220	Muziekquiz 12
+room.37233	Tijd voor de quiz!\nEen vraag over de prijs van\neen voorwerp in Diva Points!\nWeet jij het antwoord?
+room.37327	Muziekquiz 13
+room.37340	Muziekquiz 14
+room.37353	Muziekquiz 15
+room.37366	Cheerleaders
+room.37385	Pak je pompons en moedig\niedereen aan! Juich hard en\ndans vol trots!
+room.37469	Sambavrienden
+room.37482	Beweeg op het opzwepende ritme\nen laat je meevoeren door de\ntrommels!
+room.37566	Toverhoed (Tako Luka)
+room.37588	Wat komt er uit de toverhoed?\nEén, twee, drie...!\nEen Tako Luka!

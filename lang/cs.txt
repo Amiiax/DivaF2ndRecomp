@@ -4,7 +4,7 @@
 # "name": as listed in the F1 menu. "menu.<English>": the F1 menu itself. "button.<English>": the pictures of tools/make_buttons.py.
 # Skins (gm_customize_skin_tbl.farc).
 name	Čeština
-letters	ČčďěňŘřŠšťůŽž
+letters	ČčďĚěňŘřŠšťŮůŽž
 100000	Zahrajte si rytmickou hru.
 100001	Navštivte postavu v jejím pokoji.
 100002	Nakupte moduly a předměty.
@@ -2090,7 +2090,6 @@ letters	ČčďěňŘřŠšťůŽž
 70030040	
 70030052	postavu.
 70030070	
-80000025	Postava
 80000100	Sundat
 90000000	Dohrajte skladbu jednou.
 90000003	Dohrajte ji 5krát.
@@ -2264,6 +2263,36 @@ letters	ČčďěňŘřŠšťůŽž
 90000433	(celkem).
 90000435	Kombo 860 not v této skladbě
 90000436	(celkem).
+80000001	Cyberpod (Miku)
+80000002	Cyberpod (Rin)
+80000003	Cyberpod (Len)
+80000004	Cyberpod (Luka)
+80000005	Cyberpod (Meiko)
+80000006	Cyberpod (Kaito)
+80000007	Visuté zahrady
+80000008	Poslední ročník
+80000009	Dívčí pokoj
+80000010	Modrý zámek
+80000011	Pod sakurami
+80000012	Letní pláž
+80000013	Karmínové dny
+80000014	Vánoční večírek
+80000015	Koledu, nebo vám něco
+80000016	Klasická kavárna
+80000018	Asijský
+80000019	Srub
+80000020	Gotický
+80000021	Lesní
+80000022	Přírodní
+80000023	Minimalistický
+80000024	Továrna na hračky
+80000025	Postavy
+80000026	Kočičí pokoj
+80000027	39 000 mil
+80000028	Dům na stromě
+80000029	Noční klub
+80000030	Hudební ruiny
+80000031	Staré Japonsko
 menu.Display	Obraz
 menu.Game	Hra
 menu.Controls	Ovládání
@@ -2436,3 +2465,520 @@ button.NAME	NÁZEV
 button.DIFF	ÚROV.
 button.CLEARS	ZVLÁDNUTO
 button.Favorites	Oblíbené
+room.18032	Cyberpod (Miku)
+room.18090	Cyberpod (Rin)
+room.18147	Cyberpod (Len)
+room.18204	Cyberpod (Luka)
+room.18262	Cyberpod (Kaito)
+room.18321	Cyberpod (Meiko)
+room.18380	Pod sakurami
+room.18439	Letní pláž
+room.18494	Karmínové dny
+room.18549	Koledu, nebo vám něco
+room.18606	Vánoční večírek
+room.18664	Dívčí pokoj
+room.18718	Visuté zahrady
+room.18776	Klasická kavárna
+room.18831	Poslední ročník
+room.18885	Modrý zámek
+room.18993	Kočičí pokoj
+room.19046	Staré Japonsko
+room.19106	Noční klub
+room.19158	39 000 mil
+room.19215	Dům na stromě
+room.19267	Hudební ruiny
+room.19323	Asijský
+room.19329	Přírodní
+room.19337	Minimalistický
+room.19348	Srub
+room.19358	Gotický
+room.19365	Lesní
+room.19374	Továrna na hračky
+room.19386	Postavy
+room.19396	Jukebox
+room.19404	Automat Project DIVA
+room.19432	Prapor: Hatsune Miku
+room.19452	Prapor: Kagamine Rin
+room.19472	Prapor: Kagamine Len
+room.19492	Prapor: Megurine Luka
+room.19513	Prapor: Meiko
+room.19526	Prapor: Kaito
+room.19539	Prapor: Hachune Miku
+room.19559	Prapor: Shiteyan'yo
+room.19578	Prapor: Tako Luka
+room.19595	Prapor: Larval Rin
+room.19613	Červená itasha
+room.19624	Fialová itasha
+room.19638	Miniválec
+room.19655	Polštář tuňák
+room.19672	Pojízdná Hachune Miku
+room.19692	Bílá kytara
+room.19705	Klávesy
+room.19714	Mikrofon
+room.19725	Reproduktory
+room.19734	Okrasná rostlina
+room.19751	Totem
+room.19762	Plážový míč
+room.19773	Pokladna na dary
+room.19787	Zlaté brnění
+room.19806	Stříbrné brnění
+room.19827	Daruma otoshi: Miku
+room.19848	Daruma otoshi: Rin
+room.19868	Daruma otoshi: Len
+room.19888	Daruma otoshi: Luka
+room.19909	Daruma otoshi: Kaito
+room.19931	Daruma otoshi: Meiko
+room.19953	Terč na šipky
+room.19963	Jabloň
+room.19974	Malý buben
+room.19985	Konga
+room.19997	Hrnec na chobotnice
+room.20009	Dřevěná lavička
+room.20022	Ozdoba Tanabata
+room.20040	Sněhulák Kaito
+room.20054	Lednička
+room.20067	Pračka
+room.20083	Bedna pórků
+room.20096	Dalekohled
+room.20106	Basketbalový koš
+room.20122	Houpací kůň
+room.20136	Větrák
+room.20149	Kaktus
+room.20156	Kytarové kombo
+room.20167	Kolo
+room.20175	Černá kytara
+room.20188	Baskytara
+room.20200	Stojan Graphy Collection
+room.20226	Reklamní stojan Miku
+room.20245	Stojan zpěvník Miku
+room.20269	Budík
+room.20281	Minutka
+room.20295	Minitelevize
+room.20303	Kniha galerie
+room.20320	Figurka: Miku
+room.20334	Figurka: Rin
+room.20347	Figurka: Len
+room.20360	Figurka: Luka
+room.20374	Figurka: Kaito
+room.20389	Figurka: Meiko
+room.20404	Pozor, pórek!
+room.20417	Rakety Rin a Lena
+room.20435	Dětský prut
+room.20451	Zmrzlinovač
+room.20469	Kornout s 10 kopečky
+room.20493	Souprava na saké
+room.20502	Matrjošky
+room.20524	Plstěná panenka: Hachune Miku
+room.20547	Plstěná panenka: Tako Luka
+room.20567	Plstěná panenka: Shiteyan'yo
+room.20589	Plstěná panenka: Larval Rin
+room.20610	Plstěná panenka: Pylori Miku
+room.20632	Plstěná panenka: PyloRin
+room.20650	Zrcadlovka
+room.20661	Přenosná konzole
+room.20683	Mix zákusků
+room.20699	Čajový servis
+room.20707	Guláš z mořských plodů
+room.20720	Krabička věšteb
+room.20732	Halloweenská dýně
+room.20747	Vánoční punčocha
+room.20766	Zelená váza
+room.20784	Žlutá váza
+room.20803	Růžová váza
+room.20820	Akvárium (červená rybka)
+room.20840	Akvárium (černá rybka)
+room.20862	Akvárium (bílá rybka)
+room.20884	Cylindr
+room.20893	Elektrická plotna
+room.20903	Konzole nové generace
+room.20925	Trubka
+room.20933	Pompony
+room.20942	Cedulky do kvízu
+room.20961	Nekonečné soba
+room.20978	Pórkový meč
+room.20988	Panenky Hina: Rin a Len
+room.21009	Metronom
+room.21019	Mikrovlnka
+room.21029	Černý telefon
+room.21045	Bonsaj
+room.21057	Xylofon
+room.21067	Pianika
+room.21075	Klubíčka vlny
+room.21089	Mixážní pult
+room.21102	Kompas
+room.21110	Skleněná lucerna
+room.21124	Staré rádio
+room.21141	Knedlíčky na Tsukimi
+room.21159	Dětské kladívko
+room.21250	Figurka: Mikudayo
+room.21268	Korková nástěnka
+room.21278	Digitální cedule
+room.21291	Zavěšené pánve
+room.21304	Panenka počasí Miku
+room.21322	Obrácená panenka počasí
+room.21343	Kukačky
+room.21356	Jelení hlava
+room.21374	Medvědí hlava
+room.21392	Věnec s postavami
+room.21409	Reproduktor
+room.21417	Mapa k pokladu
+room.21430	Kočičí hračky
+room.21439	Samolepka: Miku
+room.21450	Samolepka: Rin
+room.21460	Samolepka: Len
+room.21470	Samolepka: Luka
+room.21481	Samolepka: Kaito
+room.21493	Samolepka: Meiko
+room.21505	„Kosmická diva“
+room.21519	„Rin na 99 %“
+room.21536	„Len-timentální“
+room.21560	„Učitelka jazyků“
+room.21585	„Trochu přiopilá“
+room.21601	„Zmrzlina V3“
+room.21616	„Šílená tvůrkyně“
+room.21632	„Opravdový anděl dayo“
+room.21652	„Pravidlo 1: buď roztomilý“
+room.21681	„Naše 39. výroční schůze“
+room.21707	Plakát: Miku
+room.21719	Plakát: Rin
+room.21730	Plakát: Len
+room.21741	Plakát: Luka
+room.21753	Plakát: Kaito
+room.21766	Plakát: Meiko
+room.21779	Prémiový plakát: Miku
+room.21800	Prémiový plakát: Rin
+room.21819	Prémiový plakát: Len
+room.21838	Prémiový plakát: Luka
+room.21858	Prémiový plakát: Kaito
+room.21879	Prémiový plakát: Meiko
+room.21900	Plakát Magical Mirai 01
+room.21924	Plakát Magical Mirai 02
+room.21948	Píseň letnímu nebi
+room.21978	Plakát KARENT
+room.21992	„Pohostinnost“
+room.22006	Zeleninový džus
+room.22022	Mléko
+room.22027	Limonáda se zmrzlinou
+room.22038	Pomerančový džus
+room.22051	Ledová káva
+room.22063	Melounová limonáda
+room.22074	Taiyaki
+room.22082	Makronky
+room.22091	Sušenky
+room.22099	Koblihy
+room.22106	Tuňákové sushi
+room.22117	Omurice
+room.22129	Dort (hráč)
+room.22152	Dort (Miku)
+room.22173	Dort (Rin a Len)
+room.22199	Dort (Luka)
+room.22220	Dort (Kaito)
+room.22242	Dort (Meiko)
+room.22264	Zpěvník
+room.22274	Kulatý vějíř
+room.22283	Slunečnice
+room.22294	Tulipány
+room.22301	Sedmikrásky
+room.22309	Plyšový medvěd
+room.22322	Plyšový králík
+room.22337	Plyšová kočka
+room.22349	Papírový vějíř
+room.22359	Čertík v krabičce
+room.22375	Rumba koule
+room.22383	Tamburína
+room.22394	Papír na kaligrafii
+room.22412	Skicák
+room.22423	Balík rýže
+room.22436	Plněné knedlíčky
+room.22446	Takoyaki
+room.22455	Ledová tříšť
+room.22466	Pizza
+room.22472	Špagety
+room.22482	Hamburger
+room.22492	Věž z větrníků
+room.22509	Perníková chaloupka
+room.22527	Kuřecí špíz s pórkem
+room.22549	Pomerančové želé
+room.22562	Banánový muffin
+room.22576	Tuňákové carpaccio
+room.22591	Zmrzlina v kelímku
+room.22605	Likérové bonbony
+room.22624	Jedna růže
+room.22636	Nádobí
+room.22645	Pletací sada
+room.22658	Žonglovací míčky
+room.22676	Kostky
+room.22692	Gril na uhlí
+room.22707	Prsty na klávesách
+room.22728	Klávesy si o zahrání přímo\nříkaly, a tak se i stalo!\nVšude samé sladké melodie!
+room.22834	Epické kytarové sólo
+room.22851	Kdo by neměl rád pořádné\nkytarové sólo? Každodenní\ncvičení se vyplatilo!
+room.22933	Zahradnický talent
+room.22945	Povídej si s rostlinami, když\nje zaléváš. Třeba ti jednou\npřerostou přes hlavu!
+room.23029	Souboj v brnění (zlaté)
+room.23054	Brnění dělá válečníka. Zlaté\nbrnění, připrav se na\nopravdový boj!
+room.23147	Souboj v brnění (stříbrné)
+room.23174	Brnění dělá válečníka.\nStříbrné brnění, připrav se na\nopravdový boj!
+room.23269	To je vůně! (zelená váza)
+room.23301	Vůně květin tak uklidňuje! Jak\nasi voněly tyhle krásné modré\nkvětiny?
+room.23384	To je vůně! (žlutá váza)
+room.23417	Vůně květin tak uklidňuje! Jak\nasi voněly tyhle krásné žluté\nkvětiny?
+room.23502	To je vůně! (růžová váza)
+room.23533	Vůně květin tak uklidňuje! Jak\nasi voněly tyhle krásné růžové\nkvětiny?
+room.23616	Ahoj, rybičko! (červená)
+room.23646	Seznamte se s naší novou\nrybkou: je červená a nejspíš\nnám mává ploutvičkami.
+room.23732	Ahoj, rybičko! (černá)
+room.23764	Seznamte se s naší novou\nrybkou: je černá a nejspíš nám\nmává ploutvičkami.
+room.23853	Ahoj, rybičko! (bílá)
+room.23885	Seznamte se s naší novou\nrybkou: je bílá a nejspíš nám\nmává ploutvičkami.
+room.23973	Zblízka: figurka Miku
+room.24002	Figurka už stojí na svém\nmístě: Miku! Je čas si ji\npořádně prohlédnout.
+room.24070	Zblízka: figurka Rin
+room.24098	Figurka už stojí na svém\nmístě: Rin! Je čas si ji\npořádně prohlédnout.
+room.24164	Zblízka: figurka Len
+room.24192	Figurka už stojí na svém\nmístě: Len! Je čas si ji\npořádně prohlédnout.
+room.24258	Zblízka: figurka Luka
+room.24287	Figurka už stojí na svém\nmístě: Luka! Je čas si ji\npořádně prohlédnout.
+room.24354	Zblízka: figurka Kaito
+room.24384	Figurka už stojí na svém\nmístě: Kaito! Je čas si ji\npořádně prohlédnout.
+room.24452	Zblízka: figurka Meiko
+room.24482	Figurka už stojí na svém\nmístě: Meiko! Je čas si ji\npořádně prohlédnout.
+room.24550	Dnešní věštba: SMŮLA!
+room.24582	Dnes: SMŮLA! No, teď už to\nmůže být jen lepší. Hlavu\nvzhůru!
+room.24663	Dnešní věštba: UJDE TO
+room.24697	Dnes: UJDE TO! Třeba se to\nběhem dne ještě zlepší.
+room.24777	Dnešní věštba: SKVĚLÉ!
+room.24810	Dnes: SKVĚLÉ! Gratulujeme,\nčeká tě úžasný den!
+room.24900	Otevřené pódium
+room.24909	Na pořádném koncertě se nikdo\nnechce vzdát místa uprostřed\npódia!
+room.24982	Ještě jeden pórek!
+room.25000	Nacpi dovnitř co nejvíc pórků,\nale když panenka vyskočí,\nprohráváš! Kdo bude mít\nštěstí?
+room.25109	Kdo dostane který kousek?
+room.25131	„Ententyky dva... jejda!“\nVybrali jsme si stejný\nzákusek! Zkusíme to znovu...
+room.25216	Boj bez slitování
+room.25249	Stačí při hraní na vteřinu\npolevit a soupeř tě rozdrtí!
+room.25346	V pravé poledne
+room.25356	Jako dva pistolníci na Divokém\nzápadě: tasit se musí stylově!
+room.25450	Tak co, jak chutná?
+room.25470	Tenhle černý čaj je z těch\nnejlepších lístků. Co na něj\nříkáte?
+room.25549	Řekněte „sýýýr“!
+room.25576	Budeme se fotit! No tak, musíš\nběžet rychleji!
+room.25637	Nech to na mně!
+room.25655	Vždycky se najde někdo, kdo\npřevezme velení nad hrncem a\nnandá všem ostatním.
+room.25750	Řádění s rumba koulemi
+room.25765	Až se to rozjede, třes\nkoulemi, co to dá, a ne že\npřestaneš!
+room.25847	Hlava, nebo ocas?
+room.25863	Taiyaki se jí od hlavy, nebo\nod ocasu? To je ale lahodné\ndilema!
+room.25958	Sushi bez přestávky
+room.25973	Sushi je dobré, ale jez\npomalu. Nikam ti neuteče.
+room.26070	Posilovna s vějířem
+room.26087	S takovým vějířem nezbývá než\nmávat a mávat. Máv, máv, máv!
+room.26175	Řekni „ááá“!
+room.26186	Omurice chutná líp, když se o\nněj podělíš s někým, koho máš\nrád. Řekni „ááá“!
+room.26280	Kočka v krabici
+room.26295	Co je v té krabici? Jé, bílé\nkoťátko! Roztomilé, ale to je\npřekvapení!
+room.26390	To bodlo! (pomerančový džus)
+room.26425	Sklenice pomerančového džusu\nvždycky vykouzlí úsměv.
+room.26497	To bodlo! (ledová káva)
+room.26531	Sklenice ledové kávy vždycky\nvykouzlí úsměv.
+room.26602	To bodlo! (limonáda)
+room.26635	Sklenice melounové limonády\nvždycky vykouzlí úsměv.
+room.26704	Něco sladkého (makronky)
+room.26726	Někdy je potřeba něco\nsladkého, třeba makronka, aby\nsi tělo i mysl odpočinuly.
+room.26805	Něco sladkého (sušenky)
+room.26826	Někdy je potřeba něco\nsladkého, třeba sušenka, aby\nsi tělo i mysl odpočinuly.
+room.26904	Něco sladkého (koblihy)
+room.26924	Někdy je potřeba něco\nsladkého, třeba kobliha, aby\nsi tělo i mysl odpočinuly.
+room.27001	Řekni to květinami (slunečnice)
+room.27034	Kytice vždycky vykouzlí úsměv!\nSlunečnice symbolizují obdiv.
+room.27113	Řekni to květinami (tulipány)
+room.27142	Kytice vždycky vykouzlí úsměv!\nTulipány symbolizují\nlaskavost.
+room.27219	Řekni to květinami (sedmikrásky)
+room.27249	Kytice vždycky vykouzlí úsměv!\nSedmikrásky symbolizují\nupřímnost.
+room.27325	Heboučký kamarád (medvěd)
+room.27349	Plyšák obměkčí i to nejtvrdší\nsrdce. Není tenhle medvídek\nroztomilý?
+room.27434	Heboučký kamarád (králík)
+room.27460	Plyšák obměkčí i to nejtvrdší\nsrdce. Není tenhle králíček\nroztomilý?
+room.27548	Heboučký kamarád (kočka)
+room.27571	Plyšák obměkčí i to nejtvrdší\nsrdce. Není tahle kočička\nroztomilá?
+room.27656	Kaligrafie, 1. dan: Výhodná koupě
+room.27691	Zklidni mysl a nech srdce vést\nštětec. Co říká inkoust?\n„Výhodná koupě“
+room.27789	Kaligrafie, 2. dan: Pecivál
+room.27827	Zklidni mysl a nech srdce vést\nštětec. Co říká inkoust?\n„Pecivál“
+room.27928	Kaligrafie, 3. dan: Rád zpívám
+room.27964	Zklidni mysl a nech srdce vést\nštětec. Co říká inkoust?\n„Rád zpívám“
+room.28063	Kaligrafie, 4. dan: Anděl!
+room.28098	Zklidni mysl a nech srdce vést\nštětec. Co říká inkoust?\n„Anděl!“
+room.28196	Kaligrafie, 5. dan: Bude film
+room.28234	Zklidni mysl a nech srdce vést\nštětec. Co říká inkoust?\n„Bude film“
+room.28335	Kaligrafie, 6. dan: Legenda
+room.28370	Zklidni mysl a nech srdce vést\nštětec. Co říká inkoust?\n„Legenda“
+room.28468	Dvojčata s tamburínou
+room.28485	U tamburíny jsou dvě hlavy a\ndva páry rukou mnohem lepší\nnež jedna.
+room.28586	Za maestrem
+room.28605	Měl to být sbor, ale nakonec z\ntoho bylo sólo dirigenta!
+room.28696	Pozor na vějíř!
+room.28710	Ve vlastním zájmu se\nNEPOKOUŠEJ vzít to taiyaki ze\nstolu...
+room.28798	Umělecké vlohy (paráda): Miku
+room.28834	Vyzkoušejme své umělecké\nvlohy! Jako by z oka vypadl,\nže? Je to Miku!
+room.28908	Umělecké vlohy (nic moc): Miku
+room.28943	Vyzkoušejme své umělecké\nvlohy! Ehm... to je asi Miku,\nže?
+room.29025	Umělecké vlohy (paráda): Rin
+room.29060	Vyzkoušejme své umělecké\nvlohy! Jako by z oka vypadl,\nže? Je to Rin!
+room.29133	Umělecké vlohy (nic moc): Rin
+room.29167	Vyzkoušejme své umělecké\nvlohy! Ehm... to je asi Rin,\nže?
+room.29248	Umělecké vlohy (paráda): Len
+room.29283	Vyzkoušejme své umělecké\nvlohy! Jako by z oka vypadl,\nže? Je to Len!
+room.29356	Umělecké vlohy (nic moc): Len
+room.29390	Vyzkoušejme své umělecké\nvlohy! Ehm... to je asi Len,\nže?
+room.29471	Umělecké vlohy (paráda): Luka
+room.29507	Vyzkoušejme své umělecké\nvlohy! Jako by z oka vypadl,\nže? Je to Luka!
+room.29581	Umělecké vlohy (nic moc): Luka
+room.29616	Vyzkoušejme své umělecké\nvlohy! Ehm... to je asi Luka,\nže?
+room.29698	Umělecké vlohy (paráda): Kaito
+room.29735	Vyzkoušejme své umělecké\nvlohy! Jako by z oka vypadl,\nže? Je to Kaito!
+room.29810	Umělecké vlohy (nic moc): Kaito
+room.29846	Vyzkoušejme své umělecké\nvlohy! Ehm... to je asi Kaito,\nže?
+room.29929	Umělecké vlohy (paráda): Meiko
+room.29966	Vyzkoušejme své umělecké\nvlohy! Jako by z oka vypadl,\nže? Je to Meiko!
+room.30041	Umělecké vlohy (nic moc): Meiko
+room.30077	Vyzkoušejme své umělecké\nvlohy! Ehm... to je asi Meiko,\nže?
+room.30160	Všechno nejlepší, Miku!
+room.30181	Miku má narozeniny 31. srpna!\nOslavme to tímhle nádherným\ndortem!
+room.30253	Všechno nejlepší, Rin a Lene!
+room.30281	Rin a Len mají narozeniny 27.\nprosince! Oslavme to tímhle\nnádherným dortem!
+room.30365	Všechno nejlepší, Luko!
+room.30386	Luka má narozeniny 30. ledna!\nOslavme to tímhle nádherným\ndortem!
+room.30460	Všechno nejlepší, Kaito!
+room.30482	Kaito má narozeniny 17. února!\nOslavme to tímhle nádherným\ndortem!
+room.30558	Všechno nejlepší, Meiko!
+room.30580	Meiko má narozeniny 5.\nlistopadu! Oslavme to tímhle\nnádherným dortem!
+room.30656	Všechno nejlepší k narozeninám!
+room.30679	Všechno nejlepší k\nnarozeninám! Je čas slavit!
+room.30721	Kouzelný klobouk (květiny)
+room.30741	Co skrývá kouzelný klobouk?\nRaz, dva, tři...!\nKytici květin!
+room.30850	Kouzelný klobouk (Hachune Miku)
+room.30875	Co skrývá kouzelný klobouk?\nRaz, dva, tři...!\nHachune Miku!?
+room.30986	Kouzelný klobouk (Shiteyan'yo)
+room.31010	Co skrývá kouzelný klobouk?\nRaz, dva, tři...!\nShiteyan'yo!?
+room.31120	Kouzelný klobouk (Larval Rin)
+room.31143	Co skrývá kouzelný klobouk?\nRaz, dva, tři...!\nLarval Rin!?
+room.31252	Kouzelný klobouk (Pylori Miku)
+room.31276	Co skrývá kouzelný klobouk?\nRaz, dva, tři...!\nPylori Miku!
+room.31383	Kouzelný klobouk (PyloRin)
+room.31403	Co skrývá kouzelný klobouk?\nRaz, dva, tři...!\nPyloRin!
+room.31506	Pochod s trubkou
+room.31520	Zatrub pořádně nahlas a\npochoduj! A na závěr zkus\nvytáhnout vysoký tón.
+room.31600	Okonomiyaki: a hop!
+room.31621	Když je čas obrátit\nokonomiyaki, chce to\nsoustředění!\nA hop, dobrá práce!
+room.31714	Lívanec: a hop!
+room.31731	Když je čas obrátit lívanec,\nchce to soustředění!\nA hop, dobrá práce!
+room.31820	Volské oko: a hop!
+room.31839	Když je čas obrátit volské\noko, chce to soustředění!\nA hop, dobrá práce!
+room.31927	Okonomiyaki: jejda!
+room.31952	Když je čas obrátit\nokonomiyaki, chce to\nsoustředění!\nCože? Kam to zmizelo?
+room.32044	Lívanec: jejda!
+room.32065	Když je čas obrátit lívanec,\nchce to soustředění!\nCože? Kam to zmizelo?
+room.32153	Volské oko: jejda!
+room.32176	Když je čas obrátit volské\noko, chce to soustředění!\nCože? Kam to zmizelo?
+room.32263	Vyrážej kostky jednu po druhé,\naž zbude jen hlava! Raz, dva,\ntři!\nHurá!
+room.32359	Daruma otoshi: Miku (vedle!)
+room.32389	S kostkami to byl dobrý pokus.\nŠkoda, že rána šla do\nprázdna...
+room.32462	Vyrážej kostky jednu po druhé,\naž zbude jen hlava! Raz, dva,\ntři!\nHurá!
+room.32557	Daruma otoshi: Rin (vedle!)
+room.32586	S kostkami to byl dobrý pokus.\nŠkoda, že rána šla do\nprázdna...
+room.32658	Vyrážej kostky jednu po druhé,\naž zbude jen hlava! Raz, dva,\ntři!\nHurá!
+room.32753	Daruma otoshi: Len (vedle!)
+room.32782	S kostkami to byl dobrý pokus.\nŠkoda, že rána šla do\nprázdna...
+room.32854	Vyrážej kostky jednu po druhé,\naž zbude jen hlava! Raz, dva,\ntři!\nHurá!
+room.32950	Daruma otoshi: Luka (vedle!)
+room.32980	S kostkami to byl dobrý pokus.\nŠkoda, že rána šla do\nprázdna...
+room.33053	Vyrážej kostky jednu po druhé,\naž zbude jen hlava! Raz, dva,\ntři!\nHurá!
+room.33150	Daruma otoshi: Kaito (vedle!)
+room.33181	S kostkami to byl dobrý pokus.\nŠkoda, že rána šla do\nprázdna...
+room.33255	Vyrážej kostky jednu po druhé,\naž zbude jen hlava! Raz, dva,\ntři!\nHurá!
+room.33352	Daruma otoshi: Meiko (vedle!)
+room.33383	S kostkami to byl dobrý pokus.\nŠkoda, že rána šla do\nprázdna...
+room.33457	Šipková výzva
+room.33472	Před hodem pořádně zamiř...\nPřímo do černého! 393 bodů!
+room.33573	Šipková výzva (vedle)
+room.33599	Před hodem pořádně zamiř...\nJejda! Tak snad příště.
+room.33701	Něco si přej!
+room.33714	Něco si přej a hoď minci do\npokladny. Splní se to?
+room.33786	Něco si přej! (štědře)
+room.33813	Hoď do pokladny HROMADU mincí\na něco si přej! To se musí\nsplnit! Nebo ne?
+room.33908	Flamenco
+room.33917	Uvolni se a zatanči si\nflamenco! A na závěr pořádné\n„¡Olé!“.
+room.34004	Flamenco (ztracená růže)
+room.34028	Uvolni se a zatanči si\nflamenco! Jen ta růže nějak\nnestíhala.
+room.34124	Domácí kuchyně (smažená rýže)
+room.34155	Dnes je smažená rýže s pórkem!\nTajná přísada? Láska! Mňam, to\nvypadá skvěle!
+room.34241	Domácí kuchyně (roláda)
+room.34272	Jako dezert ovocná roláda!\nTajná přísada? Láska! Mňam, to\nvypadá skvěle!
+room.34354	Domácí kuchyně (puding)
+room.34388	Jako dezert puding à la mode!\nTajná přísada? Láska! Mňam, to\nvypadá skvěle!
+room.34471	Čerstvé onigiri (losos)
+room.34494	Z nejlepší rýže je nejlepší\nonigiri. Tohle s lososem je\nčerstvé, jen pro tebe!
+room.34588	Čerstvé onigiri (yukari)
+room.34611	Z nejlepší rýže je nejlepší\nonigiri. Tohle s červeným\nshiso je čerstvé, jen pro\ntebe!
+room.34714	Čerstvé onigiri (takana)
+room.34737	Z nejlepší rýže je nejlepší\nonigiri. Tohle s nakládanou\nzeleninou je čerstvé, jen pro\ntebe!
+room.34845	Vlastnoručně pletené (šála)
+room.34862	Upleteno speciálně pro tebe:\núplně nová šála! Snad se ti to\nlíbí!
+room.34946	Vlastnoručně pletené (rukavice)
+room.34964	Upleteno speciálně pro tebe:\nnové rukavice! Snad se ti to\nlíbí!
+room.35059	Vlastnoručně pletené (čepice)
+room.35079	Upleteno speciálně pro tebe:\nvlněná čepice! Snad se ti to\nlíbí!
+room.35166	Pojďme žonglovat! Jeden pěkně\nvysoko a... krásně chycený!
+room.35234	Žonglovací míčky (jejda!)
+room.35262	Pojďme žonglovat! Jeden pěkně\nvysoko a... ale ne,\nkatastrofa!
+room.35333	Stavění z kostek
+room.35354	Nenech kostky spadnout!\nKoukej, jaká parádní žirafa!
+room.35434	Stavění z kostek (spadlo)
+room.35462	Nenech kostky spadnout! No...\ntak to bychom měli.
+room.35538	Džus pro dva
+room.35552	Hele... ehm... nedáme si ten\ndžus napůl? Mňam! Dobrý, co?
+room.35614	Horké knedlíčky
+room.35628	Tyhle čerstvě napařené\nknedlíčky pálí jako čert!\nNedáme si jeden napůl?
+room.35715	Čas na takoyaki
+room.35729	Když tě někdo krmí takoyaki,\nzahřeje to tělo i duši.
+room.35801	Král grilu
+room.35819	Grilování nech na mně! Tady je\ntvoje porce přímo od krále\ngrilu.
+room.35900	Víření bubnů, prosím!
+room.35918	Činely musí zaznít přesně\nvčas, tak ne že budeš u bubnu\nlajdačit!
+room.36002	Kámen, nůžky, BUM!
+room.36014	Nejdřív kámen, nůžky, papír.\nVítěz praští dětským\nkladívkem, než si soupeř\nnasadí helmu!
+room.36154	Soba až k prasknutí
+room.36177	Soba, co hrdlo ráčí, paráda!\nAle ber si jen tolik, kolik\nopravdu sníš!
+room.36309	Jam session
+room.36321	Celá kapela se sešla, aby to\npořádně rozjela, i s parádními\npózami!
+room.36388	Hudební kvíz 01
+room.36401	Je čas na kvíz!\nOtázka na dynamiku!\nZnáš odpověď?
+room.36486	Hudební kvíz 02
+room.36499	Je čas na kvíz!\nOtázka na sčítání not!\nZnáš odpověď?
+room.36588	Hudební kvíz 03
+room.36601	Je čas na kvíz!\nOtázka na hudební klíče!\nZnáš odpověď?
+room.36675	Hudební kvíz 04
+room.36688	Je čas na kvíz!\nOtázka na stupnice!\nZnáš odpověď?
+room.36771	Hudební kvíz 05
+room.36784	Je čas na kvíz!\nOtázka na narozeniny postav!\nZnáš odpověď?
+room.36872	Hudební kvíz 06
+room.36885	Je čas na kvíz!\nOtázka na výšku postav!\nZnáš odpověď?
+room.36970	Hudební kvíz 07
+room.36983	Je čas na kvíz!\nOtázka na oblíbené tempo\npostav!\nZnáš odpověď?
+room.37084	Hudební kvíz 08
+room.37097	Je čas na kvíz!\nJaký předmět skrývá tahle\nsilueta?\nZnáš odpověď?
+room.37181	Hudební kvíz 09
+room.37194	Hudební kvíz 10
+room.37207	Hudební kvíz 11
+room.37220	Hudební kvíz 12
+room.37233	Je čas na kvíz!\nOtázka na cenu předmětu v Diva\nPoints!\nZnáš odpověď?
+room.37327	Hudební kvíz 13
+room.37340	Hudební kvíz 14
+room.37353	Hudební kvíz 15
+room.37366	Roztleskávačky
+room.37385	Popadni pompony a povzbuzuj!\nKřič nahlas a tancuj hrdě!
+room.37469	Přátelé samby
+room.37482	Pohybuj se ve strhujícím rytmu\na nech se unést bubny!
+room.37566	Kouzelný klobouk (Tako Luka)
+room.37588	Co skrývá kouzelný klobouk?\nRaz, dva, tři...!\nTako Luka!

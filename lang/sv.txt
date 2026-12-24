@@ -2089,7 +2089,6 @@ name	Svenska
 70030040	
 70030052	figuren.
 70030070	
-80000025	Figur
 80000100	Ta av
 90000000	Klara låten en gång.
 90000003	Klara låten 5 gånger.
@@ -2263,6 +2262,36 @@ name	Svenska
 90000433	(totalt).
 90000435	Combo på 860 noter i låten
 90000436	(totalt).
+80000001	Cyberpod (Miku)
+80000002	Cyberpod (Rin)
+80000003	Cyberpod (Len)
+80000004	Cyberpod (Luka)
+80000005	Cyberpod (Meiko)
+80000006	Cyberpod (Kaito)
+80000007	Hängande trädgårdar
+80000008	Sista läsåret
+80000009	Flickrum
+80000010	Blått slott
+80000011	Under körsbärsträden
+80000012	Sommarstrand
+80000013	Karmosinröda dagar
+80000014	Julfest
+80000015	Bus eller godis
+80000016	Klassiskt kafé
+80000018	Asiatisk
+80000019	Timmerstuga
+80000020	Gotisk
+80000021	Skogsstil
+80000022	Naturlig
+80000023	Minimalistisk
+80000024	Leksaksfabrik
+80000025	Figurer
+80000026	Kattrum
+80000027	39 000 mil
+80000028	Trädkoja
+80000029	Nattklubb
+80000030	Musikaliska ruiner
+80000031	Gamla tiders Japan
 menu.Display	Bild
 menu.Game	Spel
 menu.Controls	Kontroller
@@ -2434,3 +2463,520 @@ button.NAME	NAMN
 button.DIFF	NIVÅ
 button.CLEARS	KLARADE
 button.Favorites	Favoriter
+room.18032	Cyberpod (Miku)
+room.18090	Cyberpod (Rin)
+room.18147	Cyberpod (Len)
+room.18204	Cyberpod (Luka)
+room.18262	Cyberpod (Kaito)
+room.18321	Cyberpod (Meiko)
+room.18380	Under körsbärsträden
+room.18439	Sommarstrand
+room.18494	Karmosinröda dagar
+room.18549	Bus eller godis
+room.18606	Julfest
+room.18664	Flickrum
+room.18718	Hängande trädgårdar
+room.18776	Klassiskt kafé
+room.18831	Sista läsåret
+room.18885	Blått slott
+room.18993	Kattrum
+room.19046	Gamla tiders Japan
+room.19106	Nattklubb
+room.19158	39 000 mil
+room.19215	Trädkoja
+room.19267	Musikaliska ruiner
+room.19323	Asiatisk
+room.19329	Naturlig
+room.19337	Minimalistisk
+room.19348	Timmerstuga
+room.19358	Gotisk
+room.19365	Skogsstil
+room.19374	Leksaksfabrik
+room.19386	Figurer
+room.19396	Jukebox
+room.19404	Project DIVA-arkadspel
+room.19432	Banderoll: Hatsune Miku
+room.19452	Banderoll: Kagamine Rin
+room.19472	Banderoll: Kagamine Len
+room.19492	Banderoll: Megurine Luka
+room.19513	Banderoll: Meiko
+room.19526	Banderoll: Kaito
+room.19539	Banderoll: Hachune Miku
+room.19559	Banderoll: Shiteyan'yo
+room.19578	Banderoll: Tako Luka
+room.19595	Banderoll: Larval Rin
+room.19613	Röd itasha
+room.19624	Lila itasha
+room.19638	Miniångvält
+room.19655	Tonfiskkudde
+room.19672	Rullande Hachune Miku
+room.19692	Vit gitarr
+room.19705	Keyboard
+room.19714	Mikrofon
+room.19725	Högtalare
+room.19734	Prydnadsväxt
+room.19751	Totempåle
+room.19762	Badboll
+room.19773	Offerkista
+room.19787	Gyllene rustning
+room.19806	Silverrustning
+room.19827	Daruma otoshi: Miku
+room.19848	Daruma otoshi: Rin
+room.19868	Daruma otoshi: Len
+room.19888	Daruma otoshi: Luka
+room.19909	Daruma otoshi: Kaito
+room.19931	Daruma otoshi: Meiko
+room.19953	Darttavla
+room.19963	Äppelträd
+room.19974	Virveltrumma
+room.19985	Congas
+room.19997	Bläckfiskkruka
+room.20009	Träbänk
+room.20022	Tanabata-pynt
+room.20040	Kaito-snögubbe
+room.20054	Kylskåp
+room.20067	Tvättmaskin
+room.20083	Låda purjolök
+room.20096	Teleskop
+room.20106	Basketkorg
+room.20122	Gunghäst
+room.20136	Fläkt
+room.20149	Kaktus
+room.20156	Gitarrförstärkare
+room.20167	Cykel
+room.20175	Svart gitarr
+room.20188	Elbas
+room.20200	Graphy Collection-figur
+room.20226	Miku-reklamfigur
+room.20245	Miku-notboksfigur
+room.20269	Väckarklocka
+room.20281	Äggklocka
+room.20295	Mini-tv
+room.20303	Galleribok
+room.20320	Figur: Miku
+room.20334	Figur: Rin
+room.20347	Figur: Len
+room.20360	Figur: Luka
+room.20374	Figur: Kaito
+room.20389	Figur: Meiko
+room.20404	Purjolökslarm!
+room.20417	Rins och Lens racketar
+room.20435	Leksaksspö
+room.20451	Glassmaskin
+room.20469	Strut med 10 kulor
+room.20493	Sakeset
+room.20502	Ryska dockor
+room.20524	Filtdocka: Hachune Miku
+room.20547	Filtdocka: Tako Luka
+room.20567	Filtdocka: Shiteyan'yo
+room.20589	Filtdocka: Larval Rin
+room.20610	Filtdocka: Pylori Miku
+room.20632	Filtdocka: PyloRin
+room.20650	Systemkamera
+room.20661	Bärbar konsol
+room.20683	Blandade bakverk
+room.20699	Teservis
+room.20707	Skaldjursgryta
+room.20720	Spådomslåda
+room.20732	Halloweenpumpa
+room.20747	Julstrumpa
+room.20766	Grön blomvas
+room.20784	Gul blomvas
+room.20803	Rosa blomvas
+room.20820	Fiskskål (röd fisk)
+room.20840	Fiskskål (svart fisk)
+room.20862	Fiskskål (vit fisk)
+room.20884	Hög hatt
+room.20893	Stekplatta
+room.20903	Nästa generations konsol
+room.20925	Trumpet
+room.20933	Pompoms
+room.20942	Frågesportsskyltar
+room.20961	Oändlig soba
+room.20978	Purjolökssvärd
+room.20988	Hina-dockor Rin och Len
+room.21009	Metronom
+room.21019	Mikrovågsugn
+room.21029	Svart telefon
+room.21045	Bonsai
+room.21057	Xylofon
+room.21067	Pianica
+room.21075	Garnnystan
+room.21089	Mixerbord
+room.21102	Kompass
+room.21110	Glaslykta
+room.21124	Gammal radio
+room.21141	Tsukimi-bullar
+room.21159	Leksakshammare
+room.21250	Figur: Mikudayo
+room.21268	Anslagstavla
+room.21278	Digital skylt
+room.21291	Hängande pannor
+room.21304	Miku-väderdocka
+room.21322	Uppochnedvänd väderdocka
+room.21343	Gökur
+room.21356	Hjorthuvud
+room.21374	Björnhuvud
+room.21392	Figurkrans
+room.21409	Högtalare
+room.21417	Skattkarta
+room.21430	Kattleksaker
+room.21439	Dekal: Miku
+room.21450	Dekal: Rin
+room.21460	Dekal: Len
+room.21470	Dekal: Luka
+room.21481	Dekal: Kaito
+room.21493	Dekal: Meiko
+room.21505	”Kosmisk diva”
+room.21519	”99 procent Rin”
+room.21536	”Len-timental”
+room.21560	”Språklärarinnan”
+room.21585	”Lite på lyset”
+room.21601	”Glass V3”
+room.21616	”Galen skapare”
+room.21632	”En riktig ängel dayo”
+room.21652	”Regel 1: var söt”
+room.21681	”Vårt 39:e årsmöte”
+room.21707	Affisch: Miku
+room.21719	Affisch: Rin
+room.21730	Affisch: Len
+room.21741	Affisch: Luka
+room.21753	Affisch: Kaito
+room.21766	Affisch: Meiko
+room.21779	Premiumaffisch: Miku
+room.21800	Premiumaffisch: Rin
+room.21819	Premiumaffisch: Len
+room.21838	Premiumaffisch: Luka
+room.21858	Premiumaffisch: Kaito
+room.21879	Premiumaffisch: Meiko
+room.21900	Magical Mirai-affisch 01
+room.21924	Magical Mirai-affisch 02
+room.21948	Sång till sommarhimlen
+room.21978	KARENT-affisch
+room.21992	”Gästfrihet”
+room.22006	Grönsaksjuice
+room.22022	Mjölk
+room.22027	Läsk med glass
+room.22038	Apelsinjuice
+room.22051	Iskaffe
+room.22063	Melonläsk
+room.22074	Taiyaki
+room.22082	Macaroner
+room.22091	Kakor
+room.22099	Munkar
+room.22106	Tonfisksushi
+room.22117	Omurice
+room.22129	Tårta (spelaren)
+room.22152	Tårta (Miku)
+room.22173	Tårta (Rin och Len)
+room.22199	Tårta (Luka)
+room.22220	Tårta (Kaito)
+room.22242	Tårta (Meiko)
+room.22264	Sångbok
+room.22274	Rund solfjäder
+room.22283	Solrosor
+room.22294	Tulpaner
+room.22301	Prästkragar
+room.22309	Nallebjörn
+room.22322	Gosekanin
+room.22337	Gosekatt
+room.22349	Pappersolfjäder
+room.22359	Gubben i lådan
+room.22375	Maracas
+room.22383	Tamburin
+room.22394	Kalligrafipapper
+room.22412	Skissblock
+room.22423	Risbal
+room.22436	Fyllda ångbullar
+room.22446	Takoyaki
+room.22455	Riven is
+room.22466	Pizza
+room.22472	Spaghetti
+room.22482	Hamburgare
+room.22492	Petit-choux-torn
+room.22509	Pepparkakshus
+room.22527	Kyckling- och purjospett
+room.22549	Apelsingelé
+room.22562	Bananmuffin
+room.22576	Tonfiskcarpaccio
+room.22591	Glassbägare
+room.22605	Likörpraliner
+room.22624	En ros
+room.22636	Köksredskap
+room.22645	Stickset
+room.22658	Jonglerbollar
+room.22676	Byggklossar
+room.22692	Kolgrill
+room.22707	Fingrar på tangenterna
+room.22728	Klaviaturen bad om att få bli\nspelad på, och så blev det!\nLjuva melodier överallt!
+room.22834	Episkt gitarrsolo
+room.22851	Vem gillar inte ett bra\ngitarrsolo? Allt övande gav\nverkligen resultat!
+room.22933	Gröna fingrar
+room.22945	Prata med växterna när du\nvattnar dem. De kanske växer\ndig över huvudet!
+room.23029	Rustningsduell (guld)
+room.23054	Rustningen gör krigaren.\nGyllene rustning, gör dig redo\nför äkta kämparanda!
+room.23147	Rustningsduell (silver)
+room.23174	Rustningen gör krigaren.\nSilverrustning, gör dig redo\nför äkta kämparanda!
+room.23269	Vad det doftar! (grön vas)
+room.23301	Blomdoft är så avkopplande!\nHur doftade de här vackra blå\nblommorna, tro?
+room.23384	Vad det doftar! (gul vas)
+room.23417	Blomdoft är så avkopplande!\nHur doftade de här vackra gula\nblommorna, tro?
+room.23502	Vad det doftar! (rosa vas)
+room.23533	Blomdoft är så avkopplande!\nHur doftade de här vackra rosa\nblommorna, tro?
+room.23616	Hej, guldfisken! (röd)
+room.23646	Dags att träffa vår nya röda\nguldfisk. Den verkar vinka med\nfenorna.
+room.23732	Hej, guldfisken! (svart)
+room.23764	Dags att träffa vår nya svarta\nguldfisk. Den verkar vinka med\nfenorna.
+room.23853	Hej, guldfisken! (vit)
+room.23885	Dags att träffa vår nya vita\nguldfisk. Den verkar vinka med\nfenorna.
+room.23973	Miku i närbild
+room.24002	Figuren av Miku står på plats.\nDags att ta sig en ordentlig\ntitt.
+room.24070	Rin i närbild
+room.24098	Figuren av Rin står på plats.\nDags att ta sig en ordentlig\ntitt.
+room.24164	Len i närbild
+room.24192	Figuren av Len står på plats.\nDags att ta sig en ordentlig\ntitt.
+room.24258	Luka i närbild
+room.24287	Figuren av Luka står på plats.\nDags att ta sig en ordentlig\ntitt.
+room.24354	Kaito i närbild
+room.24384	Figuren av Kaito står på\nplats. Dags att ta sig en\nordentlig titt.
+room.24452	Meiko i närbild
+room.24482	Figuren av Meiko står på\nplats. Dags att ta sig en\nordentlig titt.
+room.24550	Dagens tur: USEL!
+room.24582	Dagens tur: USEL! Nåja, det\nkan bara bli bättre. Lycka\ntill!
+room.24663	Dagens tur: SÅDÄR
+room.24697	Dagens tur: SÅDÄR! Det kanske\nblir bättre senare i dag.
+room.24777	Dagens tur: STRÅLANDE!
+room.24810	Dagens tur: STRÅLANDE!\nGrattis, du har en toppendag\nframför dig!
+room.24900	Öppen scen
+room.24909	På en bra spelning vill ingen\nge upp platsen mitt på scenen!
+room.24982	En purjolök till!
+room.25000	Tryck i så många purjolökar du\nkan, men hoppar dockan ut\nförlorar du! Vem har turen?
+room.25109	Vem får vilken bit?
+room.25131	”Ole dole doff... hoppsan!” Vi\nvalde samma tårta! Vi försöker\nigen...
+room.25216	Strid utan nåd
+room.25249	Tappar du fokus en sekund när\nvi spelar, då är du chanslös!
+room.25346	High noon
+room.25356	Som två revolvermän i Vilda\nvästern: här gäller det att\ndra med stil!
+room.25450	Nå, hur smakar det?
+room.25470	Det här svarta teet är gjort\npå fina teblad. Vad tycker ni?
+room.25549	Säg ”omelett”!
+room.25576	Dags för foto! Kom igen, du\nmåste springa fortare än så!
+room.25637	Låt mig!
+room.25655	Det finns alltid någon som tar\nbefälet över grytan och\nserverar alla andra.
+room.25750	Maracasyra
+room.25765	När det svänger som bäst,\nskaka maracasen allt du kan\noch våga inte sluta!
+room.25847	Huvud eller stjärt?
+room.25863	Börjar man äta en taiyaki från\nhuvudet eller stjärten? Vilket\nläckert dilemma!
+room.25958	Sushi utan stopp
+room.25973	Sushi är gott, men ta det\nlugnt när du äter. Den\nspringer ingenstans.
+room.26070	Solfjädersgympa
+room.26087	Med en sådan solfjäder är det\nbara att fläkta på. Fläkt,\nfläkt, fläkt!
+room.26175	Gapa stort!
+room.26186	En omurice är ännu godare när\nman delar den med någon man\ngillar. Gapa stort!
+room.26280	Katten i lådan
+room.26295	Vad finns i lådan? Oj, en vit\nkattunge! Söt, men vilken\növerraskning!
+room.26390	Det satt fint! (apelsinjuice)
+room.26425	Ett svalkande glas\napelsinjuice får alltid fram\nett leende.
+room.26497	Det satt fint! (iskaffe)
+room.26531	Ett svalkande glas iskaffe får\nalltid fram ett leende.
+room.26602	Det satt fint! (melonläsk)
+room.26635	Ett svalkande glas melonläsk\nfår alltid fram ett leende.
+room.26704	Fikadags (macaroner)
+room.26726	Ibland behöver man något sött,\nsom en macaron, för att\nslappna av.
+room.26805	Fikadags (kakor)
+room.26826	Ibland behöver man något sött,\nsom en kaka, för att slappna\nav.
+room.26904	Fikadags (munkar)
+room.26924	Ibland behöver man något sött,\nsom en munk, för att slappna\nav.
+room.27001	Säg det med blommor (solrosor)
+room.27034	En bukett får alla att le!\nSolrosor står för beundran.
+room.27113	Säg det med blommor (tulpaner)
+room.27142	En bukett får alla att le!\nTulpaner står för medkänsla.
+room.27219	Säg det med blommor (prästkragar)
+room.27249	En bukett får alla att le!\nPrästkragar står för\nuppriktighet.
+room.27325	Min mjuka vän (björn)
+room.27349	Ett gosedjur kan smälta det\nkallaste hjärta. Visst är den\nhär björnen söt?
+room.27434	Min mjuka vän (kanin)
+room.27460	Ett gosedjur kan smälta det\nkallaste hjärta. Visst är den\nhär kaninen söt?
+room.27548	Min mjuka vän (katt)
+room.27571	Ett gosedjur kan smälta det\nkallaste hjärta. Visst är den\nhär katten söt?
+room.27656	Kalligrafi, 1 dan: Vilket fynd
+room.27691	Lugna sinnet och låt hjärtat\nstyra penseln. Vad säger\nbläcket?\n”Vilket fynd”
+room.27789	Kalligrafi, 2 dan: Hemmasittare
+room.27827	Lugna sinnet och låt hjärtat\nstyra penseln. Vad säger\nbläcket?\n”Hemmasittare”
+room.27928	Kalligrafi, 3 dan: Älskar sång
+room.27964	Lugna sinnet och låt hjärtat\nstyra penseln. Vad säger\nbläcket?\n”Älskar sång”
+room.28063	Kalligrafi, 4 dan: En ängel!
+room.28098	Lugna sinnet och låt hjärtat\nstyra penseln. Vad säger\nbläcket?\n”En ängel!”
+room.28196	Kalligrafi, 5 dan: Filmatiserad
+room.28234	Lugna sinnet och låt hjärtat\nstyra penseln. Vad säger\nbläcket?\n”Filmatiserad”
+room.28335	Kalligrafi, 6 dan: Legend
+room.28370	Lugna sinnet och låt hjärtat\nstyra penseln. Vad säger\nbläcket?\n”Legend”
+room.28468	Tamburintvillingar
+room.28485	När det gäller tamburin är två\nhuvuden och två par händer\nmycket bättre än ett.
+room.28586	Följ maestron
+room.28605	Det skulle bli en kör, men det\nblev dirigenten som sjöng\nsolo!
+room.28696	Frukta solfjädern!
+room.28710	Om du vet ditt eget bästa\nförsöker du INTE sno den där\ntaiyakin från bordet...
+room.28798	Konstnärlig (bra): Miku
+room.28834	Nu prövar vi vår konstnärliga\nådra! Är det inte Miku på\npricken?
+room.28908	Konstnärlig (dåligt): Miku
+room.28943	Nu prövar vi vår konstnärliga\nådra! Öh... visst liknar det\nMiku lite?
+room.29025	Konstnärlig (bra): Rin
+room.29060	Nu prövar vi vår konstnärliga\nådra! Är det inte Rin på\npricken?
+room.29133	Konstnärlig (dåligt): Rin
+room.29167	Nu prövar vi vår konstnärliga\nådra! Öh... visst liknar det\nRin lite?
+room.29248	Konstnärlig (bra): Len
+room.29283	Nu prövar vi vår konstnärliga\nådra! Är det inte Len på\npricken?
+room.29356	Konstnärlig (dåligt): Len
+room.29390	Nu prövar vi vår konstnärliga\nådra! Öh... visst liknar det\nLen lite?
+room.29471	Konstnärlig (bra): Luka
+room.29507	Nu prövar vi vår konstnärliga\nådra! Är det inte Luka på\npricken?
+room.29581	Konstnärlig (dåligt): Luka
+room.29616	Nu prövar vi vår konstnärliga\nådra! Öh... visst liknar det\nLuka lite?
+room.29698	Konstnärlig (bra): Kaito
+room.29735	Nu prövar vi vår konstnärliga\nådra! Är det inte Kaito på\npricken?
+room.29810	Konstnärlig (dåligt): Kaito
+room.29846	Nu prövar vi vår konstnärliga\nådra! Öh... visst liknar det\nKaito lite?
+room.29929	Konstnärlig (bra): Meiko
+room.29966	Nu prövar vi vår konstnärliga\nådra! Är det inte Meiko på\npricken?
+room.30041	Konstnärlig (dåligt): Meiko
+room.30077	Nu prövar vi vår konstnärliga\nådra! Öh... visst liknar det\nMeiko lite?
+room.30160	Grattis på födelsedagen, Miku!
+room.30181	Miku fyller år den 31 augusti!\nLåt oss fira med den här fina\ntårtan!
+room.30253	Grattis, Rin och Len!
+room.30281	Rin och Len fyller år den 27\ndecember! Låt oss fira med den\nhär fina tårtan!
+room.30365	Grattis på födelsedagen, Luka!
+room.30386	Luka fyller år den 30 januari!\nLåt oss fira med den här fina\ntårtan!
+room.30460	Grattis på födelsedagen, Kaito!
+room.30482	Kaito fyller år den 17\nfebruari! Låt oss fira med den\nhär fina tårtan!
+room.30558	Grattis på födelsedagen, Meiko!
+room.30580	Meiko fyller år den 5\nnovember! Låt oss fira med den\nhär fina tårtan!
+room.30656	Grattis på födelsedagen!
+room.30679	Har den äran på födelsedagen!\nNu är det dags att fira!
+room.30721	Trollerihatt (blommor)
+room.30741	Vad döljer sig i\ntrollerihatten? Ett, två,\ntre...!\nEn blombukett!
+room.30850	Trollerihatt (Hachune Miku)
+room.30875	Vad döljer sig i\ntrollerihatten? Ett, två,\ntre...!\nEn Hachune Miku!?
+room.30986	Trollerihatt (Shiteyan'yo)
+room.31010	Vad döljer sig i\ntrollerihatten? Ett, två,\ntre...!\nEn Shiteyan'yo!?
+room.31120	Trollerihatt (Larval Rin)
+room.31143	Vad döljer sig i\ntrollerihatten? Ett, två,\ntre...!\nEn Larval Rin!?
+room.31252	Trollerihatt (Pylori Miku)
+room.31276	Vad döljer sig i\ntrollerihatten? Ett, två,\ntre...!\nEn Pylori Miku!
+room.31383	Trollerihatt (PyloRin)
+room.31403	Vad döljer sig i\ntrollerihatten? Ett, två,\ntre...!\nEn PyloRin!
+room.31506	Trumpetmarsch
+room.31520	Blås stolt i trumpeten och\nmarschera! Och ta den höga\ntonen på slutet.
+room.31600	Vända okonomiyaki
+room.31621	Att vända en okonomiyaki\nkräver full koncentration!\nHopp, snyggt jobbat!
+room.31714	Vända pannkaka
+room.31731	Att vända en pannkaka kräver\nfull koncentration!\nHopp, snyggt jobbat!
+room.31820	Vända stekt ägg
+room.31839	Att vända ett stekt ägg kräver\nfull koncentration!\nHopp, snyggt jobbat!
+room.31927	Tappad okonomiyaki
+room.31952	Att vända en okonomiyaki\nkräver full koncentration!\nVa? Vart tog det vägen?
+room.32044	Tappad pannkaka
+room.32065	Att vända en pannkaka kräver\nfull koncentration!\nVa? Vart tog det vägen?
+room.32153	Tappad ägg
+room.32176	Att vända ett stekt ägg kräver\nfull koncentration!\nVa? Vart tog det vägen?
+room.32263	Slå ut klossarna en i taget\ntills bara huvudet på Miku är\nkvar! Ett, två, tre!\nHurra!
+room.32359	Daruma otoshi: Miku (miss!)
+room.32389	Bra försök med klossarna av\nMiku. Synd att slaget gick\nrakt ut i luften...
+room.32462	Slå ut klossarna en i taget\ntills bara huvudet på Rin är\nkvar! Ett, två, tre!\nHurra!
+room.32557	Daruma otoshi: Rin (miss!)
+room.32586	Bra försök med klossarna av\nRin. Synd att slaget gick rakt\nut i luften...
+room.32658	Slå ut klossarna en i taget\ntills bara huvudet på Len är\nkvar! Ett, två, tre!\nHurra!
+room.32753	Daruma otoshi: Len (miss!)
+room.32782	Bra försök med klossarna av\nLen. Synd att slaget gick rakt\nut i luften...
+room.32854	Slå ut klossarna en i taget\ntills bara huvudet på Luka är\nkvar! Ett, två, tre!\nHurra!
+room.32950	Daruma otoshi: Luka (miss!)
+room.32980	Bra försök med klossarna av\nLuka. Synd att slaget gick\nrakt ut i luften...
+room.33053	Slå ut klossarna en i taget\ntills bara huvudet på Kaito är\nkvar! Ett, två, tre!\nHurra!
+room.33150	Daruma otoshi: Kaito (miss!)
+room.33181	Bra försök med klossarna av\nKaito. Synd att slaget gick\nrakt ut i luften...
+room.33255	Slå ut klossarna en i taget\ntills bara huvudet på Meiko är\nkvar! Ett, två, tre!\nHurra!
+room.33352	Daruma otoshi: Meiko (miss!)
+room.33383	Bra försök med klossarna av\nMeiko. Synd att slaget gick\nrakt ut i luften...
+room.33457	Dartutmaning
+room.33472	Sikta noga innan du kastar...\nMitt i prick! 393 poäng!
+room.33573	Dartutmaning (bom)
+room.33599	Sikta noga innan du kastar...\nHoppsan! Bättre lycka nästa\ngång.
+room.33701	Önska dig något!
+room.33714	Önska dig något och kasta ett\nmynt i kistan. Kommer det att\nslå in?
+room.33786	Önska dig något! (generös)
+room.33813	Kasta en HÖG med mynt i kistan\noch önska dig något! Det måste\nju slå in! Eller hur?
+room.33908	Flamenco
+room.33917	Släpp loss och dansa flamenco!\nOch avsluta med ett rejält\n”¡Olé!”.
+room.34004	Flamenco (tappad ros)
+room.34028	Släpp loss och dansa flamenco!\nMen rosen hängde visst inte\nmed.
+room.34124	Hemlagat (stekt ris)
+room.34155	I dag blir det stekt ris med\npurjolök! Den hemliga\ningrediensen? Kärlek! Mmm, vad\ngott det ser ut!
+room.34241	Hemlagat (rulltårta)
+room.34272	Till efterrätt: rulltårta med\nbär! Den hemliga ingrediensen?\nKärlek! Mmm, vad gott det ser\nut!
+room.34354	Hemlagat (pudding)
+room.34388	Till efterrätt: pudding à la\nmode! Den hemliga\ningrediensen? Kärlek! Mmm, vad\ngott det ser ut!
+room.34471	Färsk onigiri (lax)
+room.34494	Bäst ris ger bäst onigiri. Den\nhär med lax är nygjord, bara\nför dig!
+room.34588	Färsk onigiri (yukari)
+room.34611	Bäst ris ger bäst onigiri. Den\nhär med röd shiso är nygjord,\nbara för dig!
+room.34714	Färsk onigiri (takana)
+room.34737	Bäst ris ger bäst onigiri. Den\nhär med inlagda grönsaker är\nnygjord, bara för dig!
+room.34845	Hemstickat (halsduk)
+room.34862	Stickat speciellt för dig: en\nny halsduk! Hoppas du gillar\ndet!
+room.34946	Hemstickat (vantar)
+room.34964	Stickat speciellt för dig: ett\npar vantar! Hoppas du gillar\ndet!
+room.35059	Hemstickat (mössa)
+room.35079	Stickat speciellt för dig: en\nyllemössa! Hoppas du gillar\ndet!
+room.35166	Nu jonglerar vi! Kasta en\nriktigt högt och... snyggt\nfångat!
+room.35234	Jonglerbollar (hoppsan!)
+room.35262	Nu jonglerar vi! Kasta en\nriktigt högt och... åh nej,\nfiasko!
+room.35333	Bygga med klossar
+room.35354	Låt inte klossarna rasa! Kolla\nvilken häftig giraff!
+room.35434	Bygga med klossar (ras)
+room.35462	Låt inte klossarna rasa!\nJaha... så gick det med det.
+room.35538	Juice för två
+room.35552	Du... öh... ska vi dela på\njuicen? Mmm! Visst är den god?
+room.35614	Heta ångbullar
+room.35628	De här fyllda ångbullarna är\nrykande heta! Ska vi dela på\nen?
+room.35715	Takoyakidags
+room.35729	Att bli matad med takoyaki\nvärmer både kropp och själ.
+room.35801	Grillmästaren
+room.35819	Jag sköter grillen! Här är din\ndel, serverad av grillmästaren\nsjälv.
+room.35900	Trumvirvel, tack!
+room.35918	Cymbalerna måste komma exakt\nrätt, så slappa inte av på\ntrumman!
+room.36002	Sten, sax, BONK!
+room.36014	Först sten, sax, påse.\nVinnaren slår till med\nleksakshammaren innan den\nandra fått på sig hjälmen!
+room.36154	Soba tills du storknar
+room.36177	Hur mycket soba som helst,\nhärligt! Men ta inte mer än du\norkar!
+room.36309	Jam
+room.36321	Hela bandet är samlat för att\nrocka loss, med coola poser\noch allt!
+room.36388	Musikquiz 01
+room.36401	Dags för quiz!\nEn fråga om dynamik!\nKan du svaret?
+room.36486	Musikquiz 02
+room.36499	Dags för quiz!\nEn fråga om att addera noter!\nKan du svaret?
+room.36588	Musikquiz 03
+room.36601	Dags för quiz!\nEn fråga om klaver!\nKan du svaret?
+room.36675	Musikquiz 04
+room.36688	Dags för quiz!\nEn fråga om skalor!\nKan du svaret?
+room.36771	Musikquiz 05
+room.36784	Dags för quiz!\nEn fråga om figurernas\nfödelsedagar!\nKan du svaret?
+room.36872	Musikquiz 06
+room.36885	Dags för quiz!\nEn fråga om figurernas längd!\nKan du svaret?
+room.36970	Musikquiz 07
+room.36983	Dags för quiz!\nEn fråga om figurernas\nfavorittempo!\nKan du svaret?
+room.37084	Musikquiz 08
+room.37097	Dags för quiz!\nVilket föremål är den här\nsiluetten?\nKan du svaret?
+room.37181	Musikquiz 09
+room.37194	Musikquiz 10
+room.37207	Musikquiz 11
+room.37220	Musikquiz 12
+room.37233	Dags för quiz!\nEn fråga om vad ett föremål\nkostar i Diva Points!\nKan du svaret?
+room.37327	Musikquiz 13
+room.37340	Musikquiz 14
+room.37353	Musikquiz 15
+room.37366	Hejaklack
+room.37385	Ta fram pompomsen och heja!\nRopa högt och dansa stolt!
+room.37469	Sambavänner
+room.37482	Rör dig till den svängiga\nrytmen och låt trummorna ta\növer!
+room.37566	Trollerihatt (Tako Luka)
+room.37588	Vad döljer sig i\ntrollerihatten? Ett, två,\ntre...!\nEn Tako Luka!

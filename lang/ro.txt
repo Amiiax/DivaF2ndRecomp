@@ -2090,7 +2090,6 @@ letters	ĂăȘșȚț
 70030040	
 70030052	personaj.
 70030070	
-80000025	Personaj
 80000100	Dă jos
 90000000	Termină melodia o dată.
 90000003	Termin-o de 5 ori.
@@ -2264,6 +2263,36 @@ letters	ĂăȘșȚț
 90000433	(total).
 90000435	Combo de 860 la melodia asta
 90000436	(total).
+80000001	Cyberpod (Miku)
+80000002	Cyberpod (Rin)
+80000003	Cyberpod (Len)
+80000004	Cyberpod (Luka)
+80000005	Cyberpod (Meiko)
+80000006	Cyberpod (Kaito)
+80000007	Grădini suspendate
+80000008	Ultimul an de liceu
+80000009	Cameră de fată
+80000010	Castel albastru
+80000011	Sub cireși
+80000012	Plajă de vară
+80000013	Zile stacojii
+80000014	Petrecere de Crăciun
+80000015	Ne dați ori nu ne dați
+80000016	Cafenea clasică
+80000018	Asiatic
+80000019	Cabană din bușteni
+80000020	Gotic
+80000021	De pădure
+80000022	Natural
+80000023	Minimalist
+80000024	Fabrică de jucării
+80000025	Personaje
+80000026	Camera pisicuțelor
+80000027	39.000 de leghe
+80000028	Casă în copac
+80000029	Club de noapte
+80000030	Ruine muzicale
+80000031	Japonia de altădată
 menu.Display	Imagine
 menu.Game	Joc
 menu.Controls	Comenzi
@@ -2436,3 +2465,520 @@ button.NAME	NUME
 button.DIFF	NIVEL
 button.CLEARS	TERMINATE
 button.Favorites	Favorite
+room.18032	Cyberpod (Miku)
+room.18090	Cyberpod (Rin)
+room.18147	Cyberpod (Len)
+room.18204	Cyberpod (Luka)
+room.18262	Cyberpod (Kaito)
+room.18321	Cyberpod (Meiko)
+room.18380	Sub cireși
+room.18439	Plajă de vară
+room.18494	Zile stacojii
+room.18549	Ne dați ori nu ne dați
+room.18606	Petrecere de Crăciun
+room.18664	Cameră de fată
+room.18718	Grădini suspendate
+room.18776	Cafenea clasică
+room.18831	Ultimul an de liceu
+room.18885	Castel albastru
+room.18993	Camera pisicuțelor
+room.19046	Japonia de altădată
+room.19106	Club de noapte
+room.19158	39.000 de leghe
+room.19215	Casă în copac
+room.19267	Ruine muzicale
+room.19323	Asiatic
+room.19329	Natural
+room.19337	Minimalist
+room.19348	Cabană din bușteni
+room.19358	Gotic
+room.19365	De pădure
+room.19374	Fabrică de jucării
+room.19386	Personaje
+room.19396	Tonomat
+room.19404	Aparat Project DIVA
+room.19432	Banner: Hatsune Miku
+room.19452	Banner: Kagamine Rin
+room.19472	Banner: Kagamine Len
+room.19492	Banner: Megurine Luka
+room.19513	Banner: Meiko
+room.19526	Banner: Kaito
+room.19539	Banner: Hachune Miku
+room.19559	Banner: Shiteyan'yo
+room.19578	Banner: Tako Luka
+room.19595	Banner: Larval Rin
+room.19613	Itasha roșie
+room.19624	Itasha mov
+room.19638	Mini-compactor
+room.19655	Pernă ton
+room.19672	Hachune Miku pe roți
+room.19692	Chitară albă
+room.19705	Claviatură
+room.19714	Microfon
+room.19725	Boxe
+room.19734	Plantă decorativă
+room.19751	Totem
+room.19762	Minge de plajă
+room.19773	Cutie de ofrande
+room.19787	Armură de aur
+room.19806	Armură de argint
+room.19827	Daruma otoshi: Miku
+room.19848	Daruma otoshi: Rin
+room.19868	Daruma otoshi: Len
+room.19888	Daruma otoshi: Luka
+room.19909	Daruma otoshi: Kaito
+room.19931	Daruma otoshi: Meiko
+room.19953	Țintă de darts
+room.19963	Măr
+room.19974	Tobă mică
+room.19985	Conga
+room.19997	Oală pentru caracatițe
+room.20009	Bancă de lemn
+room.20022	Decor Tanabata
+room.20040	Om de zăpadă Kaito
+room.20054	Frigider
+room.20067	Mașină de spălat
+room.20083	Ladă cu praz
+room.20096	Telescop
+room.20106	Coș de baschet
+room.20122	Căluț balansoar
+room.20136	Ventilator
+room.20149	Cactus
+room.20156	Amplificator de chitară
+room.20167	Bicicletă
+room.20175	Chitară neagră
+room.20188	Chitară bas
+room.20200	Panou Graphy Collection
+room.20226	Panou publicitar Miku
+room.20245	Panou caiet Miku
+room.20269	Ceas deșteptător
+room.20281	Cronometru
+room.20295	Mini-televizor
+room.20303	Carte de galerie
+room.20320	Figurină: Miku
+room.20334	Figurină: Rin
+room.20347	Figurină: Len
+room.20360	Figurină: Luka
+room.20374	Figurină: Kaito
+room.20389	Figurină: Meiko
+room.20404	Atenție, praz!
+room.20417	Rachetele lui Rin și Len
+room.20435	Undiță de jucărie
+room.20451	Aparat de înghețată
+room.20469	Cornet cu 10 cupe
+room.20493	Set de sake
+room.20502	Păpuși matrioșka
+room.20524	Păpușă din fetru: Hachune Miku
+room.20547	Păpușă din fetru: Tako Luka
+room.20567	Păpușă din fetru: Shiteyan'yo
+room.20589	Păpușă din fetru: Larval Rin
+room.20610	Păpușă din fetru: Pylori Miku
+room.20632	Păpușă din fetru: PyloRin
+room.20650	Aparat foto reflex
+room.20661	Consolă portabilă
+room.20683	Prăjituri asortate
+room.20699	Set de ceai
+room.20707	Tocăniță de fructe de mare
+room.20720	Cutie cu preziceri
+room.20732	Dovleac de Halloween
+room.20747	Ciorap de Crăciun
+room.20766	Vază verde
+room.20784	Vază galbenă
+room.20803	Vază roz
+room.20820	Acvariu (pește roșu)
+room.20840	Acvariu (pește negru)
+room.20862	Acvariu (pește alb)
+room.20884	Joben
+room.20893	Plită
+room.20903	Consolă de nouă generație
+room.20925	Trompetă
+room.20933	Pompoane
+room.20942	Panouri de concurs
+room.20961	Soba fără sfârșit
+room.20978	Sabie-praz
+room.20988	Păpuși Hina Rin și Len
+room.21009	Metronom
+room.21019	Cuptor cu microunde
+room.21029	Telefon negru
+room.21045	Bonsai
+room.21057	Xilofon
+room.21067	Pianică
+room.21075	Gheme de lână
+room.21089	Masă de mixaj
+room.21102	Busolă
+room.21110	Felinar de sticlă
+room.21124	Radio vechi
+room.21141	Găluște Tsukimi
+room.21159	Ciocan de jucărie
+room.21250	Figurină: Mikudayo
+room.21268	Panou de plută
+room.21278	Panou digital
+room.21291	Tigăi suspendate
+room.21304	Păpușă de vreme Miku
+room.21322	Păpușă de vreme răsturnată
+room.21343	Ceas cu cuc
+room.21356	Cap de cerb
+room.21374	Cap de urs
+room.21392	Coroniță cu personaje
+room.21409	Difuzor
+room.21417	Hartă a comorii
+room.21430	Jucării de pisici
+room.21439	Abțibild: Miku
+room.21450	Abțibild: Rin
+room.21460	Abțibild: Len
+room.21470	Abțibild: Luka
+room.21481	Abțibild: Kaito
+room.21493	Abțibild: Meiko
+room.21505	„Divă cosmică”
+room.21519	„99% Rin”
+room.21536	„Len-timental”
+room.21560	„Profa de limbi”
+room.21585	„Puțin amețită”
+room.21601	„Înghețată V3”
+room.21616	„Creatoare nebună”
+room.21632	„Un înger adevărat dayo”
+room.21652	„Regula 1: fii drăguț”
+room.21681	„A 39-a adunare anuală”
+room.21707	Afiș: Miku
+room.21719	Afiș: Rin
+room.21730	Afiș: Len
+room.21741	Afiș: Luka
+room.21753	Afiș: Kaito
+room.21766	Afiș: Meiko
+room.21779	Afiș premium: Miku
+room.21800	Afiș premium: Rin
+room.21819	Afiș premium: Len
+room.21838	Afiș premium: Luka
+room.21858	Afiș premium: Kaito
+room.21879	Afiș premium: Meiko
+room.21900	Afiș Magical Mirai 01
+room.21924	Afiș Magical Mirai 02
+room.21948	Cântec pentru cerul verii
+room.21978	Afiș KARENT
+room.21992	„Ospitalitate”
+room.22006	Suc de legume
+room.22022	Lapte
+room.22027	Suc cu înghețată
+room.22038	Suc de portocale
+room.22051	Cafea cu gheață
+room.22063	Suc de pepene
+room.22074	Taiyaki
+room.22082	Macarons
+room.22091	Fursecuri
+room.22099	Gogoși
+room.22106	Sushi cu ton
+room.22117	Omurice
+room.22129	Tort (jucător)
+room.22152	Tort (Miku)
+room.22173	Tort (Rin și Len)
+room.22199	Tort (Luka)
+room.22220	Tort (Kaito)
+room.22242	Tort (Meiko)
+room.22264	Carte de cântece
+room.22274	Evantai rotund
+room.22283	Floarea-soarelui
+room.22294	Lalele
+room.22301	Margarete
+room.22309	Ursuleț de pluș
+room.22322	Iepuraș de pluș
+room.22337	Pisică de pluș
+room.22349	Evantai de hârtie
+room.22359	Cutie cu surpriză
+room.22375	Maracas
+room.22383	Tamburină
+room.22394	Hârtie de caligrafie
+room.22412	Caiet de schițe
+room.22423	Balot de orez
+room.22436	Chifle cu carne
+room.22446	Takoyaki
+room.22455	Gheață cu sirop
+room.22466	Pizza
+room.22472	Spaghete
+room.22482	Hamburger
+room.22492	Turn de choux
+room.22509	Căsuță de turtă dulce
+room.22527	Frigăruie de pui cu praz
+room.22549	Jeleu de portocale
+room.22562	Brioșă cu banane
+room.22576	Carpaccio de ton
+room.22591	Înghețată la pahar
+room.22605	Bomboane cu lichior
+room.22624	Un trandafir
+room.22636	Vase de gătit
+room.22645	Set de tricotat
+room.22658	Mingi de jonglat
+room.22676	Cuburi
+room.22692	Grătar cu cărbuni
+room.22707	Degete pe clape
+room.22728	Clapele se rugau să fie\napăsate, și așa a și fost!\nMelodii dulci peste tot!
+room.22834	Solo epic de chitară
+room.22851	Cui nu-i place un solo bun de\nchitară? Tot exercițiul și-a\narătat roadele!
+room.22933	Mână bună la plante
+room.22945	Vorbește cu plantele tale când\nle uzi. Poate o să te întreacă\nîn înălțime!
+room.23029	Duel în armură (aur)
+room.23054	Armura îl face pe războinic.\nArmură de aur, pregătește-te\nde luptă adevărată!
+room.23147	Duel în armură (argint)
+room.23174	Armura îl face pe războinic.\nArmură de argint,\npregătește-te de luptă\nadevărată!
+room.23269	Ce parfum! (vază verde)
+room.23301	Parfumul florilor e atât de\nrelaxant! Oare cum miroseau\nflorile astea frumoase,\nalbastre?
+room.23384	Ce parfum! (vază galbenă)
+room.23417	Parfumul florilor e atât de\nrelaxant! Oare cum miroseau\nflorile astea frumoase,\ngalbene?
+room.23502	Ce parfum! (vază roz)
+room.23533	Parfumul florilor e atât de\nrelaxant! Oare cum miroseau\nflorile astea frumoase, roz?
+room.23616	Salut, peștișorule! (roșu)
+room.23646	Faceți cunoștință cu noul\nnostru peștișor roșu. Parcă ne\nface cu aripioara.
+room.23732	Salut, peștișorule! (negru)
+room.23764	Faceți cunoștință cu noul\nnostru peștișor negru. Parcă\nne face cu aripioara.
+room.23853	Salut, peștișorule! (alb)
+room.23885	Faceți cunoștință cu noul\nnostru peștișor alb. Parcă ne\nface cu aripioara.
+room.23973	De aproape: Miku
+room.24002	Figurina Miku e la locul ei,\nașa că e timpul s-o privim cu\natenție.
+room.24070	De aproape: Rin
+room.24098	Figurina Rin e la locul ei,\nașa că e timpul s-o privim cu\natenție.
+room.24164	De aproape: Len
+room.24192	Figurina Len e la locul ei,\nașa că e timpul s-o privim cu\natenție.
+room.24258	De aproape: Luka
+room.24287	Figurina Luka e la locul ei,\nașa că e timpul s-o privim cu\natenție.
+room.24354	De aproape: Kaito
+room.24384	Figurina Kaito e la locul ei,\nașa că e timpul s-o privim cu\natenție.
+room.24452	De aproape: Meiko
+room.24482	Figurina Meiko e la locul ei,\nașa că e timpul s-o privim cu\natenție.
+room.24550	Norocul zilei: GHINION!
+room.24582	Azi: GHINION! Ei, de aici nu\npoate fi decât mai bine. Capul\nsus!
+room.24663	Norocul zilei: AȘA ȘI AȘA
+room.24697	Azi: AȘA ȘI AȘA! Poate se mai\nîndreaptă până diseară.
+room.24777	Norocul zilei: GROZAV!
+room.24810	Azi: GROZAV! Felicitări, te\nașteaptă o zi minunată!
+room.24900	Scenă deschisă
+room.24909	La un concert bun, nimeni nu\nvrea să cedeze locul din\nmijlocul scenei!
+room.24982	Încă un praz!
+room.25000	Înfige cât de mult praz poți,\ndar dacă sare păpușa, ai\npierdut! Cine are noroc?
+room.25109	Cui îi revine felia?
+room.25131	„Ala, bala, portocala...\nhopa!” Am ales aceeași\nprăjitură! Mai încercăm o\ndată...
+room.25216	Luptă fără milă
+room.25249	Dacă lași garda jos o clipă în\ntimpul jocului, ești făcut\npraf!
+room.25346	La amiază
+room.25356	Ca doi pistolari din Vestul\nSălbatic: arma se scoate cu\nstil!
+room.25450	Ei, cum e?
+room.25470	Ceaiul ăsta negru e făcut din\ncele mai fine frunze. Cum vi\nse pare?
+room.25549	Spuneți „brânzăăă”!
+room.25576	E timpul pentru o poză! Hai,\ntrebuie să alergi mai repede\nde-atât!
+room.25637	Lasă, mă ocup eu!
+room.25655	Mereu se găsește cineva care\npreia comanda oalei și îi\nservește pe toți.
+room.25750	Nebunie cu maracas
+room.25765	Când prinzi ritmul, scutură\nmaracasele cu toată forța și\nnu cumva să te oprești!
+room.25847	Cap sau coadă?
+room.25863	Taiyaki se mănâncă începând cu\ncapul sau cu coada? Ce dilemă\ndelicioasă!
+room.25958	Sushi fără pauză
+room.25973	Sushi e bun, dar mănâncă\nîncet. Doar nu fuge nicăieri.
+room.26070	Antrenament cu evantaiul
+room.26087	Cu un asemenea evantai nu poți\ndecât să faci vânt întruna.\nFâl, fâl, fâl!
+room.26175	Zi „aaa”!
+room.26186	Omurice e mai bun când îl\nîmparți cu cineva drag. Zi\n„aaa”!
+room.26280	Pisica din cutie
+room.26295	Ce e în cutie? Oh, un pisoi\nalb! Drăgălaș, dar ce\nsurpriză!
+room.26390	Ce bine mi-a prins! (suc)
+room.26425	Un pahar răcoritor de suc de\nportocale te face mereu să\nzâmbești.
+room.26497	Ce bine mi-a prins! (cafea)
+room.26531	Un pahar răcoritor de cafea cu\ngheață te face mereu să\nzâmbești.
+room.26602	Ce bine mi-a prins! (suc de pepene)
+room.26635	Un pahar răcoritor de suc de\npepene te face mereu să\nzâmbești.
+room.26704	Pauză dulce (macarons)
+room.26726	Uneori ai nevoie de ceva\ndulce, ca un macaron, ca să te\nrelaxezi.
+room.26805	Pauză dulce (fursecuri)
+room.26826	Uneori ai nevoie de ceva\ndulce, ca un fursec, ca să te\nrelaxezi.
+room.26904	Pauză dulce (gogoși)
+room.26924	Uneori ai nevoie de ceva\ndulce, ca o gogoașă, ca să te\nrelaxezi.
+room.27001	Spune-o cu flori (floarea-soarelui)
+room.27034	Un buchet aduce mereu zâmbete!\nFloarea-soarelui înseamnă\nadmirație.
+room.27113	Spune-o cu flori (lalele)
+room.27142	Un buchet aduce mereu zâmbete!\nLalelele înseamnă bunătate.
+room.27219	Spune-o cu flori (margarete)
+room.27249	Un buchet aduce mereu zâmbete!\nMargaretele înseamnă\nsinceritate.
+room.27325	Prieten pufos (urs)
+room.27349	O jucărie de pluș topește și\ncea mai rece inimă. Nu e\ndrăguț ursulețul ăsta?
+room.27434	Prieten pufos (iepuraș)
+room.27460	O jucărie de pluș topește și\ncea mai rece inimă. Nu e\ndrăguț iepurașul ăsta?
+room.27548	Prieten pufos (pisică)
+room.27571	O jucărie de pluș topește și\ncea mai rece inimă. Nu e\ndrăguță pisica asta?
+room.27656	Caligrafie, dan 1: Chilipir
+room.27691	Liniștește-ți mintea și lasă\ninima să poarte pensula. Ce\nspune cerneala?\n„Chilipir”
+room.27789	Caligrafie, dan 2: Suflet casnic
+room.27827	Liniștește-ți mintea și lasă\ninima să poarte pensula. Ce\nspune cerneala?\n„Suflet casnic”
+room.27928	Caligrafie, dan 3: Ador să cânt
+room.27964	Liniștește-ți mintea și lasă\ninima să poarte pensula. Ce\nspune cerneala?\n„Ador să cânt”
+room.28063	Caligrafie, dan 4: Un înger!
+room.28098	Liniștește-ți mintea și lasă\ninima să poarte pensula. Ce\nspune cerneala?\n„Un înger!”
+room.28196	Caligrafie, dan 5: Ecranizat
+room.28234	Liniștește-ți mintea și lasă\ninima să poarte pensula. Ce\nspune cerneala?\n„Ecranizat”
+room.28335	Caligrafie, dan 6: Legendă
+room.28370	Liniștește-ți mintea și lasă\ninima să poarte pensula. Ce\nspune cerneala?\n„Legendă”
+room.28468	Gemenii cu tamburina
+room.28485	La tamburină, două capete și\ndouă perechi de mâini sunt\nmult mai bune decât una.
+room.28586	După maestru!
+room.28605	Trebuia să fie un cor, dar a\nieșit un solo al dirijorului!
+room.28696	Temeți-vă de evantai!
+room.28710	Dacă ții la binele tău, NU\nîncerca să iei acel taiyaki de\npe masă...
+room.28798	Simț artistic (bun): Miku
+room.28834	Să ne testăm simțul artistic!\nNu seamănă leit? E Miku!
+room.28908	Simț artistic (slab): Miku
+room.28943	Să ne testăm simțul artistic!\nĂăă... e cam ca Miku, nu?
+room.29025	Simț artistic (bun): Rin
+room.29060	Să ne testăm simțul artistic!\nNu seamănă leit? E Rin!
+room.29133	Simț artistic (slab): Rin
+room.29167	Să ne testăm simțul artistic!\nĂăă... e cam ca Rin, nu?
+room.29248	Simț artistic (bun): Len
+room.29283	Să ne testăm simțul artistic!\nNu seamănă leit? E Len!
+room.29356	Simț artistic (slab): Len
+room.29390	Să ne testăm simțul artistic!\nĂăă... e cam ca Len, nu?
+room.29471	Simț artistic (bun): Luka
+room.29507	Să ne testăm simțul artistic!\nNu seamănă leit? E Luka!
+room.29581	Simț artistic (slab): Luka
+room.29616	Să ne testăm simțul artistic!\nĂăă... e cam ca Luka, nu?
+room.29698	Simț artistic (bun): Kaito
+room.29735	Să ne testăm simțul artistic!\nNu seamănă leit? E Kaito!
+room.29810	Simț artistic (slab): Kaito
+room.29846	Să ne testăm simțul artistic!\nĂăă... e cam ca Kaito, nu?
+room.29929	Simț artistic (bun): Meiko
+room.29966	Să ne testăm simțul artistic!\nNu seamănă leit? E Meiko!
+room.30041	Simț artistic (slab): Meiko
+room.30077	Să ne testăm simțul artistic!\nĂăă... e cam ca Meiko, nu?
+room.30160	La mulți ani, Miku!
+room.30181	Ziua lui Miku e pe 31 august!\nSă sărbătorim cu acest tort\nminunat!
+room.30253	La mulți ani, Rin și Len!
+room.30281	Ziua lui Rin și Len e pe 27\ndecembrie! Să sărbătorim cu\nacest tort minunat!
+room.30365	La mulți ani, Luka!
+room.30386	Ziua lui Luka e pe 30\nianuarie! Să sărbătorim cu\nacest tort minunat!
+room.30460	La mulți ani, Kaito!
+room.30482	Ziua lui Kaito e pe 17\nfebruarie! Să sărbătorim cu\nacest tort minunat!
+room.30558	La mulți ani, Meiko!
+room.30580	Ziua lui Meiko e pe 5\nnoiembrie! Să sărbătorim cu\nacest tort minunat!
+room.30656	La mulți ani ție!
+room.30679	Mulți ani trăiască! E timpul\nsă petrecem!
+room.30721	Joben magic (flori)
+room.30741	Ce ascunde jobenul magic? Unu,\ndoi, trei...!\nUn buchet de flori!
+room.30850	Joben magic (Hachune Miku)
+room.30875	Ce ascunde jobenul magic? Unu,\ndoi, trei...!\nO Hachune Miku!?
+room.30986	Joben magic (Shiteyan'yo)
+room.31010	Ce ascunde jobenul magic? Unu,\ndoi, trei...!\nO Shiteyan'yo!?
+room.31120	Joben magic (Larval Rin)
+room.31143	Ce ascunde jobenul magic? Unu,\ndoi, trei...!\nO Larval Rin!?
+room.31252	Joben magic (Pylori Miku)
+room.31276	Ce ascunde jobenul magic? Unu,\ndoi, trei...!\nO Pylori Miku!
+room.31383	Joben magic (PyloRin)
+room.31403	Ce ascunde jobenul magic? Unu,\ndoi, trei...!\nO PyloRin!
+room.31506	Marș cu trompeta
+room.31520	Suflă mândru în trompetă și\nmărșăluiește! Iar la final,\nîncearcă să atingi nota\nînaltă.
+room.31600	Întoarce okonomiyaki
+room.31621	Ca să întorci un okonomiyaki,\ntotul ține de concentrare!\nȘi hop, bravo!
+room.31714	Întoarce clătita
+room.31731	Ca să întorci o clătită, totul\nține de concentrare!\nȘi hop, bravo!
+room.31820	Întoarce oul
+room.31839	Ca să întorci un ou ochi,\ntotul ține de concentrare!\nȘi hop, bravo!
+room.31927	Okonomiyaki pierdut
+room.31952	Ca să întorci un okonomiyaki,\ntotul ține de concentrare!\nHă? Unde a dispărut?
+room.32044	Clătită pierdută
+room.32065	Ca să întorci o clătită, totul\nține de concentrare!\nHă? Unde a dispărut?
+room.32153	Ou pierdut
+room.32176	Ca să întorci un ou ochi,\ntotul ține de concentrare!\nHă? Unde a dispărut?
+room.32263	Scoate cuburile pe rând, până\nrămâne doar capul! Unu, doi,\ntrei!\nUra!
+room.32359	Daruma otoshi: Miku (ratat!)
+room.32389	Bună încercare cu cuburile.\nPăcat că lovitura a nimerit în\ngol...
+room.32462	Scoate cuburile pe rând, până\nrămâne doar capul! Unu, doi,\ntrei!\nUra!
+room.32557	Daruma otoshi: Rin (ratat!)
+room.32586	Bună încercare cu cuburile.\nPăcat că lovitura a nimerit în\ngol...
+room.32658	Scoate cuburile pe rând, până\nrămâne doar capul! Unu, doi,\ntrei!\nUra!
+room.32753	Daruma otoshi: Len (ratat!)
+room.32782	Bună încercare cu cuburile.\nPăcat că lovitura a nimerit în\ngol...
+room.32854	Scoate cuburile pe rând, până\nrămâne doar capul! Unu, doi,\ntrei!\nUra!
+room.32950	Daruma otoshi: Luka (ratat!)
+room.32980	Bună încercare cu cuburile.\nPăcat că lovitura a nimerit în\ngol...
+room.33053	Scoate cuburile pe rând, până\nrămâne doar capul! Unu, doi,\ntrei!\nUra!
+room.33150	Daruma otoshi: Kaito (ratat!)
+room.33181	Bună încercare cu cuburile.\nPăcat că lovitura a nimerit în\ngol...
+room.33255	Scoate cuburile pe rând, până\nrămâne doar capul! Unu, doi,\ntrei!\nUra!
+room.33352	Daruma otoshi: Meiko (ratat!)
+room.33383	Bună încercare cu cuburile.\nPăcat că lovitura a nimerit în\ngol...
+room.33457	Provocare la darts
+room.33472	Țintește bine înainte să\narunci... Drept la țintă! 393\nde puncte!
+room.33573	Provocare la darts (ratat)
+room.33599	Țintește bine înainte să\narunci... Hopa! Mai mult noroc\ndata viitoare.
+room.33701	Pune-ți o dorință!
+room.33714	Pune-ți o dorință și aruncă o\nmonedă în cutie. Oare se va\nîmplini?
+room.33786	Pune-ți o dorință! (generos)
+room.33813	Aruncă O GRĂMADĂ de monede în\ncutie și pune-ți o dorință!\nSigur se împlinește! Nu?
+room.33908	Flamenco
+room.33917	Dă-i drumul și dansează\nflamenco! Iar la final, un\n„¡Olé!” răsunător.
+room.34004	Flamenco (trandafir scăpat)
+room.34028	Dă-i drumul și dansează\nflamenco! Doar trandafirul n-a\nținut pasul.
+room.34124	Gătit în casă (orez prăjit)
+room.34155	Azi avem orez prăjit cu praz!\nIngredientul secret? Iubirea!\nMmm, ce bine arată!
+room.34241	Gătit în casă (ruladă)
+room.34272	La desert, ruladă cu fructe!\nIngredientul secret? Iubirea!\nMmm, ce bine arată!
+room.34354	Gătit în casă (budincă)
+room.34388	La desert, budincă à la mode!\nIngredientul secret? Iubirea!\nMmm, ce bine arată!
+room.34471	Onigiri proaspăt (somon)
+room.34494	Din cel mai bun orez iese cel\nmai bun onigiri. Acesta, cu\nsomon, e proaspăt, doar pentru\ntine!
+room.34588	Onigiri proaspăt (yukari)
+room.34611	Din cel mai bun orez iese cel\nmai bun onigiri. Acesta, cu\nshiso roșu, e proaspăt, doar\npentru tine!
+room.34714	Onigiri proaspăt (takana)
+room.34737	Din cel mai bun orez iese cel\nmai bun onigiri. Acesta, cu\nlegume murate, e proaspăt,\ndoar pentru tine!
+room.34845	Tricotat de mână (fular)
+room.34862	Tricotat special pentru tine:\nun fular nou-nouț! Sper să-ți\nplacă!
+room.34946	Tricotat de mână (mănuși)
+room.34964	Tricotat special pentru tine:\no pereche de mănuși! Sper\nsă-ți placă!
+room.35059	Tricotat de mână (căciulă)
+room.35079	Tricotat special pentru tine:\no căciulă de lână! Sper să-ți\nplacă!
+room.35166	Hai să jonglăm! Una sus de tot\nși... bine prinsă!
+room.35234	Mingi de jonglat (hopa!)
+room.35262	Hai să jonglăm! Una sus de tot\nși... vai, ce dezastru!
+room.35333	Construcții din cuburi
+room.35354	Nu lăsa cuburile să cadă! Uite\nce girafă grozavă!
+room.35434	Construcții din cuburi (căzute)
+room.35462	Nu lăsa cuburile să cadă!\nEi... asta a fost.
+room.35538	Suc pentru doi
+room.35552	Auzi... ăăă... împărțim sucul\năsta? Mmm! E bun, nu?
+room.35614	Chifle fierbinți
+room.35628	Chiflele astea abia scoase de\nla abur frig de tot! Împărțim\nuna?
+room.35715	E ora takoyaki
+room.35729	Când cineva îți dă takoyaki la\ngură, ți se încălzesc și\ntrupul, și sufletul.
+room.35801	Regele grătarului
+room.35819	Lasă grătarul pe mine! Poftim\nporția ta, servită chiar de\nregele grătarului.
+room.35900	Tobele, vă rog!
+room.35918	Talgerele trebuie să cadă\nexact la timp, așa că nu\nlenevi la tobă!
+room.36002	Piatră, foarfecă, POC!
+room.36014	Întâi piatră, foarfecă,\nhârtie. Câștigătorul lovește\ncu ciocanul până să-și pună\ncelălalt casca!
+room.36154	Soba pe săturate
+room.36177	Soba cât poftești, ce minunat!\nDar ia doar cât poți mânca!
+room.36309	Jam session
+room.36321	Toată trupa s-a adunat să\ncânte rock, cu poze de scenă\ncu tot!
+room.36388	Concurs muzical 01
+room.36401	E ora concursului!\nO întrebare despre nuanțe!\nȘtii răspunsul?
+room.36486	Concurs muzical 02
+room.36499	E ora concursului!\nO întrebare despre adunarea\nnotelor!\nȘtii răspunsul?
+room.36588	Concurs muzical 03
+room.36601	E ora concursului!\nO întrebare despre chei!\nȘtii răspunsul?
+room.36675	Concurs muzical 04
+room.36688	E ora concursului!\nO întrebare despre game!\nȘtii răspunsul?
+room.36771	Concurs muzical 05
+room.36784	E ora concursului!\nO întrebare despre zilele\npersonajelor!\nȘtii răspunsul?
+room.36872	Concurs muzical 06
+room.36885	E ora concursului!\nO întrebare despre înălțimea\npersonajelor!\nȘtii răspunsul?
+room.36970	Concurs muzical 07
+room.36983	E ora concursului!\nO întrebare despre tempoul\npreferat al personajelor!\nȘtii răspunsul?
+room.37084	Concurs muzical 08
+room.37097	E ora concursului!\nCe obiect are silueta asta?\nȘtii răspunsul?
+room.37181	Concurs muzical 09
+room.37194	Concurs muzical 10
+room.37207	Concurs muzical 11
+room.37220	Concurs muzical 12
+room.37233	E ora concursului!\nO întrebare despre prețul unui\nobiect în Diva Points!\nȘtii răspunsul?
+room.37327	Concurs muzical 13
+room.37340	Concurs muzical 14
+room.37353	Concurs muzical 15
+room.37366	Majorete
+room.37385	Scoate pompoanele și\nîncurajează! Strigă tare și\ndansează cu mândrie!
+room.37469	Prieteni de samba
+room.37482	Mișcă-te în ritmul antrenant\nși lasă-te purtat de tobe!
+room.37566	Joben magic (Tako Luka)
+room.37588	Ce ascunde jobenul magic? Unu,\ndoi, trei...!\nO Tako Luka!

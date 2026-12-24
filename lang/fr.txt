@@ -3,6 +3,7 @@
 # Song names, lyrics and character names are left to the game.
 # "name": as listed in the F1 menu. "menu.<English>": the F1 menu itself. "button.<English>": the pictures of tools/make_buttons.py.
 name	Français
+letters	Œœ
 100000	Jouez au jeu de rythme.
 100001	Passez du temps chez les personnages.
 100002	Achetez des modules et des objets.
@@ -2814,37 +2815,7 @@ name	Français
 70040069	Prendre 10 photos au Photo
 70050068	Live Studio.
 70050069	Studio.
-80000001	Cyberpod (Miku)
-80000002	Cyberpod (Rin)
-80000003	Cyberpod (Len)
-80000004	Cyberpod (Luka)
-80000005	Cyberpod (Meiko)
-80000006	Cyberpod (Kaito)
-80000007	Jardins suspendus
-80000008	Terminale
-80000009	Chambre de fille
-80000010	Château bleu
-80000011	Sous les cerisiers
-80000012	Plage d'été
-80000013	Jours écarlates
-80000014	Fête de Noël
-80000015	Des bonbons ou un sort
-80000016	Café classique
 80000017	393 Quest F
-80000018	Asiatique
-80000019	Chalet en rondins
-80000020	Gothique
-80000021	Forestier
-80000022	Naturel
-80000023	Minimaliste
-80000024	Usine à jouets
-80000025	Personnage
-80000026	Chambre de chaton
-80000027	39 000 lieues
-80000028	Cabane dans l'arbre
-80000029	Boîte de nuit
-80000030	Ruines musicales
-80000031	Japon d'antan
 80000100	Retirer
 90000000	Réussir cette chanson.
 90000003	Réussir cette chanson 5 fois.
@@ -3019,6 +2990,36 @@ name	Français
 90000433	sur cette chanson.
 90000435	Cumuler 860 notes en combo
 90000436	sur cette chanson.
+80000001	Cyberpod (Miku)
+80000002	Cyberpod (Rin)
+80000003	Cyberpod (Len)
+80000004	Cyberpod (Luka)
+80000005	Cyberpod (Meiko)
+80000006	Cyberpod (Kaito)
+80000007	Jardins suspendus
+80000008	Terminale
+80000009	Chambre de fille
+80000010	Château bleu
+80000011	Sous les cerisiers
+80000012	Plage d'été
+80000013	Jours écarlates
+80000014	Fête de Noël
+80000015	Des bonbons ou un sort
+80000016	Café classique
+80000018	Asiatique
+80000019	Chalet en rondins
+80000020	Gothique
+80000021	Forestier
+80000022	Naturel
+80000023	Minimaliste
+80000024	Usine à jouets
+80000025	Personnage
+80000026	Chambre de chaton
+80000027	39 000 lieues
+80000028	Cabane dans l'arbre
+80000029	Boîte de nuit
+80000030	Ruines musicales
+80000031	Japon d'antan
 # Module names (gm_module_tbl.farc), from the official French of Mega Mix+.
 module.0.name	Hatsune Miku (original)
 module.1.name	Hatsune Miku (append)
@@ -3570,3 +3571,520 @@ button.NAME	NOM
 button.DIFF	NIVEAU
 button.CLEARS	RÉUSSITES
 button.Favorites	Favoris
+room.18032	Cyberpod (Miku)
+room.18090	Cyberpod (Rin)
+room.18147	Cyberpod (Len)
+room.18204	Cyberpod (Luka)
+room.18262	Cyberpod (Kaito)
+room.18321	Cyberpod (Meiko)
+room.18380	Sous les cerisiers
+room.18439	Plage d'été
+room.18494	Jours écarlates
+room.18549	Des bonbons ou un sort
+room.18606	Fête de Noël
+room.18664	Chambre de fille
+room.18718	Jardins suspendus
+room.18776	Café classique
+room.18831	Terminale
+room.18885	Château bleu
+room.18993	Chambre de chaton
+room.19046	Japon d'antan
+room.19106	Boîte de nuit
+room.19158	39 000 lieues
+room.19215	Cabane dans l'arbre
+room.19267	Ruines musicales
+room.19323	Asiatique
+room.19329	Naturel
+room.19337	Minimaliste
+room.19348	Chalet en rondins
+room.19358	Gothique
+room.19365	Forestier
+room.19374	Usine à jouets
+room.19386	Personnage
+room.19396	Juke-box
+room.19404	Borne Project DIVA Arcade
+room.19432	Bannière Hatsune Miku
+room.19452	Bannière Kagamine Rin
+room.19472	Bannière Kagamine Len
+room.19492	Bannière Megurine Luka
+room.19513	Bannière Meiko
+room.19526	Bannière Kaito
+room.19539	Bannière Hachune Miku
+room.19559	Bannière Shiteyan'yo
+room.19578	Bannière Tako Luka
+room.19595	Bannière Larval Rin
+room.19613	Itasha rouge
+room.19624	Itasha violette
+room.19638	Mini rouleau compresseur
+room.19655	Coussin thon géant
+room.19672	Hachune Miku mobile
+room.19692	Guitare blanche
+room.19705	Clavier
+room.19714	Micro
+room.19725	Enceintes
+room.19734	Plante verte
+room.19751	Totem
+room.19762	Ballon de plage
+room.19773	Tronc à offrandes
+room.19787	Armure dorée
+room.19806	Armure argentée
+room.19827	Daruma otoshi Miku
+room.19848	Daruma otoshi Rin
+room.19868	Daruma otoshi Len
+room.19888	Daruma otoshi Luka
+room.19909	Daruma otoshi Kaito
+room.19931	Daruma otoshi Meiko
+room.19953	Cible de fléchettes
+room.19963	Pommier
+room.19974	Caisse claire
+room.19985	Congas
+room.19997	Jarre à poulpe
+room.20009	Banc en bois
+room.20022	Bambou de Tanabata
+room.20040	Bonhomme de neige Kaito
+room.20054	Réfrigérateur
+room.20067	Lave-linge
+room.20083	Carton de poireaux
+room.20096	Télescope
+room.20106	Panier de basket
+room.20122	Cheval à bascule
+room.20136	Ventilateur
+room.20149	Cactus
+room.20156	Ampli de guitare
+room.20167	Vélo
+room.20175	Guitare noire
+room.20188	Basse
+room.20200	Silhouette Graphy Collection
+room.20226	Silhouette promo de Miku
+room.20245	Silhouette partitions Miku
+room.20269	Réveil
+room.20281	Minuteur
+room.20295	Mini-télé
+room.20303	Livre de la Galerie d'art
+room.20320	Figurine Miku
+room.20334	Figurine Rin
+room.20347	Figurine Len
+room.20360	Figurine Luka
+room.20374	Figurine Kaito
+room.20389	Figurine Meiko
+room.20404	Poireau surprise
+room.20417	Raquettes Rin et Len
+room.20435	Canne à pêche jouet
+room.20451	Machine à glaces
+room.20469	Cornet à 10 boules
+room.20493	Service à saké
+room.20502	Poupées russes
+room.20524	Poupée Hachune Miku
+room.20547	Poupée Tako Luka
+room.20567	Poupée Shiteyan'yo
+room.20589	Poupée Larval Rin
+room.20610	Poupée Pylori Miku
+room.20632	Poupée PyloRin
+room.20650	Appareil photo reflex
+room.20661	Console portable
+room.20683	Assortiment de gâteaux
+room.20699	Service à thé
+room.20707	Pot-au-feu de la mer
+room.20720	Boîte à prédictions
+room.20732	Citrouille d'Halloween
+room.20747	Chaussette de Noël
+room.20766	Vase vert
+room.20784	Vase jaune
+room.20803	Vase rose
+room.20820	Bocal (poisson rouge)
+room.20840	Bocal (poisson noir)
+room.20862	Bocal (poisson blanc)
+room.20884	Haut-de-forme
+room.20893	Plaque chauffante
+room.20903	Console dernier cri
+room.20925	Trompette
+room.20933	Pompons
+room.20942	Pancartes de jeu télé
+room.20961	Sobas à volonté
+room.20978	Sabre poireau
+room.20988	Poupées Hina Rin et Len
+room.21009	Métronome
+room.21019	Micro-ondes
+room.21029	Téléphone noir
+room.21045	Bonsaï
+room.21057	Xylophone
+room.21067	Pianica
+room.21075	Pelotes de laine
+room.21089	Table de mixage
+room.21102	Boussole
+room.21110	Lampe en verre
+room.21124	Vieille radio
+room.21141	Boulettes de Tsukimi
+room.21159	Marteau jouet
+room.21250	Figurine Mikudayo
+room.21268	Tableau en liège
+room.21278	Panneau numérique
+room.21291	Casseroles suspendues
+room.21304	Poupée météo Miku
+room.21322	Poupée météo à l'envers
+room.21343	Coucou suisse
+room.21356	Trophée de cerf
+room.21374	Trophée d'ours
+room.21392	Couronne personnage
+room.21409	Haut-parleur
+room.21417	Carte au trésor
+room.21430	Jouets pour chat
+room.21439	Sticker Miku
+room.21450	Sticker Rin
+room.21460	Sticker Len
+room.21470	Sticker Luka
+room.21481	Sticker Kaito
+room.21493	Sticker Meiko
+room.21505	« Diva cosmique »
+room.21519	« Rin à 99 % »
+room.21536	« Len-timental »
+room.21560	« La prof de langues »
+room.21585	« Un peu pompette »
+room.21601	« Glace V3 »
+room.21616	« Créatrice déjantée »
+room.21632	« Un vrai ange dayo »
+room.21652	« Règle n° 1 : sois mignon »
+room.21681	« Notre 39e réunion annuelle »
+room.21707	Affiche Miku
+room.21719	Affiche Rin
+room.21730	Affiche Len
+room.21741	Affiche Luka
+room.21753	Affiche Kaito
+room.21766	Affiche Meiko
+room.21779	Affiche premium Miku
+room.21800	Affiche premium Rin
+room.21819	Affiche premium Len
+room.21838	Affiche premium Luka
+room.21858	Affiche premium Kaito
+room.21879	Affiche premium Meiko
+room.21900	Affiche Magical Mirai 01
+room.21924	Affiche Magical Mirai 02
+room.21948	Chant pour le ciel d'été
+room.21978	Affiche KARENT
+room.21992	« Hospitalité »
+room.22006	Jus de légumes
+room.22022	Lait
+room.22027	Soda à la crème
+room.22038	Jus d'orange
+room.22051	Café glacé
+room.22063	Soda au melon
+room.22074	Taiyaki
+room.22082	Macarons
+room.22091	Cookies
+room.22099	Donuts
+room.22106	Sushis au thon
+room.22117	Omurice
+room.22129	Gâteau (joueur)
+room.22152	Gâteau (Miku)
+room.22173	Gâteau (Rin et Len)
+room.22199	Gâteau (Luka)
+room.22220	Gâteau (Kaito)
+room.22242	Gâteau (Meiko)
+room.22264	Recueil de chansons
+room.22274	Éventail rond
+room.22283	Tournesols
+room.22294	Tulipes
+room.22301	Marguerites
+room.22309	Ours en peluche
+room.22322	Lapin en peluche
+room.22337	Chat en peluche
+room.22349	Éventail en papier
+room.22359	Diable à ressort
+room.22375	Maracas
+room.22383	Tambourin
+room.22394	Papier à calligraphie
+room.22412	Carnet de croquis
+room.22423	Ballot de riz
+room.22436	Brioches au porc
+room.22446	Takoyaki
+room.22455	Glace pilée
+room.22466	Pizza
+room.22472	Spaghettis
+room.22482	Hamburger
+room.22492	Pièce montée
+room.22509	Maison en pain d'épices
+room.22527	Brochette poulet-poireau
+room.22549	Gelée à l'orange
+room.22562	Muffin à la banane
+room.22576	Carpaccio de thon
+room.22591	Coupe glacée
+room.22605	Chocolats à la liqueur
+room.22624	Une rose
+room.22636	Ustensiles de cuisine
+room.22645	Kit de tricot
+room.22658	Balles de jonglage
+room.22676	Cubes de construction
+room.22692	Barbecue
+room.22707	Au piano !
+room.22728	Ce clavier n'attendait que ça,\net voilà : de douces mélodies\nemplissent la pièce !
+room.22834	Solo de guitare épique
+room.22851	Qui n'aime pas un bon solo ?\nS'entraîner jour après jour,\nça finit par payer !
+room.22933	La main verte
+room.22945	Parlez à vos plantes en les\narrosant. Un jour, elles\nseront peut-être plus grandes\nque vous !
+room.23029	Choc des armures (or)
+room.23054	L'armure, c'est l'âme du\nguerrier. Armure dorée,\nprépare-toi à un vrai combat !
+room.23147	Choc des armures (argent)
+room.23174	L'armure, c'est l'âme du\nguerrier. Armure argentée,\nprépare-toi à un vrai combat !
+room.23269	Quel parfum ! (vase vert)
+room.23301	Le parfum des fleurs, quelle\ndétente ! Et ces jolies fleurs\nbleues, que sentaient-elles ?
+room.23384	Quel parfum ! (vase jaune)
+room.23417	Le parfum des fleurs, quelle\ndétente ! Et ces jolies fleurs\njaunes, que sentaient-elles ?
+room.23502	Quel parfum ! (vase rose)
+room.23533	Le parfum des fleurs, quelle\ndétente ! Et ces jolies fleurs\nroses, que sentaient-elles ?
+room.23616	Bonjour, poisson ! (rouge)
+room.23646	Voici notre nouveau poisson\nrouge. On dirait qu'il nous\nsalue avec ses nageoires.
+room.23732	Bonjour, poisson ! (noir)
+room.23764	Voici notre nouveau poisson\nnoir. On dirait qu'il nous\nsalue avec ses nageoires.
+room.23853	Bonjour, poisson ! (blanc)
+room.23885	Voici notre nouveau poisson\nblanc. On dirait qu'il nous\nsalue avec ses nageoires.
+room.23973	Figurine Miku à la loupe
+room.24002	La figurine Miku est en place\n: l'occasion de l'admirer sous\ntous les angles.
+room.24070	Figurine Rin à la loupe
+room.24098	La figurine Rin est en place :\nl'occasion de l'admirer sous\ntous les angles.
+room.24164	Figurine Len à la loupe
+room.24192	La figurine Len est en place :\nl'occasion de l'admirer sous\ntous les angles.
+room.24258	Figurine Luka à la loupe
+room.24287	La figurine Luka est en place\n: l'occasion de l'admirer sous\ntous les angles.
+room.24354	Figurine Kaito à la loupe
+room.24384	La figurine Kaito est en place\n: l'occasion de l'admirer sous\ntous les angles.
+room.24452	Figurine Meiko à la loupe
+room.24482	La figurine Meiko est en place\n: l'occasion de l'admirer sous\ntous les angles.
+room.24550	Prédiction : MALCHANCE !
+room.24582	Aujourd'hui : MALCHANCE ! Au\nmoins, ça ne peut que\ns'arranger. Courage !
+room.24663	Prédiction : COUCI-COUÇA
+room.24697	Aujourd'hui : COUCI-COUÇA ! Ça\nira peut-être mieux dans la\njournée.
+room.24777	Prédiction : GRANDE CHANCE !
+room.24810	Aujourd'hui : GRANDE CHANCE !\nBravo, une journée de rêve\nvous attend !
+room.24900	Scène ouverte
+room.24909	En plein concert, personne ne\nveut céder sa place au centre\nde la scène !
+room.24982	Un poireau de trop !
+room.25000	Plantez un maximum de\npoireaux, mais si la poupée\nsaute, c'est perdu ! À qui la\nchance ?
+room.25109	Quelle part pour qui ?
+room.25131	« Am stram gram... oups ! » On\na choisi le même gâteau !\nAllez, on recommence...
+room.25216	Combat sans pitié
+room.25249	En plein duel sur console, une\nseconde d'inattention et\nl'adversaire vous écrase !
+room.25346	Le duel
+room.25356	Comme deux cow-boys face à\nface au Far West, il faut\ndégainer avec style !
+room.25450	Alors, c'est bon ?
+room.25470	Ce thé noir est fait avec des\nfeuilles de premier choix.\nQu'en dites-vous ?
+room.25549	Dites « ouistitiii ! »
+room.25576	C'est l'heure de la photo !\nAllez, il faut courir plus\nvite que ça !
+room.25637	Laisse, je m'en occupe !
+room.25655	Il y a toujours quelqu'un pour\nprendre la marmite en main et\nservir tout le monde.
+room.25750	Folie des maracas
+room.25765	Quand le rythme s'emballe,\nsecouez les maracas à fond et\nsurtout, ne lâchez rien !
+room.25847	Tête ou queue ?
+room.25863	Un taiyaki, ça se mange en\ncommençant par la tête ou par\nla queue ? Délicieux dilemme !
+room.25958	Sushis non-stop
+room.25973	Les sushis, c'est bon, mais\nmangez doucement. Ils ne vont\npas s'envoler.
+room.26070	Musculation à l'éventail
+room.26087	Avec un éventail pareil, il\nfaut s'éventer sans relâche.\nEt flap, flap, flap !
+room.26175	Dis « aaah » !
+room.26186	Une omurice partagée avec\nquelqu'un qu'on aime est bien\nmeilleure. Allez, dis « aaah »\n!
+room.26280	Chat-surprise
+room.26295	Qu'y a-t-il dans la boîte ?\nOh, un chaton blanc ! Trop\nmignon, mais quelle surprise !
+room.26390	Ça fait du bien ! (jus d'orange)
+room.26425	Un bon verre de jus d'orange\nbien frais, et on retrouve le\nsourire !
+room.26497	Ça fait du bien ! (café glacé)
+room.26531	Un bon verre de café glacé\nbien frais, et on retrouve le\nsourire !
+room.26602	Ça fait du bien ! (soda melon)
+room.26635	Un bon verre de soda au melon\nbien frais, et on retrouve le\nsourire !
+room.26704	Pause sucrée (macarons)
+room.26726	Parfois, il faut une douceur\ncomme un macaron pour détendre\nle corps et l'esprit.
+room.26805	Pause sucrée (cookies)
+room.26826	Parfois, il faut une douceur\ncomme un cookie pour détendre\nle corps et l'esprit.
+room.26904	Pause sucrée (donuts)
+room.26924	Parfois, il faut une douceur\ncomme un donut pour détendre\nle corps et l'esprit.
+room.27001	Dites-le en fleurs (tournesols)
+room.27034	Un bouquet fait toujours\nplaisir ! Le tournesol\nsymbolise l'admiration.
+room.27113	Dites-le en fleurs (tulipes)
+room.27142	Un bouquet fait toujours\nplaisir ! La tulipe symbolise\nla bienveillance.
+room.27219	Dites-le en fleurs (marguerites)
+room.27249	Un bouquet fait toujours\nplaisir ! La marguerite\nsymbolise la sincérité.
+room.27325	Tout doux ! (ours)
+room.27349	Une peluche fait fondre les\ncœurs les plus durs. Il n'est\npas mignon, ce nounours ?
+room.27434	Tout doux ! (lapin)
+room.27460	Une peluche fait fondre les\ncœurs les plus durs. Il n'est\npas mignon, ce lapin ?
+room.27548	Tout doux ! (chat)
+room.27571	Une peluche fait fondre les\ncœurs les plus durs. Il n'est\npas mignon, ce chat ?
+room.27656	Calligraphie 1er dan : Bonne affaire
+room.27691	Faites le vide et laissez\nvotre cœur guider le pinceau.\nL'encre a parlé...\n« Bonne affaire »
+room.27789	Calligraphie 2e dan : Casanier pro
+room.27827	Faites le vide et laissez\nvotre cœur guider le pinceau.\nL'encre a parlé...\n« Casanier pro »
+room.27928	Calligraphie 3e dan : J'aime chanter
+room.27964	Faites le vide et laissez\nvotre cœur guider le pinceau.\nL'encre a parlé...\n« J'aime chanter »
+room.28063	Calligraphie 4e dan : Un vrai ange !
+room.28098	Faites le vide et laissez\nvotre cœur guider le pinceau.\nL'encre a parlé...\n« Un vrai ange ! »
+room.28196	Calligraphie 5e dan : Adapté au ciné
+room.28234	Faites le vide et laissez\nvotre cœur guider le pinceau.\nL'encre a parlé...\n« Adapté au ciné »
+room.28335	Calligraphie 6e dan : Au panthéon
+room.28370	Faites le vide et laissez\nvotre cœur guider le pinceau.\nL'encre a parlé...\n« Au panthéon »
+room.28468	Jumeaux au tambourin
+room.28485	Au tambourin, deux têtes et\ndeux paires de mains valent\nbien mieux qu'une.
+room.28586	Suivez le maestro
+room.28605	Ça devait être une chorale,\nmais voilà que le chef\nd'orchestre chante en solo !
+room.28696	Gare à l'éventail !
+room.28710	Un bon conseil : n'essayez PAS\nde chiper le taiyaki sur le\nbureau...
+room.28798	Fibre artistique (réussi) : Miku
+room.28834	Mettons notre fibre artistique\nà l'épreuve ! N'est-ce pas\nMiku tout craché ?
+room.28908	Fibre artistique (raté) : Miku
+room.28943	Mettons notre fibre artistique\nà l'épreuve ! Euh... ça\nressemble un peu à Miku, non ?
+room.29025	Fibre artistique (réussi) : Rin
+room.29060	Mettons notre fibre artistique\nà l'épreuve ! N'est-ce pas Rin\ntout craché ?
+room.29133	Fibre artistique (raté) : Rin
+room.29167	Mettons notre fibre artistique\nà l'épreuve ! Euh... ça\nressemble un peu à Rin, non ?
+room.29248	Fibre artistique (réussi) : Len
+room.29283	Mettons notre fibre artistique\nà l'épreuve ! N'est-ce pas Len\ntout craché ?
+room.29356	Fibre artistique (raté) : Len
+room.29390	Mettons notre fibre artistique\nà l'épreuve ! Euh... ça\nressemble un peu à Len, non ?
+room.29471	Fibre artistique (réussi) : Luka
+room.29507	Mettons notre fibre artistique\nà l'épreuve ! N'est-ce pas\nLuka tout craché ?
+room.29581	Fibre artistique (raté) : Luka
+room.29616	Mettons notre fibre artistique\nà l'épreuve ! Euh... ça\nressemble un peu à Luka, non ?
+room.29698	Fibre artistique (réussi) : Kaito
+room.29735	Mettons notre fibre artistique\nà l'épreuve ! N'est-ce pas\nKaito tout craché ?
+room.29810	Fibre artistique (raté) : Kaito
+room.29846	Mettons notre fibre artistique\nà l'épreuve ! Euh... ça\nressemble un peu à Kaito, non\n?
+room.29929	Fibre artistique (réussi) : Meiko
+room.29966	Mettons notre fibre artistique\nà l'épreuve ! N'est-ce pas\nMeiko tout craché ?
+room.30041	Fibre artistique (raté) : Meiko
+room.30077	Mettons notre fibre artistique\nà l'épreuve ! Euh... ça\nressemble un peu à Meiko, non\n?
+room.30160	Joyeux anniversaire, Miku !
+room.30181	L'anniversaire de Miku, c'est\nle 31 août ! Fêtons ça avec ce\nsuperbe gâteau !
+room.30253	Joyeux anniversaire, Rin et Len !
+room.30281	L'anniversaire de Rin et Len,\nc'est le 27 décembre ! Fêtons\nça avec ce superbe gâteau !
+room.30365	Joyeux anniversaire, Luka !
+room.30386	L'anniversaire de Luka, c'est\nle 30 janvier ! Fêtons ça avec\nce superbe gâteau !
+room.30460	Joyeux anniversaire, Kaito !
+room.30482	L'anniversaire de Kaito, c'est\nle 17 février ! Fêtons ça avec\nce superbe gâteau !
+room.30558	Joyeux anniversaire, Meiko !
+room.30580	L'anniversaire de Meiko, c'est\nle 5 novembre ! Fêtons ça avec\nce superbe gâteau !
+room.30656	Joyeux anniversaire à vous !
+room.30679	Joyeux anniversaire ! C'est\nl'heure de faire la fête !
+room.30721	Chapeau magique (fleurs)
+room.30741	Que cache ce chapeau magique ?\nUn, deux, trois...\nUn bouquet de fleurs !
+room.30850	Chapeau magique (Hachune Miku)
+room.30875	Que cache ce chapeau magique ?\nUn, deux, trois...\nUne poupée Hachune Miku !?
+room.30986	Chapeau magique (Shiteyan'yo)
+room.31010	Que cache ce chapeau magique ?\nUn, deux, trois...\nUne poupée Shiteyan'yo !?
+room.31120	Chapeau magique (Larval Rin)
+room.31143	Que cache ce chapeau magique ?\nUn, deux, trois...\nUne poupée Larval Rin !?
+room.31252	Chapeau magique (Pylori Miku)
+room.31276	Que cache ce chapeau magique ?\nUn, deux, trois...\nUne poupée Pylori Miku !
+room.31383	Chapeau magique (PyloRin)
+room.31403	Que cache ce chapeau magique ?\nUn, deux, trois...\nUne poupée PyloRin !
+room.31506	Marche à la trompette
+room.31520	Soufflez fort et marchez au\npas ! Et pour finir, visez la\nnote la plus haute.
+room.31600	Okonomiyaki : et hop !
+room.31621	Pour retourner un okonomiyaki,\ntout est dans la concentration\n!\nEt hop, bien joué !
+room.31714	Pancake : et hop !
+room.31731	Pour retourner un pancake,\ntout est dans la concentration\n!\nEt hop, bien joué !
+room.31820	Œuf au plat : et hop !
+room.31839	Pour retourner un œuf au plat,\ntout est dans la concentration\n!\nEt hop, bien joué !
+room.31927	Okonomiyaki : raté !
+room.31952	Pour retourner un okonomiyaki,\ntout est dans la concentration\n!\nHein ? Il est passé où ?
+room.32044	Pancake : raté !
+room.32065	Pour retourner un pancake,\ntout est dans la concentration\n!\nHein ? Il est passé où ?
+room.32153	Œuf au plat : raté !
+room.32176	Pour retourner un œuf au plat,\ntout est dans la concentration\n!\nHein ? Il est passé où ?
+room.32263	Faites sauter les blocs Miku\nun par un pour ne garder que\nla tête ! Un, deux, trois !\nHourra !
+room.32359	Daruma otoshi Miku (raté)
+room.32389	Bien tenté, avec les blocs\nMiku. Dommage que le coup soit\nparti dans le vide...
+room.32462	Faites sauter les blocs Rin un\npar un pour ne garder que la\ntête ! Un, deux, trois !\nHourra !
+room.32557	Daruma otoshi Rin (raté)
+room.32586	Bien tenté, avec les blocs\nRin. Dommage que le coup soit\nparti dans le vide...
+room.32658	Faites sauter les blocs Len un\npar un pour ne garder que la\ntête ! Un, deux, trois !\nHourra !
+room.32753	Daruma otoshi Len (raté)
+room.32782	Bien tenté, avec les blocs\nLen. Dommage que le coup soit\nparti dans le vide...
+room.32854	Faites sauter les blocs Luka\nun par un pour ne garder que\nla tête ! Un, deux, trois !\nHourra !
+room.32950	Daruma otoshi Luka (raté)
+room.32980	Bien tenté, avec les blocs\nLuka. Dommage que le coup soit\nparti dans le vide...
+room.33053	Faites sauter les blocs Kaito\nun par un pour ne garder que\nla tête ! Un, deux, trois !\nHourra !
+room.33150	Daruma otoshi Kaito (raté)
+room.33181	Bien tenté, avec les blocs\nKaito. Dommage que le coup\nsoit parti dans le vide...
+room.33255	Faites sauter les blocs Meiko\nun par un pour ne garder que\nla tête ! Un, deux, trois !\nHourra !
+room.33352	Daruma otoshi Meiko (raté)
+room.33383	Bien tenté, avec les blocs\nMeiko. Dommage que le coup\nsoit parti dans le vide...
+room.33457	Défi fléchettes
+room.33472	Visez bien la cible avant de\nlancer... En plein dans le\nmille ! 393 points !
+room.33573	Défi fléchettes (à côté)
+room.33599	Visez bien la cible avant de\nlancer... Oups ! Ça ira mieux\nla prochaine fois.
+room.33701	Faites un vœu !
+room.33714	Faites un vœu et lancez une\npièce dans le tronc. Se\nréalisera-t-il ?
+room.33786	Faites un vœu ! (généreux)
+room.33813	Lancez une PLUIE de pièces\ndans le tronc et faites un vœu\n! Il va forcément se réaliser\n! Euh... non ?
+room.33908	Flamenco
+room.33917	Place à la danse, place au\nflamenco ! Et pour finir en\nbeauté : « ¡Olé! »
+room.34004	Flamenco (la rose tombe)
+room.34028	Place à la danse, place au\nflamenco ! Mais la rose, elle,\nn'a pas tenu le rythme.
+room.34124	Fait maison (riz sauté)
+room.34155	Au menu : riz sauté au poireau\n! L'ingrédient secret ?\nL'amour ! Miam, quel délice !
+room.34241	Fait maison (roulé aux baies)
+room.34272	En dessert : roulé aux fruits\nrouges ! L'ingrédient secret ?\nL'amour ! Miam, quel délice !
+room.34354	Fait maison (pudding)
+room.34388	En dessert : pudding à la mode\n! L'ingrédient secret ?\nL'amour ! Miam, quel délice !
+room.34471	Onigiri maison (saumon)
+room.34494	Le bon riz fait les bons\nonigiris. Celui-ci est au\nsaumon, préparé rien que pour\nvous !
+room.34588	Onigiri maison (yukari)
+room.34611	Le bon riz fait les bons\nonigiris. Celui-ci est au\nshiso rouge, préparé rien que\npour vous !
+room.34714	Onigiri maison (takana)
+room.34737	Le bon riz fait les bons\nonigiris. Celui-ci est aux\nlégumes marinés, préparé rien\nque pour vous !
+room.34845	Tricoté main (écharpe)
+room.34862	Un tricot fait rien que pour\nvous : une écharpe toute neuve\n! J'espère que ça vous plaît !
+room.34946	Tricoté main (gants)
+room.34964	Un tricot fait rien que pour\nvous : une paire de gants !\nJ'espère que ça vous plaît !
+room.35059	Tricoté main (bonnet)
+room.35079	Un tricot fait rien que pour\nvous : un bonnet de laine !\nJ'espère que ça vous plaît !
+room.35166	Un peu de jonglage ! On en\nlance une bien haut et...\njoliment rattrapée !
+room.35234	Balles de jonglage (oups !)
+room.35262	Un peu de jonglage ! On en\nlance une bien haut et... oh,\nla cata !
+room.35333	Jeu de construction
+room.35354	Attention à ne pas faire\ntomber les cubes ! Et voilà\nune superbe girafe !
+room.35434	Jeu de construction (raté)
+room.35462	Attention à ne pas faire\ntomber les cubes ! Bon...\nc'est raté.
+room.35538	Un jus pour deux
+room.35552	Dis... euh... on partage ce\njus ? Mmm ! C'est bon, hein ?
+room.35614	Brioches toutes chaudes
+room.35628	Ces brioches au porc sortent\ndu cuiseur, attention, c'est\nbrûlant ! Et si on partageait\n?
+room.35715	L'heure des takoyaki
+room.35729	Se faire donner des takoyaki à\nla becquée, ça réchauffe le\ncorps et le cœur.
+room.35801	Le roi du barbecue
+room.35819	La cuisson, je m'en charge !\nVoici votre part, servie par\nle roi du barbecue.
+room.35900	Roulement de tambour !
+room.35918	Le coup de cymbales se joue au\nbon moment. Alors, on ne\nmollit pas au tambour !
+room.36002	Pierre-feuille-BONK !
+room.36014	On joue à\npierre-feuille-ciseaux. Le\ngagnant donne un coup de\nmarteau jouet avant que\nl'autre ne mette son casque !
+room.36154	Sobas à gogo
+room.36177	Des sobas à volonté, quel\nbonheur ! Mais sachez vous\narrêter avant d'éclater !
+room.36309	Bœuf entre amis
+room.36321	Tout le groupe est réuni pour\nun concert de folie, avec les\nposes qui vont bien !
+room.36388	Quiz musical 01
+room.36401	C'est l'heure du quiz !\nQuestion sur les nuances !\nVous avez la réponse ?
+room.36486	Quiz musical 02
+room.36499	C'est l'heure du quiz !\nQuestion sur l'addition de\nnotes de musique !\nVous avez la réponse ?
+room.36588	Quiz musical 03
+room.36601	C'est l'heure du quiz !\nQuestion sur les clés !\nVous avez la réponse ?
+room.36675	Quiz musical 04
+room.36688	C'est l'heure du quiz !\nQuestion sur les gammes !\nVous avez la réponse ?
+room.36771	Quiz musical 05
+room.36784	C'est l'heure du quiz !\nQuestion sur les anniversaires\ndes personnages !\nVous avez la réponse ?
+room.36872	Quiz musical 06
+room.36885	C'est l'heure du quiz !\nQuestion sur la taille des\npersonnages !\nVous avez la réponse ?
+room.36970	Quiz musical 07
+room.36983	C'est l'heure du quiz !\nQuestion sur le tempo préféré\ndes personnages !\nVous avez la réponse ?
+room.37084	Quiz musical 08
+room.37097	C'est l'heure du quiz !\nÀ quel objet appartient cette\nsilhouette ?\nVous avez la réponse ?
+room.37181	Quiz musical 09
+room.37194	Quiz musical 10
+room.37207	Quiz musical 11
+room.37220	Quiz musical 12
+room.37233	C'est l'heure du quiz !\nQuestion sur le prix d'un\nobjet en Diva Points !\nVous avez la réponse ?
+room.37327	Quiz musical 13
+room.37340	Quiz musical 14
+room.37353	Quiz musical 15
+room.37366	Pom-pom girls
+room.37385	À vos pompons ! Encouragez de\ntoutes vos forces et dansez à\nfond !
+room.37469	Les rois de la samba
+room.37482	Bougez au rythme endiablé de\nla samba et laissez-vous\nporter par les percussions !
+room.37566	Chapeau magique (Tako Luka)
+room.37588	Que cache ce chapeau magique ?\nUn, deux, trois...\nUne poupée Tako Luka !

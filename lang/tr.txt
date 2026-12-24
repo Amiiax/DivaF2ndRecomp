@@ -2090,7 +2090,6 @@ letters	ĞğİıŞş
 70030040	
 70030052	karakter.
 70030070	
-80000025	Karakter
 80000100	Çıkar
 90000000	Şarkıyı bir kez bitir.
 90000003	Şarkıyı 5 kez bitir.
@@ -2264,6 +2263,36 @@ letters	ĞğİıŞş
 90000433	(toplam).
 90000435	Bu şarkıda 860 kombo yap
 90000436	(toplam).
+80000001	Cyberpod (Miku)
+80000002	Cyberpod (Rin)
+80000003	Cyberpod (Len)
+80000004	Cyberpod (Luka)
+80000005	Cyberpod (Meiko)
+80000006	Cyberpod (Kaito)
+80000007	Asma Bahçeler
+80000008	Lise Son Sınıf
+80000009	Genç Kız Odası
+80000010	Mavi Şato
+80000011	Kiraz Ağaçlarının Altında
+80000012	Yaz Plajı
+80000013	Kızıl Günler
+80000014	Noel Partisi
+80000015	Şeker mi, Şaka mı
+80000016	Klasik Kafe
+80000018	Asya
+80000019	Kütük Ev
+80000020	Gotik
+80000021	Orman
+80000022	Doğal
+80000023	Minimalist
+80000024	Oyuncak Fabrikası
+80000025	Karakterler
+80000026	Kedicik Odası
+80000027	39.000 Fersah
+80000028	Ağaç Ev
+80000029	Gece Kulübü
+80000030	Müzikal Harabeler
+80000031	Eski Japonya
 menu.Display	Görüntü
 menu.Game	Oyun
 menu.Controls	Kontroller
@@ -2436,3 +2465,520 @@ button.NAME	AD
 button.DIFF	SEVİYE
 button.CLEARS	GEÇİLEN
 button.Favorites	Favoriler
+room.18032	Cyberpod (Miku)
+room.18090	Cyberpod (Rin)
+room.18147	Cyberpod (Len)
+room.18204	Cyberpod (Luka)
+room.18262	Cyberpod (Kaito)
+room.18321	Cyberpod (Meiko)
+room.18380	Kiraz Ağaçlarının Altında
+room.18439	Yaz Plajı
+room.18494	Kızıl Günler
+room.18549	Şeker mi, Şaka mı
+room.18606	Noel Partisi
+room.18664	Genç Kız Odası
+room.18718	Asma Bahçeler
+room.18776	Klasik Kafe
+room.18831	Lise Son Sınıf
+room.18885	Mavi Şato
+room.18993	Kedicik Odası
+room.19046	Eski Japonya
+room.19106	Gece Kulübü
+room.19158	39.000 Fersah
+room.19215	Ağaç Ev
+room.19267	Müzikal Harabeler
+room.19323	Asya
+room.19329	Doğal
+room.19337	Minimalist
+room.19348	Kütük Ev
+room.19358	Gotik
+room.19365	Orman
+room.19374	Oyuncak Fabrikası
+room.19386	Karakterler
+room.19396	Müzik Kutusu
+room.19404	Project DIVA Makinesi
+room.19432	Afiş: Hatsune Miku
+room.19452	Afiş: Kagamine Rin
+room.19472	Afiş: Kagamine Len
+room.19492	Afiş: Megurine Luka
+room.19513	Afiş: Meiko
+room.19526	Afiş: Kaito
+room.19539	Afiş: Hachune Miku
+room.19559	Afiş: Shiteyan'yo
+room.19578	Afiş: Tako Luka
+room.19595	Afiş: Larval Rin
+room.19613	Kırmızı Itasha
+room.19624	Mor Itasha
+room.19638	Mini Silindir
+room.19655	Ton Balığı Yastık
+room.19672	Tekerlekli Hachune Miku
+room.19692	Beyaz Gitar
+room.19705	Klavye
+room.19714	Mikrofon
+room.19725	Hoparlörler
+room.19734	Süs Bitkisi
+room.19751	Totem Direği
+room.19762	Plaj Topu
+room.19773	Bağış Kutusu
+room.19787	Altın Zırh
+room.19806	Gümüş Zırh
+room.19827	Daruma Otoshi: Miku
+room.19848	Daruma Otoshi: Rin
+room.19868	Daruma Otoshi: Len
+room.19888	Daruma Otoshi: Luka
+room.19909	Daruma Otoshi: Kaito
+room.19931	Daruma Otoshi: Meiko
+room.19953	Dart Tahtası
+room.19963	Elma Ağacı
+room.19974	Trampet
+room.19985	Konga
+room.19997	Ahtapot Küpü
+room.20009	Ahşap Bank
+room.20022	Tanabata Süsü
+room.20040	Kaito Kardan Adam
+room.20054	Buzdolabı
+room.20067	Çamaşır Makinesi
+room.20083	Bir Kasa Pırasa
+room.20096	Teleskop
+room.20106	Basket Potası
+room.20122	Sallanan At
+room.20136	Vantilatör
+room.20149	Kaktüs
+room.20156	Gitar Amfisi
+room.20167	Bisiklet
+room.20175	Siyah Gitar
+room.20188	Bas Gitar
+room.20200	Graphy Collection Panosu
+room.20226	Miku Reklam Panosu
+room.20245	Miku Nota Defteri Panosu
+room.20269	Çalar Saat
+room.20281	Mutfak Saati
+room.20295	Mini Televizyon
+room.20303	Galeri Kitabı
+room.20320	Figür: Miku
+room.20334	Figür: Rin
+room.20347	Figür: Len
+room.20360	Figür: Luka
+room.20374	Figür: Kaito
+room.20389	Figür: Meiko
+room.20404	Pırasa Alarmı!
+room.20417	Rin ve Len'in Raketleri
+room.20435	Oyuncak Olta
+room.20451	Dondurma Makinesi
+room.20469	10 Toplu Dondurma
+room.20493	Sake Takımı
+room.20502	Matruşka Bebekler
+room.20524	Keçe Bebek: Hachune Miku
+room.20547	Keçe Bebek: Tako Luka
+room.20567	Keçe Bebek: Shiteyan'yo
+room.20589	Keçe Bebek: Larval Rin
+room.20610	Keçe Bebek: Pylori Miku
+room.20632	Keçe Bebek: PyloRin
+room.20650	DSLR Fotoğraf Makinesi
+room.20661	El Konsolu
+room.20683	Pasta Çeşitleri
+room.20699	Çay Takımı
+room.20707	Deniz Ürünleri Yahnisi
+room.20720	Fal Kutusu
+room.20732	Cadılar Bayramı Kabağı
+room.20747	Noel Çorabı
+room.20766	Yeşil Vazo
+room.20784	Sarı Vazo
+room.20803	Pembe Vazo
+room.20820	Akvaryum (Kırmızı Balık)
+room.20840	Akvaryum (Siyah Balık)
+room.20862	Akvaryum (Beyaz Balık)
+room.20884	Silindir Şapka
+room.20893	Elektrikli Izgara
+room.20903	Yeni Nesil Konsol
+room.20925	Trompet
+room.20933	Ponponlar
+room.20942	Yarışma Tabelaları
+room.20961	Bitmeyen Soba
+room.20978	Pırasa Kılıcı
+room.20988	Hina Bebekleri Rin ve Len
+room.21009	Metronom
+room.21019	Mikrodalga
+room.21029	Siyah Telefon
+room.21045	Bonsai
+room.21057	Ksilofon
+room.21067	Melodika
+room.21075	Yün Yumakları
+room.21089	Mikser Masası
+room.21102	Pusula
+room.21110	Cam Fener
+room.21124	Eski Radyo
+room.21141	Tsukimi Topları
+room.21159	Oyuncak Çekiç
+room.21250	Figür: Mikudayo
+room.21268	Mantar Pano
+room.21278	Dijital Tabela
+room.21291	Asılı Tavalar
+room.21304	Miku Hava Bebeği
+room.21322	Ters Hava Bebeği
+room.21343	Guguklu Saat
+room.21356	Geyik Başı
+room.21374	Ayı Başı
+room.21392	Karakterli Çelenk
+room.21409	Hoparlör
+room.21417	Hazine Haritası
+room.21430	Kedi Oyuncakları
+room.21439	Çıkartma: Miku
+room.21450	Çıkartma: Rin
+room.21460	Çıkartma: Len
+room.21470	Çıkartma: Luka
+room.21481	Çıkartma: Kaito
+room.21493	Çıkartma: Meiko
+room.21505	"Kozmik Diva"
+room.21519	"%99 Rin"
+room.21536	"Len-timental"
+room.21560	"Dil Öğretmeni"
+room.21585	"Biraz Çakırkeyif"
+room.21601	"Dondurma V3"
+room.21616	"Çılgın Yaratıcı"
+room.21632	"Gerçek Bir Melek dayo"
+room.21652	"Kural 1: Sevimli Ol"
+room.21681	"39. Yıllık Toplantımız"
+room.21707	Poster: Miku
+room.21719	Poster: Rin
+room.21730	Poster: Len
+room.21741	Poster: Luka
+room.21753	Poster: Kaito
+room.21766	Poster: Meiko
+room.21779	Özel Poster: Miku
+room.21800	Özel Poster: Rin
+room.21819	Özel Poster: Len
+room.21838	Özel Poster: Luka
+room.21858	Özel Poster: Kaito
+room.21879	Özel Poster: Meiko
+room.21900	Magical Mirai Posteri 01
+room.21924	Magical Mirai Posteri 02
+room.21948	Yaz Göğüne Şarkı
+room.21978	KARENT Posteri
+room.21992	"Misafirperverlik"
+room.22006	Sebze Suyu
+room.22022	Süt
+room.22027	Dondurmalı Gazoz
+room.22038	Portakal Suyu
+room.22051	Buzlu Kahve
+room.22063	Kavunlu Gazoz
+room.22074	Taiyaki
+room.22082	Makaron
+room.22091	Kurabiye
+room.22099	Donut
+room.22106	Ton Balıklı Suşi
+room.22117	Omurice
+room.22129	Pasta (Oyuncu)
+room.22152	Pasta (Miku)
+room.22173	Pasta (Rin ve Len)
+room.22199	Pasta (Luka)
+room.22220	Pasta (Kaito)
+room.22242	Pasta (Meiko)
+room.22264	Şarkı Kitabı
+room.22274	Yuvarlak Yelpaze
+room.22283	Ayçiçekleri
+room.22294	Laleler
+room.22301	Papatyalar
+room.22309	Oyuncak Ayı
+room.22322	Peluş Tavşan
+room.22337	Peluş Kedi
+room.22349	Kâğıt Yelpaze
+room.22359	Sürpriz Kutu
+room.22375	Marakas
+room.22383	Tef
+room.22394	Kaligrafi Kâğıdı
+room.22412	Eskiz Defteri
+room.22423	Pirinç Balyası
+room.22436	Etli Buhar Çöreği
+room.22446	Takoyaki
+room.22455	Buzlu Şerbet
+room.22466	Pizza
+room.22472	Spagetti
+room.22482	Hamburger
+room.22492	Profiterol Kulesi
+room.22509	Zencefilli Kurabiye Evi
+room.22527	Pırasalı Tavuk Şiş
+room.22549	Portakallı Jöle
+room.22562	Muzlu Muffin
+room.22576	Ton Balığı Carpaccio
+room.22591	Bardakta Dondurma
+room.22605	Likörlü Çikolata
+room.22624	Tek Bir Gül
+room.22636	Mutfak Gereçleri
+room.22645	Örgü Seti
+room.22658	Jonglör Topları
+room.22676	Yapı Blokları
+room.22692	Kömür Izgarası
+room.22707	Parmaklar Tuşlarda
+room.22728	Tuşlar çalınmak için\nyalvarıyordu, öyle de oldu!\nHer yerde tatlı ezgiler!
+room.22834	Destansı Gitar Solosu
+room.22851	İyi bir gitar solosunu kim\nsevmez? Bunca çalışma\ngerçekten meyvesini verdi!
+room.22933	Bitkilerin Dostu
+room.22945	Sularken bitkilerinle konuş.\nBelki bir gün boyları\nseninkini geçer!
+room.23029	Zırhlı Düello (Altın)
+room.23054	Savaşçıyı savaşçı yapan\nzırhıdır. Altın zırh, gerçek\nbir dövüşe hazırlan!
+room.23147	Zırhlı Düello (Gümüş)
+room.23174	Savaşçıyı savaşçı yapan\nzırhıdır. Gümüş zırh, gerçek\nbir dövüşe hazırlan!
+room.23269	Mis Gibi! (Yeşil Vazo)
+room.23301	Çiçek kokusu insanı ne kadar\nrahatlatıyor! Bu güzel mavi\nçiçekler acaba nasıl\nkokuyordu?
+room.23384	Mis Gibi! (Sarı Vazo)
+room.23417	Çiçek kokusu insanı ne kadar\nrahatlatıyor! Bu güzel sarı\nçiçekler acaba nasıl\nkokuyordu?
+room.23502	Mis Gibi! (Pembe Vazo)
+room.23533	Çiçek kokusu insanı ne kadar\nrahatlatıyor! Bu güzel pembe\nçiçekler acaba nasıl\nkokuyordu?
+room.23616	Merhaba Balık! (Kırmızı)
+room.23646	Yeni kırmızı japon balığımızla\ntanışın. Yüzgeçleriyle el\nsallıyor gibi.
+room.23732	Merhaba Balık! (Siyah)
+room.23764	Yeni siyah japon balığımızla\ntanışın. Yüzgeçleriyle el\nsallıyor gibi.
+room.23853	Merhaba Balık! (Beyaz)
+room.23885	Yeni beyaz japon balığımızla\ntanışın. Yüzgeçleriyle el\nsallıyor gibi.
+room.23973	Yakından Bakış: Miku
+room.24002	Figür artık yerinde: Miku!\nŞimdi ona iyice bakma zamanı.
+room.24070	Yakından Bakış: Rin
+room.24098	Figür artık yerinde: Rin!\nŞimdi ona iyice bakma zamanı.
+room.24164	Yakından Bakış: Len
+room.24192	Figür artık yerinde: Len!\nŞimdi ona iyice bakma zamanı.
+room.24258	Yakından Bakış: Luka
+room.24287	Figür artık yerinde: Luka!\nŞimdi ona iyice bakma zamanı.
+room.24354	Yakından Bakış: Kaito
+room.24384	Figür artık yerinde: Kaito!\nŞimdi ona iyice bakma zamanı.
+room.24452	Yakından Bakış: Meiko
+room.24482	Figür artık yerinde: Meiko!\nŞimdi ona iyice bakma zamanı.
+room.24550	Günün Falı: BERBAT!
+room.24582	Bugün: BERBAT! Neyse, bundan\nsonrası ancak iyi olur.\nMoralini bozma!
+room.24663	Günün Falı: ŞÖYLE BÖYLE
+room.24697	Bugün: ŞÖYLE BÖYLE! Belki\nilerleyen saatlerde düzelir.
+room.24777	Günün Falı: HARİKA!
+room.24810	Bugün: HARİKA! Tebrikler,\nönünde muhteşem bir gün var!
+room.24900	Açık Sahne
+room.24909	İyi bir konserde kimse\nsahnenin ortasındaki yerini\nbırakmak istemez!
+room.24982	Bir Pırasa Daha!
+room.25000	Sokabildiğin kadar pırasa sok,\nama kukla fırlarsa\nkaybedersin! Şans kimden yana?
+room.25109	Hangi Dilim Kimin?
+room.25131	"O piti piti... eyvah!" Aynı\npastayı seçtik! Bir daha\ndeneyelim...
+room.25216	Acımasız Kapışma
+room.25249	Oynarken bir an bile boş\nbulunursan rakibin seni ezer\ngeçer!
+room.25346	Kovboy Düellosu
+room.25356	Vahşi Batı'daki iki silahşor\ngibi: silah tarz sahibi\nçekilir!
+room.25450	Ee, Nasıl Olmuş?
+room.25470	Bu siyah çay en kaliteli\nyapraklardan yapıldı. Sizce\nnasıl?
+room.25549	"Peyniiir" Deyin!
+room.25576	Fotoğraf zamanı! Hadi, daha\nhızlı koşman lazım!
+room.25637	Sen Bırak, Ben Yaparım!
+room.25655	Her zaman tencerenin başına\ngeçip herkese servis yapan\nbiri çıkar.
+room.25750	Marakas Çılgınlığı
+room.25765	Ritim coştuğunda marakasları\nvar gücünle salla, sakın\ndurma!
+room.25847	Baş mı, Kuyruk mu?
+room.25863	Taiyaki yemeye baştan mı\nbaşlanır, kuyruktan mı? Ne\nlezzetli bir ikilem!
+room.25958	Durmadan Suşi
+room.25973	Suşi güzeldir ama yavaş yemeyi\nunutma. Bir yere kaçmıyor ya.
+room.26070	Yelpaze Antrenmanı
+room.26087	Böyle bir yelpazeyle insan\nsallamadan duramaz. Hop, hop,\nhop!
+room.26175	"Aaa" De!
+room.26186	Omurice, sevdiğin biriyle\npaylaşınca daha lezzetli olur.\n"Aaa" de!
+room.26280	Kutudaki Kedi
+room.26295	Kutuda ne var? Aa, beyaz bir\nyavru kedi! Çok tatlı ama ne\nsürpriz!
+room.26390	Oh Be! (Portakal Suyu)
+room.26425	Buz gibi bir bardak portakal\nsuyu insanı her zaman\ngülümsetir.
+room.26497	Oh Be! (Buzlu Kahve)
+room.26531	Buz gibi bir bardak kahve\ninsanı her zaman gülümsetir.
+room.26602	Oh Be! (Kavunlu Gazoz)
+room.26635	Buz gibi bir bardak kavunlu\ngazoz insanı her zaman\ngülümsetir.
+room.26704	Atıştırma Vakti (Makaron)
+room.26726	Bazen gevşemek için makaron\ngibi tatlı bir şeyler gerekir.
+room.26805	Atıştırma Vakti (Kurabiye)
+room.26826	Bazen gevşemek için kurabiye\ngibi tatlı bir şeyler gerekir.
+room.26904	Atıştırma Vakti (Donut)
+room.26924	Bazen gevşemek için donut gibi\ntatlı bir şeyler gerekir.
+room.27001	Çiçeklerle Söyle (Ayçiçeği)
+room.27034	Bir buket herkesi gülümsetir!\nAyçiçeği hayranlık demektir.
+room.27113	Çiçeklerle Söyle (Lale)
+room.27142	Bir buket herkesi gülümsetir!\nLale şefkat demektir.
+room.27219	Çiçeklerle Söyle (Papatya)
+room.27249	Bir buket herkesi gülümsetir!\nPapatya samimiyet demektir.
+room.27325	Yumuşacık Dost (Ayı)
+room.27349	Peluş bir oyuncak en soğuk\nkalbi bile eritir. Bu ayıcık\nçok tatlı, değil mi?
+room.27434	Yumuşacık Dost (Tavşan)
+room.27460	Peluş bir oyuncak en soğuk\nkalbi bile eritir. Bu\ntavşancık çok tatlı, değil mi?
+room.27548	Yumuşacık Dost (Kedi)
+room.27571	Peluş bir oyuncak en soğuk\nkalbi bile eritir. Bu kedicik\nçok tatlı, değil mi?
+room.27656	Kaligrafi, 1. Dan: Kelepir
+room.27691	Zihnini dinlendir, fırçayı\nkalbin yönetsin. Mürekkep ne\ndiyor?\n"Kelepir"
+room.27789	Kaligrafi, 2. Dan: Ev Kuşu
+room.27827	Zihnini dinlendir, fırçayı\nkalbin yönetsin. Mürekkep ne\ndiyor?\n"Ev Kuşu"
+room.27928	Kaligrafi, 3. Dan: Şarkı Aşkı
+room.27964	Zihnini dinlendir, fırçayı\nkalbin yönetsin. Mürekkep ne\ndiyor?\n"Şarkı Aşkı"
+room.28063	Kaligrafi, 4. Dan: Bir Melek!
+room.28098	Zihnini dinlendir, fırçayı\nkalbin yönetsin. Mürekkep ne\ndiyor?\n"Bir Melek!"
+room.28196	Kaligrafi, 5. Dan: Filmi Çekildi
+room.28234	Zihnini dinlendir, fırçayı\nkalbin yönetsin. Mürekkep ne\ndiyor?\n"Filmi Çekildi"
+room.28335	Kaligrafi, 6. Dan: Efsane
+room.28370	Zihnini dinlendir, fırçayı\nkalbin yönetsin. Mürekkep ne\ndiyor?\n"Efsane"
+room.28468	Tef İkizleri
+room.28485	Konu tef olunca iki baş ve iki\nçift el, tek başına çalmaktan\nçok daha iyidir.
+room.28586	Şefi Takip Et
+room.28605	Koro olacaktı ama sonunda\nşefin solosuna dönüştü!
+room.28696	Yelpazeden Kork!
+room.28710	Kendi iyiliğin için o\ntaiyakiyi masadan almaya SAKIN\nkalkma...
+room.28798	Sanatçı Ruhu (İyi): Miku
+room.28834	Hadi sanatçı ruhumuzu\nsınayalım! Tıpatıp benziyor,\ndeğil mi? İşte Miku!
+room.28908	Sanatçı Ruhu (Kötü): Miku
+room.28943	Hadi sanatçı ruhumuzu\nsınayalım! Şey... biraz Miku\ngibi, değil mi?
+room.29025	Sanatçı Ruhu (İyi): Rin
+room.29060	Hadi sanatçı ruhumuzu\nsınayalım! Tıpatıp benziyor,\ndeğil mi? İşte Rin!
+room.29133	Sanatçı Ruhu (Kötü): Rin
+room.29167	Hadi sanatçı ruhumuzu\nsınayalım! Şey... biraz Rin\ngibi, değil mi?
+room.29248	Sanatçı Ruhu (İyi): Len
+room.29283	Hadi sanatçı ruhumuzu\nsınayalım! Tıpatıp benziyor,\ndeğil mi? İşte Len!
+room.29356	Sanatçı Ruhu (Kötü): Len
+room.29390	Hadi sanatçı ruhumuzu\nsınayalım! Şey... biraz Len\ngibi, değil mi?
+room.29471	Sanatçı Ruhu (İyi): Luka
+room.29507	Hadi sanatçı ruhumuzu\nsınayalım! Tıpatıp benziyor,\ndeğil mi? İşte Luka!
+room.29581	Sanatçı Ruhu (Kötü): Luka
+room.29616	Hadi sanatçı ruhumuzu\nsınayalım! Şey... biraz Luka\ngibi, değil mi?
+room.29698	Sanatçı Ruhu (İyi): Kaito
+room.29735	Hadi sanatçı ruhumuzu\nsınayalım! Tıpatıp benziyor,\ndeğil mi? İşte Kaito!
+room.29810	Sanatçı Ruhu (Kötü): Kaito
+room.29846	Hadi sanatçı ruhumuzu\nsınayalım! Şey... biraz Kaito\ngibi, değil mi?
+room.29929	Sanatçı Ruhu (İyi): Meiko
+room.29966	Hadi sanatçı ruhumuzu\nsınayalım! Tıpatıp benziyor,\ndeğil mi? İşte Meiko!
+room.30041	Sanatçı Ruhu (Kötü): Meiko
+room.30077	Hadi sanatçı ruhumuzu\nsınayalım! Şey... biraz Meiko\ngibi, değil mi?
+room.30160	Doğum Günün Kutlu Olsun, Miku!
+room.30181	Miku'nun doğum günü 31\nAğustos! Bu muhteşem pastayla\nkutlayalım!
+room.30253	İyi ki Doğdunuz, Rin ve Len!
+room.30281	Rin ve Len'in doğum günü 27\nAralık! Bu muhteşem pastayla\nkutlayalım!
+room.30365	Doğum Günün Kutlu Olsun, Luka!
+room.30386	Luka'nın doğum günü 30 Ocak!\nBu muhteşem pastayla\nkutlayalım!
+room.30460	Doğum Günün Kutlu Olsun, Kaito!
+room.30482	Kaito'nun doğum günü 17 Şubat!\nBu muhteşem pastayla\nkutlayalım!
+room.30558	Doğum Günün Kutlu Olsun, Meiko!
+room.30580	Meiko'nun doğum günü 5 Kasım!\nBu muhteşem pastayla\nkutlayalım!
+room.30656	Mutlu Yıllar Sana!
+room.30679	Doğum günün kutlu olsun! Şimdi\nkutlama zamanı!
+room.30721	Sihirli Şapka (Çiçek)
+room.30741	Sihirli şapkada ne var? Bir,\niki, üç...!\nBir buket çiçek!
+room.30850	Sihirli Şapka (Hachune Miku)
+room.30875	Sihirli şapkada ne var? Bir,\niki, üç...!\nHachune Miku!?
+room.30986	Sihirli Şapka (Shiteyan'yo)
+room.31010	Sihirli şapkada ne var? Bir,\niki, üç...!\nShiteyan'yo!?
+room.31120	Sihirli Şapka (Larval Rin)
+room.31143	Sihirli şapkada ne var? Bir,\niki, üç...!\nLarval Rin!?
+room.31252	Sihirli Şapka (Pylori Miku)
+room.31276	Sihirli şapkada ne var? Bir,\niki, üç...!\nPylori Miku!
+room.31383	Sihirli Şapka (PyloRin)
+room.31403	Sihirli şapkada ne var? Bir,\niki, üç...!\nPyloRin!
+room.31506	Trompet Marşı
+room.31520	Trompeti gururla üfle ve uygun\nadım yürü! Sonda o tiz notayı\ntutturmaya çalış.
+room.31600	Okonomiyaki Havada
+room.31621	Okonomiyaki çevirirken bütün\niş dikkatini toplamakta!\nHop, aferin!
+room.31714	Krep Havada
+room.31731	Krep çevirirken bütün iş\ndikkatini toplamakta!\nHop, aferin!
+room.31820	Yumurta Havada
+room.31839	Sahanda yumurta çevirirken\nbütün iş dikkatini toplamakta!\nHop, aferin!
+room.31927	Okonomiyaki Kayıp
+room.31952	Okonomiyaki çevirirken bütün\niş dikkatini toplamakta!\nHa? Nereye gitti?
+room.32044	Krep Kayıp
+room.32065	Krep çevirirken bütün iş\ndikkatini toplamakta!\nHa? Nereye gitti?
+room.32153	Yumurta Kayıp
+room.32176	Sahanda yumurta çevirirken\nbütün iş dikkatini toplamakta!\nHa? Nereye gitti?
+room.32263	Yalnızca baş kalana dek\nblokları tek tek vurup çıkar!\nBir, iki, üç!\nYaşasın!
+room.32359	Daruma Otoshi: Miku (Iska!)
+room.32389	Bloklarla iyi denemeydi. Yazık\nki darbe boşa gitti...
+room.32462	Yalnızca baş kalana dek\nblokları tek tek vurup çıkar!\nBir, iki, üç!\nYaşasın!
+room.32557	Daruma Otoshi: Rin (Iska!)
+room.32586	Bloklarla iyi denemeydi. Yazık\nki darbe boşa gitti...
+room.32658	Yalnızca baş kalana dek\nblokları tek tek vurup çıkar!\nBir, iki, üç!\nYaşasın!
+room.32753	Daruma Otoshi: Len (Iska!)
+room.32782	Bloklarla iyi denemeydi. Yazık\nki darbe boşa gitti...
+room.32854	Yalnızca baş kalana dek\nblokları tek tek vurup çıkar!\nBir, iki, üç!\nYaşasın!
+room.32950	Daruma Otoshi: Luka (Iska!)
+room.32980	Bloklarla iyi denemeydi. Yazık\nki darbe boşa gitti...
+room.33053	Yalnızca baş kalana dek\nblokları tek tek vurup çıkar!\nBir, iki, üç!\nYaşasın!
+room.33150	Daruma Otoshi: Kaito (Iska!)
+room.33181	Bloklarla iyi denemeydi. Yazık\nki darbe boşa gitti...
+room.33255	Yalnızca baş kalana dek\nblokları tek tek vurup çıkar!\nBir, iki, üç!\nYaşasın!
+room.33352	Daruma Otoshi: Meiko (Iska!)
+room.33383	Bloklarla iyi denemeydi. Yazık\nki darbe boşa gitti...
+room.33457	Dart Meydan Okuması
+room.33472	Atmadan önce iyi nişan al...\nTam isabet! 393 puan!
+room.33573	Dart Meydan Okuması (Iska)
+room.33599	Atmadan önce iyi nişan al...\nEyvah! Bir dahaki sefere\nartık.
+room.33701	Bir Dilek Tut!
+room.33714	Bir dilek tut ve kutuya bir\nbozuk para at. Acaba\ngerçekleşecek mi?
+room.33786	Bir Dilek Tut! (Bol Keseden)
+room.33813	Kutuya BİR YIĞIN bozuk para at\nve dilek tut! Kesin\ngerçekleşir! Değil mi?
+room.33908	Flamenko
+room.33917	Kendini bırak ve flamenko yap!\nSonunda da kocaman bir "¡Olé!"\npatlat.
+room.34004	Flamenko (Düşen Gül)
+room.34028	Kendini bırak ve flamenko yap!\nYalnız gül bu tempoya\ndayanamadı.
+room.34124	Ev Yemeği (Kızarmış Pilav)
+room.34155	Bugün pırasalı kızarmış pilav\nvar! Gizli malzemesi mi?\nSevgi! Mmm, enfes görünüyor!
+room.34241	Ev Yemeği (Rulo Pasta)
+room.34272	Tatlı olarak meyveli rulo\npasta! Gizli malzemesi mi?\nSevgi! Mmm, enfes görünüyor!
+room.34354	Ev Yemeği (Puding)
+room.34388	Tatlı olarak puding à la mode!\nGizli malzemesi mi? Sevgi!\nMmm, enfes görünüyor!
+room.34471	Taze Onigiri (Somon)
+room.34494	En iyi pirinçten en iyi\nonigiri olur. Bu somonlu\nonigiri taptaze, sırf senin\niçin!
+room.34588	Taze Onigiri (Yukari)
+room.34611	En iyi pirinçten en iyi\nonigiri olur. Bu kırmızı\nshisolu onigiri taptaze, sırf\nsenin için!
+room.34714	Taze Onigiri (Takana)
+room.34737	En iyi pirinçten en iyi\nonigiri olur. Bu turşulu\nonigiri taptaze, sırf senin\niçin!
+room.34845	El Örgüsü (Atkı)
+room.34862	Sana özel örüldü: yepyeni bir\natkı! Umarım beğenirsin!
+room.34946	El Örgüsü (Eldiven)
+room.34964	Sana özel örüldü: bir çift\neldiven! Umarım beğenirsin!
+room.35059	El Örgüsü (Bere)
+room.35079	Sana özel örüldü: yün bir\nbere! Umarım beğenirsin!
+room.35166	Haydi top çevirelim! Birini\nyükseğe at ve... güzel tuttun!
+room.35234	Jonglör Topları (Eyvah!)
+room.35262	Haydi top çevirelim! Birini\nyükseğe at ve... olamaz,\nfiyasko!
+room.35333	Bloklarla İnşaat
+room.35354	Sakın blokları devirme! Şu\nhavalı zürafaya bak!
+room.35434	Bloklarla İnşaat (Yıkıldı)
+room.35462	Sakın blokları devirme! Eh...\nburaya kadarmış.
+room.35538	İki Kişilik Meyve Suyu
+room.35552	Baksana... şey... bu meyve\nsuyunu paylaşalım mı? Mmm!\nGüzelmiş, değil mi?
+room.35614	Sıcacık Etli Çörek
+room.35628	Buharı üstündeki bu çörekler\nateş gibi! Birini bölüşelim\nmi?
+room.35715	Takoyaki Vakti
+room.35729	Birinin sana takoyaki\nyedirmesi hem bedenini hem\nruhunu ısıtır.
+room.35801	Izgara Ustası
+room.35819	Izgarayı bana bırak! İşte\npayın, ızgara ustasının kendi\nelinden.
+room.35900	Trampetler, Lütfen!
+room.35918	Ziller tam zamanında çalmalı,\no yüzden trampette sakın\nkaytarma!
+room.36002	Taş, Kâğıt, GÜM!
+room.36014	Önce taş, kâğıt, makas.\nKazanan, rakibi kaskı takmadan\noyuncak çekiçle vurur!
+room.36154	Doyana Kadar Soba
+room.36177	Dilediğin kadar soba, oh ne\ngüzel! Ama yalnızca\nyiyebileceğin kadar al!
+room.36309	Jam Session
+room.36321	Bütün grup havalı pozlarıyla\nortalığı sallamak için\ntoplandı!
+room.36388	Müzik Yarışması 01
+room.36401	Yarışma zamanı!\nNüans terimleri hakkında bir\nsoru!\nCevabı biliyor musun?
+room.36486	Müzik Yarışması 02
+room.36499	Yarışma zamanı!\nNotaları toplama hakkında bir\nsoru!\nCevabı biliyor musun?
+room.36588	Müzik Yarışması 03
+room.36601	Yarışma zamanı!\nAnahtarlar hakkında bir soru!\nCevabı biliyor musun?
+room.36675	Müzik Yarışması 04
+room.36688	Yarışma zamanı!\nGamlar hakkında bir soru!\nCevabı biliyor musun?
+room.36771	Müzik Yarışması 05
+room.36784	Yarışma zamanı!\nKarakterlerin doğum günleri\nhakkında bir soru!\nCevabı biliyor musun?
+room.36872	Müzik Yarışması 06
+room.36885	Yarışma zamanı!\nKarakterlerin boyu hakkında\nbir soru!\nCevabı biliyor musun?
+room.36970	Müzik Yarışması 07
+room.36983	Yarışma zamanı!\nKarakterlerin sevdiği tempo\nhakkında bir soru!\nCevabı biliyor musun?
+room.37084	Müzik Yarışması 08
+room.37097	Yarışma zamanı!\nBu siluet hangi eşyaya ait?\nCevabı biliyor musun?
+room.37181	Müzik Yarışması 09
+room.37194	Müzik Yarışması 10
+room.37207	Müzik Yarışması 11
+room.37220	Müzik Yarışması 12
+room.37233	Yarışma zamanı!\nBir eşyanın Diva Points fiyatı\nhakkında bir soru!\nCevabı biliyor musun?
+room.37327	Müzik Yarışması 13
+room.37340	Müzik Yarışması 14
+room.37353	Müzik Yarışması 15
+room.37366	Amigolar
+room.37385	Ponponları kap ve tezahürata\nbaşla! Yüksek sesle bağır,\ngururla dans et!
+room.37469	Samba Dostları
+room.37482	Bu coşkulu ritme ayak uydur ve\nkendini davullara bırak!
+room.37566	Sihirli Şapka (Tako Luka)
+room.37588	Sihirli şapkada ne var? Bir,\niki, üç...!\nTako Luka!

@@ -265,6 +265,72 @@ bool translate_strings(std::vector<uint8_t>& file, const char* txt, size_t len)
     return true;
 }
 
+/* The DIVA Room's names and descriptions (diva_room_db.rmrs) with those of the
+ * translation: lines "room.<offset of the game's string><TAB>text". RMRS: the
+ * same header and POF0 section as STRA; POF0 lists where the pointers are (steps
+ * of 4 bytes, the top two bits of each code its length). The new strings go
+ * after the old ones and their pointers follow. */
+bool translate_room(std::vector<uint8_t>& file, const char* txt, size_t len)
+{
+    std::map<uint32_t, std::string> tr;
+    for (size_t a = 0; a < len;) {
+        size_t b = a;
+        while (b < len && txt[b] != '\n') b++;
+        std::string line(txt + a, b - a);
+        a = b + 1;
+        if (!line.empty() && line.back() == '\r') line.pop_back();
+        const size_t tab = line.find('\t');
+        if (line.compare(0, 5, "room.") || tab == std::string::npos) continue;
+        std::string& s = tr[(uint32_t)strtoul(line.c_str() + 5, nullptr, 10)];
+        for (size_t i = tab + 1; i < line.size(); i++) {
+            if (line[i] == '\\' && i + 1 < line.size()) { s += line[i + 1] == 'n' ? '\n' : line[i + 1]; i++; }
+            else s += line[i];
+        }
+    }
+    if (tr.empty()) return true;             /* a language without them: the game's file as it is */
+    if (file.size() < 32 || memcmp(file.data(), "DIVAFILE", 8)) return false;
+    const uint32_t plain = le32(&file[12]);
+    std::vector<uint8_t> d(file.begin() + 16, file.end());
+    if (!aes_ecb(d, false) || plain > d.size()) return false;
+    d.resize(plain);
+    if (d.size() < 0x80 || memcmp(d.data(), "RMRS", 4)) return false;
+    const uint32_t pof = 0x40 + le32(&d[0x14]);
+    if (pof % 16 || pof + 0x24ull > d.size() || memcmp(&d[pof], "POF0", 4)) return false;
+    const size_t end = std::min(d.size(), (size_t)pof + 0x20 + le32(&d[pof + 0x20]));
+
+    std::vector<uint8_t> o(d.begin(), d.begin() + pof);
+    std::map<uint32_t, uint32_t> moved;
+    uint32_t at = 0;
+    for (size_t p = pof + 0x24; p < end && d[p] >> 6;) {
+        const int n = d[p] >> 6 == 3 ? 4 : d[p] >> 6;
+        if (p + n > end) return false;
+        at += 4 * (uint32_t)(be(&d[p], n) & ((1ull << (8 * n - 2)) - 1));
+        p += n;
+        if (at + 4ull > pof) return false;
+        const uint32_t to = (uint32_t)be(&d[at], 4);
+        auto t = tr.find(to);
+        if (t == tr.end()) continue;
+        auto m = moved.emplace(to, (uint32_t)o.size());
+        if (m.second) {
+            o.insert(o.end(), t->second.begin(), t->second.end());
+            o.push_back(0);
+        }
+        set_be32(&o[at], m.first->second);
+    }
+    while (o.size() % 16) o.push_back(0);
+    const uint32_t npof = (uint32_t)o.size();
+    o.insert(o.end(), d.begin() + pof, d.end());
+    set_le32(&o[0x14], npof - 0x40);
+    set_le32(&o[0x04], le32(&o[0x04]) + npof - pof);
+    while (o.size() % 16) o.push_back(0);
+    if (!aes_ecb(o, true)) return false;
+    file.resize(16);
+    set_le32(&file[8], (uint32_t)o.size());
+    set_le32(&file[12], (uint32_t)o.size());
+    file.insert(file.end(), o.begin(), o.end());
+    return !moved.empty();
+}
+
 extern "C" char* stbi_zlib_decode_noheader_malloc(const char* buffer, int len, int* outlen);
 
 /* A FARC of the game (AES-ECB with the key "project_diva.bin", then gzip) and
@@ -644,6 +710,7 @@ extern "C" void diva_mods_init(const char* root, const char* rom)
         struct LangFile { const char* entry; bool (*make)(std::vector<uint8_t>&, const char*, size_t); };
         std::vector<LangFile> kFiles = {
             { "str_array_en.str", translate_strings },   /* menus */
+            { "diva_room_db.rmrs", translate_room },     /* DIVA Room: objects, themes, events */
             { "gm_module_tbl.farc", translate_names },   /* module names */
             { "gm_customize_item_tbl.farc", translate_names },
             { "gm_customize_skin_tbl.farc", translate_names },

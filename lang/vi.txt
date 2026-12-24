@@ -4,7 +4,7 @@
 # "name": as listed in the F1 menu. "menu.<English>": the F1 menu itself. "button.<English>": the pictures of tools/make_buttons.py.
 # Skins (gm_customize_skin_tbl.farc).
 name	Tiếng Việt
-letters	ăĐđĩũơƯưạẢảẤấầẨẩẫậắằẳẵẶặẹẻẽếềểễệỉỊịọỏỐốồổỗộớỜờỞởỡợụủứỪừửữựỷỹ
+letters	ĂăĐđĩũơƯưẠạẢảẤấầẨẩẫậắằẳẵẶặẹẻẽếềểễỆệỉỊịọỏỐốỒồổỗộớỜờỞởỡợụủứỪừửữựỷỹ
 100000	Chơi game nhịp điệu.
 100001	Ghé thăm phòng của nhân vật.
 100002	Mua module và vật phẩm.
@@ -2090,7 +2090,6 @@ letters	ăĐđĩũơƯưạẢảẤấầẨẩẫậắằẳẵẶặẹẻ�
 70030040	
 70030052	nhân vật.
 70030070	
-80000025	Nhân vật
 80000100	Tháo
 90000000	Hoàn thành bài một lần.
 90000003	Hoàn thành bài 5 lần.
@@ -2264,6 +2263,36 @@ letters	ăĐđĩũơƯưạẢảẤấầẨẩẫậắằẳẵẶặẹẻ�
 90000433	(tổng cộng).
 90000435	Combo 860 nốt ở bài này
 90000436	(tổng cộng).
+80000001	Cyberpod (Miku)
+80000002	Cyberpod (Rin)
+80000003	Cyberpod (Len)
+80000004	Cyberpod (Luka)
+80000005	Cyberpod (Meiko)
+80000006	Cyberpod (Kaito)
+80000007	Vườn treo
+80000008	Năm cuối cấp
+80000009	Phòng con gái
+80000010	Lâu đài xanh
+80000011	Dưới tán hoa anh đào
+80000012	Bãi biển mùa hè
+80000013	Những ngày đỏ thẫm
+80000014	Tiệc Giáng sinh
+80000015	Cho kẹo hay bị ghẹo
+80000016	Quán cà phê cổ điển
+80000018	Châu Á
+80000019	Nhà gỗ
+80000020	Gothic
+80000021	Phong cách rừng
+80000022	Tự nhiên
+80000023	Tối giản
+80000024	Xưởng đồ chơi
+80000025	Nhân vật
+80000026	Phòng mèo con
+80000027	39.000 dặm
+80000028	Nhà trên cây
+80000029	Hộp đêm
+80000030	Phế tích âm nhạc
+80000031	Nhật Bản xưa
 menu.Display	Hình ảnh
 menu.Game	Game
 menu.Controls	Điều khiển
@@ -2436,3 +2465,520 @@ button.NAME	TÊN
 button.DIFF	ĐỘ KHÓ
 button.CLEARS	ĐÃ QUA
 button.Favorites	Yêu thích
+room.18032	Cyberpod (Miku)
+room.18090	Cyberpod (Rin)
+room.18147	Cyberpod (Len)
+room.18204	Cyberpod (Luka)
+room.18262	Cyberpod (Kaito)
+room.18321	Cyberpod (Meiko)
+room.18380	Dưới tán hoa anh đào
+room.18439	Bãi biển mùa hè
+room.18494	Những ngày đỏ thẫm
+room.18549	Cho kẹo hay bị ghẹo
+room.18606	Tiệc Giáng sinh
+room.18664	Phòng con gái
+room.18718	Vườn treo
+room.18776	Quán cà phê cổ điển
+room.18831	Năm cuối cấp
+room.18885	Lâu đài xanh
+room.18993	Phòng mèo con
+room.19046	Nhật Bản xưa
+room.19106	Hộp đêm
+room.19158	39.000 dặm
+room.19215	Nhà trên cây
+room.19267	Phế tích âm nhạc
+room.19323	Châu Á
+room.19329	Tự nhiên
+room.19337	Tối giản
+room.19348	Nhà gỗ
+room.19358	Gothic
+room.19365	Phong cách rừng
+room.19374	Xưởng đồ chơi
+room.19386	Nhân vật
+room.19396	Máy hát tự động
+room.19404	Máy Project DIVA
+room.19432	Băng rôn: Hatsune Miku
+room.19452	Băng rôn: Kagamine Rin
+room.19472	Băng rôn: Kagamine Len
+room.19492	Băng rôn: Megurine Luka
+room.19513	Băng rôn: Meiko
+room.19526	Băng rôn: Kaito
+room.19539	Băng rôn: Hachune Miku
+room.19559	Băng rôn: Shiteyan'yo
+room.19578	Băng rôn: Tako Luka
+room.19595	Băng rôn: Larval Rin
+room.19613	Itasha đỏ
+room.19624	Itasha tím
+room.19638	Xe lu mini
+room.19655	Gối cá ngừ
+room.19672	Hachune Miku chạy
+room.19692	Guitar trắng
+room.19705	Đàn phím điện tử
+room.19714	Micrô
+room.19725	Dàn loa
+room.19734	Cây cảnh
+room.19751	Cột totem
+room.19762	Bóng bãi biển
+room.19773	Hòm công đức
+room.19787	Giáp vàng
+room.19806	Giáp bạc
+room.19827	Daruma otoshi: Miku
+room.19848	Daruma otoshi: Rin
+room.19868	Daruma otoshi: Len
+room.19888	Daruma otoshi: Luka
+room.19909	Daruma otoshi: Kaito
+room.19931	Daruma otoshi: Meiko
+room.19953	Bảng phi tiêu
+room.19963	Cây táo
+room.19974	Trống lẫy
+room.19985	Trống conga
+room.19997	Hũ bạch tuộc
+room.20009	Ghế dài bằng gỗ
+room.20022	Đồ trang trí Tanabata
+room.20040	Người tuyết Kaito
+room.20054	Tủ lạnh
+room.20067	Máy giặt
+room.20083	Thùng hành boa rô
+room.20096	Kính thiên văn
+room.20106	Rổ bóng rổ
+room.20122	Ngựa bập bênh
+room.20136	Quạt máy
+room.20149	Xương rồng
+room.20156	Ampli guitar
+room.20167	Xe đạp
+room.20175	Guitar đen
+room.20188	Guitar bass
+room.20200	Standee Graphy Collection
+room.20226	Standee quảng cáo Miku
+room.20245	Standee sổ nhạc Miku
+room.20269	Đồng hồ báo thức
+room.20281	Đồng hồ hẹn giờ
+room.20295	TV mini
+room.20303	Sách thư viện ảnh
+room.20320	Mô hình: Miku
+room.20334	Mô hình: Rin
+room.20347	Mô hình: Len
+room.20360	Mô hình: Luka
+room.20374	Mô hình: Kaito
+room.20389	Mô hình: Meiko
+room.20404	Báo động hành!
+room.20417	Vợt của Rin và Len
+room.20435	Cần câu đồ chơi
+room.20451	Máy làm kem
+room.20469	Kem ốc quế 10 viên
+room.20493	Bộ rượu sake
+room.20502	Búp bê Matryoshka
+room.20524	Búp bê nỉ: Hachune Miku
+room.20547	Búp bê nỉ: Tako Luka
+room.20567	Búp bê nỉ: Shiteyan'yo
+room.20589	Búp bê nỉ: Larval Rin
+room.20610	Búp bê nỉ: Pylori Miku
+room.20632	Búp bê nỉ: PyloRin
+room.20650	Máy ảnh SLR
+room.20661	Máy chơi game cầm tay
+room.20683	Bánh ngọt thập cẩm
+room.20699	Bộ ấm trà
+room.20707	Hải sản hầm
+room.20720	Hộp bói
+room.20732	Bí ngô Halloween
+room.20747	Tất Giáng sinh
+room.20766	Bình hoa xanh
+room.20784	Bình hoa vàng
+room.20803	Bình hoa hồng
+room.20820	Bể cá (cá đỏ)
+room.20840	Bể cá (cá đen)
+room.20862	Bể cá (cá trắng)
+room.20884	Mũ chóp cao
+room.20893	Bếp nướng điện
+room.20903	Máy chơi game thế hệ mới
+room.20925	Kèn trumpet
+room.20933	Bông cổ vũ
+room.20942	Bảng đố vui
+room.20961	Soba bất tận
+room.20978	Kiếm hành boa rô
+room.20988	Búp bê Hina Rin và Len
+room.21009	Máy đếm nhịp
+room.21019	Lò vi sóng
+room.21029	Điện thoại đen
+room.21045	Bonsai
+room.21057	Mộc cầm
+room.21067	Pianica
+room.21075	Cuộn len
+room.21089	Bàn trộn âm
+room.21102	La bàn
+room.21110	Đèn lồng thủy tinh
+room.21124	Radio cũ
+room.21141	Bánh trôi Tsukimi
+room.21159	Búa đồ chơi
+room.21250	Mô hình: Mikudayo
+room.21268	Bảng ghim
+room.21278	Bảng điện tử
+room.21291	Chảo treo
+room.21304	Búp bê cầu nắng Miku
+room.21322	Búp bê cầu nắng lộn ngược
+room.21343	Đồng hồ cúc cu
+room.21356	Đầu hươu
+room.21374	Đầu gấu
+room.21392	Vòng hoa nhân vật
+room.21409	Loa
+room.21417	Bản đồ kho báu
+room.21430	Đồ chơi cho mèo
+room.21439	Hình dán: Miku
+room.21450	Hình dán: Rin
+room.21460	Hình dán: Len
+room.21470	Hình dán: Luka
+room.21481	Hình dán: Kaito
+room.21493	Hình dán: Meiko
+room.21505	"Diva vũ trụ"
+room.21519	"99% Rin"
+room.21536	"Len đa cảm"
+room.21560	"Cô giáo ngoại ngữ"
+room.21585	"Hơi ngà ngà"
+room.21601	"Kem V3"
+room.21616	"Nhà sáng tạo điên"
+room.21632	"Thiên thần thật dayo"
+room.21652	"Luật 1: Phải dễ thương"
+room.21681	"Họp thường niên lần 39"
+room.21707	Áp phích: Miku
+room.21719	Áp phích: Rin
+room.21730	Áp phích: Len
+room.21741	Áp phích: Luka
+room.21753	Áp phích: Kaito
+room.21766	Áp phích: Meiko
+room.21779	Áp phích cao cấp: Miku
+room.21800	Áp phích cao cấp: Rin
+room.21819	Áp phích cao cấp: Len
+room.21838	Áp phích cao cấp: Luka
+room.21858	Áp phích cao cấp: Kaito
+room.21879	Áp phích cao cấp: Meiko
+room.21900	Áp phích Magical Mirai 01
+room.21924	Áp phích Magical Mirai 02
+room.21948	Bài ca gửi trời hạ
+room.21978	Áp phích KARENT
+room.21992	"Hiếu khách"
+room.22006	Nước ép rau củ
+room.22022	Sữa
+room.22027	Soda kem
+room.22038	Nước cam
+room.22051	Cà phê đá
+room.22063	Soda dưa lưới
+room.22074	Taiyaki
+room.22082	Macaron
+room.22091	Bánh quy
+room.22099	Bánh vòng
+room.22106	Sushi cá ngừ
+room.22117	Omurice
+room.22129	Bánh kem (người chơi)
+room.22152	Bánh kem (Miku)
+room.22173	Bánh kem (Rin và Len)
+room.22199	Bánh kem (Luka)
+room.22220	Bánh kem (Kaito)
+room.22242	Bánh kem (Meiko)
+room.22264	Sách bài hát
+room.22274	Quạt tròn
+room.22283	Hoa hướng dương
+room.22294	Hoa tulip
+room.22301	Hoa cúc
+room.22309	Gấu bông
+room.22322	Thỏ bông
+room.22337	Mèo bông
+room.22349	Quạt giấy
+room.22359	Hộp hề lò xo
+room.22375	Maracas
+room.22383	Trống lắc tay
+room.22394	Giấy thư pháp
+room.22412	Sổ phác thảo
+room.22423	Bao gạo
+room.22436	Bánh bao nhân thịt
+room.22446	Takoyaki
+room.22455	Đá bào
+room.22466	Pizza
+room.22472	Mì Ý
+room.22482	Hamburger
+room.22492	Tháp su kem
+room.22509	Nhà bánh gừng
+room.22527	Xiên gà hành boa rô
+room.22549	Thạch cam
+room.22562	Muffin chuối
+room.22576	Carpaccio cá ngừ
+room.22591	Kem ly
+room.22605	Sô-cô-la nhân rượu
+room.22624	Một đóa hồng
+room.22636	Dụng cụ nấu ăn
+room.22645	Bộ đan len
+room.22658	Bóng tung hứng
+room.22676	Khối xếp hình
+room.22692	Bếp nướng than
+room.22707	Lướt trên phím đàn
+room.22728	Những phím đàn như nài nỉ được\nchơi, và thế là giai điệu ngọt\nngào vang khắp nơi!
+room.22834	Màn solo guitar để đời
+room.22851	Ai mà chẳng mê một màn solo\nguitar ra trò? Bao công luyện\ntập thật đáng giá!
+room.22933	Mát tay trồng cây
+room.22945	Hãy trò chuyện với cây khi\ntưới nước. Biết đâu có ngày\ncây cao hơn cả bạn!
+room.23029	Đấu giáp (vàng)
+room.23054	Áo giáp làm nên chiến binh.\nGiáp vàng ơi, sẵn sàng cho\ntrận đấu thực thụ nào!
+room.23147	Đấu giáp (bạc)
+room.23174	Áo giáp làm nên chiến binh.\nGiáp bạc ơi, sẵn sàng cho trận\nđấu thực thụ nào!
+room.23269	Thơm quá! (bình xanh)
+room.23301	Hương hoa thật thư giãn! Những\nđóa hoa xanh xinh đẹp này có\nmùi thế nào nhỉ?
+room.23384	Thơm quá! (bình vàng)
+room.23417	Hương hoa thật thư giãn! Những\nđóa hoa vàng xinh đẹp này có\nmùi thế nào nhỉ?
+room.23502	Thơm quá! (bình hồng)
+room.23533	Hương hoa thật thư giãn! Những\nđóa hoa hồng xinh đẹp này có\nmùi thế nào nhỉ?
+room.23616	Chào cá vàng! (đỏ)
+room.23646	Làm quen với chú cá vàng đỏ\nmới nào. Hình như chú đang vẫy\nvây chào đấy.
+room.23732	Chào cá vàng! (đen)
+room.23764	Làm quen với chú cá vàng đen\nmới nào. Hình như chú đang vẫy\nvây chào đấy.
+room.23853	Chào cá vàng! (trắng)
+room.23885	Làm quen với chú cá vàng trắng\nmới nào. Hình như chú đang vẫy\nvây chào đấy.
+room.23973	Ngắm gần: Miku
+room.24002	Mô hình Miku đã vào chỗ, giờ\nlà lúc ngắm nghía thật kỹ.
+room.24070	Ngắm gần: Rin
+room.24098	Mô hình Rin đã vào chỗ, giờ là\nlúc ngắm nghía thật kỹ.
+room.24164	Ngắm gần: Len
+room.24192	Mô hình Len đã vào chỗ, giờ là\nlúc ngắm nghía thật kỹ.
+room.24258	Ngắm gần: Luka
+room.24287	Mô hình Luka đã vào chỗ, giờ\nlà lúc ngắm nghía thật kỹ.
+room.24354	Ngắm gần: Kaito
+room.24384	Mô hình Kaito đã vào chỗ, giờ\nlà lúc ngắm nghía thật kỹ.
+room.24452	Ngắm gần: Meiko
+room.24482	Mô hình Meiko đã vào chỗ, giờ\nlà lúc ngắm nghía thật kỹ.
+room.24550	Vận hôm nay: XUI!
+room.24582	Hôm nay: XUI! Thôi, từ giờ chỉ\ncó thể khá lên. Cố lên nhé!
+room.24663	Vận hôm nay: TÀM TẠM
+room.24697	Hôm nay: TÀM TẠM! Biết đâu lát\nnữa sẽ tốt hơn.
+room.24777	Vận hôm nay: TUYỆT VỜI!
+room.24810	Hôm nay: TUYỆT VỜI! Chúc mừng,\nmột ngày thật đẹp đang chờ\nbạn!
+room.24900	Sân khấu mở
+room.24909	Ở một buổi diễn hay, chẳng ai\nmuốn nhường vị trí giữa sân\nkhấu cả!
+room.24982	Thêm một cây hành nữa!
+room.25000	Cắm càng nhiều hành càng tốt,\nnhưng hề mà bật ra là thua! Ai\nsẽ gặp may đây?
+room.25109	Ai ăn miếng nào?
+room.25131	"Oẳn tù tì... ối!" Cả hai chọn\ncùng một chiếc bánh! Thử lại\nlần nữa nào...
+room.25216	Trận chiến không khoan nhượng
+room.25249	Khi chơi mà lơ là một giây\nthôi là bị hạ đo ván ngay!
+room.25346	Đấu súng miền Tây
+room.25356	Như hai tay súng miền Viễn\nTây: rút súng cũng phải thật\nphong cách!
+room.25450	Thế nào, ngon không?
+room.25470	Trà đen này pha từ loại lá trà\nhảo hạng. Mọi người thấy sao?
+room.25549	Nói "kim chi" nào!
+room.25576	Đến giờ chụp ảnh rồi! Nào,\nphải chạy nhanh hơn thế chứ!
+room.25637	Để tớ làm cho!
+room.25655	Lúc nào cũng có người giành\ncầm muôi và múc cho tất cả mọi\nngười.
+room.25750	Maracas cuồng nhiệt
+room.25765	Khi nhịp điệu lên cao, hãy lắc\nmaracas hết mình và đừng có\ndừng lại!
+room.25847	Đầu hay đuôi?
+room.25863	Ăn taiyaki thì bắt đầu từ đầu\nhay đuôi? Đúng là nan đề thơm\nngon!
+room.25958	Sushi không ngừng nghỉ
+room.25973	Sushi ngon thật, nhưng nhớ ăn\ntừ từ thôi. Nó có chạy mất\nđâu.
+room.26070	Tập thể dục với quạt
+room.26087	Có chiếc quạt thế này thì chỉ\nmuốn quạt mãi thôi. Phạch,\nphạch, phạch!
+room.26175	Nói "aaa" nào!
+room.26186	Omurice sẽ ngon hơn khi ăn\ncùng người mình quý. Nói "aaa"\nnào!
+room.26280	Mèo trong hộp
+room.26295	Trong hộp có gì nhỉ? Ồ, một\nchú mèo con trắng! Dễ thương,\nmà bất ngờ quá!
+room.26390	Đã quá! (nước cam)
+room.26425	Một ly nước cam mát lạnh luôn\nmang nụ cười trở lại.
+room.26497	Đã quá! (cà phê đá)
+room.26531	Một ly cà phê đá mát lạnh luôn\nmang nụ cười trở lại.
+room.26602	Đã quá! (soda dưa lưới)
+room.26635	Một ly soda dưa lưới mát lạnh\nluôn mang nụ cười trở lại.
+room.26704	Giờ ăn vặt (macaron)
+room.26726	Đôi khi cần chút đồ ngọt như\nmacaron để cả người được thư\ngiãn.
+room.26805	Giờ ăn vặt (bánh quy)
+room.26826	Đôi khi cần chút đồ ngọt như\nbánh quy để cả người được thư\ngiãn.
+room.26904	Giờ ăn vặt (bánh vòng)
+room.26924	Đôi khi cần chút đồ ngọt như\nbánh vòng để cả người được thư\ngiãn.
+room.27001	Gửi lời qua hoa (hướng dương)
+room.27034	Một bó hoa luôn làm người ta\nmỉm cười! Hướng dương là\nngưỡng mộ.
+room.27113	Gửi lời qua hoa (tulip)
+room.27142	Một bó hoa luôn làm người ta\nmỉm cười! Tulip là lòng trắc\nẩn.
+room.27219	Gửi lời qua hoa (cúc)
+room.27249	Một bó hoa luôn làm người ta\nmỉm cười! Hoa cúc là chân\nthành.
+room.27325	Bạn nhỏ mềm mại (gấu)
+room.27349	Thú bông làm tan chảy cả trái\ntim lạnh giá nhất. Bé gấu này\ndễ thương quá nhỉ?
+room.27434	Bạn nhỏ mềm mại (thỏ)
+room.27460	Thú bông làm tan chảy cả trái\ntim lạnh giá nhất. Bé thỏ này\ndễ thương quá nhỉ?
+room.27548	Bạn nhỏ mềm mại (mèo)
+room.27571	Thú bông làm tan chảy cả trái\ntim lạnh giá nhất. Bé mèo này\ndễ thương quá nhỉ?
+room.27656	Thư pháp 1 đẳng: Giá hời
+room.27691	Tĩnh tâm và để trái tim dẫn\nlối ngọn bút. Mực viết gì đây?\n"Giá hời"
+room.27789	Thư pháp 2 đẳng: Mọt nhà
+room.27827	Tĩnh tâm và để trái tim dẫn\nlối ngọn bút. Mực viết gì đây?\n"Mọt nhà"
+room.27928	Thư pháp 3 đẳng: Yêu ca hát
+room.27964	Tĩnh tâm và để trái tim dẫn\nlối ngọn bút. Mực viết gì đây?\n"Yêu ca hát"
+room.28063	Thư pháp 4 đẳng: Thiên thần!
+room.28098	Tĩnh tâm và để trái tim dẫn\nlối ngọn bút. Mực viết gì đây?\n"Thiên thần!"
+room.28196	Thư pháp 5 đẳng: Lên phim
+room.28234	Tĩnh tâm và để trái tim dẫn\nlối ngọn bút. Mực viết gì đây?\n"Lên phim"
+room.28335	Thư pháp 6 đẳng: Huyền thoại
+room.28370	Tĩnh tâm và để trái tim dẫn\nlối ngọn bút. Mực viết gì đây?\n"Huyền thoại"
+room.28468	Cặp đôi trống lắc
+room.28485	Với trống lắc tay thì hai cái\nđầu và hai đôi tay luôn hơn\nhẳn một.
+room.28586	Theo nhạc trưởng nào
+room.28605	Định hát hợp xướng, rốt cuộc\nlại thành màn solo của nhạc\ntrưởng!
+room.28696	Coi chừng cái quạt!
+room.28710	Khôn hồn thì ĐỪNG có lấy chiếc\ntaiyaki đó trên bàn...
+room.28798	Khiếu nghệ thuật (đẹp): Miku
+room.28834	Thử tài nghệ thuật nào! Trông\ngiống hệt Miku, đúng không?
+room.28908	Khiếu nghệ thuật (xấu): Miku
+room.28943	Thử tài nghệ thuật nào! Ờm...\ncũng hơi giống Miku đấy chứ?
+room.29025	Khiếu nghệ thuật (đẹp): Rin
+room.29060	Thử tài nghệ thuật nào! Trông\ngiống hệt Rin, đúng không?
+room.29133	Khiếu nghệ thuật (xấu): Rin
+room.29167	Thử tài nghệ thuật nào! Ờm...\ncũng hơi giống Rin đấy chứ?
+room.29248	Khiếu nghệ thuật (đẹp): Len
+room.29283	Thử tài nghệ thuật nào! Trông\ngiống hệt Len, đúng không?
+room.29356	Khiếu nghệ thuật (xấu): Len
+room.29390	Thử tài nghệ thuật nào! Ờm...\ncũng hơi giống Len đấy chứ?
+room.29471	Khiếu nghệ thuật (đẹp): Luka
+room.29507	Thử tài nghệ thuật nào! Trông\ngiống hệt Luka, đúng không?
+room.29581	Khiếu nghệ thuật (xấu): Luka
+room.29616	Thử tài nghệ thuật nào! Ờm...\ncũng hơi giống Luka đấy chứ?
+room.29698	Khiếu nghệ thuật (đẹp): Kaito
+room.29735	Thử tài nghệ thuật nào! Trông\ngiống hệt Kaito, đúng không?
+room.29810	Khiếu nghệ thuật (xấu): Kaito
+room.29846	Thử tài nghệ thuật nào! Ờm...\ncũng hơi giống Kaito đấy chứ?
+room.29929	Khiếu nghệ thuật (đẹp): Meiko
+room.29966	Thử tài nghệ thuật nào! Trông\ngiống hệt Meiko, đúng không?
+room.30041	Khiếu nghệ thuật (xấu): Meiko
+room.30077	Thử tài nghệ thuật nào! Ờm...\ncũng hơi giống Meiko đấy chứ?
+room.30160	Chúc mừng sinh nhật Miku!
+room.30181	Sinh nhật Miku là ngày 31\ntháng 8! Cùng ăn mừng với\nchiếc bánh lộng lẫy này nào!
+room.30253	Chúc mừng sinh nhật Rin và Len!
+room.30281	Sinh nhật Rin và Len là ngày\n27 tháng 12! Cùng ăn mừng với\nchiếc bánh lộng lẫy này nào!
+room.30365	Chúc mừng sinh nhật Luka!
+room.30386	Sinh nhật Luka là ngày 30\ntháng 1! Cùng ăn mừng với\nchiếc bánh lộng lẫy này nào!
+room.30460	Chúc mừng sinh nhật Kaito!
+room.30482	Sinh nhật Kaito là ngày 17\ntháng 2! Cùng ăn mừng với\nchiếc bánh lộng lẫy này nào!
+room.30558	Chúc mừng sinh nhật Meiko!
+room.30580	Sinh nhật Meiko là ngày 5\ntháng 11! Cùng ăn mừng với\nchiếc bánh lộng lẫy này nào!
+room.30656	Chúc mừng sinh nhật bạn!
+room.30679	Chúc bạn sinh nhật thật vui\nvẻ! Đến lúc mở tiệc rồi!
+room.30721	Mũ ảo thuật (hoa)
+room.30741	Trong mũ ảo thuật có gì? Một,\nhai, ba...!\nMột bó hoa!
+room.30850	Mũ ảo thuật (Hachune Miku)
+room.30875	Trong mũ ảo thuật có gì? Một,\nhai, ba...!\nHachune Miku!?
+room.30986	Mũ ảo thuật (Shiteyan'yo)
+room.31010	Trong mũ ảo thuật có gì? Một,\nhai, ba...!\nShiteyan'yo!?
+room.31120	Mũ ảo thuật (Larval Rin)
+room.31143	Trong mũ ảo thuật có gì? Một,\nhai, ba...!\nLarval Rin!?
+room.31252	Mũ ảo thuật (Pylori Miku)
+room.31276	Trong mũ ảo thuật có gì? Một,\nhai, ba...!\nPylori Miku!
+room.31383	Mũ ảo thuật (PyloRin)
+room.31403	Trong mũ ảo thuật có gì? Một,\nhai, ba...!\nPyloRin!
+room.31506	Hành khúc trumpet
+room.31520	Hãy hiên ngang thổi kèn và\ndiễu hành! Cuối bài nhớ thử\nlên nốt cao nhé.
+room.31600	Lật okonomiyaki
+room.31621	Khi lật okonomiyaki, quan\ntrọng nhất là tập trung!\nHấp, khéo lắm!
+room.31714	Lật bánh kếp
+room.31731	Khi lật bánh kếp, quan trọng\nnhất là tập trung!\nHấp, khéo lắm!
+room.31820	Lật trứng
+room.31839	Khi lật trứng ốp la, quan\ntrọng nhất là tập trung!\nHấp, khéo lắm!
+room.31927	Mất okonomiyaki
+room.31952	Khi lật okonomiyaki, quan\ntrọng nhất là tập trung!\nHả? Nó đâu mất rồi?
+room.32044	Mất bánh kếp
+room.32065	Khi lật bánh kếp, quan trọng\nnhất là tập trung!\nHả? Nó đâu mất rồi?
+room.32153	Mất trứng
+room.32176	Khi lật trứng ốp la, quan\ntrọng nhất là tập trung!\nHả? Nó đâu mất rồi?
+room.32263	Gõ từng khối ra cho đến khi\nchỉ còn cái đầu! Một, hai, ba!\nHoan hô!
+room.32359	Daruma otoshi: Miku (trượt!)
+room.32389	Gõ khối thế là khá lắm rồi.\nTiếc là cú đánh lại trúng vào\nkhông khí...
+room.32462	Gõ từng khối ra cho đến khi\nchỉ còn cái đầu! Một, hai, ba!\nHoan hô!
+room.32557	Daruma otoshi: Rin (trượt!)
+room.32586	Gõ khối thế là khá lắm rồi.\nTiếc là cú đánh lại trúng vào\nkhông khí...
+room.32658	Gõ từng khối ra cho đến khi\nchỉ còn cái đầu! Một, hai, ba!\nHoan hô!
+room.32753	Daruma otoshi: Len (trượt!)
+room.32782	Gõ khối thế là khá lắm rồi.\nTiếc là cú đánh lại trúng vào\nkhông khí...
+room.32854	Gõ từng khối ra cho đến khi\nchỉ còn cái đầu! Một, hai, ba!\nHoan hô!
+room.32950	Daruma otoshi: Luka (trượt!)
+room.32980	Gõ khối thế là khá lắm rồi.\nTiếc là cú đánh lại trúng vào\nkhông khí...
+room.33053	Gõ từng khối ra cho đến khi\nchỉ còn cái đầu! Một, hai, ba!\nHoan hô!
+room.33150	Daruma otoshi: Kaito (trượt!)
+room.33181	Gõ khối thế là khá lắm rồi.\nTiếc là cú đánh lại trúng vào\nkhông khí...
+room.33255	Gõ từng khối ra cho đến khi\nchỉ còn cái đầu! Một, hai, ba!\nHoan hô!
+room.33352	Daruma otoshi: Meiko (trượt!)
+room.33383	Gõ khối thế là khá lắm rồi.\nTiếc là cú đánh lại trúng vào\nkhông khí...
+room.33457	Thử thách phi tiêu
+room.33472	Ngắm thật kỹ rồi mới phóng...\nTrúng hồng tâm! 393 điểm!
+room.33573	Thử thách phi tiêu (trượt)
+room.33599	Ngắm thật kỹ rồi mới phóng...\nỐi! Chúc may mắn lần sau.
+room.33701	Ước một điều đi!
+room.33714	Hãy ước rồi thả một đồng xu\nvào hòm. Liệu có thành sự\nthật?
+room.33786	Ước một điều đi! (chơi lớn)
+room.33813	Thả CẢ ĐỐNG xu vào hòm rồi ước\nđi! Chắc chắn thành sự thật!\nNhỉ?
+room.33908	Flamenco
+room.33917	Hãy buông mình theo điệu\nflamenco! Và kết thúc bằng một\ntiếng "¡Olé!" thật vang.
+room.34004	Flamenco (rơi hoa hồng)
+room.34028	Hãy buông mình theo điệu\nflamenco! Chỉ có bông hồng là\nkhông theo kịp.
+room.34124	Cơm nhà (cơm rang)
+room.34155	Hôm nay có cơm rang hành boa\nrô! Bí quyết ư? Là tình yêu!\nChà, trông ngon quá!
+room.34241	Cơm nhà (bánh cuộn)
+room.34272	Tráng miệng: bánh cuộn trái\ncây! Bí quyết ư? Là tình yêu!\nChà, trông ngon quá!
+room.34354	Cơm nhà (pudding)
+room.34388	Tráng miệng: pudding à la\nmode! Bí quyết ư? Là tình yêu!\nChà, trông ngon quá!
+room.34471	Onigiri mới nắm (cá hồi)
+room.34494	Gạo ngon nhất làm nên onigiri\nngon nhất. Nắm cơm cá hồi này\nvừa làm xong, dành riêng cho\nbạn!
+room.34588	Onigiri mới nắm (yukari)
+room.34611	Gạo ngon nhất làm nên onigiri\nngon nhất. Nắm cơm tía tô đỏ\nnày vừa làm xong, dành riêng\ncho bạn!
+room.34714	Onigiri mới nắm (takana)
+room.34737	Gạo ngon nhất làm nên onigiri\nngon nhất. Nắm cơm dưa cải này\nvừa làm xong, dành riêng cho\nbạn!
+room.34845	Đồ đan tay (khăn)
+room.34862	Đan riêng cho bạn: chiếc khăn\nmới tinh! Mong là bạn sẽ\nthích!
+room.34946	Đồ đan tay (găng tay)
+room.34964	Đan riêng cho bạn: một đôi\ngăng tay! Mong là bạn sẽ\nthích!
+room.35059	Đồ đan tay (mũ)
+room.35079	Đan riêng cho bạn: một chiếc\nmũ len! Mong là bạn sẽ thích!
+room.35166	Cùng tung hứng nào! Ném một\nquả thật cao và... bắt đẹp\nlắm!
+room.35234	Bóng tung hứng (ối!)
+room.35262	Cùng tung hứng nào! Ném một\nquả thật cao và... thôi rồi,\nhỏng bét!
+room.35333	Xếp khối
+room.35354	Đừng để các khối đổ nhé! Nhìn\nchú hươu cao cổ cực ngầu này!
+room.35434	Xếp khối (đổ mất rồi)
+room.35462	Đừng để các khối đổ nhé! Ờ...\nthế là xong phim.
+room.35538	Nước ép cho hai người
+room.35552	Này... ờm... mình uống chung\nly này nhé? Ngon! Ngon thật\nnhỉ?
+room.35614	Bánh bao nóng hổi
+room.35628	Bánh bao vừa hấp xong nóng\nbỏng tay! Mình chia đôi một\ncái nhé?
+room.35715	Đến giờ takoyaki
+room.35729	Được đút cho ăn takoyaki làm\nấm cả người lẫn tâm hồn.
+room.35801	Vua đồ nướng
+room.35819	Chuyện nướng cứ để tớ! Phần\ncủa bạn đây, do chính vua đồ\nnướng phục vụ.
+room.35900	Dồn trống nào!
+room.35918	Chũm chọe phải vang lên đúng\nlúc, nên đừng có lơ là tay\ntrống nhé!
+room.36002	Kéo, búa, BỐP!
+room.36014	Oẳn tù tì trước đã. Ai thắng\nthì gõ búa đồ chơi trước khi\nđối thủ kịp đội mũ!
+room.36154	Soba ăn thả ga
+room.36177	Soba ăn bao nhiêu tùy thích,\nsướng quá! Nhưng chỉ lấy đủ\nphần mình ăn hết thôi nhé!
+room.36309	Jam session
+room.36321	Cả ban nhạc đã tụ họp để quẩy\nhết mình, đủ cả những dáng cực\nngầu!
+room.36388	Đố vui âm nhạc 01
+room.36401	Đến giờ đố vui!\nCâu hỏi về sắc thái!\nBạn có biết đáp án không?
+room.36486	Đố vui âm nhạc 02
+room.36499	Đến giờ đố vui!\nCâu hỏi về cộng nốt nhạc!\nBạn có biết đáp án không?
+room.36588	Đố vui âm nhạc 03
+room.36601	Đến giờ đố vui!\nCâu hỏi về khóa nhạc!\nBạn có biết đáp án không?
+room.36675	Đố vui âm nhạc 04
+room.36688	Đến giờ đố vui!\nCâu hỏi về âm giai!\nBạn có biết đáp án không?
+room.36771	Đố vui âm nhạc 05
+room.36784	Đến giờ đố vui!\nCâu hỏi về sinh nhật nhân vật!\nBạn có biết đáp án không?
+room.36872	Đố vui âm nhạc 06
+room.36885	Đến giờ đố vui!\nCâu hỏi về chiều cao nhân vật!\nBạn có biết đáp án không?
+room.36970	Đố vui âm nhạc 07
+room.36983	Đến giờ đố vui!\nCâu hỏi về nhịp độ ưa thích\ncủa nhân vật!\nBạn có biết đáp án không?
+room.37084	Đố vui âm nhạc 08
+room.37097	Đến giờ đố vui!\nĐây là bóng của đồ vật nào?\nBạn có biết đáp án không?
+room.37181	Đố vui âm nhạc 09
+room.37194	Đố vui âm nhạc 10
+room.37207	Đố vui âm nhạc 11
+room.37220	Đố vui âm nhạc 12
+room.37233	Đến giờ đố vui!\nCâu hỏi về giá món đồ tính\nbằng Diva Points!\nBạn có biết đáp án không?
+room.37327	Đố vui âm nhạc 13
+room.37340	Đố vui âm nhạc 14
+room.37353	Đố vui âm nhạc 15
+room.37366	Đội cổ vũ
+room.37385	Lấy bông ra và cổ vũ nào! Hò\nhét thật to và nhảy thật tự\nhào!
+room.37469	Hội bạn samba
+room.37482	Hãy lắc lư theo nhịp điệu cuốn\nhút và để tiếng trống dẫn lối!
+room.37566	Mũ ảo thuật (Tako Luka)
+room.37588	Trong mũ ảo thuật có gì? Một,\nhai, ba...!\nTako Luka!

@@ -2089,7 +2089,6 @@ name	Suomi
 70030040	
 70030052	hahmoa.
 70030070	
-80000025	Hahmo
 80000100	Riisu
 90000000	Läpäise kappale kerran.
 90000003	Läpäise se 5 kertaa.
@@ -2263,6 +2262,36 @@ name	Suomi
 90000433	(yhteensä).
 90000435	Tee 860 nuotin combo
 90000436	(yhteensä).
+80000001	Cyberpod (Miku)
+80000002	Cyberpod (Rin)
+80000003	Cyberpod (Len)
+80000004	Cyberpod (Luka)
+80000005	Cyberpod (Meiko)
+80000006	Cyberpod (Kaito)
+80000007	Riippuvat puutarhat
+80000008	Viimeinen kouluvuosi
+80000009	Tytön huone
+80000010	Sininen linna
+80000011	Kirsikkapuiden alla
+80000012	Kesäranta
+80000013	Karmiininpunaiset päivät
+80000014	Joulujuhlat
+80000015	Karkki vai kepponen
+80000016	Klassinen kahvila
+80000018	Aasialainen
+80000019	Hirsimökki
+80000020	Goottilainen
+80000021	Metsäinen
+80000022	Luonnollinen
+80000023	Minimalistinen
+80000024	Lelutehdas
+80000025	Hahmot
+80000026	Kissahuone
+80000027	39 000 peninkulmaa
+80000028	Puumaja
+80000029	Yökerho
+80000030	Musiikkirauniot
+80000031	Menneen ajan Japani
 menu.Display	Kuva
 menu.Game	Peli
 menu.Controls	Ohjaimet
@@ -2435,3 +2464,520 @@ button.NAME	NIMI
 button.DIFF	TASO
 button.CLEARS	LÄPÄISTY
 button.Favorites	Suosikit
+room.18032	Cyberpod (Miku)
+room.18090	Cyberpod (Rin)
+room.18147	Cyberpod (Len)
+room.18204	Cyberpod (Luka)
+room.18262	Cyberpod (Kaito)
+room.18321	Cyberpod (Meiko)
+room.18380	Kirsikkapuiden alla
+room.18439	Kesäranta
+room.18494	Karmiininpunaiset päivät
+room.18549	Karkki vai kepponen
+room.18606	Joulujuhlat
+room.18664	Tytön huone
+room.18718	Riippuvat puutarhat
+room.18776	Klassinen kahvila
+room.18831	Viimeinen kouluvuosi
+room.18885	Sininen linna
+room.18993	Kissahuone
+room.19046	Menneen ajan Japani
+room.19106	Yökerho
+room.19158	39 000 peninkulmaa
+room.19215	Puumaja
+room.19267	Musiikkirauniot
+room.19323	Aasialainen
+room.19329	Luonnollinen
+room.19337	Minimalistinen
+room.19348	Hirsimökki
+room.19358	Goottilainen
+room.19365	Metsäinen
+room.19374	Lelutehdas
+room.19386	Hahmot
+room.19396	Jukeboksi
+room.19404	Project DIVA -pelikone
+room.19432	Banderolli: Hatsune Miku
+room.19452	Banderolli: Kagamine Rin
+room.19472	Banderolli: Kagamine Len
+room.19492	Banderolli: Megurine Luka
+room.19513	Banderolli: Meiko
+room.19526	Banderolli: Kaito
+room.19539	Banderolli: Hachune Miku
+room.19559	Banderolli: Shiteyan'yo
+room.19578	Banderolli: Tako Luka
+room.19595	Banderolli: Larval Rin
+room.19613	Punainen itasha
+room.19624	Violetti itasha
+room.19638	Minijyrä
+room.19655	Tonnikalatyyny
+room.19672	Ajeleva Hachune Miku
+room.19692	Valkoinen kitara
+room.19705	Kosketinsoitin
+room.19714	Mikrofoni
+room.19725	Kaiuttimet
+room.19734	Koristekasvi
+room.19751	Toteemipaalu
+room.19762	Rantapallo
+room.19773	Uhrilipas
+room.19787	Kultahaarniska
+room.19806	Hopeahaarniska
+room.19827	Daruma otoshi: Miku
+room.19848	Daruma otoshi: Rin
+room.19868	Daruma otoshi: Len
+room.19888	Daruma otoshi: Luka
+room.19909	Daruma otoshi: Kaito
+room.19931	Daruma otoshi: Meiko
+room.19953	Tikkataulu
+room.19963	Omenapuu
+room.19974	Virvelirumpu
+room.19985	Congat
+room.19997	Mustekalaruukku
+room.20009	Puupenkki
+room.20022	Tanabata-koriste
+room.20040	Kaito-lumiukko
+room.20054	Jääkaappi
+room.20067	Pesukone
+room.20083	Laatikollinen purjoja
+room.20096	Kaukoputki
+room.20106	Koripallokori
+room.20122	Keinuhevonen
+room.20136	Tuuletin
+room.20149	Kaktus
+room.20156	Kitaravahvistin
+room.20167	Polkupyörä
+room.20175	Musta kitara
+room.20188	Bassokitara
+room.20200	Graphy Collection -kuva
+room.20226	Mikun mainoskuva
+room.20245	Mikun nuottikirjakuva
+room.20269	Herätyskello
+room.20281	Munakello
+room.20295	Minitelevisio
+room.20303	Galleriakirja
+room.20320	Figuuri: Miku
+room.20334	Figuuri: Rin
+room.20347	Figuuri: Len
+room.20360	Figuuri: Luka
+room.20374	Figuuri: Kaito
+room.20389	Figuuri: Meiko
+room.20404	Purjohälytys!
+room.20417	Rinin ja Lenin mailat
+room.20435	Leluonki
+room.20451	Jäätelökone
+room.20469	10 pallon jäätelö
+room.20493	Sakesetti
+room.20502	Maatuskanuket
+room.20524	Huopanukke: Hachune Miku
+room.20547	Huopanukke: Tako Luka
+room.20567	Huopanukke: Shiteyan'yo
+room.20589	Huopanukke: Larval Rin
+room.20610	Huopanukke: Pylori Miku
+room.20632	Huopanukke: PyloRin
+room.20650	Järjestelmäkamera
+room.20661	Käsikonsoli
+room.20683	Kakkuvalikoima
+room.20699	Teeastiasto
+room.20707	Merenelävämuhennos
+room.20720	Ennustuslaatikko
+room.20732	Halloween-kurpitsa
+room.20747	Joulusukka
+room.20766	Vihreä maljakko
+room.20784	Keltainen maljakko
+room.20803	Vaaleanpunainen maljakko
+room.20820	Kalamalja (punainen)
+room.20840	Kalamalja (musta)
+room.20862	Kalamalja (valkoinen)
+room.20884	Silinterihattu
+room.20893	Keittolevy
+room.20903	Uuden polven konsoli
+room.20925	Trumpetti
+room.20933	Tupsut
+room.20942	Visailukyltit
+room.20961	Loputon soba
+room.20978	Purjomiekka
+room.20988	Hina-nuket Rin ja Len
+room.21009	Metronomi
+room.21019	Mikroaaltouuni
+room.21029	Musta puhelin
+room.21045	Bonsai
+room.21057	Ksylofoni
+room.21067	Pianica
+room.21075	Lankakerät
+room.21089	Miksauspöytä
+room.21102	Kompassi
+room.21110	Lasilyhty
+room.21124	Vanha radio
+room.21141	Tsukimi-pallerot
+room.21159	Leluvasara
+room.21250	Figuuri: Mikudayo
+room.21268	Ilmoitustaulu
+room.21278	Digitaalikyltti
+room.21291	Roikkuvat pannut
+room.21304	Miku-säänukke
+room.21322	Ylösalainen säänukke
+room.21343	Käkikello
+room.21356	Hirvenpää
+room.21374	Karhunpää
+room.21392	Hahmoseppele
+room.21409	Kaiutin
+room.21417	Aarrekartta
+room.21430	Kissanlelut
+room.21439	Tarra: Miku
+room.21450	Tarra: Rin
+room.21460	Tarra: Len
+room.21470	Tarra: Luka
+room.21481	Tarra: Kaito
+room.21493	Tarra: Meiko
+room.21505	"Kosminen diiva"
+room.21519	"99-prosenttinen Rin"
+room.21536	"Len-timentaalinen"
+room.21560	"Kieltenopettaja"
+room.21585	"Pienessä hiprakassa"
+room.21601	"Jäätelö V3"
+room.21616	"Hullu luoja"
+room.21632	"Oikea enkeli dayo"
+room.21652	"Sääntö 1: ole söpö"
+room.21681	"39. vuosikokouksemme"
+room.21707	Juliste: Miku
+room.21719	Juliste: Rin
+room.21730	Juliste: Len
+room.21741	Juliste: Luka
+room.21753	Juliste: Kaito
+room.21766	Juliste: Meiko
+room.21779	Premium-juliste: Miku
+room.21800	Premium-juliste: Rin
+room.21819	Premium-juliste: Len
+room.21838	Premium-juliste: Luka
+room.21858	Premium-juliste: Kaito
+room.21879	Premium-juliste: Meiko
+room.21900	Magical Mirai -juliste 01
+room.21924	Magical Mirai -juliste 02
+room.21948	Laulu kesätaivaalle
+room.21978	KARENT-juliste
+room.21992	"Vieraanvaraisuus"
+room.22006	Vihannesmehu
+room.22022	Maito
+room.22027	Jäätelölimsa
+room.22038	Appelsiinimehu
+room.22051	Jääkahvi
+room.22063	Melonilimsa
+room.22074	Taiyaki
+room.22082	Macaronleivokset
+room.22091	Keksit
+room.22099	Donitsit
+room.22106	Tonnikalasushi
+room.22117	Omurice
+room.22129	Kakku (pelaaja)
+room.22152	Kakku (Miku)
+room.22173	Kakku (Rin ja Len)
+room.22199	Kakku (Luka)
+room.22220	Kakku (Kaito)
+room.22242	Kakku (Meiko)
+room.22264	Laulukirja
+room.22274	Pyöreä viuhka
+room.22283	Auringonkukat
+room.22294	Tulppaanit
+room.22301	Päivänkakkarat
+room.22309	Nallekarhu
+room.22322	Pehmopupu
+room.22337	Pehmokissa
+room.22349	Paperiviuhka
+room.22359	Vieteriukko
+room.22375	Marakassit
+room.22383	Tamburiini
+room.22394	Kalligrafiapaperi
+room.22412	Luonnoslehtiö
+room.22423	Riisipaali
+room.22436	Höyrytetyt lihapullat
+room.22446	Takoyaki
+room.22455	Jäähile
+room.22466	Pizza
+room.22472	Spagetti
+room.22482	Hampurilainen
+room.22492	Tuulihattutorni
+room.22509	Piparkakkutalo
+room.22527	Kana-purjovarras
+room.22549	Appelsiinihyytelö
+room.22562	Banaanimuffini
+room.22576	Tonnikalacarpaccio
+room.22591	Jäätelökuppi
+room.22605	Liköörikonvehdit
+room.22624	Yksi ruusu
+room.22636	Keittoastiat
+room.22645	Neulepakkaus
+room.22658	Jongleerauspallot
+room.22676	Rakennuspalikat
+room.22692	Hiiligrilli
+room.22707	Sormet koskettimilla
+room.22728	Koskettimet suorastaan\npyysivät soittajaa, ja niinhän\nsiinä kävi! Suloisia sävelmiä\nkaikkialla!
+room.22834	Eeppinen kitarasoolo
+room.22851	Kukapa ei rakastaisi hyvää\nkitarasooloa? Ahkera\nharjoittelu todella kannatti!
+room.22933	Viherpeukalo
+room.22945	Juttele kasveillesi, kun\nkastelet niitä. Ehkä ne\nkasvavat vielä sinua\npidemmiksi!
+room.23029	Haarniskojen taisto (kulta)
+room.23054	Haarniska tekee soturin.\nKultahaarniska, valmistaudu\ntositaistoon!
+room.23147	Haarniskojen taisto (hopea)
+room.23174	Haarniska tekee soturin.\nHopeahaarniska, valmistaudu\ntositaistoon!
+room.23269	Mikä tuoksu! (vihreä)
+room.23301	Kukkien tuoksu rentouttaa!\nMiltähän nämä kauniit siniset\nkukat tuoksuivat?
+room.23384	Mikä tuoksu! (keltainen)
+room.23417	Kukkien tuoksu rentouttaa!\nMiltähän nämä kauniit\nkeltaiset kukat tuoksuivat?
+room.23502	Mikä tuoksu! (pinkki)
+room.23533	Kukkien tuoksu rentouttaa!\nMiltähän nämä kauniit\nvaaleanpunaiset kukat\ntuoksuivat?
+room.23616	Hei, kultakala! (punainen)
+room.23646	Tässä on uusi punainen\nkultakalamme. Se taitaa\nvilkuttaa evillään.
+room.23732	Hei, kultakala! (musta)
+room.23764	Tässä on uusi musta\nkultakalamme. Se taitaa\nvilkuttaa evillään.
+room.23853	Hei, kultakala! (valkoinen)
+room.23885	Tässä on uusi valkoinen\nkultakalamme. Se taitaa\nvilkuttaa evillään.
+room.23973	Lähikuvassa Miku
+room.24002	Figuuri on paikallaan, joten\nnyt on aika katsoa sitä\ntarkemmin: Miku!
+room.24070	Lähikuvassa Rin
+room.24098	Figuuri on paikallaan, joten\nnyt on aika katsoa sitä\ntarkemmin: Rin!
+room.24164	Lähikuvassa Len
+room.24192	Figuuri on paikallaan, joten\nnyt on aika katsoa sitä\ntarkemmin: Len!
+room.24258	Lähikuvassa Luka
+room.24287	Figuuri on paikallaan, joten\nnyt on aika katsoa sitä\ntarkemmin: Luka!
+room.24354	Lähikuvassa Kaito
+room.24384	Figuuri on paikallaan, joten\nnyt on aika katsoa sitä\ntarkemmin: Kaito!
+room.24452	Lähikuvassa Meiko
+room.24482	Figuuri on paikallaan, joten\nnyt on aika katsoa sitä\ntarkemmin: Meiko!
+room.24550	Päivän onni: SURKEA!
+room.24582	Päivän onni: SURKEA! No, tästä\nsuunta on vain ylöspäin.\nTsemppiä!
+room.24663	Päivän onni: MENETTELEE
+room.24697	Päivän onni: MENETTELEE! Ehkä\npäivä tästä vielä paranee.
+room.24777	Päivän onni: MAHTAVA!
+room.24810	Päivän onni: MAHTAVA! Onneksi\nolkoon, edessäsi on upea\npäivä!
+room.24900	Avoin lava
+room.24909	Hyvällä keikalla kukaan ei\nhalua luopua paikastaan lavan\nkeskellä!
+room.24982	Vielä yksi purjo!
+room.25000	Tunge mukaan niin monta purjoa\nkuin pystyt, mutta jos nukke\nhyppää ulos, häviät! Kuka\nvoittaa?
+room.25109	Kuka saa minkä palan?
+room.25131	"Entten tentten... hups!"\nValitsimme saman kakun!\nOtetaan uusiksi...
+room.25216	Armoton taistelu
+room.25249	Jos pelatessa herpaannut\nhetkeksikin, vastustaja pesee\nsinulla lattiaa!
+room.25346	Sheriffi
+room.25356	Kuin kaksi pyssysankaria\nvillissä lännessä: ase on\nvedettävä tyylillä!
+room.25450	No, miltä maistuu?
+room.25470	Tämä musta tee on tehty\nparhaista teelehdistä. Mitä\npidätte?
+room.25549	Sanokaa "muikku"!
+room.25576	Kuvausaika! No niin, sinun\ntäytyy juosta kovempaa!
+room.25637	Anna kun minä!
+room.25655	Aina joku ottaa padan\nkomentoonsa ja annostelee\nkaikille.
+room.25750	Marakassihulinat
+room.25765	Kun meno yltyy, ravista\nmarakasseja täysillä äläkä\nmissään nimessä lopeta!
+room.25847	Pää vai pyrstö?
+room.25863	Aloitetaanko taiyakin syöminen\npäästä vai pyrstöstä? Mikä\nherkullinen pulma!
+room.25958	Sushia tauotta
+room.25973	Sushi on hyvää, mutta muista\nsyödä rauhassa. Ei se\nmihinkään karkaa.
+room.26070	Viuhkajumppa
+room.26087	Tällaisella viuhkalla on pakko\nvain leyhyttää. Leyh, leyh,\nleyh!
+room.26175	Sano "aaa"!
+room.26186	Omurice maistuu paremmalta,\nkun sen jakaa jonkun mukavan\nkanssa. Sano "aaa"!
+room.26280	Kissa laatikossa
+room.26295	Mitä laatikossa on? Oi,\nvalkoinen kissanpentu! Söpö,\nmutta mikä yllätys!
+room.26390	Tekipä hyvää! (appelsiinimehu)
+room.26425	Lasi raikasta appelsiinimehua\nsaa aina hymyn huulille.
+room.26497	Tekipä hyvää! (jääkahvi)
+room.26531	Lasi raikasta jääkahvia saa\naina hymyn huulille.
+room.26602	Tekipä hyvää! (melonilimsa)
+room.26635	Lasi raikasta melonilimsaa saa\naina hymyn huulille.
+room.26704	Herkkuhetki (macaronit)
+room.26726	Joskus tarvitaan jotain\nmakeaa, kuten macaron, jotta\nkeho ja mieli rentoutuvat.
+room.26805	Herkkuhetki (keksit)
+room.26826	Joskus tarvitaan jotain\nmakeaa, kuten keksi, jotta\nkeho ja mieli rentoutuvat.
+room.26904	Herkkuhetki (donitsit)
+room.26924	Joskus tarvitaan jotain\nmakeaa, kuten donitsi, jotta\nkeho ja mieli rentoutuvat.
+room.27001	Kerro se kukkasin (auringonkukat)
+room.27034	Kimppu saa aina hymyn\nhuulille! Auringonkukka kertoo\nihailusta.
+room.27113	Kerro se kukkasin (tulppaanit)
+room.27142	Kimppu saa aina hymyn\nhuulille! Tulppaani kertoo\nmyötätunnosta.
+room.27219	Kerro se kukkasin (päivänkakkarat)
+room.27249	Kimppu saa aina hymyn\nhuulille! Päivänkakkara kertoo\nvilpittömyydestä.
+room.27325	Pehmoinen ystävä (karhu)
+room.27349	Pehmolelu sulattaa\nkylmimmänkin sydämen. Eikö\ntämä nalle olekin söpö?
+room.27434	Pehmoinen ystävä (pupu)
+room.27460	Pehmolelu sulattaa\nkylmimmänkin sydämen. Eikö\ntämä pupu olekin söpö?
+room.27548	Pehmoinen ystävä (kissa)
+room.27571	Pehmolelu sulattaa\nkylmimmänkin sydämen. Eikö\ntämä kissa olekin söpö?
+room.27656	Kalligrafia, 1. dan: Hyvä diili
+room.27691	Rauhoita mielesi ja anna\nsydämen johtaa sivellintä.\nMitä muste kertoo?\n"Hyvä diili"
+room.27789	Kalligrafia, 2. dan: Kotihiiri
+room.27827	Rauhoita mielesi ja anna\nsydämen johtaa sivellintä.\nMitä muste kertoo?\n"Kotihiiri"
+room.27928	Kalligrafia, 3. dan: Rakastan laulua
+room.27964	Rauhoita mielesi ja anna\nsydämen johtaa sivellintä.\nMitä muste kertoo?\n"Rakastan laulua"
+room.28063	Kalligrafia, 4. dan: Enkeli!
+room.28098	Rauhoita mielesi ja anna\nsydämen johtaa sivellintä.\nMitä muste kertoo?\n"Enkeli!"
+room.28196	Kalligrafia, 5. dan: Elokuvaksi
+room.28234	Rauhoita mielesi ja anna\nsydämen johtaa sivellintä.\nMitä muste kertoo?\n"Elokuvaksi"
+room.28335	Kalligrafia, 6. dan: Legenda
+room.28370	Rauhoita mielesi ja anna\nsydämen johtaa sivellintä.\nMitä muste kertoo?\n"Legenda"
+room.28468	Tamburiinikaksoset
+room.28485	Tamburiinin soitossa kaksi\npäätä ja kaksi käsiparia ovat\npaljon parempia kuin yhdet.
+room.28586	Seuraa maestroa
+room.28605	Tästä piti tulla kuoro, mutta\nkapellimestari päätyikin\nlaulamaan soolon!
+room.28696	Varo viuhkaa!
+room.28710	Jos tiedät, mikä on\nparhaaksesi, ÄLÄ yritä napata\nsitä taiyakia pöydältä...
+room.28798	Taiteilija (hyvä): Miku
+room.28834	Testataan taiteellista\nsilmäämme! Eikö tämä olekin\nilmetty Miku?
+room.28908	Taiteilija (huono): Miku
+room.28943	Testataan taiteellista\nsilmäämme! Öö... onhan siinä\nvähän samaa näköä kuin Miku,\neikö?
+room.29025	Taiteilija (hyvä): Rin
+room.29060	Testataan taiteellista\nsilmäämme! Eikö tämä olekin\nilmetty Rin?
+room.29133	Taiteilija (huono): Rin
+room.29167	Testataan taiteellista\nsilmäämme! Öö... onhan siinä\nvähän samaa näköä kuin Rin,\neikö?
+room.29248	Taiteilija (hyvä): Len
+room.29283	Testataan taiteellista\nsilmäämme! Eikö tämä olekin\nilmetty Len?
+room.29356	Taiteilija (huono): Len
+room.29390	Testataan taiteellista\nsilmäämme! Öö... onhan siinä\nvähän samaa näköä kuin Len,\neikö?
+room.29471	Taiteilija (hyvä): Luka
+room.29507	Testataan taiteellista\nsilmäämme! Eikö tämä olekin\nilmetty Luka?
+room.29581	Taiteilija (huono): Luka
+room.29616	Testataan taiteellista\nsilmäämme! Öö... onhan siinä\nvähän samaa näköä kuin Luka,\neikö?
+room.29698	Taiteilija (hyvä): Kaito
+room.29735	Testataan taiteellista\nsilmäämme! Eikö tämä olekin\nilmetty Kaito?
+room.29810	Taiteilija (huono): Kaito
+room.29846	Testataan taiteellista\nsilmäämme! Öö... onhan siinä\nvähän samaa näköä kuin Kaito,\neikö?
+room.29929	Taiteilija (hyvä): Meiko
+room.29966	Testataan taiteellista\nsilmäämme! Eikö tämä olekin\nilmetty Meiko?
+room.30041	Taiteilija (huono): Meiko
+room.30077	Testataan taiteellista\nsilmäämme! Öö... onhan siinä\nvähän samaa näköä kuin Meiko,\neikö?
+room.30160	Hyvää syntymäpäivää, Miku!
+room.30181	Mikun syntymäpäivä on 31.\nelokuuta! Juhlitaan tämän\nupean kakun kera!
+room.30253	Hyvää syntymäpäivää, Rin ja Len!
+room.30281	Rinin ja Lenin syntymäpäivä on\n27. joulukuuta! Juhlitaan\ntämän upean kakun kera!
+room.30365	Hyvää syntymäpäivää, Luka!
+room.30386	Lukan syntymäpäivä on 30.\ntammikuuta! Juhlitaan tämän\nupean kakun kera!
+room.30460	Hyvää syntymäpäivää, Kaito!
+room.30482	Kaiton syntymäpäivä on 17.\nhelmikuuta! Juhlitaan tämän\nupean kakun kera!
+room.30558	Hyvää syntymäpäivää, Meiko!
+room.30580	Meikon syntymäpäivä on 5.\nmarraskuuta! Juhlitaan tämän\nupean kakun kera!
+room.30656	Hyvää syntymäpäivää sinulle!
+room.30679	Paljon onnea syntymäpäivänä!\nNyt juhlitaan!
+room.30721	Taikahattu (kukat)
+room.30741	Mitä taikahatusta löytyy?\nYksi, kaksi, kolme...!\nKukkakimppu!
+room.30850	Taikahattu (Hachune Miku)
+room.30875	Mitä taikahatusta löytyy?\nYksi, kaksi, kolme...!\nHachune Miku!?
+room.30986	Taikahattu (Shiteyan'yo)
+room.31010	Mitä taikahatusta löytyy?\nYksi, kaksi, kolme...!\nShiteyan'yo!?
+room.31120	Taikahattu (Larval Rin)
+room.31143	Mitä taikahatusta löytyy?\nYksi, kaksi, kolme...!\nLarval Rin!?
+room.31252	Taikahattu (Pylori Miku)
+room.31276	Mitä taikahatusta löytyy?\nYksi, kaksi, kolme...!\nPylori Miku!
+room.31383	Taikahattu (PyloRin)
+room.31403	Mitä taikahatusta löytyy?\nYksi, kaksi, kolme...!\nPyloRin!
+room.31506	Trumpettimarssi
+room.31520	Puhalla trumpettiin ylpeästi\nja marssi! Ja tavoittele\nlopuksi korkeaa säveltä.
+room.31600	Okonomiyaki ympäri
+room.31621	Kun on aika kääntää\nokonomiyaki, keskittyminen on\nkaikki kaikessa!\nHop, hienosti meni!
+room.31714	Pannukakku ympäri
+room.31731	Kun on aika kääntää\npannukakku, keskittyminen on\nkaikki kaikessa!\nHop, hienosti meni!
+room.31820	Paistettu muna ympäri
+room.31839	Kun on aika kääntää paistettu\nmuna, keskittyminen on kaikki\nkaikessa!\nHop, hienosti meni!
+room.31927	Okonomiyaki katosi
+room.31952	Kun on aika kääntää\nokonomiyaki, keskittyminen on\nkaikki kaikessa!\nHäh? Minne se meni?
+room.32044	Pannukakku katosi
+room.32065	Kun on aika kääntää\npannukakku, keskittyminen on\nkaikki kaikessa!\nHäh? Minne se meni?
+room.32153	Paistettu muna katosi
+room.32176	Kun on aika kääntää paistettu\nmuna, keskittyminen on kaikki\nkaikessa!\nHäh? Minne se meni?
+room.32263	Lyö palikat pois yksi\nkerrallaan, kunnes vain pää on\njäljellä! Yksi, kaksi, kolme!\nJippii!
+room.32359	Daruma otoshi: Miku (ohi!)
+room.32389	Hyvä yritys noiden palikoiden\nkanssa. Harmi, että lyönti\nmeni ohi...
+room.32462	Lyö palikat pois yksi\nkerrallaan, kunnes vain pää on\njäljellä! Yksi, kaksi, kolme!\nJippii!
+room.32557	Daruma otoshi: Rin (ohi!)
+room.32586	Hyvä yritys noiden palikoiden\nkanssa. Harmi, että lyönti\nmeni ohi...
+room.32658	Lyö palikat pois yksi\nkerrallaan, kunnes vain pää on\njäljellä! Yksi, kaksi, kolme!\nJippii!
+room.32753	Daruma otoshi: Len (ohi!)
+room.32782	Hyvä yritys noiden palikoiden\nkanssa. Harmi, että lyönti\nmeni ohi...
+room.32854	Lyö palikat pois yksi\nkerrallaan, kunnes vain pää on\njäljellä! Yksi, kaksi, kolme!\nJippii!
+room.32950	Daruma otoshi: Luka (ohi!)
+room.32980	Hyvä yritys noiden palikoiden\nkanssa. Harmi, että lyönti\nmeni ohi...
+room.33053	Lyö palikat pois yksi\nkerrallaan, kunnes vain pää on\njäljellä! Yksi, kaksi, kolme!\nJippii!
+room.33150	Daruma otoshi: Kaito (ohi!)
+room.33181	Hyvä yritys noiden palikoiden\nkanssa. Harmi, että lyönti\nmeni ohi...
+room.33255	Lyö palikat pois yksi\nkerrallaan, kunnes vain pää on\njäljellä! Yksi, kaksi, kolme!\nJippii!
+room.33352	Daruma otoshi: Meiko (ohi!)
+room.33383	Hyvä yritys noiden palikoiden\nkanssa. Harmi, että lyönti\nmeni ohi...
+room.33457	Tikkahaaste
+room.33472	Tähtää tarkasti ennen\nheittoa... Napakymppi! 393\npistettä!
+room.33573	Tikkahaaste (ohi)
+room.33599	Tähtää tarkasti ennen\nheittoa... Hups! Parempi onni\nensi kerralla.
+room.33701	Toivo jotain!
+room.33714	Toivo jotain ja heitä kolikko\nlippaaseen. Toteutuukohan\ntoive?
+room.33786	Toivo jotain! (antelias)
+room.33813	Heitä lippaaseen KASAPÄIN\nkolikoita ja toivo jotain!\nPakkohan sen on toteutua! Vai\nmitä?
+room.33908	Flamenco
+room.33917	Heittäydy tanssimaan\nflamencoa! Ja päätä esitys\nkomeaan huutoon: "¡Olé!"
+room.34004	Flamenco (ruusu putosi)
+room.34028	Heittäydy tanssimaan\nflamencoa! Ruusu ei tosin\npysynyt mukana menossa.
+room.34124	Kotiruokaa (paistettu riisi)
+room.34155	Tänään on paistettua riisiä ja\npurjoa! Salainen ainesosa?\nRakkaus! Nam, herkullisen\nnäköistä!
+room.34241	Kotiruokaa (kääretorttu)
+room.34272	Jälkiruoaksi marjainen\nkääretorttu! Salainen\nainesosa? Rakkaus! Nam,\nherkullisen näköistä!
+room.34354	Kotiruokaa (vanukas)
+room.34388	Jälkiruoaksi vanukas à la\nmode! Salainen ainesosa?\nRakkaus! Nam, herkullisen\nnäköistä!
+room.34471	Tuore onigiri (lohi)
+room.34494	Parhaasta riisistä syntyy\nparas onigiri. Tämä lohella on\ntehty juuri sinulle!
+room.34588	Tuore onigiri (yukari)
+room.34611	Parhaasta riisistä syntyy\nparas onigiri. Tämä punaisella\nshisolla on tehty juuri\nsinulle!
+room.34714	Tuore onigiri (takana)
+room.34737	Parhaasta riisistä syntyy\nparas onigiri. Tämä\nsäilötyillä vihanneksilla on\ntehty juuri sinulle!
+room.34845	Itse neulottu (huivi)
+room.34862	Neulottu varta vasten sinulle:\nupouusi huivi! Toivottavasti\npidät siitä!
+room.34946	Itse neulottu (käsineet)
+room.34964	Neulottu varta vasten sinulle:\nuudet käsineet! Toivottavasti\npidät siitä!
+room.35059	Itse neulottu (pipo)
+room.35079	Neulottu varta vasten sinulle:\nvillapipo! Toivottavasti pidät\nsiitä!
+room.35166	Jongleerataan! Yksi oikein\nkorkealle ja... hieno koppi!
+room.35234	Jongleerauspallot (hups!)
+room.35262	Jongleerataan! Yksi oikein\nkorkealle ja... voi ei, täysi\nmoka!
+room.35333	Palikoilla rakentelua
+room.35354	Älä anna palikoiden kaatua!\nKatso, miten hieno kirahvi!
+room.35434	Palikoilla rakentelua (kaatui)
+room.35462	Älä anna palikoiden kaatua!\nNo... se siitä sitten.
+room.35538	Mehu kahdelle
+room.35552	Hei... öö... jaetaanko tämä\nmehu? Nam! Hyvää, eikö?
+room.35614	Tulikuumat lihapullat
+room.35628	Nämä vastahöyrytetyt pullat\novat tulikuumia! Pannaanko\nyksi puoliksi?
+room.35715	Takoyakihetki
+room.35729	Kun joku syöttää sinulle\ntakoyakia, se lämmittää sekä\nkehoa että sielua.
+room.35801	Grillikuningas
+room.35819	Jätä grillaaminen minulle!\nTässä osuutesi, tarjoilijana\nitse grillikuningas.
+room.35900	Rummunpärinää!
+room.35918	Lautasten on osuttava juuri\noikeaan hetkeen, joten älä\nlöysäile rummun kanssa!
+room.36002	Kivi, paperi, KOPS!
+room.36014	Ensin kivi, paperi, sakset.\nVoittaja lyö leluvasaralla,\nennen kuin toinen saa kypärän\npäähänsä!
+room.36154	Sobaa napa täyteen
+room.36177	Sobaa niin paljon kuin jaksaa,\nihanaa! Ota kuitenkin vain sen\nverran kuin jaksat syödä!
+room.36309	Jamit
+room.36321	Koko bändi on koolla\nrokkaamassa, coolit\nposeeraukset mukaan lukien!
+room.36388	Musiikkivisa 01
+room.36401	Visailun aika!\nKysymys nyansseista!\nTiedätkö vastauksen?
+room.36486	Musiikkivisa 02
+room.36499	Visailun aika!\nKysymys nuottien\nyhteenlaskusta!\nTiedätkö vastauksen?
+room.36588	Musiikkivisa 03
+room.36601	Visailun aika!\nKysymys nuottiavaimista!\nTiedätkö vastauksen?
+room.36675	Musiikkivisa 04
+room.36688	Visailun aika!\nKysymys asteikoista!\nTiedätkö vastauksen?
+room.36771	Musiikkivisa 05
+room.36784	Visailun aika!\nKysymys hahmojen\nsyntymäpäivistä!\nTiedätkö vastauksen?
+room.36872	Musiikkivisa 06
+room.36885	Visailun aika!\nKysymys hahmojen pituudesta!\nTiedätkö vastauksen?
+room.36970	Musiikkivisa 07
+room.36983	Visailun aika!\nKysymys hahmojen\nlempitempoista!\nTiedätkö vastauksen?
+room.37084	Musiikkivisa 08
+room.37097	Visailun aika!\nMikä esine tässä varjokuvassa\non?\nTiedätkö vastauksen?
+room.37181	Musiikkivisa 09
+room.37194	Musiikkivisa 10
+room.37207	Musiikkivisa 11
+room.37220	Musiikkivisa 12
+room.37233	Visailun aika!\nKysymys esineen hinnasta Diva\nPointseina!\nTiedätkö vastauksen?
+room.37327	Musiikkivisa 13
+room.37340	Musiikkivisa 14
+room.37353	Musiikkivisa 15
+room.37366	Kannustusjoukot
+room.37385	Ota tupsut esiin ja kannusta!\nHuuda lujaa ja tanssi ylpeänä!
+room.37469	Sambaystävät
+room.37482	Liiku mukaansatempaavan rytmin\ntahtiin ja anna rumpujen\nviedä!
+room.37566	Taikahattu (Tako Luka)
+room.37588	Mitä taikahatusta löytyy?\nYksi, kaksi, kolme...!\nTako Luka!

@@ -1000,7 +1000,6 @@ name	Deutsch
 70020025	Megurine Luka.
 70020044	als Favorit.
 70020045	jedes Charakters.
-80000025	Charakter
 80000100	Entfernen
 90000000	Schaffe diesen Song einmal.
 90000003	Schaffe diesen Song 5-mal.
@@ -2636,6 +2635,36 @@ cstm_skin.26.name	Pierretta (Zirkus)
 51000004	Meine Bilder (Ordner photos)
 51000007	JPEG (hohe Qualität)
 51000008	JPEG (niedrige Qualität)
+80000001	Cyberpod (Miku)
+80000002	Cyberpod (Rin)
+80000003	Cyberpod (Len)
+80000004	Cyberpod (Luka)
+80000005	Cyberpod (Meiko)
+80000006	Cyberpod (Kaito)
+80000007	Hängende Gärten
+80000008	Abschlussklasse
+80000009	Mädchenzimmer
+80000010	Blaues Schloss
+80000011	Unter Kirschblüten
+80000012	Sommerstrand
+80000013	Purpurne Tage
+80000014	Weihnachtsfeier
+80000015	Süßes oder Saures
+80000016	Klassisches Café
+80000018	Asiatisch
+80000019	Blockhütte
+80000020	Gotisch
+80000021	Waldstil
+80000022	Natürlich
+80000023	Minimalistisch
+80000024	Spielzeugfabrik
+80000025	Figuren
+80000026	Kätzchenzimmer
+80000027	39.000 Meilen
+80000028	Baumhaus
+80000029	Nachtclub
+80000030	Musikalische Ruinen
+80000031	Altes Japan
 menu.Display	Anzeige
 menu.Game	Spiel
 menu.Controls	Steuerung
@@ -2805,3 +2834,520 @@ button.NAME	NAME
 button.DIFF	STUFE
 button.CLEARS	GESCHAFFT
 button.Favorites	Favoriten
+room.18032	Cyberpod (Miku)
+room.18090	Cyberpod (Rin)
+room.18147	Cyberpod (Len)
+room.18204	Cyberpod (Luka)
+room.18262	Cyberpod (Kaito)
+room.18321	Cyberpod (Meiko)
+room.18380	Unter Kirschblüten
+room.18439	Sommerstrand
+room.18494	Purpurne Tage
+room.18549	Süßes oder Saures
+room.18606	Weihnachtsfeier
+room.18664	Mädchenzimmer
+room.18718	Hängende Gärten
+room.18776	Klassisches Café
+room.18831	Abschlussklasse
+room.18885	Blaues Schloss
+room.18993	Kätzchenzimmer
+room.19046	Altes Japan
+room.19106	Nachtclub
+room.19158	39.000 Meilen
+room.19215	Baumhaus
+room.19267	Musikalische Ruinen
+room.19323	Asiatisch
+room.19329	Natürlich
+room.19337	Minimalistisch
+room.19348	Blockhütte
+room.19358	Gotisch
+room.19365	Waldstil
+room.19374	Spielzeugfabrik
+room.19386	Figuren
+room.19396	Jukebox
+room.19404	Project-DIVA-Automat
+room.19432	Banner: Hatsune Miku
+room.19452	Banner: Kagamine Rin
+room.19472	Banner: Kagamine Len
+room.19492	Banner: Megurine Luka
+room.19513	Banner: Meiko
+room.19526	Banner: Kaito
+room.19539	Banner: Hachune Miku
+room.19559	Banner: Shiteyan'yo
+room.19578	Banner: Tako Luka
+room.19595	Banner: Larval Rin
+room.19613	Rotes Itasha
+room.19624	Lila Itasha
+room.19638	Mini-Dampfwalze
+room.19655	Thunfisch-Kissen
+room.19672	Fahrende Hachune Miku
+room.19692	Weiße Gitarre
+room.19705	Keyboard
+room.19714	Mikrofon
+room.19725	Lautsprecher
+room.19734	Zimmerpflanze
+room.19751	Totempfahl
+room.19762	Wasserball
+room.19773	Opferkasten
+room.19787	Goldene Rüstung
+room.19806	Silberne Rüstung
+room.19827	Daruma-Otoshi: Miku
+room.19848	Daruma-Otoshi: Rin
+room.19868	Daruma-Otoshi: Len
+room.19888	Daruma-Otoshi: Luka
+room.19909	Daruma-Otoshi: Kaito
+room.19931	Daruma-Otoshi: Meiko
+room.19953	Dartscheibe
+room.19963	Apfelbaum
+room.19974	Snare-Drum
+room.19985	Congas
+room.19997	Oktopustopf
+room.20009	Holzbank
+room.20022	Tanabata-Schmuck
+room.20040	Kaito-Schneemann
+room.20054	Kühlschrank
+room.20067	Waschmaschine
+room.20083	Kiste Lauch
+room.20096	Teleskop
+room.20106	Basketballkorb
+room.20122	Schaukelpferd
+room.20136	Ventilator
+room.20149	Kaktus
+room.20156	Gitarrenverstärker
+room.20167	Fahrrad
+room.20175	Schwarze Gitarre
+room.20188	Bassgitarre
+room.20200	Graphy-Collection-Aufsteller
+room.20226	Miku-Werbeaufsteller
+room.20245	Miku-Notenbuch-Aufsteller
+room.20269	Wecker
+room.20281	Küchenuhr
+room.20295	Mini-Fernseher
+room.20303	Galeriebuch
+room.20320	Miku-Figur
+room.20334	Rin-Figur
+room.20347	Len-Figur
+room.20360	Luka-Figur
+room.20374	Kaito-Figur
+room.20389	Meiko-Figur
+room.20404	Lauch-Alarm!
+room.20417	Schläger von Rin & Len
+room.20435	Spielzeugangel
+room.20451	Eismaschine
+room.20469	Eis mit 10 Kugeln
+room.20493	Sake-Set
+room.20502	Matroschkas
+room.20524	Filzpuppe Hachune Miku
+room.20547	Filzpuppe Tako Luka
+room.20567	Filzpuppe Shiteyan'yo
+room.20589	Filzpuppe Larval Rin
+room.20610	Filzpuppe Pylori Miku
+room.20632	Filzpuppe PyloRin
+room.20650	Spiegelreflexkamera
+room.20661	Handheld-Konsole
+room.20683	Kuchenauswahl
+room.20699	Teeservice
+room.20707	Meeresfrüchte-Eintopf
+room.20720	Orakelbox
+room.20732	Halloween-Kürbis
+room.20747	Weihnachtsstrumpf
+room.20766	Grüne Blumenvase
+room.20784	Gelbe Blumenvase
+room.20803	Rosa Blumenvase
+room.20820	Goldfischglas (rot)
+room.20840	Goldfischglas (schwarz)
+room.20862	Goldfischglas (weiß)
+room.20884	Zylinder
+room.20893	Heizplatte
+room.20903	Next-Gen-Konsole
+room.20925	Trompete
+room.20933	Pompons
+room.20942	Quizshow-Tafeln
+room.20961	Soba ohne Ende
+room.20978	Lauchschwert
+room.20988	Hina-Puppen Rin & Len
+room.21009	Metronom
+room.21019	Mikrowelle
+room.21029	Schwarzes Telefon
+room.21045	Bonsai
+room.21057	Xylofon
+room.21067	Pianica
+room.21075	Wollknäuel
+room.21089	Mischpult
+room.21102	Kompass
+room.21110	Glaslaterne
+room.21124	Altes Radio
+room.21141	Tsukimi-Klöße
+room.21159	Spielzeughammer
+room.21250	Mikudayo-Figur
+room.21268	Pinnwand
+room.21278	Digitalanzeige
+room.21291	Hängende Pfannen
+room.21304	Miku-Wetterpuppe
+room.21322	Umgedrehte Wetterpuppe
+room.21343	Kuckucksuhr
+room.21356	Hirschkopf
+room.21374	Bärenkopf
+room.21392	Figurenkranz
+room.21409	Lautsprecher
+room.21417	Schatzkarte
+room.21430	Katzenspielzeug
+room.21439	Miku-Sticker
+room.21450	Rin-Sticker
+room.21460	Len-Sticker
+room.21470	Luka-Sticker
+room.21481	Kaito-Sticker
+room.21493	Meiko-Sticker
+room.21505	„Kosmische Diva“
+room.21519	„99 Prozent Rin“
+room.21536	„Len-timental“
+room.21560	„Sprachlehrerin“
+room.21585	„Leicht beschwipst“
+room.21601	„Eis V3“
+room.21616	„Verrückte Künstlerin“
+room.21632	„Ein echter Engel dayo“
+room.21652	„Regel 1: Süß oder raus“
+room.21681	„Unser 39. Jahrestreffen“
+room.21707	Miku-Poster
+room.21719	Rin-Poster
+room.21730	Len-Poster
+room.21741	Luka-Poster
+room.21753	Kaito-Poster
+room.21766	Meiko-Poster
+room.21779	Miku-Premium-Poster
+room.21800	Rin-Premium-Poster
+room.21819	Len-Premium-Poster
+room.21838	Luka-Premium-Poster
+room.21858	Kaito-Premium-Poster
+room.21879	Meiko-Premium-Poster
+room.21900	Magical-Mirai-Poster 01
+room.21924	Magical-Mirai-Poster 02
+room.21948	Lied an den Sommerhimmel
+room.21978	KARENT-Poster
+room.21992	„Gastfreundschaft“
+room.22006	Gemüsesaft
+room.22022	Milch
+room.22027	Eislimonade
+room.22038	Orangensaft
+room.22051	Eiskaffee
+room.22063	Melonensoda
+room.22074	Taiyaki
+room.22082	Macarons
+room.22091	Kekse
+room.22099	Donuts
+room.22106	Thunfisch-Sushi
+room.22117	Omurice
+room.22129	Torte (Spieler)
+room.22152	Torte (Miku)
+room.22173	Torte (Rin & Len)
+room.22199	Torte (Luka)
+room.22220	Torte (Kaito)
+room.22242	Torte (Meiko)
+room.22264	Liederbuch
+room.22274	Handfächer
+room.22283	Sonnenblumen
+room.22294	Tulpen
+room.22301	Gänseblümchen
+room.22309	Teddybär
+room.22322	Plüschhase
+room.22337	Plüschkatze
+room.22349	Papierfächer
+room.22359	Springteufel
+room.22375	Maracas
+room.22383	Tamburin
+room.22394	Kalligrafiepapier
+room.22412	Skizzenbuch
+room.22423	Reisballen
+room.22436	Fleischbrötchen
+room.22446	Takoyaki
+room.22455	Kakigori
+room.22466	Pizza
+room.22472	Spaghetti
+room.22482	Hamburger
+room.22492	Windbeutelturm
+room.22509	Lebkuchenhaus
+room.22527	Hähnchen-Lauch-Spieß
+room.22549	Orangengelee
+room.22562	Bananenmuffin
+room.22576	Thunfisch-Carpaccio
+room.22591	Eisbecher
+room.22605	Likörpralinen
+room.22624	Einzelne Rose
+room.22636	Kochgeschirr
+room.22645	Strickset
+room.22658	Jonglierbälle
+room.22676	Bauklötze
+room.22692	Holzkohlegrill
+room.22707	Klavierzauber
+room.22728	Diese Tasten wollten einfach\ngespielt werden, und genau das\nist passiert! Überall süße\nKlänge!
+room.22834	Episches Gitarrensolo
+room.22851	Wer liebt es nicht, ein gutes\nSolo? Das tägliche Üben hat\nsich wirklich gelohnt!
+room.22933	Grüner Daumen
+room.22945	Sprich beim Gießen mit deinen\nPflanzen. Vielleicht wachsen\nsie dir ja über den Kopf!
+room.23029	Rüstungskampf (Gold)
+room.23054	Die Rüstung macht den Krieger.\nGoldene Rüstung, mach dich auf\nechten Kampfgeist gefasst!
+room.23147	Rüstungskampf (Silber)
+room.23174	Die Rüstung macht den Krieger.\nSilberne Rüstung, mach dich\nauf echten Kampfgeist gefasst!
+room.23269	Blumenduft! (Grüne Vase)
+room.23301	So ein Blumenduft entspannt!\nWonach haben diese hübschen\nblauen Blumen wohl gerochen?
+room.23384	Blumenduft! (Gelbe Vase)
+room.23417	So ein Blumenduft entspannt!\nWonach haben diese hübschen\ngelben Blumen wohl gerochen?
+room.23502	Blumenduft! (Rosa Vase)
+room.23533	So ein Blumenduft entspannt!\nWonach haben diese hübschen\nrosa Blumen wohl gerochen?
+room.23616	Hallo, Goldfisch! (Rot)
+room.23646	Zeit, unseren neuen roten\nGoldfisch kennenzulernen. Er\nscheint mit den Flossen zu\nwinken.
+room.23732	Hallo, Goldfisch! (Schwarz)
+room.23764	Zeit, unseren neuen schwarzen\nGoldfisch kennenzulernen. Er\nscheint mit den Flossen zu\nwinken.
+room.23853	Hallo, Goldfisch! (Weiß)
+room.23885	Zeit, unseren neuen weißen\nGoldfisch kennenzulernen. Er\nscheint mit den Flossen zu\nwinken.
+room.23973	Miku-Figur unter der Lupe
+room.24002	Die Miku-Figur steht: höchste\nZeit, sie sich ganz genau\nanzusehen.
+room.24070	Rin-Figur unter der Lupe
+room.24098	Die Rin-Figur steht: höchste\nZeit, sie sich ganz genau\nanzusehen.
+room.24164	Len-Figur unter der Lupe
+room.24192	Die Len-Figur steht: höchste\nZeit, sie sich ganz genau\nanzusehen.
+room.24258	Luka-Figur unter der Lupe
+room.24287	Die Luka-Figur steht: höchste\nZeit, sie sich ganz genau\nanzusehen.
+room.24354	Kaito-Figur unter der Lupe
+room.24384	Die Kaito-Figur steht: höchste\nZeit, sie sich ganz genau\nanzusehen.
+room.24452	Meiko-Figur unter der Lupe
+room.24482	Die Meiko-Figur steht: höchste\nZeit, sie sich ganz genau\nanzusehen.
+room.24550	Dein Orakel: RIESENPECH!
+room.24582	Heute: RIESENPECH! Na ja, ab\njetzt kann es nur besser\nwerden. Kopf hoch!
+room.24663	Dein Orakel: GEHT SO.
+room.24697	Heute: GEHT SO! Vielleicht\nwird es im Lauf des Tages ja\nnoch besser.
+room.24777	Dein Orakel: RIESENGLÜCK!
+room.24810	Heute: RIESENGLÜCK!\nGlückwunsch, ein toller Tag\nliegt vor dir!
+room.24900	Offene Bühne
+room.24909	Bei einem guten Live-Auftritt\nwill niemand den Platz in der\nMitte hergeben!
+room.24982	Einer geht noch!
+room.25000	Steck so viel Lauch hinein,\nwie du kannst. Springt die\nPuppe raus, hast du verloren!\nWer hat Glück?
+room.25109	Wer bekommt welches Stück?
+room.25131	„Ene, mene, muh ... Ups!“ Wir\nwollten beide dasselbe Stück!\nAlso noch mal von vorn ...
+room.25216	Kampf ohne Gnade
+room.25249	Wer beim Zocken auch nur eine\nSekunde nicht aufpasst, wird\ngnadenlos plattgemacht!
+room.25346	Zwölf Uhr mittags
+room.25356	Wie zwei Revolverhelden im\nWilden Westen: Gezogen wird\nmit Stil!
+room.25450	Na, wie schmeckt’s?
+room.25470	Dieser Schwarztee ist aus\nbesten Teeblättern gemacht.\nWas sagt ihr dazu?
+room.25549	Alle sagen „Cheeese“!
+room.25576	Zeit für ein Foto! Na los, da\nmusst du schon schneller\nrennen!
+room.25637	Lass nur, ich mach das!
+room.25655	Beim Eintopf gibt es immer\njemanden, der das Kommando\nübernimmt und allen auftut.
+room.25750	Maraca-Wahnsinn
+room.25765	Wenn der Beat abgeht, schüttle\ndie Maracas, was das Zeug\nhält, und bloß nicht\nnachlassen!
+room.25847	Kopf oder Schwanz?
+room.25863	Fängst du beim Taiyaki mit dem\nKopf oder mit dem Schwanz an?\nEin leckeres Dilemma!
+room.25958	Sushi ohne Pause
+room.25973	Sushi ist lecker, aber iss\nschön langsam. Es läuft dir\nnicht weg.
+room.26070	Fächer-Workout
+room.26087	Mit so einem Fächer muss man\neinfach immer weiterwedeln.\nWedel, wedel, wedel!
+room.26175	Sag „Aaah“!
+room.26186	Omurice schmeckt noch besser,\nwenn man es mit jemandem\nteilt, den man mag. Sag\n„Aaah“!
+room.26280	Katze im Karton
+room.26295	Was ist in der Kiste? Oh, ein\nweißes Kätzchen! Süß, aber was\nfür eine Überraschung!
+room.26390	Das tut gut! (Orangensaft)
+room.26425	Ein kühles Glas Orangensaft\nzaubert jedem ein Lächeln ins\nGesicht.
+room.26497	Das tut gut! (Eiskaffee)
+room.26531	Ein kühles Glas Eiskaffee\nzaubert jedem ein Lächeln ins\nGesicht.
+room.26602	Das tut gut! (Melonensoda)
+room.26635	Ein kühles Glas Melonensoda\nzaubert jedem ein Lächeln ins\nGesicht.
+room.26704	Naschpause (Macarons)
+room.26726	Manchmal braucht man etwas\nSüßes wie einen Macaron, um\nKörper und Geist zu\nentspannen.
+room.26805	Naschpause (Kekse)
+room.26826	Manchmal braucht man etwas\nSüßes wie einen Keks, um\nKörper und Geist zu\nentspannen.
+room.26904	Naschpause (Donuts)
+room.26924	Manchmal braucht man etwas\nSüßes wie einen Donut, um\nKörper und Geist zu\nentspannen.
+room.27001	Sag es mit Blumen (Sonnenblumen)
+room.27034	Ein Strauß bringt jeden zum\nLächeln! Sonnenblumen stehen\nfür Sehnsucht.
+room.27113	Sag es mit Blumen (Tulpen)
+room.27142	Ein Strauß bringt jeden zum\nLächeln! Tulpen stehen für\nMitgefühl.
+room.27219	Sag es mit Blumen (Gänseblümchen)
+room.27249	Ein Strauß bringt jeden zum\nLächeln! Gänseblümchen stehen\nfür Aufrichtigkeit.
+room.27325	Flauschiger Freund (Bär)
+room.27349	Ein Kuscheltier lässt jedes\nHerz schmelzen. Ist dieser\nTeddy nicht süß?!
+room.27434	Flauschiger Freund (Hase)
+room.27460	Ein Kuscheltier lässt jedes\nHerz schmelzen. Ist dieser\nHase nicht süß?!
+room.27548	Flauschiger Freund (Katze)
+room.27571	Ein Kuscheltier lässt jedes\nHerz schmelzen. Ist diese\nKatze nicht süß?!
+room.27656	Kalligrafie, 1. Dan: Schnäppchen
+room.27691	Komm zur Ruhe und lass dein\nHerz den Pinsel führen. Was\nsagt die Tinte?\n„Schnäppchen“
+room.27789	Kalligrafie, 2. Dan: Stubenhocker
+room.27827	Komm zur Ruhe und lass dein\nHerz den Pinsel führen. Was\nsagt die Tinte?\n„Stubenhocker“
+room.27928	Kalligrafie, 3. Dan: Singen!
+room.27964	Komm zur Ruhe und lass dein\nHerz den Pinsel führen. Was\nsagt die Tinte?\n„Singen!“
+room.28063	Kalligrafie, 4. Dan: Ein Engel!
+room.28098	Komm zur Ruhe und lass dein\nHerz den Pinsel führen. Was\nsagt die Tinte?\n„Ein Engel!“
+room.28196	Kalligrafie, 5. Dan: Verfilmung
+room.28234	Komm zur Ruhe und lass dein\nHerz den Pinsel führen. Was\nsagt die Tinte?\n„Verfilmung“
+room.28335	Kalligrafie, 6. Dan: Ruhmeshalle
+room.28370	Komm zur Ruhe und lass dein\nHerz den Pinsel führen. Was\nsagt die Tinte?\n„Ruhmeshalle“
+room.28468	Tamburin-Zwillinge
+room.28485	Am Tamburin sind zwei Köpfe\nund zwei Paar Hände viel\nbesser als einer allein.
+room.28586	Folgt dem Maestro
+room.28605	Eigentlich sollte es ein Chor\nwerden, doch nun singt der\nDirigent ein Solo!
+room.28696	Fürchte den Fächer!
+room.28710	Ein guter Rat: Versuch bloß\nNICHT, das Taiyaki vom Tisch\nzu stibitzen ...
+room.28798	Künstlerische Ader (gut): Miku
+room.28834	Stellen wir unsere\nkünstlerische Ader auf die\nProbe! Sieht das nicht genau\naus wie Miku?
+room.28908	Künstlerische Ader (mies): Miku
+room.28943	Stellen wir unsere\nkünstlerische Ader auf die\nProbe! Das ... sieht doch\nirgendwie aus wie Miku, oder?
+room.29025	Künstlerische Ader (gut): Rin
+room.29060	Stellen wir unsere\nkünstlerische Ader auf die\nProbe! Sieht das nicht genau\naus wie Rin?
+room.29133	Künstlerische Ader (mies): Rin
+room.29167	Stellen wir unsere\nkünstlerische Ader auf die\nProbe! Das ... sieht doch\nirgendwie aus wie Rin, oder?
+room.29248	Künstlerische Ader (gut): Len
+room.29283	Stellen wir unsere\nkünstlerische Ader auf die\nProbe! Sieht das nicht genau\naus wie Len?
+room.29356	Künstlerische Ader (mies): Len
+room.29390	Stellen wir unsere\nkünstlerische Ader auf die\nProbe! Das ... sieht doch\nirgendwie aus wie Len, oder?
+room.29471	Künstlerische Ader (gut): Luka
+room.29507	Stellen wir unsere\nkünstlerische Ader auf die\nProbe! Sieht das nicht genau\naus wie Luka?
+room.29581	Künstlerische Ader (mies): Luka
+room.29616	Stellen wir unsere\nkünstlerische Ader auf die\nProbe! Das ... sieht doch\nirgendwie aus wie Luka, oder?
+room.29698	Künstlerische Ader (gut): Kaito
+room.29735	Stellen wir unsere\nkünstlerische Ader auf die\nProbe! Sieht das nicht genau\naus wie Kaito?
+room.29810	Künstlerische Ader (mies): Kaito
+room.29846	Stellen wir unsere\nkünstlerische Ader auf die\nProbe! Das ... sieht doch\nirgendwie aus wie Kaito, oder?
+room.29929	Künstlerische Ader (gut): Meiko
+room.29966	Stellen wir unsere\nkünstlerische Ader auf die\nProbe! Sieht das nicht genau\naus wie Meiko?
+room.30041	Künstlerische Ader (mies): Meiko
+room.30077	Stellen wir unsere\nkünstlerische Ader auf die\nProbe! Das ... sieht doch\nirgendwie aus wie Meiko, oder?
+room.30160	Alles Gute zum Geburtstag, Miku!
+room.30181	Miku hat am 31. August\nGeburtstag! Feiern wir mit\ndieser prächtigen Torte!
+room.30253	Alles Gute, Rin und Len!
+room.30281	Rin und Len haben am 27.\nDezember Geburtstag! Feiern\nwir mit dieser prächtigen\nTorte!
+room.30365	Alles Gute zum Geburtstag, Luka!
+room.30386	Luka hat am 30. Januar\nGeburtstag! Feiern wir mit\ndieser prächtigen Torte!
+room.30460	Alles Gute zum Geburtstag, Kaito!
+room.30482	Kaito hat am 17. Februar\nGeburtstag! Feiern wir mit\ndieser prächtigen Torte!
+room.30558	Alles Gute zum Geburtstag, Meiko!
+room.30580	Meiko hat am 5. November\nGeburtstag! Feiern wir mit\ndieser prächtigen Torte!
+room.30656	Alles Gute zum Geburtstag!
+room.30679	Herzlichen Glückwunsch zum\nGeburtstag! Jetzt wird\ngefeiert!
+room.30721	Zauberhut (Blumen)
+room.30741	Was steckt wohl im Zauberhut?\nEins, zwei, drei ...!\nEin Blumenstrauß!
+room.30850	Zauberhut (Hachune Miku)
+room.30875	Was steckt wohl im Zauberhut?\nEins, zwei, drei ...!\nEine Hachune-Miku-Puppe!?
+room.30986	Zauberhut (Shiteyan'yo)
+room.31010	Was steckt wohl im Zauberhut?\nEins, zwei, drei ...!\nEine Shiteyan'yo-Puppe!?
+room.31120	Zauberhut (Larval Rin)
+room.31143	Was steckt wohl im Zauberhut?\nEins, zwei, drei ...!\nEine Larval-Rin-Puppe!?
+room.31252	Zauberhut (Pylori Miku)
+room.31276	Was steckt wohl im Zauberhut?\nEins, zwei, drei ...!\nEine Pylori-Miku-Puppe!
+room.31383	Zauberhut (PyloRin)
+room.31403	Was steckt wohl im Zauberhut?\nEins, zwei, drei ...!\nEine PyloRin-Puppe!
+room.31506	Trompetenmarsch
+room.31520	Blas kräftig in die Trompete\nund marschiere! Und zum\nSchluss noch ein richtig hoher\nTon.
+room.31600	Okonomiyaki wenden
+room.31621	Ein Okonomiyaki zu wenden,\nerfordert volle Konzentration!\nUnd hopp, gut gemacht!
+room.31714	Pfannkuchen wenden
+room.31731	Einen Pfannkuchen zu wenden,\nerfordert volle Konzentration!\nUnd hopp, gut gemacht!
+room.31820	Spiegelei wenden
+room.31839	Ein Spiegelei zu wenden,\nerfordert volle Konzentration!\nUnd hopp, gut gemacht!
+room.31927	Okonomiyaki futsch
+room.31952	Ein Okonomiyaki zu wenden,\nerfordert volle Konzentration!\nHä? Wo ist es hin?
+room.32044	Pfannkuchen futsch
+room.32065	Einen Pfannkuchen zu wenden,\nerfordert volle Konzentration!\nHä? Wo ist es hin?
+room.32153	Spiegelei futsch
+room.32176	Ein Spiegelei zu wenden,\nerfordert volle Konzentration!\nHä? Wo ist es hin?
+room.32263	Schlag die Miku-Klötze einzeln\nraus, bis nur der Kopf bleibt!\nEins, zwei, drei!\nJuhu!
+room.32359	Daruma-Otoshi: Miku (Daneben!)
+room.32389	Guter Versuch mit den\nMiku-Klötzen. Schade, dass der\nSchlag danebenging ...
+room.32462	Schlag die Rin-Klötze einzeln\nraus, bis nur der Kopf bleibt!\nEins, zwei, drei!\nJuhu!
+room.32557	Daruma-Otoshi: Rin (Daneben!)
+room.32586	Guter Versuch mit den\nRin-Klötzen. Schade, dass der\nSchlag danebenging ...
+room.32658	Schlag die Len-Klötze einzeln\nraus, bis nur der Kopf bleibt!\nEins, zwei, drei!\nJuhu!
+room.32753	Daruma-Otoshi: Len (Daneben!)
+room.32782	Guter Versuch mit den\nLen-Klötzen. Schade, dass der\nSchlag danebenging ...
+room.32854	Schlag die Luka-Klötze einzeln\nraus, bis nur der Kopf bleibt!\nEins, zwei, drei!\nJuhu!
+room.32950	Daruma-Otoshi: Luka (Daneben!)
+room.32980	Guter Versuch mit den\nLuka-Klötzen. Schade, dass der\nSchlag danebenging ...
+room.33053	Schlag die Kaito-Klötze\neinzeln raus, bis nur der Kopf\nbleibt! Eins, zwei, drei!\nJuhu!
+room.33150	Daruma-Otoshi: Kaito (Daneben!)
+room.33181	Guter Versuch mit den\nKaito-Klötzen. Schade, dass\nder Schlag danebenging ...
+room.33255	Schlag die Meiko-Klötze\neinzeln raus, bis nur der Kopf\nbleibt! Eins, zwei, drei!\nJuhu!
+room.33352	Daruma-Otoshi: Meiko (Daneben!)
+room.33383	Guter Versuch mit den\nMeiko-Klötzen. Schade, dass\nder Schlag danebenging ...
+room.33457	Darts-Duell
+room.33472	Gut zielen, bevor du wirfst\n... Volltreffer! 393 Punkte!
+room.33573	Darts-Duell (Daneben)
+room.33599	Gut zielen, bevor du wirfst\n... Ups! Vielleicht beim\nnächsten Mal.
+room.33701	Wünsch dir was!
+room.33714	Wünsch dir was und wirf eine\nMünze in den Kasten. Ob der\nWunsch wohl in Erfüllung geht?
+room.33786	Wünsch dir was! (Spendabel)
+room.33813	Wirf einen HAUFEN Münzen in\nden Kasten und wünsch dir was!\nDas muss ja klappen! Oder?
+room.33908	Flamenco
+room.33917	Lass dich gehen und tanz den\nFlamenco! Zum Schluss ein\nlautes „¡Olé!“.
+room.34004	Flamenco (Rose verloren)
+room.34028	Lass dich gehen und tanz den\nFlamenco! Nur die Rose kam\nleider nicht mit.
+room.34124	Hausmannskost (Bratreis)
+room.34155	Heute gibt es Bratreis mit\nLauch! Die Geheimzutat? Liebe!\nMmh, sieht das lecker aus!
+room.34241	Hausmannskost (Biskuitrolle)
+room.34272	Zum Nachtisch:\nBeeren-Biskuitrolle! Die\nGeheimzutat? Liebe! Mmh, sieht\ndas lecker aus!
+room.34354	Hausmannskost (Pudding)
+room.34388	Zum Nachtisch: Pudding à la\nmode! Die Geheimzutat? Liebe!\nMmh, sieht das lecker aus!
+room.34471	Frische Onigiri (Lachs)
+room.34494	Guter Reis macht gute Onigiri.\nDieses hier mit Lachs ist ganz\nfrisch, nur für dich!
+room.34588	Frische Onigiri (Yukari)
+room.34611	Guter Reis macht gute Onigiri.\nDieses hier mit rotem Shiso\nist ganz frisch, nur für dich!
+room.34714	Frische Onigiri (Takana)
+room.34737	Guter Reis macht gute Onigiri.\nDieses hier mit eingelegtem\nGemüse ist ganz frisch, nur\nfür dich!
+room.34845	Selbst gestrickt (Schal)
+room.34862	Extra für dich gestrickt: ein\nnagelneuer Schal! Hoffentlich\ngefällt es dir!
+room.34946	Selbst gestrickt (Handschuhe)
+room.34964	Extra für dich gestrickt: ein\nPaar Handschuhe! Hoffentlich\ngefällt es dir!
+room.35059	Selbst gestrickt (Mütze)
+room.35079	Extra für dich gestrickt: eine\nWollmütze! Hoffentlich gefällt\nes dir!
+room.35166	Lass uns jonglieren! Einen\nganz hoch werfen und ... schön\ngefangen!
+room.35234	Jonglierbälle (Ups!)
+room.35262	Lass uns jonglieren! Einen\nganz hoch werfen und ... oje,\nvoll daneben!
+room.35333	Bauen mit Klötzen
+room.35354	Pass auf, dass die Klötze\nnicht umfallen! Schau mal, was\nfür eine tolle Giraffe!
+room.35434	Bauen mit Klötzen (Umgekippt)
+room.35462	Pass auf, dass die Klötze\nnicht umfallen! Tja ... das\nwar's dann wohl.
+room.35538	Saft für zwei
+room.35552	Hey ... ähm ... Wollen wir uns\nden Saft teilen? Mmh! Lecker,\noder?
+room.35614	Heiße Fleischbrötchen
+room.35628	Diese Brötchen kommen frisch\naus dem Dampf und sind richtig\nheiß! Teilen wir uns eins?
+room.35715	Takoyaki-Zeit
+room.35729	Mit Takoyaki gefüttert zu\nwerden, wärmt Körper und\nSeele.
+room.35801	Herr des Grills
+room.35819	Das Grillen übernehme ich!\nHier ist dein Anteil, serviert\nvom Herrn des Grills.
+room.35900	Trommelwirbel, bitte!
+room.35918	Das Becken muss genau im\nrichtigen Moment kommen, also\ntrommel schön weiter!
+room.36002	Schere, Stein, RUMMS!
+room.36014	Zuerst Schere, Stein, Papier.\nWer gewinnt, schlägt mit dem\nHammer zu, bevor der andere\nden Helm aufhat!
+room.36154	Soba bis zum Umfallen
+room.36177	Soba, so viel man will,\nherrlich! Aber nimm dir nur,\nwas du auch wirklich schaffst!
+room.36309	Jamsession
+room.36321	Die ganze Band hat sich zum\nRocken versammelt, coole Posen\ninklusive!
+room.36388	Musikquiz 01
+room.36401	Es ist Quizzeit!\nEine Frage zur Dynamik!\nWeißt du die Antwort?
+room.36486	Musikquiz 02
+room.36499	Es ist Quizzeit!\nEine Frage zum Addieren von\nNoten!\nWeißt du die Antwort?
+room.36588	Musikquiz 03
+room.36601	Es ist Quizzeit!\nEine Frage zu Notenschlüsseln!\nWeißt du die Antwort?
+room.36675	Musikquiz 04
+room.36688	Es ist Quizzeit!\nEine Frage zu Tonleitern!\nWeißt du die Antwort?
+room.36771	Musikquiz 05
+room.36784	Es ist Quizzeit!\nEine Frage zu den Geburtstagen\nder Figuren!\nWeißt du die Antwort?
+room.36872	Musikquiz 06
+room.36885	Es ist Quizzeit!\nEine Frage zur Größe der\nFiguren!\nWeißt du die Antwort?
+room.36970	Musikquiz 07
+room.36983	Es ist Quizzeit!\nEine Frage zum Lieblingstempo\nder Figuren!\nWeißt du die Antwort?
+room.37084	Musikquiz 08
+room.37097	Es ist Quizzeit!\nWelcher Gegenstand ist das auf\ndem Schattenbild?\nWeißt du die Antwort?
+room.37181	Musikquiz 09
+room.37194	Musikquiz 10
+room.37207	Musikquiz 11
+room.37220	Musikquiz 12
+room.37233	Es ist Quizzeit!\nEine Frage zum Preis eines\nObjekts in Diva-Punkten!\nWeißt du die Antwort?
+room.37327	Musikquiz 13
+room.37340	Musikquiz 14
+room.37353	Musikquiz 15
+room.37366	Cheerleader-Truppe
+room.37385	Schnapp dir die Pompons,\nfeuere alle lautstark an und\ntanz voller Stolz!
+room.37469	Samba-Freunde
+room.37482	Beweg dich zum wilden Rhythmus\nund lass dich von den Trommeln\nmitreißen!
+room.37566	Zauberhut (Tako Luka)
+room.37588	Was steckt wohl im Zauberhut?\nEins, zwei, drei ...!\nEine Tako-Luka-Puppe!

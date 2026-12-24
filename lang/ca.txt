@@ -2089,7 +2089,6 @@ name	Català
 70030040	
 70030052	personatge.
 70030070	
-80000025	Personatge
 80000100	Treu
 90000000	Supera la cançó un cop.
 90000003	Supera-la 5 cops.
@@ -2263,6 +2262,36 @@ name	Català
 90000433	(en total).
 90000435	Combo de 860 en la cançó
 90000436	(en total).
+80000001	Cyberpod (Miku)
+80000002	Cyberpod (Rin)
+80000003	Cyberpod (Len)
+80000004	Cyberpod (Luka)
+80000005	Cyberpod (Meiko)
+80000006	Cyberpod (Kaito)
+80000007	Jardins penjants
+80000008	Últim curs
+80000009	Habitació de noia
+80000010	Castell blau
+80000011	Sota els cirerers
+80000012	Platja d'estiu
+80000013	Dies carmesins
+80000014	Festa de Nadal
+80000015	Truc o tracte
+80000016	Cafè clàssic
+80000018	Asiàtic
+80000019	Cabana de troncs
+80000020	Gòtic
+80000021	De bosc
+80000022	Natural
+80000023	Minimalista
+80000024	Fàbrica de joguines
+80000025	Personatges
+80000026	Habitació de gatets
+80000027	39.000 llegües
+80000028	Casa de l'arbre
+80000029	Club nocturn
+80000030	Ruïnes musicals
+80000031	Japó antic
 menu.Display	Pantalla
 menu.Game	Joc
 menu.Controls	Controls
@@ -2434,3 +2463,520 @@ button.NAME	NOM
 button.DIFF	NIVELL
 button.CLEARS	SUPERADES
 button.Favorites	Preferides
+room.18032	Cyberpod (Miku)
+room.18090	Cyberpod (Rin)
+room.18147	Cyberpod (Len)
+room.18204	Cyberpod (Luka)
+room.18262	Cyberpod (Kaito)
+room.18321	Cyberpod (Meiko)
+room.18380	Sota els cirerers
+room.18439	Platja d'estiu
+room.18494	Dies carmesins
+room.18549	Truc o tracte
+room.18606	Festa de Nadal
+room.18664	Habitació de noia
+room.18718	Jardins penjants
+room.18776	Cafè clàssic
+room.18831	Últim curs
+room.18885	Castell blau
+room.18993	Habitació de gatets
+room.19046	Japó antic
+room.19106	Club nocturn
+room.19158	39.000 llegües
+room.19215	Casa de l'arbre
+room.19267	Ruïnes musicals
+room.19323	Asiàtic
+room.19329	Natural
+room.19337	Minimalista
+room.19348	Cabana de troncs
+room.19358	Gòtic
+room.19365	De bosc
+room.19374	Fàbrica de joguines
+room.19386	Personatges
+room.19396	Jukebox
+room.19404	Recreativa Project DIVA
+room.19432	Pancarta: Hatsune Miku
+room.19452	Pancarta: Kagamine Rin
+room.19472	Pancarta: Kagamine Len
+room.19492	Pancarta: Megurine Luka
+room.19513	Pancarta: Meiko
+room.19526	Pancarta: Kaito
+room.19539	Pancarta: Hachune Miku
+room.19559	Pancarta: Shiteyan'yo
+room.19578	Pancarta: Tako Luka
+room.19595	Pancarta: Larval Rin
+room.19613	Itasha vermell
+room.19624	Itasha lila
+room.19638	Minipiconadora
+room.19655	Coixí de tonyina
+room.19672	Hachune Miku amb rodes
+room.19692	Guitarra blanca
+room.19705	Teclat
+room.19714	Micròfon
+room.19725	Altaveus
+room.19734	Planta decorativa
+room.19751	Tòtem
+room.19762	Pilota de platja
+room.19773	Caixa d'ofrenes
+room.19787	Armadura d'or
+room.19806	Armadura de plata
+room.19827	Daruma otoshi: Miku
+room.19848	Daruma otoshi: Rin
+room.19868	Daruma otoshi: Len
+room.19888	Daruma otoshi: Luka
+room.19909	Daruma otoshi: Kaito
+room.19931	Daruma otoshi: Meiko
+room.19953	Diana de dards
+room.19963	Pomera
+room.19974	Caixa clara
+room.19985	Congues
+room.19997	Gerra de pops
+room.20009	Banc de fusta
+room.20022	Guarniment de Tanabata
+room.20040	Ninot de neu Kaito
+room.20054	Nevera
+room.20067	Rentadora
+room.20083	Caixa de porros
+room.20096	Telescopi
+room.20106	Cistella de bàsquet
+room.20122	Cavallet balancí
+room.20136	Ventilador
+room.20149	Cactus
+room.20156	Amplificador de guitarra
+room.20167	Bicicleta
+room.20175	Guitarra negra
+room.20188	Baix elèctric
+room.20200	Figura Graphy Collection
+room.20226	Figura publicitària de Miku
+room.20245	Figura de quadern de Miku
+room.20269	Despertador
+room.20281	Temporitzador
+room.20295	Minitele
+room.20303	Llibre de la galeria
+room.20320	Figura: Miku
+room.20334	Figura: Rin
+room.20347	Figura: Len
+room.20360	Figura: Luka
+room.20374	Figura: Kaito
+room.20389	Figura: Meiko
+room.20404	Alerta de porro!
+room.20417	Raquetes de Rin i Len
+room.20435	Canya de joguina
+room.20451	Gelatera
+room.20469	Cucurutxo de 10 boles
+room.20493	Joc de sake
+room.20502	Nines russes
+room.20524	Nina de feltre: Hachune Miku
+room.20547	Nina de feltre: Tako Luka
+room.20567	Nina de feltre: Shiteyan'yo
+room.20589	Nina de feltre: Larval Rin
+room.20610	Nina de feltre: Pylori Miku
+room.20632	Nina de feltre: PyloRin
+room.20650	Càmera rèflex
+room.20661	Consola portàtil
+room.20683	Assortiment de pastissos
+room.20699	Joc de te
+room.20707	Estofat de marisc
+room.20720	Caixa de la sort
+room.20732	Carbassa de Halloween
+room.20747	Mitjó de Nadal
+room.20766	Gerro verd
+room.20784	Gerro groc
+room.20803	Gerro rosa
+room.20820	Peixera (peix vermell)
+room.20840	Peixera (peix negre)
+room.20862	Peixera (peix blanc)
+room.20884	Barret de copa
+room.20893	Planxa elèctrica
+room.20903	Consola de nova generació
+room.20925	Trompeta
+room.20933	Pompons
+room.20942	Cartells de concurs
+room.20961	Soba sense fi
+room.20978	Espasa de porro
+room.20988	Nines Hina de Rin i Len
+room.21009	Metrònom
+room.21019	Microones
+room.21029	Telèfon negre
+room.21045	Bonsai
+room.21057	Xilòfon
+room.21067	Piànica
+room.21075	Cabdells de llana
+room.21089	Taula de mescles
+room.21102	Brúixola
+room.21110	Fanal de vidre
+room.21124	Ràdio antiga
+room.21141	Boles de Tsukimi
+room.21159	Martell de joguina
+room.21250	Figura: Mikudayo
+room.21268	Tauler de suro
+room.21278	Cartell digital
+room.21291	Paelles penjades
+room.21304	Nina del temps de Miku
+room.21322	Nina del temps cap per avall
+room.21343	Rellotge de cucut
+room.21356	Cap de cérvol
+room.21374	Cap d'os
+room.21392	Corona de personatges
+room.21409	Altaveu
+room.21417	Mapa del tresor
+room.21430	Joguines de gat
+room.21439	Adhesiu: Miku
+room.21450	Adhesiu: Rin
+room.21460	Adhesiu: Len
+room.21470	Adhesiu: Luka
+room.21481	Adhesiu: Kaito
+room.21493	Adhesiu: Meiko
+room.21505	«Diva còsmica»
+room.21519	«99% Rin»
+room.21536	«Len-timental»
+room.21560	«La profe d'idiomes»
+room.21585	«Una mica contenta»
+room.21601	«Gelat V3»
+room.21616	«Creadora boja»
+room.21632	«Un àngel de debò dayo»
+room.21652	«Regla 1: sigues mono»
+room.21681	«La 39a reunió anual»
+room.21707	Pòster: Miku
+room.21719	Pòster: Rin
+room.21730	Pòster: Len
+room.21741	Pòster: Luka
+room.21753	Pòster: Kaito
+room.21766	Pòster: Meiko
+room.21779	Pòster prèmium: Miku
+room.21800	Pòster prèmium: Rin
+room.21819	Pòster prèmium: Len
+room.21838	Pòster prèmium: Luka
+room.21858	Pòster prèmium: Kaito
+room.21879	Pòster prèmium: Meiko
+room.21900	Pòster Magical Mirai 01
+room.21924	Pòster Magical Mirai 02
+room.21948	Cançó per al cel d'estiu
+room.21978	Pòster de KARENT
+room.21992	«Hospitalitat»
+room.22006	Suc de verdures
+room.22022	Llet
+room.22027	Refresc amb gelat
+room.22038	Suc de taronja
+room.22051	Cafè amb gel
+room.22063	Refresc de meló
+room.22074	Taiyaki
+room.22082	Macarons
+room.22091	Galetes
+room.22099	Dònuts
+room.22106	Sushi de tonyina
+room.22117	Omurice
+room.22129	Pastís (jugador)
+room.22152	Pastís (Miku)
+room.22173	Pastís (Rin i Len)
+room.22199	Pastís (Luka)
+room.22220	Pastís (Kaito)
+room.22242	Pastís (Meiko)
+room.22264	Cançoner
+room.22274	Ventall rodó
+room.22283	Gira-sols
+room.22294	Tulipes
+room.22301	Margarides
+room.22309	Os de peluix
+room.22322	Conill de peluix
+room.22337	Gat de peluix
+room.22349	Ventall de paper
+room.22359	Caixa sorpresa
+room.22375	Maraques
+room.22383	Pandereta
+room.22394	Paper de cal·ligrafia
+room.22412	Quadern de dibuix
+room.22423	Bala d'arròs
+room.22436	Panets de carn
+room.22446	Takoyaki
+room.22455	Granissat
+room.22466	Pizza
+room.22472	Espaguetis
+room.22482	Hamburguesa
+room.22492	Torre de lioneses
+room.22509	Caseta de pa de gingebre
+room.22527	Broqueta de pollastre i porro
+room.22549	Gelatina de taronja
+room.22562	Magdalena de plàtan
+room.22576	Carpaccio de tonyina
+room.22591	Copa de gelat
+room.22605	Bombons de licor
+room.22624	Una rosa
+room.22636	Estris de cuina
+room.22645	Joc de mitja
+room.22658	Pilotes de malabars
+room.22676	Blocs de construcció
+room.22692	Graella de carbó
+room.22707	Dits a les tecles
+room.22728	Les tecles demanaven que algú\nles toqués, i així va ser!\nDolces melodies pertot arreu!
+room.22834	Solo de guitarra èpic
+room.22851	A qui no li agrada un bon solo\nde guitarra? Tanta pràctica ha\ndonat fruits!
+room.22933	Bona mà per a les plantes
+room.22945	Parla amb les plantes quan les\nreguis. Potser un dia seran\nmés altes que tu!
+room.23029	Duel amb armadura (or)
+room.23054	L'armadura fa el guerrer.\nArmadura d'or, prepara't per a\nun combat de debò!
+room.23147	Duel amb armadura (plata)
+room.23174	L'armadura fa el guerrer.\nArmadura de plata, prepara't\nper a un combat de debò!
+room.23269	Quina olor! (gerro verd)
+room.23301	L'olor de les flors relaxa\ntant! Quina olor devien fer\naquestes flors blaves tan\nboniques?
+room.23384	Quina olor! (gerro groc)
+room.23417	L'olor de les flors relaxa\ntant! Quina olor devien fer\naquestes flors grogues tan\nboniques?
+room.23502	Quina olor! (gerro rosa)
+room.23533	L'olor de les flors relaxa\ntant! Quina olor devien fer\naquestes flors roses tan\nboniques?
+room.23616	Hola, peixet! (vermell)
+room.23646	Us presentem el nostre nou\npeixet vermell. Sembla que\nsaluda amb les aletes.
+room.23732	Hola, peixet! (negre)
+room.23764	Us presentem el nostre nou\npeixet negre. Sembla que\nsaluda amb les aletes.
+room.23853	Hola, peixet! (blanc)
+room.23885	Us presentem el nostre nou\npeixet blanc. Sembla que\nsaluda amb les aletes.
+room.23973	De prop: Miku
+room.24002	La figura ja és al seu lloc:\nMiku! És hora de mirar-se-la\nbé.
+room.24070	De prop: Rin
+room.24098	La figura ja és al seu lloc:\nRin! És hora de mirar-se-la\nbé.
+room.24164	De prop: Len
+room.24192	La figura ja és al seu lloc:\nLen! És hora de mirar-se-la\nbé.
+room.24258	De prop: Luka
+room.24287	La figura ja és al seu lloc:\nLuka! És hora de mirar-se-la\nbé.
+room.24354	De prop: Kaito
+room.24384	La figura ja és al seu lloc:\nKaito! És hora de mirar-se-la\nbé.
+room.24452	De prop: Meiko
+room.24482	La figura ja és al seu lloc:\nMeiko! És hora de mirar-se-la\nbé.
+room.24550	Sort d'avui: PÈSSIMA!
+room.24582	Avui: PÈSSIMA! Bé, a partir\nd'aquí només pot millorar.\nÀnims!
+room.24663	Sort d'avui: REGULAR
+room.24697	Avui: REGULAR! Potser més tard\nanirà millor.
+room.24777	Sort d'avui: FANTÀSTICA!
+room.24810	Avui: FANTÀSTICA! Felicitats,\nt'espera un dia genial!
+room.24900	Escenari obert
+room.24909	En un bon concert, ningú no\nvol cedir el lloc al centre de\nl'escenari!
+room.24982	Un porro més!
+room.25000	Clava-hi tants porros com\npuguis, però si salta el\nninot, has perdut! Qui tindrà\nsort?
+room.25109	Qui es queda cada tros?
+room.25131	«Pinto, pinto... ostres!» Hem\ntriat el mateix pastís!\nTornem-hi...
+room.25216	Combat sense pietat
+room.25249	Si abaixes la guàrdia un segon\nmentre juguem, et faran\nmiques!
+room.25346	Duel al sol
+room.25356	Com dos pistolers de l'Oest:\ncal desenfundar amb estil!
+room.25450	Què, és bo?
+room.25470	Aquest te negre està fet amb\nles fulles més fines. Què us\nsembla?
+room.25549	Digueu «lluíííís»!
+room.25576	És hora de fer-se una foto!\nVinga, has de córrer més de\npressa!
+room.25637	Deixa'm a mi!
+room.25655	Sempre hi ha algú que pren el\ncomandament de l'olla i\nserveix tothom.
+room.25750	Bogeria de maraques
+room.25765	Quan el ritme s'animi, sacseja\nles maraques amb totes les\nforces i no paris!
+room.25847	Cap o cua?
+room.25863	El taiyaki es comença pel cap\no per la cua? Quin dilema tan\ndeliciós!
+room.25958	Sushi sense parar
+room.25973	El sushi és bo, però menja a\npoc a poc. No s'escaparà pas.
+room.26070	Exercici amb ventall
+room.26087	Amb un ventall així no pots\nfer res més que ventar i\nventar. Zas, zas, zas!
+room.26175	Digues «aaa»!
+room.26186	L'omurice és més bo si el\ncomparteixes amb algú que\nt'agrada. Digues «aaa»!
+room.26280	El gat de la caixa
+room.26295	Què hi ha a la caixa? Oh, un\ngatet blanc! És mono, però\nquina sorpresa!
+room.26390	Que bé que entra! (suc)
+room.26425	Un got ben fresc de suc de\ntaronja sempre et fa somriure.
+room.26497	Que bé que entra! (cafè)
+room.26531	Un got ben fresc de cafè amb\ngel sempre et fa somriure.
+room.26602	Que bé que entra! (refresc de meló)
+room.26635	Un got ben fresc de refresc de\nmeló sempre et fa somriure.
+room.26704	Moment dolç (macarons)
+room.26726	De vegades cal alguna cosa\ndolça, com un macaron, per\nrelaxar-se.
+room.26805	Moment dolç (galetes)
+room.26826	De vegades cal alguna cosa\ndolça, com una galeta, per\nrelaxar-se.
+room.26904	Moment dolç (dònuts)
+room.26924	De vegades cal alguna cosa\ndolça, com un dònut, per\nrelaxar-se.
+room.27001	Digues-ho amb flors (gira-sols)
+room.27034	Un ram sempre fa somriure! Els\ngira-sols signifiquen\nadmiració.
+room.27113	Digues-ho amb flors (tulipes)
+room.27142	Un ram sempre fa somriure! Les\ntulipes signifiquen compassió.
+room.27219	Digues-ho amb flors (margarides)
+room.27249	Un ram sempre fa somriure! Les\nmargarides signifiquen\nsinceritat.
+room.27325	Un amic ben tou (os)
+room.27349	Un peluix pot fondre el cor\nmés fred. Oi que és mono,\naquest osset?
+room.27434	Un amic ben tou (conill)
+room.27460	Un peluix pot fondre el cor\nmés fred. Oi que és mono,\naquest conillet?
+room.27548	Un amic ben tou (gat)
+room.27571	Un peluix pot fondre el cor\nmés fred. Oi que és mono,\naquest gatet?
+room.27656	Cal·ligrafia, dan 1: Ganga
+room.27691	Calma la ment i deixa que el\ncor guiï el pinzell. Què diu\nla tinta?\n«Ganga»
+room.27789	Cal·ligrafia, dan 2: Casolà
+room.27827	Calma la ment i deixa que el\ncor guiï el pinzell. Què diu\nla tinta?\n«Casolà»
+room.27928	Cal·ligrafia, dan 3: M'encanta cantar
+room.27964	Calma la ment i deixa que el\ncor guiï el pinzell. Què diu\nla tinta?\n«M'encanta cantar»
+room.28063	Cal·ligrafia, dan 4: Un àngel!
+room.28098	Calma la ment i deixa que el\ncor guiï el pinzell. Què diu\nla tinta?\n«Un àngel!»
+room.28196	Cal·ligrafia, dan 5: Pel·lícula
+room.28234	Calma la ment i deixa que el\ncor guiï el pinzell. Què diu\nla tinta?\n«Pel·lícula»
+room.28335	Cal·ligrafia, dan 6: Llegenda
+room.28370	Calma la ment i deixa que el\ncor guiï el pinzell. Què diu\nla tinta?\n«Llegenda»
+room.28468	Bessons de pandereta
+room.28485	Amb la pandereta, dos caps i\ndos parells de mans són molt\nmillor que un.
+room.28586	Seguiu el mestre
+room.28605	Havia de ser un cor, però ha\nacabat en un solo del\ndirector!
+room.28696	Tem el ventall!
+room.28710	Pel teu bé, NO provis d'agafar\naquell taiyaki de la taula...
+room.28798	Sentit artístic (bo): Miku
+room.28834	Posem a prova el nostre sentit\nartístic! Oi que és clavat? És\nMiku!
+room.28908	Sentit artístic (dolent): Miku
+room.28943	Posem a prova el nostre sentit\nartístic! Eh... s'assembla una\nmica a Miku, no?
+room.29025	Sentit artístic (bo): Rin
+room.29060	Posem a prova el nostre sentit\nartístic! Oi que és clavat? És\nRin!
+room.29133	Sentit artístic (dolent): Rin
+room.29167	Posem a prova el nostre sentit\nartístic! Eh... s'assembla una\nmica a Rin, no?
+room.29248	Sentit artístic (bo): Len
+room.29283	Posem a prova el nostre sentit\nartístic! Oi que és clavat? És\nLen!
+room.29356	Sentit artístic (dolent): Len
+room.29390	Posem a prova el nostre sentit\nartístic! Eh... s'assembla una\nmica a Len, no?
+room.29471	Sentit artístic (bo): Luka
+room.29507	Posem a prova el nostre sentit\nartístic! Oi que és clavat? És\nLuka!
+room.29581	Sentit artístic (dolent): Luka
+room.29616	Posem a prova el nostre sentit\nartístic! Eh... s'assembla una\nmica a Luka, no?
+room.29698	Sentit artístic (bo): Kaito
+room.29735	Posem a prova el nostre sentit\nartístic! Oi que és clavat? És\nKaito!
+room.29810	Sentit artístic (dolent): Kaito
+room.29846	Posem a prova el nostre sentit\nartístic! Eh... s'assembla una\nmica a Kaito, no?
+room.29929	Sentit artístic (bo): Meiko
+room.29966	Posem a prova el nostre sentit\nartístic! Oi que és clavat? És\nMeiko!
+room.30041	Sentit artístic (dolent): Meiko
+room.30077	Posem a prova el nostre sentit\nartístic! Eh... s'assembla una\nmica a Meiko, no?
+room.30160	Per molts anys, Miku!
+room.30181	L'aniversari de Miku és el 31\nd'agost! Celebrem-ho amb\naquest pastís magnífic!
+room.30253	Per molts anys, Rin i Len!
+room.30281	L'aniversari de Rin i Len és\nel 27 de desembre! Celebrem-ho\namb aquest pastís magnífic!
+room.30365	Per molts anys, Luka!
+room.30386	L'aniversari de Luka és el 30\nde gener! Celebrem-ho amb\naquest pastís magnífic!
+room.30460	Per molts anys, Kaito!
+room.30482	L'aniversari de Kaito és el 17\nde febrer! Celebrem-ho amb\naquest pastís magnífic!
+room.30558	Per molts anys, Meiko!
+room.30580	L'aniversari de Meiko és el 5\nde novembre! Celebrem-ho amb\naquest pastís magnífic!
+room.30656	Per molts anys!
+room.30679	Moltes felicitats pel teu\naniversari! És hora de fer\nfesta!
+room.30721	Barret màgic (flors)
+room.30741	Què amaga el barret màgic? Un,\ndos, tres...!\nUn ram de flors!
+room.30850	Barret màgic (Hachune Miku)
+room.30875	Què amaga el barret màgic? Un,\ndos, tres...!\nUna Hachune Miku!?
+room.30986	Barret màgic (Shiteyan'yo)
+room.31010	Què amaga el barret màgic? Un,\ndos, tres...!\nUna Shiteyan'yo!?
+room.31120	Barret màgic (Larval Rin)
+room.31143	Què amaga el barret màgic? Un,\ndos, tres...!\nUna Larval Rin!?
+room.31252	Barret màgic (Pylori Miku)
+room.31276	Què amaga el barret màgic? Un,\ndos, tres...!\nUna Pylori Miku!
+room.31383	Barret màgic (PyloRin)
+room.31403	Què amaga el barret màgic? Un,\ndos, tres...!\nUna PyloRin!
+room.31506	Marxa de trompeta
+room.31520	Bufa la trompeta amb orgull i\ndesfila! I al final, intenta\narribar a la nota aguda.
+room.31600	Gira l'okonomiyaki
+room.31621	Per girar un okonomiyaki, tot\nés qüestió de concentració!\nI hop, ben fet!
+room.31714	Gira la crep
+room.31731	Per girar una crep, tot és\nqüestió de concentració!\nI hop, ben fet!
+room.31820	Gira l'ou
+room.31839	Per girar un ou ferrat, tot és\nqüestió de concentració!\nI hop, ben fet!
+room.31927	L'okonomiyaki ha volat
+room.31952	Per girar un okonomiyaki, tot\nés qüestió de concentració!\nEh? On ha anat a parar?
+room.32044	La crep ha volat
+room.32065	Per girar una crep, tot és\nqüestió de concentració!\nEh? On ha anat a parar?
+room.32153	L'ou ha volat
+room.32176	Per girar un ou ferrat, tot és\nqüestió de concentració!\nEh? On ha anat a parar?
+room.32263	Fes saltar els blocs un per un\nfins que només quedi el cap!\nUn, dos, tres!\nVisca!
+room.32359	Daruma otoshi: Miku (error!)
+room.32389	Bon intent amb els blocs.\nLlàstima que el cop hagi anat\na l'aire...
+room.32462	Fes saltar els blocs un per un\nfins que només quedi el cap!\nUn, dos, tres!\nVisca!
+room.32557	Daruma otoshi: Rin (error!)
+room.32586	Bon intent amb els blocs.\nLlàstima que el cop hagi anat\na l'aire...
+room.32658	Fes saltar els blocs un per un\nfins que només quedi el cap!\nUn, dos, tres!\nVisca!
+room.32753	Daruma otoshi: Len (error!)
+room.32782	Bon intent amb els blocs.\nLlàstima que el cop hagi anat\na l'aire...
+room.32854	Fes saltar els blocs un per un\nfins que només quedi el cap!\nUn, dos, tres!\nVisca!
+room.32950	Daruma otoshi: Luka (error!)
+room.32980	Bon intent amb els blocs.\nLlàstima que el cop hagi anat\na l'aire...
+room.33053	Fes saltar els blocs un per un\nfins que només quedi el cap!\nUn, dos, tres!\nVisca!
+room.33150	Daruma otoshi: Kaito (error!)
+room.33181	Bon intent amb els blocs.\nLlàstima que el cop hagi anat\na l'aire...
+room.33255	Fes saltar els blocs un per un\nfins que només quedi el cap!\nUn, dos, tres!\nVisca!
+room.33352	Daruma otoshi: Meiko (error!)
+room.33383	Bon intent amb els blocs.\nLlàstima que el cop hagi anat\na l'aire...
+room.33457	Repte de dards
+room.33472	Apunta bé abans de tirar... Al\ncentre de la diana! 393 punts!
+room.33573	Repte de dards (error)
+room.33599	Apunta bé abans de tirar...\nUi! Un altre dia serà.
+room.33701	Demana un desig!
+room.33714	Demana un desig i tira una\nmoneda a la caixa. Es\ncomplirà?
+room.33786	Demana un desig! (generós)
+room.33813	Tira un MUNT de monedes a la\ncaixa i demana un desig! Segur\nque es compleix! Oi?
+room.33908	Flamenc
+room.33917	Deixa't anar i balla flamenc!\nI per acabar, un bon «¡Olé!».
+room.34004	Flamenc (rosa perduda)
+room.34028	Deixa't anar i balla flamenc!\nPerò la rosa no ha pogut\nseguir el ritme.
+room.34124	Cuina casolana (arròs)
+room.34155	Avui toca arròs fregit amb\nporro! L'ingredient secret?\nL'amor! Mmm, quina bona pinta!
+room.34241	Cuina casolana (braç de gitano)
+room.34272	De postres, braç de gitano!\nL'ingredient secret? L'amor!\nMmm, quina bona pinta!
+room.34354	Cuina casolana (púding)
+room.34388	De postres, púding à la mode!\nL'ingredient secret? L'amor!\nMmm, quina bona pinta!
+room.34471	Onigiri acabat de fer (salmó)
+room.34494	Amb el millor arròs surt el\nmillor onigiri. Aquest de\nsalmó és acabat de fer, només\nper a tu!
+room.34588	Onigiri acabat de fer (yukari)
+room.34611	Amb el millor arròs surt el\nmillor onigiri. Aquest de\nshiso vermell és acabat de\nfer, només per a tu!
+room.34714	Onigiri acabat de fer (takana)
+room.34737	Amb el millor arròs surt el\nmillor onigiri. Aquest de\nverdures adobades és acabat de\nfer, només per a tu!
+room.34845	Fet a mà (bufanda)
+room.34862	Teixit especialment per a tu:\nuna bufanda nova! Espero que\nt'agradi!
+room.34946	Fet a mà (guants)
+room.34964	Teixit especialment per a tu:\nun parell de guants! Espero\nque t'agradi!
+room.35059	Fet a mà (gorra)
+room.35079	Teixit especialment per a tu:\nuna gorra de llana! Espero que\nt'agradi!
+room.35166	Fem malabars! Una ben amunt\ni... ben agafada!
+room.35234	Pilotes de malabars (ui!)
+room.35262	Fem malabars! Una ben amunt\ni... oh, no, quin desastre!
+room.35333	Construccions de blocs
+room.35354	Que no caiguin els blocs! Mira\nquina girafa més xula!
+room.35434	Construccions de blocs (a terra)
+room.35462	Que no caiguin els blocs!\nBé... s'ha acabat.
+room.35538	Un suc per a dos
+room.35552	Escolta... eh... compartim\naquest suc? Mmm! És bo, oi?
+room.35614	Panets ben calents
+room.35628	Aquests panets acabats de fer\nal vapor cremen molt! En\ncompartim un?
+room.35715	Hora del takoyaki
+room.35729	Que et donin takoyaki a la\nboca escalfa el cos i l'ànima.
+room.35801	El rei de la graella
+room.35819	Deixa'm la graella a mi! Aquí\ntens la teva part, servida pel\nrei de la graella.
+room.35900	Redoble, si us plau!
+room.35918	Els platerets han de sonar al\nmoment exacte, així que no\nafluixis amb la caixa!
+room.36002	Pedra, paper, PATAM!
+room.36014	Primer, pedra, paper, tisora.\nQui guanya pica amb el martell\nabans que l'altre es posi el\ncasc!
+room.36154	Soba fins a rebentar
+room.36177	Tota la soba que vulguis, que\nbé! Però agafa només la que et\npuguis acabar!
+room.36309	Jam session
+room.36321	Tot el grup s'ha reunit per\nfer rock, amb poses xules i\ntot!
+room.36388	Concurs musical 01
+room.36401	És hora del concurs!\nUna pregunta sobre matisos!\nSaps la resposta?
+room.36486	Concurs musical 02
+room.36499	És hora del concurs!\nUna pregunta sobre sumar\nnotes!\nSaps la resposta?
+room.36588	Concurs musical 03
+room.36601	És hora del concurs!\nUna pregunta sobre claus!\nSaps la resposta?
+room.36675	Concurs musical 04
+room.36688	És hora del concurs!\nUna pregunta sobre escales!\nSaps la resposta?
+room.36771	Concurs musical 05
+room.36784	És hora del concurs!\nUna pregunta sobre els\naniversaris dels personatges!\nSaps la resposta?
+room.36872	Concurs musical 06
+room.36885	És hora del concurs!\nUna pregunta sobre l'alçada\ndels personatges!\nSaps la resposta?
+room.36970	Concurs musical 07
+room.36983	És hora del concurs!\nUna pregunta sobre el tempo\npreferit dels personatges!\nSaps la resposta?
+room.37084	Concurs musical 08
+room.37097	És hora del concurs!\nQuin objecte és aquesta\nsilueta?\nSaps la resposta?
+room.37181	Concurs musical 09
+room.37194	Concurs musical 10
+room.37207	Concurs musical 11
+room.37220	Concurs musical 12
+room.37233	És hora del concurs!\nUna pregunta sobre el preu\nd'un objecte en Diva Points!\nSaps la resposta?
+room.37327	Concurs musical 13
+room.37340	Concurs musical 14
+room.37353	Concurs musical 15
+room.37366	Animadores
+room.37385	Treu els pompons i anima!\nCrida ben fort i balla amb\norgull!
+room.37469	Amics de la samba
+room.37482	Mou-te amb aquest ritme\nencomanadís i deixa't portar\npels tambors!
+room.37566	Barret màgic (Tako Luka)
+room.37588	Què amaga el barret màgic? Un,\ndos, tres...!\nUna Tako Luka!

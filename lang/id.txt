@@ -2089,7 +2089,6 @@ name	Bahasa Indonesia
 70030040	
 70030052	karakter.
 70030070	
-80000025	Karakter
 80000100	Lepas
 90000000	Tamatkan lagu ini sekali.
 90000003	Tamatkan lagu ini 5 kali.
@@ -2263,6 +2262,36 @@ name	Bahasa Indonesia
 90000433	(total).
 90000435	Combo 860 not di lagu ini
 90000436	(total).
+80000001	Cyberpod (Miku)
+80000002	Cyberpod (Rin)
+80000003	Cyberpod (Len)
+80000004	Cyberpod (Luka)
+80000005	Cyberpod (Meiko)
+80000006	Cyberpod (Kaito)
+80000007	Taman Gantung
+80000008	Tahun Terakhir SMA
+80000009	Kamar Cewek
+80000010	Kastel Biru
+80000011	Di Bawah Pohon Sakura
+80000012	Pantai Musim Panas
+80000013	Hari-Hari Merah Tua
+80000014	Pesta Natal
+80000015	Trick or Treat
+80000016	Kafe Klasik
+80000018	Asia
+80000019	Pondok Kayu
+80000020	Gotik
+80000021	Nuansa Hutan
+80000022	Alami
+80000023	Minimalis
+80000024	Pabrik Mainan
+80000025	Karakter
+80000026	Kamar Kucing
+80000027	39.000 Mil
+80000028	Rumah Pohon
+80000029	Kelab Malam
+80000030	Reruntuhan Musik
+80000031	Jepang Tempo Dulu
 menu.Display	Tampilan
 menu.Game	Game
 menu.Controls	Kontrol
@@ -2435,3 +2464,520 @@ button.NAME	NAMA
 button.DIFF	LEVEL
 button.CLEARS	LULUS
 button.Favorites	Favorit
+room.18032	Cyberpod (Miku)
+room.18090	Cyberpod (Rin)
+room.18147	Cyberpod (Len)
+room.18204	Cyberpod (Luka)
+room.18262	Cyberpod (Kaito)
+room.18321	Cyberpod (Meiko)
+room.18380	Di Bawah Pohon Sakura
+room.18439	Pantai Musim Panas
+room.18494	Hari-Hari Merah Tua
+room.18549	Trick or Treat
+room.18606	Pesta Natal
+room.18664	Kamar Cewek
+room.18718	Taman Gantung
+room.18776	Kafe Klasik
+room.18831	Tahun Terakhir SMA
+room.18885	Kastel Biru
+room.18993	Kamar Kucing
+room.19046	Jepang Tempo Dulu
+room.19106	Kelab Malam
+room.19158	39.000 Mil
+room.19215	Rumah Pohon
+room.19267	Reruntuhan Musik
+room.19323	Asia
+room.19329	Alami
+room.19337	Minimalis
+room.19348	Pondok Kayu
+room.19358	Gotik
+room.19365	Nuansa Hutan
+room.19374	Pabrik Mainan
+room.19386	Karakter
+room.19396	Jukebox
+room.19404	Mesin Project DIVA
+room.19432	Spanduk: Hatsune Miku
+room.19452	Spanduk: Kagamine Rin
+room.19472	Spanduk: Kagamine Len
+room.19492	Spanduk: Megurine Luka
+room.19513	Spanduk: Meiko
+room.19526	Spanduk: Kaito
+room.19539	Spanduk: Hachune Miku
+room.19559	Spanduk: Shiteyan'yo
+room.19578	Spanduk: Tako Luka
+room.19595	Spanduk: Larval Rin
+room.19613	Itasha Merah
+room.19624	Itasha Ungu
+room.19638	Mesin Gilas Mini
+room.19655	Bantal Tuna
+room.19672	Hachune Miku Beroda
+room.19692	Gitar Putih
+room.19705	Keyboard
+room.19714	Mikrofon
+room.19725	Speaker
+room.19734	Tanaman Hias
+room.19751	Tiang Totem
+room.19762	Bola Pantai
+room.19773	Kotak Persembahan
+room.19787	Baju Zirah Emas
+room.19806	Baju Zirah Perak
+room.19827	Daruma Otoshi: Miku
+room.19848	Daruma Otoshi: Rin
+room.19868	Daruma Otoshi: Len
+room.19888	Daruma Otoshi: Luka
+room.19909	Daruma Otoshi: Kaito
+room.19931	Daruma Otoshi: Meiko
+room.19953	Papan Dart
+room.19963	Pohon Apel
+room.19974	Snare Drum
+room.19985	Conga
+room.19997	Guci Gurita
+room.20009	Bangku Kayu
+room.20022	Hiasan Tanabata
+room.20040	Manusia Salju Kaito
+room.20054	Kulkas
+room.20067	Mesin Cuci
+room.20083	Sekotak Daun Bawang
+room.20096	Teleskop
+room.20106	Ring Basket
+room.20122	Kuda Goyang
+room.20136	Kipas Angin
+room.20149	Kaktus
+room.20156	Ampli Gitar
+room.20167	Sepeda
+room.20175	Gitar Hitam
+room.20188	Gitar Bas
+room.20200	Standee Graphy Collection
+room.20226	Standee Promo Miku
+room.20245	Standee Buku Lagu Miku
+room.20269	Jam Weker
+room.20281	Timer Dapur
+room.20295	TV Mini
+room.20303	Buku Galeri
+room.20320	Figur: Miku
+room.20334	Figur: Rin
+room.20347	Figur: Len
+room.20360	Figur: Luka
+room.20374	Figur: Kaito
+room.20389	Figur: Meiko
+room.20404	Awas Daun Bawang!
+room.20417	Raket Rin & Len
+room.20435	Pancing Mainan
+room.20451	Mesin Es Krim
+room.20469	Es Krim 10 Scoop
+room.20493	Set Sake
+room.20502	Boneka Matryoshka
+room.20524	Boneka Felt: Hachune Miku
+room.20547	Boneka Felt: Tako Luka
+room.20567	Boneka Felt: Shiteyan'yo
+room.20589	Boneka Felt: Larval Rin
+room.20610	Boneka Felt: Pylori Miku
+room.20632	Boneka Felt: PyloRin
+room.20650	Kamera SLR
+room.20661	Konsol Genggam
+room.20683	Aneka Kue
+room.20699	Set Teh
+room.20707	Sup Hidangan Laut
+room.20720	Kotak Ramalan
+room.20732	Labu Halloween
+room.20747	Kaus Kaki Natal
+room.20766	Vas Bunga Hijau
+room.20784	Vas Bunga Kuning
+room.20803	Vas Bunga Pink
+room.20820	Akuarium (Ikan Merah)
+room.20840	Akuarium (Ikan Hitam)
+room.20862	Akuarium (Ikan Putih)
+room.20884	Topi Tinggi
+room.20893	Hot Plate
+room.20903	Konsol Generasi Baru
+room.20925	Trompet
+room.20933	Pom-pom
+room.20942	Papan Kuis
+room.20961	Soba Tanpa Akhir
+room.20978	Pedang Daun Bawang
+room.20988	Boneka Hina Rin & Len
+room.21009	Metronom
+room.21019	Microwave
+room.21029	Telepon Hitam
+room.21045	Bonsai
+room.21057	Xilofon
+room.21067	Pianika
+room.21075	Gulungan Benang
+room.21089	Mixer Audio
+room.21102	Kompas
+room.21110	Lentera Kaca
+room.21124	Radio Kuno
+room.21141	Kue Mochi Tsukimi
+room.21159	Palu Mainan
+room.21250	Figur: Mikudayo
+room.21268	Papan Pengumuman
+room.21278	Papan Digital
+room.21291	Panci Gantung
+room.21304	Boneka Cuaca Miku
+room.21322	Boneka Cuaca Terbalik
+room.21343	Jam Kukuk
+room.21356	Kepala Rusa
+room.21374	Kepala Beruang
+room.21392	Karangan Karakter
+room.21409	Pengeras Suara
+room.21417	Peta Harta Karun
+room.21430	Mainan Kucing
+room.21439	Stiker: Miku
+room.21450	Stiker: Rin
+room.21460	Stiker: Len
+room.21470	Stiker: Luka
+room.21481	Stiker: Kaito
+room.21493	Stiker: Meiko
+room.21505	"Diva Kosmik"
+room.21519	"99% Rin"
+room.21536	"Len-timental"
+room.21560	"Guru Bahasa"
+room.21585	"Agak Mabuk"
+room.21601	"Es Krim V3"
+room.21616	"Kreator Gila"
+room.21632	"Malaikat Sungguhan dayo"
+room.21652	"Aturan 1: Harus Imut"
+room.21681	"Rapat Tahunan ke-39"
+room.21707	Poster: Miku
+room.21719	Poster: Rin
+room.21730	Poster: Len
+room.21741	Poster: Luka
+room.21753	Poster: Kaito
+room.21766	Poster: Meiko
+room.21779	Poster Premium: Miku
+room.21800	Poster Premium: Rin
+room.21819	Poster Premium: Len
+room.21838	Poster Premium: Luka
+room.21858	Poster Premium: Kaito
+room.21879	Poster Premium: Meiko
+room.21900	Poster Magical Mirai 01
+room.21924	Poster Magical Mirai 02
+room.21948	Lagu untuk Langit Musim Panas
+room.21978	Poster KARENT
+room.21992	"Keramahan"
+room.22006	Jus Sayur
+room.22022	Susu
+room.22027	Soda Es Krim
+room.22038	Jus Jeruk
+room.22051	Es Kopi
+room.22063	Soda Melon
+room.22074	Taiyaki
+room.22082	Macaron
+room.22091	Kukis
+room.22099	Donat
+room.22106	Sushi Tuna
+room.22117	Omurice
+room.22129	Kue (Pemain)
+room.22152	Kue (Miku)
+room.22173	Kue (Rin & Len)
+room.22199	Kue (Luka)
+room.22220	Kue (Kaito)
+room.22242	Kue (Meiko)
+room.22264	Buku Lagu
+room.22274	Kipas Bundar
+room.22283	Bunga Matahari
+room.22294	Tulip
+room.22301	Daisy
+room.22309	Boneka Beruang
+room.22322	Boneka Kelinci
+room.22337	Boneka Kucing
+room.22349	Kipas Kertas
+room.22359	Kotak Kejutan
+room.22375	Marakas
+room.22383	Tamborin
+room.22394	Kertas Kaligrafi
+room.22412	Buku Sketsa
+room.22423	Karung Beras
+room.22436	Bakpao Daging
+room.22446	Takoyaki
+room.22455	Es Serut
+room.22466	Pizza
+room.22472	Spageti
+room.22482	Hamburger
+room.22492	Menara Kue Sus
+room.22509	Rumah Kue Jahe
+room.22527	Sate Ayam Daun Bawang
+room.22549	Jeli Jeruk
+room.22562	Muffin Pisang
+room.22576	Carpaccio Tuna
+room.22591	Es Krim Gelas
+room.22605	Cokelat Isi Likeur
+room.22624	Setangkai Mawar
+room.22636	Peralatan Masak
+room.22645	Set Rajut
+room.22658	Bola Juggling
+room.22676	Balok Mainan
+room.22692	Panggangan Arang
+room.22707	Jari di Atas Tuts
+room.22728	Tuts-tuts itu seolah minta\ndimainkan, dan jadilah! Melodi\nmerdu di mana-mana!
+room.22834	Solo Gitar Epik
+room.22851	Siapa yang tak suka solo gitar\nkeren? Latihan selama ini\nmemang tak sia-sia!
+room.22933	Tangan Dingin
+room.22945	Ajak tanamanmu bicara saat\nmenyiramnya. Siapa tahu nanti\nlebih tinggi darimu!
+room.23029	Duel Baju Zirah (Emas)
+room.23054	Baju zirah membentuk kesatria.\nZirah emas, bersiaplah untuk\npertarungan sejati!
+room.23147	Duel Baju Zirah (Perak)
+room.23174	Baju zirah membentuk kesatria.\nZirah perak, bersiaplah untuk\npertarungan sejati!
+room.23269	Harumnya! (Vas Hijau)
+room.23301	Wangi bunga bikin rileks!\nSeperti apa, ya, harum bunga\nbiru yang cantik ini?
+room.23384	Harumnya! (Vas Kuning)
+room.23417	Wangi bunga bikin rileks!\nSeperti apa, ya, harum bunga\nkuning yang cantik ini?
+room.23502	Harumnya! (Vas Pink)
+room.23533	Wangi bunga bikin rileks!\nSeperti apa, ya, harum bunga\npink yang cantik ini?
+room.23616	Hai, Ikan Mas! (Merah)
+room.23646	Kenalan, yuk, dengan ikan mas\nmerah baru kita. Siripnya\nseperti melambai.
+room.23732	Hai, Ikan Mas! (Hitam)
+room.23764	Kenalan, yuk, dengan ikan mas\nhitam baru kita. Siripnya\nseperti melambai.
+room.23853	Hai, Ikan Mas! (Putih)
+room.23885	Kenalan, yuk, dengan ikan mas\nputih baru kita. Siripnya\nseperti melambai.
+room.23973	Dari Dekat: Miku
+room.24002	Figur Miku sudah di tempatnya,\nsaatnya dilihat baik-baik.
+room.24070	Dari Dekat: Rin
+room.24098	Figur Rin sudah di tempatnya,\nsaatnya dilihat baik-baik.
+room.24164	Dari Dekat: Len
+room.24192	Figur Len sudah di tempatnya,\nsaatnya dilihat baik-baik.
+room.24258	Dari Dekat: Luka
+room.24287	Figur Luka sudah di tempatnya,\nsaatnya dilihat baik-baik.
+room.24354	Dari Dekat: Kaito
+room.24384	Figur Kaito sudah di\ntempatnya, saatnya dilihat\nbaik-baik.
+room.24452	Dari Dekat: Meiko
+room.24482	Figur Meiko sudah di\ntempatnya, saatnya dilihat\nbaik-baik.
+room.24550	Ramalan Hari Ini: SIAL!
+room.24582	Hari ini: SIAL! Yah, setelah\nini pasti membaik. Semangat!
+room.24663	Ramalan Hari Ini: LUMAYAN
+room.24697	Hari ini: LUMAYAN! Mungkin\nnanti akan lebih baik.
+room.24777	Ramalan Hari Ini: MANTAP!
+room.24810	Hari ini: MANTAP! Selamat,\nhari yang indah menantimu!
+room.24900	Panggung Terbuka
+room.24909	Di konser yang seru, tak ada\nyang mau menyerahkan posisi\ntengah panggung!
+room.24982	Satu Daun Bawang Lagi!
+room.25000	Tancapkan daun bawang sebanyak\nmungkin, tapi kalau bonekanya\nmelompat, kamu kalah! Siapa\nyang mujur?
+room.25109	Siapa Dapat Kue Mana?
+room.25131	"Cap cip cup... ups!" Kita\nmemilih kue yang sama! Coba\nlagi, deh...
+room.25216	Tarung Tanpa Ampun
+room.25249	Lengah sedetik saja saat main\ngim, kamu bakal dilibas habis!
+room.25346	Duel Koboi
+room.25356	Seperti dua jagoan di Wild\nWest: mencabut pistol pun\nharus bergaya!
+room.25450	Gimana, Enak?
+room.25470	Teh hitam ini dibuat dari daun\nteh terbaik. Bagaimana menurut\nkalian?
+room.25549	Bilang "Cheese"!
+room.25576	Waktunya berfoto! Ayo, larinya\nharus lebih cepat lagi!
+room.25637	Sini, Biar Aku Saja!
+room.25655	Selalu ada saja yang mengambil\nalih panci dan membagikan\nisinya ke semua orang.
+room.25750	Marakas Menggila
+room.25765	Kalau iramanya sudah seru,\nguncang marakasnya sekuat\ntenaga dan jangan berhenti!
+room.25847	Kepala atau Ekor?
+room.25863	Makan taiyaki itu mulai dari\nkepala atau ekor? Dilema yang\nlezat!
+room.25958	Sushi Tanpa Henti
+room.25973	Sushi memang enak, tapi\nmakanlah pelan-pelan. Toh\nsushi-nya tidak akan kabur.
+room.26070	Olahraga Kipas
+room.26087	Dengan kipas seperti ini,\nrasanya ingin mengipas terus.\nWus, wus, wus!
+room.26175	Bilang "Aaa"!
+room.26186	Omurice lebih enak kalau\ndinikmati bersama orang yang\nkamu suka. Bilang "aaa"!
+room.26280	Kucing di Dalam Kotak
+room.26295	Apa isi kotaknya? Wah, anak\nkucing putih! Imut, tapi bikin\nkaget!
+room.26390	Segarnya! (Jus Jeruk)
+room.26425	Segelas jus jeruk yang segar\nselalu bisa mengembalikan\nsenyummu.
+room.26497	Segarnya! (Es Kopi)
+room.26531	Segelas es kopi yang segar\nselalu bisa mengembalikan\nsenyummu.
+room.26602	Segarnya! (Soda Melon)
+room.26635	Segelas soda melon yang segar\nselalu bisa mengembalikan\nsenyummu.
+room.26704	Waktunya Ngemil (Macaron)
+room.26726	Kadang kita perlu yang\nmanis-manis seperti macaron\nsupaya badan dan pikiran\nrileks.
+room.26805	Waktunya Ngemil (Kukis)
+room.26826	Kadang kita perlu yang\nmanis-manis seperti kukis\nsupaya badan dan pikiran\nrileks.
+room.26904	Waktunya Ngemil (Donat)
+room.26924	Kadang kita perlu yang\nmanis-manis seperti donat\nsupaya badan dan pikiran\nrileks.
+room.27001	Ungkapkan dengan Bunga (Matahari)
+room.27034	Buket selalu membuat orang\ntersenyum! Bunga matahari\nberarti kekaguman.
+room.27113	Ungkapkan dengan Bunga (Tulip)
+room.27142	Buket selalu membuat orang\ntersenyum! Tulip berarti kasih\nsayang.
+room.27219	Ungkapkan dengan Bunga (Daisy)
+room.27249	Buket selalu membuat orang\ntersenyum! Daisy berarti\nketulusan.
+room.27325	Teman Empuk (Beruang)
+room.27349	Boneka bisa meluluhkan hati\nyang paling dingin. Beruang\nini imut, kan?
+room.27434	Teman Empuk (Kelinci)
+room.27460	Boneka bisa meluluhkan hati\nyang paling dingin. Kelinci\nini imut, kan?
+room.27548	Teman Empuk (Kucing)
+room.27571	Boneka bisa meluluhkan hati\nyang paling dingin. Kucing ini\nimut, kan?
+room.27656	Kaligrafi Dan 1: Harga Miring
+room.27691	Tenangkan pikiran, biarkan\nhati menuntun kuas. Apa kata\ntintanya?\n"Harga Miring"
+room.27789	Kaligrafi Dan 2: Anak Rumahan
+room.27827	Tenangkan pikiran, biarkan\nhati menuntun kuas. Apa kata\ntintanya?\n"Anak Rumahan"
+room.27928	Kaligrafi Dan 3: Suka Bernyanyi
+room.27964	Tenangkan pikiran, biarkan\nhati menuntun kuas. Apa kata\ntintanya?\n"Suka Bernyanyi"
+room.28063	Kaligrafi Dan 4: Malaikat!
+room.28098	Tenangkan pikiran, biarkan\nhati menuntun kuas. Apa kata\ntintanya?\n"Malaikat!"
+room.28196	Kaligrafi Dan 5: Difilmkan
+room.28234	Tenangkan pikiran, biarkan\nhati menuntun kuas. Apa kata\ntintanya?\n"Difilmkan"
+room.28335	Kaligrafi Dan 6: Legenda
+room.28370	Tenangkan pikiran, biarkan\nhati menuntun kuas. Apa kata\ntintanya?\n"Legenda"
+room.28468	Kembar Tamborin
+room.28485	Soal tamborin, dua kepala dan\ndua pasang tangan jauh lebih\nbaik daripada satu.
+room.28586	Ikuti Sang Maestro
+room.28605	Tadinya mau paduan suara, eh,\nmalah jadi solo sang dirigen!
+room.28696	Awas Kena Kipas!
+room.28710	Kalau mau selamat, JANGAN\ncoba-coba mengambil taiyaki di\nmeja itu...
+room.28798	Jiwa Seni (Bagus): Miku
+room.28834	Ayo uji jiwa seni kita! Mirip\nsekali dengan Miku, kan?
+room.28908	Jiwa Seni (Jelek): Miku
+room.28943	Ayo uji jiwa seni kita! Eng...\nagak mirip Miku, kan?
+room.29025	Jiwa Seni (Bagus): Rin
+room.29060	Ayo uji jiwa seni kita! Mirip\nsekali dengan Rin, kan?
+room.29133	Jiwa Seni (Jelek): Rin
+room.29167	Ayo uji jiwa seni kita! Eng...\nagak mirip Rin, kan?
+room.29248	Jiwa Seni (Bagus): Len
+room.29283	Ayo uji jiwa seni kita! Mirip\nsekali dengan Len, kan?
+room.29356	Jiwa Seni (Jelek): Len
+room.29390	Ayo uji jiwa seni kita! Eng...\nagak mirip Len, kan?
+room.29471	Jiwa Seni (Bagus): Luka
+room.29507	Ayo uji jiwa seni kita! Mirip\nsekali dengan Luka, kan?
+room.29581	Jiwa Seni (Jelek): Luka
+room.29616	Ayo uji jiwa seni kita! Eng...\nagak mirip Luka, kan?
+room.29698	Jiwa Seni (Bagus): Kaito
+room.29735	Ayo uji jiwa seni kita! Mirip\nsekali dengan Kaito, kan?
+room.29810	Jiwa Seni (Jelek): Kaito
+room.29846	Ayo uji jiwa seni kita! Eng...\nagak mirip Kaito, kan?
+room.29929	Jiwa Seni (Bagus): Meiko
+room.29966	Ayo uji jiwa seni kita! Mirip\nsekali dengan Meiko, kan?
+room.30041	Jiwa Seni (Jelek): Meiko
+room.30077	Ayo uji jiwa seni kita! Eng...\nagak mirip Meiko, kan?
+room.30160	Selamat Ulang Tahun, Miku!
+room.30181	Ulang tahun Miku tanggal 31\nAgustus! Ayo rayakan dengan\nkue yang indah ini!
+room.30253	Selamat Ulang Tahun, Rin & Len!
+room.30281	Ulang tahun Rin dan Len\ntanggal 27 Desember! Ayo\nrayakan dengan kue yang indah\nini!
+room.30365	Selamat Ulang Tahun, Luka!
+room.30386	Ulang tahun Luka tanggal 30\nJanuari! Ayo rayakan dengan\nkue yang indah ini!
+room.30460	Selamat Ulang Tahun, Kaito!
+room.30482	Ulang tahun Kaito tanggal 17\nFebruari! Ayo rayakan dengan\nkue yang indah ini!
+room.30558	Selamat Ulang Tahun, Meiko!
+room.30580	Ulang tahun Meiko tanggal 5\nNovember! Ayo rayakan dengan\nkue yang indah ini!
+room.30656	Selamat Ulang Tahun Untukmu!
+room.30679	Selamat ulang tahun! Panjang\numur dan bahagia selalu!\nSaatnya berpesta!
+room.30721	Topi Sulap (Bunga)
+room.30741	Apa isi topi sulap ini? Satu,\ndua, tiga...!\nBuket bunga!
+room.30850	Topi Sulap (Hachune Miku)
+room.30875	Apa isi topi sulap ini? Satu,\ndua, tiga...!\nHachune Miku!?
+room.30986	Topi Sulap (Shiteyan'yo)
+room.31010	Apa isi topi sulap ini? Satu,\ndua, tiga...!\nShiteyan'yo!?
+room.31120	Topi Sulap (Larval Rin)
+room.31143	Apa isi topi sulap ini? Satu,\ndua, tiga...!\nLarval Rin!?
+room.31252	Topi Sulap (Pylori Miku)
+room.31276	Apa isi topi sulap ini? Satu,\ndua, tiga...!\nPylori Miku!
+room.31383	Topi Sulap (PyloRin)
+room.31403	Apa isi topi sulap ini? Satu,\ndua, tiga...!\nPyloRin!
+room.31506	Mars Trompet
+room.31520	Tiup trompetnya dengan bangga\ndan berbarislah! Lalu coba\ncapai nada tinggi di akhir.
+room.31600	Balik Okonomiyaki
+room.31621	Saat membalik okonomiyaki,\nkuncinya adalah konsentrasi!\nHop, berhasil!
+room.31714	Balik Panekuk
+room.31731	Saat membalik panekuk,\nkuncinya adalah konsentrasi!\nHop, berhasil!
+room.31820	Balik Telur
+room.31839	Saat membalik telur ceplok,\nkuncinya adalah konsentrasi!\nHop, berhasil!
+room.31927	Okonomiyaki Hilang
+room.31952	Saat membalik okonomiyaki,\nkuncinya adalah konsentrasi!\nLho? Ke mana perginya?
+room.32044	Panekuk Hilang
+room.32065	Saat membalik panekuk,\nkuncinya adalah konsentrasi!\nLho? Ke mana perginya?
+room.32153	Telur Hilang
+room.32176	Saat membalik telur ceplok,\nkuncinya adalah konsentrasi!\nLho? Ke mana perginya?
+room.32263	Pukul baloknya satu per satu\nsampai tinggal kepala Miku!\nSatu, dua, tiga!\nHore!
+room.32359	Daruma Otoshi: Miku (Meleset!)
+room.32389	Usaha bagus dengan balok Miku\nitu. Sayang pukulannya cuma\nkena angin...
+room.32462	Pukul baloknya satu per satu\nsampai tinggal kepala Rin!\nSatu, dua, tiga!\nHore!
+room.32557	Daruma Otoshi: Rin (Meleset!)
+room.32586	Usaha bagus dengan balok Rin\nitu. Sayang pukulannya cuma\nkena angin...
+room.32658	Pukul baloknya satu per satu\nsampai tinggal kepala Len!\nSatu, dua, tiga!\nHore!
+room.32753	Daruma Otoshi: Len (Meleset!)
+room.32782	Usaha bagus dengan balok Len\nitu. Sayang pukulannya cuma\nkena angin...
+room.32854	Pukul baloknya satu per satu\nsampai tinggal kepala Luka!\nSatu, dua, tiga!\nHore!
+room.32950	Daruma Otoshi: Luka (Meleset!)
+room.32980	Usaha bagus dengan balok Luka\nitu. Sayang pukulannya cuma\nkena angin...
+room.33053	Pukul baloknya satu per satu\nsampai tinggal kepala Kaito!\nSatu, dua, tiga!\nHore!
+room.33150	Daruma Otoshi: Kaito (Meleset!)
+room.33181	Usaha bagus dengan balok Kaito\nitu. Sayang pukulannya cuma\nkena angin...
+room.33255	Pukul baloknya satu per satu\nsampai tinggal kepala Meiko!\nSatu, dua, tiga!\nHore!
+room.33352	Daruma Otoshi: Meiko (Meleset!)
+room.33383	Usaha bagus dengan balok Meiko\nitu. Sayang pukulannya cuma\nkena angin...
+room.33457	Tantangan Dart
+room.33472	Bidik baik-baik sebelum\nmelempar... Tepat sasaran! 393\npoin!
+room.33573	Tantangan Dart (Meleset)
+room.33599	Bidik baik-baik sebelum\nmelempar... Ups! Semoga lain\nkali lebih mujur.
+room.33701	Ucapkan Harapan!
+room.33714	Ucapkan harapan, lalu lempar\nkoin ke kotak. Akankah\nterkabul?
+room.33786	Ucapkan Harapan! (Royal)
+room.33813	Lempar SETUMPUK koin ke kotak\ndan ucapkan harapan! Pasti\nterkabul! Iya, kan?
+room.33908	Flamenco
+room.33917	Lepaskan dirimu dan menarilah\nflamenco! Akhiri dengan seruan\n"¡Olé!" yang lantang.
+room.34004	Flamenco (Mawar Jatuh)
+room.34028	Lepaskan dirimu dan menarilah\nflamenco! Sayang mawarnya tak\nsanggup mengimbangi.
+room.34124	Masakan Rumah (Nasi Goreng)
+room.34155	Hari ini nasi goreng daun\nbawang! Bahan rahasianya?\nCinta! Wah, kelihatannya enak!
+room.34241	Masakan Rumah (Bolu Gulung)
+room.34272	Hidangan penutup: bolu gulung\nbuah! Bahan rahasianya? Cinta!\nWah, kelihatannya enak!
+room.34354	Masakan Rumah (Puding)
+room.34388	Hidangan penutup: puding à la\nmode! Bahan rahasianya? Cinta!\nWah, kelihatannya enak!
+room.34471	Onigiri Segar (Salmon)
+room.34494	Nasi terbaik menghasilkan\nonigiri terbaik. Yang isi\nsalmon ini baru dibuat, khusus\nuntukmu!
+room.34588	Onigiri Segar (Yukari)
+room.34611	Nasi terbaik menghasilkan\nonigiri terbaik. Yang rasa\nshiso merah ini baru dibuat,\nkhusus untukmu!
+room.34714	Onigiri Segar (Takana)
+room.34737	Nasi terbaik menghasilkan\nonigiri terbaik. Yang isi sawi\nasin ini baru dibuat, khusus\nuntukmu!
+room.34845	Rajutan Tangan (Syal)
+room.34862	Dirajut khusus untukmu: syal\nbaru! Semoga kamu suka!
+room.34946	Rajutan Tangan (Sarung Tangan)
+room.34964	Dirajut khusus untukmu:\nsepasang sarung tangan! Semoga\nkamu suka!
+room.35059	Rajutan Tangan (Topi)
+room.35079	Dirajut khusus untukmu: topi\nwol! Semoga kamu suka!
+room.35166	Ayo juggling! Satu dilempar\ntinggi, lalu... tangkapan\nbagus!
+room.35234	Bola Juggling (Ups!)
+room.35262	Ayo juggling! Satu dilempar\ntinggi, lalu... aduh, gagal\ntotal!
+room.35333	Menyusun Balok
+room.35354	Jangan sampai baloknya roboh!\nLihat, jerapahnya keren!
+room.35434	Menyusun Balok (Roboh)
+room.35462	Jangan sampai baloknya roboh!\nYah... tamat, deh.
+room.35538	Jus Berdua
+room.35552	Hei... anu... mau minum jus\nini berdua? Mmm! Enak, kan?
+room.35614	Bakpao Panas
+room.35628	Bakpao yang baru dikukus ini\npanas sekali! Mau bagi dua?
+room.35715	Waktunya Takoyaki
+room.35729	Disuapi takoyaki rasanya\nmenghangatkan badan dan hati.
+room.35801	Raja Panggang
+room.35819	Serahkan urusan panggang\npadaku! Ini bagianmu, langsung\ndari sang raja panggang.
+room.35900	Drumnya, Tolong!
+room.35918	Simbal harus berbunyi di saat\nyang tepat, jadi jangan\nbermalas-malasan main drumnya!
+room.36002	Batu, Gunting, BUK!
+room.36014	Suit dulu. Yang menang memukul\ndengan palu mainan sebelum\nlawannya sempat pakai helm!
+room.36154	Soba Sepuasnya
+room.36177	Makan soba sepuasnya, asyik!\nTapi ambil secukupnya yang\nbisa kamu habiskan, ya!
+room.36309	Jam Session
+room.36321	Seluruh anggota band berkumpul\nuntuk nge-rock, lengkap dengan\npose keren!
+room.36388	Kuis Musik 01
+room.36401	Waktunya kuis!\nSoal tentang dinamika!\nTahu jawabannya?
+room.36486	Kuis Musik 02
+room.36499	Waktunya kuis!\nSoal tentang menjumlah not!\nTahu jawabannya?
+room.36588	Kuis Musik 03
+room.36601	Waktunya kuis!\nSoal tentang tanda kunci!\nTahu jawabannya?
+room.36675	Kuis Musik 04
+room.36688	Waktunya kuis!\nSoal tentang tangga nada!\nTahu jawabannya?
+room.36771	Kuis Musik 05
+room.36784	Waktunya kuis!\nSoal tentang ulang tahun\nkarakter!\nTahu jawabannya?
+room.36872	Kuis Musik 06
+room.36885	Waktunya kuis!\nSoal tentang tinggi badan\nkarakter!\nTahu jawabannya?
+room.36970	Kuis Musik 07
+room.36983	Waktunya kuis!\nSoal tentang tempo favorit\nkarakter!\nTahu jawabannya?
+room.37084	Kuis Musik 08
+room.37097	Waktunya kuis!\nBenda apakah siluet ini?\nTahu jawabannya?
+room.37181	Kuis Musik 09
+room.37194	Kuis Musik 10
+room.37207	Kuis Musik 11
+room.37220	Kuis Musik 12
+room.37233	Waktunya kuis!\nSoal tentang harga barang\ndalam Diva Points!\nTahu jawabannya?
+room.37327	Kuis Musik 13
+room.37340	Kuis Musik 14
+room.37353	Kuis Musik 15
+room.37366	Pemandu Sorak
+room.37385	Ambil pom-pom dan beri\nsemangat! Berteriaklah lantang\ndan menarilah dengan bangga!
+room.37469	Sahabat Samba
+room.37482	Bergeraklah mengikuti irama\nyang asyik dan biarkan drumnya\nmembawamu!
+room.37566	Topi Sulap (Tako Luka)
+room.37588	Apa isi topi sulap ini? Satu,\ndua, tiga...!\nTako Luka!

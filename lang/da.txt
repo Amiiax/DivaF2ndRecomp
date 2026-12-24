@@ -2089,7 +2089,6 @@ name	Dansk
 70030040	
 70030052	figuren.
 70030070	
-80000025	Figur
 80000100	Tag af
 90000000	Klar sangen én gang.
 90000003	Klar sangen 5 gange.
@@ -2263,6 +2262,36 @@ name	Dansk
 90000433	(i alt).
 90000435	Combo på 860 noder i sangen
 90000436	(i alt).
+80000001	Cyberpod (Miku)
+80000002	Cyberpod (Rin)
+80000003	Cyberpod (Len)
+80000004	Cyberpod (Luka)
+80000005	Cyberpod (Meiko)
+80000006	Cyberpod (Kaito)
+80000007	Hængende haver
+80000008	Sidste skoleår
+80000009	Pigeværelse
+80000010	Blåt slot
+80000011	Under kirsebærtræerne
+80000012	Sommerstrand
+80000013	Karmosinrøde dage
+80000014	Julefest
+80000015	Slik eller ballade
+80000016	Klassisk café
+80000018	Asiatisk
+80000019	Bjælkehytte
+80000020	Gotisk
+80000021	Skovstil
+80000022	Naturlig
+80000023	Minimalistisk
+80000024	Legetøjsfabrik
+80000025	Figurer
+80000026	Killingeværelse
+80000027	39.000 mil
+80000028	Trætophus
+80000029	Natklub
+80000030	Musikalske ruiner
+80000031	Det gamle Japan
 menu.Display	Billede
 menu.Game	Spil
 menu.Controls	Styring
@@ -2434,3 +2463,520 @@ button.NAME	NAVN
 button.DIFF	NIVEAU
 button.CLEARS	KLARET
 button.Favorites	Favoritter
+room.18032	Cyberpod (Miku)
+room.18090	Cyberpod (Rin)
+room.18147	Cyberpod (Len)
+room.18204	Cyberpod (Luka)
+room.18262	Cyberpod (Kaito)
+room.18321	Cyberpod (Meiko)
+room.18380	Under kirsebærtræerne
+room.18439	Sommerstrand
+room.18494	Karmosinrøde dage
+room.18549	Slik eller ballade
+room.18606	Julefest
+room.18664	Pigeværelse
+room.18718	Hængende haver
+room.18776	Klassisk café
+room.18831	Sidste skoleår
+room.18885	Blåt slot
+room.18993	Killingeværelse
+room.19046	Det gamle Japan
+room.19106	Natklub
+room.19158	39.000 mil
+room.19215	Trætophus
+room.19267	Musikalske ruiner
+room.19323	Asiatisk
+room.19329	Naturlig
+room.19337	Minimalistisk
+room.19348	Bjælkehytte
+room.19358	Gotisk
+room.19365	Skovstil
+room.19374	Legetøjsfabrik
+room.19386	Figurer
+room.19396	Jukeboks
+room.19404	Project DIVA-spillemaskine
+room.19432	Banner: Hatsune Miku
+room.19452	Banner: Kagamine Rin
+room.19472	Banner: Kagamine Len
+room.19492	Banner: Megurine Luka
+room.19513	Banner: Meiko
+room.19526	Banner: Kaito
+room.19539	Banner: Hachune Miku
+room.19559	Banner: Shiteyan'yo
+room.19578	Banner: Tako Luka
+room.19595	Banner: Larval Rin
+room.19613	Rød itasha
+room.19624	Lilla itasha
+room.19638	Minitromle
+room.19655	Tunpude
+room.19672	Kørende Hachune Miku
+room.19692	Hvid guitar
+room.19705	Keyboard
+room.19714	Mikrofon
+room.19725	Højttalere
+room.19734	Prydplante
+room.19751	Totempæl
+room.19762	Badebold
+room.19773	Offerkiste
+room.19787	Gylden rustning
+room.19806	Sølvrustning
+room.19827	Daruma otoshi: Miku
+room.19848	Daruma otoshi: Rin
+room.19868	Daruma otoshi: Len
+room.19888	Daruma otoshi: Luka
+room.19909	Daruma otoshi: Kaito
+room.19931	Daruma otoshi: Meiko
+room.19953	Dartskive
+room.19963	Æbletræ
+room.19974	Lilletromme
+room.19985	Congas
+room.19997	Blæksprutte i krukke
+room.20009	Træbænk
+room.20022	Tanabata-pynt
+room.20040	Kaito-snemand
+room.20054	Køleskab
+room.20067	Vaskemaskine
+room.20083	Kasse porrer
+room.20096	Teleskop
+room.20106	Basketkurv
+room.20122	Gyngehest
+room.20136	Ventilator
+room.20149	Kaktus
+room.20156	Guitarforstærker
+room.20167	Cykel
+room.20175	Sort guitar
+room.20188	Elbas
+room.20200	Graphy Collection-figur
+room.20226	Miku-reklamefigur
+room.20245	Miku-nodebogsfigur
+room.20269	Vækkeur
+room.20281	Minutur
+room.20295	Mini-tv
+room.20303	Galleribog
+room.20320	Figur: Miku
+room.20334	Figur: Rin
+room.20347	Figur: Len
+room.20360	Figur: Luka
+room.20374	Figur: Kaito
+room.20389	Figur: Meiko
+room.20404	Porrealarm!
+room.20417	Rins og Lens ketsjere
+room.20435	Legetøjsfiskestang
+room.20451	Ismaskine
+room.20469	Vaffel med 10 kugler
+room.20493	Sakesæt
+room.20502	Babusjkadukker
+room.20524	Filtdukke: Hachune Miku
+room.20547	Filtdukke: Tako Luka
+room.20567	Filtdukke: Shiteyan'yo
+room.20589	Filtdukke: Larval Rin
+room.20610	Filtdukke: Pylori Miku
+room.20632	Filtdukke: PyloRin
+room.20650	Spejlreflekskamera
+room.20661	Håndholdt konsol
+room.20683	Blandede kager
+room.20699	Testel
+room.20707	Gryderet med skaldyr
+room.20720	Spådomsæske
+room.20732	Halloweengræskar
+room.20747	Julestrømpe
+room.20766	Grøn blomstervase
+room.20784	Gul blomstervase
+room.20803	Lyserød blomstervase
+room.20820	Fiskeglas (rød fisk)
+room.20840	Fiskeglas (sort fisk)
+room.20862	Fiskeglas (hvid fisk)
+room.20884	Høj hat
+room.20893	Stegeplade
+room.20903	Næste generations konsol
+room.20925	Trompet
+room.20933	Pomponer
+room.20942	Quizskilte
+room.20961	Endeløs soba
+room.20978	Porresværd
+room.20988	Hina-dukker Rin og Len
+room.21009	Metronom
+room.21019	Mikroovn
+room.21029	Sort telefon
+room.21045	Bonsai
+room.21057	Xylofon
+room.21067	Pianica
+room.21075	Garnnøgler
+room.21089	Mixerpult
+room.21102	Kompas
+room.21110	Glaslygte
+room.21124	Gammel radio
+room.21141	Tsukimi-boller
+room.21159	Legetøjshammer
+room.21250	Figur: Mikudayo
+room.21268	Opslagstavle
+room.21278	Digitalt skilt
+room.21291	Hængende pander
+room.21304	Miku-vejrdukke
+room.21322	Omvendt vejrdukke
+room.21343	Kukur
+room.21356	Hjortehoved
+room.21374	Bjørnehoved
+room.21392	Figurkrans
+room.21409	Højttaler
+room.21417	Skattekort
+room.21430	Kattelegetøj
+room.21439	Klistermærke: Miku
+room.21450	Klistermærke: Rin
+room.21460	Klistermærke: Len
+room.21470	Klistermærke: Luka
+room.21481	Klistermærke: Kaito
+room.21493	Klistermærke: Meiko
+room.21505	"Kosmisk diva"
+room.21519	"99 procent Rin"
+room.21536	"Len-timental"
+room.21560	"Sproglæreren"
+room.21585	"Lidt bedugget"
+room.21601	"Is V3"
+room.21616	"Skør skaber"
+room.21632	"En rigtig engel dayo"
+room.21652	"Regel 1: vær sød"
+room.21681	"Vores 39. årsmøde"
+room.21707	Plakat: Miku
+room.21719	Plakat: Rin
+room.21730	Plakat: Len
+room.21741	Plakat: Luka
+room.21753	Plakat: Kaito
+room.21766	Plakat: Meiko
+room.21779	Premiumplakat: Miku
+room.21800	Premiumplakat: Rin
+room.21819	Premiumplakat: Len
+room.21838	Premiumplakat: Luka
+room.21858	Premiumplakat: Kaito
+room.21879	Premiumplakat: Meiko
+room.21900	Magical Mirai-plakat 01
+room.21924	Magical Mirai-plakat 02
+room.21948	Sang til sommerhimlen
+room.21978	KARENT-plakat
+room.21992	"Gæstfrihed"
+room.22006	Grøntsagsjuice
+room.22022	Mælk
+room.22027	Sodavand med is
+room.22038	Appelsinjuice
+room.22051	Iskaffe
+room.22063	Melonsodavand
+room.22074	Taiyaki
+room.22082	Macarons
+room.22091	Småkager
+room.22099	Donuts
+room.22106	Tunsushi
+room.22117	Omurice
+room.22129	Lagkage (spilleren)
+room.22152	Lagkage (Miku)
+room.22173	Lagkage (Rin og Len)
+room.22199	Lagkage (Luka)
+room.22220	Lagkage (Kaito)
+room.22242	Lagkage (Meiko)
+room.22264	Sangbog
+room.22274	Rund vifte
+room.22283	Solsikker
+room.22294	Tulipaner
+room.22301	Margueritter
+room.22309	Bamse
+room.22322	Tøjkanin
+room.22337	Tøjkat
+room.22349	Papirvifte
+room.22359	Trold i en æske
+room.22375	Maracas
+room.22383	Tamburin
+room.22394	Kalligrafipapir
+room.22412	Skitsebog
+room.22423	Risballe
+room.22436	Dampede kødboller
+room.22446	Takoyaki
+room.22455	Slush ice
+room.22466	Pizza
+room.22472	Spaghetti
+room.22482	Hamburger
+room.22492	Vandbakkelsetårn
+room.22509	Honningkagehus
+room.22527	Kylling- og porrespyd
+room.22549	Appelsingelé
+room.22562	Bananmuffin
+room.22576	Tuncarpaccio
+room.22591	Isbæger
+room.22605	Likørchokolader
+room.22624	En rose
+room.22636	Køkkengrej
+room.22645	Strikkesæt
+room.22658	Jongleringsbolde
+room.22676	Byggeklodser
+room.22692	Kulgrill
+room.22707	Fingrene på tangenterne
+room.22728	Tangenterne tiggede om at\nblive spillet på, og det blev\nde! Søde melodier overalt!
+room.22834	Episk guitarsolo
+room.22851	Hvem elsker ikke en god\nguitarsolo? Al den øvelse har\nvirkelig båret frugt!
+room.22933	Grønne fingre
+room.22945	Snak med dine planter, når du\nvander dem. Måske vokser de\ndig over hovedet!
+room.23029	Rustningsduel (guld)
+room.23054	Rustningen skaber krigeren.\nGyldne rustning, gør dig klar\ntil ægte kampgejst!
+room.23147	Rustningsduel (sølv)
+room.23174	Rustningen skaber krigeren.\nSølvrustning, gør dig klar til\nægte kampgejst!
+room.23269	Sikke en duft! (grøn vase)
+room.23301	Blomsterduft er så\nafslappende! Hvad mon de her\nsmukke blå blomster dufter af?
+room.23384	Sikke en duft! (gul vase)
+room.23417	Blomsterduft er så\nafslappende! Hvad mon de her\nsmukke gule blomster dufter\naf?
+room.23502	Sikke en duft! (lyserød vase)
+room.23533	Blomsterduft er så\nafslappende! Hvad mon de her\nsmukke lyserøde blomster\ndufter af?
+room.23616	Hej, guldfisk! (rød)
+room.23646	Så skal vi møde vores nye røde\nguldfisk. Den ser ud til at\nvinke med finnerne.
+room.23732	Hej, guldfisk! (sort)
+room.23764	Så skal vi møde vores nye\nsorte guldfisk. Den ser ud til\nat vinke med finnerne.
+room.23853	Hej, guldfisk! (hvid)
+room.23885	Så skal vi møde vores nye\nhvide guldfisk. Den ser ud til\nat vinke med finnerne.
+room.23973	Miku tæt på
+room.24002	Figuren af Miku er på plads,\nså nu skal den ses godt efter.
+room.24070	Rin tæt på
+room.24098	Figuren af Rin er på plads, så\nnu skal den ses godt efter.
+room.24164	Len tæt på
+room.24192	Figuren af Len er på plads, så\nnu skal den ses godt efter.
+room.24258	Luka tæt på
+room.24287	Figuren af Luka er på plads,\nså nu skal den ses godt efter.
+room.24354	Kaito tæt på
+room.24384	Figuren af Kaito er på plads,\nså nu skal den ses godt efter.
+room.24452	Meiko tæt på
+room.24482	Figuren af Meiko er på plads,\nså nu skal den ses godt efter.
+room.24550	Dagens lykke: ELENDIG!
+room.24582	Dagens lykke: ELENDIG! Nå, det\nkan kun gå fremad herfra. Held\nog lykke!
+room.24663	Dagens lykke: NOGENLUNDE
+room.24697	Dagens lykke: NOGENLUNDE!\nMåske bliver det bedre senere\npå dagen.
+room.24777	Dagens lykke: FANTASTISK!
+room.24810	Dagens lykke: FANTASTISK!\nTillykke, du har en skøn dag\nforan dig!
+room.24900	Åben scene
+room.24909	Til en god koncert vil ingen\nopgive pladsen midt på scenen!
+room.24982	Bare én porre til!
+room.25000	Stik så mange porrer i, du\nkan, men hopper dukken ud, har\ndu tabt! Hvem har heldet med\nsig?
+room.25109	Hvem får hvilket stykke?
+room.25131	"Okker gokker... ups!" Vi\nvalgte den samme kage! Lad os\nprøve igen...
+room.25216	Kamp uden nåde
+room.25249	Hvis du sænker paraderne et\nsekund, når vi spiller, så\nbliver du smadret!
+room.25346	High noon
+room.25356	Som to revolvermænd i Det\nVilde Vesten: man skal trække\nmed stil!
+room.25450	Nå, hvordan smager det?
+room.25470	Den her sorte te er lavet på\nde fineste teblade. Hvad siger\nI til den?
+room.25549	Sig "appelsiiin"!
+room.25576	Så er det fototid! Kom nu, du\nskal løbe hurtigere end det!
+room.25637	Nej, lad mig!
+room.25655	Der er altid en, der tager\nstyringen over gryden og øser\nop til alle.
+room.25750	Vilde maracas
+room.25765	Når rytmen kører, så ryst\nmaracasserne, alt hvad du kan,\nog stop endelig ikke!
+room.25847	Hoved eller hale?
+room.25863	Starter man med hovedet eller\nhalen, når man spiser taiyaki?\nEt lækkert dilemma!
+room.25958	Sushi uden pause
+room.25973	Sushi er godt, men husk at\nspise langsomt. Den løber\ningen vegne.
+room.26070	Viftetræning
+room.26087	Med sådan en vifte må man bare\nblive ved med at vifte. Vift,\nvift, vift!
+room.26175	Sig "aaah"!
+room.26186	Omurice smager endnu bedre,\nnår man deler den med en, man\nkan lide. Sig "aaah"!
+room.26280	Katten i æsken
+room.26295	Hvad er der i æsken? Nej, en\nhvid killing! Den er sød, men\nsikke en overraskelse!
+room.26390	Det gjorde godt! (juice)
+room.26425	Et forfriskende glas\nappelsinjuice kan altid få\nsmilet frem.
+room.26497	Det gjorde godt! (iskaffe)
+room.26531	Et forfriskende glas iskaffe\nkan altid få smilet frem.
+room.26602	Det gjorde godt! (melonsodavand)
+room.26635	Et forfriskende glas\nmelonsodavand kan altid få\nsmilet frem.
+room.26704	Hyggetid (macarons)
+room.26726	Nogle gange har man brug for\nnoget sødt som en macaron for\nat slappe af.
+room.26805	Hyggetid (småkager)
+room.26826	Nogle gange har man brug for\nnoget sødt som en småkage for\nat slappe af.
+room.26904	Hyggetid (donuts)
+room.26924	Nogle gange har man brug for\nnoget sødt som en donut for at\nslappe af.
+room.27001	Sig det med blomster (solsikker)
+room.27034	En buket får altid folk til at\nsmile! Solsikker står for\nbeundring.
+room.27113	Sig det med blomster (tulipaner)
+room.27142	En buket får altid folk til at\nsmile! Tulipaner står for\nmedfølelse.
+room.27219	Sig det med blomster (margueritter)
+room.27249	En buket får altid folk til at\nsmile! Margueritter står for\noprigtighed.
+room.27325	Min bløde ven (bjørn)
+room.27349	Et tøjdyr kan smelte det\nkoldeste hjerte. Er den her\nbamse ikke sød?
+room.27434	Min bløde ven (kanin)
+room.27460	Et tøjdyr kan smelte det\nkoldeste hjerte. Er den her\nkanin ikke sød?
+room.27548	Min bløde ven (kat)
+room.27571	Et tøjdyr kan smelte det\nkoldeste hjerte. Er den her\nkat ikke sød?
+room.27656	Kalligrafi, 1. dan: Godt køb
+room.27691	Fald til ro, og lad hjertet\nføre penslen. Hvad mon blækket\nsiger?\n"Godt køb"
+room.27789	Kalligrafi, 2. dan: Hjemmefødning
+room.27827	Fald til ro, og lad hjertet\nføre penslen. Hvad mon blækket\nsiger?\n"Hjemmefødning"
+room.27928	Kalligrafi, 3. dan: Elsker sang
+room.27964	Fald til ro, og lad hjertet\nføre penslen. Hvad mon blækket\nsiger?\n"Elsker sang"
+room.28063	Kalligrafi, 4. dan: En engel!
+room.28098	Fald til ro, og lad hjertet\nføre penslen. Hvad mon blækket\nsiger?\n"En engel!"
+room.28196	Kalligrafi, 5. dan: Filmatiseret
+room.28234	Fald til ro, og lad hjertet\nføre penslen. Hvad mon blækket\nsiger?\n"Filmatiseret"
+room.28335	Kalligrafi, 6. dan: Legende
+room.28370	Fald til ro, og lad hjertet\nføre penslen. Hvad mon blækket\nsiger?\n"Legende"
+room.28468	Tamburintvillinger
+room.28485	Når det gælder tamburin, er to\nhoveder og to par hænder meget\nbedre end ét.
+room.28586	Følg maestroen
+room.28605	Det skulle have været et kor,\nmen det blev til en solo af\ndirigenten!
+room.28696	Frygt viften!
+room.28710	Hvis du ved, hvad der er bedst\nfor dig, så snup IKKE den\ntaiyaki fra bordet...
+room.28798	Kunstnerisk (flot): Miku
+room.28834	Lad os teste vores\nkunstneriske sans! Ligner det\nikke Miku på en prik?
+room.28908	Kunstnerisk (av): Miku
+room.28943	Lad os teste vores\nkunstneriske sans! Øh... det\nligner da Miku lidt, ikke?
+room.29025	Kunstnerisk (flot): Rin
+room.29060	Lad os teste vores\nkunstneriske sans! Ligner det\nikke Rin på en prik?
+room.29133	Kunstnerisk (av): Rin
+room.29167	Lad os teste vores\nkunstneriske sans! Øh... det\nligner da Rin lidt, ikke?
+room.29248	Kunstnerisk (flot): Len
+room.29283	Lad os teste vores\nkunstneriske sans! Ligner det\nikke Len på en prik?
+room.29356	Kunstnerisk (av): Len
+room.29390	Lad os teste vores\nkunstneriske sans! Øh... det\nligner da Len lidt, ikke?
+room.29471	Kunstnerisk (flot): Luka
+room.29507	Lad os teste vores\nkunstneriske sans! Ligner det\nikke Luka på en prik?
+room.29581	Kunstnerisk (av): Luka
+room.29616	Lad os teste vores\nkunstneriske sans! Øh... det\nligner da Luka lidt, ikke?
+room.29698	Kunstnerisk (flot): Kaito
+room.29735	Lad os teste vores\nkunstneriske sans! Ligner det\nikke Kaito på en prik?
+room.29810	Kunstnerisk (av): Kaito
+room.29846	Lad os teste vores\nkunstneriske sans! Øh... det\nligner da Kaito lidt, ikke?
+room.29929	Kunstnerisk (flot): Meiko
+room.29966	Lad os teste vores\nkunstneriske sans! Ligner det\nikke Meiko på en prik?
+room.30041	Kunstnerisk (av): Meiko
+room.30077	Lad os teste vores\nkunstneriske sans! Øh... det\nligner da Meiko lidt, ikke?
+room.30160	Tillykke med fødselsdagen, Miku!
+room.30181	Miku har fødselsdag den 31.\naugust! Lad os fejre det med\ndenne flotte lagkage!
+room.30253	Tillykke, Rin og Len!
+room.30281	Rin og Len har fødselsdag den\n27. december! Lad os fejre det\nmed denne flotte lagkage!
+room.30365	Tillykke med fødselsdagen, Luka!
+room.30386	Luka har fødselsdag den 30.\njanuar! Lad os fejre det med\ndenne flotte lagkage!
+room.30460	Tillykke med fødselsdagen, Kaito!
+room.30482	Kaito har fødselsdag den 17.\nfebruar! Lad os fejre det med\ndenne flotte lagkage!
+room.30558	Tillykke med fødselsdagen, Meiko!
+room.30580	Meiko har fødselsdag den 5.\nnovember! Lad os fejre det med\ndenne flotte lagkage!
+room.30656	Tillykke med fødselsdagen!
+room.30679	Hjertelig tillykke med\nfødselsdagen! Så skal der\nfestes!
+room.30721	Tryllehat (blomster)
+room.30741	Hvad gemmer der sig i\ntryllehatten? En, to, tre...!\nEn buket blomster!
+room.30850	Tryllehat (Hachune Miku)
+room.30875	Hvad gemmer der sig i\ntryllehatten? En, to, tre...!\nEn Hachune Miku!?
+room.30986	Tryllehat (Shiteyan'yo)
+room.31010	Hvad gemmer der sig i\ntryllehatten? En, to, tre...!\nEn Shiteyan'yo!?
+room.31120	Tryllehat (Larval Rin)
+room.31143	Hvad gemmer der sig i\ntryllehatten? En, to, tre...!\nEn Larval Rin!?
+room.31252	Tryllehat (Pylori Miku)
+room.31276	Hvad gemmer der sig i\ntryllehatten? En, to, tre...!\nEn Pylori Miku!
+room.31383	Tryllehat (PyloRin)
+room.31403	Hvad gemmer der sig i\ntryllehatten? En, to, tre...!\nEn PyloRin!
+room.31506	Trompetmarch
+room.31520	Blæs stolt i trompeten, og\nmarch! Og prøv at ramme den\nhøje tone til sidst.
+room.31600	Vend okonomiyaki
+room.31621	Det kræver koncentration at\nvende en okonomiyaki!\nOg hop, godt klaret!
+room.31714	Vend pandekagen
+room.31731	Det kræver koncentration at\nvende en pandekage!\nOg hop, godt klaret!
+room.31820	Vend spejlægget
+room.31839	Det kræver koncentration at\nvende et spejlæg!\nOg hop, godt klaret!
+room.31927	Okonomiyaki røg
+room.31952	Det kræver koncentration at\nvende en okonomiyaki!\nHvad? Hvor blev det af?
+room.32044	Pandekagen røg
+room.32065	Det kræver koncentration at\nvende en pandekage!\nHvad? Hvor blev det af?
+room.32153	Spejlægget røg
+room.32176	Det kræver koncentration at\nvende et spejlæg!\nHvad? Hvor blev det af?
+room.32263	Slå klodserne ud én ad gangen,\ntil kun hovedet af Miku er\ntilbage! En, to, tre!\nJuhu!
+room.32359	Daruma otoshi: Miku (forbi!)
+room.32389	Godt forsøgt med klodserne af\nMiku. Ærgerligt, at slaget\nramte ved siden af...
+room.32462	Slå klodserne ud én ad gangen,\ntil kun hovedet af Rin er\ntilbage! En, to, tre!\nJuhu!
+room.32557	Daruma otoshi: Rin (forbi!)
+room.32586	Godt forsøgt med klodserne af\nRin. Ærgerligt, at slaget\nramte ved siden af...
+room.32658	Slå klodserne ud én ad gangen,\ntil kun hovedet af Len er\ntilbage! En, to, tre!\nJuhu!
+room.32753	Daruma otoshi: Len (forbi!)
+room.32782	Godt forsøgt med klodserne af\nLen. Ærgerligt, at slaget\nramte ved siden af...
+room.32854	Slå klodserne ud én ad gangen,\ntil kun hovedet af Luka er\ntilbage! En, to, tre!\nJuhu!
+room.32950	Daruma otoshi: Luka (forbi!)
+room.32980	Godt forsøgt med klodserne af\nLuka. Ærgerligt, at slaget\nramte ved siden af...
+room.33053	Slå klodserne ud én ad gangen,\ntil kun hovedet af Kaito er\ntilbage! En, to, tre!\nJuhu!
+room.33150	Daruma otoshi: Kaito (forbi!)
+room.33181	Godt forsøgt med klodserne af\nKaito. Ærgerligt, at slaget\nramte ved siden af...
+room.33255	Slå klodserne ud én ad gangen,\ntil kun hovedet af Meiko er\ntilbage! En, to, tre!\nJuhu!
+room.33352	Daruma otoshi: Meiko (forbi!)
+room.33383	Godt forsøgt med klodserne af\nMeiko. Ærgerligt, at slaget\nramte ved siden af...
+room.33457	Dartudfordring
+room.33472	Sigt godt, før du kaster...\nLige i plet! 393 point!
+room.33573	Dartudfordring (forbi)
+room.33599	Sigt godt, før du kaster...\nUps! Bedre held næste gang.
+room.33701	Ønsk dig noget!
+room.33714	Ønsk dig noget, og kast en\nmønt i kisten. Mon ønsket går\ni opfyldelse?
+room.33786	Ønsk dig noget! (gavmild)
+room.33813	Kast en KÆMPE bunke mønter i\nkisten, og ønsk dig noget! Det\nmå da gå i opfyldelse! Ikke?
+room.33908	Flamenco
+room.33917	Giv den gas, og dans flamenco!\nOg slut af med et stort\n"¡Olé!".
+room.34004	Flamenco (tabt rose)
+room.34028	Giv den gas, og dans flamenco!\nRosen kunne bare ikke følge\nmed.
+room.34124	Hjemmelavet (stegte ris)
+room.34155	Den står på stegte ris med\nporrer! Den hemmelige\ningrediens? Kærlighed! Mums,\ndet ser godt ud!
+room.34241	Hjemmelavet (roulade)
+room.34272	Desserten er roulade med bær!\nDen hemmelige ingrediens?\nKærlighed! Mums, det ser godt\nud!
+room.34354	Hjemmelavet (budding)
+room.34388	Desserten er budding à la\nmode! Den hemmelige\ningrediens? Kærlighed! Mums,\ndet ser godt ud!
+room.34471	Friske onigiri (laks)
+room.34494	De bedste ris giver de bedste\nonigiri. Den her med laks er\nhelt frisk og kun til dig!
+room.34588	Friske onigiri (yukari)
+room.34611	De bedste ris giver de bedste\nonigiri. Den her med rød shiso\ner helt frisk og kun til dig!
+room.34714	Friske onigiri (takana)
+room.34737	De bedste ris giver de bedste\nonigiri. Den her med syltede\ngrøntsager er helt frisk og\nkun til dig!
+room.34845	Hjemmestrik (halstørklæde)
+room.34862	Strikket særligt til dig: et\nnyt halstørklæde! Håber, du\nkan lide det!
+room.34946	Hjemmestrik (handsker)
+room.34964	Strikket særligt til dig: et\npar handsker! Håber, du kan\nlide det!
+room.35059	Hjemmestrik (hue)
+room.35079	Strikket særligt til dig: en\nuldhue! Håber, du kan lide\ndet!
+room.35166	Lad os jonglere! Kast en højt\nop og... flot grebet!
+room.35234	Jongleringsbolde (ups!)
+room.35262	Lad os jonglere! Kast en højt\nop og... åh nej, en fiasko!
+room.35333	Byg med klodser
+room.35354	Lad ikke klodserne vælte! Se\nlige den seje giraf!
+room.35434	Byg med klodser (væltet)
+room.35462	Lad ikke klodserne vælte!\nNå... det var så det.
+room.35538	Juice for to
+room.35552	Hey... øh... skal vi dele den\nher juice? Mmm! Den er god,\nhva'?
+room.35614	Rygende varme boller
+room.35628	De her kødboller er nydampede\nog brandvarme! Skal vi dele\nen?
+room.35715	Takoyakitid
+room.35729	At blive madet med takoyaki\nvarmer både krop og sjæl.
+room.35801	Grillens herre
+room.35819	Overlad grillen til mig! Her\ner din del, serveret af\ngrillens herre.
+room.35900	Trommehvirvel, tak!
+room.35918	Bækkenerne skal ramme helt\npræcist, så slap ikke af på\ntrommen!
+room.36002	Sten, saks, BONK!
+room.36014	Først sten, saks, papir.\nVinderen slår med\nlegetøjshammeren, før den\nanden når at få hjelm på!
+room.36154	Soba, til du revner
+room.36177	Al den soba, du kan spise,\nherligt! Men tag kun det, du\nfaktisk kan spise!
+room.36309	Jamsession
+room.36321	Hele bandet er samlet for at\nrocke igennem med seje poser\nog det hele!
+room.36388	Musikquiz 01
+room.36401	Så er det quiztid!\nEt spørgsmål om dynamik!\nKender du svaret?
+room.36486	Musikquiz 02
+room.36499	Så er det quiztid!\nEt spørgsmål om at lægge noder\nsammen!\nKender du svaret?
+room.36588	Musikquiz 03
+room.36601	Så er det quiztid!\nEt spørgsmål om nøgler!\nKender du svaret?
+room.36675	Musikquiz 04
+room.36688	Så er det quiztid!\nEt spørgsmål om skalaer!\nKender du svaret?
+room.36771	Musikquiz 05
+room.36784	Så er det quiztid!\nEt spørgsmål om figurernes\nfødselsdage!\nKender du svaret?
+room.36872	Musikquiz 06
+room.36885	Så er det quiztid!\nEt spørgsmål om figurernes\nhøjde!\nKender du svaret?
+room.36970	Musikquiz 07
+room.36983	Så er det quiztid!\nEt spørgsmål om figurernes\nyndlingstempo!\nKender du svaret?
+room.37084	Musikquiz 08
+room.37097	Så er det quiztid!\nHvilken ting er den her\nsilhuet?\nKender du svaret?
+room.37181	Musikquiz 09
+room.37194	Musikquiz 10
+room.37207	Musikquiz 11
+room.37220	Musikquiz 12
+room.37233	Så er det quiztid!\nEt spørgsmål om en tings pris\ni Diva Points!\nKender du svaret?
+room.37327	Musikquiz 13
+room.37340	Musikquiz 14
+room.37353	Musikquiz 15
+room.37366	Cheerleadere
+room.37385	Find pomponerne frem, og hep\nløs! Råb højt, og dans med\nstolthed!
+room.37469	Sambavenner
+room.37482	Dans til den medrivende rytme,\nog lad trommerne føre dig!
+room.37566	Tryllehat (Tako Luka)
+room.37588	Hvad gemmer der sig i\ntryllehatten? En, to, tre...!\nEn Tako Luka!

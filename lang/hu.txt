@@ -4,7 +4,7 @@
 # "name": as listed in the F1 menu. "menu.<English>": the F1 menu itself. "button.<English>": the pictures of tools/make_buttons.py.
 # Skins (gm_customize_skin_tbl.farc).
 name	Magyar
-letters	őű
+letters	Őőű
 100000	Játssz a ritmusjátékkal!
 100001	Tölts időt a karakter szobájában!
 100002	Vegyél modulokat és tárgyakat!
@@ -2090,7 +2090,6 @@ letters	őű
 70030040	
 70030052	karakter.
 70030070	
-80000025	Karakter
 80000100	Levesz
 90000000	Teljesítsd a dalt egyszer!
 90000003	Teljesítsd a dalt 5-ször!
@@ -2264,6 +2263,36 @@ letters	őű
 90000433	(összesen).
 90000435	860-as kombó ebben a dalban
 90000436	(összesen).
+80000001	Cyberpod (Miku)
+80000002	Cyberpod (Rin)
+80000003	Cyberpod (Len)
+80000004	Cyberpod (Luka)
+80000005	Cyberpod (Meiko)
+80000006	Cyberpod (Kaito)
+80000007	Függőkertek
+80000008	Végzős év
+80000009	Lányszoba
+80000010	Kék kastély
+80000011	Cseresznyefák alatt
+80000012	Nyári tengerpart
+80000013	Karmazsin napok
+80000014	Karácsonyi buli
+80000015	Csokit vagy csalunk
+80000016	Klasszikus kávézó
+80000018	Ázsiai
+80000019	Rönkház
+80000020	Gótikus
+80000021	Erdei
+80000022	Természetes
+80000023	Minimalista
+80000024	Játékgyár
+80000025	Karakterek
+80000026	Cicaszoba
+80000027	39 000 mérföld
+80000028	Lombház
+80000029	Éjszakai klub
+80000030	Zenés romok
+80000031	Régi Japán
 menu.Display	Kép
 menu.Game	Játék
 menu.Controls	Irányítás
@@ -2436,3 +2465,520 @@ button.NAME	NÉV
 button.DIFF	SZINT
 button.CLEARS	TELJESÍTVE
 button.Favorites	Kedvencek
+room.18032	Cyberpod (Miku)
+room.18090	Cyberpod (Rin)
+room.18147	Cyberpod (Len)
+room.18204	Cyberpod (Luka)
+room.18262	Cyberpod (Kaito)
+room.18321	Cyberpod (Meiko)
+room.18380	Cseresznyefák alatt
+room.18439	Nyári tengerpart
+room.18494	Karmazsin napok
+room.18549	Csokit vagy csalunk
+room.18606	Karácsonyi buli
+room.18664	Lányszoba
+room.18718	Függőkertek
+room.18776	Klasszikus kávézó
+room.18831	Végzős év
+room.18885	Kék kastély
+room.18993	Cicaszoba
+room.19046	Régi Japán
+room.19106	Éjszakai klub
+room.19158	39 000 mérföld
+room.19215	Lombház
+room.19267	Zenés romok
+room.19323	Ázsiai
+room.19329	Természetes
+room.19337	Minimalista
+room.19348	Rönkház
+room.19358	Gótikus
+room.19365	Erdei
+room.19374	Játékgyár
+room.19386	Karakterek
+room.19396	Zenegép
+room.19404	Project DIVA játékgép
+room.19432	Zászló: Hatsune Miku
+room.19452	Zászló: Kagamine Rin
+room.19472	Zászló: Kagamine Len
+room.19492	Zászló: Megurine Luka
+room.19513	Zászló: Meiko
+room.19526	Zászló: Kaito
+room.19539	Zászló: Hachune Miku
+room.19559	Zászló: Shiteyan'yo
+room.19578	Zászló: Tako Luka
+room.19595	Zászló: Larval Rin
+room.19613	Piros itasha
+room.19624	Lila itasha
+room.19638	Mini úthenger
+room.19655	Tonhalpárna
+room.19672	Guruló Hachune Miku
+room.19692	Fehér gitár
+room.19705	Szintetizátor
+room.19714	Mikrofon
+room.19725	Hangfalak
+room.19734	Dísznövény
+room.19751	Totemoszlop
+room.19762	Strandlabda
+room.19773	Adománygyűjtő láda
+room.19787	Arany páncél
+room.19806	Ezüst páncél
+room.19827	Daruma otoshi: Miku
+room.19848	Daruma otoshi: Rin
+room.19868	Daruma otoshi: Len
+room.19888	Daruma otoshi: Luka
+room.19909	Daruma otoshi: Kaito
+room.19931	Daruma otoshi: Meiko
+room.19953	Darts tábla
+room.19963	Almafa
+room.19974	Pergődob
+room.19985	Konga
+room.19997	Polipos korsó
+room.20009	Fapad
+room.20022	Tanabata-dísz
+room.20040	Kaito-hóember
+room.20054	Hűtőszekrény
+room.20067	Mosógép
+room.20083	Láda póréhagyma
+room.20096	Távcső
+room.20106	Kosárpalánk
+room.20122	Hintaló
+room.20136	Ventilátor
+room.20149	Kaktusz
+room.20156	Gitárerősítő
+room.20167	Bicikli
+room.20175	Fekete gitár
+room.20188	Basszusgitár
+room.20200	Graphy Collection tábla
+room.20226	Miku reklámtábla
+room.20245	Miku kottafüzet-tábla
+room.20269	Ébresztőóra
+room.20281	Konyhai időzítő
+room.20295	Mini tévé
+room.20303	Galériakönyv
+room.20320	Figura: Miku
+room.20334	Figura: Rin
+room.20347	Figura: Len
+room.20360	Figura: Luka
+room.20374	Figura: Kaito
+room.20389	Figura: Meiko
+room.20404	Vigyázz, póré!
+room.20417	Rin és Len ütői
+room.20435	Játék horgászbot
+room.20451	Fagylaltgép
+room.20469	10 gombócos fagyi
+room.20493	Szakés készlet
+room.20502	Matrjoska babák
+room.20524	Filcbaba: Hachune Miku
+room.20547	Filcbaba: Tako Luka
+room.20567	Filcbaba: Shiteyan'yo
+room.20589	Filcbaba: Larval Rin
+room.20610	Filcbaba: Pylori Miku
+room.20632	Filcbaba: PyloRin
+room.20650	Tükörreflexes gép
+room.20661	Kézikonzol
+room.20683	Süteményválogatás
+room.20699	Teáskészlet
+room.20707	Tengeri ragu
+room.20720	Jósdoboz
+room.20732	Halloween-tök
+room.20747	Karácsonyi zokni
+room.20766	Zöld váza
+room.20784	Sárga váza
+room.20803	Rózsaszín váza
+room.20820	Akvárium (piros hal)
+room.20840	Akvárium (fekete hal)
+room.20862	Akvárium (fehér hal)
+room.20884	Cilinder
+room.20893	Sütőlap
+room.20903	Új generációs konzol
+room.20925	Trombita
+room.20933	Pomponok
+room.20942	Kvíztáblák
+room.20961	Végtelen szoba
+room.20978	Pórékard
+room.20988	Hina-babák: Rin és Len
+room.21009	Metronóm
+room.21019	Mikró
+room.21029	Fekete telefon
+room.21045	Bonszai
+room.21057	Xilofon
+room.21067	Pianika
+room.21075	Fonalgombolyagok
+room.21089	Keverőpult
+room.21102	Iránytű
+room.21110	Üveglámpás
+room.21124	Régi rádió
+room.21141	Tsukimi-gombócok
+room.21159	Játék kalapács
+room.21250	Figura: Mikudayo
+room.21268	Parafatábla
+room.21278	Digitális tábla
+room.21291	Lógó serpenyők
+room.21304	Miku időjósbaba
+room.21322	Fordított időjósbaba
+room.21343	Kakukkos óra
+room.21356	Szarvasfej
+room.21374	Medvefej
+room.21392	Karakterkoszorú
+room.21409	Hangszóró
+room.21417	Kincses térkép
+room.21430	Macskajátékok
+room.21439	Matrica: Miku
+room.21450	Matrica: Rin
+room.21460	Matrica: Len
+room.21470	Matrica: Luka
+room.21481	Matrica: Kaito
+room.21493	Matrica: Meiko
+room.21505	„Kozmikus díva”
+room.21519	„99%-ban Rin”
+room.21536	„Len-timentális”
+room.21560	„Nyelvtanárnő”
+room.21585	„Kicsit spicces”
+room.21601	„Fagyi V3”
+room.21616	„Őrült alkotó”
+room.21632	„Igazi angyal dayo”
+room.21652	„1. szabály: légy cuki”
+room.21681	„39. éves gyűlésünk”
+room.21707	Poszter: Miku
+room.21719	Poszter: Rin
+room.21730	Poszter: Len
+room.21741	Poszter: Luka
+room.21753	Poszter: Kaito
+room.21766	Poszter: Meiko
+room.21779	Prémium poszter: Miku
+room.21800	Prémium poszter: Rin
+room.21819	Prémium poszter: Len
+room.21838	Prémium poszter: Luka
+room.21858	Prémium poszter: Kaito
+room.21879	Prémium poszter: Meiko
+room.21900	Magical Mirai-poszter 01
+room.21924	Magical Mirai-poszter 02
+room.21948	Dal a nyári égnek
+room.21978	KARENT-poszter
+room.21992	„Vendégszeretet”
+room.22006	Zöldséglé
+room.22022	Tej
+room.22027	Fagyis üdítő
+room.22038	Narancslé
+room.22051	Jegeskávé
+room.22063	Dinnyés üdítő
+room.22074	Taiyaki
+room.22082	Macaron
+room.22091	Keksz
+room.22099	Fánk
+room.22106	Tonhalas szusi
+room.22117	Omurice
+room.22129	Torta (játékos)
+room.22152	Torta (Miku)
+room.22173	Torta (Rin és Len)
+room.22199	Torta (Luka)
+room.22220	Torta (Kaito)
+room.22242	Torta (Meiko)
+room.22264	Énekeskönyv
+room.22274	Kerek legyező
+room.22283	Napraforgók
+room.22294	Tulipánok
+room.22301	Margaréták
+room.22309	Plüssmaci
+room.22322	Plüssnyuszi
+room.22337	Plüsscica
+room.22349	Papírlegyező
+room.22359	Rugós bohóc
+room.22375	Rumbatök
+room.22383	Csörgődob
+room.22394	Kalligráfiapapír
+room.22412	Vázlatfüzet
+room.22423	Rizsbála
+room.22436	Húsos gombócok
+room.22446	Takoyaki
+room.22455	Jégkása
+room.22466	Pizza
+room.22472	Spagetti
+room.22482	Hamburger
+room.22492	Képviselőfánk-torony
+room.22509	Mézeskalács ház
+room.22527	Csirkés-pórés nyárs
+room.22549	Narancszselé
+room.22562	Banános muffin
+room.22576	Tonhal-carpaccio
+room.22591	Poharas fagyi
+room.22605	Likőrös bonbon
+room.22624	Egy szál rózsa
+room.22636	Konyhai edények
+room.22645	Kötőkészlet
+room.22658	Zsonglőrlabdák
+room.22676	Építőkockák
+room.22692	Faszenes grill
+room.22707	Ujjak a billentyűkön
+room.22728	A billentyűk szinte\nkönyörögtek, hogy játsszanak\nrajtuk, és így is lett!\nMindenhol édes dallamok!
+room.22834	Epikus gitárszóló
+room.22851	Ki ne szeretne egy jó\ngitárszólót? A sok gyakorlás\nmeghozta a gyümölcsét!
+room.22933	Ért a növényekhez
+room.22945	Beszélgess a növényeiddel,\nmiközben locsolod őket. Hátha\negyszer a fejedre nőnek!
+room.23029	Páncélos párbaj (arany)
+room.23054	A páncél teszi a harcost.\nArany páncél, készülj az igazi\nküzdelemre!
+room.23147	Páncélos párbaj (ezüst)
+room.23174	A páncél teszi a harcost.\nEzüst páncél, készülj az igazi\nküzdelemre!
+room.23269	De jó illat! (zöld váza)
+room.23301	A virágillat olyan pihentető!\nVajon milyen illatuk volt\nezeknek a szép kék virágoknak?
+room.23384	De jó illat! (sárga váza)
+room.23417	A virágillat olyan pihentető!\nVajon milyen illatuk volt\nezeknek a szép sárga\nvirágoknak?
+room.23502	De jó illat! (rózsaszín váza)
+room.23533	A virágillat olyan pihentető!\nVajon milyen illatuk volt\nezeknek a szép rózsaszín\nvirágoknak?
+room.23616	Szia, aranyhal! (piros)
+room.23646	Ismerd meg az új piros\naranyhalunkat. Mintha\nintegetne az uszonyaival.
+room.23732	Szia, aranyhal! (fekete)
+room.23764	Ismerd meg az új fekete\naranyhalunkat. Mintha\nintegetne az uszonyaival.
+room.23853	Szia, aranyhal! (fehér)
+room.23885	Ismerd meg az új fehér\naranyhalunkat. Mintha\nintegetne az uszonyaival.
+room.23973	Közelről: Miku-figura
+room.24002	A helyén áll a Miku-figura,\nideje alaposan szemügyre\nvenni.
+room.24070	Közelről: Rin-figura
+room.24098	A helyén áll a Rin-figura,\nideje alaposan szemügyre\nvenni.
+room.24164	Közelről: Len-figura
+room.24192	A helyén áll a Len-figura,\nideje alaposan szemügyre\nvenni.
+room.24258	Közelről: Luka-figura
+room.24287	A helyén áll a Luka-figura,\nideje alaposan szemügyre\nvenni.
+room.24354	Közelről: Kaito-figura
+room.24384	A helyén áll a Kaito-figura,\nideje alaposan szemügyre\nvenni.
+room.24452	Közelről: Meiko-figura
+room.24482	A helyén áll a Meiko-figura,\nideje alaposan szemügyre\nvenni.
+room.24550	Mai jóslat: BALSZERENCSE!
+room.24582	Ma: BALSZERENCSE! Hát, innen\nmár csak jobb lehet. Fel a\nfejjel!
+room.24663	Mai jóslat: ELMEGY
+room.24697	Ma: ELMEGY! Talán a nap\nfolyamán még jobbra fordul.
+room.24777	Mai jóslat: SZUPER!
+room.24810	Ma: SZUPER! Gratulálunk,\ncsodás nap vár rád!
+room.24900	Nyitott színpad
+room.24909	Egy jó koncerten senki sem\nakarja átadni a helyét a\nszínpad közepén!
+room.24982	Még egy póré!
+room.25000	Dugj be annyi pórét, amennyit\ncsak tudsz, de ha a baba\nkiugrik, vesztettél! Kinek\nlesz szerencséje?
+room.25109	Kié melyik szelet?
+room.25131	„Ec, pec, kimehetsz... hoppá!”\nUgyanazt a sütit választottuk!\nPróbáljuk újra...
+room.25216	Kíméletlen csata
+room.25249	Ha játék közben egy\nmásodpercre nem figyelsz, az\nellenfél lemos a pályáról!
+room.25346	Délidő
+room.25356	Mint két pisztolyhős a\nVadnyugaton: stílusosan kell\nfegyvert rántani!
+room.25450	Na, milyen?
+room.25470	Ez a fekete tea a legjobb\ntealevelekből készült. Hogy\nízlik?
+room.25549	Mondjátok: „csííííz”!
+room.25576	Fotózkodjunk! Gyerünk, ennél\ngyorsabban kell futnod!
+room.25637	Hagyd csak, majd én!
+room.25655	Mindig akad valaki, aki kézbe\nveszi a merőkanalat, és\nmindenkinek szed.
+room.25750	Rumbatök-őrület
+room.25765	Ha beindul a ritmus, rázd a\nrumbatököt, ahogy csak bírod,\nés eszedbe ne jusson\nabbahagyni!
+room.25847	Fej vagy farok?
+room.25863	A taiyakit a fejénél vagy a\nfarkánál kezdjük? Micsoda\nízletes dilemma!
+room.25958	Szusi megállás nélkül
+room.25973	A szusi finom, de egyél\nlassan. Nem szalad el sehová.
+room.26070	Edzés legyezővel
+room.26087	Egy ilyen legyezővel nincs\nmese, legyezni kell megállás\nnélkül. Hess, hess, hess!
+room.26175	Mondd, hogy „ááá”!
+room.26186	Az omurice sokkal finomabb, ha\nolyannal osztod meg, akit\nkedvelsz. Mondd, hogy „ááá”!
+room.26280	Cica a dobozban
+room.26295	Mi van a dobozban? Jé, egy\nfehér kiscica! Aranyos, de\nmicsoda meglepetés!
+room.26390	Ez jólesett! (narancslé)
+room.26425	Egy pohár hideg narancslé\nmindig mosolyt csal az\narcodra.
+room.26497	Ez jólesett! (jegeskávé)
+room.26531	Egy pohár hideg jegeskávé\nmindig mosolyt csal az\narcodra.
+room.26602	Ez jólesett! (dinnyés üdítő)
+room.26635	Egy pohár hideg dinnyés üdítő\nmindig mosolyt csal az\narcodra.
+room.26704	Nassolás (macaron)
+room.26726	Néha kell valami édes, például\negy macaron, hogy ellazuljon a\ntest és a lélek.
+room.26805	Nassolás (keksz)
+room.26826	Néha kell valami édes, például\negy keksz, hogy ellazuljon a\ntest és a lélek.
+room.26904	Nassolás (fánk)
+room.26924	Néha kell valami édes, például\negy fánk, hogy ellazuljon a\ntest és a lélek.
+room.27001	Mondd el virággal (napraforgó)
+room.27034	Egy csokor mindig mosolyt csal\naz arcokra! A napraforgó a\nrajongás jelképe.
+room.27113	Mondd el virággal (tulipán)
+room.27142	Egy csokor mindig mosolyt csal\naz arcokra! A tulipán az\negyüttérzés jelképe.
+room.27219	Mondd el virággal (margaréta)
+room.27249	Egy csokor mindig mosolyt csal\naz arcokra! A margaréta az\nőszinteség jelképe.
+room.27325	Puha kis barát (maci)
+room.27349	Egy plüssállat a legridegebb\nszívet is meglágyítja. Hát nem\ncuki ez a maci?
+room.27434	Puha kis barát (nyuszi)
+room.27460	Egy plüssállat a legridegebb\nszívet is meglágyítja. Hát nem\ncuki ez a nyuszi?
+room.27548	Puha kis barát (cica)
+room.27571	Egy plüssállat a legridegebb\nszívet is meglágyítja. Hát nem\ncuki ez a cica?
+room.27656	Kalligráfia, 1. dan: Jó vétel
+room.27691	Nyugtasd meg az elméd, és\nhagyd, hogy a szíved vezesse\naz ecsetet. Mit üzen a tinta?\n„Jó vétel”
+room.27789	Kalligráfia, 2. dan: Otthonülő
+room.27827	Nyugtasd meg az elméd, és\nhagyd, hogy a szíved vezesse\naz ecsetet. Mit üzen a tinta?\n„Otthonülő”
+room.27928	Kalligráfia, 3. dan: Imádok énekelni
+room.27964	Nyugtasd meg az elméd, és\nhagyd, hogy a szíved vezesse\naz ecsetet. Mit üzen a tinta?\n„Imádok énekelni”
+room.28063	Kalligráfia, 4. dan: Angyal!
+room.28098	Nyugtasd meg az elméd, és\nhagyd, hogy a szíved vezesse\naz ecsetet. Mit üzen a tinta?\n„Angyal!”
+room.28196	Kalligráfia, 5. dan: Megfilmesítve
+room.28234	Nyugtasd meg az elméd, és\nhagyd, hogy a szíved vezesse\naz ecsetet. Mit üzen a tinta?\n„Megfilmesítve”
+room.28335	Kalligráfia, 6. dan: Legenda
+room.28370	Nyugtasd meg az elméd, és\nhagyd, hogy a szíved vezesse\naz ecsetet. Mit üzen a tinta?\n„Legenda”
+room.28468	Csörgődobos ikrek
+room.28485	Ha csörgődobról van szó, két\nfej és két pár kéz sokkal\ntöbbet ér, mint egy.
+room.28586	Kövesd a maestrót
+room.28605	Kórusnak indult, de végül a\nkarmester szólója lett belőle!
+room.28696	Reszkess, legyező!
+room.28710	Ha jót akarsz magadnak, NE\npróbáld elcsenni azt a\ntaiyakit az asztalról...
+room.28798	Művészi érzék (jó): Miku
+room.28834	Tegyük próbára a művészi\nérzékünket! Hát nem kiköpött\nMiku?
+room.28908	Művészi érzék (rossz): Miku
+room.28943	Tegyük próbára a művészi\nérzékünket! Hát... ez kicsit\nolyan, mint Miku, nem?
+room.29025	Művészi érzék (jó): Rin
+room.29060	Tegyük próbára a művészi\nérzékünket! Hát nem kiköpött\nRin?
+room.29133	Művészi érzék (rossz): Rin
+room.29167	Tegyük próbára a művészi\nérzékünket! Hát... ez kicsit\nolyan, mint Rin, nem?
+room.29248	Művészi érzék (jó): Len
+room.29283	Tegyük próbára a művészi\nérzékünket! Hát nem kiköpött\nLen?
+room.29356	Művészi érzék (rossz): Len
+room.29390	Tegyük próbára a művészi\nérzékünket! Hát... ez kicsit\nolyan, mint Len, nem?
+room.29471	Művészi érzék (jó): Luka
+room.29507	Tegyük próbára a művészi\nérzékünket! Hát nem kiköpött\nLuka?
+room.29581	Művészi érzék (rossz): Luka
+room.29616	Tegyük próbára a művészi\nérzékünket! Hát... ez kicsit\nolyan, mint Luka, nem?
+room.29698	Művészi érzék (jó): Kaito
+room.29735	Tegyük próbára a művészi\nérzékünket! Hát nem kiköpött\nKaito?
+room.29810	Művészi érzék (rossz): Kaito
+room.29846	Tegyük próbára a művészi\nérzékünket! Hát... ez kicsit\nolyan, mint Kaito, nem?
+room.29929	Művészi érzék (jó): Meiko
+room.29966	Tegyük próbára a művészi\nérzékünket! Hát nem kiköpött\nMeiko?
+room.30041	Művészi érzék (rossz): Meiko
+room.30077	Tegyük próbára a művészi\nérzékünket! Hát... ez kicsit\nolyan, mint Meiko, nem?
+room.30160	Boldog születésnapot, Miku!
+room.30181	Miku születésnapja augusztus\n31.! Ünnepeljünk ezzel a\npompás tortával!
+room.30253	Boldog születésnapot, Rin és Len!
+room.30281	Rin és Len születésnapja\ndecember 27.! Ünnepeljünk\nezzel a pompás tortával!
+room.30365	Boldog születésnapot, Luka!
+room.30386	Luka születésnapja január 30.!\nÜnnepeljünk ezzel a pompás\ntortával!
+room.30460	Boldog születésnapot, Kaito!
+room.30482	Kaito születésnapja február\n17.! Ünnepeljünk ezzel a\npompás tortával!
+room.30558	Boldog születésnapot, Meiko!
+room.30580	Meiko születésnapja november\n5.! Ünnepeljünk ezzel a pompás\ntortával!
+room.30656	Boldog születésnapot neked!
+room.30679	Isten éltessen sokáig! Itt az\nideje ünnepelni!
+room.30721	Varázskalap (virágok)
+room.30741	Mit rejt a varázskalap? Egy,\nkettő, három...!\nEgy csokor virágot!
+room.30850	Varázskalap (Hachune Miku)
+room.30875	Mit rejt a varázskalap? Egy,\nkettő, három...!\nEgy Hachune Miku-babát!?
+room.30986	Varázskalap (Shiteyan'yo)
+room.31010	Mit rejt a varázskalap? Egy,\nkettő, három...!\nEgy Shiteyan'yo-babát!?
+room.31120	Varázskalap (Larval Rin)
+room.31143	Mit rejt a varázskalap? Egy,\nkettő, három...!\nEgy Larval Rin-babát!?
+room.31252	Varázskalap (Pylori Miku)
+room.31276	Mit rejt a varázskalap? Egy,\nkettő, három...!\nEgy Pylori Miku-babát!
+room.31383	Varázskalap (PyloRin)
+room.31403	Mit rejt a varázskalap? Egy,\nkettő, három...!\nEgy PyloRin-babát!
+room.31506	Trombitás induló
+room.31520	Fújd büszkén a trombitát, és\nmenetelj! A végén pedig\npróbáld eltalálni a magas\nhangot.
+room.31600	Okonomiyaki: hopp!
+room.31621	Ha meg kell fordítani az\nokonomiyakit, minden az\nösszpontosításon múlik!\nÉs hopp, szép munka!
+room.31714	Palacsinta: hopp!
+room.31731	Ha meg kell fordítani a\npalacsintát, minden az\nösszpontosításon múlik!\nÉs hopp, szép munka!
+room.31820	Tükörtojás: hopp!
+room.31839	Ha meg kell fordítani a\ntükörtojást, minden az\nösszpontosításon múlik!\nÉs hopp, szép munka!
+room.31927	Okonomiyaki: hoppá!
+room.31952	Ha meg kell fordítani az\nokonomiyakit, minden az\nösszpontosításon múlik!\nHé, hová tűnt?
+room.32044	Palacsinta: hoppá!
+room.32065	Ha meg kell fordítani a\npalacsintát, minden az\nösszpontosításon múlik!\nHé, hová tűnt?
+room.32153	Tükörtojás: hoppá!
+room.32176	Ha meg kell fordítani a\ntükörtojást, minden az\nösszpontosításon múlik!\nHé, hová tűnt?
+room.32263	Üsd ki a kockákat egyesével,\nmíg csak a fej marad! Egy,\nkettő, három!\nHurrá!
+room.32359	Daruma otoshi: Miku (mellé!)
+room.32389	Szép próbálkozás volt a\nkockákkal. Kár, hogy az ütés a\nlevegőt találta...
+room.32462	Üsd ki a kockákat egyesével,\nmíg csak a fej marad! Egy,\nkettő, három!\nHurrá!
+room.32557	Daruma otoshi: Rin (mellé!)
+room.32586	Szép próbálkozás volt a\nkockákkal. Kár, hogy az ütés a\nlevegőt találta...
+room.32658	Üsd ki a kockákat egyesével,\nmíg csak a fej marad! Egy,\nkettő, három!\nHurrá!
+room.32753	Daruma otoshi: Len (mellé!)
+room.32782	Szép próbálkozás volt a\nkockákkal. Kár, hogy az ütés a\nlevegőt találta...
+room.32854	Üsd ki a kockákat egyesével,\nmíg csak a fej marad! Egy,\nkettő, három!\nHurrá!
+room.32950	Daruma otoshi: Luka (mellé!)
+room.32980	Szép próbálkozás volt a\nkockákkal. Kár, hogy az ütés a\nlevegőt találta...
+room.33053	Üsd ki a kockákat egyesével,\nmíg csak a fej marad! Egy,\nkettő, három!\nHurrá!
+room.33150	Daruma otoshi: Kaito (mellé!)
+room.33181	Szép próbálkozás volt a\nkockákkal. Kár, hogy az ütés a\nlevegőt találta...
+room.33255	Üsd ki a kockákat egyesével,\nmíg csak a fej marad! Egy,\nkettő, három!\nHurrá!
+room.33352	Daruma otoshi: Meiko (mellé!)
+room.33383	Szép próbálkozás volt a\nkockákkal. Kár, hogy az ütés a\nlevegőt találta...
+room.33457	Dartskihívás
+room.33472	Célozz pontosan, mielőtt\ndobsz... Telitalálat! 393\npont!
+room.33573	Dartskihívás (mellé)
+room.33599	Célozz pontosan, mielőtt\ndobsz... Hoppá! Majd\nlegközelebb.
+room.33701	Kívánj valamit!
+room.33714	Kívánj valamit, és dobj egy\nérmét a ládába. Vajon\nteljesül?
+room.33786	Kívánj valamit! (bőkezűen)
+room.33813	Dobj egy RAKÁS érmét a ládába,\nés kívánj valamit! Ennek\nteljesülnie kell! Ugye?
+room.33908	Flamenco
+room.33917	Engedd el magad, és járj\nflamencót! A végén pedig jöhet\negy nagy „¡Olé!”.
+room.34004	Flamenco (elejtett rózsa)
+room.34028	Engedd el magad, és járj\nflamencót! Csak a rózsa nem\nbírta a tempót.
+room.34124	Házi koszt (sült rizs)
+room.34155	Ma pórés sült rizs lesz! A\ntitkos hozzávaló? A szeretet!\nNyami, de jól néz ki!
+room.34241	Házi koszt (piskótatekercs)
+room.34272	Desszertnek gyümölcsös\npiskótatekercs! A titkos\nhozzávaló? A szeretet! Nyami,\nde jól néz ki!
+room.34354	Házi koszt (puding)
+room.34388	Desszertnek puding à la mode!\nA titkos hozzávaló? A\nszeretet! Nyami, de jól néz\nki!
+room.34471	Friss onigiri (lazac)
+room.34494	A legjobb rizsből lesz a\nlegjobb onigiri. Ez a lazacos\nfrissen készült, csak neked!
+room.34588	Friss onigiri (yukari)
+room.34611	A legjobb rizsből lesz a\nlegjobb onigiri. Ez a piros\nshisós frissen készült, csak\nneked!
+room.34714	Friss onigiri (takana)
+room.34737	A legjobb rizsből lesz a\nlegjobb onigiri. Ez a\nsavanyított zöldséges frissen\nkészült, csak neked!
+room.34845	Saját kötés (sál)
+room.34862	Külön neked kötöttem: egy\nvadonatúj sálat! Remélem,\ntetszik!
+room.34946	Saját kötés (kesztyű)
+room.34964	Külön neked kötöttem: egy pár\nkesztyűt! Remélem, tetszik!
+room.35059	Saját kötés (sapka)
+room.35079	Külön neked kötöttem: egy\ngyapjúsapkát! Remélem,\ntetszik!
+room.35166	Zsonglőrködjünk! Egyet jó\nmagasra, és... szép elkapás!
+room.35234	Zsonglőrlabdák (hoppá!)
+room.35262	Zsonglőrködjünk! Egyet jó\nmagasra, és... jaj, ez\nelúszott!
+room.35333	Építőkockázás
+room.35354	Vigyázz, le ne dőljenek a\nkockák! Nézd, milyen klassz\nzsiráf!
+room.35434	Építőkockázás (ledőlt)
+room.35462	Vigyázz, le ne dőljenek a\nkockák! Hát... ennek annyi.
+room.35538	Gyümölcslé kettőnek
+room.35552	Figyelj csak... izé...\nmegosztozunk ezen az üdítőn?\nMmm! Finom, ugye?
+room.35614	Forró húsos gombócok
+room.35628	Ezek a frissen párolt gombócok\ntűzforróak! Felezzünk meg\negyet?
+room.35715	Takoyaki-idő
+room.35729	Ha valaki takoyakival etet, az\ntestet-lelket melenget.
+room.35801	A grillkirály
+room.35819	A grillezést bízd rám! Itt a\nte adagod, egyenesen a\ngrillkirálytól.
+room.35900	Dobpergést kérünk!
+room.35918	A cintányérnak pont időben\nkell szólnia, szóval ne\nlazsálj a dobnál!
+room.36002	Kő, papír, BUMM!
+room.36014	Először kő-papír-olló. A\ngyőztes lecsap a játék\nkalapáccsal, mielőtt a másik\nsisakot húz!
+room.36154	Szoba pukkadásig
+room.36177	Annyi szoba, amennyi beléd\nfér, csodás! De csak annyit\nszedj, amennyit meg is eszel!
+room.36309	Örömzene
+room.36321	Az egész banda összejött egy\njó kis zúzásra, menő pózokkal\negyütt!
+room.36388	Zenei kvíz 01
+room.36401	Kvízidő!\nKérdés a dinamikai jelekről!\nTudod a választ?
+room.36486	Zenei kvíz 02
+room.36499	Kvízidő!\nKérdés a hangjegyek\nösszeadásáról!\nTudod a választ?
+room.36588	Zenei kvíz 03
+room.36601	Kvízidő!\nKérdés a kulcsokról!\nTudod a választ?
+room.36675	Zenei kvíz 04
+room.36688	Kvízidő!\nKérdés a skálákról!\nTudod a választ?
+room.36771	Zenei kvíz 05
+room.36784	Kvízidő!\nKérdés a karakterek\nszületésnapjáról!\nTudod a választ?
+room.36872	Zenei kvíz 06
+room.36885	Kvízidő!\nKérdés a karakterek\nmagasságáról!\nTudod a választ?
+room.36970	Zenei kvíz 07
+room.36983	Kvízidő!\nKérdés a karakterek kedvenc\ntempójáról!\nTudod a választ?
+room.37084	Zenei kvíz 08
+room.37097	Kvízidő!\nMelyik tárgyat rejti ez az\nárnykép?\nTudod a választ?
+room.37181	Zenei kvíz 09
+room.37194	Zenei kvíz 10
+room.37207	Zenei kvíz 11
+room.37220	Zenei kvíz 12
+room.37233	Kvízidő!\nKérdés egy tárgy áráról Diva\nPointban!\nTudod a választ?
+room.37327	Zenei kvíz 13
+room.37340	Zenei kvíz 14
+room.37353	Zenei kvíz 15
+room.37366	Pompomlányok
+room.37385	Kapd elő a pomponokat, és\nszurkolj! Kiabálj hangosan, és\ntáncolj büszkén!
+room.37469	Szambabarátok
+room.37482	Mozogj a magával ragadó\nritmusra, és hagyd, hogy\nvigyenek a dobok!
+room.37566	Varázskalap (Tako Luka)
+room.37588	Mit rejt a varázskalap? Egy,\nkettő, három...!\nEgy Tako Luka-babát!
