@@ -3408,6 +3408,8 @@ menu.Controls	Commandes
 menu.Mods	Mods
 menu.Confirm	Valider
 menu.Back	Retour
+menu.Delete	Effacer
+menu.Space	Espace
 menu.◀ ▶ Change	◀ ▶ Changer
 menu.L / R Tabs	L / R Onglets
 menu.F1 / Select Close	F1 / Select Fermer

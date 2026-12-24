@@ -2539,6 +2539,8 @@ menu.Controls	操作
 menu.Mods	MOD
 menu.Confirm	決定
 menu.Back	戻る
+menu.Delete	削除
+menu.Space	スペース
 menu.◀ ▶ Change	◀ ▶ 変更
 menu.L / R Tabs	L / R タブ
 menu.F1 / Select Close	F1 / Select 閉じる

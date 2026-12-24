@@ -2539,6 +2539,8 @@ menu.Controls	Ovládání
 menu.Mods	Mody
 menu.Confirm	Vybrat
 menu.Back	Zpět
+menu.Delete	Smazat
+menu.Space	Mezera
 menu.◀ ▶ Change	◀ ▶ Změnit
 menu.L / R Tabs	L / R Karty
 menu.F1 / Select Close	F1 / Select Zavřít

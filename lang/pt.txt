@@ -2865,6 +2865,8 @@ menu.Controls	Controles
 menu.Mods	Mods
 menu.Confirm	Confirmar
 menu.Back	Voltar
+menu.Delete	Apagar
+menu.Space	Espaço
 menu.◀ ▶ Change	◀ ▶ Mudar
 menu.L / R Tabs	L / R Abas
 menu.F1 / Select Close	F1 / Select Fechar

@@ -2530,6 +2530,8 @@ menu.Controls	Kontroller
 menu.Mods	Modlar
 menu.Confirm	Seç
 menu.Back	Geri
+menu.Delete	Sil
+menu.Space	Boşluk
 menu.◀ ▶ Change	◀ ▶ Değiştir
 menu.L / R Tabs	L / R Sekmeler
 menu.F1 / Select Close	F1 / Select Kapat

@@ -9,7 +9,8 @@
  * change is seen and heard at once) and reads a released pad.
  *
  * Settings live in settings.ini (launcher/options.c), keys in keys.ini
- * (PAD_KEYMAP_FILE, read by cellPad). A second small layered window shows the
+ * (PAD_KEYMAP_FILE, read by cellPad). The same window is where the player writes
+ * when the game asks for a text (cellOskDialog). A second small layered window shows the
  * FPS counter. */
 #define WIN32_LEAN_AND_MEAN
 #define NOMINMAX
@@ -27,7 +28,9 @@
 #include <algorithm>
 #include <climits>
 #include <shellapi.h>
+#include <imm.h>
 #include "launcher/options.h"
+#include "text_entry.h"
 
 #pragma comment(lib, "gdiplus.lib")
 
@@ -52,11 +55,13 @@ extern volatile int g_diva_live_cheer;
 extern volatile int g_diva_birthday;
 void diva_button_icons_set(int mode);                       /* button_icons.cpp */
 void diva_button_icons_tick(void);
+int  diva_button_icons_xbox(void);
 unsigned short cellPad_menu_buttons(void);
 void cellPad_reload_keymap(void);
 void diva_request_fps(int fps);                            /* game_hooks.cpp */
 void rsx_d3d12_set_render_height(int h);                   /* rsx_d3d12_backend.c */
 }
+#include "../ext/ps3recomp/libs/misc/osk_native.h"
 #define RSX_WM_SET_DISPLAY (WM_APP + 0x51)                 /* rsx_d3d12_backend.c */
 
 /* cellPad button bits */
@@ -487,6 +492,17 @@ static bool s_pick;                 /* the menu is showing the list */
 static volatile LONG s_pick_req;
 static HANDLE s_pick_done;
 
+/* A text to write, shown in place of the menu (osk_native_open). */
+static OskNativeRequest s_text_asked, s_text_req;   /* the game's thread / the menu's */
+static CRITICAL_SECTION s_text_cs;
+static bool s_text;                 /* the window is showing the text */
+static TextEntry s_entry;
+static std::vector<std::wstring> s_pages;
+static int s_page, s_cell;
+static bool s_grid;                 /* a controller is used: its chosen letter stands out */
+static unsigned s_text_vk;          /* the key held down, if it went down here */
+static PointF s_caret_at;
+
 static void build_model(void)
 {
     s_tabs.clear();
@@ -769,6 +785,15 @@ static double ease_in(double t)  { t = t < 0 ? 0 : t > 1 ? 1 : t; return t * t *
 static void draw_glyph(Graphics& g, int kind, float cx, float cy, float r, float k, bool disc)
 {
     if (disc) { SolidBrush bg(col(255, 27, 34, 41, k)); g.FillEllipse(&bg, cx - r, cy - r, 2 * r, 2 * r); }
+    if (disc && kind < 4 && diva_button_icons_xbox()) {   /* a button to press, not a decoration */
+        static const wchar_t* const l[4] = { L"Y", L"B", L"A", L"X" };
+        const Color c[4] = { col(255, 255, 200, 40, k), col(255, 255, 77, 94, k), col(255, 100, 210, 90, k), col(255, 90, 169, 255, k) };
+        FontFamily ff(L"Segoe UI"); Font f(&ff, r * 1.3f, FontStyleBold, UnitPixel);
+        StringFormat m; m.SetAlignment(StringAlignmentCenter); m.SetLineAlignment(StringAlignmentCenter);
+        SolidBrush b(c[kind]);
+        g.DrawString(l[kind], -1, &f, RectF(cx - 2 * r, cy - 2 * r, 4 * r, 4 * r), &m, &b);
+        return;
+    }
     const float s = r * 0.52f;
     const float w = r * 0.17f;
     switch (kind) {
@@ -1061,6 +1086,119 @@ static void draw_menu(int W, int H, double t)
     }
 }
 
+static std::wstring text_shown(const std::wstring& s)
+{
+    return s_text_req.panels & 0x20000000 ? std::wstring(s.size(), L'\u2022') : s;   /* a password */
+}
+
+static void draw_text(int W, int H, double t)
+{
+    if (!layer_size(s_menu_layer, W, H)) return;
+    memset(s_menu_layer.bits, 0, (size_t)W * H * 4);
+    Bitmap bmp(W, H, W * 4, PixelFormat32bppPARGB, (BYTE*)s_menu_layer.bits);
+    Graphics g(&bmp);
+    g.SetSmoothingMode(SmoothingModeAntiAlias);
+    g.SetTextRenderingHint(TextRenderingHintAntiAliasGridFit);
+    const double e = ease_out((t - s_anim_t0) / 280.0);
+    const float a = (float)(s_closing ? 1 - e : e);
+    const float k = std::min(H / 720.0f, W / 800.0f);
+    const float w = 700 * k, h = 430 * k, x = (W - w) / 2, y = (H - h) / 2 + (1 - a) * 30 * k;
+    s_hits.clear();
+    s_panel_rect = RectF(x, y, w, h);
+    SolidBrush dim(col(110, 0, 0, 0, a)), panel(col(242, 8, 16, 22, a)), white(col(255, 255, 255, 255, a)),
+               teal(col(255, 57, 197, 187, a)), grey(col(255, 169, 195, 200, a)), cell(col(20, 255, 255, 255, a)),
+               key(col(255, 42, 55, 64, a)), dark(col(255, 11, 26, 32, a));
+    g.FillRectangle(&dim, 0, 0, W, H);
+    g.FillRectangle(&panel, s_panel_rect);
+    g.FillRectangle(&teal, x, y, w, 3 * k);
+
+    FontFamily ff(L"Segoe UI");
+    Font ft(&ff, 17 * k, FontStyleBold, UnitPixel), fs(&ff, 12 * k, FontStyleRegular, UnitPixel),
+         fb(&ff, 12 * k, FontStyleBold, UnitPixel), fe(&ff, 20 * k, FontStyleRegular, UnitPixel);
+    StringFormat one; one.SetFormatFlags(StringFormatFlagsNoWrap); one.SetTrimming(StringTrimmingEllipsisCharacter);
+    StringFormat mid; mid.SetAlignment(StringAlignmentCenter); mid.SetLineAlignment(StringAlignmentCenter);
+    mid.SetFormatFlags(StringFormatFlagsNoWrap);
+    StringFormat raw(StringFormat::GenericTypographic());
+    raw.SetFormatFlags(raw.GetFormatFlags() | StringFormatFlagsMeasureTrailingSpaces | StringFormatFlagsNoWrap);
+    const float x0 = x + 28 * k, iw = w - 56 * k;
+
+    /* What is asked, and how many letters are left */
+    wchar_t n[32]; swprintf(n, 32, L"%zu / %zu", s_entry.text.size(), s_entry.limit);
+    RectF nb; g.MeasureString(n, -1, &fs, PointF(0, 0), &nb);
+    g.DrawString((const wchar_t*)s_text_req.message, -1, &ft, RectF(x0, y + 16 * k, iw - nb.Width - 8 * k, 26 * k), &one, &white);
+    g.DrawString(n, -1, &fs, PointF(x0 + iw - nb.Width, y + 21 * k), &grey);
+
+    /* The text: it slides so that the caret is always seen */
+    const RectF box(x0, y + 50 * k, iw, 40 * k);
+    g.FillRectangle(&cell, box);
+    g.FillRectangle(&teal, box.X, box.Y + box.Height - 2 * k, box.Width, 2 * k);
+    const std::wstring all = text_shown(s_entry.text), before = text_shown(s_entry.text.substr(0, s_entry.caret));
+    RectF bb(0, 0, 0, 0);
+    if (!before.empty()) g.MeasureString(before.c_str(), -1, &fe, PointF(0, 0), &raw, &bb);
+    const float room = iw - 24 * k, shift = std::max(0.0f, bb.Width - room);
+    const float tx = box.X + 12 * k - shift, ty = box.Y + 6 * k;
+    g.SetClip(RectF(box.X + 10 * k, box.Y, iw - 20 * k, box.Height));
+    g.DrawString(all.c_str(), -1, &fe, PointF(tx, ty), &raw, &white);
+    if ((int)(t / 500) % 2 == 0) g.FillRectangle(&teal, tx + bb.Width, ty, 2 * k, 27 * k);
+    g.ResetClip();
+    s_caret_at = PointF(tx + bb.Width, ty);
+
+    /* Pages: L [abc] [ABC] ... R */
+    float px = x0; const float py = y + 104 * k, ph = 24 * k;
+    auto tab = [&](const std::wstring& s, bool on, int page) {
+        RectF b; g.MeasureString(s.c_str(), -1, &fb, PointF(0, 0), &b);
+        const RectF r(px, py, b.Width + 14 * k, ph);
+        g.FillRectangle(on ? &white : page < 0 ? &key : &cell, r);
+        g.DrawString(s.c_str(), -1, &fb, r, &mid, on ? &dark : page < 0 ? &white : &grey);
+        if (page >= 0) s_hits.push_back({ r, 0, page });
+        px += r.Width + 6 * k;
+    };
+    tab(L"L", false, -1);
+    for (int i = 0; i < (int)s_pages.size(); i++)
+        tab(i < 2 ? s_pages[i].substr(20, 1) + s_pages[i].substr(34, 1) + s_pages[i].substr(32, 1) : s_pages[i].substr(i == 2 ? 10 : 0, 3), i == s_page, i);
+    tab(L"R", false, -1);
+
+    /* The letters */
+    const float cw = iw / TEXT_COLS, ch = 50 * k, gy = y + 140 * k;
+    for (int i = 0; i < (int)s_pages[s_page].size(); i++) {
+        const RectF r(x0 + i % TEXT_COLS * cw + 2 * k, gy + i / TEXT_COLS * ch + 2 * k, cw - 4 * k, ch - 4 * k);
+        const bool on = s_grid && i == s_cell;
+        g.FillRectangle(on ? &teal : &cell, r);
+        if (on) { Pen pen(col(255, 255, 255, 255, a), 2 * k); g.DrawRectangle(&pen, r); }
+        const wchar_t c[2] = { s_pages[s_page][i], 0 };
+        g.DrawString(c, -1, &fe, r, &mid, &white);
+        s_hits.push_back({ r, 1, i });
+    }
+
+    /* Buttons, clickable too; smaller where a language needs more room */
+    const struct { int glyph; const wchar_t *key, *what; int act; } hints[] = {
+        { 3, nullptr, L"Delete", 5 }, { 0, nullptr, L"Space", 6 }, { -1, diva_button_icons_xbox() ? L"LT / RT" : L"L2 / R2", L"\u25C0 \u25B6", -1 },
+        { -1, L"START", L"OK", 7 }, { 1, nullptr, L"Back", 8 } };
+    float size = 12 * k, wide;
+    for (int pass = 0; pass < 2; pass++) {
+        Font f(&ff, size, FontStyleRegular, UnitPixel), fk(&ff, size, FontStyleBold, UnitPixel);
+        float hx = x0; const float hy = y + h - 44 * k, hh = 24 * k;
+        for (const auto& i : hints) {
+            const float from = hx;
+            if (i.glyph >= 0) { if (pass) draw_glyph(g, i.glyph, hx + 10 * k, hy + hh / 2, 10 * k, a, true); hx += 24 * k; }
+            else {
+                RectF b; g.MeasureString(i.key, -1, &fk, PointF(0, 0), &b);
+                const RectF r(hx, hy + 2 * k, b.Width + 6 * k, hh - 4 * k);
+                if (pass) { g.FillRectangle(&key, r); g.DrawString(i.key, -1, &fk, r, &mid, &white); }
+                hx += r.Width + 4 * k;
+            }
+            RectF b; g.MeasureString(diva_tr(i.what), -1, &f, PointF(0, 0), &b);
+            if (pass) {
+                g.DrawString(diva_tr(i.what), -1, &f, PointF(hx, hy + (hh - b.Height) / 2), &white);
+                if (i.act >= 0) s_hits.push_back({ RectF(from, hy, hx + b.Width - from, hh), i.act, 0 });
+            }
+            hx += b.Width + 16 * k;
+        }
+        wide = hx - 16 * k - x0;
+        if (!pass && wide > iw) size *= iw / wide * 0.96f;
+    }
+}
+
 static void draw_fps(int* w, int* h, float k)
 {
     wchar_t s[32];
@@ -1251,8 +1389,116 @@ int diva_menu_pick(const wchar_t* title, const std::vector<std::wstring>& rows, 
     return s_pick_result;
 }
 
+/* The game asks for a text (its own thread: it goes on, and polls for the answer). */
+extern "C" int osk_native_available(void) { return s_menu_ready; }
+extern "C" void osk_native_open(const OskNativeRequest* r)
+{
+    EnterCriticalSection(&s_text_cs);
+    s_text_asked = *r;
+    LeaveCriticalSection(&s_text_cs);
+}
+extern "C" void osk_native_close(uint64_t) {}      /* menu_thread sees that it is no longer open */
+extern "C" void osk_native_confirm(uint64_t) {}
+
+static void text_begin(void)
+{
+    s_entry.start((const wchar_t*)s_text_req.initial, s_text_req.limit, s_text_req.prohibit & 1);
+    s_text = true;
+    open_menu();
+    s_pages = text_pages(s_opt.language ? lang_wide((const char*)g_langs[s_opt.language - 1].txt, g_langs[s_opt.language - 1].size) : L"");
+    s_page = 0; s_cell = 10;
+    s_grid = s_prev_btn != 0;       /* opened with a controller's button */
+    s_text_vk = 0;
+    osk_native_did_open(s_text_req.token);
+}
+
+static void text_end(bool ok)
+{
+    if (s_closing) return;
+    osk_native_did_finish(s_text_req.token, ok ? 0 : 1, (const uint16_t*)s_entry.text.c_str(), (uint32_t)s_entry.text.size());
+    close_menu(ok ? "text entered" : "text cancelled");
+}
+
+static void text_page(int p)
+{
+    s_page = (p + (int)s_pages.size()) % (int)s_pages.size();
+    s_cell = std::min(s_cell, (int)s_pages[s_page].size() - 1);
+}
+
+static void text_type_cell(void) { s_entry.insert(s_pages[s_page][s_cell]); }
+
+/* d-pad: round the edges; a page's last row may be short */
+static void text_move(int dx, int dy)
+{
+    const int n = (int)s_pages[s_page].size(), rows = (n + TEXT_COLS - 1) / TEXT_COLS;
+    const int x = (s_cell % TEXT_COLS + dx + TEXT_COLS) % TEXT_COLS, y = (s_cell / TEXT_COLS + dy + rows) % rows;
+    s_cell = std::min(y * TEXT_COLS + x, n - 1);
+}
+
+static void text_paste(HWND hw)
+{
+    if (!OpenClipboard(hw)) return;
+    if (HANDLE h = GetClipboardData(CF_UNICODETEXT))
+        if (const wchar_t* s = (const wchar_t*)GlobalLock(h)) {
+            for (; *s; s++) s_entry.insert(*s);
+            GlobalUnlock(h);
+        }
+    CloseClipboard();
+}
+
+/* Keyboard and mouse while a text is written. False: the message is not for it. */
+static bool text_msg(HWND hw, UINT msg, WPARAM wp, LPARAM lp)
+{
+    switch (msg) {
+    case WM_KEYDOWN: {
+        /* The key that opened this, still held, neither types nor confirms. */
+        if (!(lp & (1 << 30))) s_text_vk = (unsigned)wp;
+        if (s_text_vk != wp || s_closing) return true;
+        switch (wp) {
+        case VK_RETURN: if (now_ms() - s_anim_t0 > 400) text_end(true); break;   /* not the press that opened it, passed on by key_hook */
+        case VK_ESCAPE: text_end(false); break;
+        case VK_BACK:   s_entry.back(); break;
+        case VK_DELETE: s_entry.del(); break;
+        case VK_LEFT:   s_entry.left(); break;
+        case VK_RIGHT:  s_entry.right(); break;
+        case VK_HOME:   s_entry.caret = 0; break;
+        case VK_END:    s_entry.caret = s_entry.text.size(); break;
+        }
+        s_grid = false;
+        return true;
+    }
+    case WM_CHAR:
+        if (s_closing || ((lp & (1 << 30)) && !s_text_vk)) return true;
+        if (wp == 0x16) text_paste(hw); else s_entry.insert((wchar_t)wp);
+        return true;
+    case WM_IME_STARTCOMPOSITION:    /* what an IME is composing shows where it will go */
+        if (HIMC c = ImmGetContext(hw)) {
+            COMPOSITIONFORM f = {}; f.dwStyle = CFS_POINT;
+            f.ptCurrentPos = { (LONG)s_caret_at.X, (LONG)s_caret_at.Y };
+            ImmSetCompositionWindow(c, &f);
+            ImmReleaseContext(hw, c);
+        }
+        return false;
+    case WM_LBUTTONDOWN:
+        if (s_closing) return true;
+        for (auto& h : s_hits) {
+            if (!h.r.Contains((float)(short)LOWORD(lp), (float)(short)HIWORD(lp))) continue;
+            if (h.kind == 0) text_page(h.idx);
+            else if (h.kind == 1) { s_cell = h.idx; text_type_cell(); }
+            else if (h.kind == 5) s_entry.back();
+            else if (h.kind == 6) s_entry.insert(L' ');
+            else text_end(h.kind == 7);
+            break;
+        }
+        return true;
+    case WM_RBUTTONDOWN: case WM_MOUSEWHEEL: return true;
+    }
+    return false;
+}
+
 static LRESULT CALLBACK menu_proc(HWND hw, UINT msg, WPARAM wp, LPARAM lp)
 {
+    if (s_text && s_open) { if (text_msg(hw, msg, wp, lp)) return 0; if (msg == WM_SYSKEYDOWN) return DefWindowProcW(hw, msg, wp, lp); }
     switch (msg) {
     case WM_KEYDOWN: case WM_SYSKEYDOWN: {
         if (!s_open || s_closing) return 0;
@@ -1326,12 +1572,25 @@ static void pad_input(double t)
     const unsigned pressed = b & ~s_prev_btn;
     s_prev_btn = b;
     if (s_capture) { if (pressed & B_CIRCLE) s_capture = false; return; }
-    const unsigned dirs = B_UP | B_DOWN | B_LEFT | B_RIGHT;
+    const unsigned dirs = B_UP | B_DOWN | B_LEFT | B_RIGHT | (s_text ? B_SQUARE | B_L2 | B_R2 : 0u);
     unsigned act = pressed;
     /* d-pad repeat: 400 ms, then every 90 ms */
     if (pressed & dirs) { s_rep_btn = pressed & dirs; s_rep_at = t + 400; }
     else if ((b & s_rep_btn) && t >= s_rep_at) { act |= b & s_rep_btn; s_rep_at = t + 90; }
     else if (!(b & s_rep_btn)) s_rep_btn = 0;
+    if (s_text) {
+        if (act) s_grid = true;
+        if (act & (B_LEFT | B_RIGHT)) text_move(act & B_LEFT ? -1 : 1, 0);
+        if (act & (B_UP | B_DOWN)) text_move(0, act & B_UP ? -1 : 1);
+        if (act & (B_L1 | B_R1)) text_page(s_page + (act & B_L1 ? -1 : 1));
+        if (act & B_L2) s_entry.left();
+        if (act & B_R2) s_entry.right();
+        if (act & B_CROSS) text_type_cell();
+        if (act & B_SQUARE) s_entry.back();
+        if (act & B_TRIANGLE) s_entry.insert(L' ');
+        if (act & (B_START | B_CIRCLE)) text_end(act & B_START);
+        return;
+    }
     if (act & B_UP) move_sel(-1);
     if (act & B_DOWN) move_sel(1);
     if (act & B_LEFT) change(-1);
@@ -1385,6 +1644,12 @@ static DWORD WINAPI menu_thread(LPVOID)
 
         if (InterlockedExchange(&s_toggle_req, 0)) { if (s_open && !s_closing) close_menu("F1"); else open_menu(); }
         if (!s_open && InterlockedExchange(&s_pick_req, 0)) pick_begin();
+        if (!s_open) {
+            EnterCriticalSection(&s_text_cs);
+            s_text_req = s_text_asked; s_text_asked.token = 0;
+            LeaveCriticalSection(&s_text_cs);
+            if (s_text_req.token && osk_native_is_pending(s_text_req.token)) text_begin();
+        } else if (s_text && !s_closing && !osk_native_is_open(s_text_req.token)) close_menu("the game took the text back");
         track_window_pos(t);
 
         RECT cr; GetClientRect(s_game, &cr);
@@ -1400,12 +1665,14 @@ static DWORD WINAPI menu_thread(LPVOID)
                 s_release_wait = true;
                 if (!hidden_run()) SetForegroundWindow(s_game);
                 if (s_pick) pick_end();
+                s_text = false;
             } else if (visible) {
-                draw_menu(W, H, t);
+                if (s_text) draw_text(W, H, t); else draw_menu(W, H, t);
                 layer_show(s_menu, s_menu_layer, org.x, org.y);
             }
         } else if (s_release_wait) {
-            const unsigned held = cellPad_menu_buttons();
+            /* Enter and Escape are also the game's keys. */
+            const unsigned held = cellPad_menu_buttons() | (GetAsyncKeyState(VK_RETURN) < 0 || GetAsyncKeyState(VK_ESCAPE) < 0 ? B_START : 0u);
             if (!held) { s_release_wait = false; g_pad_suppress = 0; s_select_held = false; }
             else if (held & B_SELECT) {   /* Select ignored: buttons still held since the last close */
                 static double s_last_log = -1e9;
@@ -1493,6 +1760,7 @@ extern "C" void diva_options_menu_init(void)
 
     diva_options_load(s_ini, &s_opt);
     InitializeCriticalSection(&s_hd_cs);
+    InitializeCriticalSection(&s_text_cs);
     /* Started without the launcher (run.cmd): take the display and frame
      * rate from settings.ini too. Variables already set still win. */
     if (!getenv("PS3_FULLSCREEN"))

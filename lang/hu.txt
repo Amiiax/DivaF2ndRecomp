@@ -2539,6 +2539,8 @@ menu.Controls	Irányítás
 menu.Mods	Modok
 menu.Confirm	Kiválaszt
 menu.Back	Vissza
+menu.Delete	Törlés
+menu.Space	Szóköz
 menu.◀ ▶ Change	◀ ▶ Módosítás
 menu.L / R Tabs	L / R Lapok
 menu.F1 / Select Close	F1 / Select Bezárás

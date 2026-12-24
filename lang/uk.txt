@@ -2539,6 +2539,8 @@ menu.Controls	Керування
 menu.Mods	Моди
 menu.Confirm	Обрати
 menu.Back	Назад
+menu.Delete	Стерти
+menu.Space	Пробіл
 menu.◀ ▶ Change	◀ ▶ Змінити
 menu.L / R Tabs	L / R Вкладки
 menu.F1 / Select Close	F1 / Select Закрити

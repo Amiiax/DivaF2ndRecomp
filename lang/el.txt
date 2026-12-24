@@ -2539,6 +2539,8 @@ menu.Controls	Χειρισμός
 menu.Mods	Mods
 menu.Confirm	Επιλογή
 menu.Back	Πίσω
+menu.Delete	Διαγραφή
+menu.Space	Κενό
 menu.◀ ▶ Change	◀ ▶ Αλλαγή
 menu.L / R Tabs	L / R Καρτέλες
 menu.F1 / Select Close	F1 / Select Κλείσιμο

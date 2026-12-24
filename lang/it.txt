@@ -2912,6 +2912,8 @@ menu.Controls	Comandi
 menu.Mods	Mod
 menu.Confirm	Conferma
 menu.Back	Indietro
+menu.Delete	Cancella
+menu.Space	Spazio
 menu.◀ ▶ Change	◀ ▶ Cambia
 menu.L / R Tabs	L / R Schede
 menu.F1 / Select Close	F1 / Select Chiudi

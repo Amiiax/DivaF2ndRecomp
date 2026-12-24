@@ -2530,6 +2530,8 @@ menu.Controls	Comenzi
 menu.Mods	Moduri
 menu.Confirm	Alege
 menu.Back	Înapoi
+menu.Delete	Șterge
+menu.Space	Spațiu
 menu.◀ ▶ Change	◀ ▶ Schimbă
 menu.L / R Tabs	L / R File
 menu.F1 / Select Close	F1 / Select Închide

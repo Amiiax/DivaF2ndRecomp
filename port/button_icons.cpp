@@ -420,6 +420,8 @@ extern "C" void diva_button_icons_set(int mode)
     s_mode = mode;
 }
 
+extern "C" int diva_button_icons_xbox(void) { return s_xbox == 1; }
+
 /* Called a few times a second (options menu thread): follows the option and,
  * in Auto, the controllers; re-uploads the textures when it changes. */
 extern "C" void diva_button_icons_tick(void)

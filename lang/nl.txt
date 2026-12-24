@@ -2538,6 +2538,8 @@ menu.Controls	Besturing
 menu.Mods	Mods
 menu.Confirm	Bevestigen
 menu.Back	Terug
+menu.Delete	Wissen
+menu.Space	Spatie
 menu.◀ ▶ Change	◀ ▶ Wijzigen
 menu.L / R Tabs	L / R Tabbladen
 menu.F1 / Select Close	F1 / Select Sluiten

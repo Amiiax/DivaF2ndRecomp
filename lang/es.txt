@@ -2903,6 +2903,8 @@ menu.Controls	Controles
 menu.Mods	Mods
 menu.Confirm	Aceptar
 menu.Back	Volver
+menu.Delete	Borrar
+menu.Space	Espacio
 menu.◀ ▶ Change	◀ ▶ Cambiar
 menu.L / R Tabs	L / R Pestañas
 menu.F1 / Select Close	F1 / Select Cerrar

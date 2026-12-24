@@ -1270,6 +1270,63 @@ index ab241cfa..7da42815 100644
        } }
  
      /* Analog sticks */
+diff --git a/libs/misc/osk_native.c b/libs/misc/osk_native.c
+index 2178c226..dd01cd34 100644
+--- a/libs/misc/osk_native.c
++++ b/libs/misc/osk_native.c
+@@ -17,9 +17,11 @@
+ #include <stdio.h>
+ #include <stdlib.h>
+ #include <string.h>
++#ifndef _WIN32
+ #include <fcntl.h>
+ #include <sys/stat.h>
+ #include <unistd.h>
++#endif
+ 
+ extern uint32_t ppu_vm_size;   /* zero denotes the whole 32-bit mapping */
+ 
+@@ -71,6 +73,10 @@ static void control_init(void)   /* caller holds the lock */
+     }
+ }
+ 
++#ifdef _WIN32
++/* No mailbox on Windows: a test posts its keys to the host's window. */
++static uint64_t control_poll(void) { control_init(); return 0; }
++#else
+ static uint64_t control_command(const unsigned char* command, size_t n)
+ {
+     static const char prefix[] = "confirm ";
+@@ -107,6 +113,7 @@ static uint64_t control_poll(void)   /* caller holds the lock */
+     }
+     return 0;
+ }
++#endif
+ 
+ /* ---------------------------------------------------------------------------
+  * Guest input
+diff --git a/libs/misc/osk_native.h b/libs/misc/osk_native.h
+index c7a4ef4c..c038356d 100644
+--- a/libs/misc/osk_native.h
++++ b/libs/misc/osk_native.h
+@@ -12,6 +12,7 @@
+  *   PS3RECOMP_NATIVE_OSK_HEADLESS  POSIX without a toolkit dialog; a dialog is
+  *                                  confirmed only through the control mailbox
+  *                                  (osk_headless.c).
++ *   PS3RECOMP_NATIVE_OSK_PORT      the port supplies the host itself (any system).
+  * PS3RECOMP_DISABLE_NATIVE_OSK forces the legacy stub. PS3RECOMP_TEST_NATIVE_OSK
+  * builds the lifecycle for a test that supplies its own host.
+  */
+@@ -20,7 +21,8 @@
+ #include <stdint.h>
+ 
+ #if (!defined(_WIN32) && !defined(__APPLE__) && defined(PS3RECOMP_NATIVE_OSK_HEADLESS) && \
+-     !defined(PS3RECOMP_DISABLE_NATIVE_OSK)) || defined(PS3RECOMP_TEST_NATIVE_OSK)
++     !defined(PS3RECOMP_DISABLE_NATIVE_OSK)) || defined(PS3RECOMP_TEST_NATIVE_OSK) || \
++    defined(PS3RECOMP_NATIVE_OSK_PORT)
+ #define PS3RECOMP_NATIVE_OSK 1
+ #endif
+ 
 diff --git a/libs/spurs/cellSpurs.c b/libs/spurs/cellSpurs.c
 index 1d3c7272..72c799c6 100644
 --- a/libs/spurs/cellSpurs.c

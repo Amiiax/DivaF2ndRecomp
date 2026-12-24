@@ -2538,6 +2538,8 @@ menu.Controls	Ohjaimet
 menu.Mods	Modit
 menu.Confirm	Valitse
 menu.Back	Takaisin
+menu.Delete	Poista
+menu.Space	Välilyönti
 menu.◀ ▶ Change	◀ ▶ Muuta
 menu.L / R Tabs	L / R Välilehdet
 menu.F1 / Select Close	F1 / Select Sulje

@@ -2539,6 +2539,8 @@ menu.Controls	Sterowanie
 menu.Mods	Mody
 menu.Confirm	Wybierz
 menu.Back	Wróć
+menu.Delete	Usuń
+menu.Space	Spacja
 menu.◀ ▶ Change	◀ ▶ Zmień
 menu.L / R Tabs	L / R Karty
 menu.F1 / Select Close	F1 / Select Zamknij

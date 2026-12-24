@@ -2540,6 +2540,8 @@ menu.Controls	조작
 menu.Mods	모드
 menu.Confirm	선택
 menu.Back	뒤로
+menu.Delete	지우기
+menu.Space	띄어쓰기
 menu.◀ ▶ Change	◀ ▶ 변경
 menu.L / R Tabs	L / R 탭
 menu.F1 / Select Close	F1 / Select 닫기

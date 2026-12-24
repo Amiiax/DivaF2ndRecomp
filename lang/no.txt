@@ -2529,6 +2529,8 @@ menu.Controls	Kontroller
 menu.Mods	Modder
 menu.Confirm	Velg
 menu.Back	Tilbake
+menu.Delete	Slett
+menu.Space	Mellomrom
 menu.◀ ▶ Change	◀ ▶ Endre
 menu.L / R Tabs	L / R Faner
 menu.F1 / Select Close	F1 / Select Lukk

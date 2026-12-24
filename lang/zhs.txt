@@ -2539,6 +2539,8 @@ menu.Controls	操作
 menu.Mods	Mod
 menu.Confirm	确定
 menu.Back	返回
+menu.Delete	删除
+menu.Space	空格
 menu.◀ ▶ Change	◀ ▶ 更改
 menu.L / R Tabs	L / R 标签页
 menu.F1 / Select Close	F1 / Select 关闭

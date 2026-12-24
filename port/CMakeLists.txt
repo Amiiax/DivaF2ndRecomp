@@ -243,6 +243,9 @@ endif()
 # F1 options menu drawn over the game window (options_menu.cpp).
 if(WIN32)
     target_sources(${PROJECT_NAME} PRIVATE options_menu.cpp launcher/options.c)
+    # It is also where the player types (cellOskDialog).
+    target_compile_definitions(ps3recomp_runtime PRIVATE PS3RECOMP_NATIVE_OSK_PORT=1)
+    target_link_libraries(${PROJECT_NAME} PRIVATE imm32)
     # Xbox button icons (button_icons.cpp): the atlas, embedded as a byte array.
     set(_icons_png "${CMAKE_CURRENT_SOURCE_DIR}/../assets/button_icons_xbox.png")
     set(_icons_c "${CMAKE_CURRENT_BINARY_DIR}/button_icons_png.c")

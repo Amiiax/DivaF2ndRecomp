@@ -2529,6 +2529,8 @@ menu.Controls	Controls
 menu.Mods	Mods
 menu.Confirm	Tria
 menu.Back	Enrere
+menu.Delete	Esborra
+menu.Space	Espai
 menu.◀ ▶ Change	◀ ▶ Canvia
 menu.L / R Tabs	L / R Pestanyes
 menu.F1 / Select Close	F1 / Select Tanca

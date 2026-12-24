@@ -2529,6 +2529,8 @@ menu.Controls	Kontroller
 menu.Mods	Moddar
 menu.Confirm	Välj
 menu.Back	Tillbaka
+menu.Delete	Radera
+menu.Space	Blanksteg
 menu.◀ ▶ Change	◀ ▶ Ändra
 menu.L / R Tabs	L / R Flikar
 menu.F1 / Select Close	F1 / Select Stäng

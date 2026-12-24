@@ -2529,6 +2529,8 @@ menu.Controls	Styring
 menu.Mods	Mods
 menu.Confirm	Vælg
 menu.Back	Tilbage
+menu.Delete	Slet
+menu.Space	Mellemrum
 menu.◀ ▶ Change	◀ ▶ Skift
 menu.L / R Tabs	L / R Faner
 menu.F1 / Select Close	F1 / Select Luk

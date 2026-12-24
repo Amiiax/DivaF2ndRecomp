@@ -2903,6 +2903,8 @@ menu.Controls	Steuerung
 menu.Mods	Mods
 menu.Confirm	OK
 menu.Back	Zurück
+menu.Delete	Löschen
+menu.Space	Leerzeichen
 menu.◀ ▶ Change	◀ ▶ Ändern
 menu.L / R Tabs	L / R Reiter
 menu.F1 / Select Close	F1 / Select Schließen

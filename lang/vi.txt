@@ -2539,6 +2539,8 @@ menu.Controls	Điều khiển
 menu.Mods	Mod
 menu.Confirm	Chọn
 menu.Back	Quay lại
+menu.Delete	Xóa
+menu.Space	Dấu cách
 menu.◀ ▶ Change	◀ ▶ Đổi
 menu.L / R Tabs	L / R Thẻ
 menu.F1 / Select Close	F1 / Select Đóng

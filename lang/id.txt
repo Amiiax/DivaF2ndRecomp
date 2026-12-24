@@ -2538,6 +2538,8 @@ menu.Controls	Kontrol
 menu.Mods	Mod
 menu.Confirm	Pilih
 menu.Back	Kembali
+menu.Delete	Hapus
+menu.Space	Spasi
 menu.◀ ▶ Change	◀ ▶ Ubah
 menu.L / R Tabs	L / R Tab
 menu.F1 / Select Close	F1 / Select Tutup
