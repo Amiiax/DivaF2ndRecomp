@@ -822,7 +822,7 @@ index 7e222c92..e4c6f4d5 100644
      }
      if (!v->hasPic)
 diff --git a/libs/input/cellPad.c b/libs/input/cellPad.c
-index ab241cfa..91b75155 100644
+index ab241cfa..7da42815 100644
 --- a/libs/input/cellPad.c
 +++ b/libs/input/cellPad.c
 @@ -97,6 +97,14 @@ static int           s_pad_initialized = 0;
@@ -1254,14 +1254,19 @@ index ab241cfa..91b75155 100644
       *   echo 0x0040 4 > pad.txt  # DOWN for 4 reports (menus auto-repeat a
       *                            # long hold; the default is 40)
       */
-@@ -1092,7 +1412,9 @@ skip_inject: ;
+@@ -1092,7 +1412,14 @@ skip_inject: ;
            if (held_n > 0) {
                if (data->len > 0) held_n--;
                data->button[CELL_PAD_BTN_OFFSET_DIGITAL1] |= (u16)(held_mask & 0xFF);
 -              data->button[CELL_PAD_BTN_OFFSET_DIGITAL2] |= (u16)((held_mask >> 8) & 0xFF); }
 +              data->button[CELL_PAD_BTN_OFFSET_DIGITAL2] |= (u16)((held_mask >> 8) & 0xFF);
-+              /* bit 16: left stick pushed fully left for the hold (a flick). */
-+              if (held_mask & 0x10000u) { hs->analog_lx = 0; hs->analog_ly = 128; hs->connected = 1; } }
++              /* bits 16-19: left stick fully left, right, up, down for the hold (a
++               * flick when short); bits 20-23: the right stick. */
++              if (held_mask & 0xFF0000u) {
++                  const unsigned l = held_mask >> 16, r = held_mask >> 20;
++                  hs->analog_lx = l & 1 ? 0 : l & 2 ? 255 : 128; hs->analog_ly = l & 4 ? 0 : l & 8 ? 255 : 128;
++                  hs->analog_rx = r & 1 ? 0 : r & 2 ? 255 : 128; hs->analog_ry = r & 4 ? 0 : r & 8 ? 255 : 128;
++                  hs->connected = 1; } }
        } }
  
      /* Analog sticks */
