@@ -4264,3 +4264,4 @@ button.PRESS START BUTTON	PAINA START
 button.LOAD GAME	LATAA PELI
 button.NEW GAME	UUSI PELI
 button.IMPORT	TUO
+button.card	! Paina, kun/kuvake osuu/maaliin!

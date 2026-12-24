@@ -4810,3 +4810,4 @@ button.PRESS START BUTTON	APPUYEZ SUR START
 button.LOAD GAME	CHARGER LA PARTIE
 button.NEW GAME	NOUVELLE PARTIE
 button.IMPORT	IMPORTER
+button.card	! Appuyez/quand l'icône/touche la cible !

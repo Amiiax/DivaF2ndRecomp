@@ -4315,3 +4315,4 @@ button.PRESS START BUTTON	PREMI START
 button.LOAD GAME	CARICA PARTITA
 button.NEW GAME	NUOVA PARTITA
 button.IMPORT	IMPORTA
+button.card	! Premi il tasto/quando arriva/sul bersaglio!

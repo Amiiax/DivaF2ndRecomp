@@ -4250,3 +4250,4 @@ button.PRESS START BUTTON	TRYK PÅ START
 button.LOAD GAME	INDLÆS SPIL
 button.NEW GAME	NYT SPIL
 button.IMPORT	IMPORTER
+button.card	! Tryk, når/ikonet rammer/målet!

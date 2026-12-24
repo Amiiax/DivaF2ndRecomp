@@ -4265,3 +4265,4 @@ button.PRESS START BUTTON	STISKNĚTE START
 button.LOAD GAME	NAČÍST HRU
 button.NEW GAME	NOVÁ HRA
 button.IMPORT	IMPORT
+button.card	! Stiskni, až/ikona doletí/k cíli!

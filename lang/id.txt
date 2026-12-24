@@ -4260,3 +4260,4 @@ button.PRESS START BUTTON	TEKAN START
 button.LOAD GAME	MUAT GAME
 button.NEW GAME	GAME BARU
 button.IMPORT	IMPOR
+button.card	! Tekan tombol/saat ikonnya/kena target!

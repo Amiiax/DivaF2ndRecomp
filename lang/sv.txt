@@ -4249,3 +4249,4 @@ button.PRESS START BUTTON	TRYCK PÅ START
 button.LOAD GAME	LADDA SPEL
 button.NEW GAME	NYTT SPEL
 button.IMPORT	IMPORTERA
+button.card	! Tryck när/ikonen träffar/målet!

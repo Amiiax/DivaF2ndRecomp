@@ -4305,3 +4305,4 @@ button.PRESS START BUTTON	PULSA START
 button.LOAD GAME	CARGAR PARTIDA
 button.NEW GAME	NUEVA PARTIDA
 button.IMPORT	IMPORTAR
+button.card	! Pulsa el botón/cuando llegue/al objetivo.

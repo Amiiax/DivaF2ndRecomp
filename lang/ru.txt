@@ -4273,3 +4273,4 @@ button.PRESS START BUTTON	НАЖМИТЕ START
 button.LOAD GAME	ПРОДОЛЖИТЬ
 button.NEW GAME	НОВАЯ ИГРА
 button.IMPORT	ИМПОРТ
+button.card	! Жмите, когда/значок долетит/до цели!

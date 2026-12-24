@@ -4253,3 +4253,4 @@ button.PRESS START BUTTON	START'A BAS
 button.LOAD GAME	OYUNU YÜKLE
 button.NEW GAME	YENİ OYUN
 button.IMPORT	AKTAR
+button.card	! İkon hedefe/ulaşınca/düğmeye bas!

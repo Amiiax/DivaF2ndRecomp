@@ -4265,3 +4265,4 @@ button.PRESS START BUTTON	NHẤN START
 button.LOAD GAME	CHƠI TIẾP
 button.NEW GAME	CHƠI MỚI
 button.IMPORT	NHẬP
+button.card	! Nhấn nút khi/biểu tượng/bay tới đích!

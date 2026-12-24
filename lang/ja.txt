@@ -4319,3 +4319,4 @@ button.PRESS START BUTTON	STARTボタンを押してね
 button.LOAD GAME	つづきから
 button.NEW GAME	はじめから
 button.IMPORT	引き継ぎ
+button.card	が飛んできたら/ターゲットに/合わせて押してね！

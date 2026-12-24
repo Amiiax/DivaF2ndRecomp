@@ -4250,3 +4250,4 @@ button.PRESS START BUTTON	請按START
 button.LOAD GAME	讀取進度
 button.NEW GAME	新遊戲
 button.IMPORT	匯入
+button.card	圖示來了！/碰到目標時/按下按鍵！

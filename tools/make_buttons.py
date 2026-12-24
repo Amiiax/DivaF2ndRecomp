@@ -481,6 +481,53 @@ def home(text, w, h, top, foot, ink, shade, font):
     return np.dstack((rgb, out * 255)).round().clip(0, 255).astype(np.uint8)
 
 
+# The blackboard on the Tutorial's card (spr_sel_pvsw, texture 0, 512 high; the card is at 602, 2), seen askew: where the
+# three lines start (x, foot, room), their slope, the trail of the note that comes down.
+CARD = [(27, 99.5, 108), (5, 132.5, 130), (5, 159.5, 118)]
+SLOPE = 0.2557
+TRAIL = [(138.5, 44), (142, 60), (146, 78), (148.5, 92), (147.5, 108), (145, 127)]
+
+
+def card(lines, font):
+    """Records' places and blocks (block column, row from the bottom, DXT5): the lines on the board's green."""
+    a = Image.new("L", (168 * SS, 176 * SS))
+    cap = -font.getbbox("H", anchor="ls")[1]
+    c = 1 / (1 + SLOPE ** 2) ** 0.5
+    k = min(14 / cap, *(room / c / font.getlength(t) for t, (_, _, room) in zip(lines, CARD)))      # one size for all
+    ky = max(k, 11 / cap)
+    for text, (x, foot, _) in zip(lines, CARD):
+        x0, y0, x1, y1 = font.getbbox(text, anchor="ls")
+        w = Image.new("L", (x1 - x0 + 40, y1 - y0 + 40))
+        ImageDraw.Draw(w).text((20 - x0, 20 - y0), text, 255, font, "ls")
+        # each point of the picture, in the word's own axes
+        s = 1 / SS
+        w = w.transform(a.size, Image.AFFINE, (
+            c * s / k, -SLOPE * c * s / k, 20 - x0 - (c * x - SLOPE * c * foot) / k,
+            SLOPE * c * s / ky, c * s / ky, 20 - y0 - (SLOPE * c * x + c * foot) / ky), Image.BICUBIC)
+        a.paste(255, mask=w)
+    line = Image.new("L", a.size)
+    ImageDraw.Draw(line).line([(x * SS, y * SS) for x, y in TRAIL], 255, round(1.8 * SS), "curve")
+    a, line = (np.asarray(i.resize((168, 176), Image.BOX), np.float32) / 255 for i in (a, line))
+    for by in range(10, 43):
+        for bx in range(0, 42):
+            x, y = bx * 4 - 2, by * 4 - 2        # the card is at 2 px of a block
+            low = [f - SLOPE * (x + 2 - x0) for x0, f, _ in CARD]
+            if not low[0] - 20 < y + 2 < low[2] + 9 or x > 164 or (x < 21 and 84 < y < 108) or (y > 125 and x > 129):
+                continue                         # the board's edge, the round symbol, the falling note stay
+            cells = (slice(max(y, 0), y + 4), slice(max(x, 0), x + 4))
+            t, ink = a[cells], (238, 244, 238)
+            if x > 134:
+                t, ink = line[cells] * min(1, (y - 30) / 50), (112, 66, 40)
+            t = np.pad(t, ((4 - t.shape[0], 0), (4 - t.shape[1], 0)))[::-1].reshape(-1)
+            g = (2, 93.2 - 0.0146 * x - 0.0519 * y, 24.7 - 0.0141 * x - 0.0739 * y)
+            ends = [int(e[0]) >> 3 << 11 | int(e[1] + 1) >> 2 << 5 | int(e[2]) >> 3 for e in (ink, g)]
+            code = np.array([1, 3, 2, 0])[np.rint(t * 3).astype(int)]            # 1 = the board ... 0 = the ink
+            if ends[0] < ends[1]:
+                ends, code = ends[::-1], code ^ 1
+            bits = int((code.astype(np.uint64) << (2 * np.arange(16, dtype=np.uint64))).sum())
+            yield 150 + bx, 127 - by, struct.pack("<BB6xHHI", 255, 255, *ends, bits)
+
+
 def title(text, w, h, x, y, tw, th, top, foot, style, font):
     """A word of the title screen in its edge and its light, with the 2 px margin: DXT5 blocks, bottom row first."""
     ink, line, width, light, blur = TITLE_STYLE[style]
@@ -658,6 +705,16 @@ def main():
                 W, H, b = title(words[word], w, h, tx, ty, tw, th, top, low, style, font)
                 data += struct.pack(">32s5I", f"{lang}:spr_adv_cmn.spr".encode(), 1, (x - 2) // 4, (2048 - y + 2 - H) // 4, W // 4, H // 4) + b
                 n += 1
+        if words.get("card"):
+            runs = {}
+            for bx, by, b in card(words["card"].split("/"), font):
+                runs.setdefault(by, []).append((bx, b))
+            for by, row in runs.items():
+                while row:
+                    m = next((i for i in range(1, len(row)) if row[i][0] != row[0][0] + i), len(row))      # side by side
+                    data += struct.pack(">32s5I", f"{lang}:spr_sel_pvsw.spr".encode(), 0, row[0][0], by, m, 1) + b"".join(b for _, b in row[:m])
+                    row = row[m:]
+            n += 1
     homes = []
     for tex, w, h, top, foot, ink, shade, word in HOME:
         for lang, (words, font) in langs.items():

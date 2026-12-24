@@ -4264,3 +4264,4 @@ button.PRESS START BUTTON	ΠΑΤΑ START
 button.LOAD GAME	ΦΟΡΤΩΣΗ
 button.NEW GAME	ΝΕΟ ΠΑΙΧΝΙΔΙ
 button.IMPORT	ΕΙΣΑΓΩΓΗ
+button.card	! Πάτα το κουμπί/όταν φτάσει/στον στόχο!

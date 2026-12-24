@@ -4247,3 +4247,4 @@ button.PRESS START BUTTON	PREM START
 button.LOAD GAME	CARREGA PARTIDA
 button.NEW GAME	PARTIDA NOVA
 button.IMPORT	IMPORTA
+button.card	! Prem el botó/quan arribi/a l'objectiu!
