@@ -3065,6 +3065,25 @@ button.Plays	Partidas
 button.START EDITING	COMEÇAR A EDITAR
 button.Measure	Medir
 button.Password	Senha
+button.mini rps	Primeiro, pedra, papel e tesoura.
+button.mini win	Se ganhar, aponte o dedo para um lado/com o direcional. Se o outro olhar/para lá, você vence!
+button.mini lose	Se perder, olhe para um lado com o/direcional. Só não olhe para onde/o outro apontar!
+button.mini goal	Ganha quem fizer 2!
+button.mini choose	Escolha um lado!
+button.mini press	Aperte uma direção!
+button.mini song	Bata palmas ao som de Yankee Doodle!/Quando aparecerem dois _, aperte L3 e R3!
+button.mini stick	Mova os analógicos na direção da _!
+button.mini gauge	Acerte o ritmo para encher a barra./Passe da coroa e você vence!
+button.mini tempo	Cuidado: a cada estrofe fica mais rápido!
+button.mini push	Aperte!
+button.mini flick	Mova!
+button.mini chant1	Jo,
+button.mini chant2	ken...!
+button.mini again1	Mais
+button.mini again2	uma...!
+button.mini look1	Olha
+button.mini look2	lá...!
+button.mini next	Continuar
 room.18032	Cyberpod (Miku)
 room.18090	Cyberpod (Rin)
 room.18147	Cyberpod (Len)

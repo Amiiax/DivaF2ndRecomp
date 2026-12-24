@@ -2739,6 +2739,25 @@ button.Plays	Φορές
 button.START EDITING	ΕΝΑΡΞΗ EDIT
 button.Measure	Μέτρηση
 button.Password	Κωδικός
+button.mini rps	Πρώτα πέτρα, ψαλίδι, χαρτί.
+button.mini win	Αν κερδίσεις, δείξε προς μια πλευρά/με τα βελάκια. Αν ο άλλος κοιτάξει/προς τα εκεί, νίκησες!
+button.mini lose	Αν χάσεις, κοίτα προς μια πλευρά/με τα βελάκια. Μόνο μην κοιτάξεις/εκεί που δείχνει ο άλλος!
+button.mini goal	Στις 2 νίκες!
+button.mini choose	Διάλεξε πλευρά!
+button.mini press	Πάτα μια κατεύθυνση!
+button.mini song	Παίξτε παλαμάκια με το Yankee Doodle!/Όταν βγουν δύο _, πάτα L3 και R3!
+button.mini stick	Σπρώξε τους μοχλούς προς τα εκεί που δείχνει το _!
+button.mini gauge	Κράτα τον ρυθμό και γέμισε την μπάρα./Πέρνα την κορόνα και νίκησες!
+button.mini tempo	Προσοχή! Σε κάθε στροφή ο ρυθμός ανεβαίνει!
+button.mini push	Πάτα!
+button.mini flick	Σπρώξε!
+button.mini chant1	Πέτρα,
+button.mini chant2	ψαλίδι...!
+button.mini again1	Άλλη
+button.mini again2	μία...!
+button.mini look1	Κοίτα
+button.mini look2	εκεί...!
+button.mini next	Συνέχεια
 module.2.name	Βαθύς ουρανός
 module.3.name	Μοβ πεταλούδα
 module.5.name	Κορίτσι του εργαστηρίου

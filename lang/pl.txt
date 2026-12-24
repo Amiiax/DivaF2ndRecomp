@@ -2740,6 +2740,25 @@ button.Plays	Gry
 button.START EDITING	ZACZNIJ EDYCJĘ
 button.Measure	Zmierz
 button.Password	Hasło
+button.mini rps	Najpierw papier, kamień, nożyce.
+button.mini win	Wygrana? Wskaż palcem dowolną stronę/krzyżakiem. Jeśli rywal spojrzy/w tę samą, zwyciężasz!
+button.mini lose	Przegrana? Spójrz krzyżakiem/w dowolną stronę, byle nie tam,/gdzie wskazuje rywal!
+button.mini goal	Gra do 2 wygranych!
+button.mini choose	Wybierz kierunek!
+button.mini press	Naciśnij kierunek!
+button.mini song	Klaszczcie razem do Yankee Doodle!/Gdy pojawią się dwa _, naciśnij L3 i R3!
+button.mini stick	Wychylaj gałki tam, gdzie wskazuje _!
+button.mini gauge	Trzymaj rytm, by napełnić wskaźnik./Przekrocz koronę, a wygrasz!
+button.mini tempo	Uwaga: z każdą zwrotką jest szybciej!
+button.mini push	Wciśnij!
+button.mini flick	Wychyl!
+button.mini chant1	Papier,
+button.mini chant2	kamień...!
+button.mini again1	Jeszcze
+button.mini again2	raz...!
+button.mini look1	Patrz
+button.mini look2	tam...!
+button.mini next	Dalej
 module.2.name	Głębokie niebo
 module.3.name	Fioletowy motyl
 module.5.name	Laborantka

@@ -2739,6 +2739,25 @@ button.Plays	Main
 button.START EDITING	MULAI EDIT
 button.Measure	Ukur
 button.Password	Kata sandi
+button.mini rps	Pertama, suit dulu.
+button.mini win	Kalau menang, tunjuk satu arah dengan/tombol arah. Kalau lawan menoleh/ke arah yang sama, kamu menang!
+button.mini lose	Kalau kalah, menolehlah dengan tombol/arah. Jangan sampai menoleh/ke arah yang ditunjuk lawan!
+button.mini goal	Menang 2 kali!
+button.mini choose	Pilih arah!
+button.mini press	Tekan tombol arah!
+button.mini song	Tepuk tangan berdua diiringi Yankee Doodle!/Saat muncul dua _, tekan L3 dan R3!
+button.mini stick	Dorong stik ke arah _ yang muncul!
+button.mini gauge	Ikuti irama untuk mengisi meteran./Lewati tanda mahkota dan kamu menang!
+button.mini tempo	Awas! Tiap bait temponya makin cepat!
+button.mini push	Tekan!
+button.mini flick	Dorong!
+button.mini chant1	Gunting,
+button.mini chant2	batu...!
+button.mini again1	Sekali
+button.mini again2	lagi...!
+button.mini look1	Lihat
+button.mini look2	sana...!
+button.mini next	Lanjut
 module.2.name	Langit Dalam
 module.3.name	Kupu-Kupu Ungu
 module.5.name	Gadis Laboratorium

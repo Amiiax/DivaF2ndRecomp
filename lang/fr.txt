@@ -3606,6 +3606,25 @@ button.Plays	Parties
 button.START EDITING	CRÉER L'EDIT
 button.Measure	Mesurer
 button.Password	Mot de passe
+button.mini rps	On commence par pierre-feuille-ciseaux.
+button.mini win	En cas de victoire, pointez le doigt/dans une direction avec la croix./Si l'autre regarde par là, c'est gagné !
+button.mini lose	En cas de défaite, tournez la tête/avec la croix. Ne regardez pas là/où l'autre pointe le doigt !
+button.mini goal	2 manches gagnantes !
+button.mini choose	Choisissez !
+button.mini press	Choisissez une direction !
+button.mini song	Tapez dans vos mains sur Yankee Doodle !/Quand deux _ apparaissent, appuyez sur L3 et R3 !
+button.mini stick	Poussez les sticks dans le sens de la flèche _ !
+button.mini gauge	Restez en rythme pour remplir la jauge de synchro./Dépassez la couronne pour gagner !
+button.mini tempo	Attention, le rythme accélère à chaque couplet !
+button.mini push	Appui !
+button.mini flick	Hop !
+button.mini chant1	Chi,
+button.mini chant2	fou...!
+button.mini again1	Encore
+button.mini again2	un...!
+button.mini look1	Regarde
+button.mini look2	là...!
+button.mini next	Continuer
 room.18032	Cyberpod (Miku)
 room.18090	Cyberpod (Rin)
 room.18147	Cyberpod (Len)

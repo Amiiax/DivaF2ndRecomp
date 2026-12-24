@@ -3103,6 +3103,25 @@ button.Plays	Partidas
 button.START EDITING	EMPEZAR A EDITAR
 button.Measure	Medir
 button.Password	Contraseña
+button.mini rps	Primero, piedra, papel o tijera.
+button.mini win	Si ganas, señala con el dedo hacia/un lado con la cruceta. Si el otro/mira hacia allí, ¡ganas!
+button.mini lose	Si pierdes, mira hacia un lado con/la cruceta. ¡No mires hacia donde/señala el otro!
+button.mini goal	¡Gana quien logre 2!
+button.mini choose	¡Elige dirección!
+button.mini press	¡Pulsa una dirección!
+button.mini song	¡Juega a las palmas al son de Yankee Doodle!/Cuando salgan dos _, ¡pulsa L3 y R3!
+button.mini stick	¡Mueve los sticks hacia donde apunte la _!
+button.mini gauge	Sigue el ritmo para llenar el indicador./¡Pasa de la corona y ganas!
+button.mini tempo	¡Ojo! ¡Cada estrofa va más rápido!
+button.mini push	¡Pulsa!
+button.mini flick	¡Dale!
+button.mini chant1	Piedra,
+button.mini chant2	papel...!
+button.mini again1	Otra
+button.mini again2	vez...!
+button.mini look1	Mira
+button.mini look2	allí...!
+button.mini next	Seguir
 room.18032	Cibercápsula (Miku)
 room.18090	Cibercápsula (Rin)
 room.18147	Cibercápsula (Len)

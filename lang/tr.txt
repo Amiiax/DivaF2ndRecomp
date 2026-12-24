@@ -2731,6 +2731,25 @@ button.Plays	Oyun
 button.START EDITING	DÜZENLEMEYE BAŞLA
 button.Measure	Ölç
 button.Password	Şifre
+button.mini rps	Önce taş, kâğıt, makas.
+button.mini win	Kazanırsan yön tuşlarıyla parmağını/bir yöne uzat. Rakibin de o yöne/bakarsa sen kazanırsın!
+button.mini lose	Kaybedersen yön tuşlarıyla bir yöne/bak. Sakın rakibinin/gösterdiği yöne bakma!
+button.mini goal	2 yapan kazanır!
+button.mini choose	Bir yön seç!
+button.mini press	Bir yön tuşuna bas!
+button.mini song	Yankee Doodle eşliğinde el çırpın!/İki _ çıkınca L3 ve R3 tuşlarına bas!
+button.mini stick	Çubukları _ yönüne it!
+button.mini gauge	Ritmi tuttur, göstergeyi doldur./Tacı geçersen kazanırsın!
+button.mini tempo	Dikkat! Her kıtada tempo artar!
+button.mini push	Bas!
+button.mini flick	İt!
+button.mini chant1	Taş,
+button.mini chant2	kâğıt...!
+button.mini again1	Bir
+button.mini again2	daha...!
+button.mini look1	Bak,
+button.mini look2	orada...!
+button.mini next	Devam
 module.2.name	Derin Gökyüzü
 module.3.name	Mor Kelebek
 module.5.name	Laboratuvar Kızı

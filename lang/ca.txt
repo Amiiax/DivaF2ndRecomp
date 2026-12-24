@@ -2729,6 +2729,25 @@ button.Plays	Partides
 button.START EDITING	COMENÇA A EDITAR
 button.Measure	Mesura
 button.Password	Contrasenya
+button.mini rps	Primer, pedra, paper, tisora.
+button.mini win	Si guanyes, assenyala cap a un costat/amb la creueta. Si l'altre mira/cap allà, has guanyat!
+button.mini lose	Si perds, mira cap a un costat amb/la creueta. Però no miris cap on/assenyala l'altre!
+button.mini goal	Guanya qui en faci 2!
+button.mini choose	Tria direcció!
+button.mini press	Prem una direcció!
+button.mini song	Piqueu de mans al ritme de Yankee Doodle!/Quan surtin dos _, prem L3 i R3!
+button.mini stick	Mou els sticks cap on apunti la _!
+button.mini gauge	Segueix el ritme per omplir la barra./Si passes de la corona, guanyes!
+button.mini tempo	Compte! A cada estrofa va més ràpid!
+button.mini push	Prem!
+button.mini flick	Mou!
+button.mini chant1	Pedra,
+button.mini chant2	paper...!
+button.mini again1	Una
+button.mini again2	més...!
+button.mini look1	Mira
+button.mini look2	allà...!
+button.mini next	Continua
 module.2.name	Cel profund
 module.3.name	Papallona violeta
 module.5.name	Noia de laboratori

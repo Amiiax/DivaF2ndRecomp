@@ -2729,6 +2729,25 @@ button.Plays	Spel
 button.START EDITING	BÖRJA REDIGERA
 button.Measure	Mät
 button.Password	Lösenord
+button.mini rps	Först sten, sax, påse.
+button.mini win	Vinner du pekar du åt valfritt håll/med styrkorset. Tittar den andra/åt samma håll har du vunnit!
+button.mini lose	Förlorar du tittar du åt valfritt håll/med styrkorset. Titta bara inte dit/den andra pekar!
+button.mini goal	Först till 2 vinner!
+button.mini choose	Välj riktning!
+button.mini press	Tryck på en riktning!
+button.mini song	Klappa händer till Yankee Doodle!/När två _ visas trycker du på L3 och R3!
+button.mini stick	Knuffa spakarna åt det håll _ pekar!
+button.mini gauge	Håll takten och fyll mätaren./Kom förbi kronan så vinner du!
+button.mini tempo	Se upp! Det går fortare för varje vers!
+button.mini push	Tryck!
+button.mini flick	Knuffa!
+button.mini chant1	Sten,
+button.mini chant2	sax...!
+button.mini again1	En gång
+button.mini again2	till...!
+button.mini look1	Titta
+button.mini look2	där...!
+button.mini next	Fortsätt
 module.2.name	Djup himmel
 module.3.name	Violett fjäril
 module.5.name	Labbtjej

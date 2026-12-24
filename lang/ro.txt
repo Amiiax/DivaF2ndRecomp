@@ -2731,6 +2731,25 @@ button.Plays	Jocuri
 button.START EDITING	ÎNCEPE EDITAREA
 button.Measure	Măsoară
 button.Password	Parolă
+button.mini rps	Întâi piatră, foarfecă, hârtie.
+button.mini win	Dacă ai câștigat, arată cu degetul/într-o parte din săgeți. Dacă/celălalt se uită acolo, ai învins!
+button.mini lose	Dacă ai pierdut, uită-te într-o parte/din săgeți. Numai să nu fie/partea spre care arată celălalt!
+button.mini goal	Se joacă până la 2!
+button.mini choose	Alege direcția!
+button.mini press	Apasă o direcție!
+button.mini song	Bateți din palme pe Yankee Doodle!/Când apar două _, apasă L3 și R3!
+button.mini stick	Împinge stickurile încotro arată _!
+button.mini gauge	Ține ritmul ca să umpli bara./Treci de coroană și ai câștigat!
+button.mini tempo	Atenție! La fiecare strofă merge mai repede!
+button.mini push	Apasă!
+button.mini flick	Împinge!
+button.mini chant1	Unu,
+button.mini chant2	doi...!
+button.mini again1	Încă
+button.mini again2	o dată...!
+button.mini look1	Uite
+button.mini look2	acolo...!
+button.mini next	Continuă
 module.2.name	Cer adânc
 module.3.name	Fluture violet
 module.5.name	Fata din laborator

@@ -3101,6 +3101,25 @@ button.Plays	Spiele
 button.START EDITING	EDIT STARTEN
 button.Measure	Messen
 button.Password	Passwort
+button.mini rps	Zuerst: Schere, Stein, Papier.
+button.mini win	Gewonnen? Zeig mit dem Steuerkreuz/in eine Richtung. Schaut der andere/auch dorthin, hast du gewonnen!
+button.mini lose	Verloren? Schau mit dem Steuerkreuz/in eine Richtung, aber nicht dorthin,/wohin der andere zeigt!
+button.mini goal	Wer 2-mal siegt!
+button.mini choose	Wähle die Richtung!
+button.mini press	Drück eine Richtungstaste!
+button.mini song	Klatscht zusammen zu Yankee Doodle!/Erscheinen zwei _, drück L3 und R3!
+button.mini stick	Stoß die Sticks in Richtung des Pfeils _!
+button.mini gauge	Triff den Takt und füll die Sync-Leiste./Kommst du über die Krone, gewinnst du!
+button.mini tempo	Achtung: Mit jeder Strophe wird es schneller!
+button.mini push	Drück!
+button.mini flick	Stoß!
+button.mini chant1	Schnick,
+button.mini chant2	Schnack...!
+button.mini again1	Noch
+button.mini again2	mal...!
+button.mini look1	Schau
+button.mini look2	mal...!
+button.mini next	Weiter
 room.18032	Cyberpod (Miku)
 room.18090	Cyberpod (Rin)
 room.18147	Cyberpod (Len)

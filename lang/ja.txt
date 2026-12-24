@@ -2738,6 +2738,25 @@ button.Plays	回数
 button.START EDITING	編集スタート
 button.Measure	計測
 button.Password	パスワード
+button.mini rps	まずはジャンケン！
+button.mini win	勝ったら方向キーで好きな方向を/指さそう。相手が同じ方向を/向いたら勝ち！
+button.mini lose	負けたら方向キーで好きな方向を/向こう。相手が指さした方向を/向かないように！
+button.mini goal	2回勝てば勝利！
+button.mini choose	方向を選ぼう！
+button.mini press	方向キーを押そう！
+button.mini song	「Yankee Doodle」に合わせて手遊びをしよう！/画面に_が2つ出たら、L3とR3を押そう！
+button.mini stick	_が出たら、その方向にスティックをはじこう！
+button.mini gauge	リズムに合わせてシンクロ率を上げよう。/ゲージが王冠マークを超えれば成功！
+button.mini tempo	1番ごとにテンポが速くなるので注意！
+button.mini push	押す！
+button.mini flick	はじく！
+button.mini chant1	じゃん
+button.mini chant2	けん...!
+button.mini again1	あい
+button.mini again2	こで...!
+button.mini look1	あっち
+button.mini look2	むいて...!
+button.mini next	次へ
 module.0.name	初音ミク オリジナル
 module.1.name	初音ミク アペンド
 module.2.name	ディープスカイ

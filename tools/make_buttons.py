@@ -192,6 +192,30 @@ HEADINGS = [
     (486, 202, [(4, 416, "left", "Character Usage Count")]),
     (486, 402, [(0, 220, "left", "Average Grade Points"), (222, 56, "right", "(of"), (332, 104, "left", "Tracks)")]),
 ]
+# The pages of the two mini-games of the DIVA Room, textures of format 11 where only the alpha draws the letters:
+# (archive, texture, its height, x, y, w, h, height of the capitals, feet of the rows, side, word)
+MINI = [
+    ("spr_gam_mini01rule", 0, 512, 854, 142, 104, 24, 15, (18,), "right", "next"),
+    ("spr_gam_mini01rule", 0, 512, 2, 194, 496, 28, 17, (22,), "left", "rps"),
+    ("spr_gam_mini01rule", 0, 512, 2, 98, 640, 92, 17, (22, 54, 86), "left", "win"),
+    ("spr_gam_mini01rule", 0, 512, 2, 2, 644, 92, 17, (22, 54, 86), "left", "lose"),
+    ("spr_gam_mini01rule", 0, 512, 566, 378, 248, 24, 15, (18,), "left", "goal"),
+    ("spr_gam_mini01rule", 0, 512, 502, 194, 272, 28, 18, (22,), "", "choose"),
+    ("spr_gam_mini01", 0, 1024, 2, 2, 426, 34, 20, (25,), "", "press"),
+    ("spr_gam_mini02rule", 1, 256, 886, 230, 104, 24, 15, (18,), "right", "next"),
+    ("spr_gam_mini02rule", 1, 256, 2, 34, 800, 88, 17, (22, 73), "left", "song"),
+    ("spr_gam_mini02rule", 1, 256, 2, 126, 800, 44, 17, (28,), "left", "stick"),
+    ("spr_gam_mini02rule", 1, 256, 2, 174, 788, 80, 17, (22, 73), "left", "gauge"),
+    ("spr_gam_mini02rule", 1, 256, 2, 2, 812, 28, 17, (22,), "left", "tempo"),
+    ("spr_gam_mini02rule", 2, 256, 2, 226, 92, 24, 15, (18,), "", "push"),
+    ("spr_gam_mini02rule", 1, 256, 818, 2, 92, 28, 17, (22,), "", "flick"),
+]
+# ... where "_" is: the colours of the whole rows are drawn again, (x, y, w, h) in whole cells of 8
+SYMBOL = {"song": (0, 32, 800, 96), "stick": (0, 120, 800, 48)}
+# What the character calls out, in spr_gam_mini01's texture 0: (x, y, w, h, word)
+CHANT = [(666, 270, 156, 84, "chant1"), (406, 530, 180, 80, "chant2"), (826, 234, 156, 84, "again1"),
+         (2, 538, 204, 80, "again2"), (490, 274, 172, 84, "look1"), (210, 538, 192, 80, "look2")]
+
 HEADING = [(195 + 2.7 * i, 252 + 0.15 * i, 255, 149 - 5.55 * i) for i in range(23)]
 
 
@@ -215,14 +239,84 @@ def flat(name, tex, height, cells, a, ground, ink, levels=(0, 1), h=8):
     for x, y, w in cells:
         t = a[y:y + h, x:x + w, None]
         c = np.array(ground) * (1 - t) + np.array(ink) * t
-        half = c.reshape(h // 2, 2, w // 2, 2, 4).mean((1, 3))
-        for level, px, k in ((0, c, (0, 3)), (1, half, (1, 2))):
-            if level not in levels:
-                continue
-            s = 4 << level
-            b = np.concatenate([bc4(px[::-1, :, i]) for i in k], 1)
-            out += struct.pack(">32s5I", name, level << 16 | tex, x // s, (height - y - h) // s, w // s, h // s) + b.tobytes()
+        for level in levels:
+            out += two_channels(name, tex, height, x, y, c, level)
     return out
+
+
+def two_channels(name, tex, height, x, y, px, level):
+    """Record for one level of a piece of a texture of format 11, given as Y, Cb, Cr, alpha."""
+    h, w = px.shape[:2]
+    if level:
+        px = px.reshape(h // 2, 2, w // 2, 2, 4).mean((1, 3))
+    s = 4 << level
+    b = np.concatenate([bc4(px[::-1, :, i]) for i in ((1, 2) if level else (0, 3))], 1)
+    return struct.pack(">32s5I", name, level << 16 | tex, x // s, (height - y - h) // s, w // s, h // s) + b.tobytes()
+
+
+def ycc(rgba):
+    r, g, b, a = np.moveaxis(np.asarray(rgba, np.float32), -1, 0)
+    y = 0.299 * r + 0.587 * g + 0.114 * b
+    return np.stack((y, 128 + (b - y) * 0.564, 128 + (r - y) * 0.713, a), -1)
+
+
+def symbol(kind):
+    """The mini-game's marks, 32 px high: the round one to press (32 wide), the arrow to follow (16 wide)."""
+    im = Image.new("RGBA", ((32 if kind == "song" else 16) * SS, 32 * SS), (40, 70, 70, 0))
+    d, k = ImageDraw.Draw(im), lambda *v: [i * SS for i in v]
+    if kind == "song":
+        d.ellipse(k(2, 2, 30, 30), (40, 90, 90, 255))
+        d.ellipse(k(4, 3.5, 28, 27.5), (110, 235, 225, 255))
+        d.ellipse(k(8, 7.5, 24, 23.5), None, (60, 180, 175, 255), SS)
+    else:
+        d.polygon(k(8, 0, 15, 12, 11, 12, 11, 31, 5, 31, 5, 12, 1, 12), (40, 90, 90, 255))
+        d.polygon(k(8, 2.5, 12.7, 10.8, 9.7, 10.8, 9.7, 29.7, 6.3, 29.7, 6.3, 10.8, 3.3, 10.8), (110, 235, 225, 255))
+    return ycc(im.resize((im.width // SS, 32), Image.BOX))
+
+
+def rows(texts, w, h, cap, feet, side, font, mark=None):
+    """The coverage (h, w) of rows of words in one size, and where the mark stands for "_" (x, middle)."""
+    room = mark.shape[1] + 14 if mark is not None else 0     # it stands on a multiple of 8
+    wide = max(font.getlength(t.replace("_", "")) + (room * 200 / cap if "_" in t else 0) for t in texts)
+    ky = cap / -font.getbbox("H", anchor="ls")[1]
+    kx = min(ky * 1.12, (w - 2) / wide)      # as wide as the game's
+    if kx < ky * 0.7:                                # rather smaller than too narrow
+        print(f"  smaller ({kx / ky / 0.7:.2f}): {texts}")
+        ky = kx / 0.7
+    out, at = np.zeros((h, w), np.float32), None
+    for text, foot in zip(texts, feet):
+        total = font.getlength(text) * kx
+        x = {"left": 1, "right": w - 1 - total}.get(side, (w - total) / 2)
+        for i, part in enumerate(text.split("_")):
+            if i:                                    # the sprites start at 2 px of a cell
+                mx = int(-(-(x + 5) // 8) * 8 - 2) if x > 1 else 6
+                at, x = (mx, foot - round(cap / 2)), mx + mark.shape[1] + 4
+                part = part.lstrip() if part.lstrip()[:1].isalnum() else part
+            elif mark is not None:
+                part = part.rstrip()
+            if not part:
+                continue
+            x0, y0, x1, y1 = font.getbbox(part, anchor="ls")
+            im = Image.new("L", (x1 - x0, y1 - y0))
+            ImageDraw.Draw(im).text((-x0, -y0), part, 255, font, "ls")
+            big = Image.new("L", (w * SS, h * SS))
+            big.paste(im.resize((round((x1 - x0) * kx * SS), round((y1 - y0) * ky * SS)), Image.LANCZOS),
+                      (round((x + x0 * kx) * SS), max(0, round((foot + y0 * ky) * SS))))
+            out = np.maximum(out, np.asarray(big.resize((w, h), Image.BOX), np.float32))
+            x += font.getlength(part) * kx
+    return out, at
+
+
+def chant(text, w, h, font):
+    """Teal letters in a white glow."""
+    a = rows([text], w - 26, h, 38, (59,), "", font)[0] / 255
+    a = np.pad(a, ((2, (h + 5) // 4 * 4 - h - 2), (15, (w + 5) // 4 * 4 - w + 11)))
+    edge = np.max([np.roll(a, (round(4 * np.sin(k * np.pi / 8)), round(4 * np.cos(k * np.pi / 8))), (0, 1)) for k in range(16)], 0)
+    glow = np.asarray(Image.fromarray((np.maximum(a, edge) * 255).astype(np.uint8)).filter(ImageFilter.GaussianBlur(3)), np.float32)
+    teal, white = (ycc([[c]])[0, 0] for c in ((10, 132, 126, 255), (255, 255, 255, 255)))
+    px = teal * a[..., None] + white * (1 - a[..., None])
+    px[..., 3] = np.maximum(a * 255, (glow * 1.25).clip(0, 255))
+    return px
 
 
 def bar(words, x, w, h, first, stops, font, top=5, foot=27, ink=(214, 215, 214)):
@@ -372,6 +466,35 @@ def main():
                 data += struct.pack(">32s5I", f"{lang}:spr_sel_record.spr".encode(), 2, (x + 22) // 4, (1024 - y - 30) // 4, 110, 7)
                 data += bar([(*p[:3], words[p[3]]) for p in places], 22, 440, 28, 22, HEADING, font, 6, 20, (0, 0, 0))
                 n += len(places)
+        for name, tex, height, x, y, w, h, cap, feet, side, word in MINI:
+            text = words.get("mini " + word)
+            if not text:
+                continue
+            mark = symbol(word) if word in SYMBOL else None
+            a, at = rows(text.split("/"), w, h, cap, feet, side, font, mark)
+            white = name == "spr_gam_mini01" or word in ("next", "choose", "push", "flick")
+            px = np.empty((height, x + w + 16, 4), np.float32)
+            px[:] = (255, 128, 128, 0) if white else (40, 106, 134, 0)
+            px[y:y + h, x:x + w, 3] = a
+            if at:
+                mx, my = x + at[0], max(y - 2, y + at[1] - 16)
+                px[my:my + 32, mx:mx + mark.shape[1]] = np.where(mark[..., 3:] > 0, mark, px[my:my + 32, mx:mx + mark.shape[1]])
+            W, H, key = (w + 5) // 4 * 4, (h + 5) // 4 * 4, f"{lang}:{name}.spr".encode()
+            if white and word == "next":
+                W = 104                              # its arrow stays
+            data += two_channels(key, tex, height, x - 2, y - 2, px[y - 2:y - 2 + H, x - 2:x - 2 + W], 0)
+            if at:
+                x, y, w, h = SYMBOL[word]
+                data += two_channels(key, tex, height, x, y, px[y:y + h, x:x + w], 1)
+            n += 1
+        for x, y, w, h, word in CHANT:
+            if words.get("mini " + word):
+                px, key = chant(words["mini " + word], w, h, font), f"{lang}:spr_gam_mini01.spr".encode()
+                data += two_channels(key, 0, 1024, x - 2, y - 2, px, 0)
+                x0, y0 = -(-(x - 2) // 8) * 8, -(-(y - 2) // 8) * 8      # the colours: whole cells of 8 of this picture
+                px = px[y0 - y + 2:, x0 - x + 2:]
+                data += two_channels(key, 0, 1024, x0, y0, px[:px.shape[0] // 8 * 8, :px.shape[1] // 8 * 8], 1)
+                n += 1
     homes = []
     for tex, w, h, top, foot, ink, shade, word in HOME:
         for lang, (words, font) in langs.items():

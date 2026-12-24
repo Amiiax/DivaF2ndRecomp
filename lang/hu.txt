@@ -2740,6 +2740,25 @@ button.Plays	Játék
 button.START EDITING	SZERKESZTÉS INDUL
 button.Measure	Mérés
 button.Password	Jelszó
+button.mini rps	Először kő-papír-olló.
+button.mini win	Ha nyersz, mutass valamerre az/iránygombokkal. Ha a másik is/arra néz, tiéd a győzelem!
+button.mini lose	Ha veszítesz, nézz valamerre az/iránygombokkal. Csak ne arra,/amerre a másik mutat!
+button.mini goal	2 győzelemig megy!
+button.mini choose	Válassz irányt!
+button.mini press	Nyomj egy iránygombot!
+button.mini song	Tapsoljatok a Yankee Doodle ütemére!/Ha két _ jelenik meg, nyomd meg: L3 és R3!
+button.mini stick	Lökd a karokat arra, amerre a _ mutat!
+button.mini gauge	Tartsd a ritmust, és töltsd a mércét./Jutsz a koronán túl, és nyertél!
+button.mini tempo	Vigyázz! Minden versszak gyorsabb!
+button.mini push	Nyomd!
+button.mini flick	Lökd!
+button.mini chant1	Kő,
+button.mini chant2	papír...!
+button.mini again1	Még
+button.mini again2	egyszer...!
+button.mini look1	Nézz
+button.mini look2	oda...!
+button.mini next	Tovább
 module.2.name	Mély ég
 module.3.name	Lila pillangó
 module.5.name	Laborlány

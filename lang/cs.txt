@@ -2740,6 +2740,25 @@ button.Plays	Hry
 button.START EDITING	ZAČÍT EDITOVAT
 button.Measure	Změřit
 button.Password	Heslo
+button.mini rps	Nejdřív kámen, nůžky, papír.
+button.mini win	Když vyhrajete, ukažte prstem na/některou stranu křížem. Podívá-li se/soupeř také tam, vyhráváte!
+button.mini lose	Když prohrajete, podívejte se křížem/na některou stranu. Jen ne tam,/kam ukazuje soupeř!
+button.mini goal	Hraje se na 2 výhry!
+button.mini choose	Vyberte směr!
+button.mini press	Stiskněte směr!
+button.mini song	Tleskejte do rytmu Yankee Doodle!/Až se objeví dva _, stiskněte L3 a R3!
+button.mini stick	Vychylte páčky tam, kam ukazuje _!
+button.mini gauge	Držte rytmus a plňte ukazatel./Dostaňte se za korunku a vyhráváte!
+button.mini tempo	Pozor! S každou slokou se zrychluje!
+button.mini push	Stisk!
+button.mini flick	Šťouch!
+button.mini chant1	Kámen,
+button.mini chant2	nůžky...!
+button.mini again1	Ještě
+button.mini again2	jednou...!
+button.mini look1	Koukej
+button.mini look2	tam...!
+button.mini next	Dál
 module.2.name	Hluboká obloha
 module.3.name	Fialový motýl
 module.5.name	Laborantka

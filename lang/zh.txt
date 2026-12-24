@@ -2740,6 +2740,25 @@ button.Plays	次數
 button.START EDITING	開始編輯
 button.Measure	測量
 button.Password	密碼
+button.mini rps	先猜拳！
+button.mini win	贏了就用方向鍵指向任一方向。/如果對方也看向同一邊，/就是你贏！
+button.mini lose	輸了就用方向鍵看向任一方向。/千萬別看向/對方指的那一邊！
+button.mini goal	先贏2次獲勝！
+button.mini choose	選擇方向！
+button.mini press	按下方向鍵！
+button.mini song	配合《Yankee Doodle》玩拍手遊戲！/畫面出現兩個_時，按下L3和R3！
+button.mini stick	出現_時，往箭頭方向撥動搖桿！
+button.mini gauge	跟上節奏，提高同步率。/量表超過皇冠就成功！
+button.mini tempo	小心！每唱一段，節奏就會變快！
+button.mini push	按下！
+button.mini flick	撥動！
+button.mini chant1	剪刀
+button.mini chant2	石頭...!
+button.mini again1	再來
+button.mini again2	一次...!
+button.mini look1	看
+button.mini look2	那邊...!
+button.mini next	繼續
 module.0.name	初音未來 Original
 module.1.name	初音未來 Append
 module.3.name	深紫鳳蝶

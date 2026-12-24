@@ -2740,6 +2740,25 @@ button.Plays	Lượt
 button.START EDITING	BẮT ĐẦU DỰNG
 button.Measure	Đo
 button.Password	Mật khẩu
+button.mini rps	Trước tiên, oẳn tù tì.
+button.mini win	Nếu thắng, hãy chỉ tay về một hướng/bằng nút hướng. Đối thủ mà nhìn/về hướng đó là bạn thắng!
+button.mini lose	Nếu thua, hãy quay mặt về một hướng/bằng nút hướng. Đừng nhìn/về hướng đối thủ chỉ nhé!
+button.mini goal	Thắng 2 lần là được!
+button.mini choose	Chọn hướng!
+button.mini press	Bấm một nút hướng!
+button.mini song	Cùng vỗ tay theo bài Yankee Doodle!/Khi hai _ hiện ra, hãy bấm L3 và R3!
+button.mini stick	Gạt cần theo hướng _ hiện ra!
+button.mini gauge	Đúng nhịp để làm đầy thanh đồng điệu./Vượt qua vương miện là thắng!
+button.mini tempo	Coi chừng! Mỗi đoạn nhịp lại nhanh hơn!
+button.mini push	Bấm!
+button.mini flick	Gạt!
+button.mini chant1	Oẳn
+button.mini chant2	tù...!
+button.mini again1	Làm
+button.mini again2	lại...!
+button.mini look1	Nhìn
+button.mini look2	kìa...!
+button.mini next	Tiếp
 module.2.name	Trời thẳm
 module.3.name	Bướm tím
 module.5.name	Cô gái phòng lab

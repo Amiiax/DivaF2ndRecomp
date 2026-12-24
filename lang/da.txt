@@ -2729,6 +2729,25 @@ button.Plays	Spil
 button.START EDITING	START REDIGERING
 button.Measure	Mål
 button.Password	Adgangskode
+button.mini rps	Først sten, saks, papir.
+button.mini win	Vinder du, så peg i en retning med/retningsknapperne. Kigger den anden/samme vej, har du vundet!
+button.mini lose	Taber du, så kig i en retning med/retningsknapperne. Bare ikke derhen,/hvor den anden peger!
+button.mini goal	Først til 2 vinder!
+button.mini choose	Vælg en retning!
+button.mini press	Tryk på en retning!
+button.mini song	Klap sammen til Yankee Doodle!/Når der kommer to _, så tryk på L3 og R3!
+button.mini stick	Skub pindene den vej, _ peger!
+button.mini gauge	Hold takten, og fyld måleren./Kom forbi kronen, så vinder du!
+button.mini tempo	Pas på! Det går hurtigere for hvert vers!
+button.mini push	Tryk!
+button.mini flick	Skub!
+button.mini chant1	Sten,
+button.mini chant2	saks...!
+button.mini again1	En gang
+button.mini again2	til...!
+button.mini look1	Se
+button.mini look2	der...!
+button.mini next	Fortsæt
 module.2.name	Dyb himmel
 module.3.name	Violet sommerfugl
 module.5.name	Laboratoriepige

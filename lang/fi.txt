@@ -2739,6 +2739,25 @@ button.Plays	Pelit
 button.START EDITING	ALOITA EDITOINTI
 button.Measure	Mittaa
 button.Password	Salasana
+button.mini rps	Ensin kivi, paperi, sakset.
+button.mini win	Jos voitat, osoita sormella johonkin/suuntaan ristiohjaimella. Jos toinen/katsoo samaan suuntaan, voitat!
+button.mini lose	Jos häviät, katso johonkin suuntaan/ristiohjaimella. Älä vain katso sinne,/minne toinen osoittaa!
+button.mini goal	2 voittoa riittää!
+button.mini choose	Valitse suunta!
+button.mini press	Paina suuntaa!
+button.mini song	Taputtakaa Yankee Doodlen tahtiin!/Kun näet kaksi _, paina L3 ja R3!
+button.mini stick	Tönäise sauvoja nuolen _ suuntaan!
+button.mini gauge	Pysy rytmissä ja täytä mittari./Pääse kruunun ohi, niin voitat!
+button.mini tempo	Varo! Tahti kiihtyy joka säkeistössä!
+button.mini push	Paina!
+button.mini flick	Tönäise!
+button.mini chant1	Kivi,
+button.mini chant2	paperi...!
+button.mini again1	Vielä
+button.mini again2	kerran...!
+button.mini look1	Katso
+button.mini look2	tuonne...!
+button.mini next	Jatka
 module.2.name	Syvä taivas
 module.3.name	Violetti perhonen
 module.5.name	Laboratoriotyttö

@@ -3113,6 +3113,25 @@ button.Plays	Partite
 button.START EDITING	INIZIA L'EDIT
 button.Measure	Misura
 button.Password	Password
+button.mini rps	Prima, carta, forbice, sasso.
+button.mini win	Se vinci, punta il dito in una/direzione con la croce. Se l'altro/guarda da quella parte, hai vinto!
+button.mini lose	Se perdi, guarda in una direzione/con la croce, ma non dove l'altro/punta il dito!
+button.mini goal	Vince chi arriva a 2!
+button.mini choose	Scegli dove!
+button.mini press	Premi una direzione!
+button.mini song	Batti le mani a tempo di Yankee Doodle!/Quando appaiono due _, premi L3 e R3!
+button.mini stick	Spingi le levette nella direzione della _!
+button.mini gauge	Vai a tempo per riempire la barra./Se superi la corona, hai vinto!
+button.mini tempo	Occhio: a ogni strofa si va più veloce!
+button.mini push	Premi!
+button.mini flick	Spingi!
+button.mini chant1	Bim,
+button.mini chant2	bum...!
+button.mini again1	Ancora
+button.mini again2	una...!
+button.mini look1	Guarda
+button.mini look2	là...!
+button.mini next	Continua
 room.18032	Cyberpod (Miku)
 room.18090	Cyberpod (Rin)
 room.18147	Cyberpod (Len)

@@ -2740,6 +2740,25 @@ button.Plays	次数
 button.START EDITING	开始编辑
 button.Measure	测量
 button.Password	密码
+button.mini rps	先猜拳！
+button.mini win	赢了就用方向键指向任一方向。/如果对方也看向同一边，/就是你赢！
+button.mini lose	输了就用方向键看向任一方向。/千万别看向/对方指的那一边！
+button.mini goal	先赢2次获胜！
+button.mini choose	选择方向！
+button.mini press	按下方向键！
+button.mini song	配合《Yankee Doodle》玩拍手游戏！/画面出现两个_时，按下L3和R3！
+button.mini stick	出现_时，往箭头方向拨动摇杆！
+button.mini gauge	跟上节奏，提高同步率。/量表超过皇冠就成功！
+button.mini tempo	小心！每唱一段，节奏就会变快！
+button.mini push	按下！
+button.mini flick	拨动！
+button.mini chant1	剪刀
+button.mini chant2	石头...!
+button.mini again1	再来
+button.mini again2	一次...!
+button.mini look1	看
+button.mini look2	那边...!
+button.mini next	继续
 module.0.name	初音未来 原版
 module.1.name	初音未来 APPEND
 module.2.name	深空

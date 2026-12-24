@@ -2740,6 +2740,25 @@ button.Plays	Ігри
 button.START EDITING	СТВОРИТИ EDIT
 button.Measure	Виміряти
 button.Password	Пароль
+button.mini rps	Спершу камінь, ножиці, папір.
+button.mini win	Перемогли? Вкажіть пальцем у будь-який/бік хрестовиною. Якщо суперник/гляне туди ж, ви виграли!
+button.mini lose	Програли? Відверніться хрестовиною/у будь-який бік, тільки не туди,/куди вказує суперник!
+button.mini goal	Граємо до 2 перемог!
+button.mini choose	Оберіть бік!
+button.mini press	Оберіть напрямок!
+button.mini song	Граймо в ладки під Yankee Doodle!/З'явилися два _ — натисніть L3 і R3!
+button.mini stick	Штовхайте стіки туди, куди вказує _!
+button.mini gauge	Тримайте ритм і заповнюйте шкалу./Пройдіть далі корони — і перемога!
+button.mini tempo	Обережно: з кожним куплетом темп росте!
+button.mini push	Тисни!
+button.mini flick	Штовхай!
+button.mini chant1	Цу,
+button.mini chant2	е...!
+button.mini again1	Ще
+button.mini again2	разок...!
+button.mini look1	Дивись
+button.mini look2	туди...!
+button.mini next	Далі
 module.2.name	Глибоке небо
 module.3.name	Фіолетовий метелик
 module.5.name	Лаборантка

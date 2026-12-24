@@ -2739,6 +2739,25 @@ button.Plays	Игры
 button.START EDITING	СОЗДАТЬ EDIT
 button.Measure	Измерить
 button.Password	Пароль
+button.mini rps	Сначала камень, ножницы, бумага.
+button.mini win	Победили? Укажите пальцем в любую/сторону крестовиной. Если соперник/посмотрит туда же, вы выиграли!
+button.mini lose	Проиграли? Отвернитесь крестовиной/в любую сторону, но не туда,/куда укажет соперник!
+button.mini goal	Играем до 2 побед!
+button.mini choose	Выберите сторону!
+button.mini press	Выберите направление!
+button.mini song	Играем в ладушки под Yankee Doodle!/Появились два _ — нажмите L3 и R3!
+button.mini stick	Толкайте стики туда, куда указывает _!
+button.mini gauge	Попадайте в ритм и заполняйте шкалу./Дойдите дальше короны — и победа!
+button.mini tempo	Осторожно: с каждым куплетом темп растёт!
+button.mini push	Жми!
+button.mini flick	Толкай!
+button.mini chant1	Цу,
+button.mini chant2	е...!
+button.mini again1	Ещё
+button.mini again2	разок...!
+button.mini look1	Смотри
+button.mini look2	туда...!
+button.mini next	Далее
 module.2.name	Глубокое небо
 module.3.name	Лиловая бабочка
 module.5.name	Лаборантка

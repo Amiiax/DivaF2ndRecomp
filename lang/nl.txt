@@ -2738,6 +2738,25 @@ button.Plays	Potjes
 button.START EDITING	BEGIN MET EDIT
 button.Measure	Meten
 button.Password	Wachtwoord
+button.mini rps	Eerst steen, papier, schaar.
+button.mini win	Gewonnen? Wijs met de richtingstoetsen/een kant op. Kijkt de ander ook/die kant op, dan win je!
+button.mini lose	Verloren? Kijk met de richtingstoetsen/een kant op, maar niet de kant/die de ander op wijst!
+button.mini goal	Wie 2 keer wint!
+button.mini choose	Kies een richting!
+button.mini press	Druk op een richtingstoets!
+button.mini song	Klap samen op Yankee Doodle!/Zie je twee _, druk dan op L3 en R3!
+button.mini stick	Duw de sticks in de richting van de _!
+button.mini gauge	Blijf in de maat om de meter te vullen./Kom je voorbij de kroon, dan win je!
+button.mini tempo	Pas op: elk couplet gaat sneller!
+button.mini push	Druk!
+button.mini flick	Duw!
+button.mini chant1	Steen,
+button.mini chant2	papier...!
+button.mini again1	Nog
+button.mini again2	eens...!
+button.mini look1	Kijk
+button.mini look2	daar...!
+button.mini next	Verder
 module.2.name	Diepe hemel
 module.3.name	Paarse vlinder
 module.5.name	Labmeisje
