@@ -26,6 +26,10 @@ RTL = ("ar", "he")
 PAIR = dict(zip("()[]", ")(]["))
 SPEC = re.compile(r"%[-+0#]*\d*(?:\.\d+)?l*[a-zA-Z%]")
 SIZE = {"ar": (18, 420), "he": (20, 400), "th": (19, 420), "hi": (18, 440)}     # height of the em, weight
+# kept together. Thai: a consonant and the vowels before and after it (a gap would look like a space);
+# Hindi: the half consonants and the one they lean on
+SYLLABLE = {"th": "[เ-ไ]?[ก-ฮ][\u0e31\u0e34-\u0e3a\u0e47-\u0e4e]*[ะาำ]?|.",
+            "hi": "(?:[क-ह]\u093c?\u094d\u200d?)*[^\u094d][\u0900-\u0903\u093a-\u094d\u0951-\u0957\u0962\u0963]*|."}
 FOOT = {"ar": 18.5, "he": 20, "th": 19, "hi": 18.5}      # the line the letters stand on: the game shows 24 rows
 
 
@@ -111,6 +115,17 @@ def mirror(line):
     return "".join(out)
 
 
+def syllables(pattern, text, run):
+    """The groups of a run put together where the pattern says."""
+    starts, out = [m.start() for m in re.finditer(pattern, text)], []
+    for at, glyphs, width in run:
+        if not out or at in starts:
+            out.append((at, [], 0))
+        at, all_, x = out[-1]
+        out[-1] = at, all_ + [(g, x + dx, dy) for g, dx, dy in glyphs], x + width
+    return out
+
+
 def groups_of(code, text, shaper):
     """A line as it is seen, from left to right: letters the game has, or (glyphs, width) of ours."""
     keep, marks = [], {}
@@ -124,6 +139,8 @@ def groups_of(code, text, shaper):
     for m in re.finditer(f"[{SCRIPT[code]}]+", text):
         out += text[at:m.start()]
         run = shaper.shape(m[0])
+        if code in SYLLABLE:
+            run = syllables(SYLLABLE[code], m[0], run)
         for _, glyphs, width in (run[::-1] if code in RTL else run):      # in the order they are read
             c = chr(0x10800 + len(marks))           # one right-to-left character for each
             marks[c] = (tuple(glyphs), width)
@@ -138,8 +155,9 @@ def groups_of(code, text, shaper):
     return [marks.get(c) or (keep[ord(c) - 0x100000] if ord(c) >= 0x100000 else c) for c in out]
 
 
-def lead(glyphs):
-    return re.match(r"(uni0E4[0-4]|sara(E|Ae|O|AiMaimuan|AiMaimalai)-?)", glyphs[0][0]) is not None
+def fit(code, w):
+    """The number of cells for a group w cells wide: the least stretched, or squeezed down to 0.8 (Thai)."""
+    return max(1, int(w * 0.8 + 0.99) if code == "th" else round(w + (0.08 if code == "hi" else -0.2)))
 
 
 def cells(code, texts, path):
@@ -152,19 +170,16 @@ def cells(code, texts, path):
     unit = shaper.hb.get_glyph_h_advance(shaper.hb.get_nominal_glyph(ord("n"))) if code in RTL else WIDE * shaper.upem / size
     tiles, made = {}, {}
     for i, (_, width) in enumerate(groups):
-        n = max(1, round(width / unit - (0.12 if code == "hi" else 0.2)))
+        n = fit(code, width / unit)
         big = Image.new("L", ((n * WIDE + 40) * SS, CELL * SS))
         g = Image.new("L", (round(width * size * SS / shaper.upem) + 40 * SS, CELL * SS))
         ImageDraw.Draw(g).text((20 * SS, FOOT[code] * SS), chr(0xF0000 + i), 255, font, "ls")
         real, room = width * size * SS / shaper.upem, n * WIDE * SS
-        k = room / real if code != "th" else min(1, room / real)
-        side = 0.5
-        if code == "hi" and k > 1.5:                # a full stop: not stretched
+        k = room / real if code != "th" else min(1.2 if n == 1 else 1.4, room / real)
+        if code == "hi" and groups[i][0][0][0] == "uni0964":      # a full stop: not stretched
             k = 1
-        if code == "th" and lead(groups[i][0]):     # a vowel written before its consonant stays near it
-            side = 1
         g = g.resize((round(g.width * k), g.height), Image.LANCZOS)
-        big.paste(g, (round(20 * SS - 20 * SS * k + (room - real * k) * side), 0))
+        big.paste(g, (round(20 * SS - 20 * SS * k + (room - real * k) / 2), 0))
         px = np.asarray(big.resize((big.width // SS, CELL), Image.BOX))
         s = ""
         for j in range(n):
