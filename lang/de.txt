@@ -2767,7 +2767,6 @@ button.Retry	Nochmal
 button.Return to Song Select	Zurück zur Songauswahl
 button.Buy	Kauf
 button.Cancel	Abbruch
-button.Purchased	Gekauft
 button.BACK	ZURÜCK
 button.RETRY	NOCHMAL
 button.GRAPH	GRAFIK
@@ -2797,3 +2796,7 @@ button.HIGH SCORE	REKORD
 button.BUTTON SOUNDS	TASTEN-/TÖNE
 button.RHYTHM GAME ITEMS	SPIEL-/ITEMS
 button.BONUS EVENT	BONUS-/SZENE
+button.Purchased	Anzahl
+button.Owned	Besitz
+button.Modules/Customization Items	Module und Anpassung
+button.Room Items	Zimmerobjekte

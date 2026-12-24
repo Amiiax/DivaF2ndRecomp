@@ -2393,7 +2393,6 @@ button.Retry	Заново
 button.Return to Song Select	К выбору песни
 button.Buy	Да
 button.Cancel	Отмена
-button.Purchased	Куплено
 button.BACK	НАЗАД
 button.RETRY	ЗАНОВО
 button.GRAPH	ГРАФИК
@@ -2425,3 +2424,8 @@ button.HIGH SCORE	РЕКОРД
 button.BUTTON SOUNDS	ЗВУКИ/КНОПОК
 button.RHYTHM GAME ITEMS	ИГРОВЫЕ/ПРЕДМЕТЫ
 button.BONUS EVENT	БОНУС-/СЦЕНА
+button.Purchased	Кол-во
+button.Owned	Есть
+button.Skins	Облики
+button.Modules/Customization Items	Модули/Предметы
+button.Room Items	Предметы комнаты

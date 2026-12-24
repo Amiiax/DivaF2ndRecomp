@@ -375,7 +375,7 @@ bool translate_names(std::vector<uint8_t>& farc, const char* txt, size_t len)
 /* Pictures of words: the tutorials' blackboard (lang/tutorial_fr.bin, see
  * tools/make_tutorial_fr.py), the buttons and screen titles (lang/buttons.bin,
  * see tools/make_buttons.py; names start with the language: "fr:..."). Write
- * ours over them in the DXT5 textures of the .spr. */
+ * ours over them in the textures of the .spr. */
 bool translate_pictures(std::vector<uint8_t>& farc, const unsigned char* bin, unsigned size, const std::string& prefix)
 {
     std::vector<FarcFile> files;
@@ -395,15 +395,16 @@ bool translate_pictures(std::vector<uint8_t>& farc, const unsigned char* bin, un
         auto f = std::find_if(files.begin(), files.end(), [&](const FarcFile& x) { return prefix + x.name == name; });
         if (f == files.end()) continue;          /* another archive or language */
         /* TXP set: count at 4, a table of texture offsets at 12; texture: its
-         * level 0's offset at 12; level: w, h, format (9 = DXT5) at 4, data at 24. */
+         * level 0's offset at 12; level: w, h, format (9 = DXT5) at 4, data at 24.
+         * Format 2 = RGBA: 4 texels of one row are 16 bytes too, a block one row high. */
         std::vector<uint8_t>& d = f->data;
         static const uint8_t kSet[4] = { 3, 'P', 'X', 'T' };
         const uint64_t set = std::search(d.begin(), d.end(), kSet, kSet + 4) - d.begin();
         auto u32 = [&](uint64_t at) { return at + 4 <= d.size() ? be(&d[at], 4) : ~0ull; };
         if (u32(set + 4) == ~0ull || tex >= u32(set + 4)) return false;
         const uint64_t t = set + u32(set + 12 + 4 * tex), m = t + u32(t + 12);
-        const uint64_t w = u32(m + 4) / 4, h = u32(m + 8) / 4;
-        if (u32(m + 12) != 9 || bx + bw > w || by + bh > h || m + 24 + w * h * 16 > d.size()) return false;
+        const uint64_t fmt = u32(m + 12), w = u32(m + 4) / 4, h = u32(m + 8) / (fmt == 2 ? 1 : 4);
+        if ((fmt != 9 && fmt != 2) || bx + bw > w || by + bh > h || m + 24 + w * h * 16 > d.size()) return false;
         for (uint64_t y = 0; y < bh; y++)
             memcpy(&d[m + 24 + ((by + y) * w + bx) * 16], &b[src + y * bw * 16], bw * 16);
         done++;
@@ -648,6 +649,8 @@ extern "C" void diva_mods_init(const char* root, const char* rom)
             { "gm_customize_skin_tbl.farc", translate_names },
             { "spr_gam_win.farc", translate_buttons },   /* Yes / No */
             { "spr_shop_cmn.farc", translate_buttons },
+            { "spr_sel_shopsw.farc", translate_buttons },
+            { "spr_sel_home.farc", translate_buttons },
             { "spr_rslt_menu.farc", translate_buttons },
             { "spr_sel_pv.farc", translate_buttons },
             { "spr_sel_pvsw.farc", translate_buttons },  /* Play menu */

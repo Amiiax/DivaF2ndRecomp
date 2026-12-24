@@ -2395,7 +2395,6 @@ button.Retry	Ξανά
 button.Return to Song Select	Επιλογή τραγουδιού
 button.Buy	Αγορά
 button.Cancel	Άκυρο
-button.Purchased	Αγοράστηκε
 button.BACK	ΠΙΣΩ
 button.RETRY	ΞΑΝΑ
 button.GRAPH	ΓΡΑΦΗΜΑ
@@ -2427,3 +2426,7 @@ button.HIGH SCORE	ΡΕΚΟΡ
 button.BUTTON SOUNDS	ΗΧΟΙ/ΚΟΥΜΠΙΩΝ
 button.RHYTHM GAME ITEMS	ΑΝΤΙΚΕΙΜΕΝΑ/ΠΑΙΧΝΙΔΙΟΥ
 button.BONUS EVENT	ΣΚΗΝΗ/ΜΠΟΝΟΥΣ
+button.Purchased	Ποσότητα
+button.Owned	Έχεις
+button.Modules/Customization Items	Modules/Αντικείμενα
+button.Room Items	Για το δωμάτιο

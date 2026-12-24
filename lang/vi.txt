@@ -2395,7 +2395,6 @@ button.Retry	Chơi lại
 button.Return to Song Select	Chọn bài
 button.Buy	Mua
 button.Cancel	Hủy
-button.Purchased	Đã mua
 button.BACK	QUAY LẠI
 button.RETRY	LẦN NỮA
 button.GRAPH	BIỂU ĐỒ
@@ -2427,3 +2426,8 @@ button.HIGH SCORE	KỶ LỤC
 button.BUTTON SOUNDS	TIẾNG/NÚT
 button.RHYTHM GAME ITEMS	VẬT PHẨM/TRONG GAME
 button.BONUS EVENT	CẢNH/THƯỞNG
+button.Purchased	Số lượng
+button.Owned	Đã có
+button.Skins	Skin
+button.Modules/Customization Items	Module/Vật phẩm
+button.Room Items	Đồ trong phòng

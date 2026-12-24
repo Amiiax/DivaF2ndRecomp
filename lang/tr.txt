@@ -2395,7 +2395,6 @@ button.Retry	Yeniden
 button.Return to Song Select	Şarkı seçimi
 button.Buy	Satın al
 button.Cancel	İptal
-button.Purchased	Alındı
 button.BACK	GERİ
 button.RETRY	YENİDEN
 button.GRAPH	GRAFİK
@@ -2427,3 +2426,8 @@ button.HIGH SCORE	REKOR
 button.BUTTON SOUNDS	TUŞ/SESLERİ
 button.RHYTHM GAME ITEMS	OYUN/EŞYALARI
 button.BONUS EVENT	BONUS/SAHNE
+button.Purchased	Adet
+button.Owned	Sende
+button.Skins	Skinler
+button.Modules/Customization Items	Modüller/Eşyalar
+button.Room Items	Oda eşyaları

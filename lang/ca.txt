@@ -2394,7 +2394,6 @@ button.Retry	Repeteix
 button.Return to Song Select	Tria una altra cançó
 button.Buy	Compra
 button.Cancel	Cancel·la
-button.Purchased	Comprat
 button.BACK	ENRERE
 button.RETRY	REPETEIX
 button.GRAPH	GRÀFIC
@@ -2426,3 +2425,7 @@ button.HIGH SCORE	RÈCORD
 button.BUTTON SOUNDS	SO DELS/BOTONS
 button.RHYTHM GAME ITEMS	OBJECTES/DE JOC
 button.BONUS EVENT	ESCENA/EXTRA
+button.Purchased	Quantitat
+button.Owned	Tens
+button.Modules/Customization Items	Mòduls/Objectes
+button.Room Items	Objectes de casa

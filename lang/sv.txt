@@ -2394,7 +2394,6 @@ button.Retry	Försök igen
 button.Return to Song Select	Till låtvalet
 button.Buy	Köp
 button.Cancel	Avbryt
-button.Purchased	Köpt
 button.BACK	TILLBAKA
 button.RETRY	IGEN
 button.GRAPH	GRAF
@@ -2426,3 +2425,7 @@ button.HIGH SCORE	REKORD
 button.BUTTON SOUNDS	KNAPP-/LJUD
 button.RHYTHM GAME ITEMS	SPEL-/PRYLAR
 button.BONUS EVENT	BONUS-/SCEN
+button.Purchased	Antal
+button.Owned	Äger
+button.Modules/Customization Items	Moduler/Föremål
+button.Room Items	Rumsföremål

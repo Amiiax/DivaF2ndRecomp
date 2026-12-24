@@ -3532,7 +3532,6 @@ button.Retry	Rejouer
 button.Return to Song Select	Choix des chansons
 button.Buy	Payer
 button.Cancel	Annuler
-button.Purchased	Acheté
 button.BACK	RETOUR
 button.RETRY	REJOUER
 button.GRAPH	COURBE
@@ -3562,3 +3561,7 @@ button.HIGH SCORE	RECORD
 button.BUTTON SOUNDS	SON DES/BOUTONS
 button.RHYTHM GAME ITEMS	OBJETS/DE JEU
 button.BONUS EVENT	SCÈNE/BONUS
+button.Purchased	Quantité
+button.Owned	Possédés
+button.Modules/Customization Items	Modules/Personnalisation
+button.Room Items	Objets de chambre

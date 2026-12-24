@@ -2391,7 +2391,6 @@ button.Retry	リトライ
 button.Return to Song Select	選曲に戻る
 button.Buy	購入
 button.Cancel	やめる
-button.Purchased	購入済み
 button.BACK	戻る
 button.RETRY	リトライ
 button.GRAPH	グラフ
@@ -2423,3 +2422,8 @@ button.HIGH SCORE	ハイスコア
 button.BUTTON SOUNDS	ボタン音
 button.RHYTHM GAME ITEMS	リズムゲーム/アイテム
 button.BONUS EVENT	追加演出
+button.Purchased	購入数
+button.Owned	所持数
+button.Skins	スキン
+button.Modules/Customization Items	モジュール/アイテム
+button.Room Items	ルームアイテム

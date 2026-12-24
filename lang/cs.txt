@@ -2395,7 +2395,6 @@ button.Retry	Znovu
 button.Return to Song Select	Na výběr skladby
 button.Buy	Koupit
 button.Cancel	Zrušit
-button.Purchased	Koupeno
 button.BACK	ZPĚT
 button.RETRY	ZNOVU
 button.GRAPH	GRAF
@@ -2427,3 +2426,8 @@ button.HIGH SCORE	REKORD
 button.BUTTON SOUNDS	ZVUKY/TLAČÍTEK
 button.RHYTHM GAME ITEMS	HERNÍ/PŘEDMĚTY
 button.BONUS EVENT	BONUSOVÁ/SCÉNA
+button.Purchased	Počet
+button.Owned	Máte
+button.Skins	Skiny
+button.Modules/Customization Items	Moduly/Předměty
+button.Room Items	Věci do pokoje

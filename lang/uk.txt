@@ -2395,7 +2395,6 @@ button.Retry	Ще раз
 button.Return to Song Select	Вибір пісні
 button.Buy	Купити
 button.Cancel	Скасувати
-button.Purchased	Куплено
 button.BACK	НАЗАД
 button.RETRY	ЩЕ РАЗ
 button.GRAPH	ГРАФІК
@@ -2427,3 +2426,8 @@ button.HIGH SCORE	РЕКОРД
 button.BUTTON SOUNDS	ЗВУКИ/КНОПОК
 button.RHYTHM GAME ITEMS	ІГРОВІ/ПРЕДМЕТИ
 button.BONUS EVENT	БОНУСНА/СЦЕНА
+button.Purchased	Кількість
+button.Owned	Є
+button.Skins	Скіни
+button.Modules/Customization Items	Модулі/Предмети
+button.Room Items	Предмети кімнати

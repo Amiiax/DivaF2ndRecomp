@@ -2395,7 +2395,6 @@ button.Retry	Újra
 button.Return to Song Select	Dalválasztás
 button.Buy	Vásárlás
 button.Cancel	Mégse
-button.Purchased	Megvéve
 button.BACK	VISSZA
 button.RETRY	ÚJRA
 button.GRAPH	GRAFIKON
@@ -2427,3 +2426,8 @@ button.HIGH SCORE	REKORD
 button.BUTTON SOUNDS	GOMB-/HANGOK
 button.RHYTHM GAME ITEMS	JÁTÉK-/TÁRGYAK
 button.BONUS EVENT	BÓNUSZ-/JELENET
+button.Purchased	Darab
+button.Owned	Megvan
+button.Skins	Skinek
+button.Modules/Customization Items	Modulok/Tárgyak
+button.Room Items	Szobatárgyak

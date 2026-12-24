@@ -2393,7 +2393,6 @@ button.Retry	Opnieuw
 button.Return to Song Select	Nummerkeuze
 button.Buy	Koop
 button.Cancel	Annuleer
-button.Purchased	Gekocht
 button.BACK	TERUG
 button.RETRY	OPNIEUW
 button.GRAPH	GRAFIEK
@@ -2425,3 +2424,7 @@ button.HIGH SCORE	RECORD
 button.BUTTON SOUNDS	KNOP-/GELUID
 button.RHYTHM GAME ITEMS	SPEL-/ITEMS
 button.BONUS EVENT	BONUS-/SCÈNE
+button.Purchased	Aantal
+button.Owned	In bezit
+button.Modules/Customization Items	Modules/Items
+button.Room Items	Kameritems

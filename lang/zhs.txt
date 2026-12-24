@@ -2394,7 +2394,6 @@ button.Retry	重试
 button.Return to Song Select	返回选曲
 button.Buy	购买
 button.Cancel	取消
-button.Purchased	已购买
 button.BACK	返回
 button.RETRY	重试
 button.GRAPH	图表
@@ -2426,3 +2425,8 @@ button.HIGH SCORE	最高分
 button.BUTTON SOUNDS	按键音
 button.RHYTHM GAME ITEMS	节奏游戏/道具
 button.BONUS EVENT	追加/演出
+button.Purchased	数量
+button.Owned	持有
+button.Skins	面板
+button.Modules/Customization Items	模组/造型道具
+button.Room Items	房间道具

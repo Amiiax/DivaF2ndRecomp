@@ -2394,7 +2394,6 @@ button.Retry	Ulangi
 button.Return to Song Select	Ke pilihan lagu
 button.Buy	Beli
 button.Cancel	Batal
-button.Purchased	Terbeli
 button.BACK	KEMBALI
 button.RETRY	ULANGI
 button.GRAPH	GRAFIK
@@ -2426,3 +2425,8 @@ button.HIGH SCORE	REKOR
 button.BUTTON SOUNDS	SUARA/TOMBOL
 button.RHYTHM GAME ITEMS	ITEM/PERMAINAN
 button.BONUS EVENT	ADEGAN/BONUS
+button.Purchased	Jumlah
+button.Owned	Dimiliki
+button.Skins	Skin
+button.Modules/Customization Items	Modul/Item
+button.Room Items	Item kamar

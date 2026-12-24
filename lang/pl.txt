@@ -2395,7 +2395,6 @@ button.Retry	Ponów
 button.Return to Song Select	Do wyboru piosenki
 button.Buy	Kup
 button.Cancel	Anuluj
-button.Purchased	Kupiono
 button.BACK	WRÓĆ
 button.RETRY	PONÓW
 button.GRAPH	WYKRES
@@ -2427,3 +2426,8 @@ button.HIGH SCORE	REKORD
 button.BUTTON SOUNDS	DŹWIĘKI/PRZYC.
 button.RHYTHM GAME ITEMS	PRZEDMIOTY/W GRZE
 button.BONUS EVENT	SCENA/BONUS
+button.Purchased	Ilość
+button.Owned	Masz
+button.Skins	Skórki
+button.Modules/Customization Items	Moduły/Przedmioty
+button.Room Items	Przedmioty pokoju

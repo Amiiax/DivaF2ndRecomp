@@ -16,7 +16,7 @@ import sys
 import zlib
 
 import numpy as np
-from PIL import Image, ImageDraw, ImageFont
+from PIL import Image, ImageDraw, ImageFilter, ImageFont
 
 from make_font import languages
 from make_tutorial_fr import ROOT, dxt5
@@ -36,7 +36,13 @@ SHEETS = {
     ("spr_shop_cmn", 1, 512, 255, ""): [
         (794, 2, 48, 28, 1, 23, "Buy"),
         (862, 2, 84, 24, 1, 23, "Cancel"),
-        (550, 114, 100, 20, 0, 18, "Purchased"),
+        (550, 114, 100, 20, 0, 18, "Purchased"),      # how many to buy, in fact
+        (950, 2, 72, 24, 2, 20, "Owned"),
+    ],
+    ("spr_sel_shopsw", 0, 512, 255, ""): [
+        (2, 330, 276, 30, 3, 23, "Modules/Customization Items"),
+        (282, 330, 128, 26, 2, 22, "Room Items"),
+        (902, 2, 66, 28, 2, 22, "Skins"),
     ],
     ("spr_rslt_menu", 5, 2048, 255, ""): [
         (394, 1678, 56, 24, 2, 21, "BACK"),
@@ -89,6 +95,33 @@ SHEETS = {
     ],
 }
 
+# The names of the cubes of the Home menu (spr_sel_home), each a plain RGBA texture 64 high:
+# (texture, w, h, top and foot of the capitals, colour, shadow, word)
+HOME = [
+    (45, 196, 44, 7, 30, (240, 23, 225), (177, 54, 158), "Edit Mode"),
+    (46, 164, 44, 7, 30, (145, 27, 255), (94, 51, 128), "Network"),
+    (47, 116, 48, 8, 31, (0, 192, 154), (48, 154, 83), "Other"),
+    (48, 160, 44, 7, 30, (25, 139, 227), (48, 106, 154), "Records"),
+    (50, 92, 48, 7, 30, (255, 0, 81), (255, 90, 90), "Play"),
+    (51, 108, 48, 7, 30, (164, 234, 65), (48, 111, 64), "Shop"),
+]
+
+
+def home(text, w, h, top, foot, ink, shade, font):
+    """The word in its colour, a white edge around it and a soft shadow; RGBA."""
+    a = np.zeros((h, w), np.float32)
+    t = alpha(text, w - 12, h - 8, top - 2, foot - 2, font, "") / 255
+    a[:t.shape[0], 4:4 + t.shape[1]] = t
+    edge = np.max([np.roll(a, (round(2.4 * np.sin(k * np.pi / 8)), round(2.4 * np.cos(k * np.pi / 8))), (0, 1)) for k in range(16)], 0)
+    edge = np.maximum(edge, a)
+    soft = Image.fromarray((np.roll(edge, (2, 2), (0, 1)) * 255).astype(np.uint8)).filter(ImageFilter.GaussianBlur(1.6))
+    s = np.asarray(soft, np.float32) / 255 * 0.7 * (1 - edge)
+    out = edge + s
+    word = np.array(ink) * a[..., None] + 255 * (1 - a[..., None])
+    rgb = (word * edge[..., None] + np.array(shade) * s[..., None]) / np.maximum(out, 1e-3)[..., None]
+    rgb[out < 1 / 255] = shade
+    return np.dstack((rgb, out * 255)).round().clip(0, 255).astype(np.uint8)
+
 
 def alpha(text, w, h, top, foot, font, side):
     """The word's coverage, capitals from top to foot, centred or on a side, in whole 4x4 blocks with the 2 px margin."""
@@ -126,7 +159,7 @@ def main():
                 text = words.get(word)
                 if not text:
                     continue
-                one, _, two = text.partition("/")
+                one, _, two = text.partition("/") if h > 40 else (text, "", "")
                 if two:
                     one, two = (alpha(t, w, 20, top, foot, font, side) for t in (one, two))     # 22 px apart, as the game's
                     a = np.zeros(((h + 5) // 4 * 4, one.shape[1]), np.float32)
@@ -147,7 +180,20 @@ def main():
                 data += struct.pack(">32s5I", f"{lang}:{name}.spr".encode(), tex, (x - 2) // 4, by, W // 4, H // 4) + b.tobytes()
                 n += 1
                 show.append((ink, a, lang))
+    homes = []
+    for tex, w, h, top, foot, ink, shade, word in HOME:
+        for lang, (words, font) in langs.items():
+            if words.get(word):
+                px = home(words[word], w, h, top, foot, ink, shade, font)
+                data += struct.pack(">32s5I", f"{lang}:spr_sel_home.spr".encode(), tex, 0, 64 - h, w // 4, h) + px[::-1].tobytes()
+                n += 1
+                homes.append((px, list(langs).index(lang), tex - 45))
     if "--preview" in sys.argv:
+        sheet = Image.new("RGB", (1400, 1250), (170, 200, 230))
+        for px, c, r in homes:
+            m = Image.fromarray(px)
+            sheet.paste(m, (r * 200, c * 50), m)
+        sheet.save(sys.argv[-1] + ".home.png")
         sheet = Image.new("RGB", (len(langs) * 330, 40 * (len(show) // len(langs) + 4)), (70, 90, 110))
         row, last = 0, -1
         for ink, a, lang in show:

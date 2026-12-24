@@ -2395,7 +2395,6 @@ button.Retry	다시 하기
 button.Return to Song Select	곡 선택
 button.Buy	구입
 button.Cancel	취소
-button.Purchased	구입 완료
 button.BACK	뒤로
 button.RETRY	다시
 button.GRAPH	그래프
@@ -2427,3 +2426,8 @@ button.HIGH SCORE	최고 기록
 button.BUTTON SOUNDS	버튼음
 button.RHYTHM GAME ITEMS	리듬 게임/아이템
 button.BONUS EVENT	추가/연출
+button.Purchased	수량
+button.Owned	보유
+button.Skins	스킨
+button.Modules/Customization Items	모듈/아이템
+button.Room Items	룸 아이템
