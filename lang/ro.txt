@@ -1008,7 +1008,7 @@ letters	ĂăōȘșȚț
 30000009	BPM și măsură
 30000010	Măsoară BPM
 30000011	Prima scenă
-30000012	Alege ilustrația 2D
+30000012	Ilustrații 2D
 30000013	Meniu editare
 30000014	Stil
 30000015	Reglează privirea
@@ -1028,8 +1028,8 @@ letters	ĂăōȘșȚț
 30000029	Cameră fixă
 30000030	Cameră cu zoom
 30000031	Cameră glisantă
-30000032	Cameră de urmărire
-30000033	Cameră pe personaj
+30000032	Cameră urmărire
+30000033	Cameră personaj
 30000034	Cameră rotativă
 30000035	Macara
 30000036	Reglează camera
@@ -1059,7 +1059,7 @@ letters	ĂăōȘșȚț
 30000060	Arată modelul
 30000061	Poziția personajului
 30000062	Reglează expresia
-30000063	Alege efectul facial
+30000063	Efect facial
 30000064	Privire
 30000065	Reglează clipirea
 30000066	Poziția mâinii stângi

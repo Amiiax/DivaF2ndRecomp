@@ -1041,7 +1041,7 @@ name	Bahasa Indonesia
 30000043	Gambar 2D 3
 30000044	Gambar 2D 4
 30000045	Gambar 2D 5
-30000046	Pengaturan panggung
+30000046	Setelan panggung
 30000047	Pilih efek
 30000048	Kategori 1
 30000049	Kategori 2

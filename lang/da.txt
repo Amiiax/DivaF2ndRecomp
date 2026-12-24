@@ -1041,7 +1041,7 @@ name	Dansk
 30000043	2D-billeder 3
 30000044	2D-billeder 4
 30000045	2D-billeder 5
-30000046	Sceneindstillinger
+30000046	Sceneopsætning
 30000047	Vælg effekt
 30000048	Kategori 1
 30000049	Kategori 2
@@ -1049,7 +1049,7 @@ name	Dansk
 30000051	Kategori 4
 30000052	Alle positioner
 30000053	Faste positioner
-30000054	Bevægelige positioner
+30000054	Med bevægelse
 30000055	Vælg genstand
 30000056	Til venstre hånd
 30000057	Til højre hånd

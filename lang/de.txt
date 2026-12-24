@@ -782,7 +782,7 @@ name	Deutsch
 30000043	2D-Bilder 3
 30000044	2D-Bilder 4
 30000045	2D-Bilder 5
-30000046	Bühneneinstellungen
+30000046	Bühneneinstellung
 30000047	Effekt wählen
 30000048	Kategorie 1
 30000049	Kategorie 2
@@ -2218,9 +2218,9 @@ cstm_skin.26.name	Pierretta (Zirkus)
 30000017	Lidereinstellungen
 30000052	Alle Positionen
 30000053	Feste Positionen
-30000054	Bewegte Positionen
+30000054	Mit Bewegung
 30000060	Modell anzeigen
-30000063	Gesichtseffekt wählen
+30000063	Gesichtseffekt
 30000064	Blick
 30000065	Blinzeleinstellungen
 30000066	Pose der linken Hand

@@ -999,15 +999,15 @@ name	Nederlands
 30000001	Animatie kiezen
 30000002	Animatie instellen
 30000003	Podium kiezen
-30000004	Alle uitdrukkingen
+30000004	Uitdrukkingen
 30000005	Uitdrukking 1
 30000006	Uitdrukking 2
 30000007	Palet kiezen
 30000008	Z-as instellen
 30000009	BPM en maatsoort
 30000010	BPM meten
-30000011	Beginpodium kiezen
-30000012	2D-illustratie kiezen
+30000011	Beginpodium
+30000012	2D-illustratie
 30000013	Bewerkmenu
 30000014	Aanpassen
 30000015	Blik instellen
@@ -1049,7 +1049,7 @@ name	Nederlands
 30000051	Categorie 4
 30000052	Alle posities
 30000053	Vaste posities
-30000054	Bewegende posities
+30000054	Met beweging
 30000055	Item kiezen
 30000056	Item linkerhand
 30000057	Item rechterhand
@@ -1058,7 +1058,7 @@ name	Nederlands
 30000060	Model tonen
 30000061	Positie van personage
 30000062	Uitdrukking instellen
-30000063	Gezichtseffect kiezen
+30000063	Gezichtseffect
 30000064	Blik
 30000065	Knipperen instellen
 30000066	Linkerhand instellen

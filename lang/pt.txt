@@ -743,19 +743,19 @@ name	Português
 30000001	Escolher animação
 30000002	Ajustes de animação
 30000003	Escolher palco
-30000004	Todas as expressões
-30000005	Escolher expressão 1
-30000006	Escolher expressão 2
+30000004	Expressões
+30000005	Expressão 1
+30000006	Expressão 2
 30000007	Escolher paleta
 30000008	Ajuste do eixo Z
 30000009	Ajustes de BPM e compasso
 30000010	Medir BPM
-30000011	Escolher palco inicial
-30000012	Escolher ilustrações 2D
+30000011	Palco inicial
+30000012	Ilustrações 2D
 30000013	Menu de edição
 30000014	Personalizar
 30000018	Mudar cor
-30000019	Todas as animações
+30000019	Animações
 30000020	Dia a dia
 30000021	Itens
 30000022	Ações
@@ -768,8 +768,8 @@ name	Português
 30000029	Câmera fixa
 30000030	Câmera com zoom
 30000031	Câmera deslizante
-30000032	Câmera de acompanhamento
-30000033	Câmera do personagem
+30000032	Acompanhamento
+30000033	Câmera personagem
 30000034	Câmera giratória
 30000035	Câmera grua
 30000036	Ajustes de câmera
@@ -789,8 +789,8 @@ name	Português
 30000050	Categoria 3
 30000051	Categoria 4
 30000055	Escolher item
-30000056	Item da mão esquerda
-30000057	Item da mão direita
+30000056	Item mão esquerda
+30000057	Item mão direita
 30000058	Item de duas mãos
 30000059	Instrumentos
 30000061	Posição do personagem
@@ -2178,18 +2178,18 @@ cstm_skin.26.name	Pierretta (circo)
 30000015	Ajustes do olhar
 30000016	Exibir modelo
 30000017	Ajustes das pálpebras
-30000052	Todas as posições
+30000052	Posições
 30000053	Posições fixas
 30000054	Posições móveis
 30000060	Exibir modelo
-30000063	Escolher efeito facial
+30000063	Efeito facial
 30000064	Olhar
 30000065	Ajustes da piscada
 30000066	Pose da mão esquerda
 30000067	Pose da mão direita
 30000068	Pose mão esq.
 30000069	Pose mão dir.
-30000070	Escolher forma da boca
+30000070	Forma da boca
 30000071	Ajustes da boca
 30000072	Ajustes do ritmo
 30000076	Alvos: inserir

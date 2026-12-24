@@ -1059,7 +1059,7 @@ letters	ČčĎďĚěňŘřŠšťŮůŽž
 30000060	Zobrazit model
 30000061	Pozice postavy
 30000062	Nastavit výraz
-30000063	Vybrat efekt obličeje
+30000063	Efekt obličeje
 30000064	Pohled
 30000065	Nastavit mrkání
 30000066	Póza levé ruky

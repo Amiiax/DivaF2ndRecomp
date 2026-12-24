@@ -743,19 +743,19 @@ name	Italiano
 30000001	Scegli animazione
 30000002	Impostazioni animazione
 30000003	Scegli palco
-30000004	Tutte le espressioni
-30000005	Scegli espressione 1
-30000006	Scegli espressione 2
+30000004	Espressioni
+30000005	Espressione 1
+30000006	Espressione 2
 30000007	Scegli tavolozza
 30000008	Impostazione asse Z
 30000009	Impostazioni BPM e metro
 30000010	Misura BPM
-30000011	Scegli palco iniziale
-30000012	Scegli illustrazioni 2D
+30000011	Palco iniziale
+30000012	Illustrazioni 2D
 30000013	Menu di modifica
 30000014	Personalizza
 30000018	Cambia colore
-30000019	Tutte le animazioni
+30000019	Animazioni
 30000020	Quotidiano
 30000021	Oggetti
 30000022	Azioni
@@ -764,13 +764,13 @@ name	Italiano
 30000025	Ballo B
 30000026	Balli singoli
 30000027	Strumenti
-30000028	Tutte le telecamere
+30000028	Telecamere
 30000029	Telecamera fissa
-30000030	Telecamera con zoom
-30000031	Telecamera scorrevole
-30000032	Telecamera al seguito
-30000033	Telecamera personaggio
-30000034	Telecamera rotante
+30000030	Zoom
+30000031	Carrellata
+30000032	Inseguimento
+30000033	Sul personaggio
+30000034	Rotazione
 30000035	Telecamera gru
 30000036	Impostazioni telecamera
 30000037	Tutti gli sfondi
@@ -789,9 +789,9 @@ name	Italiano
 30000050	Categoria 3
 30000051	Categoria 4
 30000055	Scegli oggetto
-30000056	Oggetto mano sinistra
-30000057	Oggetto mano destra
-30000058	Oggetto a due mani
+30000056	Oggetto mano sin.
+30000057	Oggetto mano des.
+30000058	Oggetto due mani
 30000059	Strumenti
 30000061	Posizione personaggio
 30000062	Impostazioni espressione
@@ -804,8 +804,8 @@ name	Italiano
 30000085	Aggiungi alla tavolozza
 30000086	Modifica tavolozza
 30000087	Impostazioni effetto
-30000091	Dissolvenza in entrata
-30000092	Dissolvenza in uscita
+30000091	In entrata
+30000092	In uscita
 30002001	Inserisci note
 30002002	Posiziona note
 30002003	Inserimento normale
@@ -2216,18 +2216,18 @@ cstm_skin.26.name	Pierretta (circo)
 30000015	Impostazioni sguardo
 30000016	Mostra modello
 30000017	Impostazioni palpebre
-30000052	Tutte le posizioni
+30000052	Posizioni
 30000053	Posizioni fisse
 30000054	Posizioni mobili
 30000060	Mostra modello
-30000063	Scegli effetto viso
+30000063	Effetto viso
 30000064	Sguardo
 30000065	Impostazioni battito ciglia
 30000066	Posa mano sinistra
 30000067	Posa mano destra
 30000068	Posa mano sin.
 30000069	Posa mano des.
-30000070	Scegli forma bocca
+30000070	Forma bocca
 30000071	Impostazioni bocca
 30000072	Impostazioni ritmo
 30000076	Bersagli: inserisci
@@ -2238,7 +2238,7 @@ cstm_skin.26.name	Pierretta (circo)
 30000082	Metti un segno
 30000088	Impostazioni dissolvenze
 30000089	Mostra personalizzazione
-30000090	Tutte le dissolvenze
+30000090	Dissolvenze
 30001000	Tieni le posizioni e torna
 30001001	Linea bassa (sin. → des.)
 30001002	Linea bassa (des. → sin.)

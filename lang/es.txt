@@ -743,19 +743,19 @@ name	Español
 30000001	Elegir animación
 30000002	Ajustes de animación
 30000003	Elegir escenario
-30000004	Todas las expresiones
-30000005	Elegir expresión 1
-30000006	Elegir expresión 2
+30000004	Expresiones
+30000005	Expresión 1
+30000006	Expresión 2
 30000007	Elegir paleta
 30000008	Ajuste del eje Z
 30000009	Ajustes de BPM y compás
 30000010	Medir BPM
-30000011	Elegir escenario inicial
-30000012	Elegir ilustraciones 2D
+30000011	Escenario inicial
+30000012	Ilustraciones 2D
 30000013	Menú de edición
 30000014	Personalizar
 30000018	Cambiar color
-30000019	Todas las animaciones
+30000019	Animaciones
 30000020	Vida diaria
 30000021	Objetos
 30000022	Acciones
@@ -768,8 +768,8 @@ name	Español
 30000029	Cámara fija
 30000030	Cámara con zoom
 30000031	Cámara deslizante
-30000032	Cámara de seguimiento
-30000033	Cámara del personaje
+30000032	Seguimiento
+30000033	Cámara personaje
 30000034	Cámara giratoria
 30000035	Cámara grúa
 30000036	Ajustes de cámara
@@ -782,15 +782,15 @@ name	Español
 30000043	Ilustraciones 2D 3
 30000044	Ilustraciones 2D 4
 30000045	Ilustraciones 2D 5
-30000046	Ajustes de escenario
+30000046	Ajustes escenario
 30000047	Elegir efecto
 30000048	Categoría 1
 30000049	Categoría 2
 30000050	Categoría 3
 30000051	Categoría 4
 30000055	Elegir objeto
-30000056	Objeto mano izquierda
-30000057	Objeto mano derecha
+30000056	Objeto mano izq.
+30000057	Objeto mano der.
 30000058	Objeto a dos manos
 30000059	Instrumentos
 30000061	Posición del personaje
@@ -2216,18 +2216,18 @@ cstm_skin.26.name	Pierretta (circo)
 30000015	Ajustes de la mirada
 30000016	Mostrar modelo
 30000017	Ajustes de los párpados
-30000052	Todas las posiciones
+30000052	Posiciones
 30000053	Posiciones fijas
 30000054	Posiciones móviles
 30000060	Mostrar modelo
-30000063	Elegir efecto facial
+30000063	Efecto facial
 30000064	Mirada
 30000065	Ajustes del parpadeo
 30000066	Pose de la mano izquierda
 30000067	Pose de la mano derecha
 30000068	Pose mano izq.
 30000069	Pose mano der.
-30000070	Elegir forma de la boca
+30000070	Forma de la boca
 30000071	Ajustes de la boca
 30000072	Ajustes del ritmo
 30000076	Objetivos: insertar

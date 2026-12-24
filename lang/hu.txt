@@ -1000,7 +1000,7 @@ letters	ŐőŰű
 30000001	Animáció választása
 30000002	Animáció beállítása
 30000003	Színpad választása
-30000004	Minden arckifejezés
+30000004	Minden arc
 30000005	Arckifejezések 1
 30000006	Arckifejezések 2
 30000007	Paletta választása
@@ -1059,14 +1059,14 @@ letters	ŐőŰű
 30000060	Modell mutatása
 30000061	Karakter helye
 30000062	Arckifejezés beállítása
-30000063	Archatás választása
+30000063	Archatás
 30000064	Tekintet
 30000065	Pislogás beállítása
 30000066	Bal kéz tartása
 30000067	Jobb kéz tartása
 30000068	Bal kéz
 30000069	Jobb kéz
-30000070	Szájforma választása
+30000070	Szájforma
 30000071	Szájforma
 30000072	Ritmus beállítása
 30000073	BPM beállítása

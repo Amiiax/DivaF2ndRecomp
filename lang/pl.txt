@@ -1008,7 +1008,7 @@ letters	ĄąĆćĘęŁłńōŚśŹźŻż
 30000009	BPM i metrum
 30000010	Zmierz BPM
 30000011	Scena początkowa
-30000012	Wybór ilustracji 2D
+30000012	Ilustracje 2D
 30000013	Menu edycji
 30000014	Strój
 30000015	Ustawienia wzroku
@@ -1059,14 +1059,14 @@ letters	ĄąĆćĘęŁłńōŚśŹźŻż
 30000060	Pokazywanie modelu
 30000061	Pozycja postaci
 30000062	Ustawienia mimiki
-30000063	Wybór efektu twarzy
+30000063	Efekt twarzy
 30000064	Wzrok
 30000065	Ustawienia mrugania
 30000066	Poza lewej dłoni
 30000067	Poza prawej dłoni
 30000068	Lewa dłoń
 30000069	Prawa dłoń
-30000070	Wybór kształtu ust
+30000070	Kształt ust
 30000071	Kształt ust
 30000072	Ustawienia rytmu
 30000073	Ustawienia BPM
@@ -1086,7 +1086,7 @@ letters	ĄąĆćĘęŁłńōŚśŹźŻż
 30000087	Ustawienia efektu
 30000088	Ustaw przenikanie
 30000089	Pokazywanie stroju
-30000090	Wszystkie przenikania
+30000090	Przenikania
 30000091	Pojawianie
 30000092	Zanikanie
 30001000	Zachowaj i wróć

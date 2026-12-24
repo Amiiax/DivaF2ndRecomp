@@ -1041,7 +1041,7 @@ name	Norsk
 30000043	2D-bilder 3
 30000044	2D-bilder 4
 30000045	2D-bilder 5
-30000046	Sceneinnstillinger
+30000046	Sceneoppsett
 30000047	Velg effekt
 30000048	Kategori 1
 30000049	Kategori 2

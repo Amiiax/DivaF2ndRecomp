@@ -1238,22 +1238,22 @@ letters	Œœ
 30000001	Choisir l'animation
 30000002	Réglages de l'animation
 30000003	Choisir la scène
-30000004	Toutes les expressions
-30000005	Choisir l'expression 1
-30000006	Choisir l'expression 2
+30000004	Expressions
+30000005	Expression 1
+30000006	Expression 2
 30000007	Choisir la palette
 30000008	Réglage de l'axe Z
 30000009	Réglages BPM/mesure
 30000010	Mesurer le BPM
-30000011	Choisir la scène de départ
-30000012	Choisir les illustrations 2D
+30000011	Scène de départ
+30000012	Illustrations 2D
 30000013	Menu Edit
 30000014	Personnaliser
 30000015	Réglages du regard
 30000016	Affichage du modèle
 30000017	Réglages des paupières
 30000018	Changer la couleur
-30000019	Toutes les animations
+30000019	Animations
 30000020	Quotidien
 30000021	Objets
 30000022	Actions
@@ -1262,7 +1262,7 @@ letters	Œœ
 30000025	Danse B
 30000026	Danses uniques
 30000027	Instruments
-30000028	Toutes les caméras
+30000028	Caméras
 30000029	Caméra fixe
 30000030	Caméra zoom
 30000031	Caméra glissante
@@ -1280,13 +1280,13 @@ letters	Œœ
 30000043	Illustrations 2D 3
 30000044	Illustrations 2D 4
 30000045	Illustrations 2D 5
-30000046	Réglages de la scène
+30000046	Réglages de scène
 30000047	Choisir l'effet
 30000048	Catégorie 1
 30000049	Catégorie 2
 30000050	Catégorie 3
 30000051	Catégorie 4
-30000052	Tous les placements
+30000052	Placements
 30000053	Placements fixes
 30000054	Placements mobiles
 30000055	Choisir l'objet
@@ -1297,14 +1297,14 @@ letters	Œœ
 30000060	Affichage du modèle
 30000061	Position du personnage
 30000062	Réglages de l'expression
-30000063	Choisir l'effet facial
+30000063	Effet facial
 30000064	Regard
 30000065	Réglages du clignement
 30000066	Pose de la main gauche
 30000067	Pose de la main droite
 30000068	Pose main gauche
 30000069	Pose main droite
-30000070	Choisir la forme de bouche
+30000070	Forme de bouche
 30000071	Réglages de la bouche
 30000072	Réglages du rythme
 30000073	Réglages du BPM

@@ -999,7 +999,7 @@ name	Català
 30000001	Tria animació
 30000002	Ajusta l'animació
 30000003	Tria escenari
-30000004	Totes les expressions
+30000004	Expressions
 30000005	Expressions 1
 30000006	Expressions 2
 30000007	Tria paleta
@@ -1014,7 +1014,7 @@ name	Català
 30000016	Mostra el model
 30000017	Ajusta les parpelles
 30000018	Canvia el color
-30000019	Totes les animacions
+30000019	Animacions
 30000020	Dia a dia
 30000021	Objectes
 30000022	Accions
@@ -1041,31 +1041,31 @@ name	Català
 30000043	Imatges 2D 3
 30000044	Imatges 2D 4
 30000045	Imatges 2D 5
-30000046	Ajustos de l'escenari
+30000046	Ajustos escenari
 30000047	Tria efecte
 30000048	Categoria 1
 30000049	Categoria 2
 30000050	Categoria 3
 30000051	Categoria 4
-30000052	Totes les posicions
+30000052	Posicions
 30000053	Posicions fixes
 30000054	En moviment
 30000055	Tria objecte
-30000056	Per a la mà esquerra
+30000056	Mà esquerra
 30000057	Per a la mà dreta
 30000058	Per a totes dues
 30000059	Instruments
 30000060	Mostra el model
 30000061	Posició del personatge
 30000062	Ajusta l'expressió
-30000063	Tria efecte facial
+30000063	Efecte facial
 30000064	Mirada
 30000065	Ajusta el parpelleig
 30000066	Pose de la mà esquerra
 30000067	Pose de la mà dreta
 30000068	Mà esquerra
 30000069	Mà dreta
-30000070	Tria la forma de la boca
+30000070	Forma de la boca
 30000071	Forma de la boca
 30000072	Ajusta el ritme
 30000073	Ajusta el BPM

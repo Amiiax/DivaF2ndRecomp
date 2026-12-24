@@ -1058,7 +1058,7 @@ name	Suomi
 30000060	Näytä malli
 30000061	Hahmon paikka
 30000062	Säädä ilmettä
-30000063	Valitse kasvotehoste
+30000063	Kasvotehoste
 30000064	Katse
 30000065	Räpäytyksen asetukset
 30000066	Vasemman käden asento
