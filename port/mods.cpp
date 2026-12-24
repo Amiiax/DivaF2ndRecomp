@@ -955,7 +955,12 @@ extern "C" void diva_mods_init(const char* root, const char* rom)
     for (const std::string& m : mods) {
         std::vector<ModFile> files;
         scan(dir + "\\" + m, "", files);
-        for (ModFile& f : files) chosen[lower(f.rel)] = f;
+        for (ModFile& f : files) {
+            FILE* in = fopen(f.host.c_str(), "rb");     /* one bad file must not cost the others */
+            if (!in) { printf("[mods] cannot read %s: skipped\n", f.host.c_str()); continue; }
+            fclose(in);
+            chosen[lower(f.rel)] = f;
+        }
         printf("[mods] %s: %zu file(s)\n", m.c_str(), files.size());
     }
     std::vector<std::pair<std::string, std::string>> entries;
