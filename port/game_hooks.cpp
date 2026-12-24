@@ -851,10 +851,15 @@ void func_00055878(ppu_context* ctx)
                                           (uint32_t)vm_base[a + 2] << 8 | vm_base[a + 3]; };
         if (task >= 0x10000u && task < 0xC0000000u && rd(task + 0x10) == 1 && rd(task + 0xC) == 2) {
             char name[33]; memcpy(name, vm_base + task + 0x22, 32); name[32] = 0;
-            if (room_throttled(name)) {   /* the 30 Hz beat: no Ctrl this frame */
+            /* Touch mode waits for what its menu answers, on one frame: every
+             * frame while the menu is open (DIVA_ROOM_MENU +0x78) and just after. */
+            static unsigned menu = 0;
+            const bool comm = !strcmp(name, "DIVA_ROOM_COMM");
+            if (comm && vm_base[0xE2EA38 + 0x78]) menu = s_frames;
+            if (room_throttled(name) && !(comm && menu && s_frames - menu < 4)) {   /* the 30 Hz beat: no Ctrl this frame */
                 /* ...but the touch mode's hand, which its Ctrl moves and shows
                  * one frame at a time: it blinked at 30 Hz without this. */
-                if (!strcmp(name, "DIVA_ROOM_COMM") && s_frames - s_hand_beat < (unsigned)div) {
+                if (comm && s_frames - s_hand_beat < (unsigned)div) {
                     const ppu_context saved = *ctx;
                     func_00119C90(ctx);
                     *ctx = saved;
