@@ -2469,7 +2469,7 @@ cstm_skin.26.name	Pierretta (circo)
 36000020	Lineal
 36000021	Curva
 36000022	Inclinación de cámara
-36000023	Copiar la última posición
+36000023	Copiar la posición
 36000024	Efectos escénicos
 36000025	Restablecer el ángulo
 36000026	Curva
@@ -2655,7 +2655,7 @@ cstm_skin.26.name	Pierretta (circo)
 36000355	Izquierda → Delante centro
 36000401	Posición inicial
 36000402	Posición final
-36000403	Copiar la última posición
+36000403	Copiar la posición
 36000501	Retro
 36000502	Instantánea
 36000503	Suave

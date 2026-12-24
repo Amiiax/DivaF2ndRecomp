@@ -1411,7 +1411,7 @@ letters	ĂăōȘșȚț
 36000020	Constant
 36000021	Lin
 36000022	Înclinarea camerei
-36000023	Copiază ultima poziție
+36000023	Copiază poziția
 36000024	Efecte de imagine
 36000025	Resetează unghiul
 36000026	Arc
@@ -1606,7 +1606,7 @@ letters	ĂăōȘșȚț
 36000355	Stânga → Față centru
 36000401	Alege începutul
 36000402	Alege sfârșitul
-36000403	Copiază ultima poziție
+36000403	Copiază poziția
 36000501	Retro
 36000502	Polaroid
 36000503	Blând

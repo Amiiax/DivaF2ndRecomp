@@ -1411,7 +1411,7 @@ name	Suomi
 36000020	Tasainen
 36000021	Pehmeä
 36000022	Kameran kallistus
-36000023	Kopioi viimeisin paikka
+36000023	Kopioi sijainti
 36000024	Kuvatehosteet
 36000025	Palauta kulma
 36000026	Kaari
@@ -1606,7 +1606,7 @@ name	Suomi
 36000355	Vasen → Etukeski
 36000401	Aseta alku
 36000402	Aseta loppu
-36000403	Kopioi viimeisin paikka
+36000403	Kopioi sijainti
 36000500	Tavallinen
 36000501	Retro
 36000502	Pikakuva

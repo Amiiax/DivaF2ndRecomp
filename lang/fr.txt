@@ -1649,7 +1649,7 @@ letters	Œœ
 36000020	Linéaire
 36000021	Courbe
 36000022	Inclinaison de caméra
-36000023	Copier la dernière position
+36000023	Copier la position
 36000024	Effets de mise en scène
 36000025	Réinitialiser l'angle
 36000026	Courbe
@@ -1844,7 +1844,7 @@ letters	Œœ
 36000355	Gauche → Avant centre
 36000401	Position de départ
 36000402	Position de fin
-36000403	Copier la dernière position
+36000403	Copier la position
 36000501	Rétro
 36000502	Instantané
 36000503	Doux

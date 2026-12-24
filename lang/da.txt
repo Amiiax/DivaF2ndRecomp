@@ -1410,7 +1410,7 @@ name	Dansk
 36000020	Jævn
 36000021	Blød
 36000022	Kameraets hældning
-36000023	Kopier seneste position
+36000023	Kopier position
 36000024	Billedeffekter
 36000025	Nulstil vinkel
 36000026	Kurve
@@ -1605,7 +1605,7 @@ name	Dansk
 36000355	Venstre → Foran midt
 36000401	Angiv start
 36000402	Angiv slut
-36000403	Kopier seneste position
+36000403	Kopier position
 36000501	Retro
 36000502	Polaroid
 36000503	Blød

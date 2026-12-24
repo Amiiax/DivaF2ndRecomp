@@ -1410,7 +1410,7 @@ name	Català
 36000020	Constant
 36000021	Suau
 36000022	Inclinació de càmera
-36000023	Copia l'última posició
+36000023	Copia la posició
 36000024	Efectes d'imatge
 36000025	Reinicia l'angle
 36000026	Corba
@@ -1605,7 +1605,7 @@ name	Català
 36000355	Esquerra → Davant centre
 36000401	Marca l'inici
 36000402	Marca el final
-36000403	Copia l'última posició
+36000403	Copia la posició
 36000501	Retro
 36000502	Polaroid
 36000503	Suau

@@ -1412,7 +1412,7 @@ letters	ŐőŰű
 36000020	Állandó
 36000021	Finom
 36000022	Kamera dőlése
-36000023	Utolsó hely másolása
+36000023	Hely másolása
 36000024	Képhatások
 36000025	Szög visszaállítása
 36000026	Ív
@@ -1607,7 +1607,7 @@ letters	ŐőŰű
 36000355	Bal → Elöl közép
 36000401	Eleje
 36000402	Vége
-36000403	Utolsó hely másolása
+36000403	Hely másolása
 36000500	Normál
 36000501	Retró
 36000502	Polaroid

@@ -1411,7 +1411,7 @@ name	Bahasa Indonesia
 36000020	Rata
 36000021	Halus
 36000022	Kemiringan kamera
-36000023	Salin posisi terakhir
+36000023	Salin posisi
 36000024	Efek gambar
 36000025	Reset sudut
 36000026	Kurva
@@ -1606,7 +1606,7 @@ name	Bahasa Indonesia
 36000355	Kiri → Depan tengah
 36000401	Atur awal
 36000402	Atur akhir
-36000403	Salin posisi terakhir
+36000403	Salin posisi
 36000500	Biasa
 36000501	Retro
 36000502	Polaroid

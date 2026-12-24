@@ -1412,7 +1412,7 @@ letters	ĄąĆćĘęŁłńōŚśŹźŻż
 36000020	Równo
 36000021	Płynnie
 36000022	Pochylenie kamery
-36000023	Kopiuj ostatnią pozycję
+36000023	Kopiuj pozycję
 36000024	Efekty obrazu
 36000025	Resetuj kąt
 36000026	Łuk
@@ -1607,7 +1607,7 @@ letters	ĄąĆćĘęŁłńōŚśŹźŻż
 36000355	Lewo → Przód środek
 36000401	Ustaw początek
 36000402	Ustaw koniec
-36000403	Kopiuj ostatnią pozycję
+36000403	Kopiuj pozycję
 36000500	Zwykła
 36000501	Retro
 36000502	Polaroid

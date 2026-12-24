@@ -2469,7 +2469,7 @@ cstm_skin.26.name	Pierretta (Zirkus)
 36000020	Linear
 36000021	Kurve
 36000022	Neigung der Kamera
-36000023	Letzte Position kopieren
+36000023	Position kopieren
 36000024	Bühneneffekte
 36000025	Winkel zurücksetzen
 36000026	Kurve
@@ -2655,7 +2655,7 @@ cstm_skin.26.name	Pierretta (Zirkus)
 36000355	Links → Vorne Mitte
 36000401	Startposition
 36000402	Endposition
-36000403	Letzte Position kopieren
+36000403	Position kopieren
 36000501	Retro
 36000502	Sofortbild
 36000503	Weich

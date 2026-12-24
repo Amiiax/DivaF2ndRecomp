@@ -1411,7 +1411,7 @@ name	Nederlands
 36000020	Constant
 36000021	Vloeiend
 36000022	Camera kantelen
-36000023	Laatste positie kopiëren
+36000023	Positie kopiëren
 36000024	Beeldeffecten
 36000025	Hoek herstellen
 36000026	Bocht
@@ -1606,7 +1606,7 @@ name	Nederlands
 36000355	Links → Voor midden
 36000401	Beginpositie instellen
 36000402	Eindpositie instellen
-36000403	Laatste positie kopiëren
+36000403	Positie kopiëren
 36000500	Normaal
 36000501	Vintage
 36000502	Instant

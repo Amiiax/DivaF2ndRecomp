@@ -1410,7 +1410,7 @@ name	Svenska
 36000020	Jämn
 36000021	Mjuk
 36000022	Kamerans lutning
-36000023	Kopiera senaste läge
+36000023	Kopiera position
 36000024	Bildeffekter
 36000025	Återställ vinkel
 36000026	Kurva
@@ -1605,7 +1605,7 @@ name	Svenska
 36000355	Vänster → Fram mitten
 36000401	Ange start
 36000402	Ange slut
-36000403	Kopiera senaste läge
+36000403	Kopiera position
 36000501	Retro
 36000502	Direktbild
 36000503	Mjuk

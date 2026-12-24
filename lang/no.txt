@@ -1410,7 +1410,7 @@ name	Norsk
 36000020	Jevn
 36000021	Myk
 36000022	Kameraets helling
-36000023	Kopier siste posisjon
+36000023	Kopier posisjon
 36000024	Bildeeffekter
 36000025	Nullstill vinkel
 36000026	Kurve
@@ -1605,7 +1605,7 @@ name	Norsk
 36000355	Venstre → Foran midt
 36000401	Angi start
 36000402	Angi slutt
-36000403	Kopier siste posisjon
+36000403	Kopier posisjon
 36000501	Retro
 36000502	Polaroid
 36000503	Myk

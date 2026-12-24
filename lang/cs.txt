@@ -1412,7 +1412,7 @@ letters	ČčĎďĚěňŘřŠšťŮůŽž
 36000020	Stálé
 36000021	Plynule
 36000022	Náklon kamery
-36000023	Kopírovat minulou pozici
+36000023	Kopírovat pozici
 36000024	Efekty obrazu
 36000025	Obnovit úhel
 36000026	Oblouk
@@ -1607,7 +1607,7 @@ letters	ČčĎďĚěňŘřŠšťŮůŽž
 36000355	Vlevo → Vpředu střed
 36000401	Určit začátek
 36000402	Určit konec
-36000403	Kopírovat minulou pozici
+36000403	Kopírovat pozici
 36000500	Normální
 36000501	Retro
 36000502	Polaroid
