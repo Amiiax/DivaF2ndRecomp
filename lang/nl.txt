@@ -658,7 +658,7 @@ name	Nederlands
 3001305	Afbeeldingen moeten tussen 256x256 en 1920x1080 zijn,\nhoogstens 10 MB, in JPEG of PNG. Progressive JPEG en\ninterlaced PNG werken niet.\nSorry!
 3001401	Je gaat je eigen Edit voor het ritmespel maken!\nJe maakt zelf video's en zet de knoppen en ☆-noten\nneer die je in het spel ziet.
 3001402	We beginnen bij het begin. Kies "Nieuw maken". Kies\ndaarna de eenvoudige modus (ideaal voor beginners!)\nof de normale modus (als je al meer\nervaring hebt!).
-3001403	Als muziek gebruik je een nummer uit het ritmespel of\neen MP3 op je systeem. Wissel tussen de tabbladen Video\nTrack en MP3 om er een te vinden.
+3001403	Als muziek gebruik je een nummer uit het ritmespel of\neen MP3 op je systeem. Wissel tussen de tabbladen\nVideo en MP3 om er een te vinden.
 3001404	Stel dan het tempo (BPM) en de maatsoort in. Bij een\nnummer uit het ritmespel kloppen die al.\nBij een MP3 moet je ze zelf\ninvullen.
 3001405	Kies dan een podium voor je video. Maak je geen zorgen!\nBPM, maatsoort, modules en podium kun je later nog\nwijzigen.
 3001406	Nu de modules en de items. In een Edit passen hoogstens\ndrie personages. Klaar met aanpassen? Dan kun je\nbeginnen met\nbewerken!
@@ -4227,3 +4227,18 @@ board.x15	Oef... Alles draait...
 board.x16	Ben je zo ver gekomen?!|Misschien leg ik het te goed uit...
 board.x17	Ga zo door en je bent|zo klaar voor EXTREME!
 board.x18	EINDE
+button.Video Track	Video
+button.Alarm Sounds	Wekgeluiden
+button.HELP ITEM	HULPITEM
+button.CHALLENGE ITEM	CHALLENGE-ITEM
+button.EQUIP	UITGERUST
+button.BUTTON:	KNOP:
+button.HOLD:	LANG:
+button.DOUBLE:	DUBBEL:
+button.FLICK:	VEEG:
+button.LINK:	KETEN:
+button.D-STAR:	D-STER:
+button.ROOM	KAMER
+button.Jukebox	Jukebox
+button.Alarm rings at the time set.	Gaat af op de ingestelde tijd.
+button.Alarm rings after set amount of time passes.	Gaat af als de tijd om is.

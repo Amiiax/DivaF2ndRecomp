@@ -658,7 +658,7 @@ name	Dansk
 3001305	Billedet skal være 256x256 til 1920x1080,\nhøjst 10 MB, i JPEG eller PNG. Progressiv\nJPEG og interlaced PNG virker ikke. Beklager!
 3001401	Nu skal du lave din egen Edit til rytmespillet!\nDu laver selv videoen og placerer knapnoder og ☆.
 3001402	Først det grundlæggende. Vælg "Opret ny" og\nså enkel tilstand (perfekt til begyndere!)\neller normal tilstand (til de øvede!).
-3001403	Som musik kan du bruge en sang fra\nrytmespillet eller en MP3 fra systemets\nlager. Kig under fanerne Video Track og MP3.
+3001403	Som musik kan du bruge en sang fra\nrytmespillet eller en MP3 fra systemets\nlager. Kig under fanerne Video og MP3.
 3001404	Indstil så BPM og taktart. For rytmespillets sange passer\nværdierne allerede. For MP3 skal du selv indstille dem.
 3001405	Vælg så en scene til videoen. Bare rolig! BPM, taktart,\nmoduler og scene kan ændres senere under redigeringen.
 3001406	Nu moduler og genstande. En Edit kan højst have\ntre figurer. Er stilen klar? Så kan vi begynde!
@@ -4221,3 +4221,18 @@ board.x15	Uuuh... Jeg er rundtosset...
 board.x16	Er du nået helt hertil?!|Måske er jeg for god til det her...
 board.x17	Bliv ved, så er du snart|klar til EXTREME!
 board.x18	SLUT
+button.Video Track	Video
+button.Alarm Sounds	Alarmlyde
+button.HELP ITEM	HJÆLP
+button.CHALLENGE ITEM	UDFORDRING
+button.EQUIP	VALGT
+button.BUTTON:	KNAP:
+button.HOLD:	LANG:
+button.DOUBLE:	DOBBELT:
+button.FLICK:	FLICK:
+button.LINK:	KÆDET:
+button.D-STAR:	D-STJERNE:
+button.ROOM	RUM
+button.Jukebox	Jukebox
+button.Alarm rings at the time set.	Ringer på det valgte tidspunkt.
+button.Alarm rings after set amount of time passes.	Ringer, når tiden er gået.

@@ -659,7 +659,7 @@ letters	ĄąĆćĘęŁłńōŚśŹźŻż
 3001305	Obraz musi mieć od 256x256 do 1920x1080, do\n10 MB, format JPEG lub PNG. Progresywny JPEG\ni PNG z przeplotem nie działają. Przykro nam!
 3001401	Zaraz stworzysz własny Edit do gry\nrytmicznej! Samodzielnie zrobisz teledysk\ni ustawisz nuty przycisków oraz ☆.
 3001402	Zacznijmy od podstaw. Wybierz "Utwórz nowy", a\npotem tryb prosty (świetny na początek!) lub\ntryb zwykły (dla bardziej doświadczonych!).
-3001403	Muzyką może być piosenka z gry rytmicznej albo MP3 z\npamięci systemu. Szukaj na kartach Video Track i MP3.
+3001403	Muzyką może być piosenka z gry rytmicznej albo MP3 z\npamięci systemu. Szukaj na kartach Teledyski i MP3.
 3001404	Następnie ustaw BPM i metrum. W piosenkach\nz gry rytmicznej wartości są już poprawne.\nPrzy MP3 trzeba je ustawić samodzielnie.
 3001405	Potem wybierz scenę do teledysku. Bez obaw! BPM, metrum,\nmoduły i scenę zmienisz też później, podczas edycji.
 3001406	Teraz moduły i przedmioty. W jednym Edicie mogą być\nnajwyżej trzy postacie. Stroje gotowe? Można zaczynać!
@@ -4236,3 +4236,18 @@ board.x15	Ojej... Kręci mi się w głowie...
 board.x16	Udało ci się dotrzeć aż tu?!|Chyba uczę aż za dobrze...
 board.x17	Tak trzymaj, a EXTREME|wkrótce nie będzie ci straszny!
 board.x18	KONIEC
+button.Video Track	Teledyski
+button.Alarm Sounds	Dźwięki budzika
+button.HELP ITEM	POMOC
+button.CHALLENGE ITEM	WYZWANIE
+button.EQUIP	WYBRANE
+button.BUTTON:	PRZYCISK:
+button.HOLD:	DŁUGA:
+button.DOUBLE:	PODWÓJNA:
+button.FLICK:	RUCH:
+button.LINK:	ŁAŃCUCH:
+button.D-STAR:	D-GWIAZDA:
+button.ROOM	POKÓJ
+button.Jukebox	Jukebox
+button.Alarm rings at the time set.	Dzwoni o ustawionej godzinie.
+button.Alarm rings after set amount of time passes.	Dzwoni, gdy czas minie.

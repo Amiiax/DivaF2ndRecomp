@@ -659,7 +659,7 @@ letters	ŐőŰű
 3001305	A kép 256x256 és 1920x1080 közötti, legfeljebb\n10 MB-os JPEG vagy PNG lehet. A progresszív JPEG\nés a váltottsoros PNG nem működik. Sajnáljuk!
 3001401	Most saját Editet készítesz a ritmusjátékhoz!\nTe csinálod a videót, és te helyezed el a\ngombok hangjait és a ☆ hangokat.
 3001402	Kezdjük az alapokkal! Válaszd az "Új létrehozása"\npontot, majd a könnyű módot (kezdőknek ideális!)\nvagy a normál módot (haladóknak!).
-3001403	Zenének a ritmusjáték egyik dala vagy a\nrendszer tárhelyén lévő MP3 is jó. Nézd\nmeg a Video Track és az MP3 lapot!
+3001403	Zenének a ritmusjáték egyik dala vagy a\nrendszer tárhelyén lévő MP3 is jó. Nézd\nmeg a Videók és az MP3 lapot!
 3001404	Ezután állítsd be a BPM-et és az ütemet!\nA ritmusjáték dalainál már jók az\nértékek. MP3-nál neked kell beállítani.
 3001405	Aztán válassz színpadot a videóhoz! Nyugi, a BPM, az\nütem, a modulok és a színpad később is módosíthatók.
 3001406	Jöhetnek a modulok és a tárgyak. Egy Editben legfeljebb\nhárom karakter lehet. Kész a stílus? Akkor kezdjük!
@@ -4236,3 +4236,18 @@ board.x15	Úúú... Szédülök...
 board.x16	Eljutottál idáig?!|Lehet, hogy túl jól tanítok...
 board.x17	Csak így tovább, és hamarosan|az EXTREME sem lesz akadály!
 board.x18	VÉGE
+button.Video Track	Videók
+button.Alarm Sounds	Ébresztőhangok
+button.HELP ITEM	SEGÍTSÉG
+button.CHALLENGE ITEM	KIHÍVÁS
+button.EQUIP	KIVÁLASZTVA
+button.BUTTON:	GOMB:
+button.HOLD:	HOSSZÚ:
+button.DOUBLE:	DUPLA:
+button.FLICK:	FLICK:
+button.LINK:	LÁNC:
+button.D-STAR:	D-CSILLAG:
+button.ROOM	SZOBA
+button.Jukebox	Zenegép
+button.Alarm rings at the time set.	A beállított időben csörög.
+button.Alarm rings after set amount of time passes.	Csörög, ha lejárt az idő.

@@ -659,7 +659,7 @@ letters	ČčĎďĚěňŘřŠšťŮůŽž
 3001305	Obrázek musí mít 256x256 až 1920x1080, nejvýš\n10 MB, formát JPEG nebo PNG. Progresivní JPEG\na prokládané PNG nefungují. Omlouváme se!
 3001401	Teď si vytvoříte vlastní Edit do rytmické hry!\nSami uděláte klip a rozmístíte noty tlačítek a ☆.
 3001402	Začneme od základů. Vyberte "Vytvořit nový"\na pak snadný režim (ideální na začátek!)\nnebo běžný režim (pro zkušenější!).
-3001403	Jako hudba poslouží skladba z rytmické hry nebo MP3 z\núložiště systému. Hledejte na kartách Video Track a MP3.
+3001403	Jako hudba poslouží skladba z rytmické hry nebo MP3 z\núložiště systému. Hledejte na kartách Klipy a MP3.
 3001404	Pak nastavte BPM a takt. U skladeb z rytmické hry\nuž hodnoty sedí. U MP3 je musíte nastavit sami.
 3001405	Potom vyberte scénu klipu. Žádný strach!\nBPM, takt, moduly i scénu změníte i později.
 3001406	A teď moduly a předměty. V jednom Editu mohou být\nnejvýš tři postavy. Vzhled hotový? Můžeme začít!
@@ -4236,3 +4236,18 @@ board.x15	Uuuh... Motá se mi hlava...
 board.x16	Tak daleko to došlo?!|Asi učím až moc dobře...
 board.x17	Jen tak dál a EXTREME|ti brzy půjde levou zadní!
 board.x18	KONEC
+button.Video Track	Klipy
+button.Alarm Sounds	Zvuky budíku
+button.HELP ITEM	POMŮCKA
+button.CHALLENGE ITEM	VÝZVA
+button.EQUIP	VYBRÁNO
+button.BUTTON:	TLAČÍTKO:
+button.HOLD:	DLOUHÁ:
+button.DOUBLE:	DVOJITÁ:
+button.FLICK:	FLICK:
+button.LINK:	ŘETĚZ:
+button.D-STAR:	D-HVĚZDA:
+button.ROOM	POKOJ
+button.Jukebox	Jukebox
+button.Alarm rings at the time set.	Zazvoní v nastavený čas.
+button.Alarm rings after set amount of time passes.	Zazvoní, až čas vyprší.

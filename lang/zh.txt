@@ -659,7 +659,7 @@ letters	噁掰搧糰豔蹦鏢雞餵鬍鱉麵
 3001305	圖片大小必須在256x256到1920x1080之間，\n10MB以下，格式為JPEG或PNG。\n無法使用漸進式JPEG和\n交錯式PNG。抱歉！
 3001401	要開始製作自己的節奏遊戲Edit了！\n可以製作自己的影片，\n並配置遊戲中的按鍵和☆音符。
 3001402	先從基本開始。選擇「建立新資料」開始編輯。\n接著選擇簡易模式(適合新手！)\n或一般模式(適合有經驗的人！)。\n
-3001403	影片的音樂可以使用節奏遊戲的歌曲，\n或儲存在主機的MP3。\n切換Video Track和MP3分頁來選擇吧。
+3001403	影片的音樂可以使用節奏遊戲的歌曲，\n或儲存在主機的MP3。\n切換影片歌曲和MP3分頁來選擇吧。
 3001404	接著設定歌曲的BPM和拍號。\n如果使用節奏遊戲的歌曲，\n數值已經是正確的。\n如果使用MP3，就需要自己設定。
 3001405	然後選擇影片的舞台。別擔心！\nBPM、拍號、模組和舞台，\n之後在編輯時都可以變更。
 3001406	下一步是選擇模組和造型道具。\n一個Edit最多可以有三個角色。\n造型設定完成後，\n就可以開始編輯了！
@@ -4221,3 +4221,18 @@ board.x15	嗚嗚...頭好暈...
 board.x16	你居然撐到這裡了？！|該不會是我教得太好了...
 board.x17	繼續加油，EXTREME|很快就難不倒你了！
 board.x18	完
+button.Video Track	影片歌曲
+button.Alarm Sounds	鬧鈴
+button.HELP ITEM	輔助道具
+button.CHALLENGE ITEM	挑戰道具
+button.EQUIP	裝備中
+button.BUTTON:	按鍵:
+button.HOLD:	長押:
+button.DOUBLE:	雙押:
+button.FLICK:	撥動:
+button.LINK:	連續:
+button.D-STAR:	D星:
+button.ROOM	房間
+button.Jukebox	點唱機
+button.Alarm rings at the time set.	到設定的時間就會響。
+button.Alarm rings after set amount of time passes.	經過設定的時間後就會響。

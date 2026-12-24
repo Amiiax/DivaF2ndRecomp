@@ -4240,3 +4240,18 @@ board.x15	Aaai... Que tontura...
 board.x16	Você chegou até aqui?!|Acho que ensino bem demais...
 board.x17	Continue assim e logo|o EXTREME vai ser moleza!
 board.x18	FIM
+button.Video Track	Vídeo
+button.Alarm Sounds	Alarmes
+button.HELP ITEM	ITEM DE AJUDA
+button.CHALLENGE ITEM	ITEM DE DESAFIO
+button.EQUIP	EQUIPADO
+button.BUTTON:	BOTÃO:
+button.HOLD:	SEGURAR:
+button.DOUBLE:	DUPLA:
+button.FLICK:	STICK:
+button.LINK:	LIGADA:
+button.D-STAR:	ESTR. W:
+button.ROOM	QUARTO
+button.Jukebox	Jukebox
+button.Alarm rings at the time set.	Toca na hora marcada.
+button.Alarm rings after set amount of time passes.	Toca quando o tempo acaba.

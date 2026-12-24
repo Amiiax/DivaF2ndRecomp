@@ -68,6 +68,12 @@ SHEETS = {
         (822, 1618, 70, 24, 2, 21, "RETRY"),
         (898, 1614, 70, 24, 2, 21, "GRAPH"),
     ],
+    ("spr_rslt_menu", 5, 2048, ORANGE, "left"): [
+        (774, 1494, 176, 24, 2, 21, "HIGH SCORE"),
+    ],
+    ("spr_rslt_menu", 5, 2048, 254, ""): [
+        (466, 1654, 148, 20, 1, 19, "Edit Play"),
+    ],
     ("spr_sel_pv", 4, 2048, 255, ""): [
         (1362, 1914, 124, 22, 2, 20, "WATCH VIDEO"),
         (1938, 1306, 104, 22, 2, 20, "CUSTOMIZE"),
@@ -90,6 +96,7 @@ SHEETS = {
     ("spr_sel_pv", 4, 2048, 0, "right"): [
         (1906, 1654, 138, 22, 1, 17, "High Score:"),
         (1614, 1910, 170, 20, 1, 17, "Times Cleared:"),
+        (826, 1922, 134, 22, 1, 20, "Favorites"),         # "Favorited", in fact
     ],
     ("spr_sel_pvsw", 0, 512, 255, ""): [
         (902, 2, 106, 30, 3, 23, "Edit Play"),
@@ -106,10 +113,19 @@ SHEETS = {
         (1830, 798, 180, 24, 1, 23, "Edit Play"),
         (1894, 106, 92, 16, 1, 15, "Current DP"),
     ],
+    ("spr_sel_start", 3, 1024, 255, "right"): [       # the kinds of notes and their sounds
+        (1554, 914, 70, 18, 1, 17, "BUTTON:"),
+        (1630, 906, 70, 18, 1, 17, "HOLD:"),
+        (1930, 366, 68, 16, 0, 16, "DOUBLE:"),
+        (1706, 906, 70, 18, 1, 17, "FLICK:"),
+        (1782, 894, 70, 18, 1, 17, "LINK:"),
+        (1858, 894, 70, 18, 1, 17, "D-STAR:"),
+    ],
     ("spr_sel_start", 3, 1024, 239, "left"): [
         (718, 822, 176, 26, 2, 24, "BONUS EVENT "),
         (1402, 914, 146, 20, 1, 19, "BUTTON SOUNDS "),
         (1934, 886, 58, 20, 1, 19, "SKIN"),
+        (914, 930, 144, 14, 3, 13, "EQUIP"),          # above its line
     ],
     ("spr_sel_start", 3, 1024, ORANGE, "left"): [
         (570, 938, 166, 22, 2, 20, "CLEAR GRADE"),
@@ -147,6 +163,46 @@ SHEETS = {
         (290, 466, 60, 32, 3, 21, "Edit"),
         (2, 470, 168, 36, 3, 21, "Change Name"),
     ],
+    ("spr_gam_gadget02edit", 3, 512, 255, ""): [      # the songs an Edit can use
+        (210, 374, 184, 26, 3, 23, "Video Track"),
+    ],
+    ("spr_gam_gadget02edit", 4, 256, 63, ""): [
+        (2, 74, 180, 24, 0, 19, "Video Track"),
+    ],
+    ("spr_gam_gadget01", 2, 256, 255, ""): [          # Alarm Clock and Kitchen Timer
+        (534, 190, 182, 26, 3, 23, "Alarm Sounds"),
+        (674, 34, 186, 26, 3, 23, "Video Track"),
+        (406, 34, 264, 28, 1, 25, "Alarm Clock"),
+        (658, 2, 280, 28, 1, 25, "Kitchen Timer"),
+        (2, 34, 400, 28, 2, 22, "Alarm rings at the time set."),
+        (2, 2, 652, 28, 2, 22, "Alarm rings after set amount of time passes."),
+    ],
+    ("spr_gam_gadget01", 2, 256, 63, ""): [
+        (370, 230, 176, 24, 1, 20, "Alarm Sounds"),
+        (722, 182, 180, 24, 0, 19, "Video Track"),
+    ],
+    ("spr_gam_gadget02", 1, 1024, 255, ""): [         # Jukebox
+        (674, 866, 104, 22, 2, 20, "CUSTOMIZE"),
+        (754, 894, 64, 20, 2, 18, "REPEAT"),
+        (670, 894, 78, 20, 2, 18, "SHUFFLE"),
+        (278, 866, 78, 28, 1, 25, "START"),
+        (822, 894, 50, 20, 2, 18, "ROOM"),                # to hear it there
+        (198, 834, 188, 28, 4, 24, "Alarm Sounds"),
+        (390, 834, 178, 26, 3, 23, "Live Tracks"),
+        (574, 830, 122, 30, 3, 23, "Playlist"),
+        (2, 834, 190, 26, 3, 23, "Video Track"),
+        (702, 830, 112, 32, 3, 22, "Reorder"),
+        (818, 826, 92, 32, 2, 21, "Delete"),
+        (962, 478, 60, 32, 3, 22, "Edit"),
+        (854, 790, 136, 32, 2, 22, "Customize"),
+        (742, 482, 168, 36, 2, 22, "Change Name"),
+    ],
+    ("spr_gam_gadget02", 1, 1024, 63, ""): [
+        (486, 378, 184, 24, 2, 21, "Alarm Sounds"),
+        (674, 378, 174, 24, 1, 20, "Live Tracks"),
+        (554, 866, 116, 24, 0, 20, "Playlist"),
+        (294, 378, 186, 24, 1, 20, "Video Track"),
+    ],
     ("spr_vr_win", 3, 256, 255, ""): [            # Photo Studio
         (190, 174, 172, 28, 2, 20, "Image Setup"),
         (158, 214, 72, 20, 1, 18, "Menu"),
@@ -174,6 +230,8 @@ SHEETS = {
         (2, 38, 292, 32, 2, 29, "Alarm Clock"),
         (266, 74, 214, 34, 1, 28, "Art Gallery"),
         (2, 2, 314, 30, 1, 28, "Kitchen Timer"),
+        (2, 186, 170, 34, 1, 28, "Edit Play"),
+        (2, 226, 156, 30, 1, 28, "Jukebox"),
     ],
     ("spr_cmn_info", 3, 128, 0, "left"): [
         (2, 2, 80, 34, 1, 28, "Play"),
@@ -206,6 +264,12 @@ RIBBONS = [
 SWITCH = [
     (0, 1024, 256, 704, 224, 80, 16, CYAN, "Position"), (0, 1024, 256, 832, 224, 72, 16, GREY, "Path"),
     (1, 512, 32, 32, 8, 80, 16, GREY, "Position"), (1, 512, 32, 160, 8, 72, 16, CYAN, "Path"),
+]
+# ... the labels of the items, before and after a song: (archive, its height, x, y, colour, word)
+MAGENTA, TEAL = (90, 176, 204, 255), (170, 143, 19, 255)
+LABELS = [
+    ("spr_sel_start", 256, 2, 118, MAGENTA, "CHALLENGE ITEM"), ("spr_sel_start", 256, 154, 118, TEAL, "HELP ITEM"),
+    ("spr_rslt_menu", 32, 2, 2, MAGENTA, "CHALLENGE ITEM"), ("spr_rslt_menu", 32, 154, 2, TEAL, "HELP ITEM"),
 ]
 # The bars "EMPTY" and "SOLD OUT" of the lists: a gradient, its colour every 20 px from x = first
 # (archive, texture, its height, x in the sprite, y in the texture, w, first, colours, word)
@@ -452,10 +516,11 @@ def main():
                     a = alpha(one, w, h, top, foot, font, side)
                 H, W = a.shape
                 px = np.full((H, W, 4), 255, np.float32)
+                px[..., :3] = ink
                 px[..., 3] = a
                 n += 1
                 show.append((ink, a, lang))
-                if name == "spr_edit_menu":
+                if name in ("spr_edit_menu", "spr_gam_gadget02"):      # plain RGBA textures
                     data += struct.pack(">32s5I", f"{lang}:{name}.spr".encode(), tex, (x - 2) // 4, height - y + 2 - H, W // 4, H)
                     data += px[::-1].round().astype(np.uint8).tobytes()
                     continue
@@ -486,6 +551,19 @@ def main():
                 t = alpha(words[word], w - 4, h, -1, 10, font, "") / 255      # tails too: one size for all
                 a[y:y + h, x:x + w] = t[:h, :w]
                 data += flat(f"{lang}:spr_edit_cmn.spr".encode(), tex, H, [(x, y + i, w) for i in range(0, h, 8)], a, DARK, ink)
+                n += 1
+        for name, H, x, y, ground, word in LABELS:
+            if words.get(word):
+                a = np.zeros((H, 512), np.float32)
+                x0, y0 = x + 18, y + 2               # after the mark, above the label's edge
+                t = alpha(words[word], 114, 12, 2, 11, font, "") / 255
+                a[y0:y0 + 12, x0 + 4:x0 + 118] = t[2:14, 2:]
+                edge = np.max([np.roll(a, (i, j), (0, 1)) for i in (-1, 0, 1) for j in (-1, 0, 1)], 0)[..., None] * 0.6
+                px = np.array(ground) * (1 - edge) + np.array((40, *ground[1:])) * edge      # a dark outline
+                px = px * (1 - a[..., None]) + np.array((255, 128, 128, 255)) * a[..., None]
+                key, y8 = f"{lang}:{name}.spr".encode(), y0 // 8 * 8
+                data += two_channels(key, 0, H, x0, y0, px[y0:y0 + 12, x0:x0 + 124], 0)
+                data += two_channels(key, 0, H, x0 + 4, y8, px[y8:y8 + 16, x0 + 4:x0 + 124], 1)
                 n += 1
         for name, tex, H, x, y, w, first, stops, word in BARS:
             if words.get(word):

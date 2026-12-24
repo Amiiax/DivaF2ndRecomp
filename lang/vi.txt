@@ -659,7 +659,7 @@ letters	ĂăĐđĩũơƯưẠạẢảẤấầẨẩẫậắằẳẵẶặẹ
 3001305	Hình phải từ 256x256 đến 1920x1080, tối đa 10\nMB, dạng JPEG hoặc PNG. JPEG progressive và\nPNG interlaced không dùng được. Xin lỗi nhé!
 3001401	Giờ bạn sẽ tự làm Edit cho game nhịp điệu!\nBạn tự dựng clip, tự xếp nốt nút và nốt ☆.
 3001402	Bắt đầu từ cơ bản nhé. Chọn "Tạo mới",\nrồi chế độ dễ (hợp với người mới!) hoặc\nchế độ thường (cho người quen tay!).
-3001403	Nhạc thì dùng bài trong game nhịp điệu hoặc file MP3\ntrong bộ nhớ máy. Xem ở thẻ Video Track và MP3 nhé.
+3001403	Nhạc thì dùng bài trong game nhịp điệu hoặc file MP3\ntrong bộ nhớ máy. Xem ở thẻ Clip và MP3 nhé.
 3001404	Tiếp theo, chỉnh BPM và nhịp. Với bài trong game nhịp\nđiệu, giá trị đã đúng sẵn. Với MP3 thì bạn phải tự chỉnh.
 3001405	Rồi chọn sân khấu cho clip. Đừng lo! BPM, nhịp,\nmodule và sân khấu đều đổi lại được sau này.
 3001406	Giờ đến module và vật phẩm. Một Edit có tối đa\nba nhân vật. Lên đồ xong chưa? Bắt đầu thôi!
@@ -4236,3 +4236,18 @@ board.x15	Ui... Chóng mặt quá...
 board.x16	Bạn tới được tận đây?!|Chắc tại mình dạy giỏi quá...
 board.x17	Cứ thế này thì chẳng mấy chốc|bạn sẽ chinh phục được EXTREME!
 board.x18	HẾT
+button.Video Track	Clip
+button.Alarm Sounds	Âm báo
+button.HELP ITEM	TRỢ GIÚP
+button.CHALLENGE ITEM	THỬ THÁCH
+button.EQUIP	ĐANG DÙNG
+button.BUTTON:	NÚT:
+button.HOLD:	GIỮ:
+button.DOUBLE:	ĐÔI:
+button.FLICK:	FLICK:
+button.LINK:	CHUỖI:
+button.D-STAR:	SAO ĐÔI:
+button.ROOM	PHÒNG
+button.Jukebox	Máy hát
+button.Alarm rings at the time set.	Reo vào giờ đã đặt.
+button.Alarm rings after set amount of time passes.	Reo khi hết thời gian đã đặt.

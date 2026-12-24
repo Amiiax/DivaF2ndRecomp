@@ -659,7 +659,7 @@ letters	가각간갈감갑값갓갔강같개객갤갯갱갸걀거걱건걷걸검
 3001305	이미지는 256x256~1920x1080, 10MB 이하의\nJPEG나 PNG여야 해요. 프로그레시브 JPEG와\n인터레이스 PNG는 쓸 수 없어요. 죄송해요!
 3001401	이제 리듬 게임용 에디트를 직접 만들어 봐요! PV를\n만들고 버튼 노트와 ☆ 노트를 배치하는 거예요.
 3001402	기본부터 시작해요. "새로 만들기"를 고른\n다음 간단 모드(처음이라면 이쪽!)나 일반\n모드(익숙한 분께!)를 선택하세요.
-3001403	음악은 리듬 게임의 곡이나 본체 저장 공간의 MP3를\n써요. Video Track 탭과 MP3 탭을 살펴보세요.
+3001403	음악은 리듬 게임의 곡이나 본체 저장 공간의 MP3를\n써요. PV 곡 탭과 MP3 탭을 살펴보세요.
 3001404	다음은 BPM과 박자 설정이에요. 리듬 게임의 곡은\n이미 맞춰져 있어요. MP3는 직접 설정해야 해요.
 3001405	그다음 PV의 스테이지를 고르세요. 걱정 마세요! BPM,\n박자, 모듈, 스테이지는 나중에도 바꿀 수 있어요.
 3001406	이제 모듈과 아이템 차례예요. 에디트 하나에 캐릭터는\n세 명까지 나와요. 스타일은 다 정했나요? 그럼 시작!
@@ -4293,3 +4293,18 @@ board.x15	으으... 어지러워...
 board.x16	여기까지 왔어요?!|제가 너무 잘 가르쳤나 봐요...
 board.x17	이대로라면 EXTREME도|금방 할 수 있을 거예요!
 board.x18	끝
+button.Video Track	PV 곡
+button.Alarm Sounds	알람음
+button.HELP ITEM	헬프 아이템
+button.CHALLENGE ITEM	챌린지 아이템
+button.EQUIP	장착 중
+button.BUTTON:	버튼:
+button.HOLD:	홀드:
+button.DOUBLE:	더블:
+button.FLICK:	플릭:
+button.LINK:	링크:
+button.D-STAR:	W스타:
+button.ROOM	룸
+button.Jukebox	주크박스
+button.Alarm rings at the time set.	설정한 시각에 울려요.
+button.Alarm rings after set amount of time passes.	설정한 시간이 지나면 울려요.

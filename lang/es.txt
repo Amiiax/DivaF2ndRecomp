@@ -4278,3 +4278,18 @@ board.x15	Uuuf... Qué mareo...
 board.x16	¡¿Has llegado hasta aquí?!|Igual enseño demasiado bien...
 board.x17	Sigue así y pronto|¡el EXTREME no tendrá secretos!
 board.x18	FIN
+button.Video Track	Vídeo
+button.Alarm Sounds	Alarmas
+button.HELP ITEM	OBJETO DE AYUDA
+button.CHALLENGE ITEM	OBJETO DE RETO
+button.EQUIP	EQUIPADO
+button.BUTTON:	BOTÓN:
+button.HOLD:	MANTENER:
+button.DOUBLE:	DOBLE:
+button.FLICK:	STICK:
+button.LINK:	ENLACE:
+button.D-STAR:	ESTR. W:
+button.ROOM	SALA
+button.Jukebox	Gramola
+button.Alarm rings at the time set.	Suena a la hora fijada.
+button.Alarm rings after set amount of time passes.	Suena cuando se acaba el tiempo.

@@ -659,7 +659,7 @@ letters	ĞğİıŞş
 3001305	Resim 256x256 ile 1920x1080 arasında, en çok\n10 MB'lık JPEG veya PNG olmalı. Progresif\nJPEG ve geçişmeli PNG çalışmaz. Kusura bakma!
 3001401	Şimdi ritim oyunu için kendi Editini yapacaksın! Klibi\nsen hazırlar, tuş ve ☆ notalarını sen yerleştirirsin.
 3001402	Temellerle başlayalım. "Yeni oluştur"u,\nsonra kolay modu (başlangıç için ideal!)\nveya normal modu (deneyimliler için!) seç.
-3001403	Müzik olarak ritim oyunundaki bir şarkıyı veya\nsistem belleğindeki bir MP3'ü kullanırsın.\nVideo Track ve MP3 sekmelerine bak.
+3001403	Müzik olarak ritim oyunundaki bir şarkıyı veya\nsistem belleğindeki bir MP3'ü kullanırsın.\nKlipler ve MP3 sekmelerine bak.
 3001404	Sonra BPM'i ve ölçüyü ayarla. Ritim oyunu\nşarkılarında değerler zaten doğrudur.\nMP3'lerde kendin ayarlaman gerekir.
 3001405	Ardından klibin sahnesini seç. Dert etme! BPM, ölçü,\nmodüller ve sahne sonradan da değiştirilebilir.
 3001406	Sıra modüllerde ve eşyalarda. Bir Editte en çok üç\nkarakter olabilir. Stil hazır mı? O zaman başlayalım!
@@ -4224,3 +4224,18 @@ board.x15	Offf... Başım dönüyor...
 board.x16	Buraya kadar geldin mi?!|Galiba fazla iyi öğretiyorum...
 board.x17	Böyle devam et, yakında|EXTREME sana vız gelir!
 board.x18	SON
+button.Video Track	Klipler
+button.Alarm Sounds	Alarm sesleri
+button.HELP ITEM	YARDIMCI
+button.CHALLENGE ITEM	GÖREV EŞYASI
+button.EQUIP	KUŞANILDI
+button.BUTTON:	TUŞ:
+button.HOLD:	UZUN:
+button.DOUBLE:	ÇİFT:
+button.FLICK:	FLICK:
+button.LINK:	ZİNCİR:
+button.D-STAR:	Ç-YILDIZ:
+button.ROOM	ODA
+button.Jukebox	Jukebox
+button.Alarm rings at the time set.	Ayarlanan saatte çalar.
+button.Alarm rings after set amount of time passes.	Süre dolunca çalar.

@@ -658,7 +658,7 @@ name	Norsk
 3001305	Bildet må være 256x256 til 1920x1080, høyst\n10 MB, i JPEG eller PNG. Progressiv JPEG og\nlinjeflettet PNG virker ikke. Beklager!
 3001401	Nå skal du lage din egen Edit til rytmespillet! Du\nlager videoen selv og plasserer knappenoter og ☆.
 3001402	Først det grunnleggende. Velg "Lag ny" og så\nenkel modus (perfekt for nybegynnere!) eller\nnormal modus (for dem med mer erfaring!).
-3001403	Som musikk kan du bruke en sang fra\nrytmespillet eller en MP3 fra systemets\nlager. Se under fanene Video Track og MP3.
+3001403	Som musikk kan du bruke en sang fra\nrytmespillet eller en MP3 fra systemets\nlager. Se under fanene Video og MP3.
 3001404	Still så inn BPM og taktart. For\nrytmespillets sanger stemmer verdiene\nallerede. For MP3 må du stille dem inn selv.
 3001405	Velg så en scene til videoen. Ta det\nmed ro! BPM, taktart, moduler og scene\nkan endres senere under redigeringen.
 3001406	Nå moduler og gjenstander. En Edit kan ha høyst\ntre figurer. Er stilen klar? Da kan vi begynne!
@@ -4223,3 +4223,18 @@ board.x15	Uuuh... Så svimmel jeg er...
 board.x16	Har du kommet helt hit?!|Kanskje jeg er for flink til dette...
 board.x17	Fortsett sånn, så er du snart|klar for EXTREME!
 board.x18	SLUTT
+button.Video Track	Video
+button.Alarm Sounds	Alarmlyder
+button.HELP ITEM	HJELP
+button.CHALLENGE ITEM	UTFORDRING
+button.EQUIP	VALGT
+button.BUTTON:	KNAPP:
+button.HOLD:	LANG:
+button.DOUBLE:	DOBBEL:
+button.FLICK:	FLICK:
+button.LINK:	LENKET:
+button.D-STAR:	D-STJERNE:
+button.ROOM	ROM
+button.Jukebox	Jukeboks
+button.Alarm rings at the time set.	Ringer til valgt tid.
+button.Alarm rings after set amount of time passes.	Ringer når tiden er ute.

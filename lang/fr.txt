@@ -323,7 +323,7 @@ letters	Œœ
 300058	: Déplacer   : Pivoter   : OK   : Retour
 300059	: Personnage   : Déplacer   : Réglages   : Position du menu   : OK   : Fermer
 300060	: Afficher le menu   : Personnage   : Déplacer   : Réglages   : Position du menu   : Fermer
-300061	: Aide   : Onglet   : Déplacer   : Page   : Menu Edit   : OK   : Retour
+300061	: Aide   : Onglet   : Déplacer   : Page   : Modifier   : OK   : Retour
 300062	: Déplacer   : Page   : OK   : Retour
 1000000	Revenir au menu principal ?
 1000001	Revenir à la DIVA Room ?
@@ -4781,3 +4781,18 @@ board.x15	Gnnn... J'ai le tournis...
 board.x16	Vous avez tenu jusqu'ici ?!|J'enseigne peut-être trop bien...
 board.x17	Continuez comme ça et l'EXTREME|n'aura bientôt plus de secrets !
 board.x18	FIN
+button.Video Track	Vidéo
+button.Alarm Sounds	Sonneries
+button.HELP ITEM	OBJET D'AIDE
+button.CHALLENGE ITEM	OBJET DÉFI
+button.EQUIP	ÉQUIPÉ
+button.BUTTON:	BOUTON :
+button.HOLD:	MAINTIEN :
+button.DOUBLE:	DOUBLE :
+button.FLICK:	STICK :
+button.LINK:	LIEN :
+button.D-STAR:	ÉTOILE W :
+button.ROOM	CHAMBRE
+button.Jukebox	Juke-box
+button.Alarm rings at the time set.	Sonne à l'heure réglée.
+button.Alarm rings after set amount of time passes.	Sonne une fois le temps écoulé.

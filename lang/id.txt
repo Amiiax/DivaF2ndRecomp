@@ -658,7 +658,7 @@ name	Bahasa Indonesia
 3001305	Gambar harus berukuran 256x256 sampai 1920x1080,\nmaksimal 10 MB, format JPEG atau PNG. JPEG progresif\ndan PNG interlace tidak bisa dipakai. Maaf, ya!
 3001401	Sekarang saatnya membuat Edit sendiri untuk game ritme!\nKamu membuat videonya dan menata not tombol serta ☆.
 3001402	Mulai dari dasar. Pilih "Buat baru", lalu\nmode mudah (cocok untuk pemula!) atau\nmode biasa (untuk yang sudah terbiasa!).
-3001403	Musiknya bisa lagu dari game ritme atau MP3 dari\npenyimpanan sistem. Cari di tab Video Track dan MP3.
+3001403	Musiknya bisa lagu dari game ritme atau MP3 dari\npenyimpanan sistem. Cari di tab Video dan MP3.
 3001404	Lalu atur BPM dan birama. Untuk lagu dari\ngame ritme nilainya sudah pas. Untuk MP3\nkamu harus mengaturnya sendiri.
 3001405	Setelah itu pilih panggung videonya.\nTenang saja! BPM, birama, modul, dan\npanggung bisa diubah lagi saat mengedit.
 3001406	Sekarang modul dan item. Satu Edit bisa berisi\nmaksimal tiga karakter. Gayanya sudah siap? Ayo mulai!
@@ -4231,3 +4231,18 @@ board.x15	Uuuh... Pusingnya...
 board.x16	Kamu bisa sampai sini?!|Apa aku terlalu jago mengajar...
 board.x17	Terus begini, sebentar lagi|EXTREME pun bisa kamu taklukkan!
 board.x18	TAMAT
+button.Video Track	Video
+button.Alarm Sounds	Suara alarm
+button.HELP ITEM	BANTUAN
+button.CHALLENGE ITEM	ITEM TANTANGAN
+button.EQUIP	DIPAKAI
+button.BUTTON:	TOMBOL:
+button.HOLD:	PANJANG:
+button.DOUBLE:	GANDA:
+button.FLICK:	FLICK:
+button.LINK:	RANTAI:
+button.D-STAR:	D-BINTANG:
+button.ROOM	KAMAR
+button.Jukebox	Jukebox
+button.Alarm rings at the time set.	Berbunyi pada jam yang diatur.
+button.Alarm rings after set amount of time passes.	Berbunyi setelah waktunya habis.

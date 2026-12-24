@@ -658,7 +658,7 @@ name	Català
 3001305	La imatge ha de fer de 256x256 a 1920x1080, 10 MB\ncom a màxim, en JPEG o PNG. El JPEG progressiu i\nel PNG entrellaçat no funcionen. Ho sentim!
 3001401	Ara crearàs el teu propi Edit per al joc de ritme!\nFaràs el vídeo i col·locaràs les notes de botó i les ☆.
 3001402	Comencem pel principi. Tria "Crea nou" i\ndesprés el mode fàcil (ideal per començar!)\no el mode normal (si ja en saps!).
-3001403	Com a música pots fer servir una cançó del joc\nde ritme o un MP3 de l'emmagatzematge del\nsistema. Mira les pestanyes Video Track i MP3.
+3001403	Com a música pots fer servir una cançó del joc\nde ritme o un MP3 de l'emmagatzematge del\nsistema. Mira les pestanyes Vídeos i MP3.
 3001404	Després ajusta el BPM i el compàs. En les cançons del joc\nde ritme ja són correctes. Per als MP3, ho has de fer tu.
 3001405	Tot seguit tria un escenari per al vídeo.\nTranquil·litat! El BPM, el compàs, els mòduls\ni l'escenari es poden canviar després.
 3001406	Ara, mòduls i objectes. Un Edit pot\ntenir tres personatges com a màxim.\nEls tens a punt? Doncs comencem!
@@ -4218,3 +4218,18 @@ board.x15	Uuuf... Quin mareig...
 board.x16	Has arribat fins aquí?!|Potser ensenyo massa bé...
 board.x17	Continua així i aviat|l'EXTREME no tindrà secrets!
 board.x18	FI
+button.Video Track	Vídeos
+button.Alarm Sounds	Alarmes
+button.HELP ITEM	AJUDA
+button.CHALLENGE ITEM	OBJECTE REPTE
+button.EQUIP	EQUIPAT
+button.BUTTON:	BOTÓ:
+button.HOLD:	LLARGA:
+button.DOUBLE:	DOBLE:
+button.FLICK:	FLICK:
+button.LINK:	ENLLAÇ:
+button.D-STAR:	D-ESTR.:
+button.ROOM	CASA
+button.Jukebox	Gramola
+button.Alarm rings at the time set.	Sona a l'hora fixada.
+button.Alarm rings after set amount of time passes.	Sona quan s'acaba el temps.

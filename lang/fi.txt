@@ -658,7 +658,7 @@ name	Suomi
 3001305	Kuvan koon pitää olla 256x256 - 1920x1080, enintään\n10 MB, muoto JPEG tai PNG. Progressiivinen JPEG ja\nlomitettu PNG eivät toimi. Pahoittelut!
 3001401	Nyt pääset tekemään oman Editin rytmipeliin!\nTeet videon itse ja sijoitat nappinuotit ja ☆:t.
 3001402	Aloitetaan perusteista. Valitse "Luo uusi" ja\nsitten helppo tila (sopii aloittelijalle!)\ntai tavallinen tila (kokeneemmille!).
-3001403	Musiikiksi käy rytmipelin kappale tai MP3 järjestelmän\nmuistista. Katso välilehdet Video Track ja MP3.
+3001403	Musiikiksi käy rytmipelin kappale tai MP3 järjestelmän\nmuistista. Katso välilehdet Videot ja MP3.
 3001404	Aseta sitten BPM ja tahtilaji. Rytmipelin kappaleissa\narvot ovat valmiina. MP3:lle ne pitää asettaa itse.
 3001405	Valitse sitten videon lava. Ei huolta! BPM:ää,\ntahtilajia, moduuleja ja lavaa voi muuttaa myöhemminkin.
 3001406	Nyt moduulit ja esineet. Editissä voi olla enintään\nkolme hahmoa. Asut kunnossa? Sitten aloitetaan!
@@ -4235,3 +4235,18 @@ board.x15	Uuuh... Päässä pyörii...
 board.x16	Pääsit tänne asti?!|Taidan opettaa liian hyvin...
 board.x17	Jatka samaan malliin, niin EXTREME|sujuu sinulta hetkessä!
 board.x18	LOPPU
+button.Video Track	Videot
+button.Alarm Sounds	Herätysäänet
+button.HELP ITEM	APUVÄLINE
+button.CHALLENGE ITEM	HAASTE
+button.EQUIP	VALITTU
+button.BUTTON:	NAPPI:
+button.HOLD:	PITKÄ:
+button.DOUBLE:	TUPLA:
+button.FLICK:	FLICK:
+button.LINK:	KETJU:
+button.D-STAR:	D-TÄHTI:
+button.ROOM	HUONE
+button.Jukebox	Jukeboksi
+button.Alarm rings at the time set.	Soi asetettuun aikaan.
+button.Alarm rings after set amount of time passes.	Soi, kun aika on kulunut.

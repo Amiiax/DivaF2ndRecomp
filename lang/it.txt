@@ -4288,3 +4288,18 @@ board.x15	Uuugh... Mi gira la testa...
 board.x16	Siamo già arrivati qui?!|Forse insegno troppo bene...
 board.x17	Continua così e presto|l'EXTREME non ti farà paura!
 board.x18	FINE
+button.Video Track	Video
+button.Alarm Sounds	Suonerie
+button.HELP ITEM	OGGETTO DI AIUTO
+button.CHALLENGE ITEM	OGGETTO SFIDA
+button.EQUIP	EQUIPAGGIATO
+button.BUTTON:	TASTO:
+button.HOLD:	TENUTA:
+button.DOUBLE:	DOPPIA:
+button.FLICK:	STICK:
+button.LINK:	LEGATA:
+button.D-STAR:	STELLA W:
+button.ROOM	STANZA
+button.Jukebox	Jukebox
+button.Alarm rings at the time set.	Suona all'ora impostata.
+button.Alarm rings after set amount of time passes.	Suona allo scadere del tempo.

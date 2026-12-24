@@ -659,7 +659,7 @@ letters	ĂăōȘșȚț
 3001305	Imaginea trebuie să aibă între 256x256 și 1920x1080,\ncel mult 10 MB, în format JPEG sau PNG. JPEG\nprogresiv și PNG întrețesut nu merg. Ne pare rău!
 3001401	Acum îți faci propriul Edit pentru jocul\nde ritm! Tu creezi clipul și tu așezi\nnotele pentru butoane și notele ☆.
 3001402	Începem cu bazele. Alege "Creează unul nou",\napoi modul ușor (perfect la început!) sau\nmodul normal (pentru cei cu experiență!).
-3001403	Ca muzică, folosești o melodie din jocul\nde ritm sau un MP3 din memoria sistemului.\nUită-te în filele Video Track și MP3.
+3001403	Ca muzică, folosești o melodie din jocul\nde ritm sau un MP3 din memoria sistemului.\nUită-te în filele Clipuri și MP3.
 3001404	Apoi reglează BPM-ul și măsura. La melodiile\ndin jocul de ritm valorile sunt deja bune.\nLa MP3-uri trebuie să le reglezi tu.
 3001405	După aceea alege scena clipului. Fără griji! BPM-ul,\nmăsura, modulele și scena se pot schimba și mai târziu.
 3001406	Acum modulele și obiectele. Într-un Edit pot fi cel\nmult trei personaje. Stilul e gata? Atunci începem!
@@ -4222,3 +4222,18 @@ board.x15	Uuuh... Ce amețeală...
 board.x16	Ai ajuns până aici?!|Poate că predau prea bine...
 board.x17	Ține-o tot așa și în curând|EXTREME va fi un fleac!
 board.x18	SFÂRȘIT
+button.Video Track	Clipuri
+button.Alarm Sounds	Sunete de alarmă
+button.HELP ITEM	AJUTOR
+button.CHALLENGE ITEM	PROVOCARE
+button.EQUIP	ECHIPAT
+button.BUTTON:	BUTON:
+button.HOLD:	LUNG:
+button.DOUBLE:	DUBLU:
+button.FLICK:	FLICK:
+button.LINK:	LANȚ:
+button.D-STAR:	STEA DUBLĂ:
+button.ROOM	CAMERĂ
+button.Jukebox	Tonomat
+button.Alarm rings at the time set.	Sună la ora setată.
+button.Alarm rings after set amount of time passes.	Sună când expiră timpul.

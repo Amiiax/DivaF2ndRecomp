@@ -658,7 +658,7 @@ name	日本語
 3001305	画像は256x256から1920x1080まで、10MB以下の\nJPEGかPNGにしてください。\nプログレッシブJPEGとインターレースPNGは\n使えません。ごめんね！
 3001401	リズムゲームのエディットを作ってみよう！\nオリジナルのPVを作って、ボタンや☆のターゲットを\n配置できます。
 3001402	まずは基本から。「新規作成」を選んで始めます。\n次に、初心者向けの「かんたんモード」か、\n慣れた人向けの「ノーマルモード」を\n選んでください。
-3001403	曲は、リズムゲームの曲か、本体に保存したMP3を\n使えます。Video TrackとMP3のタブを切り替えて\n選んでください。
+3001403	曲は、リズムゲームの曲か、本体に保存したMP3を\n使えます。PV曲とMP3のタブを切り替えて\n選んでください。
 3001404	次に、曲のBPMと拍子を設定します。リズムゲームの\n曲なら、最初から正しい値になっています。\nMP3を使うときは、自分で\n設定してください。
 3001405	次に、PVのステージを選びます。あとから変えられるので\n心配いりません！ BPM、拍子、モジュール、ステージは\n編集中に変更できます。
 3001406	次は、モジュールとアイテムです。エディットには\n最大3人まで登場できます。カスタマイズが終わったら、\nいよいよ\n編集開始です！
@@ -4290,3 +4290,18 @@ board.x15	うにゅ～...目が回る...
 board.x16	ここまで来ちゃったの？！|教え方がうますぎたかも...
 board.x17	その調子なら、EXTREMEも|もうすぐできるようになるよ！
 board.x18	おしまい
+button.Video Track	PV曲
+button.Alarm Sounds	アラーム音
+button.HELP ITEM	ヘルプアイテム
+button.CHALLENGE ITEM	チャレンジアイテム
+button.EQUIP	装備中
+button.BUTTON:	ボタン:
+button.HOLD:	長押し:
+button.DOUBLE:	同時押し:
+button.FLICK:	フリック:
+button.LINK:	リンク:
+button.D-STAR:	Dスター:
+button.ROOM	ルーム
+button.Jukebox	ジュークボックス
+button.Alarm rings at the time set.	設定した時刻に鳴ります。
+button.Alarm rings after set amount of time passes.	設定した時間がたつと鳴ります。

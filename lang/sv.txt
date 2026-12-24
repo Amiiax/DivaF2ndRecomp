@@ -658,7 +658,7 @@ name	Svenska
 3001305	Bilden ska vara 256x256 till 1920x1080, högst\n10 MB, i JPEG eller PNG. Progressiv JPEG och\nsammanflätad PNG fungerar inte. Tyvärr!
 3001401	Nu ska du skapa en egen Edit till rytmspelet! Du\ngör videon själv och placerar ut knappnoter och ☆.
 3001402	Först grunderna. Välj "Skapa ny" och sedan\nenkelt läge (perfekt för nybörjare!) eller\nnormalt läge (för dig med mer erfarenhet!).
-3001403	Som musik kan du använda en låt från rytmspelet\neller en MP3 från systemets lagring. Titta\nunder flikarna Video Track och MP3.
+3001403	Som musik kan du använda en låt från rytmspelet\neller en MP3 från systemets lagring. Titta\nunder flikarna Video och MP3.
 3001404	Ställ sedan in BPM och taktart. För\nrytmspelets låtar stämmer värdena redan.\nFör MP3 måste du ställa in dem själv.
 3001405	Välj sedan en scen till videon. Ingen\nfara! BPM, taktart, moduler och scen\nkan ändras senare under redigeringen.
 3001406	Nu moduler och föremål. En Edit kan ha högst tre\nfigurer. Är stilarna klara? Då kan vi börja!
@@ -4220,3 +4220,18 @@ board.x15	Uuuh... Så yr jag är...
 board.x16	Har du kommit ända hit?!|Jag kanske är för bra på det här...
 board.x17	Fortsätt så, snart är du|redo för EXTREME!
 board.x18	SLUT
+button.Video Track	Video
+button.Alarm Sounds	Alarmljud
+button.HELP ITEM	HJÄLPFÖREMÅL
+button.CHALLENGE ITEM	UTMANING
+button.EQUIP	VALDA
+button.BUTTON:	KNAPP:
+button.HOLD:	LÅNG:
+button.DOUBLE:	DUBBEL:
+button.FLICK:	FLICK:
+button.LINK:	LÄNKAD:
+button.D-STAR:	D-STJÄRNA:
+button.ROOM	RUM
+button.Jukebox	Jukebox
+button.Alarm rings at the time set.	Ringer på inställd tid.
+button.Alarm rings after set amount of time passes.	Ringer när tiden är ute.

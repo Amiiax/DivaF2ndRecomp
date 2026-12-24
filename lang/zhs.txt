@@ -659,7 +659,7 @@ letters	专业丛东丝丢两丧为丽举义乌乐书买亚产亲仅仪们优伞
 3001305	图片大小必须在256x256到1920x1080之间，\n10MB以下，格式为JPEG或PNG。\n无法使用渐进式JPEG和\n交错式PNG。抱歉！
 3001401	要开始制作自己的节奏游戏Edit了！\n可以制作自己的视频，\n并配置游戏中的按键和☆音符。
 3001402	先从基本开始。选择“建立新数据”开始编辑。\n接着选择简易模式(适合新手！)\n或一般模式(适合有经验的人！)。\n
-3001403	视频的音乐可以使用节奏游戏的歌曲，\n或保存在主机的MP3。\n切换Video Track和MP3标签页来选择吧。
+3001403	视频的音乐可以使用节奏游戏的歌曲，\n或保存在主机的MP3。\n切换视频歌曲和MP3标签页来选择吧。
 3001404	接着设置歌曲的BPM和拍号。\n如果使用节奏游戏的歌曲，\n数值已经是正确的。\n如果使用MP3，就需要自己设置。
 3001405	然后选择视频的舞台。别担心！\nBPM、拍号、模组和舞台，\n之后在编辑时都可以更改。
 3001406	下一步是选择模组和造型道具。\n一个Edit最多可以有三个角色。\n造型设置完成后，\n就可以开始编辑了！
@@ -4291,3 +4291,18 @@ board.x15	呜呜...头好晕...
 board.x16	你居然撑到这里了？！|该不会是我教得太好了...
 board.x17	继续加油，EXTREME|很快就难不倒你了！
 board.x18	完
+button.Video Track	视频歌曲
+button.Alarm Sounds	闹铃
+button.HELP ITEM	辅助道具
+button.CHALLENGE ITEM	挑战道具
+button.EQUIP	装备中
+button.BUTTON:	按键:
+button.HOLD:	长押:
+button.DOUBLE:	双押:
+button.FLICK:	拨动:
+button.LINK:	连续:
+button.D-STAR:	D星:
+button.ROOM	房间
+button.Jukebox	点唱机
+button.Alarm rings at the time set.	到设定的时间就会响。
+button.Alarm rings after set amount of time passes.	经过设定的时间后就会响。
