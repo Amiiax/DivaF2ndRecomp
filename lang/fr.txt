@@ -842,7 +842,7 @@ letters	Œœ
 3001601	En mode Edit, tout se passe sur la ligne de temps : on y\npose des boîtes et des icônes pour créer le clip et la\npartition. Pour commencer, choisissez une ligne à gauche.
 3001602	Haut et bas changent de ligne. La barre rouge, elle, se\ndéplace dans le temps, à gauche ou à droite. Et avec le\nstick droit, vous zoomez.
 3001603	Besoin de recul ? Dézoomez pour tout voir d'un coup.\nLes barres se grisent et on ne peut plus rien modifier :\nil suffit de zoomer à nouveau pour reprendre le travail.
-3001604	Personnages, scène sonore, effets, paroles : chaque\nligne s'occupe d'une partie de votre clip.
+3001604	Personnages, scène, effets, paroles : chaque\nligne s'occupe d'une partie de votre clip.
 3001605	Sur la ligne d'un personnage (1P, 2P, etc.), d'autres\nréglages apparaissent : ses animations, les expressions\nde son visage et bien plus.
 3001606	Appuyez sur  pour ouvrir le menu de la ligne choisie.\nSur une boîte ou une icône déjà posée, vous pourrez\nchanger ses réglages ou sa durée.
 3001607	C'est sur la ligne « Cibles » que naît la partition.\n« Insérer des cibles » fixe les notes et leur timing,\n« Placer les cibles » leur position à l'écran.
@@ -1474,7 +1474,7 @@ letters	Œœ
 33000012	Personnage : pose main gauche
 33000013	Personnage : forme de bouche
 33000014	Personnage : objet
-33000015	Scène sonore
+33000015	Scène
 33000016	Caméra
 33000017	Effet
 33000018	Fondu
@@ -1606,7 +1606,7 @@ letters	Œœ
 35000040	Regard 3P
 35000041	Clignement 3P
 35000042	Lèvres 3P
-35000043	Scène sonore
+35000043	Scène
 35000044	Caméra
 35000045	Fondu
 35000046	Effet
