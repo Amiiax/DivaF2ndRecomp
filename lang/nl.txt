@@ -2705,6 +2705,27 @@ button.Editing Options	Editoropties
 button.Change Settings	Instellingen
 button.Position	Positie
 button.Path	Baan
+button.Play Info	Speelinfo
+button.Play Time	Speelduur
+button.Total DIVA Points	DIVA Points in totaal
+button.Rhythm Game Clear %	Slagingspercentage
+button.Gifts Given	Gegeven cadeaus
+button.Collection Info	Verzameling
+button.Modules Obtained	Modules
+button.Customization Items Obtained	Items
+button.Skins Obtained	Skins
+button.Room Items Obtained	Kameritems
+button.Art Gallery Collected	Galerie
+button.Titles Earned	Titels
+button.Character Usage Count	Gebruik per personage
+button.Average Grade Points	Gemiddelde
+button.(of	(van
+button.Tracks)	nummers)
+button.Overall	Totaal
+button.High Score	Record
+button.Clear Grade	Rang
+button.Challenge Items	Challenge-items
+button.Plays	Potjes
 module.2.name	Diepe hemel
 module.3.name	Paarse vlinder
 module.5.name	Labmeisje

@@ -2705,6 +2705,27 @@ button.Editing Options	Editorens valg
 button.Change Settings	Ret indstillinger
 button.Position	Position
 button.Path	Bane
+button.Play Info	Statistik
+button.Play Time	Spilletid
+button.Total DIVA Points	DIVA Points i alt
+button.Rhythm Game Clear %	Klarede sange
+button.Gifts Given	Gaver givet
+button.Collection Info	Samling
+button.Modules Obtained	Moduler
+button.Customization Items Obtained	Genstande
+button.Skins Obtained	Skins
+button.Room Items Obtained	Rumgenstande
+button.Art Gallery Collected	Galleri
+button.Titles Earned	Titler
+button.Character Usage Count	Brug af figurer
+button.Average Grade Points	Gennemsnit
+button.(of	(af
+button.Tracks)	sange)
+button.Overall	Samlet
+button.High Score	Rekord
+button.Clear Grade	Karakter
+button.Challenge Items	Udfordringer
+button.Plays	Spil
 module.2.name	Dyb himmel
 module.3.name	Violet sommerfugl
 module.5.name	Laboratoriepige

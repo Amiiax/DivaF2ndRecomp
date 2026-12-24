@@ -2707,6 +2707,27 @@ button.Editing Options	Editör Seçenekleri
 button.Change Settings	Ayarları Değiştir
 button.Position	Konum
 button.Path	Yol
+button.Play Info	İstatistikler
+button.Play Time	Oyun süresi
+button.Total DIVA Points	Toplam DIVA Points
+button.Rhythm Game Clear %	Başarı oranı
+button.Gifts Given	Verilen hediyeler
+button.Collection Info	Koleksiyon
+button.Modules Obtained	Modüller
+button.Customization Items Obtained	Eşyalar
+button.Skins Obtained	Skinler
+button.Room Items Obtained	Oda eşyaları
+button.Art Gallery Collected	Galeri
+button.Titles Earned	Unvanlar
+button.Character Usage Count	Karakter kullanımı
+button.Average Grade Points	Ortalama derece
+button.(of	(toplam
+button.Tracks)	şarkı)
+button.Overall	Genel
+button.High Score	Rekor
+button.Clear Grade	Derece
+button.Challenge Items	Görev eşyaları
+button.Plays	Oyun
 module.2.name	Derin Gökyüzü
 module.3.name	Mor Kelebek
 module.5.name	Laboratuvar Kızı

@@ -2707,6 +2707,27 @@ button.Editing Options	Opcje edytora
 button.Change Settings	Ustawienia
 button.Position	Pozycja
 button.Path	Tor
+button.Play Info	Statystyki
+button.Play Time	Czas gry
+button.Total DIVA Points	Suma DIVA Points
+button.Rhythm Game Clear %	Ukończone piosenki
+button.Gifts Given	Podarowane prezenty
+button.Collection Info	Kolekcja
+button.Modules Obtained	Moduły
+button.Customization Items Obtained	Przedmioty
+button.Skins Obtained	Skiny
+button.Room Items Obtained	Przedmioty pokoju
+button.Art Gallery Collected	Galeria
+button.Titles Earned	Tytuły
+button.Character Usage Count	Użycie postaci
+button.Average Grade Points	Średnia ocena
+button.(of	(z
+button.Tracks)	piosenek)
+button.Overall	Ogółem
+button.High Score	Rekord
+button.Clear Grade	Ocena
+button.Challenge Items	Wyzwania
+button.Plays	Gry
 module.2.name	Głębokie niebo
 module.3.name	Fioletowy motyl
 module.5.name	Laborantka

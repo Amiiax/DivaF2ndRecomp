@@ -2705,6 +2705,27 @@ button.Editing Options	エディット設定
 button.Change Settings	設定を変更
 button.Position	位置
 button.Path	軌道
+button.Play Info	プレイ情報
+button.Play Time	プレイ時間
+button.Total DIVA Points	累計DIVAポイント
+button.Rhythm Game Clear %	リズムゲームクリア率
+button.Gifts Given	プレゼントした回数
+button.Collection Info	コレクション情報
+button.Modules Obtained	モジュール
+button.Customization Items Obtained	カスタマイズアイテム
+button.Skins Obtained	スキン
+button.Room Items Obtained	ルームアイテム
+button.Art Gallery Collected	ギャラリー
+button.Titles Earned	称号
+button.Character Usage Count	キャラクター使用回数
+button.Average Grade Points	平均達成率
+button.(of	（全
+button.Tracks)	曲）
+button.Overall	総合
+button.High Score	ハイスコア
+button.Clear Grade	クリアランク
+button.Challenge Items	チャレンジアイテム
+button.Plays	回数
 module.0.name	初音ミク オリジナル
 module.1.name	初音ミク アペンド
 module.2.name	ディープスカイ

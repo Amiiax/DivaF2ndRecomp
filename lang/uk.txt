@@ -2707,6 +2707,27 @@ button.Editing Options	Налаштування редактора
 button.Change Settings	Налаштування
 button.Position	Позиція
 button.Path	Шлях
+button.Play Info	Статистика
+button.Play Time	Час гри
+button.Total DIVA Points	Усього DIVA Points
+button.Rhythm Game Clear %	Успішні пісні
+button.Gifts Given	Подаровано
+button.Collection Info	Колекція
+button.Modules Obtained	Модулі
+button.Customization Items Obtained	Предмети
+button.Skins Obtained	Скіни
+button.Room Items Obtained	Предмети кімнати
+button.Art Gallery Collected	Галерея
+button.Titles Earned	Титули
+button.Character Usage Count	Вибір персонажів
+button.Average Grade Points	Середній ранг
+button.(of	(з
+button.Tracks)	пісень)
+button.Overall	Загалом
+button.High Score	Рекорд
+button.Clear Grade	Ранг
+button.Challenge Items	Випробування
+button.Plays	Ігри
 module.2.name	Глибоке небо
 module.3.name	Фіолетовий метелик
 module.5.name	Лаборантка

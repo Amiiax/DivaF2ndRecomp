@@ -2706,6 +2706,27 @@ button.Editing Options	Editorin asetukset
 button.Change Settings	Muuta asetuksia
 button.Position	Sijainti
 button.Path	Rata
+button.Play Info	Tilastot
+button.Play Time	Peliaika
+button.Total DIVA Points	DIVA Points yhteensä
+button.Rhythm Game Clear %	Läpäisyprosentti
+button.Gifts Given	Annetut lahjat
+button.Collection Info	Kokoelma
+button.Modules Obtained	Moduulit
+button.Customization Items Obtained	Esineet
+button.Skins Obtained	Skinit
+button.Room Items Obtained	Huone-esineet
+button.Art Gallery Collected	Galleria
+button.Titles Earned	Arvonimet
+button.Character Usage Count	Hahmojen käyttö
+button.Average Grade Points	Keskiarvo
+button.(of	(yht.
+button.Tracks)	kpl)
+button.Overall	Yhteensä
+button.High Score	Ennätys
+button.Clear Grade	Arvosana
+button.Challenge Items	Haasteet
+button.Plays	Pelit
 module.2.name	Syvä taivas
 module.3.name	Violetti perhonen
 module.5.name	Laboratoriotyttö

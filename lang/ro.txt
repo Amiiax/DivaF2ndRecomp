@@ -2707,6 +2707,27 @@ button.Editing Options	Opțiunile editorului
 button.Change Settings	Schimbă setările
 button.Position	Poziție
 button.Path	Traseu
+button.Play Info	Statistici
+button.Play Time	Timp de joc
+button.Total DIVA Points	Total DIVA Points
+button.Rhythm Game Clear %	Rată de reușită
+button.Gifts Given	Cadouri oferite
+button.Collection Info	Colecție
+button.Modules Obtained	Module
+button.Customization Items Obtained	Obiecte
+button.Skins Obtained	Skinuri
+button.Room Items Obtained	Obiecte de cameră
+button.Art Gallery Collected	Galerie
+button.Titles Earned	Titluri
+button.Character Usage Count	Folosirea personajelor
+button.Average Grade Points	Media
+button.(of	(din
+button.Tracks)	melodii)
+button.Overall	General
+button.High Score	Record
+button.Clear Grade	Calificativ
+button.Challenge Items	Provocări
+button.Plays	Jocuri
 module.2.name	Cer adânc
 module.3.name	Fluture violet
 module.5.name	Fata din laborator

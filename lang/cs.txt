@@ -2707,6 +2707,27 @@ button.Editing Options	Možnosti editoru
 button.Change Settings	Nastavení
 button.Position	Pozice
 button.Path	Dráha
+button.Play Info	Statistiky
+button.Play Time	Doba hraní
+button.Total DIVA Points	DIVA Points celkem
+button.Rhythm Game Clear %	Úspěšnost
+button.Gifts Given	Darované dárky
+button.Collection Info	Sbírka
+button.Modules Obtained	Moduly
+button.Customization Items Obtained	Předměty
+button.Skins Obtained	Skiny
+button.Room Items Obtained	Věci do pokoje
+button.Art Gallery Collected	Galerie
+button.Titles Earned	Tituly
+button.Character Usage Count	Použití postav
+button.Average Grade Points	Průměrná známka
+button.(of	(z
+button.Tracks)	skladeb)
+button.Overall	Celkem
+button.High Score	Rekord
+button.Clear Grade	Známka
+button.Challenge Items	Výzvy
+button.Plays	Hry
 module.2.name	Hluboká obloha
 module.3.name	Fialový motýl
 module.5.name	Laborantka

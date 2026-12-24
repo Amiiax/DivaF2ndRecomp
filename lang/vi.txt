@@ -2707,6 +2707,27 @@ button.Editing Options	Tùy chọn trình chỉnh sửa
 button.Change Settings	Đổi cài đặt
 button.Position	Vị trí
 button.Path	Quỹ đạo
+button.Play Info	Thống kê
+button.Play Time	Thời gian chơi
+button.Total DIVA Points	Tổng DIVA Points
+button.Rhythm Game Clear %	Tỉ lệ hoàn thành
+button.Gifts Given	Quà đã tặng
+button.Collection Info	Bộ sưu tập
+button.Modules Obtained	Module
+button.Customization Items Obtained	Vật phẩm
+button.Skins Obtained	Skin
+button.Room Items Obtained	Đồ trong phòng
+button.Art Gallery Collected	Phòng tranh
+button.Titles Earned	Danh hiệu
+button.Character Usage Count	Số lần dùng nhân vật
+button.Average Grade Points	Hạng trung bình
+button.(of	(trên
+button.Tracks)	bài)
+button.Overall	Chung
+button.High Score	Kỷ lục
+button.Clear Grade	Xếp hạng
+button.Challenge Items	Vật phẩm thử thách
+button.Plays	Lượt
 module.2.name	Trời thẳm
 module.3.name	Bướm tím
 module.5.name	Cô gái phòng lab

@@ -3079,6 +3079,27 @@ button.Editing Options	Opciones del editor
 button.Change Settings	Cambiar ajustes
 button.Position	Posición
 button.Path	Trayecto
+button.Play Info	Datos de juego
+button.Play Time	Tiempo de juego
+button.Total DIVA Points	DIVA Points totales
+button.Rhythm Game Clear %	Canciones superadas
+button.Gifts Given	Regalos hechos
+button.Collection Info	Colección
+button.Modules Obtained	Módulos
+button.Customization Items Obtained	Objetos
+button.Skins Obtained	Skins
+button.Room Items Obtained	Objetos de sala
+button.Art Gallery Collected	Galería de arte
+button.Titles Earned	Títulos
+button.Character Usage Count	Uso de personajes
+button.Average Grade Points	Nota media
+button.(of	(de
+button.Tracks)	canciones)
+button.Overall	Global
+button.High Score	Récord
+button.Clear Grade	Nota
+button.Challenge Items	Objetos de reto
+button.Plays	Partidas
 room.18032	Cibercápsula (Miku)
 room.18090	Cibercápsula (Rin)
 room.18147	Cibercápsula (Len)

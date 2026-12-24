@@ -2706,6 +2706,27 @@ button.Editing Options	Επιλογές επεξεργασίας
 button.Change Settings	Αλλαγή ρυθμίσεων
 button.Position	Θέση
 button.Path	Τροχιά
+button.Play Info	Στατιστικά
+button.Play Time	Χρόνος παιχνιδιού
+button.Total DIVA Points	Σύνολο DIVA Points
+button.Rhythm Game Clear %	Ποσοστό επιτυχίας
+button.Gifts Given	Δώρα που έδωσες
+button.Collection Info	Συλλογή
+button.Modules Obtained	Modules
+button.Customization Items Obtained	Αντικείμενα
+button.Skins Obtained	Skins
+button.Room Items Obtained	Για το δωμάτιο
+button.Art Gallery Collected	Έργα τέχνης
+button.Titles Earned	Τίτλοι
+button.Character Usage Count	Χρήση χαρακτήρων
+button.Average Grade Points	Μέσος βαθμός
+button.(of	(από
+button.Tracks)	τραγ.)
+button.Overall	Σύνολο
+button.High Score	Ρεκόρ
+button.Clear Grade	Βαθμός
+button.Challenge Items	Προκλήσεις
+button.Plays	Φορές
 module.2.name	Βαθύς ουρανός
 module.3.name	Μοβ πεταλούδα
 module.5.name	Κορίτσι του εργαστηρίου

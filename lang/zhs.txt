@@ -2707,6 +2707,27 @@ button.Editing Options	编辑设置
 button.Change Settings	更改设置
 button.Position	位置
 button.Path	轨迹
+button.Play Info	游玩信息
+button.Play Time	游玩时间
+button.Total DIVA Points	累计DIVA点数
+button.Rhythm Game Clear %	节奏游戏通关率
+button.Gifts Given	送礼次数
+button.Collection Info	收藏信息
+button.Modules Obtained	模组
+button.Customization Items Obtained	造型道具
+button.Skins Obtained	面板
+button.Room Items Obtained	房间道具
+button.Art Gallery Collected	画廊
+button.Titles Earned	称号
+button.Character Usage Count	角色使用次数
+button.Average Grade Points	平均达成率
+button.(of	（共
+button.Tracks)	首）
+button.Overall	总平均
+button.High Score	最高分
+button.Clear Grade	通关评价
+button.Challenge Items	挑战道具
+button.Plays	次数
 module.0.name	初音未来 原版
 module.1.name	初音未来 APPEND
 module.2.name	深空

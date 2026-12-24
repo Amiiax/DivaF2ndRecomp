@@ -727,6 +727,7 @@ extern "C" void diva_mods_init(const char* root, const char* rom)
             { "spr_sel_start.farc", translate_buttons },
             { "spr_cmn_info.farc", translate_buttons },  /* screen titles */
             { "spr_room_list.farc", translate_buttons }, /* DIVA Room */
+            { "spr_sel_record.farc", translate_buttons },
             { "spr_edit_cmn.farc", translate_buttons },  /* Edit mode */
         };
         if (lang == 1) {

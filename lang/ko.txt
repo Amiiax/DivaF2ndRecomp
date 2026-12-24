@@ -2708,6 +2708,27 @@ button.Editing Options	에디트 설정
 button.Change Settings	설정 변경
 button.Position	위치
 button.Path	궤도
+button.Play Info	통계
+button.Play Time	플레이 시간
+button.Total DIVA Points	누적 DIVA 포인트
+button.Rhythm Game Clear %	리듬 게임 클리어율
+button.Gifts Given	선물한 횟수
+button.Collection Info	컬렉션
+button.Modules Obtained	모듈
+button.Customization Items Obtained	커스터마이즈 아이템
+button.Skins Obtained	스킨
+button.Room Items Obtained	룸 아이템
+button.Art Gallery Collected	갤러리
+button.Titles Earned	칭호
+button.Character Usage Count	캐릭터 사용 횟수
+button.Average Grade Points	평균 등급
+button.(of	(총
+button.Tracks)	곡)
+button.Overall	종합
+button.High Score	최고 기록
+button.Clear Grade	클리어 등급
+button.Challenge Items	챌린지 아이템
+button.Plays	횟수
 module.0.name	하츠네 미쿠 오리지널
 module.1.name	하츠네 미쿠 어펜드
 module.2.name	딥 스카이

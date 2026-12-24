@@ -2707,6 +2707,27 @@ button.Editing Options	Szerkesztő beállításai
 button.Change Settings	Beállítások
 button.Position	Hely
 button.Path	Pálya
+button.Play Info	Statisztika
+button.Play Time	Játékidő
+button.Total DIVA Points	Összes DIVA Points
+button.Rhythm Game Clear %	Sikerarány
+button.Gifts Given	Átadott ajándékok
+button.Collection Info	Gyűjtemény
+button.Modules Obtained	Modulok
+button.Customization Items Obtained	Tárgyak
+button.Skins Obtained	Skinek
+button.Room Items Obtained	Szobatárgyak
+button.Art Gallery Collected	Galéria
+button.Titles Earned	Címek
+button.Character Usage Count	Karakterhasználat
+button.Average Grade Points	Átlag
+button.(of	(össz.
+button.Tracks)	dal)
+button.Overall	Összesen
+button.High Score	Rekord
+button.Clear Grade	Értékelés
+button.Challenge Items	Kihívások
+button.Plays	Játék
 module.2.name	Mély ég
 module.3.name	Lila pillangó
 module.5.name	Laborlány

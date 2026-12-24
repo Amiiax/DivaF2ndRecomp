@@ -2705,6 +2705,27 @@ button.Editing Options	Opcions de l'editor
 button.Change Settings	Canvia els ajustos
 button.Position	Posició
 button.Path	Trajecte
+button.Play Info	Estadístiques
+button.Play Time	Temps de joc
+button.Total DIVA Points	Total de DIVA Points
+button.Rhythm Game Clear %	Cançons superades
+button.Gifts Given	Regals fets
+button.Collection Info	Col·lecció
+button.Modules Obtained	Mòduls
+button.Customization Items Obtained	Objectes
+button.Skins Obtained	Skins
+button.Room Items Obtained	Objectes de casa
+button.Art Gallery Collected	Galeria
+button.Titles Earned	Títols
+button.Character Usage Count	Ús dels personatges
+button.Average Grade Points	Nota mitjana
+button.(of	(de
+button.Tracks)	cançons)
+button.Overall	Global
+button.High Score	Rècord
+button.Clear Grade	Nota
+button.Challenge Items	Objectes repte
+button.Plays	Partides
 module.2.name	Cel profund
 module.3.name	Papallona violeta
 module.5.name	Noia de laboratori

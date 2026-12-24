@@ -3077,6 +3077,27 @@ button.Editing Options	Editor-Optionen
 button.Change Settings	Einstellungen
 button.Position	Position
 button.Path	Bahn
+button.Play Info	Spieldaten
+button.Play Time	Spielzeit
+button.Total DIVA Points	DIVA Points gesamt
+button.Rhythm Game Clear %	Erfolgsquote
+button.Gifts Given	Verschenkte Geschenke
+button.Collection Info	Sammlung
+button.Modules Obtained	Module
+button.Customization Items Obtained	Anpassungsobjekte
+button.Skins Obtained	Skins
+button.Room Items Obtained	Zimmerobjekte
+button.Art Gallery Collected	Kunstgalerie
+button.Titles Earned	Titel
+button.Character Usage Count	Einsätze pro Charakter
+button.Average Grade Points	Durchschnitt
+button.(of	(von
+button.Tracks)	Songs)
+button.Overall	Gesamt
+button.High Score	Rekord
+button.Clear Grade	Wertung
+button.Challenge Items	Challenge-Items
+button.Plays	Spiele
 room.18032	Cyberpod (Miku)
 room.18090	Cyberpod (Rin)
 room.18147	Cyberpod (Len)

@@ -2707,6 +2707,27 @@ button.Editing Options	編輯設定
 button.Change Settings	變更設定
 button.Position	位置
 button.Path	軌跡
+button.Play Info	遊玩資訊
+button.Play Time	遊玩時間
+button.Total DIVA Points	累計DIVA點數
+button.Rhythm Game Clear %	節奏遊戲通關率
+button.Gifts Given	送禮次數
+button.Collection Info	收藏資訊
+button.Modules Obtained	模組
+button.Customization Items Obtained	造型道具
+button.Skins Obtained	面板
+button.Room Items Obtained	房間道具
+button.Art Gallery Collected	畫廊
+button.Titles Earned	稱號
+button.Character Usage Count	角色使用次數
+button.Average Grade Points	平均達成率
+button.(of	（共
+button.Tracks)	首）
+button.Overall	總平均
+button.High Score	最高分
+button.Clear Grade	通關評價
+button.Challenge Items	挑戰道具
+button.Plays	次數
 module.0.name	初音未來 Original
 module.1.name	初音未來 Append
 module.3.name	深紫鳳蝶

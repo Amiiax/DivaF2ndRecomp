@@ -107,6 +107,19 @@ SHEETS = {
         (570, 938, 166, 22, 2, 20, "CLEAR GRADE"),
         (1238, 930, 160, 20, 1, 19, "HIGH SCORE"),
     ],
+    ("spr_sel_record", 2, 1024, 0, "left"): [
+        *((18, 246 + 40 * i, 356, 28 if i < 10 else 24, 3, 22, w) for i, w in enumerate((
+            "Play Time", "Total DIVA Points", "Rhythm Game Clear %", "Gifts Given", "", "Modules Obtained",
+            "Customization Items Obtained", "Skins Obtained", "Room Items Obtained", "Art Gallery Collected",
+            "Titles Earned")) if w),
+        (514, 646, 160, 24, 3, 22, "Overall"),
+    ],
+    ("spr_sel_record", 2, 1024, 0, ""): [             # above the columns of a song's records
+        (870, 126, 106, 20, 2, 17, "High Score"),
+        (750, 130, 114, 18, 2, 17, "Clear Grade"),
+        (1882, 86, 154, 20, 2, 17, "Challenge Items"),
+        (1986, 50, 48, 20, 1, 16, "Plays"),
+    ],
     ("spr_cmn_info", 2, 512, 0, "left"): [
         (2, 114, 228, 30, 1, 28, "Unlockables"),
         (322, 2, 160, 30, 1, 28, "Network"),
@@ -165,6 +178,14 @@ BARS = [
         (228, 0, 57, 162), (233, 0, 60, 163)], "SOLD OUT"),
 ]
 
+# The headings of the records, on their gradient: x and y in the texture, (x in the heading, w, side, word)
+HEADINGS = [
+    (2, 202, [(0, 420, "left", "Play Info")]), (2, 402, [(0, 420, "left", "Collection Info")]),
+    (486, 202, [(4, 416, "left", "Character Usage Count")]),
+    (486, 402, [(0, 220, "left", "Average Grade Points"), (222, 56, "right", "(of"), (332, 104, "left", "Tracks)")]),
+]
+HEADING = [(195 + 2.7 * i, 252 + 0.15 * i, 255, 149 - 5.55 * i) for i in range(23)]
+
 
 def bc4(px):
     """One channel (H, W) in blocks of 8 bytes, between the block's lowest and highest value."""
@@ -196,12 +217,12 @@ def flat(name, tex, height, cells, a, ground, ink, levels=(0, 1), h=8):
     return out
 
 
-def bar(text, x, w, h, first, stops, font):
-    """The word on its gradient: DXT5 blocks from the bar's colour to the word's."""
+def bar(words, x, w, h, first, stops, font, top=5, foot=27, ink=(214, 215, 214)):
+    """Words (x, w, side, text) on a gradient: DXT5 blocks from the bar's colour to the words'."""
     a = np.zeros((h, w))
-    if text:
-        t = alpha(text, w - 4, 26, 5, 27, font, "right")[:h, :w] / 255
-        a[:len(t)] = t
+    for x_, w_, side, text in words:
+        t = alpha(text, w_ - 4, 26, top, foot, font, side)[:h, :w_] / 255
+        a[:len(t), x_:x_ + t.shape[1]] = t
     g = np.array([[np.interp(x + i, first + 20 * np.arange(len(stops)), [s[k] for s in stops]) for k in range(4)] for i in range(w)])
     A = g[:, 3] * (1 - a) + 255 * a
     blocks = lambda p: p[::-1].reshape(h // 4, 4, w // 4, 4).transpose(0, 2, 1, 3).reshape(-1, 16)
@@ -210,7 +231,7 @@ def bar(text, x, w, h, first, stops, font):
     out = np.zeros((len(code), 16), np.uint8)
     out[:, :8] = bc4(A[::-1])
     out[:, 8:10] = np.tile(np.array([rgb(g[i:i + 4].mean(0)) for i in range(0, w, 4)], "<u2").view(np.uint8).reshape(-1, 2), (h // 4, 1))
-    out[:, 10:12] = np.frombuffer(struct.pack("<H", rgb((214, 215, 214))), np.uint8)
+    out[:, 10:12] = np.frombuffer(struct.pack("<H", rgb(ink)), np.uint8)
     out[:, 12:] = (code.astype(np.uint32) << (2 * np.arange(16, dtype=np.uint32))).sum(1, dtype=np.uint32).astype("<u4").view(np.uint8).reshape(-1, 4)
     return out.tobytes()
 
@@ -330,10 +351,15 @@ def main():
                 n += 1
         for name, tex, H, x, y, w, first, stops, word in BARS:
             if words.get(word):
-                for word_, x_, w_, h_ in ((words[word], x, w, 32), ("", x + w, 8, 16)):      # past the word: the end of the English one
+                for word_, x_, w_, h_ in (([(0, w, "right", words[word])], x, w, 32), ([], x + w, 8, 16)):      # past the word: the end of the English one
                     data += struct.pack(">32s5I", f"{lang}:{name}.spr".encode(), tex, (x_ + 2) // 4, (H - y - h_) // 4, w_ // 4, h_ // 4)
                     data += bar(word_, x_, w_, h_, first, stops, font)
                 n += 1
+        for x, y, places in HEADINGS:                # 7 rows of blocks, between the edges
+            if all(words.get(p[-1]) for p in places):
+                data += struct.pack(">32s5I", f"{lang}:spr_sel_record.spr".encode(), 2, (x + 22) // 4, (1024 - y - 30) // 4, 110, 7)
+                data += bar([(*p[:3], words[p[3]]) for p in places], 22, 440, 28, 22, HEADING, font, 6, 20, (0, 0, 0))
+                n += len(places)
     homes = []
     for tex, w, h, top, foot, ink, shade, word in HOME:
         for lang, (words, font) in langs.items():

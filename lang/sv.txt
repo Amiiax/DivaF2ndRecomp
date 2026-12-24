@@ -2705,6 +2705,27 @@ button.Editing Options	Redigerarens val
 button.Change Settings	Ändra inställningar
 button.Position	Position
 button.Path	Bana
+button.Play Info	Statistik
+button.Play Time	Speltid
+button.Total DIVA Points	DIVA Points totalt
+button.Rhythm Game Clear %	Avklarade låtar
+button.Gifts Given	Givna presenter
+button.Collection Info	Samling
+button.Modules Obtained	Moduler
+button.Customization Items Obtained	Föremål
+button.Skins Obtained	Skins
+button.Room Items Obtained	Rumsföremål
+button.Art Gallery Collected	Galleri
+button.Titles Earned	Titlar
+button.Character Usage Count	Val av figurer
+button.Average Grade Points	Snittbetyg
+button.(of	(av
+button.Tracks)	låtar)
+button.Overall	Totalt
+button.High Score	Rekord
+button.Clear Grade	Betyg
+button.Challenge Items	Utmaningar
+button.Plays	Spel
 module.2.name	Djup himmel
 module.3.name	Violett fjäril
 module.5.name	Labbtjej

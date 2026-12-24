@@ -2706,6 +2706,27 @@ button.Editing Options	Opsi Editor
 button.Change Settings	Ubah Pengaturan
 button.Position	Posisi
 button.Path	Jalur
+button.Play Info	Statistik
+button.Play Time	Waktu main
+button.Total DIVA Points	Total DIVA Points
+button.Rhythm Game Clear %	Tingkat kelulusan
+button.Gifts Given	Hadiah diberikan
+button.Collection Info	Koleksi
+button.Modules Obtained	Modul
+button.Customization Items Obtained	Item
+button.Skins Obtained	Skin
+button.Room Items Obtained	Item kamar
+button.Art Gallery Collected	Galeri
+button.Titles Earned	Gelar
+button.Character Usage Count	Pemakaian karakter
+button.Average Grade Points	Nilai rata-rata
+button.(of	(dari
+button.Tracks)	lagu)
+button.Overall	Keseluruhan
+button.High Score	Rekor
+button.Clear Grade	Peringkat
+button.Challenge Items	Item tantangan
+button.Plays	Main
 module.2.name	Langit Dalam
 module.3.name	Kupu-Kupu Ungu
 module.5.name	Gadis Laboratorium

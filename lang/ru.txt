@@ -2706,6 +2706,27 @@ button.Editing Options	Настройки редактора
 button.Change Settings	Настройки
 button.Position	Позиция
 button.Path	Путь
+button.Play Info	Статистика
+button.Play Time	Время игры
+button.Total DIVA Points	Всего DIVA Points
+button.Rhythm Game Clear %	Успешные песни
+button.Gifts Given	Подарено подарков
+button.Collection Info	Коллекция
+button.Modules Obtained	Модули
+button.Customization Items Obtained	Предметы
+button.Skins Obtained	Облики
+button.Room Items Obtained	Предметы комнаты
+button.Art Gallery Collected	Галерея
+button.Titles Earned	Титулы
+button.Character Usage Count	Выбор персонажей
+button.Average Grade Points	Средний ранг
+button.(of	(из
+button.Tracks)	песен)
+button.Overall	Общий
+button.High Score	Рекорд
+button.Clear Grade	Ранг
+button.Challenge Items	Испытания
+button.Plays	Игры
 module.2.name	Глубокое небо
 module.3.name	Лиловая бабочка
 module.5.name	Лаборантка
