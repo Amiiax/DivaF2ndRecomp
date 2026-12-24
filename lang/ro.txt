@@ -4252,3 +4252,5 @@ button.LOAD GAME	ÎNCARCĂ JOCUL
 button.NEW GAME	JOC NOU
 button.IMPORT	IMPORTĂ
 button.card	! Apasă când/pictograma/ajunge la țintă!
+button.Song-specific	Pentru melodie
+button.Shared	Comune

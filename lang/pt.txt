@@ -4270,3 +4270,5 @@ button.LOAD GAME	CARREGAR JOGO
 button.NEW GAME	NOVO JOGO
 button.IMPORT	IMPORTAR
 button.card	! Aperte o botão/quando chegar/ao alvo!
+button.Song-specific	Da música
+button.Shared	Compartilhadas

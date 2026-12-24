@@ -4265,3 +4265,5 @@ button.LOAD GAME	LATAA PELI
 button.NEW GAME	UUSI PELI
 button.IMPORT	TUO
 button.card	! Paina, kun/kuvake osuu/maaliin!
+button.Song-specific	Kappalekohtaiset
+button.Shared	Yhteiset

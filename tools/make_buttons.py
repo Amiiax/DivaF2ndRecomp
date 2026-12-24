@@ -163,6 +163,12 @@ SHEETS = {
         (290, 466, 60, 32, 3, 21, "Edit"),
         (2, 470, 168, 36, 3, 21, "Change Name"),
     ],
+    ("spr_pv_info", 3, 256, 63, ""): [                # Unlockables: its two tabs, chosen and not (dark on both: the tabs are pale)
+        (2, 118, 222, 32, 4, 24, "Song-specific"),
+        (230, 118, 216, 28, 2, 22, "Song-specific"),
+        (318, 150, 122, 28, 4, 24, "Shared"),
+        (318, 182, 116, 24, 1, 21, "Shared"),
+    ],
     ("spr_gam_gadget02edit", 3, 512, 255, ""): [      # the songs an Edit can use
         (210, 374, 184, 26, 3, 23, "Video Track"),
     ],

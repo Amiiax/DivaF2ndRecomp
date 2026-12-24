@@ -4306,3 +4306,5 @@ button.LOAD GAME	CARGAR PARTIDA
 button.NEW GAME	NUEVA PARTIDA
 button.IMPORT	IMPORTAR
 button.card	! Pulsa el botón/cuando llegue/al objetivo.
+button.Song-specific	De la canción
+button.Shared	Compartidas

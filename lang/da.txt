@@ -4251,3 +4251,5 @@ button.LOAD GAME	INDLÆS SPIL
 button.NEW GAME	NYT SPIL
 button.IMPORT	IMPORTER
 button.card	! Tryk, når/ikonet rammer/målet!
+button.Song-specific	Pr. sang
+button.Shared	Fælles

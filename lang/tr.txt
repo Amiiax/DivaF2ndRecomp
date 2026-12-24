@@ -4254,3 +4254,5 @@ button.LOAD GAME	OYUNU YÜKLE
 button.NEW GAME	YENİ OYUN
 button.IMPORT	AKTAR
 button.card	! İkon hedefe/ulaşınca/düğmeye bas!
+button.Song-specific	Şarkıya özel
+button.Shared	Ortak

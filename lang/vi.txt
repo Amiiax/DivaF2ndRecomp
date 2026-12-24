@@ -4266,3 +4266,5 @@ button.LOAD GAME	CHƠI TIẾP
 button.NEW GAME	CHƠI MỚI
 button.IMPORT	NHẬP
 button.card	! Nhấn nút khi/biểu tượng/bay tới đích!
+button.Song-specific	Theo bài
+button.Shared	Chung

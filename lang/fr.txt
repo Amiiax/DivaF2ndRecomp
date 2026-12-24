@@ -4811,3 +4811,5 @@ button.LOAD GAME	CHARGER LA PARTIE
 button.NEW GAME	NOUVELLE PARTIE
 button.IMPORT	IMPORTER
 button.card	! Appuyez/quand l'icône/touche la cible !
+button.Song-specific	Par chanson
+button.Shared	Communes

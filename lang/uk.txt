@@ -4275,3 +4275,5 @@ button.LOAD GAME	ПРОДОВЖИТИ
 button.NEW GAME	НОВА ГРА
 button.IMPORT	ІМПОРТ
 button.card	! Тисніть, коли/значок долетить/до цілі!
+button.Song-specific	Для пісні
+button.Shared	Спільні

@@ -4253,3 +4253,5 @@ button.LOAD GAME	LAST INN SPILL
 button.NEW GAME	NYTT SPILL
 button.IMPORT	IMPORTER
 button.card	! Trykk når/ikonet treffer/målet!
+button.Song-specific	Per sang
+button.Shared	Felles

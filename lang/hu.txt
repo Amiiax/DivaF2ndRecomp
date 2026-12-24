@@ -4266,3 +4266,5 @@ button.LOAD GAME	BETÖLTÉS
 button.NEW GAME	ÚJ JÁTÉK
 button.IMPORT	IMPORT
 button.card	! Nyomd meg,/amikor az ikon/célba ér!
+button.Song-specific	Dalhoz kötött
+button.Shared	Közös

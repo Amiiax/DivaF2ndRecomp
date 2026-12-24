@@ -4323,3 +4323,5 @@ button.LOAD GAME	이어하기
 button.NEW GAME	새 게임
 button.IMPORT	가져오기
 button.card	가 날아와/표적에 겹칠 때/누르세요!
+button.Song-specific	곡별
+button.Shared	공통

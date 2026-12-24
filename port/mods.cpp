@@ -874,6 +874,7 @@ extern "C" void diva_mods_init(const char* root, const char* rom)
             { "spr_sel_home.farc", translate_buttons },
             { "spr_rslt_menu.farc", translate_buttons },
             { "spr_sel_pv.farc", translate_buttons },
+            { "spr_pv_info.farc", translate_buttons },   /* Unlockables */
             { "spr_sel_pvsw.farc", translate_buttons },  /* Play menu */
             { "spr_sel_start.farc", translate_buttons },
             { "spr_cmn_info.farc", translate_buttons },  /* screen titles */

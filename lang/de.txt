@@ -4304,3 +4304,5 @@ button.LOAD GAME	SPIEL LADEN
 button.NEW GAME	NEUES SPIEL
 button.IMPORT	IMPORT
 button.card	! Drück die Taste,/wenn sie das/Ziel erreicht!
+button.Song-specific	Dieser Song
+button.Shared	Gemeinsam

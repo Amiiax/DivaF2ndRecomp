@@ -4320,3 +4320,5 @@ button.LOAD GAME	つづきから
 button.NEW GAME	はじめから
 button.IMPORT	引き継ぎ
 button.card	が飛んできたら/ターゲットに/合わせて押してね！
+button.Song-specific	曲別
+button.Shared	共通

@@ -4251,3 +4251,5 @@ button.LOAD GAME	讀取進度
 button.NEW GAME	新遊戲
 button.IMPORT	匯入
 button.card	圖示來了！/碰到目標時/按下按鍵！
+button.Song-specific	歌曲專屬
+button.Shared	共通
