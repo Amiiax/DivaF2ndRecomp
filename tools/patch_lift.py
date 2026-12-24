@@ -38,6 +38,7 @@ HOOKS = [
     "func_001C8750",  # Edit mode's timeline under the stick, at 30 Hz
     "func_001E91F0",  # Edit mode's pair of values under the stick, at 30 Hz
     "func_00181528",  # Edit mode's camera under the stick, at 30 Hz
+    "func_00440630",  # star notes: the flick's speed, over 1/30 s
     "func_00119280",  # DIVA Room touch mode: the hand's step, scaled to the rate
 ]
 

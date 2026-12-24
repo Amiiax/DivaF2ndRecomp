@@ -139,6 +139,8 @@ extern "C" void diva_apply_60fps(void)
      * multiplies by a literal 2.0 at 0x7FC218 instead -- 2x fast at 60 fps. */
     static const uint32_t k2[] = {0x149264, 0x58204, 0x7FC218};
     for (uint32_t ea : k2) fps_site(ea, 0x40000000, 0x3F800000, 0x3F000000, "motion speed");   /* 2.0f -> 1.0f -> 0.5f */
+    /* The help text under the stick: 0.15 of the stick's push a frame. */
+    fps_site(0x5A0190, 0x3E19999A, 0x3D99999A, 0x3D19999A, "the help text's scroll");
     s_fps_patched = true;
     const char* v = getenv("DIVA_60FPS");
     s_fps_max = (v && v[0] == '0') ? 30 : diva_fps_allowed(diva_wants_120fps() ? 120 : 60);
@@ -926,6 +928,24 @@ void func_001E91F0_lifted(ppu_context* ctx);   /* a pair of values; 0 = stick at
 void func_001E91F0(ppu_context* ctx) { static uint64_t a = 0; edit_stick(ctx, func_001E91F0_lifted, &a); }
 void func_00181528_lifted(ppu_context* ctx);   /* the camera; 0 = stick at rest */
 void func_00181528(ppu_context* ctx) { static uint64_t a = 0; edit_stick(ctx, func_00181528_lifted, &a); }
+
+/* Star notes (0x440630, r3 = the stick reader, r4 = 0 or 1, the stick): a flick
+ * is a move of more than 60, 30 or 5 (the sensitivity option) since the last
+ * frame, a frame being 1/30 s. At 60 fps a move half as fast was no flick any
+ * more: the position compared with (+0x88, x y) is the one of 1/30 s ago. */
+void func_00440630_lifted(ppu_context* ctx);
+void func_00440630(ppu_context* ctx)
+{
+    static uint64_t was[2][4];       /* the last positions, by frame */
+    static unsigned n[2];
+    const unsigned stick = ctx->gpr[4] & 1, div = s_fps_now >= 120 ? 4 : s_fps_now / 30;
+    const uint32_t reader = (uint32_t)ctx->gpr[3], last = reader + 0x88 + 8 * stick;
+    if (vm_read16(reader) & 2) {     /* it has a last position */
+        was[stick][n[stick]++ % 4] = vm_read64(last);
+        if (div > 1 && n[stick] >= div) vm_write64(last, was[stick][(n[stick] - div) % 4]);
+    } else n[stick] = 0;
+    func_00440630_lifted(ctx);
+}
 
 static void diva_frame_rate_tick(void)
 {
