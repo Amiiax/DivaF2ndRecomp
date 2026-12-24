@@ -74,8 +74,8 @@ def cell(c, fonts):
 
 def main():
     fonts = [ImageFont.truetype(p, 24 * SS) for p in sys.argv[1:5]]
-    fonts[0].set_variation_by_axes([400])
-    for f, size, weight in ((1, 22, 350), (2, 22, 350), (3, 23, 350)):
+    fonts[0].set_variation_by_axes([340])           # as heavy as the letters of the game
+    for f, size, weight in ((1, 22, 350), (2, 23, 400), (3, 23, 260)):
         fonts[f] = ImageFont.truetype(sys.argv[1 + f], size * SS)
         fonts[f].set_variation_by_axes([weight])
     have, data, show = game_letters(), b"", []
