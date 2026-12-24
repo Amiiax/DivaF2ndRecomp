@@ -645,9 +645,9 @@ name	Português
 6030010	Tirar do quarto
 6030011	Usar todas as imagens
 6030012	Redefinir imagens
-6030013	Usar na tela de carregamento
+6030013	Tela de carregamento
 6030014	Tirar do quarto
-6030015	Imagem própria no monitor
+6030015	Imagem para o monitor
 6030016	Redefinir o monitor
 6030024	Detalhes
 6030025	Apagar
@@ -675,8 +675,8 @@ name	Português
 6050020	Conjunto recomendado
 6050021	Usar o padrão
 6050022	Skin
-6050023	Personalização %02d
-6050024	Personalização
+6050023	Estilo %02d
+6050024	Estilo
 6050025	Dê um nome à sua personalização.
 6060000	Dados de jogo
 6060001	Dados por música
@@ -2637,23 +2637,23 @@ cstm_skin.26.name	Pierretta (circo)
 50000503	Editar composição
 50000504	Ajustes da imagem
 50000511	Boca
-50000512	Direção do olhar
+50000512	Olhar
 50000513	Sombras
-50000514	Grupos de poses
+50000514	Grupos
 50000516	Editar
 50000517	Pose
 50000518	Orientação
 50000520	Invertida
 50000521	Categoria
-50000523	Início da reprodução
+50000523	Início
 50000524	Instrumento
 50000530	Composição %02d
 50000532	Renomear
-50000535	Composição %02d
+50000535	Pose %02d
 50000536	Nome da composição
 50000540	Posição
 50000541	Brilho
-50000542	Filtro de cor
+50000542	Filtro
 50000543	Mostrar data
 50000550	Frente
 50000551	Atrás

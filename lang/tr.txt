@@ -704,7 +704,7 @@ letters	ĞğİıŞş
 3002703	Resim ayarlarında arka planı değiştirirsin. Oyundan bir\nçizim veya PlayStation®3 belleğinden bir dosya olabilir.
 3002704	Resim 256x256 ile 1920x1080 arasında, en çok\n10 MB'lık JPEG veya PNG olmalı. Progresif\nJPEG ve geçişmeli PNG çalışmaz. Kusura bakma!
 3002705	Resim yüklemek için PlayStation®3'te en\naz 16 MB boş alan gerekir, tamam mı?
-3002706	Menü karakteri kapatıyor mu? Yerini değiştirmek için 'e,\ngizlemek için START'a bas.
+3002706	Menü karakteri kapatıyor mu? Yerini değiştirmek için\n'e, gizlemek için START'a bas.
 3100101	Ritim oyununa hoş geldin! İşte temeller! Listeden\nşarkıyı ve zorluğu seç. "Stil"de karakterlerin\nmodüllerini ve oyun ekranının skinini belirlersin!
 3100103	Karakterin başını okşa, kalp balonu büyüsün\nama patlatma! Patlarsa ya da yanlış yere\ndokunursan karakter kızar. Aman dikkat!
 3100104	İyi gidersen karakter "Fever"a girebilir! Onu dürtmek\ngenelde iyi fikir değildir ama Fever'da her şey serbest!
@@ -1850,19 +1850,19 @@ letters	ĞğİıŞş
 50000520	Ters
 50000521	Kategori
 50000522	Animasyon
-50000523	Başlangıç Anı
+50000523	Başlangıç
 50000524	Çalgı
 50000530	Düzen %02d
 50000531	VERİ YOK
 50000532	Adını Değiştir
 50000533	Sıra
 50000534	Sil
-50000535	Düzen %02d
+50000535	Poz %02d
 50000536	Düzenin Adı
 50000540	Konum
 50000541	Parlaklık
-50000542	Renk Filtresi
-50000543	Tarihi Göster
+50000542	Filtre
+50000543	Tarih
 50000550	Ön
 50000551	Arka
 50000552	Koyu

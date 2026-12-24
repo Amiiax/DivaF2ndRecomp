@@ -1842,7 +1842,7 @@ name	Bahasa Indonesia
 50000505	Gaya
 50000510	Ekspresi
 50000511	Mulut
-50000512	Arah Pandangan
+50000512	Pandangan
 50000513	Bayangan
 50000514	Grup Pose
 50000515	Biasa
@@ -1860,12 +1860,12 @@ name	Bahasa Indonesia
 50000532	Ganti Nama
 50000533	Urutan
 50000534	Hapus
-50000535	Susunan %02d
+50000535	Pose %02d
 50000536	Nama Susunan
 50000540	Posisi
 50000541	Kecerahan
 50000542	Filter Warna
-50000543	Tampilkan Tanggal
+50000543	Tanggal
 50000550	Depan
 50000551	Belakang
 50000552	Gelap

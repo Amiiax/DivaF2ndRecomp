@@ -653,7 +653,7 @@ name	Norsk
 3001206	Spill av den nye spillelisten! Du kan blande og\ngjenta. Modulene er de samme som i rytmespillet.\nRetningsknappene bytter sang, og START avslutter.
 3001301	Her kan du se bilder og introfilmen i fullskjerm.
 3001302	Trykk på  for å åpne menyen. Du kan\nvise bildet på skjermen på rommet eller\nvelge bilder til innlastingsskjermene.
-3001303	 legger bildet til på innlastingsskjermene eller fjerner\ndet. Du kan også vise det på skjermen i DIVA Room.
+3001303	 legger bildet til på innlastingsskjermene eller\nfjerner det. Du kan også vise det på skjermen i DIVA\nRoom.
 3001304	Du kan også vise egne bilder:\nvelg dem fra systemets lager.
 3001305	Bildet må være 256x256 til 1920x1080, høyst\n10 MB, i JPEG eller PNG. Progressiv JPEG og\nlinjeflettet PNG virker ikke. Beklager!
 3001401	Nå skal du lage din egen Edit til rytmespillet! Du\nlager videoen selv og plasserer knappenoter og ☆.
@@ -703,7 +703,7 @@ name	Norsk
 3002703	I bildeinnstillingene bytter du bakgrunn.\nDet kan være et bilde fra spillet eller\nen fil fra lageret på PlayStation®3.
 3002704	Bildet må være 256x256 til 1920x1080, høyst\n10 MB, i JPEG eller PNG. Progressiv JPEG og\nlinjeflettet PNG virker ikke. Beklager!
 3002705	For å laste inn et bilde kreves det minst\n16 MB ledig plass på PlayStation®3, ok?
-3002706	Skjuler menyen figuren? Trykk på  for å flytte den eller\nSTART for å skjule den.
+3002706	Skjuler menyen figuren? Trykk på  for å flytte den\neller START for å skjule den.
 3100101	Velkommen til rytmespillet! Her er det grunnleggende!\nVelg en sang og et nivå i listen. Under "Stil" velger\ndu figurenes moduler og spillebanens skin!
 3100103	Klapp figuren på hodet, så vokser hjerteballongen, men\nikke la den sprekke! Hvis den sprekker, eller hvis du\nberører feil sted, blir figuren sint. Pass på!
 3100104	Hvis du gjør det bra, kan figuren gå inn i "Fever"! Det\ner sjelden lurt å prikke, men under Fever er alt lov!
@@ -1842,7 +1842,7 @@ name	Norsk
 50000511	Munn
 50000512	Blikkretning
 50000513	Skygger
-50000514	Positurgrupper
+50000514	Grupper
 50000516	Endre
 50000517	Positur
 50000518	Retning
@@ -1856,7 +1856,7 @@ name	Norsk
 50000532	Gi nytt navn
 50000533	Rekkefølge
 50000534	Slett
-50000535	Oppstilling %02d
+50000535	Foto %02d
 50000536	Navn på oppstilling
 50000540	Posisjon
 50000541	Lysstyrke

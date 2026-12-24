@@ -703,7 +703,7 @@ name	Svenska
 3002703	Under bildinställningarna byter du bakgrund.\nDet kan vara en bild från spelet eller en\nfil från lagringen i PlayStation®3.
 3002704	Bilden ska vara 256x256 till 1920x1080, högst\n10 MB, i JPEG eller PNG. Progressiv JPEG och\nsammanflätad PNG fungerar inte. Tyvärr!
 3002705	För att ladda en bild krävs minst 16 MB\nledigt utrymme på PlayStation®3, okej?
-3002706	Skymmer menyn figuren? Tryck på  för att flytta den eller\nSTART för att dölja den.
+3002706	Skymmer menyn figuren? Tryck på  för att flytta den\neller START för att dölja den.
 3100101	Välkommen till rytmspelet! Här är grunderna! Välj\nen låt och svårighet i listan. Under "Stil" väljer\ndu figurernas moduler och spelplanens skin!
 3100103	Klappa figuren på huvudet så växer hjärtballongen,\nmen låt den inte spricka! Om den spricker eller om\ndu rör vid fel ställe blir figuren arg. Se upp!
 3100104	Om du gör det bra kan figuren hamna i\n"Fever"! Att peta är oftast ingen bra\nidé, men under Fever är allt tillåtet!
@@ -717,7 +717,7 @@ name	Svenska
 3101107	Under Fever spricker inte hjärtballongen,\nså peta på tills tiden är slut! Öva på\nkontakten och bli vän med alla!
 3101108	Se dina favoriter på konsert! Välj ett spår\ni listan. Du kan också göra en spellista\noch byta figurernas moduler i stilmenyn.
 3101109	Vifta med ljusstavarna med höger\nspak och få fart på publiken!
-3101110	 och  byter kamera och riktningsknapparna flyttar\nfokus. Vänster spak flyttar kameran, och  och  zoomar.
+3101110	 och  byter kamera och riktningsknapparna flyttar\nfokus. Vänster spak flyttar kameran, och  och \nzoomar.
 3101111	Ställ kamerorna på auto så byts de av sig själva.\nObs! I det läget kan du inte flytta kameran med\nvänster spak eller ändra fokus med knapparna.
 3101112	Ett särskilt tips som bara finns här! Gör en\ndubbelflick på den sista ☆-noten i Chance\nTime för att se videon utan bonusscenen!
 3110101	I "Hatsune Miku: Project DIVA F 2nd" kan de flesta\nlåtar ha engelsk text! Det är lätt att slå på den.
@@ -1840,7 +1840,7 @@ name	Svenska
 50000505	Stil
 50000510	Min
 50000511	Mun
-50000512	Blickriktning
+50000512	Blick
 50000513	Skuggor
 50000514	Posegrupper
 50000516	Ändra
@@ -1856,7 +1856,7 @@ name	Svenska
 50000532	Byt namn
 50000533	Ordning
 50000534	Ta bort
-50000535	Uppställning %02d
+50000535	Pose %02d
 50000536	Uppställningens namn
 50000540	Position
 50000541	Ljusstyrka

@@ -703,7 +703,7 @@ name	Català
 3002703	Als ajustos d'imatge canvies el fons.\nPot ser una imatge del joc o un fitxer\nde l'emmagatzematge de la PlayStation®3.
 3002704	La imatge ha de fer de 256x256 a 1920x1080, 10 MB\ncom a màxim, en JPEG o PNG. El JPEG progressiu i\nel PNG entrellaçat no funcionen. Ho sentim!
 3002705	Per carregar una imatge calen com a mínim\n16 MB lliures a la PlayStation®3, d'acord?
-3002706	El menú tapa el personatge? Prem  per moure'l o START per\namagar-lo.
+3002706	El menú tapa el personatge? Prem  per moure'l o START\nper amagar-lo.
 3100101	Et donem la benvinguda al joc de ritme! Comencem pel\nprincipi! Tria una cançó i la dificultat a la llista.\nA "Estil" tries els mòduls dels personatges i l'skin!
 3100103	Acaricia el cap del personatge i el globus de cor\ncreixerà, però que no exploti! Si explota, o si\ntoques on no toca, el personatge s'enfadarà. Compte!
 3100104	Si ho fas bé, el personatge pot entrar en\n"Fever"! Punxar amb el dit no sol ser bona\nidea, però durant el Fever s'hi val tot!
@@ -1840,28 +1840,28 @@ name	Català
 50000505	Estil
 50000510	Expressió
 50000511	Boca
-50000512	Direcció de la mirada
+50000512	Mirada
 50000513	Ombres
-50000514	Grups de postures
+50000514	Grups
 50000516	Edita
 50000517	Postura
 50000518	Orientació
 50000520	Invertida
 50000521	Categoria
 50000522	Animació
-50000523	Inici de reproducció
+50000523	Inici
 50000524	Instrument
 50000530	Composició %02d
 50000531	SENSE DADES
 50000532	Canvia el nom
 50000533	Ordre
 50000534	Esborra
-50000535	Composició %02d
+50000535	Foto %02d
 50000536	Nom de la composició
 50000540	Posició
 50000541	Brillantor
-50000542	Filtre de color
-50000543	Mostra la data
+50000542	Filtre
+50000543	Data
 50000550	Davant
 50000551	Darrere
 50000552	Fosc

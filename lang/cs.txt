@@ -825,7 +825,7 @@ letters	ČčĎďĚěňŘřŠšťŮůŽž
 6020019	TV
 6020020	Konzole
 6020021	Galerie
-6020022	Motivy pokoje
+6020022	Motiv pokoje
 6020023	Nábytek
 6020024	Doplňky
 6020025	Obchod
@@ -1861,12 +1861,12 @@ letters	ČčĎďĚěňŘřŠšťŮůŽž
 50000532	Přejmenovat
 50000533	Pořadí
 50000534	Smazat
-50000535	Sestava %02d
+50000535	Póza %02d
 50000536	Název sestavy
 50000540	Umístění
 50000541	Jas
-50000542	Barevný filtr
-50000543	Zobrazit datum
+50000542	Filtr
+50000543	Datum
 50000550	Vpředu
 50000551	Vzadu
 50000552	Tmavý

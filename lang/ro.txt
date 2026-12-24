@@ -704,7 +704,7 @@ letters	ĂăōȘșȚț
 3002703	La setările de imagine schimbi fundalul.\nPoate fi o ilustrație din joc sau un\nfișier din memoria PlayStation®3.
 3002704	Imaginea trebuie să aibă între 256x256 și 1920x1080,\ncel mult 10 MB, în format JPEG sau PNG. JPEG\nprogresiv și PNG întrețesut nu merg. Ne pare rău!
 3002705	Ca să încarci o imagine, îți trebuie cel\npuțin 16 MB liberi pe PlayStation®3, da?
-3002706	Meniul acoperă personajul? Apasă  ca să-l muți sau START\nca să-l ascunzi.
+3002706	Meniul acoperă personajul? Apasă  ca să-l muți sau\nSTART ca să-l ascunzi.
 3100101	Bun venit în jocul de ritm! Uite bazele! Alege din\nlistă melodia și dificultatea. La "Stil" alegi\nmodulele personajelor și skinul ecranului de joc!
 3100103	Mângâie personajul pe cap și balonul în formă de inimă\ncrește, dar nu-l lăsa să se spargă! Dacă se sparge sau\natingi unde nu trebuie, personajul se supără. Ai grijă!
 3100104	Dacă te descurci bine, personajul poate intra\nîn "Fever"! De obicei nu e o idee bună să-l\nînghiontești, dar în Fever totul e permis!
@@ -718,7 +718,7 @@ letters	ĂăōȘșȚț
 3101107	În Fever balonul nu se sparge, așa că dă-i\nînainte până expiră timpul! Exersează și\nîmprietenește-te cu toată lumea!
 3101108	Vezi concertul favoriților tăi! Alege o piesă\ndin listă. Poți face și propriul playlist și\nschimba modulele din meniul de stil.
 3101109	Agită bastoanele luminoase cu\nstickul drept și încinge publicul!
-3101110	 și  schimbă camera, iar butoanele direcționale mută\nfocalizarea. Stickul stâng mișcă camera,  și  fac zoom.
+3101110	 și  schimbă camera, iar butoanele direcționale mută\nfocalizarea. Stickul stâng mișcă camera,  și  fac\nzoom.
 3101111	Cu camerele pe auto, se schimbă singure. Atenție:\natunci nu mai poți mișca camera cu stickul stâng,\nnici muta focalizarea cu butoanele.
 3101112	Un pont secret, doar aici! Fă un flick dublu la ultima\nnotă ☆ din Chance Time și vezi clipul fără scena bonus!
 3110101	În "Hatsune Miku: Project DIVA F 2nd",\nmajoritatea melodiilor au versuri în\nengleză! Se pornesc foarte ușor.
@@ -1841,28 +1841,28 @@ letters	ĂăōȘșȚț
 50000505	Stil
 50000510	Expresie
 50000511	Gură
-50000512	Direcția privirii
+50000512	Privirea
 50000513	Umbre
-50000514	Grupuri de poze
+50000514	Grupuri
 50000516	Editează
 50000517	Poză
 50000518	Orientare
 50000520	Inversat
 50000521	Categorie
 50000522	Animație
-50000523	Momentul de început
+50000523	Început
 50000524	Instrument
 50000530	Aranjamentul %02d
 50000531	FĂRĂ DATE
 50000532	Redenumește
 50000533	Ordine
 50000534	Șterge
-50000535	Aranjamentul %02d
+50000535	Poză %02d
 50000536	Numele aranjamentului
 50000540	Poziție
 50000541	Luminozitate
-50000542	Filtru de culoare
-50000543	Afișează data
+50000542	Filtru
+50000543	Data
 50000550	În față
 50000551	În spate
 50000552	Întunecat

@@ -333,7 +333,7 @@ name	Español
 1000037	No hay Edits. Volviendo\nal menú del juego de ritmo.
 1000038	No hay datos que editar.
 1000039	Añadir a favoritos
-1000040	Cambiar nombre del favorito
+1000040	Renombrar favorito
 1000041	Borrar favorito
 1000042	Ordenar favoritos
 1000043	¿Cambiar el nombre de este favorito?
@@ -645,9 +645,9 @@ name	Español
 6030010	Quitar de la sala
 6030011	Usar todas las imágenes
 6030012	Restablecer imágenes
-6030013	Usar en la pantalla de carga
+6030013	Pantalla de carga
 6030014	Quitar de la sala
-6030015	Imagen propia en el monitor
+6030015	Imagen para el monitor
 6030016	Restablecer el monitor
 6030024	Detalles
 6030025	Borrar
@@ -675,8 +675,8 @@ name	Español
 6050020	Conjunto recomendado
 6050021	Usar el inicial
 6050022	Skin
-6050023	Personalización %02d
-6050024	Personalización
+6050023	Estilo %02d
+6050024	Estilo
 6050025	Pon nombre a tu personalización.
 6060000	Datos de juego
 6060001	Datos por canción
@@ -2675,24 +2675,24 @@ cstm_skin.26.name	Pierretta (circo)
 50000503	Editar composición
 50000504	Ajustes de imagen
 50000511	Boca
-50000512	Seguimiento ocular
+50000512	Mirada
 50000513	Sombras
-50000514	Grupos de poses
+50000514	Grupos
 50000516	Editar
 50000517	Pose
 50000518	Orientación
 50000520	Invertida
 50000521	Categoría
-50000523	Inicio de reproducción
+50000523	Inicio
 50000524	Instrumento
 50000530	Composición %02d
 50000532	Cambiar nombre
-50000535	Composición %02d
+50000535	Pose %02d
 50000536	Nombre de la composición
 50000540	Posición
 50000541	Brillo
-50000542	Filtro de color
-50000543	Mostrar fecha
+50000542	Filtro
+50000543	Fecha
 50000550	Delante
 50000551	Detrás
 50000552	Oscuro

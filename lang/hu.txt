@@ -679,7 +679,7 @@ letters	ŐőŰű
 3001608	Jobbra fent látod, mennyi helyet foglal a\nvideó és a kotta. Ne lépd túl a határt!
 3001610	: belenézés a videóba. Az ikonokat és\nblokkokat a szerkesztőmenüben törlöd: . A\n"Visszavonás" segít, de azért óvatosan törölj!
 3001611	A főképernyőn a START nyitja az opciókat. Ott\nmenthetsz, modult válthatsz és próbajátékot indíthatsz.
-3001701	Könnyű módban az alapok már készen vannak! Mozgasd a piros\nvonalat balra és jobbra! Az idővonalon már vannak blokkok\nés ikonok, próbálj ki többféle animációt és színpadot!
+3001701	Könnyű módban az alapok már készen vannak! Mozgasd a\npiros vonalat balra és jobbra! Az idővonalon már vannak\nblokkok és ikonok, próbálj ki többféle animációt és\nszínpadot!
 3001702	Minden elemnek saját menüje van, ahol a\nbeállításokat, a blokk hosszát és egyebeket\nmódosíthatsz. Készíts igazán egyedi videót!
 3001703	A "Hangok" sorban készül a ritmusjáték kottája.\nA "Hangok beszúrása" és a "Hangok elhelyezése"\ndönti el, mikor és hol jelennek meg a hangok.
 3001704	Ha már belejöttél, az opciókban\nkiválaszthatod, mely sorok látsszanak. Most\npedig készíts egy fantasztikus videót!
@@ -704,7 +704,7 @@ letters	ŐőŰű
 3002703	A képbeállításoknál hátteret váltasz. Lehet a játék\negyik képe vagy egy fájl a PlayStation®3 tárhelyéről.
 3002704	A kép 256x256 és 1920x1080 közötti, legfeljebb\n10 MB-os JPEG vagy PNG lehet. A progresszív JPEG\nés a váltottsoros PNG nem működik. Sajnáljuk!
 3002705	Kép betöltéséhez legalább 16 MB szabad\nhely kell a PlayStation®3-on, rendben?
-3002706	A menü eltakarja a karaktert? A  gombbal arrébb teheted,\na START gombbal elrejtheted.
+3002706	A menü eltakarja a karaktert? A  gombbal arrébb\nteheted, a START gombbal elrejtheted.
 3100101	Üdv a ritmusjátékban! Itt vannak az alapok! Válassz dalt\nés nehézséget a listából! A "Stílus" pontban választod\nki a karakterek moduljait és a játéktér skinjét!
 3100103	Simogasd meg a karakter fejét, és nő a szívlufi, de\nne hagyd kidurranni! Ha kidurran, vagy rossz helyen\nérsz hozzá, a karakter megharagszik. Vigyázz!
 3100104	Ha ügyes vagy, a karakter "Fever"\nállapotba kerülhet! Bökdösni általában nem\njó ötlet, de Fever alatt mindent szabad!
@@ -1843,7 +1843,7 @@ letters	ŐőŰű
 50000505	Stílus
 50000510	Arckifejezés
 50000511	Száj
-50000512	Tekintet iránya
+50000512	Tekintet
 50000513	Árnyékok
 50000514	Pózcsoportok
 50000515	Normál
@@ -1861,12 +1861,12 @@ letters	ŐőŰű
 50000532	Átnevezés
 50000533	Sorrend
 50000534	Törlés
-50000535	%02d. beállítás
+50000535	Póz %02d
 50000536	A beállítás neve
 50000540	Helyzet
 50000541	Fényerő
 50000542	Színszűrő
-50000543	Dátum mutatása
+50000543	Dátum
 50000550	Elöl
 50000551	Hátul
 50000552	Sötét

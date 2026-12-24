@@ -797,7 +797,7 @@ letters	Œœ
 3000401	Changez ici la tenue des personnages (leur « module »)\net le skin du jeu de rythme. Et passez à la boutique :\nil y a des looks pour tous les goûts !
 3000402	Chaque personnage a son module, et vous pouvez confier\nla chanson à quelqu'un d'autre dans le choix des parties.\nUne fois débloqués, les modules conseillés pour chaque\nchanson sont aussi proposés !
 3000403	Certaines chansons ont des invités surprises. Remplissez\nles bonnes conditions, et vous pourrez changer leur\nmodule à eux aussi.
-3000404	Un module, quelques accessoires, et que la fête commence !\nAppuyez sur  pour repartir de zéro à tout moment. Vos\ntenues préférées se sauvegardent et se chargent dans les\nréglages des modules.
+3000404	Un module, quelques accessoires, et que la fête\ncommence ! Appuyez sur  pour repartir de zéro à tout\nmoment. Vos tenues préférées se sauvegardent et se\nchargent dans les réglages des modules.
 3000701	La DIVA Room, c'est là que vivent Miku et ses amis.
 3000702	Appuyez sur  pour ouvrir le menu de la chambre.\nAvec « Réaménager », changez le thème et disposez\nmeubles et objets à votre goût.
 3000703	Certains objets donnent des idées aux personnages, qui\nviendront s'en servir. Pour savoir lesquels, ouvrez\n« Événements d'objets » dans le menu.
@@ -805,7 +805,7 @@ letters	Œœ
 3000705	« Gadgets » donne accès aux objets un peu spéciaux :\nréveil, télé, juke-box... Amusez-vous !
 3000706	Quand un personnage est vraiment de bonne humeur, il\nlui arrive de demander quelque chose. Une icône spéciale\nau-dessus de sa tête ? Passez en mode Communication :\nil vous dira de quoi il a envie !
 3000707	Dites oui, et vous gagnerez son affection. Alors,\nprêtez-lui l'oreille !
-3000801	Quand un personnage est vraiment de bonne humeur, il\nlui arrive de demander quelque chose. Une bulle spéciale ?\nPassez en mode Communication pour savoir ce qu'il veut !
+3000801	Quand un personnage est vraiment de bonne humeur, il lui\narrive de demander quelque chose. Une bulle spéciale ?\nPassez en mode Communication pour savoir ce qu'il veut !
 3000802	Dites oui, et vous gagnerez son affection. Alors,\nprêtez-lui l'oreille !
 3000901	« Réaménager », c'est la chambre comme vous l'aimez !\nChoisissez un objet, puis appuyez sur  pour\nl'installer.
 3000902	« Changer d'ensemble » remplace tous les meubles d'un\ncoup. Encore faut-il en avoir, bien sûr !
@@ -1080,7 +1080,7 @@ letters	Œœ
 6030013	Écran de chargement
 6030014	Retirer de la chambre
 6030015	Image perso sur l'écran
-6030016	Réinit. l'image de l'écran
+6030016	Réinitialiser l'écran
 6030017	Publié le : %4d/%2d/%2d　%2d:%02d
 6030018	Producteur :
 6030019	Durée du morceau : %02d:02d
@@ -1119,8 +1119,8 @@ letters	Œœ
 6050020	Ensemble conseillé
 6050021	Par défaut
 6050022	Skin
-6050023	Personnalisation %02d
-6050024	Personnalisation
+6050023	Style %02d
+6050024	Style
 6050025	Nommez votre personnalisation.
 6060000	Infos de jeu
 6060001	Infos par morceau
@@ -2099,23 +2099,23 @@ letters	Œœ
 50000505	Personnaliser
 50000510	Expression
 50000511	Bouche
-50000512	Suivi du regard
+50000512	Regard
 50000513	Ombres
-50000514	Groupes de poses
+50000514	Groupes
 50000516	Modifier
 50000517	Pose
 50000518	Orientation
 50000520	Inversé
 50000521	Catégorie
 50000522	Animation
-50000523	Début de la lecture
+50000523	Début
 50000524	Instrument
 50000530	Disposition %02d
 50000531	AUCUNE DONNÉE
 50000532	Renommer
 50000533	Réorganiser
 50000534	Supprimer
-50000535	Disposition %02d
+50000535	Pose %02d
 50000536	Nommer la disposition
 50000540	Position
 50000541	Luminosité

@@ -825,7 +825,7 @@ letters	ĄąĆćĘęŁłńōŚśŹźŻż
 6020019	TV
 6020020	Konsola
 6020021	Galeria
-6020022	Motywy pokoju
+6020022	Motyw pokoju
 6020023	Meble
 6020024	Dodatki
 6020025	Sklep
@@ -1843,7 +1843,7 @@ letters	ĄąĆćĘęŁłńōŚśŹźŻż
 50000505	Strój
 50000510	Mimika
 50000511	Usta
-50000512	Kierunek spojrzenia
+50000512	Spojrzenie
 50000513	Cienie
 50000514	Grupy póz
 50000515	Zwykła
@@ -1854,14 +1854,14 @@ letters	ĄąĆćĘęŁłńōŚśŹźŻż
 50000520	Odbicie
 50000521	Kategoria
 50000522	Animacja
-50000523	Moment startu
+50000523	Początek
 50000524	Instrument
 50000530	Układ %02d
 50000531	BRAK DANYCH
 50000532	Zmień nazwę
 50000533	Kolejność
 50000534	Usuń
-50000535	Układ %02d
+50000535	Poza %02d
 50000536	Nazwa układu
 50000540	Położenie
 50000541	Jasność

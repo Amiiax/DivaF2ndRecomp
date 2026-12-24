@@ -698,7 +698,7 @@ name	Suomi
 3002405	Salasana tulee automaattisesti,\nmutta Editiä voi pelata ilmankin.
 3002406	"Tuo musiikkidata" hakee nuotit\ntoisesta lataamastasi Editistä.
 3002407	Editit EIVÄT tallennu itsestään! Tallenna ennen\nkuin lopetat, muuten kaikki katoaa! Muista!
-3002701	Aika kuvata! Siirrä hahmoja suuntanapeilla, käännä\noikealla sauvalla ja zoomaa vasemmalla.  vaihtaa hahmoa.
+3002701	Aika kuvata! Siirrä hahmoja suuntanapeilla, käännä\noikealla sauvalla ja zoomaa vasemmalla.  vaihtaa\nhahmoa.
 3002702	Avaa valikko painamalla . Siellä valitset\nasennon, ilmeen ja muuta. Kun kaikki on valmista,\n ottaa kuvan. Suosikkiasetukset voi tallentaa!
 3002703	Kuva-asetuksissa vaihdat taustan. Se voi olla\npelin kuva tai tiedosto PlayStation®3:n muistista.
 3002704	Kuvan koon pitää olla 256x256 - 1920x1080, enintään\n10 MB, muoto JPEG tai PNG. Progressiivinen JPEG ja\nlomitettu PNG eivät toimi. Pahoittelut!
@@ -1842,7 +1842,7 @@ name	Suomi
 50000505	Asu
 50000510	Ilme
 50000511	Suu
-50000512	Katseen suunta
+50000512	Katse
 50000513	Varjot
 50000514	Asentoryhmät
 50000515	Tavallinen
@@ -1860,12 +1860,12 @@ name	Suomi
 50000532	Nimeä uudelleen
 50000533	Järjestys
 50000534	Poista
-50000535	Asetelma %02d
+50000535	Kuva %02d
 50000536	Asetelman nimi
 50000540	Sijainti
 50000541	Kirkkaus
 50000542	Värisuodatin
-50000543	Näytä päiväys
+50000543	Päiväys
 50000550	Edessä
 50000551	Takana
 50000552	Tumma

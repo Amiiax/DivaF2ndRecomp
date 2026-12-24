@@ -675,8 +675,8 @@ name	Italiano
 6050020	Set consigliato
 6050021	Usa predefinito
 6050022	Skin
-6050023	Personalizzazione %02d
-6050024	Personalizzazione
+6050023	Stile %02d
+6050024	Stile
 6050025	Dai un nome alla personalizzazione.
 6060000	Dati di gioco
 6060001	Dati per canzone
@@ -2677,9 +2677,9 @@ cstm_skin.26.name	Pierretta (circo)
 50000503	Modifica composizione
 50000504	Impostazioni immagine
 50000511	Bocca
-50000512	Direzione dello sguardo
+50000512	Sguardo
 50000513	Ombre
-50000514	Gruppi di pose
+50000514	Gruppi
 50000515	Normale
 50000516	Modifica
 50000517	Posa
@@ -2687,15 +2687,15 @@ cstm_skin.26.name	Pierretta (circo)
 50000519	Normale
 50000520	Invertita
 50000521	Categoria
-50000523	Inizio riproduzione
+50000523	Inizio
 50000524	Strumento
 50000530	Composizione %02d
 50000532	Rinomina
-50000535	Composizione %02d
+50000535	Posa %02d
 50000536	Nome della composizione
 50000540	Posizione
 50000541	Luminosità
-50000542	Filtro colore
+50000542	Filtro
 50000543	Mostra data
 50000550	Davanti
 50000551	Dietro

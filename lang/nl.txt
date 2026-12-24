@@ -1860,7 +1860,7 @@ name	Nederlands
 50000532	Naam wijzigen
 50000533	Verplaatsen
 50000534	Wissen
-50000535	Opstelling %02d
+50000535	Pose %02d
 50000536	Naam van de opstelling
 50000540	Positie
 50000541	Helderheid

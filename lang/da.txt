@@ -1842,7 +1842,7 @@ name	Dansk
 50000511	Mund
 50000512	Blikretning
 50000513	Skygger
-50000514	Positurgrupper
+50000514	Grupper
 50000516	Ret
 50000517	Positur
 50000518	Retning
@@ -1856,7 +1856,7 @@ name	Dansk
 50000532	Omdøb
 50000533	Rækkefølge
 50000534	Slet
-50000535	Opstilling %02d
+50000535	Foto %02d
 50000536	Opstillingens navn
 50000540	Position
 50000541	Lysstyrke

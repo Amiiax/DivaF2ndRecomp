@@ -642,13 +642,13 @@ name	Deutsch
 6030007	Bonus-Event
 6030008	Löschen
 6030009	Auf dem Monitor zeigen
-6030010	Aus dem Zimmer entfernen
+6030010	Aus Zimmer entfernen
 6030011	Alle Bilder verwenden
 6030012	Bilder zurücksetzen
 6030013	Als Ladebildschirm
-6030014	Aus dem Zimmer entfernen
+6030014	Aus Zimmer entfernen
 6030015	Eigenes Monitorbild
-6030016	Monitorbild zurücksetzen
+6030016	Monitor zurücksetzen
 6030024	Details
 6030025	Löschen
 6030027	Größe
@@ -1785,7 +1785,7 @@ name	Deutsch
 3002703	In den Bildeinstellungen änderst du den Hintergrund: mit\nBildern aus dem Spiel oder deinen eigenen.
 3002704	Bilder müssen 256x256 bis 1920x1080 groß sein, höchstens\n10MB haben und als JPEG oder PNG vorliegen. Progressive\nJPEGs und Interlaced-PNGs gehen leider nicht.
 3002705	Außerdem müssen mindestens 16MB frei sein, um ein Bild zu\nladen.
-3002706	Verdeckt das Menü die Figur? Mit  verschiebst du es, mit\nSTART blendest du es aus.
+3002706	Verdeckt das Menü die Figur? Mit  verschiebst du es,\nmit START blendest du es aus.
 3100101	Willkommen im Rhythmusspiel! Wähle zuerst einen Song und\ndie Schwierigkeit. Unter "Anpassen" änderst du die Module\nder Figuren und den Skin des Spielbildschirms.
 3100103	Streichle den Kopf, um den Herzballon aufzublasen, aber\nlass ihn nicht platzen! Platzt er oder berührst du eine\nfalsche Stelle, wird die Figur etwas sauer. Pass also\nauf!
 3100104	Mit dem richtigen Gefühl bricht bei der Figur vielleicht\ndas Fieber aus! Anstupsen ist sonst keine gute Idee, aber\nim Fieber ist alles erlaubt!
@@ -2675,7 +2675,7 @@ cstm_skin.26.name	Pierretta (Zirkus)
 50000503	Anordnung bearbeiten
 50000504	Bildeinstellungen
 50000511	Mund
-50000512	Blickrichtung
+50000512	Blick
 50000513	Schatten
 50000514	Posengruppen
 50000516	Bearbeiten
@@ -2683,16 +2683,16 @@ cstm_skin.26.name	Pierretta (Zirkus)
 50000518	Ausrichtung
 50000520	Gespiegelt
 50000521	Kategorie
-50000523	Startzeitpunkt
+50000523	Start
 50000524	Instrument
 50000530	Anordnung %02d
 50000532	Umbenennen
-50000535	Anordnung %02d
+50000535	Pose %02d
 50000536	Name der Anordnung
 50000540	Position
 50000541	Helligkeit
 50000542	Farbfilter
-50000543	Datumsanzeige
+50000543	Datum
 50000550	Vorn
 50000551	Hinten
 50000552	Dunkel
