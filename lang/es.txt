@@ -516,7 +516,7 @@ name	Español
 6000018	Dificultad
 6000020	Escribir la letra
 6000021	Elegir paleta
-6000022	Elegir movimiento de labios
+6000022	Movimiento de labios
 6000023	Elegir mano
 6000024	Elegir expresión
 6000025	Cambiar efecto
@@ -2360,7 +2360,7 @@ cstm_skin.26.name	Pierretta (circo)
 34000011	Mostrar el tiempo
 34000012	Mostrar los compases
 34000013	Nombre de mi paleta
-34000017	Escribir la fuente de audio
+34000017	Escribir la fuente
 34000022	Tamaño del personaje ON/OFF
 34000023	Pantalla completa ON/OFF
 34000025	Efectos de sonido

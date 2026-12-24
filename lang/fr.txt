@@ -1501,7 +1501,7 @@ letters	Œœ
 34000013	Nom de ma palette
 34000014	Saisir les paroles
 34000015	Saisir le titre
-34000016	Saisir l'auteur de l'Edit
+34000016	Saisir l'auteur
 34000017	Saisir la source audio
 34000018	Écrire un commentaire
 34000019	Changer la difficulté

@@ -516,7 +516,7 @@ name	Italiano
 6000018	Difficoltà
 6000020	Inserisci testo
 6000021	Scegli tavolozza
-6000022	Scegli movimento labbra
+6000022	Movimento labbra
 6000023	Scegli mano
 6000024	Scegli espressione
 6000025	Cambia effetto
@@ -2361,7 +2361,7 @@ cstm_skin.26.name	Pierretta (circo)
 34000011	Mostra il tempo
 34000012	Mostra le misure
 34000013	Nome della mia tavolozza
-34000017	Inserisci la fonte audio
+34000017	Inserisci la fonte
 34000022	Dimensione personaggio ON/OFF
 34000023	Schermo intero ON/OFF
 34000025	Effetti sonori

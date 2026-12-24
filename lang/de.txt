@@ -859,7 +859,7 @@ name	Deutsch
 34000007	Speichern
 34000014	Liedtext eingeben
 34000015	Songname eingeben
-34000016	Edit-Ersteller eingeben
+34000016	Ersteller eingeben
 34000018	Kommentar schreiben
 34000019	Schwierigkeit ändern
 34000020	Passwort-Einstellungen
