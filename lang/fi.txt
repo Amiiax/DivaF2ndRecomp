@@ -2736,6 +2736,9 @@ button.High Score	Ennätys
 button.Clear Grade	Arvosana
 button.Challenge Items	Haasteet
 button.Plays	Pelit
+button.START EDITING	ALOITA EDITOINTI
+button.Measure	Mittaa
+button.Password	Salasana
 module.2.name	Syvä taivas
 module.3.name	Violetti perhonen
 module.5.name	Laboratoriotyttö

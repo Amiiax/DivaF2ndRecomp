@@ -2737,6 +2737,9 @@ button.High Score	最高分
 button.Clear Grade	通關評價
 button.Challenge Items	挑戰道具
 button.Plays	次數
+button.START EDITING	開始編輯
+button.Measure	測量
+button.Password	密碼
 module.0.name	初音未來 Original
 module.1.name	初音未來 Append
 module.3.name	深紫鳳蝶

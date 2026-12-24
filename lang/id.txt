@@ -2736,6 +2736,9 @@ button.High Score	Rekor
 button.Clear Grade	Peringkat
 button.Challenge Items	Item tantangan
 button.Plays	Main
+button.START EDITING	MULAI EDIT
+button.Measure	Ukur
+button.Password	Kata sandi
 module.2.name	Langit Dalam
 module.3.name	Kupu-Kupu Ungu
 module.5.name	Gadis Laboratorium

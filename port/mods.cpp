@@ -794,6 +794,7 @@ extern "C" void diva_mods_init(const char* root, const char* rom)
             { "spr_room_list.farc", translate_buttons }, /* DIVA Room */
             { "spr_sel_record.farc", translate_buttons },
             { "spr_edit_cmn.farc", translate_buttons },  /* Edit mode */
+            { "spr_edit_menu.farc", translate_buttons },
         };
         if (lang == 1) {
             kFiles.push_back({ "spr_gam_pv700.farc", translate_board });   /* tutorial blackboard */

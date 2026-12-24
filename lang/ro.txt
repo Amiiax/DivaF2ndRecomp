@@ -2728,6 +2728,9 @@ button.High Score	Record
 button.Clear Grade	Calificativ
 button.Challenge Items	Provocări
 button.Plays	Jocuri
+button.START EDITING	ÎNCEPE EDITAREA
+button.Measure	Măsoară
+button.Password	Parolă
 module.2.name	Cer adânc
 module.3.name	Fluture violet
 module.5.name	Fata din laborator

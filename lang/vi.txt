@@ -2737,6 +2737,9 @@ button.High Score	Kỷ lục
 button.Clear Grade	Xếp hạng
 button.Challenge Items	Vật phẩm thử thách
 button.Plays	Lượt
+button.START EDITING	BẮT ĐẦU DỰNG
+button.Measure	Đo
+button.Password	Mật khẩu
 module.2.name	Trời thẳm
 module.3.name	Bướm tím
 module.5.name	Cô gái phòng lab

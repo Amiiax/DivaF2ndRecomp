@@ -2737,6 +2737,9 @@ button.High Score	Rekord
 button.Clear Grade	Értékelés
 button.Challenge Items	Kihívások
 button.Plays	Játék
+button.START EDITING	SZERKESZTÉS INDUL
+button.Measure	Mérés
+button.Password	Jelszó
 module.2.name	Mély ég
 module.3.name	Lila pillangó
 module.5.name	Laborlány

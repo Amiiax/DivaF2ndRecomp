@@ -2737,6 +2737,9 @@ button.High Score	最高分
 button.Clear Grade	通关评价
 button.Challenge Items	挑战道具
 button.Plays	次数
+button.START EDITING	开始编辑
+button.Measure	测量
+button.Password	密码
 module.0.name	初音未来 原版
 module.1.name	初音未来 APPEND
 module.2.name	深空

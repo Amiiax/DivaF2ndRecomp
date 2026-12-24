@@ -3100,6 +3100,9 @@ button.High Score	Récord
 button.Clear Grade	Nota
 button.Challenge Items	Objetos de reto
 button.Plays	Partidas
+button.START EDITING	EMPEZAR A EDITAR
+button.Measure	Medir
+button.Password	Contraseña
 room.18032	Cibercápsula (Miku)
 room.18090	Cibercápsula (Rin)
 room.18147	Cibercápsula (Len)

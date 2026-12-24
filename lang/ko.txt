@@ -2738,6 +2738,9 @@ button.High Score	최고 기록
 button.Clear Grade	클리어 등급
 button.Challenge Items	챌린지 아이템
 button.Plays	횟수
+button.START EDITING	에디트 시작
+button.Measure	측정
+button.Password	비밀번호
 module.0.name	하츠네 미쿠 오리지널
 module.1.name	하츠네 미쿠 어펜드
 module.2.name	딥 스카이

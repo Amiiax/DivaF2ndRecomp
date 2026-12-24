@@ -2736,6 +2736,9 @@ button.High Score	Ρεκόρ
 button.Clear Grade	Βαθμός
 button.Challenge Items	Προκλήσεις
 button.Plays	Φορές
+button.START EDITING	ΕΝΑΡΞΗ EDIT
+button.Measure	Μέτρηση
+button.Password	Κωδικός
 module.2.name	Βαθύς ουρανός
 module.3.name	Μοβ πεταλούδα
 module.5.name	Κορίτσι του εργαστηρίου

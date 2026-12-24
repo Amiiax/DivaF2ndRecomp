@@ -3098,6 +3098,9 @@ button.High Score	Rekord
 button.Clear Grade	Wertung
 button.Challenge Items	Challenge-Items
 button.Plays	Spiele
+button.START EDITING	EDIT STARTEN
+button.Measure	Messen
+button.Password	Passwort
 room.18032	Cyberpod (Miku)
 room.18090	Cyberpod (Rin)
 room.18147	Cyberpod (Len)

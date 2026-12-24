@@ -2726,6 +2726,9 @@ button.High Score	Rècord
 button.Clear Grade	Nota
 button.Challenge Items	Objectes repte
 button.Plays	Partides
+button.START EDITING	COMENÇA A EDITAR
+button.Measure	Mesura
+button.Password	Contrasenya
 module.2.name	Cel profund
 module.3.name	Papallona violeta
 module.5.name	Noia de laboratori

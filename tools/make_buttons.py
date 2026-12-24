@@ -50,6 +50,14 @@ SHEETS = {
         (2, 466, 248, 28, 2, 23, "Editing Options"),
         (570, 462, 126, 22, 1, 19, "Change Settings"),
     ],
+    ("spr_edit_cmn", 4, 512, 0, "left"): [
+        (1222, 490, 120, 20, 0, 19, "Password"),
+    ],
+    ("spr_edit_menu", 1, 1024, 255, ""): [            # a plain RGBA texture
+        (378, 638, 104, 24, 3, 21, "CUSTOMIZE"),
+        (2, 922, 164, 24, 1, 21, "START EDITING"),
+        (330, 870, 150, 34, 1, 31, "Measure"),
+    ],
     ("spr_sel_shopsw", 0, 512, 255, ""): [
         (2, 330, 276, 30, 3, 23, "Modules/Customization Items"),
         (282, 330, 128, 26, 2, 22, "Room Items"),
@@ -319,14 +327,18 @@ def main():
                 H, W = a.shape
                 px = np.full((H, W, 4), 255, np.float32)
                 px[..., 3] = a
+                n += 1
+                show.append((ink, a, lang))
+                if name == "spr_edit_menu":
+                    data += struct.pack(">32s5I", f"{lang}:{name}.spr".encode(), tex, (x - 2) // 4, height - y + 2 - H, W // 4, H)
+                    data += px[::-1].round().astype(np.uint8).tobytes()
+                    continue
                 b = np.frombuffer(dxt5(px[::-1]), np.uint8).reshape(-1, 16).copy()
                 r, g, l = ink if ink == ORANGE else (ink,) * 3      # one colour
                 b[:, 8:12] = np.frombuffer(struct.pack("<H", r >> 3 << 11 | g >> 2 << 5 | l >> 3) * 2, np.uint8)
                 b[:, 12:16] = 0
                 by = height // 4 - (y - 2) // 4 - H // 4
                 data += struct.pack(">32s5I", f"{lang}:{name}.spr".encode(), tex, (x - 2) // 4, by, W // 4, H // 4) + b.tobytes()
-                n += 1
-                show.append((ink, a, lang))
     cells = []                                       # of a ribbon: whole ones between its white edges
     for y in range(0, 184, 8):
         xs = [x for x in range(0, 264, 8) if x + y >= 213 and x + y + 14 <= 308]

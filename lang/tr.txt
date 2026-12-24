@@ -2728,6 +2728,9 @@ button.High Score	Rekor
 button.Clear Grade	Derece
 button.Challenge Items	Görev eşyaları
 button.Plays	Oyun
+button.START EDITING	DÜZENLEMEYE BAŞLA
+button.Measure	Ölç
+button.Password	Şifre
 module.2.name	Derin Gökyüzü
 module.3.name	Mor Kelebek
 module.5.name	Laboratuvar Kızı

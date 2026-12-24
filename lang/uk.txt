@@ -2737,6 +2737,9 @@ button.High Score	Рекорд
 button.Clear Grade	Ранг
 button.Challenge Items	Випробування
 button.Plays	Ігри
+button.START EDITING	СТВОРИТИ EDIT
+button.Measure	Виміряти
+button.Password	Пароль
 module.2.name	Глибоке небо
 module.3.name	Фіолетовий метелик
 module.5.name	Лаборантка

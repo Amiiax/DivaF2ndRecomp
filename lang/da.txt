@@ -2726,6 +2726,9 @@ button.High Score	Rekord
 button.Clear Grade	Karakter
 button.Challenge Items	Udfordringer
 button.Plays	Spil
+button.START EDITING	START REDIGERING
+button.Measure	Mål
+button.Password	Adgangskode
 module.2.name	Dyb himmel
 module.3.name	Violet sommerfugl
 module.5.name	Laboratoriepige

@@ -2726,6 +2726,9 @@ button.High Score	Rekord
 button.Clear Grade	Betyg
 button.Challenge Items	Utmaningar
 button.Plays	Spel
+button.START EDITING	BÖRJA REDIGERA
+button.Measure	Mät
+button.Password	Lösenord
 module.2.name	Djup himmel
 module.3.name	Violett fjäril
 module.5.name	Labbtjej

@@ -2737,6 +2737,9 @@ button.High Score	Rekord
 button.Clear Grade	Ocena
 button.Challenge Items	Wyzwania
 button.Plays	Gry
+button.START EDITING	ZACZNIJ EDYCJĘ
+button.Measure	Zmierz
+button.Password	Hasło
 module.2.name	Głębokie niebo
 module.3.name	Fioletowy motyl
 module.5.name	Laborantka

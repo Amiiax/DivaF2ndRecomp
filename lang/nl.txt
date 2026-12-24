@@ -2735,6 +2735,9 @@ button.High Score	Record
 button.Clear Grade	Rang
 button.Challenge Items	Challenge-items
 button.Plays	Potjes
+button.START EDITING	BEGIN MET EDIT
+button.Measure	Meten
+button.Password	Wachtwoord
 module.2.name	Diepe hemel
 module.3.name	Paarse vlinder
 module.5.name	Labmeisje

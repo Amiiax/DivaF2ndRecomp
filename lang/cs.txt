@@ -2737,6 +2737,9 @@ button.High Score	Rekord
 button.Clear Grade	Známka
 button.Challenge Items	Výzvy
 button.Plays	Hry
+button.START EDITING	ZAČÍT EDITOVAT
+button.Measure	Změřit
+button.Password	Heslo
 module.2.name	Hluboká obloha
 module.3.name	Fialový motýl
 module.5.name	Laborantka

@@ -2735,6 +2735,9 @@ button.High Score	ハイスコア
 button.Clear Grade	クリアランク
 button.Challenge Items	チャレンジアイテム
 button.Plays	回数
+button.START EDITING	編集スタート
+button.Measure	計測
+button.Password	パスワード
 module.0.name	初音ミク オリジナル
 module.1.name	初音ミク アペンド
 module.2.name	ディープスカイ

@@ -2736,6 +2736,9 @@ button.High Score	Рекорд
 button.Clear Grade	Ранг
 button.Challenge Items	Испытания
 button.Plays	Игры
+button.START EDITING	СОЗДАТЬ EDIT
+button.Measure	Измерить
+button.Password	Пароль
 module.2.name	Глубокое небо
 module.3.name	Лиловая бабочка
 module.5.name	Лаборантка
