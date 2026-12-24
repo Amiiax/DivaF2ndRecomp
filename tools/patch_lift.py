@@ -33,6 +33,8 @@ HOOKS = [
     "func_00315EC8",  # reads a picture back from the GPU (photos)
     "func_00028B50",  # live shows: the audience's beat (options menu)
     "func_0034F628",  # raw pad read: on the DIVA Room's 30 Hz frames only
+    "func_000422AC",  # frame count, for the DIVA Room's countdown only
+    "func_00119280",  # DIVA Room touch mode: the hand's step, scaled to the rate
 ]
 
 

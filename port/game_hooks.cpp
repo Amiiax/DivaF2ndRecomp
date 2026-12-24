@@ -805,21 +805,10 @@ static bool room_throttled(const char* n)
     char k[40]; snprintf(k, sizeof k, ",%s,", n);
     return strstr(list, k) != nullptr;
 }
-/* The mini-games: the whole game at 30 fps. The communication mode (touch:
- * the heart gauge, the dodges) too by default: stepped at 30 Hz like the
- * rest, its Ctrl also draws the hand pointer, which then blinked at 30 Hz.
- * DIVA_ROOM_COMM=60 keeps 60 fps there with DIVA_ROOM_COMM stepped at 30 Hz
- * (right speed, blinking hand). */
-static bool room_comm_60(void)
-{
-    static int v = -1;
-    if (v < 0) { const char* e = getenv("DIVA_ROOM_COMM"); v = e && atoi(e) == 60; }
-    return v != 0;
-}
+/* The mini-games: the whole game at 30 fps. */
 static bool task_name_minigame(const char* n)
 {
-    return strstr(n, "MINIGAME") != nullptr || !strcmp(n, "DIVA_ROOM_GAME") ||
-           (!strcmp(n, "DIVA_ROOM_COMM") && !room_comm_60());
+    return strstr(n, "MINIGAME") != nullptr || !strcmp(n, "DIVA_ROOM_GAME");
 }
 static bool s_room_active = false;
 static int room_skip_on(void)
@@ -834,6 +823,24 @@ static bool room_throttling(int* div)
     *div = s_fps_now / 30;
     return room_skip_on() && s_room_active && *div >= 2;
 }
+/* The touch mode's hand (0x119280, r3 = the pointer, through 0x119C90): shows
+ * it for this frame and moves it (+0x64, +0x68) by stick x constant, a step
+ * made for 30 fps. Above, the same step scaled down. */
+static unsigned s_hand_beat = 0;   /* the last room frame that moved the hand */
+void func_00119C90(ppu_context* ctx);
+void func_00119280_lifted(ppu_context* ctx);
+void func_00119280(ppu_context* ctx)
+{
+    const uint32_t xy = (uint32_t)ctx->gpr[3] + 0x64;
+    int div;
+    if (room_throttling(&div) && s_frames % (unsigned)div == 0) s_hand_beat = s_frames;
+    const float x = be_float(xy), y = be_float(xy + 4);
+    func_00119280_lifted(ctx);
+    if (s_fps_now <= 30) return;
+    const float k = 30.0f / s_fps_now;
+    be_float_put(xy, x + (be_float(xy) - x) * k);
+    be_float_put(xy + 4, y + (be_float(xy + 4) - y) * k);
+}
 void func_00055878_lifted(ppu_context* ctx);
 void func_00055878(ppu_context* ctx)
 {
@@ -844,8 +851,16 @@ void func_00055878(ppu_context* ctx)
                                           (uint32_t)vm_base[a + 2] << 8 | vm_base[a + 3]; };
         if (task >= 0x10000u && task < 0xC0000000u && rd(task + 0x10) == 1 && rd(task + 0xC) == 2) {
             char name[33]; memcpy(name, vm_base + task + 0x22, 32); name[32] = 0;
-            if (room_throttled(name))
-                return;   /* the 30 Hz beat: no Ctrl this frame */
+            if (room_throttled(name)) {   /* the 30 Hz beat: no Ctrl this frame */
+                /* ...but the touch mode's hand, which its Ctrl moves and shows
+                 * one frame at a time: it blinked at 30 Hz without this. */
+                if (!strcmp(name, "DIVA_ROOM_COMM") && s_frames - s_hand_beat < (unsigned)div) {
+                    const ppu_context saved = *ctx;
+                    func_00119C90(ctx);
+                    *ctx = saved;
+                }
+                return;
+            }
         }
     }
     func_00055878_lifted(ctx);
@@ -863,6 +878,18 @@ void func_0034F628(ppu_context* ctx)
         if ((s_frames + (unsigned)lead) % (unsigned)div != 0) return;
     }
     func_0034F628_lifted(ctx);
+}
+
+/* The game's frame count (0x422AC). One reader, the DIVA Room's countdown in
+ * half minutes (0x1448FC): one less when count % 900 == 0, 30 s at 30 fps. It
+ * is called every frame or on the room's frames only, so: 0 once every 900
+ * frames at 30 fps, else 1. */
+void func_000422AC(ppu_context* ctx)
+{
+    static unsigned last = 0;
+    const unsigned beat = s_frames / (unsigned)(s_fps_now > 30 ? s_fps_now / 30 : 1);
+    ctx->gpr[3] = beat % 900 != 0 || beat == last;
+    if (!ctx->gpr[3]) last = beat;
 }
 
 static void diva_frame_rate_tick(void)
