@@ -2612,6 +2612,10 @@ menu.A copy of your saves at each start (the 5 newest)	Una còpia de les partide
 menu.Restore a save backup	Restaura una còpia de seguretat
 menu.No	No
 menu.Your saves go back to that copy the next time the game starts (today's are kept)	Es recuperarà aquesta còpia el proper cop que obris el joc (les d'ara es conserven)
+menu.Audio	Àudio
+menu.Enter	Retorn
+menu.Space	Espai
+menu.PAUSED	EN PAUSA
 menu.Master volume	Volum general
 menu.Mute in background	Silenci en segon pla
 menu.Silence while another window has the focus	Sense so si una altra finestra és activa

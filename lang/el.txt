@@ -2622,6 +2622,10 @@ menu.A copy of your saves at each start (the 5 newest)	Αντίγραφο των
 menu.Restore a save backup	Επαναφορά αντιγράφου
 menu.No	Όχι
 menu.Your saves go back to that copy the next time the game starts (today's are kept)	Το αντίγραφο γυρίζει στην επόμενη εκκίνηση (οι σημερινές αποθηκεύσεις κρατιούνται)
+menu.Audio	Ήχος
+menu.Auto	Αυτόματα
+menu.Space	Διάστημα
+menu.PAUSED	ΠΑΥΣΗ
 menu.Master volume	Γενική ένταση
 menu.Mute in background	Σίγαση στο παρασκήνιο
 menu.Silence while another window has the focus	Ησυχία όταν χρησιμοποιείς άλλο παράθυρο

@@ -2612,6 +2612,9 @@ menu.A copy of your saves at each start (the 5 newest)	En kopia av sparfilerna v
 menu.Restore a save backup	Återställ en säkerhetskopia
 menu.No	Nej
 menu.Your saves go back to that copy the next time the game starts (today's are kept)	Kopian återställs nästa gång spelet startas (dagens sparfiler behålls)
+menu.Audio	Ljud
+menu.Space	Blanksteg
+menu.PAUSED	PAUS
 menu.Master volume	Huvudvolym
 menu.Mute in background	Tyst i bakgrunden
 menu.Silence while another window has the focus	Tyst när ett annat fönster är aktivt

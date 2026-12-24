@@ -2623,6 +2623,10 @@ menu.A copy of your saves at each start (the 5 newest)	실행할 때마다 저�
 menu.Restore a save backup	백업 복원
 menu.No	아니요
 menu.Your saves go back to that copy the next time the game starts (today's are kept)	다음 실행 때 이 백업으로 돌아갑니다 (오늘의 저장 데이터는 보관됩니다)
+menu.Audio	사운드
+menu.Auto	자동
+menu.Space	스페이스
+menu.PAUSED	일시 정지
 menu.Master volume	전체 음량
 menu.Mute in background	비활성 시 음소거
 menu.Silence while another window has the focus	다른 창을 쓰는 동안 소리를 끕니다

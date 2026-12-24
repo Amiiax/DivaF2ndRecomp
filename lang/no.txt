@@ -2612,6 +2612,9 @@ menu.A copy of your saves at each start (the 5 newest)	En kopi av de lagrede dat
 menu.Restore a save backup	Gjenopprett en sikkerhetskopi
 menu.No	Nei
 menu.Your saves go back to that copy the next time the game starts (today's are kept)	Kopien gjenopprettes neste gang spillet startes (dagens data beholdes)
+menu.Audio	Lyd
+menu.Space	Mellomrom
+menu.PAUSED	PAUSE
 menu.Master volume	Hovedvolum
 menu.Mute in background	Lydløs i bakgrunnen
 menu.Silence while another window has the focus	Ingen lyd når et annet vindu er aktivt

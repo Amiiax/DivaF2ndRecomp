@@ -2613,6 +2613,10 @@ menu.A copy of your saves at each start (the 5 newest)	Her açılışta kayıtla
 menu.Restore a save backup	Yedeği geri yükle
 menu.No	Hayır
 menu.Your saves go back to that copy the next time the game starts (today's are kept)	Bu yedek bir sonraki açılışta geri gelir (bugünkü kayıtlar saklanır)
+menu.Audio	Ses
+menu.Auto	Oto
+menu.Space	Boşluk
+menu.PAUSED	DURDU
 menu.Master volume	Ana ses
 menu.Mute in background	Arka planda sessiz
 menu.Silence while another window has the focus	Başka bir pencere öndeyken ses kapanır

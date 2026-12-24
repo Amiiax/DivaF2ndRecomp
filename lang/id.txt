@@ -2621,6 +2621,8 @@ menu.A copy of your saves at each start (the 5 newest)	Salinan data simpanan set
 menu.Restore a save backup	Pulihkan cadangan
 menu.No	Tidak
 menu.Your saves go back to that copy the next time the game starts (today's are kept)	Cadangan ini dipulihkan saat game dibuka lagi (data sekarang tetap disimpan)
+menu.Space	Spasi
+menu.PAUSED	JEDA
 menu.Master volume	Volume utama
 menu.Mute in background	Bisu di latar belakang
 menu.Silence while another window has the focus	Tanpa suara saat jendela lain aktif

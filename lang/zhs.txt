@@ -2572,7 +2572,7 @@ menu.Sharper textures seen at an angle (floors, stages)	斜视角的纹理更清
 menu.HD textures	HD纹理
 menu.Make HD textures	制作HD纹理
 menu.Button icons	按键图标
-menu.Auto: Xbox icons while an Xbox controller is connected	Auto：连接Xbox手柄时使用Xbox图标
+menu.Auto: Xbox icons while an Xbox controller is connected	自动：连接Xbox手柄时使用Xbox图标
 menu.Aspect ratio	画面比例
 menu.16:9 (black bars)	16:9 (黑边)
 menu.Stretch	延展
@@ -2622,6 +2622,10 @@ menu.A copy of your saves at each start (the 5 newest)	每次启动时备份存�
 menu.Restore a save backup	还原存档备份
 menu.No	否
 menu.Your saves go back to that copy the next time the game starts (today's are kept)	下次启动游戏时还原为该备份(目前的存档会保留)
+menu.Audio	声音
+menu.Auto	自动
+menu.Space	空格
+menu.PAUSED	暂停
 menu.Master volume	主音量
 menu.Mute in background	在背景时静音
 menu.Silence while another window has the focus	使用其他窗口时静音

@@ -2572,7 +2572,7 @@ menu.Sharper textures seen at an angle (floors, stages)	斜めから見た床や
 menu.HD textures	HDテクスチャ
 menu.Make HD textures	HDテクスチャを作成
 menu.Button icons	ボタンアイコン
-menu.Auto: Xbox icons while an Xbox controller is connected	Auto：Xboxコントローラー接続中はXboxのアイコン
+menu.Auto: Xbox icons while an Xbox controller is connected	自動：Xboxコントローラー接続中はXboxのアイコン
 menu.Aspect ratio	画面比率
 menu.16:9 (black bars)	16:9 (黒帯)
 menu.Stretch	引き伸ばす
@@ -2622,6 +2622,10 @@ menu.A copy of your saves at each start (the 5 newest)	起動ごとのセーブ�
 menu.Restore a save backup	セーブのバックアップを復元
 menu.No	いいえ
 menu.Your saves go back to that copy the next time the game starts (today's are kept)	次回の起動時にそのコピーに戻します(今のデータも残します)
+menu.Audio	サウンド
+menu.Auto	自動
+menu.Space	スペース
+menu.PAUSED	一時停止
 menu.Master volume	全体の音量
 menu.Mute in background	非アクティブ時に消音
 menu.Silence while another window has the focus	ほかのウィンドウを使用中は音を消します

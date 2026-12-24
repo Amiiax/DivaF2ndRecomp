@@ -2622,6 +2622,10 @@ menu.A copy of your saves at each start (the 5 newest)	Копія збереже
 menu.Restore a save backup	Відновити копію
 menu.No	Ні
 menu.Your saves go back to that copy the next time the game starts (today's are kept)	Копія повернеться з наступного запуску (сьогоднішні збереження лишаться)
+menu.Audio	Звук
+menu.Auto	Авто
+menu.Space	Пробіл
+menu.PAUSED	ПАУЗА
 menu.Master volume	Загальна гучність
 menu.Mute in background	Без звуку у фоні
 menu.Silence while another window has the focus	Тиша, коли активне інше вікно

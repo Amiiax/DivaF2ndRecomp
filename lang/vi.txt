@@ -2622,6 +2622,9 @@ menu.A copy of your saves at each start (the 5 newest)	Sao lưu file lưu mỗi 
 menu.Restore a save backup	Khôi phục bản sao lưu
 menu.No	Không
 menu.Your saves go back to that copy the next time the game starts (today's are kept)	Bản này sẽ được khôi phục ở lần mở sau (file lưu hôm nay vẫn được giữ)
+menu.Audio	Âm thanh
+menu.Space	Phím cách
+menu.PAUSED	TẠM DỪNG
 menu.Master volume	Âm lượng chung
 menu.Mute in background	Tắt tiếng khi chạy nền
 menu.Silence while another window has the focus	Im lặng khi bạn dùng cửa sổ khác

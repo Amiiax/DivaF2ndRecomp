@@ -2984,6 +2984,8 @@ menu.A copy of your saves at each start (the 5 newest)	Eine Kopie der Spielstän
 menu.Restore a save backup	Spielstand wiederherstellen
 menu.No	Nein
 menu.Your saves go back to that copy the next time the game starts (today's are kept)	Beim nächsten Start gilt diese Kopie (die jetzigen Spielstände bleiben erhalten)
+menu.Space	Leertaste
+menu.PAUSED	PAUSE
 menu.Master volume	Gesamtlautstärke
 menu.Mute in background	Stumm im Hintergrund
 menu.Silence while another window has the focus	Kein Ton, wenn ein anderes Fenster aktiv ist

@@ -2621,6 +2621,9 @@ menu.A copy of your saves at each start (the 5 newest)	Kopio tallennuksista joka
 menu.Restore a save backup	Palauta varmuuskopio
 menu.No	Ei
 menu.Your saves go back to that copy the next time the game starts (today's are kept)	Kopio palautetaan seuraavassa käynnistyksessä (nykyiset tallennukset säilytetään)
+menu.Audio	Ääni
+menu.Space	Välilyönti
+menu.PAUSED	TAUKO
 menu.Master volume	Pää-äänenvoimakkuus
 menu.Mute in background	Mykistä taustalla
 menu.Silence while another window has the focus	Hiljaa, kun toinen ikkuna on aktiivinen

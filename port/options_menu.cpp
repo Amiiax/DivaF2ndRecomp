@@ -611,7 +611,7 @@ static void build_model(void)
 
 static std::wstring row_value(const Row& r)
 {
-    if (r.kind == R_KEY) return key_label(s_keys[r.key].vk);
+    if (r.kind == R_KEY) return diva_tr(key_label(s_keys[r.key].vk).c_str());
     if ((r.id == ID_HD || r.id == ID_HDMAKE) && r.disabled) return diva_tr(L"SOON");
     if (r.id == ID_HDMAKE) {
         const HdJob j = hd_job();
@@ -1202,7 +1202,8 @@ static void draw_text(int W, int H, double t)
 static void draw_fps(int* w, int* h, float k)
 {
     wchar_t s[32];
-    swprintf(s, 32, g_ps3_paused ? L"PAUSED" : L"%.0f FPS", (double)g_rsx_fps);
+    if (g_ps3_paused) swprintf(s, 32, L"%ls", diva_tr(L"PAUSED"));
+    else swprintf(s, 32, L"%.0f FPS", (double)g_rsx_fps);
     static int trace = -1;   /* DIVA_FPS_TRACE=1: log what the counter shows */
     if (trace < 0) trace = getenv("DIVA_FPS_TRACE") ? 1 : 0;
     if (trace) fprintf(stderr, "[fps counter] %llu ms: %ls\n", (unsigned long long)GetTickCount64(), s);

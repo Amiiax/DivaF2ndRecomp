@@ -2613,6 +2613,9 @@ menu.A copy of your saves at each start (the 5 newest)	O copie a salvărilor la 
 menu.Restore a save backup	Restaurează o copie
 menu.No	Nu
 menu.Your saves go back to that copy the next time the game starts (today's are kept)	Copia revine la următoarea pornire (salvările de azi se păstrează)
+menu.Audio	Sunet
+menu.Space	Spațiu
+menu.PAUSED	PAUZĂ
 menu.Master volume	Volum general
 menu.Mute in background	Fără sunet în fundal
 menu.Silence while another window has the focus	Liniște când folosești altă fereastră

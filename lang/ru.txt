@@ -2571,7 +2571,7 @@ menu.Sharper textures seen at an angle (floors, stages)	Чётче тексту�
 menu.HD textures	HD-текстуры
 menu.Make HD textures	Создать HD-текстуры
 menu.Button icons	Значки кнопок
-menu.Auto: Xbox icons while an Xbox controller is connected	Auto: значки Xbox, пока подключён геймпад Xbox
+menu.Auto: Xbox icons while an Xbox controller is connected	Авто: значки Xbox, пока подключён геймпад Xbox
 menu.Aspect ratio	Формат экрана
 menu.16:9 (black bars)	16:9 (чёрные полосы)
 menu.Stretch	Растянуть
@@ -2621,6 +2621,10 @@ menu.A copy of your saves at each start (the 5 newest)	Копия сохране
 menu.Restore a save backup	Вернуть копию сохранений
 menu.No	Нет
 menu.Your saves go back to that copy the next time the game starts (today's are kept)	При следующем запуске вернётся эта копия (текущие сохранения останутся рядом)
+menu.Audio	Звук
+menu.Auto	Авто
+menu.Space	Пробел
+menu.PAUSED	ПАУЗА
 menu.Master volume	Общая громкость
 menu.Mute in background	Без звука в фоне
 menu.Silence while another window has the focus	Тишина, пока активно другое окно

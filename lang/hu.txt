@@ -2622,6 +2622,9 @@ menu.A copy of your saves at each start (the 5 newest)	Másolat a mentésekről 
 menu.Restore a save backup	Biztonsági mentés visszaállítása
 menu.No	Nem
 menu.Your saves go back to that copy the next time the game starts (today's are kept)	A következő indításkor ez a másolat tér vissza (a mostani mentések is megmaradnak)
+menu.Audio	Hang
+menu.Space	Szóköz
+menu.PAUSED	SZÜNET
 menu.Master volume	Fő hangerő
 menu.Mute in background	Némítás a háttérben
 menu.Silence while another window has the focus	Csend, ha másik ablak aktív

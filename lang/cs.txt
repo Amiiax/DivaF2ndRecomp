@@ -2622,6 +2622,9 @@ menu.A copy of your saves at each start (the 5 newest)	Záloha uložených her p
 menu.Restore a save backup	Obnovit zálohu
 menu.No	Ne
 menu.Your saves go back to that copy the next time the game starts (today's are kept)	Záloha se obnoví při příštím spuštění (dnešní data zůstanou uložená)
+menu.Audio	Zvuk
+menu.Space	Mezerník
+menu.PAUSED	PAUZA
 menu.Master volume	Celková hlasitost
 menu.Mute in background	Ztlumit na pozadí
 menu.Silence while another window has the focus	Ticho, když je aktivní jiné okno

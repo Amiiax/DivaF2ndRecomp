@@ -2984,6 +2984,9 @@ menu.A copy of your saves at each start (the 5 newest)	Una copia de tus partidas
 menu.Restore a save backup	Restaurar una partida
 menu.No	No
 menu.Your saves go back to that copy the next time the game starts (today's are kept)	Tus partidas vuelven a esa copia al reiniciar el juego (las actuales se conservan)
+menu.Enter	Intro
+menu.Space	Espacio
+menu.PAUSED	PAUSA
 menu.Master volume	Volumen general
 menu.Mute in background	Silencio en segundo plano
 menu.Silence while another window has the focus	Sin sonido cuando otra ventana está activa
