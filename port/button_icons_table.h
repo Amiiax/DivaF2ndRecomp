@@ -230,13 +230,16 @@ static const ButtonIconSpot kSpots15[] = {
     { 2, 2, 72, 72, 9 },   /* tgt_B */
 };
 static const ButtonIconSpot kSpots16[] = {
-    { 0, 0, 128, 64, 16394 },   /* draw source 10 */
+    { 14, 100, 18, 18, 4123 },   /* face_Y */
 };
 static const ButtonIconSpot kSpots17[] = {
+    { 0, 0, 128, 64, 16394 },   /* draw source 10 */
+};
+static const ButtonIconSpot kSpots18[] = {
     { 1530, 858, 48, 48, 1 },   /* note_B */
     { 1593, 862, 32, 32, 4137 },   /* disc_B */
 };
-static const ButtonIconSpot kSpots18[] = {
+static const ButtonIconSpot kSpots19[] = {
     { 1454, 190, 488, 180, 42 },   /* blank */
     { 1454, 190, 122, 90, 4139 },   /* hold_Y_t */
     { 1454, 280, 122, 90, 4140 },   /* hold_Y_b */
@@ -247,11 +250,11 @@ static const ButtonIconSpot kSpots18[] = {
     { 1820, 190, 122, 90, 4145 },   /* hold_X_t */
     { 1820, 280, 122, 90, 4146 },   /* hold_X_b */
 };
-static const ButtonIconSpot kSpots19[] = {
+static const ButtonIconSpot kSpots20[] = {
     { 0, 0, 128, 64, 8200 },   /* keep source 8 */
     { 0, 0, 128, 64, 16396 },   /* draw source 12 */
 };
-static const ButtonIconTexture kIconTextures[20] = {
+static const ButtonIconTexture kIconTextures[21] = {
     { "01114a9d8cd77ac7_1024x256_28", 26, kSpots0 },
     { "036445c2_1024x512_77", 10, kSpots1 },
     { "0a7aa0b96ebaa4dd_256x512_28", 21, kSpots2 },
@@ -268,8 +271,9 @@ static const ButtonIconTexture kIconTextures[20] = {
     { "6baae21a72af5163_512x512_28", 18, kSpots13 },
     { "70b98bef_2048x2048_77", 1, kSpots14 },
     { "8ce94bd4c6dc9249_256x128_28", 2, kSpots15 },
-    { "a6920c418d45984e_128x64_28", 1, kSpots16 },
-    { "bfceddbb_2048x1024_77", 2, kSpots17 },
-    { "cff1f279_2048x1024_77", 9, kSpots18 },
-    { "e2e1158698f688e5_128x64_28", 2, kSpots19 },
+    { "a07e261e_512x128_77", 1, kSpots16 },
+    { "a6920c418d45984e_128x64_28", 1, kSpots17 },
+    { "bfceddbb_2048x1024_77", 2, kSpots18 },
+    { "cff1f279_2048x1024_77", 9, kSpots19 },
+    { "e2e1158698f688e5_128x64_28", 2, kSpots20 },
 };

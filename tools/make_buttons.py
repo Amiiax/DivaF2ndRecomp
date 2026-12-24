@@ -39,6 +39,9 @@ SHEETS = {
         (550, 114, 100, 20, 0, 18, "Purchased"),      # how many to buy, in fact
         (950, 2, 72, 24, 2, 20, "Owned"),
     ],
+    ("spr_cmn_listthmb00", 3, 512, 255, ""): [
+        (306, 82, 72, 22, 1, 19, "Owned"),
+    ],
     ("spr_sel_shopsw", 0, 512, 255, ""): [
         (2, 330, 276, 30, 3, 23, "Modules/Customization Items"),
         (282, 330, 128, 26, 2, 22, "Room Items"),

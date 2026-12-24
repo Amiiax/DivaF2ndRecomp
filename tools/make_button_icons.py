@@ -442,6 +442,8 @@ def pictures():
         ("spr_sel_pvsw.farc", 0): [(217, 241, 19, "face_B"), (238, 235, 19, "face_A"), (259, 228, 19, "face_X"), (280, 224, 19, "face_Y"),
                                    (648, 190, 20, "face_Y"), (672, 205, 20, "face_B"), (633, 214, 20, "face_X"), (657, 228, 20, "face_A"),
                                    (746, 139, 24, "face_B"), (612, 98, 26, "chalk_B")],
+        # the DIVA Room's "MENU" tag
+        ("spr_room_menu.farc", 0): [(23, 109, 18, "face_Y")],
     }
 
 
@@ -497,7 +499,7 @@ def make_table(placed, refs):
     aes = AES.new(FARC_KEY, AES.MODE_ECB)
     files, read = psarc_files(ROOT / "game" / "PS3_GAME" / "USRDIR" / "rom" / "data.psarc")
     want = {"spr_gam_cmn.farc", "spr_fnt_cmn.farc", "spr_sel_option.farc", "spr_edit_cmn.farc",
-            "spr_gam_pv700.farc", "spr_gam_pv741.farc", "spr_sel_pvsw.farc", "spr_sel_start.farc"}
+            "spr_gam_pv700.farc", "spr_gam_pv741.farc", "spr_sel_pvsw.farc", "spr_sel_start.farc", "spr_room_menu.farc"}
     order = [n for n, _ in ICONS]
     dxt5 = {}      # key by hd_key -> (data, w, h)
     entries = {}   # key -> list of (x, y, w, h, icon index)

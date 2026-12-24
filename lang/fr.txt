@@ -1025,7 +1025,7 @@ name	Français
 6020010	Événements d'objets
 6020011	Cadeaux
 6020012	Gadgets
-6020013	Collection d'événements
+6020013	Album d'événements
 6020014	Affinité
 6020015	Changer de chambre
 6020016	Réveil

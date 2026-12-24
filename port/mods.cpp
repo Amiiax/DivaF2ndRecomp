@@ -650,6 +650,7 @@ extern "C" void diva_mods_init(const char* root, const char* rom)
             { "spr_gam_win.farc", translate_buttons },   /* Yes / No */
             { "spr_shop_cmn.farc", translate_buttons },
             { "spr_sel_shopsw.farc", translate_buttons },
+            { "spr_cmn_listthmb00.farc", translate_buttons },
             { "spr_sel_home.farc", translate_buttons },
             { "spr_rslt_menu.farc", translate_buttons },
             { "spr_sel_pv.farc", translate_buttons },
