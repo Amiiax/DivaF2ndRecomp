@@ -56,10 +56,12 @@ function Install-Dlc([double] $from, [double] $to) {
 
 # What the build is made from: this release's own files. A new release with
 # other sources builds again; the same one does not.
+function Get-SourceFiles {
+    @('build.cmd', 'patches-ps3recomp.diff') | ForEach-Object { Get-Item "$Root\$_" }
+    Get-ChildItem "$Root\tools", "$Root\port", "$Root\port\launcher", "$Root\port\cmake", "$Root\lang" -File
+}
 function Get-SourceHash {
-    $files = @('build.cmd', 'patches-ps3recomp.diff') |
-             ForEach-Object { Get-Item "$Root\$_" }
-    $files += Get-ChildItem "$Root\tools", "$Root\port", "$Root\port\launcher", "$Root\port\cmake", "$Root\lang" -File
+    $files = Get-SourceFiles
     $sha = [Security.Cryptography.SHA256]::Create()
     foreach ($f in ($files | Sort-Object FullName)) {
         $name = [Text.Encoding]::UTF8.GetBytes($f.FullName.Substring($Root.Length))
@@ -80,7 +82,12 @@ if ((Test-Path $Stamp) -and (Test-Path $Exe) -and (Test-Path $Elf) -and
     exit 0
 }
 # From here the build is not finished until the stamp is written again.
-if (Test-Path $Stamp) { Remove-Item $Stamp }
+if (Test-Path $Stamp) {
+    # An update: the zip's files carry the release's date, which can be older than
+    # what was compiled here, and Ninja would then keep the old release's objects.
+    Get-SourceFiles | ForEach-Object { $_.LastWriteTime = Get-Date }
+    Remove-Item $Stamp
+}
 
 # A run that was cancelled leaves its helpers behind: RPCS3 (run hidden by
 # Setup.ps1) and half-downloaded files.
