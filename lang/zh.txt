@@ -2415,3 +2415,13 @@ button.Alarm Clock	鬧鐘
 button.Art Gallery	畫廊
 button.Kitchen Timer	計時器
 button.Play	遊玩
+button.Edit Play	遊玩Edit
+button.Tutorial	教學
+button.SORT	排序
+button.High Score:	最高分:
+button.Times Cleared:	通關次數:
+button.CLEAR GRADE	通關評價
+button.HIGH SCORE	最高分
+button.BUTTON SOUNDS	按鍵音
+button.RHYTHM GAME ITEMS	節奏遊戲/道具
+button.BONUS EVENT	追加/演出

@@ -22,32 +22,54 @@ from make_font import languages
 from make_tutorial_fr import ROOT, dxt5
 
 SS = 8
-# (archive, texture, its height, white or black): (x, y, w, h, top and foot of the capitals, word); translated by the "button.<word>" lines of lang/<code>.txt
+ORANGE = (255, 196, 41)
+# (archive, texture, its height, colour, side the words stand on): (x, y, w, h, top and foot of the capitals, word);
+# translated by the "button.<word>" lines of lang/<code>.txt; "/" there: two lines
 SHEETS = {
-    ("spr_gam_win", 4, 512, 255): [
+    ("spr_gam_win", 4, 512, 255, ""): [
         (826, 110, 46, 24, 1, 22, "Yes"),
         (438, 310, 34, 24, 1, 23, "No"),
         (626, 110, 194, 24, 1, 22, "Return to Game"),
         (266, 390, 64, 28, 0, 22, "Retry"),
         (2, 390, 258, 28, 1, 23, "Return to Song Select"),
     ],
-    ("spr_shop_cmn", 1, 512, 255): [
+    ("spr_shop_cmn", 1, 512, 255, ""): [
         (794, 2, 48, 28, 1, 23, "Buy"),
         (862, 2, 84, 24, 1, 23, "Cancel"),
         (550, 114, 100, 20, 0, 18, "Purchased"),
     ],
-    ("spr_rslt_menu", 5, 2048, 255): [
+    ("spr_rslt_menu", 5, 2048, 255, ""): [
         (394, 1678, 56, 24, 2, 21, "BACK"),
         (822, 1618, 70, 24, 2, 21, "RETRY"),
         (898, 1614, 70, 24, 2, 21, "GRAPH"),
     ],
-    ("spr_sel_pv", 4, 2048, 255): [
+    ("spr_sel_pv", 4, 2048, 255, ""): [
         (1362, 1914, 124, 22, 2, 20, "WATCH VIDEO"),
         (1938, 1306, 104, 22, 2, 20, "CUSTOMIZE"),
         (966, 1922, 128, 22, 2, 20, "UNLOCKABLES"),
         (1938, 1334, 84, 24, 1, 23, "PLAY"),
+        (1938, 1362, 58, 22, 2, 20, "SORT"),
     ],
-    ("spr_cmn_info", 2, 512, 0): [
+    ("spr_sel_pv", 4, 2048, 0, "right"): [
+        (1906, 1654, 138, 22, 1, 17, "High Score:"),
+        (1614, 1910, 170, 20, 1, 17, "Times Cleared:"),
+    ],
+    ("spr_sel_pvsw", 0, 512, 255, ""): [
+        (902, 2, 106, 30, 3, 23, "Edit Play"),
+        (2, 330, 142, 30, 3, 23, "Rhythm Game"),
+        (902, 38, 88, 26, 1, 21, "Tutorial"),
+    ],
+    ("spr_sel_start", 3, 1024, 255, ""): [
+        (1738, 802, 86, 26, 2, 24, "PLAY"),
+        (1734, 234, 80, 42, 2, 18, "BUTTON SOUNDS"),
+        (1598, 234, 130, 42, 2, 18, "RHYTHM GAME ITEMS"),
+        (1818, 234, 66, 42, 2, 18, "BONUS EVENT"),
+    ],
+    ("spr_sel_start", 3, 1024, ORANGE, "left"): [
+        (570, 938, 166, 22, 2, 20, "CLEAR GRADE"),
+        (1238, 930, 160, 20, 1, 19, "HIGH SCORE"),
+    ],
+    ("spr_cmn_info", 2, 512, 0, "left"): [
         (2, 114, 228, 30, 1, 28, "Unlockables"),
         (322, 2, 160, 30, 1, 28, "Network"),
         (2, 150, 192, 30, 1, 28, "Edit Mode"),
@@ -62,14 +84,14 @@ SHEETS = {
         (266, 74, 214, 34, 1, 28, "Art Gallery"),
         (2, 2, 314, 30, 1, 28, "Kitchen Timer"),
     ],
-    ("spr_cmn_info", 3, 128, 0): [
+    ("spr_cmn_info", 3, 128, 0, "left"): [
         (2, 2, 80, 34, 1, 28, "Play"),
     ],
 }
 
 
-def alpha(text, w, h, top, foot, font, left):
-    """The word's coverage, capitals from top to foot, centred or on the left, in whole 4x4 blocks with the 2 px margin."""
+def alpha(text, w, h, top, foot, font, side):
+    """The word's coverage, capitals from top to foot, centred or on a side, in whole 4x4 blocks with the 2 px margin."""
     W, H = (w + 5) // 4 * 4, (h + 5) // 4 * 4
     cap = -font.getbbox("H", anchor="ls")[1]
     x0, y0, x1, y1 = font.getbbox(text, anchor="ls")
@@ -82,7 +104,7 @@ def alpha(text, w, h, top, foot, font, left):
     im = im.resize((round((x1 - x0) * kx * SS), round((y1 - y0) * ky * SS)), Image.LANCZOS)
     out = Image.new("L", (W * SS, H * SS))
     y = max(0, min(round((foot + y0 * ky) * SS), h * SS - im.height))
-    out.paste(im, (2 * SS + (SS if left else (w * SS - im.width) // 2), 2 * SS + y))
+    out.paste(im, (2 * SS + {"left": SS, "right": (w - 1) * SS - im.width}.get(side, (w * SS - im.width) // 2), 2 * SS + y))
     return np.asarray(out.resize((W, H), Image.BOX), np.float32)
 
 
@@ -94,36 +116,46 @@ def main():
              for c, raw in languages().items()}
     for words, font in langs.values():                   # a letter the font lacks would vanish silently
         absent = bytes(font.getmask("\U0010fffe"))
-        for c in set("".join(words.values())) - {" "}:
+        for c in set("".join(words.values())) - {" ", "/"}:
             assert bytes(font.getmask(c)) != absent, f"not in the font: {c}"
     data, n, show = b"", 0, []
-    for (name, tex, height, ink), places in SHEETS.items():
+    for (name, tex, height, ink, side), places in SHEETS.items():
         for x, y, w, h, top, foot, word in places:
             assert x % 4 == 2 and y % 4 == 2, (name, x, y)
             for lang, (words, font) in langs.items():
                 text = words.get(word)
                 if not text:
                     continue
-                a = alpha(text, w, h, top, foot, font, not ink)
+                one, _, two = text.partition("/")
+                if two:
+                    one, two = (alpha(t, w, 20, top, foot, font, side) for t in (one, two))     # 22 px apart, as the game's
+                    a = np.zeros(((h + 5) // 4 * 4, one.shape[1]), np.float32)
+                    a[:24] = one
+                    a[22:] = np.maximum(a[22:], two[:len(a) - 22])
+                elif h > 40:                         # one line where the game has two: in the middle
+                    a = alpha(one, w, h, 12, 30, font, side)
+                else:
+                    a = alpha(one, w, h, top, foot, font, side)
                 H, W = a.shape
                 px = np.full((H, W, 4), 255, np.float32)
                 px[..., 3] = a
                 b = np.frombuffer(dxt5(px[::-1]), np.uint8).reshape(-1, 16).copy()
-                b[:, 8:12] = 255 if ink else 0       # one colour
+                r, g, l = ink if ink == ORANGE else (ink,) * 3      # one colour
+                b[:, 8:12] = np.frombuffer(struct.pack("<H", r >> 3 << 11 | g >> 2 << 5 | l >> 3) * 2, np.uint8)
                 b[:, 12:16] = 0
                 by = height // 4 - (y - 2) // 4 - H // 4
                 data += struct.pack(">32s5I", f"{lang}:{name}.spr".encode(), tex, (x - 2) // 4, by, W // 4, H // 4) + b.tobytes()
                 n += 1
                 show.append((ink, a, lang))
-    if len(sys.argv) > 3 and sys.argv[2] == "--preview":
+    if "--preview" in sys.argv:
         sheet = Image.new("RGB", (len(langs) * 330, 40 * (len(show) // len(langs) + 4)), (70, 90, 110))
         row, last = 0, -1
         for ink, a, lang in show:
             c = list(langs).index(lang)
             row, last = row + (c <= last), c
             m = Image.fromarray(a.astype(np.uint8))
-            sheet.paste((ink,) * 3, (c * 330 + 4, row * 40 + 2), m)
-        sheet.save(sys.argv[3])
+            sheet.paste(ink if ink == ORANGE else (ink,) * 3, (c * 330 + 4, row * 40 + 2), m)
+        sheet.save(sys.argv[-1])
     out = ROOT / "lang" / "buttons.bin"
     out.write_bytes(b"TBFR" + struct.pack(">I", len(data)) + zlib.compress(data, 9))
     print(f"{out}: {n} words, {out.stat().st_size} bytes ({len(data)} unpacked)")

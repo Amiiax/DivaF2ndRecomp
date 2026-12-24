@@ -2417,3 +2417,13 @@ button.Kitchen Timer	Hẹn giờ
 button.Play	Chơi
 button.Options	Tùy chọn
 button.Records	Kỷ lục
+button.Edit Play	Chơi Edit
+button.Tutorial	Hướng dẫn
+button.SORT	SẮP XẾP
+button.High Score:	Kỷ lục:
+button.Times Cleared:	Đã qua:
+button.CLEAR GRADE	XẾP HẠNG
+button.HIGH SCORE	KỶ LỤC
+button.BUTTON SOUNDS	TIẾNG/NÚT
+button.RHYTHM GAME ITEMS	VẬT PHẨM/TRONG GAME
+button.BONUS EVENT	CẢNH/THƯỞNG

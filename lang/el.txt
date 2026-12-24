@@ -2417,3 +2417,13 @@ button.Kitchen Timer	Χρονόμετρο
 button.Play	Παίξε
 button.Options	Ρυθμίσεις
 button.Records	Ρεκόρ
+button.Edit Play	Παίξε Edit
+button.Tutorial	Εκμάθηση
+button.SORT	ΣΕΙΡΑ
+button.High Score:	Ρεκόρ:
+button.Times Cleared:	Επιτυχίες:
+button.CLEAR GRADE	ΒΑΘΜΟΣ
+button.HIGH SCORE	ΡΕΚΟΡ
+button.BUTTON SOUNDS	ΗΧΟΙ/ΚΟΥΜΠΙΩΝ
+button.RHYTHM GAME ITEMS	ΑΝΤΙΚΕΙΜΕΝΑ/ΠΑΙΧΝΙΔΙΟΥ
+button.BONUS EVENT	ΣΚΗΝΗ/ΜΠΟΝΟΥΣ

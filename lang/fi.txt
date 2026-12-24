@@ -2416,3 +2416,13 @@ button.Kitchen Timer	Munakello
 button.Play	Pelaa
 button.Options	Asetukset
 button.Records	Ennätykset
+button.Edit Play	Pelaa Editejä
+button.Tutorial	Opastus
+button.SORT	LAJIT.
+button.High Score:	Ennätys:
+button.Times Cleared:	Läpäisyt:
+button.CLEAR GRADE	ARVOSANA
+button.HIGH SCORE	ENNÄTYS
+button.BUTTON SOUNDS	NAPPIEN/ÄÄNET
+button.RHYTHM GAME ITEMS	PELI-/ESINEET
+button.BONUS EVENT	BONUS-/KOHTAUS

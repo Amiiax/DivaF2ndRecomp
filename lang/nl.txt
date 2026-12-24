@@ -2415,3 +2415,13 @@ button.Alarm Clock	Wekker
 button.Art Gallery	Galerie
 button.Kitchen Timer	Kookwekker
 button.Play	Spelen
+button.Edit Play	Edits spelen
+button.Tutorial	Tutorial
+button.SORT	SORT.
+button.High Score:	Record:
+button.Times Cleared:	Gehaald:
+button.CLEAR GRADE	RANG
+button.HIGH SCORE	RECORD
+button.BUTTON SOUNDS	KNOP-/GELUID
+button.RHYTHM GAME ITEMS	SPEL-/ITEMS
+button.BONUS EVENT	BONUS-/SCÈNE

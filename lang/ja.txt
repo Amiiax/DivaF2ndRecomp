@@ -2413,3 +2413,13 @@ button.Alarm Clock	目覚まし時計
 button.Art Gallery	ギャラリー
 button.Kitchen Timer	キッチンタイマー
 button.Play	プレイ
+button.Edit Play	エディット
+button.Tutorial	チュートリアル
+button.SORT	ソート
+button.High Score:	ハイスコア:
+button.Times Cleared:	クリア回数:
+button.CLEAR GRADE	クリアランク
+button.HIGH SCORE	ハイスコア
+button.BUTTON SOUNDS	ボタン音
+button.RHYTHM GAME ITEMS	リズムゲーム/アイテム
+button.BONUS EVENT	追加演出

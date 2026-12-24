@@ -2417,3 +2417,13 @@ button.Kitchen Timer	Таймер
 button.Play	Грати
 button.Options	Параметри
 button.Records	Рекорди
+button.Edit Play	Гра з Editами
+button.Tutorial	Навчання
+button.SORT	СОРТ.
+button.High Score:	Рекорд:
+button.Times Cleared:	Пройдено:
+button.CLEAR GRADE	РАНГ
+button.HIGH SCORE	РЕКОРД
+button.BUTTON SOUNDS	ЗВУКИ/КНОПОК
+button.RHYTHM GAME ITEMS	ІГРОВІ/ПРЕДМЕТИ
+button.BONUS EVENT	БОНУСНА/СЦЕНА

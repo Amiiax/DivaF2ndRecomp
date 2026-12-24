@@ -2417,3 +2417,13 @@ button.Kitchen Timer	Minutka
 button.Play	Hrát
 button.Options	Možnosti
 button.Records	Rekordy
+button.Edit Play	Hrát Edity
+button.Tutorial	Výuka
+button.SORT	ŘADIT
+button.High Score:	Rekord:
+button.Times Cleared:	Zvládnuto:
+button.CLEAR GRADE	ZNÁMKA
+button.HIGH SCORE	REKORD
+button.BUTTON SOUNDS	ZVUKY/TLAČÍTEK
+button.RHYTHM GAME ITEMS	HERNÍ/PŘEDMĚTY
+button.BONUS EVENT	BONUSOVÁ/SCÉNA

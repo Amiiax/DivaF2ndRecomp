@@ -2417,3 +2417,13 @@ button.Kitchen Timer	Minutnik
 button.Play	Graj
 button.Options	Opcje
 button.Records	Rekordy
+button.Edit Play	Gra w Edity
+button.Tutorial	Samouczek
+button.SORT	SORTUJ
+button.High Score:	Rekord:
+button.Times Cleared:	Ukończono:
+button.CLEAR GRADE	OCENA
+button.HIGH SCORE	REKORD
+button.BUTTON SOUNDS	DŹWIĘKI/PRZYC.
+button.RHYTHM GAME ITEMS	PRZEDMIOTY/W GRZE
+button.BONUS EVENT	SCENA/BONUS

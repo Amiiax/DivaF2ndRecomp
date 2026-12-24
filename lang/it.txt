@@ -2789,3 +2789,13 @@ button.Alarm Clock	Sveglia
 button.Art Gallery	Galleria d'arte
 button.Kitchen Timer	Timer da cucina
 button.Play	Gioca
+button.Edit Play	Gioca Edit
+button.Tutorial	Tutorial
+button.SORT	ORDINA
+button.High Score:	Record:
+button.Times Cleared:	Completata:
+button.CLEAR GRADE	VOTO
+button.HIGH SCORE	RECORD
+button.BUTTON SOUNDS	SUONI/TASTI
+button.RHYTHM GAME ITEMS	OGGETTI/DI GIOCO
+button.BONUS EVENT	SCENA/BONUS

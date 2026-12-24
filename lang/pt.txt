@@ -2751,3 +2751,13 @@ button.Alarm Clock	Despertador
 button.Art Gallery	Galeria de arte
 button.Kitchen Timer	Timer de cozinha
 button.Play	Jogar
+button.Edit Play	Jogar Edits
+button.Tutorial	Tutorial
+button.SORT	ORDEM
+button.High Score:	Recorde:
+button.Times Cleared:	Concluída:
+button.CLEAR GRADE	NOTA
+button.HIGH SCORE	RECORDE
+button.BUTTON SOUNDS	SOM DOS/BOTÕES
+button.RHYTHM GAME ITEMS	ITENS/DE JOGO
+button.BONUS EVENT	CENA/BÔNUS

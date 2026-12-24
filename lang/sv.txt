@@ -2416,3 +2416,13 @@ button.Kitchen Timer	Äggklocka
 button.Play	Spela
 button.Options	Alternativ
 button.Records	Rekord
+button.Edit Play	Spela Edits
+button.Tutorial	Guide
+button.SORT	SORT.
+button.High Score:	Rekord:
+button.Times Cleared:	Avklarad:
+button.CLEAR GRADE	BETYG
+button.HIGH SCORE	REKORD
+button.BUTTON SOUNDS	KNAPP-/LJUD
+button.RHYTHM GAME ITEMS	SPEL-/PRYLAR
+button.BONUS EVENT	BONUS-/SCEN

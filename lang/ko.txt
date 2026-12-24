@@ -2417,3 +2417,13 @@ button.Kitchen Timer	타이머
 button.Play	플레이
 button.Options	옵션
 button.Records	기록
+button.Edit Play	에디트 플레이
+button.Tutorial	튜토리얼
+button.SORT	정렬
+button.High Score:	최고 기록:
+button.Times Cleared:	클리어 횟수:
+button.CLEAR GRADE	클리어 등급
+button.HIGH SCORE	최고 기록
+button.BUTTON SOUNDS	버튼음
+button.RHYTHM GAME ITEMS	리듬 게임/아이템
+button.BONUS EVENT	추가/연출

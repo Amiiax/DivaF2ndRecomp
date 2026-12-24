@@ -2417,3 +2417,13 @@ button.Kitchen Timer	Cronometru
 button.Play	Joacă
 button.Options	Opțiuni
 button.Records	Recorduri
+button.Edit Play	Joacă Edituri
+button.Tutorial	Tutorial
+button.SORT	SORT.
+button.High Score:	Record:
+button.Times Cleared:	Terminată:
+button.CLEAR GRADE	CALIFICATIV
+button.HIGH SCORE	RECORD
+button.BUTTON SOUNDS	SUNET/BUTOANE
+button.RHYTHM GAME ITEMS	OBIECTE/DE JOC
+button.BONUS EVENT	SCENĂ/BONUS

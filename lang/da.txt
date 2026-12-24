@@ -2416,3 +2416,13 @@ button.Kitchen Timer	Æggeur
 button.Play	Spil
 button.Options	Valg
 button.Records	Rekorder
+button.Edit Play	Spil Edits
+button.Tutorial	Intro
+button.SORT	SORTER
+button.High Score:	Rekord:
+button.Times Cleared:	Klaret:
+button.CLEAR GRADE	KARAKTER
+button.HIGH SCORE	REKORD
+button.BUTTON SOUNDS	KNAP-/LYDE
+button.RHYTHM GAME ITEMS	SPIL-/TING
+button.BONUS EVENT	BONUS-/SCENE

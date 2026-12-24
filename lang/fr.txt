@@ -3552,3 +3552,13 @@ button.Alarm Clock	Réveil
 button.Art Gallery	Galerie d'art
 button.Kitchen Timer	Minuteur
 button.Play	Jouer
+button.Edit Play	Jouer un Edit
+button.Tutorial	Tutoriel
+button.SORT	TRIER
+button.High Score:	Record :
+button.Times Cleared:	Réussites :
+button.CLEAR GRADE	MENTION
+button.HIGH SCORE	RECORD
+button.BUTTON SOUNDS	SON DES/BOUTONS
+button.RHYTHM GAME ITEMS	OBJETS/DE JEU
+button.BONUS EVENT	SCÈNE/BONUS

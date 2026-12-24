@@ -2415,3 +2415,13 @@ button.Alarm Clock	Будильник
 button.Art Gallery	Галерея
 button.Kitchen Timer	Таймер
 button.Play	Играть
+button.Edit Play	Игра в Edit
+button.Tutorial	Обучение
+button.SORT	СОРТ.
+button.High Score:	Рекорд:
+button.Times Cleared:	Пройдено:
+button.CLEAR GRADE	РАНГ
+button.HIGH SCORE	РЕКОРД
+button.BUTTON SOUNDS	ЗВУКИ/КНОПОК
+button.RHYTHM GAME ITEMS	ИГРОВЫЕ/ПРЕДМЕТЫ
+button.BONUS EVENT	БОНУС-/СЦЕНА

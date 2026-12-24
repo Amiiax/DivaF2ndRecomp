@@ -2416,3 +2416,13 @@ button.Kitchen Timer	Timer dapur
 button.Play	Main
 button.Options	Opsi
 button.Records	Rekor
+button.Edit Play	Main Edit
+button.Tutorial	Tutorial
+button.SORT	URUT
+button.High Score:	Rekor:
+button.Times Cleared:	Lulus:
+button.CLEAR GRADE	PERINGKAT
+button.HIGH SCORE	REKOR
+button.BUTTON SOUNDS	SUARA/TOMBOL
+button.RHYTHM GAME ITEMS	ITEM/PERMAINAN
+button.BONUS EVENT	ADEGAN/BONUS

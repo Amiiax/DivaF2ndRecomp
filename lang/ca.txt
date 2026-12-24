@@ -2416,3 +2416,13 @@ button.Kitchen Timer	Temporitzador
 button.Play	Juga
 button.Options	Opcions
 button.Records	Rècords
+button.Edit Play	Juga Edits
+button.Tutorial	Tutorial
+button.SORT	ORDRE
+button.High Score:	Rècord:
+button.Times Cleared:	Superada:
+button.CLEAR GRADE	NOTA
+button.HIGH SCORE	RÈCORD
+button.BUTTON SOUNDS	SO DELS/BOTONS
+button.RHYTHM GAME ITEMS	OBJECTES/DE JOC
+button.BONUS EVENT	ESCENA/EXTRA

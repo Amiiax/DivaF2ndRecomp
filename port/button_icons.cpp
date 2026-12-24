@@ -78,6 +78,23 @@ bool load_atlas(void)
     return true;
 }
 
+/* A DXT5 picture holds words too, which a language may have changed: it is known
+ * by the blocks under its first symbol only (FNV-1a; tools/make_button_icons.py). */
+const ButtonIconTexture* find_dxt5(const uint8_t* p, uint32_t pitch, uint32_t w, uint32_t h)
+{
+    char k[48], size[24]; snprintf(size, sizeof size, "_%ux%u_77", w, h);
+    for (const ButtonIconTexture& t : kIconTextures) {
+        if (!strstr(t.key, size)) continue;
+        const ButtonIconSpot& s = t.spots[0];
+        uint32_t f = 2166136261u;
+        for (uint32_t y = (h - s.y - s.h) / 4; y <= (h - 1 - s.y) / 4; y++)
+            for (uint32_t x = s.x / 4 * 16; x < ((s.x + s.w - 1u) / 4 + 1) * 16; x++) f = (f ^ p[(size_t)y * pitch + x]) * 16777619u;
+        snprintf(k, sizeof k, "%08x%s", f, size);
+        if (!strcmp(t.key, k)) return &t;
+    }
+    return nullptr;
+}
+
 const ButtonIconTexture* find(const char* key)
 {
     for (const ButtonIconTexture& t : kIconTextures)
@@ -339,7 +356,7 @@ void bc3_encode(const uint8_t* in, size_t stride, uint8_t* b)
 void patch(const char* key, uint8_t* p, uint32_t pitch, uint32_t w, uint32_t h, uint32_t dxgi)
 {
     if (!s_xbox || (dxgi != 28 && dxgi != 77)) return;
-    const ButtonIconTexture* t = find(key);
+    const ButtonIconTexture* t = dxgi == 77 ? find_dxt5(p, pitch, w, h) : find(key);
     if (!t || !load_atlas()) return;
     if (dxgi == 77) {   /* painted unpacked; only the blocks that changed are packed again */
         const size_t row = (size_t)w * 4;
@@ -347,7 +364,7 @@ void patch(const char* key, uint8_t* p, uint32_t pitch, uint32_t w, uint32_t h, 
         for (uint32_t y = 0; y + 4 <= h; y += 4)
             for (uint32_t x = 0; x + 4 <= w; x += 4) bc3_decode(p + (size_t)(y / 4) * pitch + x * 4, &px[y * row + x * 4], row);
         was = px;
-        patch(key, px.data(), (uint32_t)row, w, h, 28);
+        patch(t->key, px.data(), (uint32_t)row, w, h, 28);
         for (uint32_t y = 0; y + 4 <= h; y += 4)
             for (uint32_t x = 0; x + 4 <= w; x += 4) {
                 const size_t at = y * row + x * 4;

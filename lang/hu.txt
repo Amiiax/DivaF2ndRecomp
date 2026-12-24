@@ -2417,3 +2417,13 @@ button.Kitchen Timer	Konyhai óra
 button.Play	Játék
 button.Options	Opciók
 button.Records	Rekordok
+button.Edit Play	Edit-játék
+button.Tutorial	Oktató
+button.SORT	RENDEZ
+button.High Score:	Rekord:
+button.Times Cleared:	Teljesítve:
+button.CLEAR GRADE	ÉRTÉKELÉS
+button.HIGH SCORE	REKORD
+button.BUTTON SOUNDS	GOMB-/HANGOK
+button.RHYTHM GAME ITEMS	JÁTÉK-/TÁRGYAK
+button.BONUS EVENT	BÓNUSZ-/JELENET

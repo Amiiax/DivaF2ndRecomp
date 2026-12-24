@@ -2417,3 +2417,13 @@ button.Kitchen Timer	Mutfak saati
 button.Play	Oyna
 button.Options	Ayarlar
 button.Records	Rekorlar
+button.Edit Play	Edit oyna
+button.Tutorial	Eğitim
+button.SORT	SIRALA
+button.High Score:	Rekor:
+button.Times Cleared:	Geçildi:
+button.CLEAR GRADE	DERECE
+button.HIGH SCORE	REKOR
+button.BUTTON SOUNDS	TUŞ/SESLERİ
+button.RHYTHM GAME ITEMS	OYUN/EŞYALARI
+button.BONUS EVENT	BONUS/SAHNE
