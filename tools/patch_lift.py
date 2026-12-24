@@ -34,6 +34,10 @@ HOOKS = [
     "func_00028B50",  # live shows: the audience's beat (options menu)
     "func_0034F628",  # raw pad read: on the DIVA Room's 30 Hz frames only
     "func_000422AC",  # frame count, for the DIVA Room's countdown only
+    "func_0034D308",  # held buttons: repeat delays count 30 fps frames
+    "func_001C8750",  # Edit mode's timeline under the stick, at 30 Hz
+    "func_001E91F0",  # Edit mode's pair of values under the stick, at 30 Hz
+    "func_00181528",  # Edit mode's camera under the stick, at 30 Hz
     "func_00119280",  # DIVA Room touch mode: the hand's step, scaled to the rate
 ]
 

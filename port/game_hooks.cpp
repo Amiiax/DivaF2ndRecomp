@@ -892,6 +892,36 @@ void func_000422AC(ppu_context* ctx)
     if (!ctx->gpr[3]) last = beat;
 }
 
+/* Held buttons and sticks (0x34D308, r5 = the step): the delay before the
+ * repeat, its interval and the double press window count game frames at 30
+ * fps, so above that lists and Edit mode's timeline scrolled 2x fast. The
+ * step is 1 on one frame in fps/30, 0 on the others. */
+void func_0034D308_lifted(ppu_context* ctx);
+void func_0034D308(ppu_context* ctx)
+{
+    const int div = s_fps_now / 30;
+    if (div >= 2 && s_frames % (unsigned)div != 0) ctx->gpr[5] = 0;
+    func_0034D308_lifted(ctx);
+}
+
+/* Edit mode's own stick controls: a fixed step at each call, one call a
+ * frame, so 2x fast at 60 fps. They act on one frame in fps/30; the others
+ * give the last answer again (whether the stick took the frame), which the
+ * callers use to skip the buttons. */
+static void edit_stick(ppu_context* ctx, void (*step)(ppu_context*), uint64_t* answer)
+{
+    const int div = s_fps_now / 30;
+    if (div >= 2 && s_frames % (unsigned)div != 0) { ctx->gpr[3] = *answer; return; }
+    step(ctx);
+    *answer = ctx->gpr[3];
+}
+void func_001C8750_lifted(ppu_context* ctx);   /* the timeline: 1 or 3 frames; 1 = stick at rest */
+void func_001C8750(ppu_context* ctx) { static uint64_t a = 1; edit_stick(ctx, func_001C8750_lifted, &a); }
+void func_001E91F0_lifted(ppu_context* ctx);   /* a pair of values; 0 = stick at rest */
+void func_001E91F0(ppu_context* ctx) { static uint64_t a = 0; edit_stick(ctx, func_001E91F0_lifted, &a); }
+void func_00181528_lifted(ppu_context* ctx);   /* the camera; 0 = stick at rest */
+void func_00181528(ppu_context* ctx) { static uint64_t a = 0; edit_stick(ctx, func_00181528_lifted, &a); }
+
 static void diva_frame_rate_tick(void)
 {
     s_frames++;
