@@ -2408,7 +2408,7 @@ cstm_skin.26.name	Pierretta (Zirkus)
 35000005	Charakterposition
 35000006	Animation 1P
 35000007	Items 1P
-35000008	Gesichtsausdruck 1P
+35000008	Mimik 1P
 35000009	Gesichtseffekt 1P
 35000010	Linke Hand 1P
 35000011	Rechte Hand 1P
@@ -2421,7 +2421,7 @@ cstm_skin.26.name	Pierretta (Zirkus)
 35000019	Charakterposition
 35000020	Animation 2P
 35000021	Items 2P
-35000022	Gesichtsausdruck 2P
+35000022	Mimik 2P
 35000023	Gesichtseffekt 2P
 35000024	Linke Hand 2P
 35000025	Rechte Hand 2P
@@ -2434,7 +2434,7 @@ cstm_skin.26.name	Pierretta (Zirkus)
 35000033	Charakterposition
 35000034	Animation 3P
 35000035	Items 3P
-35000036	Gesichtsausdruck 3P
+35000036	Mimik 3P
 35000037	Gesichtseffekt 3P
 35000038	Linke Hand 3P
 35000039	Rechte Hand 3P
@@ -2458,7 +2458,7 @@ cstm_skin.26.name	Pierretta (Zirkus)
 36000006	Öffnen/Schließen
 36000007	Blinzeln
 36000011	Richtung
-36000012	Kreis des Charakters
+36000012	Charakterkreis
 36000013	Schlüssel ändern
 36000014	Schlüssel löschen
 36000015	Schlüssel hinzufügen
@@ -2598,9 +2598,9 @@ cstm_skin.26.name	Pierretta (Zirkus)
 36000250	Ausblenden  Türkis
 36000251	Ausblenden  Orange
 36000252	Ausblenden  Violett
-36000254	Startposition der Wiedergabe
-36000255	Startposition der Wiedergabe
-36000256	Position des Effekts
+36000254	Startposition
+36000255	Startposition
+36000256	Effektposition
 36000302	Mitte-rechts
 36000303	Mitte-links
 36000306	Vorne Mitte

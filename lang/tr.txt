@@ -40,21 +40,21 @@ letters	ĞğİıŞş
 200004	: Hareket   : Tamam   : Geri
 200005	: Hareket   : Döndür   : Zoom   : Dönüşü sıfırla   : Tamam
 200006	: Hareket   : Döndür   : Döndür/Zoom   : Dönüşü sıfırla   : Tamam
-200007	: Yardım   : Hareket   : Zorluk   : Sayfa   : Ön dinleme   : Sırala   : Tamam   : Geri   
+200007	: Yardım   : Hareket   : Zorluk   : Sayfa   : Önizleme   : Sırala   : Tamam   : Geri   
 200008	: Hareket   : Zorluk   : Tamam   : Geri
 200009	: Hareket   : Tamam   : Geri
 200010	: Tamam   : Geri
 200011	: Hareket   : Tamam   : Kapat
 200012	: Hareket   : Tamam   : Geri
-200013	: Hareket   : Değiştir   : Ön dinleme   : Kapat
+200013	: Hareket   : Değiştir   : Önizleme   : Kapat
 200014	: Hareket   : Tamam   : Kapat
 200015	: Hareket   : Tamam
 200016	: Kapat
 200017	: Yardım   : Hareket   : Sekme   : Sayfa   : Tamam   : Geri
 200018	: Hareket   : Favori   : Tamam   : Geri
 200019	: Hareket   : Favori   : Tamam   : Geri
-200020	: Ses kaynağını düzenle   : Sekme   : Hareket   : Sayfa   : Ön dinleme   : Tamam   : Geri
-200021	: Ses kaynağını düzenle   : Sekme   : Hareket   : Sayfa   : Ön dinleme   : Tamam   : Geri
+200020	: Ses kaynağını düzenle   : Sekme   : Hareket   : Sayfa   : Önizleme   : Tamam   : Geri
+200021	: Ses kaynağını düzenle   : Sekme   : Hareket   : Sayfa   : Önizleme   : Tamam   : Geri
 200022	: Hareket   : Tamam   : Geri
 200023	: Hareket   : Sayfa   : Tamam   : Geri
 200024	: Hareket   : Sayfa   : Tamam   : Geri
@@ -68,7 +68,7 @@ letters	ĞğİıŞş
 200032	Kaydediliyor... Lütfen bekle.
 200033	: Hareket   : Tamam   : Geri
 200034	: Hareket   : Parça türü   : Sayfa   : Tamam   : Geri
-200035	: Yardım   : Sekme   : Hareket   : Sayfa   : Ön dinleme   : Tamam   : Geri
+200035	: Yardım   : Sekme   : Hareket   : Sayfa   : Önizleme   : Tamam   : Geri
 200036	: Yardım   : İşaret modu   : Tamam   : Geri
 200037	: Yardım   : Hareket   : Zoom   : Tamam   : Geri
 200038	: Duraklat   : Yardım   : Zoom   : Çerçeveyi göster   : Sözler aç/kapat
@@ -90,9 +90,9 @@ letters	ĞğİıŞş
 200054	: Yardım   : Ayarlar   : Ana ekran   : Çizgiler aç/kapat   : Hızlı hareket   : Taşı   : Seç   : Zoom   : Klibi izle   : Düzenleme menüsü   : Tamam
 200055	: Yardım   : Ayarlar   : Ana ekran   : Çizgiler aç/kapat   : Hızlı hareket   : Taşı   : Seç   : Zoom   : Klibi izle   : Düzenleme menüsü
 200056	: Hareket   : Tamam   : Geri
-200057	: Sekme   : Hareket   : Sayfa   : Ön dinleme   : Tamam   : Geri
-200058	: Yardım   : Hareket   : BPM/Ölçü   : Ön dinleme   : Metronom   : Tamam   : Geri
-200059	: Ön dinleme   : BPM ölç   : Geri
+200057	: Sekme   : Hareket   : Sayfa   : Önizleme   : Tamam   : Geri
+200058	: Yardım   : Hareket   : BPM/Ölçü   : Önizleme   : Metronom   : Tamam   : Geri
+200059	: Önizleme   : BPM ölç   : Geri
 200060	: Hareket   : Tamam   : Geri
 200061	: Hareket   : Tamam   : Geri
 200062	: Ayarla   : Tamam/Klavye   : Geri
@@ -103,42 +103,42 @@ letters	ĞğİıŞş
 200067	: Hareket   : Kategori   : Palete ekle   : Sayfa   : Tamam   : Geri
 200068	: Hareket   : Kategori   : Paleti düzenle   : Sayfa   : Tamam   : Geri
 200069	: Yardım   : Hareket   : Ayarla   : Görünümü taşı   : Karakteri taşı   : Tamam/Klavye   : Geri
-200070	: Yardım   : Hareket   : Kategori   : Görünümü taşı   : Zoom   : Ön dinleme   : Palete ekle   : Sayfa   : Tamam   : Geri
-200071	: Yardım   : Hareket   : Kategori   : Görünümü taşı   : Zoom   : Ön dinleme   : Paleti düzenle   : Sayfa   : Tamam   : Geri
-200072	: Hareket   : Ayarla   : Geçişler kapalı   : Görünümü taşı   : Zoom   : Ön dinleme   : Tamam/Klavye   : Geri
-200073	: Hareket   : Kategori   : Görünümü taşı   : Zoom   : Ön dinleme   : Sayfa   : Tamam   : Geri
+200070	: Yardım   : Hareket   : Kategori   : Görünümü taşı   : Zoom   : Önizleme   : Palete ekle   : Sayfa   : Tamam   : Geri
+200071	: Yardım   : Hareket   : Kategori   : Görünümü taşı   : Zoom   : Önizleme   : Paleti düzenle   : Sayfa   : Tamam   : Geri
+200072	: Hareket   : Ayarla   : Geçişler kapalı   : Görünümü taşı   : Zoom   : Önizleme   : Tamam/Klavye   : Geri
+200073	: Hareket   : Kategori   : Görünümü taşı   : Zoom   : Önizleme   : Sayfa   : Tamam   : Geri
 200074	: Hareket   : Kategori   : Palete ekle   : Sayfa   : Tamam   : Geri
 200075	: Hareket   : Kategori   : Paleti düzenle   : Sayfa   : Tamam   : Geri
-200076	: Hareket   : Ayarla   : Geçişler kapalı   : Ön dinleme   : Tamam/Klavye   : Geri
+200076	: Hareket   : Ayarla   : Geçişler kapalı   : Önizleme   : Tamam/Klavye   : Geri
 200077	: Seç   : Sayfa   : Tamam   : Geri
 200078	: Hareket   : Kategori   : Palete ekle   : Sayfa   : Tamam   : Geri
 200079	: Hareket   : Kategori   : Paleti düzenle   : Sayfa   : Tamam   : Geri
-200080	: Ayarla   : Geçişler kapalı   : Ön dinleme   : Tamam/Klavye   : Geri
-200081	: Hareket   : Ayarla   : Geçişler kapalı   : Ön dinleme   : Tamam/Klavye   : Geri
+200080	: Ayarla   : Geçişler kapalı   : Önizleme   : Tamam/Klavye   : Geri
+200081	: Hareket   : Ayarla   : Geçişler kapalı   : Önizleme   : Tamam/Klavye   : Geri
 200082	: Hareket   : Kategori   : Görünümü taşı   : Zoom   : Palete ekle   : Sayfa   : Tamam   : Geri
 200083	: Hareket   : Kategori   : Görünümü taşı   : Zoom   : Paleti düzenle   : Sayfa   : Tamam   : Geri
-200084	: Hareket   : Ayarla   : Geçişler kapalı   : Görünümü taşı   : Zoom   : Ön dinleme   : Tamam/Klavye   : Geri
+200084	: Hareket   : Ayarla   : Geçişler kapalı   : Görünümü taşı   : Zoom   : Önizleme   : Tamam/Klavye   : Geri
 200085	: Hareket   : Kategori   : Palete ekle   : Sayfa   : Tamam   : Geri
 200086	: Hareket   : Kategori   : Paleti düzenle   : Sayfa   : Tamam   : Geri
-200087	: Hareket   : Ayarla   : Geçişler kapalı   : Ön dinleme   : Tamam/Klavye   : Geri
+200087	: Hareket   : Ayarla   : Geçişler kapalı   : Önizleme   : Tamam/Klavye   : Geri
 200088	: Hareket   : Kategori   : Sayfa   : Tamam   : Geri
-200089	: Hareket   : Ön dinleme   : Sayfa   : Tamam   : Geri
-200090	: Hareket   : Kategori   : Ön dinleme   : Palete ekle   : Sayfa   : Tamam   : Geri
-200091	: Hareket   : Kategori   : Ön dinleme   : Paleti düzenle   : Sayfa   : Tamam   : Geri
-200092	: Yardım   : Hareket   : Ayarla   /: Kamerayı taşı   +/: Kamera ve odak   +/: Odağı taşı   : Ön dinleme   : Tamam/Klavye   : Geri
+200089	: Hareket   : Önizleme   : Sayfa   : Tamam   : Geri
+200090	: Hareket   : Kategori   : Önizleme   : Palete ekle   : Sayfa   : Tamam   : Geri
+200091	: Hareket   : Kategori   : Önizleme   : Paleti düzenle   : Sayfa   : Tamam   : Geri
+200092	: Yardım   : Hareket   : Ayarla   /: Kamerayı taşı   +/: Kamera ve odak   +/: Odağı taşı   : Önizleme   : Tamam/Klavye   : Geri
 200093	: Hareket   : Ayarla   : Tamam   : Geri
 200094	: Ayarla   : Sıfırla   : Deseni değiştir   : Tamam   : Geri
-200095	: Hareket   : Kategori   : Ön dinleme   : Palete ekle   : Sayfa   : Tamam   : Geri
-200096	: Hareket   : Kategori   : Ön dinleme   : Paleti düzenle   : Sayfa   : Tamam   : Geri
-200097	: Hareket   : Ayarla   : Ön dinleme   : Tamam/Klavye   : Geri
-200098	: Hareket   : Kategori   : Ön dinleme   : Palete ekle   : Sayfa   : Tamam   : Geri
-200099	: Hareket   : Kategori   : Ön dinleme   : Paleti düzenle   : Sayfa   : Tamam   : Geri
-200100	: Hareket   : Ayarla   : Ön dinleme   : Tamam/Klavye   : Geri
+200095	: Hareket   : Kategori   : Önizleme   : Palete ekle   : Sayfa   : Tamam   : Geri
+200096	: Hareket   : Kategori   : Önizleme   : Paleti düzenle   : Sayfa   : Tamam   : Geri
+200097	: Hareket   : Ayarla   : Önizleme   : Tamam/Klavye   : Geri
+200098	: Hareket   : Kategori   : Önizleme   : Palete ekle   : Sayfa   : Tamam   : Geri
+200099	: Hareket   : Kategori   : Önizleme   : Paleti düzenle   : Sayfa   : Tamam   : Geri
+200100	: Hareket   : Ayarla   : Önizleme   : Tamam/Klavye   : Geri
 200101	: Hareket   : Sayfa   : Tamam   : Geri
 200102	: Hareket   : Tamam   : Geri
 200103	: Hareket   : Tamam   : Geri
 200104	: Hareket   : Tamam   : Geri
-200105	: Hareket   : Ayarla   : Ön dinleme   : Metronom   : Tamam/Klavye   : Geri
+200105	: Hareket   : Ayarla   : Önizleme   : Metronom   : Tamam/Klavye   : Geri
 200106	: Hareket   : Ayarla   : Tamam   : Geri
 200107	: Yardım   : Hareket   : Tamam   : Geri
 200108	: Hareket   : Tamam   : Geri
@@ -164,9 +164,9 @@ letters	ĞğİıŞş
 200128	: Hareket   : Ayarla   : Sayfa   : Tamam   : Kapat
 200129	: Hareket   : Tamam   : Geri
 200130	: Çık   : Konumu sıfırla
-200131	: Hareket   : Sayfa   : Ön dinleme   /: Kamerayı taşı   : Tamam   : Geri
-200132	: Hareket   : Ön dinleme   : Metronom   : Tamam   : Geri
-200133	: Hareket   : Ön dinleme   : Metronom   : Tamam   : Geri
+200131	: Hareket   : Sayfa   : Önizleme   /: Kamerayı taşı   : Tamam   : Geri
+200132	: Hareket   : Önizleme   : Metronom   : Tamam   : Geri
+200133	: Hareket   : Önizleme   : Metronom   : Tamam   : Geri
 200134	: Geri
 200135	: Tamam   : Geri
 200136	: Yardım   : Sayfa   : Hareket   : Tamam   : Geri
@@ -176,7 +176,7 @@ letters	ĞğİıŞş
 200140	: Hareket   : Sayfa   : Sıralama: göster/gizle   : Yenile   : Tamam   : Geri
 200141	: Hareket   : Haftalık/Toplam   : Sayfa   : Tamam   : Geri
 200142	: Hareket   : Tamam   : Geri
-200143	: Hareket   : Ses   : Ön dinleme   : Varsayılan   : Geri
+200143	: Hareket   : Ses   : Önizleme   : Varsayılan   : Geri
 200144	: Hareket   : Değiştir   : Varsayılan   : Geri
 200145	: Hareket   : Varsayılan   : Tamam   : Geri
 200146	: Kapat   : Devam   : Geri
@@ -187,7 +187,7 @@ letters	ĞğİıŞş
 200151	: Hareket   : Tamam   : Geri
 200152	: Geri
 200153	: Saati değiştir   : Tamam   : Geri
-200154	: Alarm türü   : Hareket   : Sayfa   : Ön dinleme   : Tamam   : Geri
+200154	: Alarm türü   : Hareket   : Sayfa   : Önizleme   : Tamam   : Geri
 200155	: Yardım   : Tümü aç/kapat   : Hareket   : Sayfa   : Seçim menüsü   : İşaretle/kaldır   : Tamam   : Geri
 200156	: Hareket   : Tamam   : Geri
 200157	: Serbest hareket   : Taşı   : Seç   : Zoom   : Yapıştır   : Geri
@@ -205,8 +205,8 @@ letters	ĞğİıŞş
 200169	: Yardım   : Sekme   : Hareket   : Sayfa   : Tamam   : Geri
 200170	: Hareket   : Sayfa   : Tamam   : Geri
 200171	: Hareket   : Sayfa   : Tamam   : Geri
-200172	: Değiştir   : Hareket   : Ön dinleme   : Tamam   : Geri
-200173	: Hareket   : Sayfa   : Ön dinleme   : Tamam   : Geri
+200172	: Değiştir   : Hareket   : Önizleme   : Tamam   : Geri
+200173	: Hareket   : Sayfa   : Önizleme   : Tamam   : Geri
 200174	: Hareket   : Sayfa   : Tamam   : Geri
 200175	: Hareket   : Sayfa   : Tamam   : Geri
 200176	: Hareket   : Tamam   : Geri
@@ -221,13 +221,13 @@ letters	ĞğİıŞş
 200185	: Konumu değiştir   : Hepsini çıkar   : Koy/Değiştir   : Geri
 200186	: Konumu değiştir   : Hepsini çıkar   : Koy/Değiştir   : Geri
 200187	: Konumu değiştir   : Hepsini çıkar   : Koy/Değiştir   : Geri
-200188	: Hareket   : Hızlı hareket   : Ön dinleme   : Tamam   : Geri
+200188	: Hareket   : Hızlı hareket   : Önizleme   : Tamam   : Geri
 200189	: Küçük resim yap   : Küçük resmi sil   : Geri
 200190	: Hareket   : Sayfa   : Tamam   : Geri
 200191	: Yardım   : Sekme   : Hareket   : Sayfa   : Geri
 200192	: Hareket   : Sayfa   : Tamam   : Geri
-200193	: Ses kaynağını düzenle   : Sekme   : Hareket   : Sayfa   : Ön dinleme   : Tamam
-200194	: Ses kaynağını düzenle   : Sekme   : Hareket   : Sayfa   : Ön dinleme   : Tamam
+200193	: Ses kaynağını düzenle   : Sekme   : Hareket   : Sayfa   : Önizleme   : Tamam
+200194	: Ses kaynağını düzenle   : Sekme   : Hareket   : Sayfa   : Önizleme   : Tamam
 200195	: Karakter değiştir   : Hareket   : Ayarla   : Menüyü taşı   : Kapat
 200196	: Menüyü göster   : Karakter değiştir   : Hareket   : Ayarla   : Menüyü taşı   : Kapat
 200197	: Hareket   : Tamam   : Geri
@@ -241,12 +241,12 @@ letters	ĞğİıŞş
 200205	: Hareket   : Sayfa   : Tamam   : Geri
 200206	: Hareket   : Tamam   : Geri
 200207	: Hareket   : Sayfa   : Tamam   : Geri
-300000	: Yardım   : Hareket   : Zorluk   : Sayfa   : Ön dinleme   : Sırala   : Tamam   : Geri
+300000	: Yardım   : Hareket   : Zorluk   : Sayfa   : Önizleme   : Sırala   : Tamam   : Geri
 300001	: Hareket   : Tamam   /: Kapat
 300002	: Yardım   : Hareket   : Sekme   : Sayfa   : Tamam   : Geri
-300003	: Ses kaynağını düzenle   : Sekme   : Hareket   : Sayfa   : Ön dinleme   : Tamam   : Geri
-300004	: Ses kaynağını düzenle   : Sekme   : Hareket   : Sayfa   : Ön dinleme   : Tamam   : Geri
-300005	: Ses kaynağını düzenle   : Sekme   : Hareket   : Sayfa   : Ön dinleme   : Tamam
+300003	: Ses kaynağını düzenle   : Sekme   : Hareket   : Sayfa   : Önizleme   : Tamam   : Geri
+300004	: Ses kaynağını düzenle   : Sekme   : Hareket   : Sayfa   : Önizleme   : Tamam   : Geri
+300005	: Ses kaynağını düzenle   : Sekme   : Hareket   : Sayfa   : Önizleme   : Tamam
 300006	: Ses kaynağını düzenle   : Sekme   : Hareket   : Sayfa   : Ön dinleme  : Tamam
 300007	: Hareket   : Hızlı hareket   : Döndür   : Önizleme   : Tamam   : Geri
 300008	: Hareket   : Hızlı hareket   : Döndür   : Zoom   : Önizleme   : Tamam   : Geri
@@ -259,24 +259,24 @@ letters	ĞğİıŞş
 300015	: Hareket   : Sayfa   : Tamam   : Geri
 300016	: Hareket   : Sayfa   : Geri
 300017	: Yardım   : Sekme   : Hareket   : Sayfa   : Tamam   : Geri
-300018	: Alarm türü   : Hareket   +/: Hızlı hareket   : Ön dinleme   : Tamam   : Geri
+300018	: Alarm türü   : Hareket   +/: Hızlı hareket   : Önizleme   : Tamam   : Geri
 300019	: Yardım   : Tümü aç/kapat   : Hareket   : Sayfa   : Seçim menüsü   : İşaretle/kaldır   : Tamam   : Geri
 300020	: Hareket   : Sayfa   : Geri
 300021	: Yardım   : Hareket   +/: Hızlı hareket   : Tamam   : Geri
 300022	: Hareket   +/: Hızlı hareket   : Tamam   : Geri
-300023	: Değiştir   : Hareket   +/: Hızlı hareket   : Ön dinleme   : Tamam   : Geri
-300024	: Sekme   : Hareket   ＋/: Hızlı hareket   : Ön dinleme   : Tamam   : Geri
+300023	: Değiştir   : Hareket   +/: Hızlı hareket   : Önizleme   : Tamam   : Geri
+300024	: Sekme   : Hareket   ＋/: Hızlı hareket   : Önizleme   : Tamam   : Geri
 300025	: Hareket   +/: Hızlı hareket   : Tamam   : Geri
 300026	: Hareket   +/: Hızlı hareket   : Tamam   : Geri
 300027	: Yardım   : Yardım   : Karakter değiştir   : Fotoğraf çek   : Karakteri taşı   : Döndür/Zoom   : Eksen/Eğim   : Menü   : Konumu sıfırla   : Geri
 300028	: Karakter değiştir   : Hareket   : Menüyü taşı   : Tamam   : Kapat
-300029	: Hareket   : Sayfa   : Ön dinleme   : Tamam   : Geri
-300030	: Sekme   : Hareket   : Sayfa   : Ön dinleme   : Tamam   : Geri
-300031	: Hareket   : Sayfa   : Ön dinleme   /: Kamerayı taşı   : Tamam   : Geri
+300029	: Hareket   : Sayfa   : Önizleme   : Tamam   : Geri
+300030	: Sekme   : Hareket   : Sayfa   : Önizleme   : Tamam   : Geri
+300031	: Hareket   : Sayfa   : Önizleme   /: Kamerayı taşı   : Tamam   : Geri
 300032	: Hareket   : Tamam   : Geri
 300033	: Seç   : Hızlı hareket   : Tamam/Renk   : Geri
 300034	: Yardım   : Hareket   : Ayarla   : Görünümü taşı   : Karakteri taşı   : Tamam/Klavye   : Geri
-300035	: Hareket   : Kategori   : Görünümü taşı   : Zoom   : Ön dinleme   : Sayfa   : Tamam   : Geri
+300035	: Hareket   : Kategori   : Görünümü taşı   : Zoom   : Önizleme   : Sayfa   : Tamam   : Geri
 300036	: Seç   : Sayfa   : Tamam   : Geri
 300037	: Hareket   : Kategori   : Sayfa   : Tamam   : Geri
 300038	: Hareket   : Ayarla   : Tamam   : Geri

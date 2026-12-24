@@ -2323,12 +2323,13 @@ cstm_skin.26.name	Pierretta (circo)
 32000017	Nome dell'oggetto
 32000022	Direzione
 32000023	Orientamento
-32000024	Pos. videocamera   Posizione X
+32000024	Pos. telecamera    Posizione X
 32000025	                  Posizione Y
 32000026	                  Posizione Z
 32000027	Orientamento      Posizione X
 32000028	                  Posizione Y
 32000029	                  Posizione Z
+32000031	Normale
 32000032	Sguardo
 32000035	Posizione dell'animazione
 32000037	Posizioni
@@ -2403,9 +2404,9 @@ cstm_skin.26.name	Pierretta (circo)
 34000079	Stick
 35000000	Segni
 35000002	Mostra modello
-35000003	Mostra personalizzazione
+35000003	Mostra accessori
 35000004	Mostra ombra
-35000005	Posizione personaggio
+35000005	Posizionamento
 35000006	Animazione 1P
 35000007	Oggetti 1P
 35000008	Espressione 1P
@@ -2414,11 +2415,11 @@ cstm_skin.26.name	Pierretta (circo)
 35000011	Mano destra 1P
 35000012	Sguardo 1P
 35000013	Battito ciglia 1P
-35000014	Movimento labbra 1P
+35000014	Labbra 1P
 35000016	Mostra modello
-35000017	Mostra personalizzazione
+35000017	Mostra accessori
 35000018	Mostra ombra
-35000019	Posizione personaggio
+35000019	Posizionamento
 35000020	Animazione 2P
 35000021	Oggetti 2P
 35000022	Espressione 2P
@@ -2427,11 +2428,11 @@ cstm_skin.26.name	Pierretta (circo)
 35000025	Mano destra 2P
 35000026	Sguardo 2P
 35000027	Battito ciglia 2P
-35000028	Movimento labbra 2P
+35000028	Labbra 2P
 35000030	Mostra modello
-35000031	Mostra personalizzazione
+35000031	Mostra accessori
 35000032	Mostra ombra
-35000033	Posizione personaggio
+35000033	Posizionamento
 35000034	Animazione 3P
 35000035	Oggetti 3P
 35000036	Espressione 3P
@@ -2440,12 +2441,12 @@ cstm_skin.26.name	Pierretta (circo)
 35000039	Mano destra 3P
 35000040	Sguardo 3P
 35000041	Battito ciglia 3P
-35000042	Movimento labbra 3P
+35000042	Labbra 3P
 35000052	Battito ciglia
-35000053	Mostra personalizzazione
+35000053	Mostra accessori
 35000055	Sguardo
 35000057	Scegli movimento labbra
-35000058	Posizione personaggio
+35000058	Posizionamento
 35000059	Mostra ombra
 35000060	Effetti viso
 35000061	Mostra modello
@@ -2453,22 +2454,22 @@ cstm_skin.26.name	Pierretta (circo)
 35000101	▲Personaggio
 36000001	Durata transizione
 36000002	Mostra modello
-36000003	Velocità di riproduzione
+36000003	Velocità
 36000004	Posizione iniziale
 36000006	Apri/chiudi
 36000007	Battito ciglia
 36000011	Direzione
-36000012	Cerchio del personaggio
+36000012	Cerchio personaggio
 36000013	Modifica la chiave
 36000014	Elimina la chiave
 36000015	Aggiungi una chiave
 36000016	Scegli la posizione \ndella nuova chiave.
 36000017	Scegli la chiave da modificare.
-36000018	Percorso della videocamera
+36000018	Traiettoria
 36000019	Accelerazione
 36000020	Lineare
 36000021	Curva
-36000022	Inclinazione della videocamera
+36000022	Inclinazione telecamera
 36000023	Copia l'ultima posizione
 36000024	Effetti di scena
 36000025	Reimposta l'angolo
@@ -2567,10 +2568,10 @@ cstm_skin.26.name	Pierretta (circo)
 36000214	Luccichio (occhio des.)
 36000215	Riserva
 36000218	Dimensione
-36000222	Velocità di riproduzione
+36000222	Velocità
 36000223	Imposta il loop
 36000224	Annulla il loop
-36000225	Impossibile aggiungere altro testo.
+36000225	Non c'è più posto per il testo.
 36000226	Posizione e angolo
 36000227	Solo posizione
 36000228	Solo angolo
@@ -2598,9 +2599,9 @@ cstm_skin.26.name	Pierretta (circo)
 36000250	Uscita  Turchese
 36000251	Uscita  Arancione
 36000252	Uscita  Viola
-36000254	Posizione iniziale di riproduzione
-36000255	Posizione iniziale di riproduzione
-36000256	Posizione dell'effetto
+36000254	Posizione iniziale
+36000255	Posizione iniziale
+36000256	Posizione effetto
 36000302	Centro-destra
 36000303	Centro-sinistra
 36000306	Davanti centro
@@ -2656,6 +2657,7 @@ cstm_skin.26.name	Pierretta (circo)
 36000401	Posizione iniziale
 36000402	Posizione finale
 36000403	Copia l'ultima posizione
+36000500	Normale
 36000501	Retrò
 36000502	Istantanea
 36000503	Morbido
@@ -2678,9 +2680,11 @@ cstm_skin.26.name	Pierretta (circo)
 50000512	Direzione dello sguardo
 50000513	Ombre
 50000514	Gruppi di pose
+50000515	Normale
 50000516	Modifica
 50000517	Posa
 50000518	Orientamento
+50000519	Normale
 50000520	Invertita
 50000521	Categoria
 50000523	Inizio riproduzione
@@ -2696,7 +2700,9 @@ cstm_skin.26.name	Pierretta (circo)
 50000550	Davanti
 50000551	Dietro
 50000552	Scuro
+50000553	Normale
 50000554	Chiaro
+50000555	Normale
 50000556	Vintage
 50000557	Istantanea
 50000558	Morbido
@@ -2712,6 +2718,7 @@ cstm_skin.26.name	Pierretta (circo)
 50000569	In basso a sinistra
 50000570	In alto a destra
 50000571	In alto a sinistra
+50001000	Normale
 50001001	Vittoria
 50001002	Cuore
 50001003	Posa caratteristica
@@ -2784,6 +2791,7 @@ cstm_skin.26.name	Pierretta (circo)
 50001071	Virile (in piedi) 2
 50001072	Virile (seduti) 1
 50001073	Virile (seduti) 2
+50001100	Normale
 50001101	Occhi chiusi
 50001102	Determinazione
 50001103	Dolore
@@ -2837,6 +2845,7 @@ cstm_skin.26.name	Pierretta (circo)
 50001153	Lacrime 2
 50001154	Lacrime 3
 50001155	Lacrime 4
+50001200	Normale
 50001206	Sorpresa
 50001207	All'ingiù
 50001208	All'ingiù (lieve)

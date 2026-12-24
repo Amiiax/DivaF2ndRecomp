@@ -1214,6 +1214,7 @@ letters	ĄąĆćĘęŁłńōŚśŹźŻż
 32000028	                Pozycja Y
 32000029	                Pozycja Z
 32000030	Brak
+32000031	Zwykła
 32000032	Wzrok
 32000035	Pozycja animacji
 32000036	Wideo
@@ -1607,6 +1608,7 @@ letters	ĄąĆćĘęŁłńōŚśŹźŻż
 36000401	Ustaw początek
 36000402	Ustaw koniec
 36000403	Kopiuj ostatnią pozycję
+36000500	Zwykła
 36000501	Retro
 36000502	Polaroid
 36000503	Miękki
@@ -1844,9 +1846,11 @@ letters	ĄąĆćĘęŁłńōŚśŹźŻż
 50000512	Kierunek spojrzenia
 50000513	Cienie
 50000514	Grupy póz
+50000515	Zwykła
 50000516	Edytuj
 50000517	Poza
 50000518	Kierunek
+50000519	Zwykła
 50000520	Odbicie
 50000521	Kategoria
 50000522	Animacja
@@ -1866,7 +1870,9 @@ letters	ĄąĆćĘęŁłńōŚśŹźŻż
 50000550	Przód
 50000551	Tył
 50000552	Ciemny
+50000553	Zwykła
 50000554	Jasny
+50000555	Zwykła
 50000556	Retro
 50000557	Polaroid
 50000558	Miękki
@@ -1883,6 +1889,7 @@ letters	ĄąĆćĘęŁłńōŚśŹźŻż
 50000569	Lewy dolny róg
 50000570	Prawy górny róg
 50000571	Lewy górny róg
+50001000	Zwykła
 50001001	Znak pokoju
 50001002	Serce
 50001003	Popisowa poza
@@ -1955,6 +1962,7 @@ letters	ĄąĆćĘęŁłńōŚśŹźŻż
 50001071	Po męsku (stojąc) 2
 50001072	Po męsku (siedząc) 1
 50001073	Po męsku (siedząc) 2
+50001100	Zwykła
 50001101	Zamknięte oczy
 50001102	Determinacja
 50001103	Ból
@@ -2008,6 +2016,7 @@ letters	ĄąĆćĘęŁłńōŚśŹźŻż
 50001153	Łzy 2
 50001154	Łzy 3
 50001155	Łzy 4
+50001200	Zwykła
 50001206	Zaskoczenie
 50001207	W dół
 50001208	W dół (lekko)

@@ -39,21 +39,21 @@ name	Norsk
 200004	: Flytt   : OK   : Tilbake
 200005	: Flytt   : Roter   : Zoom   : Nullstill rotasjon   : OK
 200006	: Flytt   : Roter   : Roter/Zoom   : Nullstill rotasjon   : OK
-200007	: Hjelp   : Flytt   : Nivå   : Bytt side   : Lytt   : Sorter   : OK   : Tilbake   
+200007	: Hjelp   : Flytt   : Nivå   : Bytt side   : Forhåndsvis   : Sorter   : OK   : Tilbake   
 200008	: Flytt   : Nivå   : OK   : Tilbake
 200009	: Flytt   : OK   : Tilbake
 200010	: OK   : Tilbake
 200011	: Flytt   : OK   : Lukk
 200012	: Flytt   : OK   : Tilbake
-200013	: Flytt   : Endre   : Lytt   : Lukk
+200013	: Flytt   : Endre   : Forhåndsvis   : Lukk
 200014	: Flytt   : OK   : Lukk
 200015	: Flytt   : OK
 200016	: Lukk
 200017	: Hjelp   : Flytt   : Bytt fane   : Bytt side   : OK   : Tilbake
 200018	: Flytt   : Favoritt   : OK   : Tilbake
 200019	: Flytt   : Favoritt   : OK   : Tilbake
-200020	: Rediger lydkilde   : Bytt fane   : Flytt   : Bytt side   : Lytt   : OK   : Tilbake
-200021	: Rediger lydkilde   : Bytt fane   : Flytt   : Bytt side   : Lytt   : OK   : Tilbake
+200020	: Rediger lydkilde   : Bytt fane   : Flytt   : Bytt side   : Forhåndsvis   : OK   : Tilbake
+200021	: Rediger lydkilde   : Bytt fane   : Flytt   : Bytt side   : Forhåndsvis   : OK   : Tilbake
 200022	: Flytt   : OK   : Tilbake
 200023	: Flytt   : Bytt side   : OK   : Tilbake
 200024	: Flytt   : Bytt side   : OK   : Tilbake
@@ -67,7 +67,7 @@ name	Norsk
 200032	Lagrer... Vent litt.
 200033	: Flytt   : OK   : Tilbake
 200034	: Flytt   : Sportype   : Bytt side   : OK   : Tilbake
-200035	: Hjelp   : Bytt fane   : Flytt   : Bytt side   : Lytt   : OK   : Tilbake
+200035	: Hjelp   : Bytt fane   : Flytt   : Bytt side   : Forhåndsvis   : OK   : Tilbake
 200036	: Hjelp   : Markørmodus   : OK   : Tilbake
 200037	: Hjelp   : Flytt   : Zoom   : OK   : Tilbake
 200038	: Pause   : Vis hjelp   : Zoom   : Vis ramme   : Tekst av/på
@@ -89,9 +89,9 @@ name	Norsk
 200054	: Hjelp   : Alternativer   : Hovedskjerm   : Linjer av/på   : Hurtigflytting   : Flytt   : Velg   : Zoom   : Vis video   : Redigeringsmeny   : OK
 200055	: Hjelp   : Alternativer   : Hovedskjerm   : Linjer av/på   : Hurtigflytting   : Flytt   : Velg   : Zoom   : Vis video   : Redigeringsmeny
 200056	: Flytt   : OK   : Tilbake
-200057	: Bytt fane   : Flytt   : Bytt side   : Lytt   : OK   : Tilbake
-200058	: Hjelp   : Flytt   : BPM/Taktart   : Lytt   : Metronom   : OK   : Tilbake
-200059	: Lytt   : Mål BPM   : Tilbake
+200057	: Bytt fane   : Flytt   : Bytt side   : Forhåndsvis   : OK   : Tilbake
+200058	: Hjelp   : Flytt   : BPM/Taktart   : Forhåndsvis   : Metronom   : OK   : Tilbake
+200059	: Forhåndsvis   : Mål BPM   : Tilbake
 200060	: Flytt   : OK   : Tilbake
 200061	: Flytt   : OK   : Tilbake
 200062	: Still inn   : OK/Tastatur   : Tilbake
@@ -102,42 +102,42 @@ name	Norsk
 200067	: Flytt   : Bytt kategori   : Til paletten   : Bytt side   : OK   : Tilbake
 200068	: Flytt   : Bytt kategori   : Rediger palett   : Bytt side   : OK   : Tilbake
 200069	: Hjelp   : Flytt   : Still inn   : Flytt utsikten   : Flytt figur   : OK/Tastatur   : Tilbake
-200070	: Hjelp   : Flytt   : Bytt kategori   : Flytt utsikten   : Zoom   : Lytt   : Til paletten   : Bytt side   : OK   : Tilbake
-200071	: Hjelp   : Flytt   : Bytt kategori   : Flytt utsikten   : Zoom   : Lytt   : Rediger palett   : Bytt side   : OK   : Tilbake
-200072	: Flytt   : Still inn   : Overganger av   : Flytt utsikten   : Zoom   : Lytt   : OK/Tastatur   : Tilbake
-200073	: Flytt   : Bytt kategori   : Flytt utsikten   : Zoom   : Lytt   : Bytt side   : OK   : Tilbake
+200070	: Hjelp   : Flytt   : Bytt kategori   : Flytt utsikten   : Zoom   : Forhåndsvis   : Til paletten   : Bytt side   : OK   : Tilbake
+200071	: Hjelp   : Flytt   : Bytt kategori   : Flytt utsikten   : Zoom   : Forhåndsvis   : Rediger palett   : Bytt side   : OK   : Tilbake
+200072	: Flytt   : Still inn   : Overganger av   : Flytt utsikten   : Zoom   : Forhåndsvis   : OK/Tastatur   : Tilbake
+200073	: Flytt   : Bytt kategori   : Flytt utsikten   : Zoom   : Forhåndsvis   : Bytt side   : OK   : Tilbake
 200074	: Flytt   : Bytt kategori   : Til paletten   : Bytt side   : OK   : Tilbake
 200075	: Flytt   : Bytt kategori   : Rediger palett   : Bytt side   : OK   : Tilbake
-200076	: Flytt   : Still inn   : Overganger av   : Lytt   : OK/Tastatur   : Tilbake
+200076	: Flytt   : Still inn   : Overganger av   : Forhåndsvis   : OK/Tastatur   : Tilbake
 200077	: Velg   : Bytt side   : OK   : Tilbake
 200078	: Flytt   : Bytt kategori   : Til paletten   : Bytt side   : OK   : Tilbake
 200079	: Flytt   : Bytt kategori   : Rediger palett   : Bytt side   : OK   : Tilbake
-200080	: Still inn   : Overganger av   : Lytt   : OK/Tastatur   : Tilbake
-200081	: Flytt   : Still inn   : Overganger av   : Lytt   : OK/Tastatur   : Tilbake
+200080	: Still inn   : Overganger av   : Forhåndsvis   : OK/Tastatur   : Tilbake
+200081	: Flytt   : Still inn   : Overganger av   : Forhåndsvis   : OK/Tastatur   : Tilbake
 200082	: Flytt   : Bytt kategori   : Flytt utsikten   : Zoom   : Til paletten   : Bytt side   : OK   : Tilbake
 200083	: Flytt   : Bytt kategori   : Flytt utsikten   : Zoom   : Rediger palett   : Bytt side   : OK   : Tilbake
-200084	: Flytt   : Still inn   : Overganger av   : Flytt utsikten   : Zoom   : Lytt   : OK/Tastatur   : Tilbake
+200084	: Flytt   : Still inn   : Overganger av   : Flytt utsikten   : Zoom   : Forhåndsvis   : OK/Tastatur   : Tilbake
 200085	: Flytt   : Bytt kategori   : Til paletten   : Bytt side   : OK   : Tilbake
 200086	: Flytt   : Bytt kategori   : Rediger palett   : Bytt side   : OK   : Tilbake
-200087	: Flytt   : Still inn   : Overganger av   : Lytt   : OK/Tastatur   : Tilbake
+200087	: Flytt   : Still inn   : Overganger av   : Forhåndsvis   : OK/Tastatur   : Tilbake
 200088	: Flytt   : Bytt kategori   : Bytt side   : OK   : Tilbake
-200089	: Flytt   : Lytt   : Bytt side   : OK   : Tilbake
-200090	: Flytt   : Bytt kategori   : Lytt   : Til paletten   : Bytt side   : OK   : Tilbake
-200091	: Flytt   : Bytt kategori   : Lytt   : Rediger palett   : Bytt side   : OK   : Tilbake
-200092	: Hjelp   : Flytt   : Still inn   /: Flytt kamera   +/: Kamera og fokus   +/: Flytt fokus   : Lytt   : OK/Tastatur   : Tilbake
+200089	: Flytt   : Forhåndsvis   : Bytt side   : OK   : Tilbake
+200090	: Flytt   : Bytt kategori   : Forhåndsvis   : Til paletten   : Bytt side   : OK   : Tilbake
+200091	: Flytt   : Bytt kategori   : Forhåndsvis   : Rediger palett   : Bytt side   : OK   : Tilbake
+200092	: Hjelp   : Flytt   : Still inn   /: Flytt kamera   +/: Kamera og fokus   +/: Flytt fokus   : Forhåndsvis   : OK/Tastatur   : Tilbake
 200093	: Flytt   : Still inn   : OK   : Tilbake
 200094	: Still inn   : Nullstill   : Bytt mønster   : OK   : Tilbake
-200095	: Flytt   : Bytt kategori   : Lytt   : Til paletten   : Bytt side   : OK   : Tilbake
-200096	: Flytt   : Bytt kategori   : Lytt   : Rediger palett   : Bytt side   : OK   : Tilbake
-200097	: Flytt   : Still inn   : Lytt   : OK/Tastatur   : Tilbake
-200098	: Flytt   : Bytt kategori   : Lytt   : Til paletten   : Bytt side   : OK   : Tilbake
-200099	: Flytt   : Bytt kategori   : Lytt   : Rediger palett   : Bytt side   : OK   : Tilbake
-200100	: Flytt   : Still inn   : Lytt   : OK/Tastatur   : Tilbake
+200095	: Flytt   : Bytt kategori   : Forhåndsvis   : Til paletten   : Bytt side   : OK   : Tilbake
+200096	: Flytt   : Bytt kategori   : Forhåndsvis   : Rediger palett   : Bytt side   : OK   : Tilbake
+200097	: Flytt   : Still inn   : Forhåndsvis   : OK/Tastatur   : Tilbake
+200098	: Flytt   : Bytt kategori   : Forhåndsvis   : Til paletten   : Bytt side   : OK   : Tilbake
+200099	: Flytt   : Bytt kategori   : Forhåndsvis   : Rediger palett   : Bytt side   : OK   : Tilbake
+200100	: Flytt   : Still inn   : Forhåndsvis   : OK/Tastatur   : Tilbake
 200101	: Flytt   : Bytt side   : OK   : Tilbake
 200102	: Flytt   : OK   : Tilbake
 200103	: Flytt   : OK   : Tilbake
 200104	: Flytt   : OK   : Tilbake
-200105	: Flytt   : Still inn   : Lytt   : Metronom   : OK/Tastatur   : Tilbake
+200105	: Flytt   : Still inn   : Forhåndsvis   : Metronom   : OK/Tastatur   : Tilbake
 200106	: Flytt   : Still inn   : OK   : Tilbake
 200107	: Hjelp   : Flytt   : OK   : Tilbake
 200108	: Flytt   : OK   : Tilbake
@@ -163,9 +163,9 @@ name	Norsk
 200128	: Flytt   : Still inn   : Bytt side   : OK   : Lukk
 200129	: Flytt   : OK   : Tilbake
 200130	: Avslutt   : Nullstill posisjon
-200131	: Flytt   : Bytt side   : Lytt   /: Flytt kamera   : OK   : Tilbake
-200132	: Flytt   : Lytt   : Metronom   : OK   : Tilbake
-200133	: Flytt   : Lytt   : Metronom   : OK   : Tilbake
+200131	: Flytt   : Bytt side   : Forhåndsvis   /: Flytt kamera   : OK   : Tilbake
+200132	: Flytt   : Forhåndsvis   : Metronom   : OK   : Tilbake
+200133	: Flytt   : Forhåndsvis   : Metronom   : OK   : Tilbake
 200134	: Tilbake
 200135	: OK   : Tilbake
 200136	: Hjelp   : Bytt side   : Flytt   : OK   : Tilbake
@@ -175,7 +175,7 @@ name	Norsk
 200140	: Flytt   : Bytt side   : Legg til/Fjern fra rangering   : Last på nytt   : OK   : Tilbake
 200141	: Flytt   : Uke/Totalt   : Bytt side   : OK   : Tilbake
 200142	: Flytt   : OK   : Tilbake
-200143	: Flytt   : Volum   : Lytt   : Standard   : Tilbake
+200143	: Flytt   : Volum   : Forhåndsvis   : Standard   : Tilbake
 200144	: Flytt   : Endre   : Standard   : Tilbake
 200145	: Flytt   : Standard   : OK   : Tilbake
 200146	: Lukk   : Fortsett   : Tilbake
@@ -186,7 +186,7 @@ name	Norsk
 200151	: Flytt   : OK   : Tilbake
 200152	: Tilbake
 200153	: Endre tid   : OK   : Tilbake
-200154	: Alarmtype   : Flytt   : Bytt side   : Lytt   : OK   : Tilbake
+200154	: Alarmtype   : Flytt   : Bytt side   : Forhåndsvis   : OK   : Tilbake
 200155	: Hjelp   : Velg/velg bort alle   : Flytt   : Bytt side   : Valgmeny   : Velg/velg bort   : OK   : Tilbake
 200156	: Flytt   : OK   : Tilbake
 200157	: Flytt fritt   : Flytt   : Velg   : Zoom   : Fest   : Tilbake
@@ -204,8 +204,8 @@ name	Norsk
 200169	: Hjelp   : Bytt fane   : Flytt   : Bytt side   : OK   : Tilbake
 200170	: Flytt   : Bytt side   : OK   : Tilbake
 200171	: Flytt   : Bytt side   : OK   : Tilbake
-200172	: Endre   : Flytt   : Lytt   : OK   : Tilbake
-200173	: Flytt   : Bytt side   : Lytt   : OK   : Tilbake
+200172	: Endre   : Flytt   : Forhåndsvis   : OK   : Tilbake
+200173	: Flytt   : Bytt side   : Forhåndsvis   : OK   : Tilbake
 200174	: Flytt   : Bytt side   : OK   : Tilbake
 200175	: Flytt   : Bytt side   : OK   : Tilbake
 200176	: Flytt   : OK   : Tilbake
@@ -220,13 +220,13 @@ name	Norsk
 200185	: Flytt posisjon   : Fjern alle   : Plasser/Bytt   : Tilbake
 200186	: Flytt posisjon   : Fjern alle   : Plasser/Bytt   : Tilbake
 200187	: Flytt posisjon   : Fjern alle   : Plasser/Bytt   : Tilbake
-200188	: Flytt   : Hurtigflytting   : Lytt   : OK   : Tilbake
+200188	: Flytt   : Hurtigflytting   : Forhåndsvis   : OK   : Tilbake
 200189	: Lag miniatyr   : Slett miniatyr   : Tilbake
 200190	: Flytt   : Bytt side   : OK   : Tilbake
 200191	: Hjelp   : Bytt fane   : Flytt   : Bytt side   : Tilbake
 200192	: Flytt   : Bytt side   : OK   : Tilbake
-200193	: Rediger lydkilde   : Bytt fane   : Flytt   : Bytt side   : Lytt   : OK
-200194	: Rediger lydkilde   : Bytt fane   : Flytt   : Bytt side   : Lytt   : OK
+200193	: Rediger lydkilde   : Bytt fane   : Flytt   : Bytt side   : Forhåndsvis   : OK
+200194	: Rediger lydkilde   : Bytt fane   : Flytt   : Bytt side   : Forhåndsvis   : OK
 200195	: Bytt figur   : Flytt   : Still inn   : Flytt menyen   : Lukk
 200196	: Vis meny   : Bytt figur   : Flytt   : Still inn   : Flytt menyen   : Lukk
 200197	: Flytt   : OK   : Tilbake
@@ -240,12 +240,12 @@ name	Norsk
 200205	: Flytt   : Bytt side   : OK   : Tilbake
 200206	: Flytt   : OK   : Tilbake
 200207	: Flytt   : Bytt side   : OK   : Tilbake
-300000	: Hjelp   : Flytt   : Nivå   : Bytt side   : Lytt   : Sorter   : OK   : Tilbake
+300000	: Hjelp   : Flytt   : Nivå   : Bytt side   : Forhåndsvis   : Sorter   : OK   : Tilbake
 300001	: Flytt   : OK   /: Lukk
 300002	: Hjelp   : Flytt   : Bytt fane   : Bytt side   : OK   : Tilbake
-300003	: Rediger lydkilde   : Bytt fane   : Flytt   : Bytt side   : Lytt   : OK   : Tilbake
-300004	: Rediger lydkilde   : Bytt fane   : Flytt   : Bytt side   : Lytt   : OK   : Tilbake
-300005	: Rediger lydkilde   : Bytt fane   : Flytt   : Bytt side   : Lytt   : OK
+300003	: Rediger lydkilde   : Bytt fane   : Flytt   : Bytt side   : Forhåndsvis   : OK   : Tilbake
+300004	: Rediger lydkilde   : Bytt fane   : Flytt   : Bytt side   : Forhåndsvis   : OK   : Tilbake
+300005	: Rediger lydkilde   : Bytt fane   : Flytt   : Bytt side   : Forhåndsvis   : OK
 300006	: Rediger lydkilde   : Bytt fane   : Flytt   : Bytt side   : Lytt  : OK
 300007	: Flytt   : Hurtigflytting   : Roter   : Forhåndsvis   : OK   : Tilbake
 300008	: Flytt   : Hurtigflytting   : Roter   : Zoom   : Forhåndsvis   : OK   : Tilbake
@@ -258,24 +258,24 @@ name	Norsk
 300015	: Flytt   : Bytt side   : OK   : Tilbake
 300016	: Flytt   : Bytt side   : Tilbake
 300017	: Hjelp   : Bytt fane   : Flytt   : Bytt side   : OK   : Tilbake
-300018	: Alarmtype   : Flytt   +/: Flytt raskt   : Lytt   : OK   : Tilbake
+300018	: Alarmtype   : Flytt   +/: Flytt raskt   : Forhåndsvis   : OK   : Tilbake
 300019	: Hjelp   : Velg/velg bort alle   : Flytt   : Bytt side   : Valgmeny   : Velg/velg bort   : OK   : Tilbake
 300020	: Flytt   : Bytt side   : Tilbake
 300021	: Hjelp   : Flytt   +/: Flytt raskt   : OK   : Tilbake
 300022	: Flytt   +/: Flytt raskt   : OK   : Tilbake
-300023	: Endre   : Flytt   +/: Flytt raskt   : Lytt   : OK   : Tilbake
-300024	: Bytt fane   : Flytt   ＋/: Flytt raskt   : Lytt   : OK   : Tilbake
+300023	: Endre   : Flytt   +/: Flytt raskt   : Forhåndsvis   : OK   : Tilbake
+300024	: Bytt fane   : Flytt   ＋/: Flytt raskt   : Forhåndsvis   : OK   : Tilbake
 300025	: Flytt   +/: Flytt raskt   : OK   : Tilbake
 300026	: Flytt   +/: Flytt raskt   : OK   : Tilbake
 300027	: Vis hjelp   : Hjelp   : Bytt figur   : Ta bilde   : Flytt figur   : Roter/Zoom   : Akse/Helling   : Meny   : Nullstill posisjon   : Tilbake
 300028	: Bytt figur   : Flytt   : Flytt menyen   : OK   : Lukk
-300029	: Flytt   : Bytt side   : Lytt   : OK   : Tilbake
-300030	: Bytt fane   : Flytt   : Bytt side   : Lytt   : OK   : Tilbake
-300031	: Flytt   : Bytt side   : Lytt   /: Flytt kamera   : OK   : Tilbake
+300029	: Flytt   : Bytt side   : Forhåndsvis   : OK   : Tilbake
+300030	: Bytt fane   : Flytt   : Bytt side   : Forhåndsvis   : OK   : Tilbake
+300031	: Flytt   : Bytt side   : Forhåndsvis   /: Flytt kamera   : OK   : Tilbake
 300032	: Flytt   : OK   : Tilbake
 300033	: Velg   : Hurtigflytting   : OK/Bytt farge   : Tilbake
 300034	: Hjelp   : Flytt   : Still inn   : Flytt utsikten   : Flytt figur   : OK/Tastatur   : Tilbake
-300035	: Flytt   : Bytt kategori   : Flytt utsikten   : Zoom   : Lytt   : Bytt side   : OK   : Tilbake
+300035	: Flytt   : Bytt kategori   : Flytt utsikten   : Zoom   : Forhåndsvis   : Bytt side   : OK   : Tilbake
 300036	: Velg   : Bytt side   : OK   : Tilbake
 300037	: Flytt   : Bytt kategori   : Bytt side   : OK   : Tilbake
 300038	: Flytt   : Still inn   : OK   : Tilbake

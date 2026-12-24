@@ -39,21 +39,21 @@ name	Español
 200004	: Mover cursor   : OK   : Atrás
 200005	: Mover cursor   : Girar   : Acercar/Alejar   : Restablecer giro   : OK
 200006	: Mover cursor   : Girar   : Girar posición/Zoom   : Restablecer giro   : OK
-200007	: Ayuda   : Mover cursor   : Cambiar dificultad   : Cambiar página   : Escuchar/Ver   : Ordenar   : OK   : Atrás   
+200007	: Ayuda   : Mover cursor   : Cambiar dificultad   : Cambiar página   : Vista previa   : Ordenar   : OK   : Atrás   
 200008	: Mover cursor   : Cambiar dificultad   : OK   : Atrás
 200009	: Mover cursor   : OK   : Atrás
 200010	: OK   : Atrás
 200011	: Mover cursor   : OK   : Cerrar
 200012	: Mover cursor   : OK   : Atrás
-200013	: Mover cursor   : Cambiar   : Escuchar/Ver   : Cerrar
+200013	: Mover cursor   : Cambiar   : Vista previa   : Cerrar
 200014	: Mover cursor   : OK   : Cerrar
 200015	: Mover cursor   : OK
 200016	: Cerrar
 200017	: Ayuda   : Mover cursor   : Cambiar pestaña   : Cambiar página   : OK   : Atrás
 200018	: Mover cursor   : Favorito   : OK   : Atrás
 200019	: Mover cursor   : Favorito   : OK   : Atrás
-200020	: Editar datos de audio   : Cambiar pestaña   : Mover cursor   : Cambiar página   : Escuchar/Ver   : OK   : Atrás
-200021	: Editar datos de audio   : Cambiar pestaña   : Mover cursor   : Cambiar página   : Escuchar/Ver   : OK   : Atrás
+200020	: Editar datos de audio   : Cambiar pestaña   : Mover cursor   : Cambiar página   : Vista previa   : OK   : Atrás
+200021	: Editar datos de audio   : Cambiar pestaña   : Mover cursor   : Cambiar página   : Vista previa   : OK   : Atrás
 200022	: Mover cursor   : OK   : Atrás
 200023	: Mover cursor   : Cambiar página   : OK   : Atrás
 200024	: Mover cursor   : Cambiar página   : OK   : Atrás
@@ -67,7 +67,7 @@ name	Español
 200032	Guardando... Espera, por favor.
 200033	: Mover cursor   : OK   : Atrás
 200034	: Mover cursor   : Tipo de pista   : Cambiar página   : OK   : Atrás
-200035	: Ayuda   : Cambiar pestaña   : Mover cursor   : Cambiar página   : Escuchar/Ver   : OK   : Atrás
+200035	: Ayuda   : Cambiar pestaña   : Mover cursor   : Cambiar página   : Vista previa   : OK   : Atrás
 200036	: Ayuda   : Cambiar modo de marcador   : OK   : Atrás
 200037	: Ayuda   : Mover cursor   : Acercar/Alejar   : OK   : Atrás
 200038	: Menú de pausa   : Mostrar guía   : Acercar/Alejar   : Mostrar marco   : Letra sí/no
@@ -89,9 +89,9 @@ name	Español
 200054	: Ayuda   : Opciones   : Pantalla principal   : Líneas sí/no   : Mover rápido   : Mover   : Elegir   : Acercar/Alejar   : Ver el vídeo   : Menú de edición   : OK
 200055	: Ayuda   : Opciones   : Pantalla principal   : Líneas sí/no   : Mover rápido   : Mover   : Elegir   : Acercar/Alejar   : Ver el vídeo   : Menú de edición
 200056	: Mover cursor   : OK   : Atrás
-200057	: Cambiar pestaña   : Mover cursor   : Cambiar página   : Escuchar/Ver   : OK   : Atrás
-200058	: Ayuda   : Mover cursor   : Ajustes de BPM/compás   : Escuchar/Ver   : Metrónomo   : OK   : Atrás
-200059	: Escuchar/Ver   : Medir BPM   : Atrás
+200057	: Cambiar pestaña   : Mover cursor   : Cambiar página   : Vista previa   : OK   : Atrás
+200058	: Ayuda   : Mover cursor   : Ajustes de BPM/compás   : Vista previa   : Metrónomo   : OK   : Atrás
+200059	: Vista previa   : Medir BPM   : Atrás
 200060	: Mover cursor   : OK   : Atrás
 200061	: Mover cursor   : OK   : Atrás
 200062	: Cambiar ajustes   : OK/Teclado   : Atrás
@@ -102,42 +102,42 @@ name	Español
 200067	: Mover cursor   : Cambiar categoría   : Añadir a la paleta   : Cambiar página   : OK   : Atrás
 200068	: Mover cursor   : Cambiar categoría   : Editar paleta   : Cambiar página   : OK   : Atrás
 200069	: Ayuda   : Mover cursor   : Cambiar ajustes   : Mover la vista   : Mover personaje   : OK/Teclado   : Atrás
-200070	: Ayuda   : Mover cursor   : Cambiar categoría   : Mover la vista   : Zoom   : Escuchar/Ver   : Añadir a la paleta   : Cambiar página   : OK   : Atrás
-200071	: Ayuda   : Mover cursor   : Cambiar categoría   : Mover la vista   : Zoom   : Escuchar/Ver   : Editar paleta   : Cambiar página   : OK   : Atrás
-200072	: Mover cursor   : Cambiar ajustes   : Sin transiciones   : Mover la vista   : Zoom   : Escuchar/Ver   : OK/Teclado   : Atrás
-200073	: Mover cursor   : Cambiar categoría   : Mover la vista   : Zoom   : Escuchar/Ver   : Cambiar página   : OK   : Atrás
+200070	: Ayuda   : Mover cursor   : Cambiar categoría   : Mover la vista   : Zoom   : Vista previa   : Añadir a la paleta   : Cambiar página   : OK   : Atrás
+200071	: Ayuda   : Mover cursor   : Cambiar categoría   : Mover la vista   : Zoom   : Vista previa   : Editar paleta   : Cambiar página   : OK   : Atrás
+200072	: Mover cursor   : Cambiar ajustes   : Sin transiciones   : Mover la vista   : Zoom   : Vista previa   : OK/Teclado   : Atrás
+200073	: Mover cursor   : Cambiar categoría   : Mover la vista   : Zoom   : Vista previa   : Cambiar página   : OK   : Atrás
 200074	: Mover cursor   : Cambiar categoría   : Añadir a la paleta   : Cambiar página   : OK   : Atrás
 200075	: Mover cursor   : Cambiar categoría   : Editar paleta   : Cambiar página   : OK   : Atrás
-200076	: Mover cursor   : Cambiar ajustes   : Sin transiciones   : Escuchar/Ver   : OK/Teclado   : Atrás
+200076	: Mover cursor   : Cambiar ajustes   : Sin transiciones   : Vista previa   : OK/Teclado   : Atrás
 200077	: Elegir   : Cambiar página   : OK   : Atrás
 200078	: Mover cursor   : Cambiar categoría   : Añadir a la paleta   : Cambiar página   : OK   : Atrás
 200079	: Mover cursor   : Cambiar categoría   : Editar paleta   : Cambiar página   : OK   : Atrás
-200080	: Cambiar ajustes   : Sin transiciones   : Escuchar/Ver   : OK/Teclado   : Atrás
-200081	: Mover cursor   : Cambiar ajustes   : Sin transiciones   : Escuchar/Ver   : OK/Teclado   : Atrás
+200080	: Cambiar ajustes   : Sin transiciones   : Vista previa   : OK/Teclado   : Atrás
+200081	: Mover cursor   : Cambiar ajustes   : Sin transiciones   : Vista previa   : OK/Teclado   : Atrás
 200082	: Mover cursor   : Cambiar categoría   : Mover la vista   : Zoom   : Añadir a la paleta   : Cambiar página   : OK   : Atrás
 200083	: Mover cursor   : Cambiar categoría   : Mover la vista   : Zoom   : Editar paleta   : Cambiar página   : OK   : Atrás
-200084	: Mover cursor   : Cambiar ajustes   : Sin transiciones   : Mover la vista   : Zoom   : Escuchar/Ver   : OK/Teclado   : Atrás
+200084	: Mover cursor   : Cambiar ajustes   : Sin transiciones   : Mover la vista   : Zoom   : Vista previa   : OK/Teclado   : Atrás
 200085	: Mover cursor   : Cambiar categoría   : Añadir a la paleta   : Cambiar página   : OK   : Atrás
 200086	: Mover cursor   : Cambiar categoría   : Editar paleta   : Cambiar página   : OK   : Atrás
-200087	: Mover cursor   : Cambiar ajustes   : Sin transiciones   : Escuchar/Ver   : OK/Teclado   : Atrás
+200087	: Mover cursor   : Cambiar ajustes   : Sin transiciones   : Vista previa   : OK/Teclado   : Atrás
 200088	: Mover cursor   : Cambiar categoría   : Cambiar página   : OK   : Atrás
-200089	: Mover cursor   : Escuchar/Ver   : Cambiar página   : OK   : Atrás
-200090	: Mover cursor   : Cambiar categoría   : Escuchar/Ver   : Añadir a la paleta   : Cambiar página   : OK   : Atrás
-200091	: Mover cursor   : Cambiar categoría   : Escuchar/Ver   : Editar paleta   : Cambiar página   : OK   : Atrás
-200092	: Ayuda   : Mover cursor   : Cambiar ajustes   /: Mover cámara   +/: Mover cámara y enfoque   +/: Mover enfoque   : Escuchar/Ver   : OK/Teclado   : Atrás
+200089	: Mover cursor   : Vista previa   : Cambiar página   : OK   : Atrás
+200090	: Mover cursor   : Cambiar categoría   : Vista previa   : Añadir a la paleta   : Cambiar página   : OK   : Atrás
+200091	: Mover cursor   : Cambiar categoría   : Vista previa   : Editar paleta   : Cambiar página   : OK   : Atrás
+200092	: Ayuda   : Mover cursor   : Cambiar ajustes   /: Mover cámara   +/: Mover cámara y enfoque   +/: Mover enfoque   : Vista previa   : OK/Teclado   : Atrás
 200093	: Mover cursor   : Cambiar ajustes   : OK   : Atrás
 200094	: Cambiar ajustes   : Restablecer   : Cambiar patrón   : OK   : Atrás
-200095	: Mover cursor   : Cambiar categoría   : Escuchar/Ver   : Añadir a la paleta   : Cambiar página   : OK   : Atrás
-200096	: Mover cursor   : Cambiar categoría   : Escuchar/Ver   : Editar paleta   : Cambiar página   : OK   : Atrás
-200097	: Mover cursor   : Cambiar ajustes   : Escuchar/Ver   : OK/Teclado   : Atrás
-200098	: Mover cursor   : Cambiar categoría   : Escuchar/Ver   : Añadir a la paleta   : Cambiar página   : OK   : Atrás
-200099	: Mover cursor   : Cambiar categoría   : Escuchar/Ver   : Editar paleta   : Cambiar página   : OK   : Atrás
-200100	: Mover cursor   : Cambiar ajustes   : Escuchar/Ver   : OK/Teclado   : Atrás
+200095	: Mover cursor   : Cambiar categoría   : Vista previa   : Añadir a la paleta   : Cambiar página   : OK   : Atrás
+200096	: Mover cursor   : Cambiar categoría   : Vista previa   : Editar paleta   : Cambiar página   : OK   : Atrás
+200097	: Mover cursor   : Cambiar ajustes   : Vista previa   : OK/Teclado   : Atrás
+200098	: Mover cursor   : Cambiar categoría   : Vista previa   : Añadir a la paleta   : Cambiar página   : OK   : Atrás
+200099	: Mover cursor   : Cambiar categoría   : Vista previa   : Editar paleta   : Cambiar página   : OK   : Atrás
+200100	: Mover cursor   : Cambiar ajustes   : Vista previa   : OK/Teclado   : Atrás
 200101	: Mover cursor   : Cambiar página   : OK   : Atrás
 200102	: Mover cursor   : OK   : Atrás
 200103	: Mover cursor   : OK   : Atrás
 200104	: Mover cursor   : OK   : Atrás
-200105	: Mover cursor   : Cambiar ajustes   : Escuchar/Ver   : Metrónomo   : OK/Teclado   : Atrás
+200105	: Mover cursor   : Cambiar ajustes   : Vista previa   : Metrónomo   : OK/Teclado   : Atrás
 200106	: Mover cursor   : Cambiar ajustes   : OK   : Atrás
 200107	: Ayuda   : Mover cursor   : OK   : Atrás
 200108	: Mover cursor   : OK   : Atrás
@@ -163,9 +163,9 @@ name	Español
 200128	: Mover cursor   : Cambiar ajustes   : Cambiar página   : OK   : Cerrar
 200129	: Mover cursor   : OK   : Atrás
 200130	: Salir   : Restablecer posición
-200131	: Mover cursor   : Cambiar página   : Escuchar/Ver   /: Mover cámara   : OK   : Atrás
-200132	: Mover cursor   : Escuchar/Ver   : Metrónomo   : OK   : Atrás
-200133	: Mover cursor   : Escuchar/Ver   : Metrónomo   : OK   : Atrás
+200131	: Mover cursor   : Cambiar página   : Vista previa   /: Mover cámara   : OK   : Atrás
+200132	: Mover cursor   : Vista previa   : Metrónomo   : OK   : Atrás
+200133	: Mover cursor   : Vista previa   : Metrónomo   : OK   : Atrás
 200134	: Atrás
 200135	: OK   : Atrás
 200136	: Ayuda   : Cambiar página   : Mover cursor   : OK   : Atrás
@@ -175,7 +175,7 @@ name	Español
 200140	: Mover cursor   : Cambiar página   : Añadir/Quitar de la clasificación   : Recargar   : OK   : Atrás
 200141	: Mover cursor   : Semanal/Total   : Cambiar página   : OK   : Atrás
 200142	: Mover cursor   : OK   : Atrás
-200143	: Mover cursor   : Ajustar volumen   : Escuchar/Ver   : Valor inicial   : Atrás
+200143	: Mover cursor   : Ajustar volumen   : Vista previa   : Valor inicial   : Atrás
 200144	: Mover cursor   : Cambiar   : Valor inicial   : Atrás
 200145	: Mover cursor   : Valor inicial   : OK   : Atrás
 200146	: Cerrar   : Continuar   : Atrás
@@ -186,7 +186,7 @@ name	Español
 200151	: Mover cursor   : OK   : Atrás
 200152	: Atrás
 200153	: Cambiar hora   : OK   : Atrás
-200154	: Cambiar tipo de alarma   : Mover cursor   : Cambiar página   : Escuchar/Ver   : OK   : Atrás
+200154	: Cambiar tipo de alarma   : Mover cursor   : Cambiar página   : Vista previa   : OK   : Atrás
 200155	: Ayuda   : Marcar/Desmarcar todas   : Mover cursor   : Cambiar página   : Menú de selección   : Marcar/Desmarcar imagen   : OK   : Atrás
 200156	: Mover cursor   : OK   : Atrás
 200157	: Mover con el stick   : Mover   : Elegir   : Acercar/Alejar   : Fijar   : Atrás
@@ -204,8 +204,8 @@ name	Español
 200169	: Ayuda   : Cambiar pestaña   : Mover cursor   : Cambiar página   : OK   : Atrás
 200170	: Mover cursor   : Cambiar página   : OK   : Atrás
 200171	: Mover cursor   : Cambiar página   : OK   : Atrás
-200172	: Cambiar   : Mover cursor   : Escuchar/Ver   : OK   : Atrás
-200173	: Mover cursor   : Cambiar página   : Escuchar/Ver   : OK   : Atrás
+200172	: Cambiar   : Mover cursor   : Vista previa   : OK   : Atrás
+200173	: Mover cursor   : Cambiar página   : Vista previa   : OK   : Atrás
 200174	: Mover cursor   : Cambiar página   : OK   : Atrás
 200175	: Mover cursor   : Cambiar página   : OK   : Atrás
 200176	: Mover cursor   : OK   : Atrás
@@ -220,13 +220,13 @@ name	Español
 200185	: Mover posición   : Quitar todos los objetos   : Colocar/Cambiar   : Atrás
 200186	: Mover posición   : Quitar todos los objetos   : Colocar/Cambiar   : Atrás
 200187	: Mover posición   : Quitar todos los objetos   : Colocar/Cambiar   : Atrás
-200188	: Mover cursor   : Mover rápido   : Escuchar/Ver   : OK   : Atrás
+200188	: Mover cursor   : Mover rápido   : Vista previa   : OK   : Atrás
 200189	: Crear miniatura   : Borrar miniatura   : Atrás
 200190	: Mover cursor   : Cambiar página   : OK   : Atrás
 200191	: Ayuda   : Cambiar pestaña   : Mover cursor   : Cambiar página   : Atrás
 200192	: Mover cursor   : Cambiar página   : OK   : Atrás
-200193	: Editar datos de audio   : Cambiar pestaña   : Mover cursor   : Cambiar página   : Escuchar/Ver   : OK
-200194	: Editar datos de audio   : Cambiar pestaña   : Mover cursor   : Cambiar página   : Escuchar/Ver   : OK
+200193	: Editar datos de audio   : Cambiar pestaña   : Mover cursor   : Cambiar página   : Vista previa   : OK
+200194	: Editar datos de audio   : Cambiar pestaña   : Mover cursor   : Cambiar página   : Vista previa   : OK
 200195	: Cambiar personaje   : Mover cursor   : Cambiar ajustes   : Mover el menú   : Cerrar
 200196	: Mostrar menú   : Cambiar personaje   : Mover cursor   : Cambiar ajustes   : Mover el menú   : Cerrar
 200197	: Mover cursor   : OK   : Atrás
@@ -240,12 +240,12 @@ name	Español
 200205	: Mover cursor   : Cambiar página   : OK   : Atrás
 200206	: Mover cursor   : OK   : Atrás
 200207	: Mover cursor   : Cambiar página   : OK   : Atrás
-300000	: Ayuda   : Mover cursor   : Cambiar dificultad   : Cambiar página   : Escuchar/Ver   : Ordenar   : OK   : Atrás
+300000	: Ayuda   : Mover cursor   : Cambiar dificultad   : Cambiar página   : Vista previa   : Ordenar   : OK   : Atrás
 300001	: Mover cursor   : OK   /: Cerrar
 300002	: Ayuda   : Mover cursor   : Cambiar pestaña   : Cambiar página   : OK   : Atrás
-300003	: Editar datos de audio   : Cambiar pestaña   : Mover cursor   : Cambiar página   : Escuchar/Ver   : OK   : Atrás
-300004	: Editar datos de audio   : Cambiar pestaña   : Mover cursor   : Cambiar página   : Escuchar/Ver   : OK   : Atrás
-300005	: Editar datos de audio   : Cambiar pestaña   : Mover cursor   : Cambiar página   : Escuchar/Ver   : OK
+300003	: Editar datos de audio   : Cambiar pestaña   : Mover cursor   : Cambiar página   : Vista previa   : OK   : Atrás
+300004	: Editar datos de audio   : Cambiar pestaña   : Mover cursor   : Cambiar página   : Vista previa   : OK   : Atrás
+300005	: Editar datos de audio   : Cambiar pestaña   : Mover cursor   : Cambiar página   : Vista previa   : OK
 300006	: Editar datos de audio   : Cambiar pestaña   : Mover cursor   : Cambiar página   : Escuchar/Ver  : OK
 300007	: Mover cursor   : Mover rápido   : Girar   : Ver muestra   : OK   : Atrás
 300008	: Mover cursor   : Mover rápido   : Girar   : Acercar/Alejar   : Ver muestra   : OK   : Atrás
@@ -258,24 +258,24 @@ name	Español
 300015	: Mover cursor   : Cambiar página   : OK   : Atrás
 300016	: Mover cursor   : Cambiar página   : Atrás
 300017	: Ayuda   : Cambiar pestaña   : Mover cursor   : Cambiar página   : OK   : Atrás
-300018	: Cambiar tipo de alarma   : Mover cursor   +/: Mover cursor rápido   : Escuchar/Ver   : OK   : Atrás
+300018	: Cambiar tipo de alarma   : Mover cursor   +/: Mover cursor rápido   : Vista previa   : OK   : Atrás
 300019	: Ayuda   : Marcar/Desmarcar todas   : Mover cursor   : Cambiar página   : Menú de selección   : Marcar/Desmarcar imágenes   : OK   : Atrás
 300020	: Mover cursor   : Cambiar página   : Atrás
 300021	: Ayuda   : Mover cursor   +/: Mover cursor rápido   : OK   : Atrás
 300022	: Mover cursor   +/: Mover cursor rápido   : OK   : Atrás
-300023	: Cambiar   : Mover cursor   +/: Mover cursor rápido   : Escuchar/Ver   : OK   : Atrás
-300024	: Cambiar pestaña   : Mover cursor   ＋/: Mover cursor rápido   : Escuchar/Ver   : OK   : Atrás
+300023	: Cambiar   : Mover cursor   +/: Mover cursor rápido   : Vista previa   : OK   : Atrás
+300024	: Cambiar pestaña   : Mover cursor   ＋/: Mover cursor rápido   : Vista previa   : OK   : Atrás
 300025	: Mover cursor   +/: Mover cursor rápido   : OK   : Atrás
 300026	: Mover cursor   +/: Mover cursor rápido   : OK   : Atrás
 300027	: Mostrar guía   : Ayuda   : Cambiar personaje   : Disparar   : Mover personaje   : Giro lateral/Zoom   : Girar eje/Inclinar   : Menú   : Restablecer posición   : Atrás
 300028	: Cambiar personaje   : Mover cursor   : Mover el menú   : OK   : Cerrar
-300029	: Mover cursor   : Cambiar página   : Escuchar/Ver   : OK   : Atrás
-300030	: Cambiar pestaña   : Mover cursor   : Cambiar página   : Escuchar/Ver   : OK   : Atrás
-300031	: Mover cursor   : Cambiar página   : Escuchar/Ver   /: Mover cámara   : OK   : Atrás
+300029	: Mover cursor   : Cambiar página   : Vista previa   : OK   : Atrás
+300030	: Cambiar pestaña   : Mover cursor   : Cambiar página   : Vista previa   : OK   : Atrás
+300031	: Mover cursor   : Cambiar página   : Vista previa   /: Mover cámara   : OK   : Atrás
 300032	: Mover cursor   : OK   : Atrás
 300033	: Elegir   : Mover rápido   : OK/Cambiar color   : Atrás
 300034	: Ayuda   : Mover cursor   : Cambiar ajustes   : Mover la vista   : Mover personaje   : OK/Teclado   : Atrás
-300035	: Mover cursor   : Cambiar categoría   : Mover la vista   : Zoom   : Escuchar/Ver   : Cambiar página   : OK   : Atrás
+300035	: Mover cursor   : Cambiar categoría   : Mover la vista   : Zoom   : Vista previa   : Cambiar página   : OK   : Atrás
 300036	: Elegir   : Cambiar página   : OK   : Atrás
 300037	: Mover cursor   : Cambiar categoría   : Cambiar página   : OK   : Atrás
 300038	: Mover cursor   : Cambiar ajustes   : OK   : Atrás
@@ -2308,7 +2308,7 @@ cstm_skin.26.name	Pierretta (circo)
 32000000	Nombre de la animación
 32000001	Nombre del efecto
 32000002	Nombre del escenario
-32000005	Duración de la transición
+32000005	Duración de transición
 32000006	Posición inicial
 32000007	Posición del personaje
 32000008	Parpadeo
@@ -2403,9 +2403,9 @@ cstm_skin.26.name	Pierretta (circo)
 34000079	Stick
 35000000	Marcas
 35000002	Mostrar modelo
-35000003	Mostrar personalización
+35000003	Mostrar accesorios
 35000004	Mostrar sombra
-35000005	Posición del personaje
+35000005	Posición personaje
 35000006	Animación 1P
 35000007	Objetos 1P
 35000008	Expresión 1P
@@ -2414,11 +2414,11 @@ cstm_skin.26.name	Pierretta (circo)
 35000011	Mano derecha 1P
 35000012	Mirada 1P
 35000013	Parpadeo 1P
-35000014	Movimiento de labios 1P
+35000014	Labios 1P
 35000016	Mostrar modelo
-35000017	Mostrar personalización
+35000017	Mostrar accesorios
 35000018	Mostrar sombra
-35000019	Posición del personaje
+35000019	Posición personaje
 35000020	Animación 2P
 35000021	Objetos 2P
 35000022	Expresión 2P
@@ -2427,11 +2427,11 @@ cstm_skin.26.name	Pierretta (circo)
 35000025	Mano derecha 2P
 35000026	Mirada 2P
 35000027	Parpadeo 2P
-35000028	Movimiento de labios 2P
+35000028	Labios 2P
 35000030	Mostrar modelo
-35000031	Mostrar personalización
+35000031	Mostrar accesorios
 35000032	Mostrar sombra
-35000033	Posición del personaje
+35000033	Posición personaje
 35000034	Animación 3P
 35000035	Objetos 3P
 35000036	Expresión 3P
@@ -2440,35 +2440,35 @@ cstm_skin.26.name	Pierretta (circo)
 35000039	Mano derecha 3P
 35000040	Mirada 3P
 35000041	Parpadeo 3P
-35000042	Movimiento de labios 3P
+35000042	Labios 3P
 35000052	Parpadeo
-35000053	Mostrar personalización
+35000053	Mostrar accesorios
 35000055	Mirada
 35000057	Elegir movimiento de labios
-35000058	Posición del personaje
+35000058	Posición personaje
 35000059	Mostrar sombra
 35000060	Efectos faciales
 35000061	Mostrar modelo
 35000100	▼Personaje
 35000101	▲Personaje
-36000001	Duración de la transición
+36000001	Dur. transición
 36000002	Mostrar modelo
-36000003	Velocidad de reproducción
+36000003	Velocidad
 36000004	Posición inicial
 36000006	Abrir/cerrar
 36000007	Parpadeo
 36000011	Dirección
-36000012	Círculo del personaje
+36000012	Círculo personaje
 36000013	Modificar la clave
 36000014	Borrar la clave
 36000015	Añadir una clave
 36000016	Elige la posición \nde la nueva clave.
-36000017	Elige la clave que quieres modificar.
-36000018	Trayecto de la cámara
+36000017	Elige la clave a modificar.
+36000018	Trayecto cámara
 36000019	Aceleración
 36000020	Lineal
 36000021	Curva
-36000022	Inclinación de la cámara
+36000022	Inclinación de cámara
 36000023	Copiar la última posición
 36000024	Efectos escénicos
 36000025	Restablecer el ángulo
@@ -2567,7 +2567,7 @@ cstm_skin.26.name	Pierretta (circo)
 36000214	Brillo (ojo der.)
 36000215	Reserva
 36000218	Tamaño
-36000222	Velocidad de reproducción
+36000222	Velocidad
 36000223	Ajustar el bucle
 36000224	Cancelar el bucle
 36000225	No se pueden añadir más letras.
@@ -2598,8 +2598,8 @@ cstm_skin.26.name	Pierretta (circo)
 36000250	Salida  Turquesa
 36000251	Salida  Naranja
 36000252	Salida  Morado
-36000254	Posición inicial de reproducción
-36000255	Posición inicial de reproducción
+36000254	Posición inicial
+36000255	Posición inicial
 36000256	Posición del efecto
 36000302	Centro-derecha
 36000303	Centro-izquierda

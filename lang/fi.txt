@@ -39,21 +39,21 @@ name	Suomi
 200004	: Siirry   : OK   : Takaisin
 200005	: Siirry   : Käännä   : Zoomaa   : Palauta kulma   : OK
 200006	: Siirry   : Käännä   : Käännä/Zoomaa   : Palauta kulma   : OK
-200007	: Ohje   : Siirry   : Vaikeustaso   : Vaihda sivua   : Kuuntele   : Lajittele   : OK   : Takaisin   
+200007	: Ohje   : Siirry   : Vaikeustaso   : Vaihda sivua   : Esikatselu   : Lajittele   : OK   : Takaisin   
 200008	: Siirry   : Vaikeustaso   : OK   : Takaisin
 200009	: Siirry   : OK   : Takaisin
 200010	: OK   : Takaisin
 200011	: Siirry   : OK   : Sulje
 200012	: Siirry   : OK   : Takaisin
-200013	: Siirry   : Vaihda   : Kuuntele   : Sulje
+200013	: Siirry   : Vaihda   : Esikatselu   : Sulje
 200014	: Siirry   : OK   : Sulje
 200015	: Siirry   : OK
 200016	: Sulje
 200017	: Ohje   : Siirry   : Välilehti   : Vaihda sivua   : OK   : Takaisin
 200018	: Siirry   : Suosikki   : OK   : Takaisin
 200019	: Siirry   : Suosikki   : OK   : Takaisin
-200020	: Muokkaa äänilähdettä   : Välilehti   : Siirry   : Vaihda sivua   : Kuuntele   : OK   : Takaisin
-200021	: Muokkaa äänilähdettä   : Välilehti   : Siirry   : Vaihda sivua   : Kuuntele   : OK   : Takaisin
+200020	: Muokkaa äänilähdettä   : Välilehti   : Siirry   : Vaihda sivua   : Esikatselu   : OK   : Takaisin
+200021	: Muokkaa äänilähdettä   : Välilehti   : Siirry   : Vaihda sivua   : Esikatselu   : OK   : Takaisin
 200022	: Siirry   : OK   : Takaisin
 200023	: Siirry   : Vaihda sivua   : OK   : Takaisin
 200024	: Siirry   : Vaihda sivua   : OK   : Takaisin
@@ -67,7 +67,7 @@ name	Suomi
 200032	Tallennetaan... Odota hetki.
 200033	: Siirry   : OK   : Takaisin
 200034	: Siirry   : Kappaletyyppi   : Vaihda sivua   : OK   : Takaisin
-200035	: Ohje   : Välilehti   : Siirry   : Vaihda sivua   : Kuuntele   : OK   : Takaisin
+200035	: Ohje   : Välilehti   : Siirry   : Vaihda sivua   : Esikatselu   : OK   : Takaisin
 200036	: Ohje   : Merkkitila   : OK   : Takaisin
 200037	: Ohje   : Siirry   : Zoomaa   : OK   : Takaisin
 200038	: Tauko   : Näytä ohje   : Zoomaa   : Näytä kehys   : Sanat päälle/pois
@@ -89,9 +89,9 @@ name	Suomi
 200054	: Ohje   : Asetukset   : Päänäyttö   : Viivat päälle/pois   : Pikasiirto   : Siirrä   : Valitse   : Zoomaa   : Katso video   : Muokkausvalikko   : OK
 200055	: Ohje   : Asetukset   : Päänäyttö   : Viivat päälle/pois   : Pikasiirto   : Siirrä   : Valitse   : Zoomaa   : Katso video   : Muokkausvalikko
 200056	: Siirry   : OK   : Takaisin
-200057	: Välilehti   : Siirry   : Vaihda sivua   : Kuuntele   : OK   : Takaisin
-200058	: Ohje   : Siirry   : BPM/Tahtilaji   : Kuuntele   : Metronomi   : OK   : Takaisin
-200059	: Kuuntele   : Mittaa BPM   : Takaisin
+200057	: Välilehti   : Siirry   : Vaihda sivua   : Esikatselu   : OK   : Takaisin
+200058	: Ohje   : Siirry   : BPM/Tahtilaji   : Esikatselu   : Metronomi   : OK   : Takaisin
+200059	: Esikatselu   : Mittaa BPM   : Takaisin
 200060	: Siirry   : OK   : Takaisin
 200061	: Siirry   : OK   : Takaisin
 200062	: Säädä   : OK/Näppäimistö   : Takaisin
@@ -102,42 +102,42 @@ name	Suomi
 200067	: Siirry   : Vaihda luokkaa   : Lisää palettiin   : Vaihda sivua   : OK   : Takaisin
 200068	: Siirry   : Vaihda luokkaa   : Muokkaa palettia   : Vaihda sivua   : OK   : Takaisin
 200069	: Ohje   : Siirry   : Säädä   : Siirrä näkymää   : Siirrä hahmoa   : OK/Näppäimistö   : Takaisin
-200070	: Ohje   : Siirry   : Vaihda luokkaa   : Siirrä näkymää   : Zoomaa   : Kuuntele   : Lisää palettiin   : Vaihda sivua   : OK   : Takaisin
-200071	: Ohje   : Siirry   : Vaihda luokkaa   : Siirrä näkymää   : Zoomaa   : Kuuntele   : Muokkaa palettia   : Vaihda sivua   : OK   : Takaisin
-200072	: Siirry   : Säädä   : Siirtymät pois   : Siirrä näkymää   : Zoomaa   : Kuuntele   : OK/Näppäimistö   : Takaisin
-200073	: Siirry   : Vaihda luokkaa   : Siirrä näkymää   : Zoomaa   : Kuuntele   : Vaihda sivua   : OK   : Takaisin
+200070	: Ohje   : Siirry   : Vaihda luokkaa   : Siirrä näkymää   : Zoomaa   : Esikatselu   : Lisää palettiin   : Vaihda sivua   : OK   : Takaisin
+200071	: Ohje   : Siirry   : Vaihda luokkaa   : Siirrä näkymää   : Zoomaa   : Esikatselu   : Muokkaa palettia   : Vaihda sivua   : OK   : Takaisin
+200072	: Siirry   : Säädä   : Siirtymät pois   : Siirrä näkymää   : Zoomaa   : Esikatselu   : OK/Näppäimistö   : Takaisin
+200073	: Siirry   : Vaihda luokkaa   : Siirrä näkymää   : Zoomaa   : Esikatselu   : Vaihda sivua   : OK   : Takaisin
 200074	: Siirry   : Vaihda luokkaa   : Lisää palettiin   : Vaihda sivua   : OK   : Takaisin
 200075	: Siirry   : Vaihda luokkaa   : Muokkaa palettia   : Vaihda sivua   : OK   : Takaisin
-200076	: Siirry   : Säädä   : Siirtymät pois   : Kuuntele   : OK/Näppäimistö   : Takaisin
+200076	: Siirry   : Säädä   : Siirtymät pois   : Esikatselu   : OK/Näppäimistö   : Takaisin
 200077	: Valitse   : Vaihda sivua   : OK   : Takaisin
 200078	: Siirry   : Vaihda luokkaa   : Lisää palettiin   : Vaihda sivua   : OK   : Takaisin
 200079	: Siirry   : Vaihda luokkaa   : Muokkaa palettia   : Vaihda sivua   : OK   : Takaisin
-200080	: Säädä   : Siirtymät pois   : Kuuntele   : OK/Näppäimistö   : Takaisin
-200081	: Siirry   : Säädä   : Siirtymät pois   : Kuuntele   : OK/Näppäimistö   : Takaisin
+200080	: Säädä   : Siirtymät pois   : Esikatselu   : OK/Näppäimistö   : Takaisin
+200081	: Siirry   : Säädä   : Siirtymät pois   : Esikatselu   : OK/Näppäimistö   : Takaisin
 200082	: Siirry   : Vaihda luokkaa   : Siirrä näkymää   : Zoomaa   : Lisää palettiin   : Vaihda sivua   : OK   : Takaisin
 200083	: Siirry   : Vaihda luokkaa   : Siirrä näkymää   : Zoomaa   : Muokkaa palettia   : Vaihda sivua   : OK   : Takaisin
-200084	: Siirry   : Säädä   : Siirtymät pois   : Siirrä näkymää   : Zoomaa   : Kuuntele   : OK/Näppäimistö   : Takaisin
+200084	: Siirry   : Säädä   : Siirtymät pois   : Siirrä näkymää   : Zoomaa   : Esikatselu   : OK/Näppäimistö   : Takaisin
 200085	: Siirry   : Vaihda luokkaa   : Lisää palettiin   : Vaihda sivua   : OK   : Takaisin
 200086	: Siirry   : Vaihda luokkaa   : Muokkaa palettia   : Vaihda sivua   : OK   : Takaisin
-200087	: Siirry   : Säädä   : Siirtymät pois   : Kuuntele   : OK/Näppäimistö   : Takaisin
+200087	: Siirry   : Säädä   : Siirtymät pois   : Esikatselu   : OK/Näppäimistö   : Takaisin
 200088	: Siirry   : Vaihda luokkaa   : Vaihda sivua   : OK   : Takaisin
-200089	: Siirry   : Kuuntele   : Vaihda sivua   : OK   : Takaisin
-200090	: Siirry   : Vaihda luokkaa   : Kuuntele   : Lisää palettiin   : Vaihda sivua   : OK   : Takaisin
-200091	: Siirry   : Vaihda luokkaa   : Kuuntele   : Muokkaa palettia   : Vaihda sivua   : OK   : Takaisin
-200092	: Ohje   : Siirry   : Säädä   /: Siirrä kameraa   +/: Kamera ja tarkennus   +/: Siirrä tarkennusta   : Kuuntele   : OK/Näppäimistö   : Takaisin
+200089	: Siirry   : Esikatselu   : Vaihda sivua   : OK   : Takaisin
+200090	: Siirry   : Vaihda luokkaa   : Esikatselu   : Lisää palettiin   : Vaihda sivua   : OK   : Takaisin
+200091	: Siirry   : Vaihda luokkaa   : Esikatselu   : Muokkaa palettia   : Vaihda sivua   : OK   : Takaisin
+200092	: Ohje   : Siirry   : Säädä   /: Siirrä kameraa   +/: Kamera ja tarkennus   +/: Siirrä tarkennusta   : Esikatselu   : OK/Näppäimistö   : Takaisin
 200093	: Siirry   : Säädä   : OK   : Takaisin
 200094	: Säädä   : Palauta   : Vaihda kuviota   : OK   : Takaisin
-200095	: Siirry   : Vaihda luokkaa   : Kuuntele   : Lisää palettiin   : Vaihda sivua   : OK   : Takaisin
-200096	: Siirry   : Vaihda luokkaa   : Kuuntele   : Muokkaa palettia   : Vaihda sivua   : OK   : Takaisin
-200097	: Siirry   : Säädä   : Kuuntele   : OK/Näppäimistö   : Takaisin
-200098	: Siirry   : Vaihda luokkaa   : Kuuntele   : Lisää palettiin   : Vaihda sivua   : OK   : Takaisin
-200099	: Siirry   : Vaihda luokkaa   : Kuuntele   : Muokkaa palettia   : Vaihda sivua   : OK   : Takaisin
-200100	: Siirry   : Säädä   : Kuuntele   : OK/Näppäimistö   : Takaisin
+200095	: Siirry   : Vaihda luokkaa   : Esikatselu   : Lisää palettiin   : Vaihda sivua   : OK   : Takaisin
+200096	: Siirry   : Vaihda luokkaa   : Esikatselu   : Muokkaa palettia   : Vaihda sivua   : OK   : Takaisin
+200097	: Siirry   : Säädä   : Esikatselu   : OK/Näppäimistö   : Takaisin
+200098	: Siirry   : Vaihda luokkaa   : Esikatselu   : Lisää palettiin   : Vaihda sivua   : OK   : Takaisin
+200099	: Siirry   : Vaihda luokkaa   : Esikatselu   : Muokkaa palettia   : Vaihda sivua   : OK   : Takaisin
+200100	: Siirry   : Säädä   : Esikatselu   : OK/Näppäimistö   : Takaisin
 200101	: Siirry   : Vaihda sivua   : OK   : Takaisin
 200102	: Siirry   : OK   : Takaisin
 200103	: Siirry   : OK   : Takaisin
 200104	: Siirry   : OK   : Takaisin
-200105	: Siirry   : Säädä   : Kuuntele   : Metronomi   : OK/Näppäimistö   : Takaisin
+200105	: Siirry   : Säädä   : Esikatselu   : Metronomi   : OK/Näppäimistö   : Takaisin
 200106	: Siirry   : Säädä   : OK   : Takaisin
 200107	: Ohje   : Siirry   : OK   : Takaisin
 200108	: Siirry   : OK   : Takaisin
@@ -163,9 +163,9 @@ name	Suomi
 200128	: Siirry   : Säädä   : Vaihda sivua   : OK   : Sulje
 200129	: Siirry   : OK   : Takaisin
 200130	: Lopeta   : Palauta paikka
-200131	: Siirry   : Vaihda sivua   : Kuuntele   /: Siirrä kameraa   : OK   : Takaisin
-200132	: Siirry   : Kuuntele   : Metronomi   : OK   : Takaisin
-200133	: Siirry   : Kuuntele   : Metronomi   : OK   : Takaisin
+200131	: Siirry   : Vaihda sivua   : Esikatselu   /: Siirrä kameraa   : OK   : Takaisin
+200132	: Siirry   : Esikatselu   : Metronomi   : OK   : Takaisin
+200133	: Siirry   : Esikatselu   : Metronomi   : OK   : Takaisin
 200134	: Takaisin
 200135	: OK   : Takaisin
 200136	: Ohje   : Vaihda sivua   : Siirry   : OK   : Takaisin
@@ -175,7 +175,7 @@ name	Suomi
 200140	: Siirry   : Vaihda sivua   : Lisää/poista listalta   : Päivitä   : OK   : Takaisin
 200141	: Siirry   : Viikko/Yhteensä   : Vaihda sivua   : OK   : Takaisin
 200142	: Siirry   : OK   : Takaisin
-200143	: Siirry   : Äänenvoimakkuus   : Kuuntele   : Oletus   : Takaisin
+200143	: Siirry   : Äänenvoimakkuus   : Esikatselu   : Oletus   : Takaisin
 200144	: Siirry   : Vaihda   : Oletus   : Takaisin
 200145	: Siirry   : Oletus   : OK   : Takaisin
 200146	: Sulje   : Jatka   : Takaisin
@@ -186,7 +186,7 @@ name	Suomi
 200151	: Siirry   : OK   : Takaisin
 200152	: Takaisin
 200153	: Muuta aikaa   : OK   : Takaisin
-200154	: Herätysääni   : Siirry   : Vaihda sivua   : Kuuntele   : OK   : Takaisin
+200154	: Herätysääni   : Siirry   : Vaihda sivua   : Esikatselu   : OK   : Takaisin
 200155	: Ohje   : Valitse/poista kaikki   : Siirry   : Vaihda sivua   : Valintavalikko   : Valitse/poista   : OK   : Takaisin
 200156	: Siirry   : OK   : Takaisin
 200157	: Siirrä vapaasti   : Siirrä   : Valitse   : Zoomaa   : Kiinnitä   : Takaisin
@@ -204,8 +204,8 @@ name	Suomi
 200169	: Ohje   : Välilehti   : Siirry   : Vaihda sivua   : OK   : Takaisin
 200170	: Siirry   : Vaihda sivua   : OK   : Takaisin
 200171	: Siirry   : Vaihda sivua   : OK   : Takaisin
-200172	: Vaihda   : Siirry   : Kuuntele   : OK   : Takaisin
-200173	: Siirry   : Vaihda sivua   : Kuuntele   : OK   : Takaisin
+200172	: Vaihda   : Siirry   : Esikatselu   : OK   : Takaisin
+200173	: Siirry   : Vaihda sivua   : Esikatselu   : OK   : Takaisin
 200174	: Siirry   : Vaihda sivua   : OK   : Takaisin
 200175	: Siirry   : Vaihda sivua   : OK   : Takaisin
 200176	: Siirry   : OK   : Takaisin
@@ -220,13 +220,13 @@ name	Suomi
 200185	: Siirrä paikkaa   : Poista kaikki   : Aseta/Vaihda   : Takaisin
 200186	: Siirrä paikkaa   : Poista kaikki   : Aseta/Vaihda   : Takaisin
 200187	: Siirrä paikkaa   : Poista kaikki   : Aseta/Vaihda   : Takaisin
-200188	: Siirry   : Pikasiirto   : Kuuntele   : OK   : Takaisin
+200188	: Siirry   : Pikasiirto   : Esikatselu   : OK   : Takaisin
 200189	: Tee pikkukuva   : Poista pikkukuva   : Takaisin
 200190	: Siirry   : Vaihda sivua   : OK   : Takaisin
 200191	: Ohje   : Välilehti   : Siirry   : Vaihda sivua   : Takaisin
 200192	: Siirry   : Vaihda sivua   : OK   : Takaisin
-200193	: Muokkaa äänilähdettä   : Välilehti   : Siirry   : Vaihda sivua   : Kuuntele   : OK
-200194	: Muokkaa äänilähdettä   : Välilehti   : Siirry   : Vaihda sivua   : Kuuntele   : OK
+200193	: Muokkaa äänilähdettä   : Välilehti   : Siirry   : Vaihda sivua   : Esikatselu   : OK
+200194	: Muokkaa äänilähdettä   : Välilehti   : Siirry   : Vaihda sivua   : Esikatselu   : OK
 200195	: Vaihda hahmoa   : Siirry   : Säädä   : Siirrä valikkoa   : Sulje
 200196	: Näytä valikko   : Vaihda hahmoa   : Siirry   : Säädä   : Siirrä valikkoa   : Sulje
 200197	: Siirry   : OK   : Takaisin
@@ -240,12 +240,12 @@ name	Suomi
 200205	: Siirry   : Vaihda sivua   : OK   : Takaisin
 200206	: Siirry   : OK   : Takaisin
 200207	: Siirry   : Vaihda sivua   : OK   : Takaisin
-300000	: Ohje   : Siirry   : Vaikeustaso   : Vaihda sivua   : Kuuntele   : Lajittele   : OK   : Takaisin
+300000	: Ohje   : Siirry   : Vaikeustaso   : Vaihda sivua   : Esikatselu   : Lajittele   : OK   : Takaisin
 300001	: Siirry   : OK   /: Sulje
 300002	: Ohje   : Siirry   : Välilehti   : Vaihda sivua   : OK   : Takaisin
-300003	: Muokkaa äänilähdettä   : Välilehti   : Siirry   : Vaihda sivua   : Kuuntele   : OK   : Takaisin
-300004	: Muokkaa äänilähdettä   : Välilehti   : Siirry   : Vaihda sivua   : Kuuntele   : OK   : Takaisin
-300005	: Muokkaa äänilähdettä   : Välilehti   : Siirry   : Vaihda sivua   : Kuuntele   : OK
+300003	: Muokkaa äänilähdettä   : Välilehti   : Siirry   : Vaihda sivua   : Esikatselu   : OK   : Takaisin
+300004	: Muokkaa äänilähdettä   : Välilehti   : Siirry   : Vaihda sivua   : Esikatselu   : OK   : Takaisin
+300005	: Muokkaa äänilähdettä   : Välilehti   : Siirry   : Vaihda sivua   : Esikatselu   : OK
 300006	: Muokkaa äänilähdettä   : Välilehti   : Siirry   : Vaihda sivua   : Kuuntele  : OK
 300007	: Siirry   : Pikasiirto   : Käännä   : Esikatselu   : OK   : Takaisin
 300008	: Siirry   : Pikasiirto   : Käännä   : Zoomaa   : Esikatselu   : OK   : Takaisin
@@ -258,24 +258,24 @@ name	Suomi
 300015	: Siirry   : Vaihda sivua   : OK   : Takaisin
 300016	: Siirry   : Vaihda sivua   : Takaisin
 300017	: Ohje   : Välilehti   : Siirry   : Vaihda sivua   : OK   : Takaisin
-300018	: Herätysääni   : Siirry   +/: Siirry nopeasti   : Kuuntele   : OK   : Takaisin
+300018	: Herätysääni   : Siirry   +/: Siirry nopeasti   : Esikatselu   : OK   : Takaisin
 300019	: Ohje   : Valitse/poista kaikki   : Siirry   : Vaihda sivua   : Valintavalikko   : Valitse/poista   : OK   : Takaisin
 300020	: Siirry   : Vaihda sivua   : Takaisin
 300021	: Ohje   : Siirry   +/: Siirry nopeasti   : OK   : Takaisin
 300022	: Siirry   +/: Siirry nopeasti   : OK   : Takaisin
-300023	: Vaihda   : Siirry   +/: Siirry nopeasti   : Kuuntele   : OK   : Takaisin
-300024	: Välilehti   : Siirry   ＋/: Siirry nopeasti   : Kuuntele   : OK   : Takaisin
+300023	: Vaihda   : Siirry   +/: Siirry nopeasti   : Esikatselu   : OK   : Takaisin
+300024	: Välilehti   : Siirry   ＋/: Siirry nopeasti   : Esikatselu   : OK   : Takaisin
 300025	: Siirry   +/: Siirry nopeasti   : OK   : Takaisin
 300026	: Siirry   +/: Siirry nopeasti   : OK   : Takaisin
 300027	: Näytä ohje   : Ohje   : Vaihda hahmoa   : Ota kuva   : Siirrä hahmoa   : Käännä/Zoomaa   : Akseli/Kallistus   : Valikko   : Palauta paikka   : Takaisin
 300028	: Vaihda hahmoa   : Siirry   : Siirrä valikkoa   : OK   : Sulje
-300029	: Siirry   : Vaihda sivua   : Kuuntele   : OK   : Takaisin
-300030	: Välilehti   : Siirry   : Vaihda sivua   : Kuuntele   : OK   : Takaisin
-300031	: Siirry   : Vaihda sivua   : Kuuntele   /: Siirrä kameraa   : OK   : Takaisin
+300029	: Siirry   : Vaihda sivua   : Esikatselu   : OK   : Takaisin
+300030	: Välilehti   : Siirry   : Vaihda sivua   : Esikatselu   : OK   : Takaisin
+300031	: Siirry   : Vaihda sivua   : Esikatselu   /: Siirrä kameraa   : OK   : Takaisin
 300032	: Siirry   : OK   : Takaisin
 300033	: Valitse   : Pikasiirto   : OK/Vaihda väri   : Takaisin
 300034	: Ohje   : Siirry   : Säädä   : Siirrä näkymää   : Siirrä hahmoa   : OK/Näppäimistö   : Takaisin
-300035	: Siirry   : Vaihda luokkaa   : Siirrä näkymää   : Zoomaa   : Kuuntele   : Vaihda sivua   : OK   : Takaisin
+300035	: Siirry   : Vaihda luokkaa   : Siirrä näkymää   : Zoomaa   : Esikatselu   : Vaihda sivua   : OK   : Takaisin
 300036	: Valitse   : Vaihda sivua   : OK   : Takaisin
 300037	: Siirry   : Vaihda luokkaa   : Vaihda sivua   : OK   : Takaisin
 300038	: Siirry   : Säädä   : OK   : Takaisin
@@ -1213,6 +1213,7 @@ name	Suomi
 32000028	                Paikka Y
 32000029	                Paikka Z
 32000030	Ei ole
+32000031	Tavallinen
 32000032	Katse
 32000035	Animaation paikka
 32000036	Video
@@ -1606,6 +1607,7 @@ name	Suomi
 36000401	Aseta alku
 36000402	Aseta loppu
 36000403	Kopioi viimeisin paikka
+36000500	Tavallinen
 36000501	Retro
 36000502	Pikakuva
 36000503	Pehmeä
@@ -1843,9 +1845,11 @@ name	Suomi
 50000512	Katseen suunta
 50000513	Varjot
 50000514	Asentoryhmät
+50000515	Tavallinen
 50000516	Muokkaa
 50000517	Asento
 50000518	Suunta
+50000519	Tavallinen
 50000520	Peilikuva
 50000521	Luokka
 50000522	Animaatio
@@ -1865,7 +1869,9 @@ name	Suomi
 50000550	Edessä
 50000551	Takana
 50000552	Tumma
+50000553	Tavallinen
 50000554	Vaalea
+50000555	Tavallinen
 50000556	Retro
 50000557	Pikakuva
 50000558	Pehmeä
@@ -1882,6 +1888,7 @@ name	Suomi
 50000569	Alhaalla vasemmalla
 50000570	Ylhäällä oikealla
 50000571	Ylhäällä vasemmalla
+50001000	Tavallinen
 50001001	Rauhanmerkki
 50001002	Sydän
 50001003	Tunnusasento
@@ -1954,6 +1961,7 @@ name	Suomi
 50001071	Miehekäs (seisten) 2
 50001072	Miehekäs (istuen) 1
 50001073	Miehekäs (istuen) 2
+50001100	Tavallinen
 50001101	Silmät kiinni
 50001102	Päättäväinen
 50001103	Tuskainen
@@ -2007,6 +2015,7 @@ name	Suomi
 50001153	Kyyneleet 2
 50001154	Kyyneleet 3
 50001155	Kyyneleet 4
+50001200	Tavallinen
 50001206	Yllättynyt
 50001207	Alaspäin
 50001208	Alaspäin (vähän)

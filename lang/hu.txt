@@ -40,21 +40,21 @@ letters	ŐőŰű
 200004	: Mozgás   : OK   : Vissza
 200005	: Mozgás   : Forgatás   : Zoom   : Forgatás vissza   : OK
 200006	: Mozgás   : Forgatás   : Forgatás/Zoom   : Forgatás vissza   : OK
-200007	: Súgó   : Mozgás   : Nehézség   : Lapozás   : Belehallgatás   : Rendezés   : OK   : Vissza   
+200007	: Súgó   : Mozgás   : Nehézség   : Lapozás   : Előnézet   : Rendezés   : OK   : Vissza   
 200008	: Mozgás   : Nehézség   : OK   : Vissza
 200009	: Mozgás   : OK   : Vissza
 200010	: OK   : Vissza
 200011	: Mozgás   : OK   : Bezárás
 200012	: Mozgás   : OK   : Vissza
-200013	: Mozgás   : Módosítás   : Belehallgatás   : Bezárás
+200013	: Mozgás   : Módosítás   : Előnézet   : Bezárás
 200014	: Mozgás   : OK   : Bezárás
 200015	: Mozgás   : OK
 200016	: Bezárás
 200017	: Súgó   : Mozgás   : Lapváltás   : Lapozás   : OK   : Vissza
 200018	: Mozgás   : Kedvenc   : OK   : Vissza
 200019	: Mozgás   : Kedvenc   : OK   : Vissza
-200020	: Hangforrás szerk.   : Lapváltás   : Mozgás   : Lapozás   : Belehallgatás   : OK   : Vissza
-200021	: Hangforrás szerk.   : Lapváltás   : Mozgás   : Lapozás   : Belehallgatás   : OK   : Vissza
+200020	: Hangforrás szerk.   : Lapváltás   : Mozgás   : Lapozás   : Előnézet   : OK   : Vissza
+200021	: Hangforrás szerk.   : Lapváltás   : Mozgás   : Lapozás   : Előnézet   : OK   : Vissza
 200022	: Mozgás   : OK   : Vissza
 200023	: Mozgás   : Lapozás   : OK   : Vissza
 200024	: Mozgás   : Lapozás   : OK   : Vissza
@@ -68,7 +68,7 @@ letters	ŐőŰű
 200032	Mentés... Kérlek, várj.
 200033	: Mozgás   : OK   : Vissza
 200034	: Mozgás   : Szám típusa   : Lapozás   : OK   : Vissza
-200035	: Súgó   : Lapváltás   : Mozgás   : Lapozás   : Belehallgatás   : OK   : Vissza
+200035	: Súgó   : Lapváltás   : Mozgás   : Lapozás   : Előnézet   : OK   : Vissza
 200036	: Súgó   : Jelölőmód   : OK   : Vissza
 200037	: Súgó   : Mozgás   : Zoom   : OK   : Vissza
 200038	: Szünet   : Súgó   : Zoom   : Keret mutatása   : Dalszöveg be/ki
@@ -90,9 +90,9 @@ letters	ŐőŰű
 200054	: Súgó   : Beállítások   : Főképernyő   : Vonalak be/ki   : Gyors mozgás   : Mozgatás   : Kiválaszt   : Zoom   : Videó megnézése   : Szerkesztőmenü   : OK
 200055	: Súgó   : Beállítások   : Főképernyő   : Vonalak be/ki   : Gyors mozgás   : Mozgatás   : Kiválaszt   : Zoom   : Videó megnézése   : Szerkesztőmenü
 200056	: Mozgás   : OK   : Vissza
-200057	: Lapváltás   : Mozgás   : Lapozás   : Belehallgatás   : OK   : Vissza
-200058	: Súgó   : Mozgás   : BPM/Ütem   : Belehallgatás   : Metronóm   : OK   : Vissza
-200059	: Belehallgatás   : BPM mérése   : Vissza
+200057	: Lapváltás   : Mozgás   : Lapozás   : Előnézet   : OK   : Vissza
+200058	: Súgó   : Mozgás   : BPM/Ütem   : Előnézet   : Metronóm   : OK   : Vissza
+200059	: Előnézet   : BPM mérése   : Vissza
 200060	: Mozgás   : OK   : Vissza
 200061	: Mozgás   : OK   : Vissza
 200062	: Beállítás   : OK/Billentyűzet   : Vissza
@@ -103,42 +103,42 @@ letters	ŐőŰű
 200067	: Mozgás   : Kategória   : Palettára   : Lapozás   : OK   : Vissza
 200068	: Mozgás   : Kategória   : Paletta szerk.   : Lapozás   : OK   : Vissza
 200069	: Súgó   : Mozgás   : Beállítás   : Nézet mozgatása   : Karakter mozgatása   : OK/Billentyűzet   : Vissza
-200070	: Súgó   : Mozgás   : Kategória   : Nézet mozgatása   : Zoom   : Belehallgatás   : Palettára   : Lapozás   : OK   : Vissza
-200071	: Súgó   : Mozgás   : Kategória   : Nézet mozgatása   : Zoom   : Belehallgatás   : Paletta szerk.   : Lapozás   : OK   : Vissza
-200072	: Mozgás   : Beállítás   : Átmenetek ki   : Nézet mozgatása   : Zoom   : Belehallgatás   : OK/Billentyűzet   : Vissza
-200073	: Mozgás   : Kategória   : Nézet mozgatása   : Zoom   : Belehallgatás   : Lapozás   : OK   : Vissza
+200070	: Súgó   : Mozgás   : Kategória   : Nézet mozgatása   : Zoom   : Előnézet   : Palettára   : Lapozás   : OK   : Vissza
+200071	: Súgó   : Mozgás   : Kategória   : Nézet mozgatása   : Zoom   : Előnézet   : Paletta szerk.   : Lapozás   : OK   : Vissza
+200072	: Mozgás   : Beállítás   : Átmenetek ki   : Nézet mozgatása   : Zoom   : Előnézet   : OK/Billentyűzet   : Vissza
+200073	: Mozgás   : Kategória   : Nézet mozgatása   : Zoom   : Előnézet   : Lapozás   : OK   : Vissza
 200074	: Mozgás   : Kategória   : Palettára   : Lapozás   : OK   : Vissza
 200075	: Mozgás   : Kategória   : Paletta szerk.   : Lapozás   : OK   : Vissza
-200076	: Mozgás   : Beállítás   : Átmenetek ki   : Belehallgatás   : OK/Billentyűzet   : Vissza
+200076	: Mozgás   : Beállítás   : Átmenetek ki   : Előnézet   : OK/Billentyűzet   : Vissza
 200077	: Kiválaszt   : Lapozás   : OK   : Vissza
 200078	: Mozgás   : Kategória   : Palettára   : Lapozás   : OK   : Vissza
 200079	: Mozgás   : Kategória   : Paletta szerk.   : Lapozás   : OK   : Vissza
-200080	: Beállítás   : Átmenetek ki   : Belehallgatás   : OK/Billentyűzet   : Vissza
-200081	: Mozgás   : Beállítás   : Átmenetek ki   : Belehallgatás   : OK/Billentyűzet   : Vissza
+200080	: Beállítás   : Átmenetek ki   : Előnézet   : OK/Billentyűzet   : Vissza
+200081	: Mozgás   : Beállítás   : Átmenetek ki   : Előnézet   : OK/Billentyűzet   : Vissza
 200082	: Mozgás   : Kategória   : Nézet mozgatása   : Zoom   : Palettára   : Lapozás   : OK   : Vissza
 200083	: Mozgás   : Kategória   : Nézet mozgatása   : Zoom   : Paletta szerk.   : Lapozás   : OK   : Vissza
-200084	: Mozgás   : Beállítás   : Átmenetek ki   : Nézet mozgatása   : Zoom   : Belehallgatás   : OK/Billentyűzet   : Vissza
+200084	: Mozgás   : Beállítás   : Átmenetek ki   : Nézet mozgatása   : Zoom   : Előnézet   : OK/Billentyűzet   : Vissza
 200085	: Mozgás   : Kategória   : Palettára   : Lapozás   : OK   : Vissza
 200086	: Mozgás   : Kategória   : Paletta szerk.   : Lapozás   : OK   : Vissza
-200087	: Mozgás   : Beállítás   : Átmenetek ki   : Belehallgatás   : OK/Billentyűzet   : Vissza
+200087	: Mozgás   : Beállítás   : Átmenetek ki   : Előnézet   : OK/Billentyűzet   : Vissza
 200088	: Mozgás   : Kategória   : Lapozás   : OK   : Vissza
-200089	: Mozgás   : Belehallgatás   : Lapozás   : OK   : Vissza
-200090	: Mozgás   : Kategória   : Belehallgatás   : Palettára   : Lapozás   : OK   : Vissza
-200091	: Mozgás   : Kategória   : Belehallgatás   : Paletta szerk.   : Lapozás   : OK   : Vissza
-200092	: Súgó   : Mozgás   : Beállítás   /: Kamera mozgatása   +/: Kamera és fókusz   +/: Fókusz mozgatása   : Belehallgatás   : OK/Billentyűzet   : Vissza
+200089	: Mozgás   : Előnézet   : Lapozás   : OK   : Vissza
+200090	: Mozgás   : Kategória   : Előnézet   : Palettára   : Lapozás   : OK   : Vissza
+200091	: Mozgás   : Kategória   : Előnézet   : Paletta szerk.   : Lapozás   : OK   : Vissza
+200092	: Súgó   : Mozgás   : Beállítás   /: Kamera mozgatása   +/: Kamera és fókusz   +/: Fókusz mozgatása   : Előnézet   : OK/Billentyűzet   : Vissza
 200093	: Mozgás   : Beállítás   : OK   : Vissza
 200094	: Beállítás   : Visszaállítás   : Mintaváltás   : OK   : Vissza
-200095	: Mozgás   : Kategória   : Belehallgatás   : Palettára   : Lapozás   : OK   : Vissza
-200096	: Mozgás   : Kategória   : Belehallgatás   : Paletta szerk.   : Lapozás   : OK   : Vissza
-200097	: Mozgás   : Beállítás   : Belehallgatás   : OK/Billentyűzet   : Vissza
-200098	: Mozgás   : Kategória   : Belehallgatás   : Palettára   : Lapozás   : OK   : Vissza
-200099	: Mozgás   : Kategória   : Belehallgatás   : Paletta szerk.   : Lapozás   : OK   : Vissza
-200100	: Mozgás   : Beállítás   : Belehallgatás   : OK/Billentyűzet   : Vissza
+200095	: Mozgás   : Kategória   : Előnézet   : Palettára   : Lapozás   : OK   : Vissza
+200096	: Mozgás   : Kategória   : Előnézet   : Paletta szerk.   : Lapozás   : OK   : Vissza
+200097	: Mozgás   : Beállítás   : Előnézet   : OK/Billentyűzet   : Vissza
+200098	: Mozgás   : Kategória   : Előnézet   : Palettára   : Lapozás   : OK   : Vissza
+200099	: Mozgás   : Kategória   : Előnézet   : Paletta szerk.   : Lapozás   : OK   : Vissza
+200100	: Mozgás   : Beállítás   : Előnézet   : OK/Billentyűzet   : Vissza
 200101	: Mozgás   : Lapozás   : OK   : Vissza
 200102	: Mozgás   : OK   : Vissza
 200103	: Mozgás   : OK   : Vissza
 200104	: Mozgás   : OK   : Vissza
-200105	: Mozgás   : Beállítás   : Belehallgatás   : Metronóm   : OK/Billentyűzet   : Vissza
+200105	: Mozgás   : Beállítás   : Előnézet   : Metronóm   : OK/Billentyűzet   : Vissza
 200106	: Mozgás   : Beállítás   : OK   : Vissza
 200107	: Súgó   : Mozgás   : OK   : Vissza
 200108	: Mozgás   : OK   : Vissza
@@ -164,9 +164,9 @@ letters	ŐőŰű
 200128	: Mozgás   : Beállítás   : Lapozás   : OK   : Bezárás
 200129	: Mozgás   : OK   : Vissza
 200130	: Kilépés   : Alaphelyzet
-200131	: Mozgás   : Lapozás   : Belehallgatás   /: Kamera mozgatása   : OK   : Vissza
-200132	: Mozgás   : Belehallgatás   : Metronóm   : OK   : Vissza
-200133	: Mozgás   : Belehallgatás   : Metronóm   : OK   : Vissza
+200131	: Mozgás   : Lapozás   : Előnézet   /: Kamera mozgatása   : OK   : Vissza
+200132	: Mozgás   : Előnézet   : Metronóm   : OK   : Vissza
+200133	: Mozgás   : Előnézet   : Metronóm   : OK   : Vissza
 200134	: Vissza
 200135	: OK   : Vissza
 200136	: Súgó   : Lapozás   : Mozgás   : OK   : Vissza
@@ -176,7 +176,7 @@ letters	ŐőŰű
 200140	: Mozgás   : Lapozás   : Ranglista: be/ki   : Frissítés   : OK   : Vissza
 200141	: Mozgás   : Heti/Összes   : Lapozás   : OK   : Vissza
 200142	: Mozgás   : OK   : Vissza
-200143	: Mozgás   : Hangerő   : Belehallgatás   : Alapérték   : Vissza
+200143	: Mozgás   : Hangerő   : Előnézet   : Alapérték   : Vissza
 200144	: Mozgás   : Módosítás   : Alapérték   : Vissza
 200145	: Mozgás   : Alapérték   : OK   : Vissza
 200146	: Bezárás   : Tovább   : Vissza
@@ -187,7 +187,7 @@ letters	ŐőŰű
 200151	: Mozgás   : OK   : Vissza
 200152	: Vissza
 200153	: Idő módosítása   : OK   : Vissza
-200154	: Ébresztő típusa   : Mozgás   : Lapozás   : Belehallgatás   : OK   : Vissza
+200154	: Ébresztő típusa   : Mozgás   : Lapozás   : Előnézet   : OK   : Vissza
 200155	: Súgó   : Mind ki/be   : Mozgás   : Lapozás   : Választómenü   : Kijelölés be/ki   : OK   : Vissza
 200156	: Mozgás   : OK   : Vissza
 200157	: Szabad mozgás   : Mozgatás   : Kiválaszt   : Zoom   : Felragaszt   : Vissza
@@ -205,8 +205,8 @@ letters	ŐőŰű
 200169	: Súgó   : Lapváltás   : Mozgás   : Lapozás   : OK   : Vissza
 200170	: Mozgás   : Lapozás   : OK   : Vissza
 200171	: Mozgás   : Lapozás   : OK   : Vissza
-200172	: Módosítás   : Mozgás   : Belehallgatás   : OK   : Vissza
-200173	: Mozgás   : Lapozás   : Belehallgatás   : OK   : Vissza
+200172	: Módosítás   : Mozgás   : Előnézet   : OK   : Vissza
+200173	: Mozgás   : Lapozás   : Előnézet   : OK   : Vissza
 200174	: Mozgás   : Lapozás   : OK   : Vissza
 200175	: Mozgás   : Lapozás   : OK   : Vissza
 200176	: Mozgás   : OK   : Vissza
@@ -221,13 +221,13 @@ letters	ŐőŰű
 200185	: Hely módosítása   : Mindent le   : Lerak/Cserél   : Vissza
 200186	: Hely módosítása   : Mindent le   : Lerak/Cserél   : Vissza
 200187	: Hely módosítása   : Mindent le   : Lerak/Cserél   : Vissza
-200188	: Mozgás   : Gyors mozgás   : Belehallgatás   : OK   : Vissza
+200188	: Mozgás   : Gyors mozgás   : Előnézet   : OK   : Vissza
 200189	: Bélyegkép készítése   : Bélyegkép törlése   : Vissza
 200190	: Mozgás   : Lapozás   : OK   : Vissza
 200191	: Súgó   : Lapváltás   : Mozgás   : Lapozás   : Vissza
 200192	: Mozgás   : Lapozás   : OK   : Vissza
-200193	: Hangforrás szerk.   : Lapváltás   : Mozgás   : Lapozás   : Belehallgatás   : OK
-200194	: Hangforrás szerk.   : Lapváltás   : Mozgás   : Lapozás   : Belehallgatás   : OK
+200193	: Hangforrás szerk.   : Lapváltás   : Mozgás   : Lapozás   : Előnézet   : OK
+200194	: Hangforrás szerk.   : Lapváltás   : Mozgás   : Lapozás   : Előnézet   : OK
 200195	: Karakterváltás   : Mozgás   : Beállítás   : Menü áthelyezése   : Bezárás
 200196	: Menü mutatása   : Karakterváltás   : Mozgás   : Beállítás   : Menü áthelyezése   : Bezárás
 200197	: Mozgás   : OK   : Vissza
@@ -241,12 +241,12 @@ letters	ŐőŰű
 200205	: Mozgás   : Lapozás   : OK   : Vissza
 200206	: Mozgás   : OK   : Vissza
 200207	: Mozgás   : Lapozás   : OK   : Vissza
-300000	: Súgó   : Mozgás   : Nehézség   : Lapozás   : Belehallgatás   : Rendezés   : OK   : Vissza
+300000	: Súgó   : Mozgás   : Nehézség   : Lapozás   : Előnézet   : Rendezés   : OK   : Vissza
 300001	: Mozgás   : OK   /: Bezárás
 300002	: Súgó   : Mozgás   : Lapváltás   : Lapozás   : OK   : Vissza
-300003	: Hangforrás szerk.   : Lapváltás   : Mozgás   : Lapozás   : Belehallgatás   : OK   : Vissza
-300004	: Hangforrás szerk.   : Lapváltás   : Mozgás   : Lapozás   : Belehallgatás   : OK   : Vissza
-300005	: Hangforrás szerk.   : Lapváltás   : Mozgás   : Lapozás   : Belehallgatás   : OK
+300003	: Hangforrás szerk.   : Lapváltás   : Mozgás   : Lapozás   : Előnézet   : OK   : Vissza
+300004	: Hangforrás szerk.   : Lapváltás   : Mozgás   : Lapozás   : Előnézet   : OK   : Vissza
+300005	: Hangforrás szerk.   : Lapváltás   : Mozgás   : Lapozás   : Előnézet   : OK
 300006	: Hangforrás szerk.   : Lapváltás   : Mozgás   : Lapozás   : Belehallgatás  : OK
 300007	: Mozgás   : Gyors mozgás   : Forgatás   : Előnézet   : OK   : Vissza
 300008	: Mozgás   : Gyors mozgás   : Forgatás   : Zoom   : Előnézet   : OK   : Vissza
@@ -259,24 +259,24 @@ letters	ŐőŰű
 300015	: Mozgás   : Lapozás   : OK   : Vissza
 300016	: Mozgás   : Lapozás   : Vissza
 300017	: Súgó   : Lapváltás   : Mozgás   : Lapozás   : OK   : Vissza
-300018	: Ébresztő típusa   : Mozgás   +/: Gyors mozgás   : Belehallgatás   : OK   : Vissza
+300018	: Ébresztő típusa   : Mozgás   +/: Gyors mozgás   : Előnézet   : OK   : Vissza
 300019	: Súgó   : Mind ki/be   : Mozgás   : Lapozás   : Választómenü   : Kijelölés be/ki   : OK   : Vissza
 300020	: Mozgás   : Lapozás   : Vissza
 300021	: Súgó   : Mozgás   +/: Gyors mozgás   : OK   : Vissza
 300022	: Mozgás   +/: Gyors mozgás   : OK   : Vissza
-300023	: Módosítás   : Mozgás   +/: Gyors mozgás   : Belehallgatás   : OK   : Vissza
-300024	: Lapváltás   : Mozgás   ＋/: Gyors mozgás   : Belehallgatás   : OK   : Vissza
+300023	: Módosítás   : Mozgás   +/: Gyors mozgás   : Előnézet   : OK   : Vissza
+300024	: Lapváltás   : Mozgás   ＋/: Gyors mozgás   : Előnézet   : OK   : Vissza
 300025	: Mozgás   +/: Gyors mozgás   : OK   : Vissza
 300026	: Mozgás   +/: Gyors mozgás   : OK   : Vissza
 300027	: Súgó   : Súgó   : Karakterváltás   : Fotó   : Karakter mozgatása   : Forgatás/Zoom   : Tengely/Dőlés   : Menü   : Alaphelyzet   : Vissza
 300028	: Karakterváltás   : Mozgás   : Menü áthelyezése   : OK   : Bezárás
-300029	: Mozgás   : Lapozás   : Belehallgatás   : OK   : Vissza
-300030	: Lapváltás   : Mozgás   : Lapozás   : Belehallgatás   : OK   : Vissza
-300031	: Mozgás   : Lapozás   : Belehallgatás   /: Kamera mozgatása   : OK   : Vissza
+300029	: Mozgás   : Lapozás   : Előnézet   : OK   : Vissza
+300030	: Lapváltás   : Mozgás   : Lapozás   : Előnézet   : OK   : Vissza
+300031	: Mozgás   : Lapozás   : Előnézet   /: Kamera mozgatása   : OK   : Vissza
 300032	: Mozgás   : OK   : Vissza
 300033	: Kiválaszt   : Gyors mozgás   : OK/Színváltás   : Vissza
 300034	: Súgó   : Mozgás   : Beállítás   : Nézet mozgatása   : Karakter mozgatása   : OK/Billentyűzet   : Vissza
-300035	: Mozgás   : Kategória   : Nézet mozgatása   : Zoom   : Belehallgatás   : Lapozás   : OK   : Vissza
+300035	: Mozgás   : Kategória   : Nézet mozgatása   : Zoom   : Előnézet   : Lapozás   : OK   : Vissza
 300036	: Kiválaszt   : Lapozás   : OK   : Vissza
 300037	: Mozgás   : Kategória   : Lapozás   : OK   : Vissza
 300038	: Mozgás   : Beállítás   : OK   : Vissza
@@ -1214,6 +1214,7 @@ letters	ŐőŰű
 32000028	                Hely Y
 32000029	                Hely Z
 32000030	Nincs
+32000031	Normál
 32000032	Tekintet
 32000035	Animáció helye
 32000036	Videó
@@ -1607,6 +1608,7 @@ letters	ŐőŰű
 36000401	Eleje
 36000402	Vége
 36000403	Utolsó hely másolása
+36000500	Normál
 36000501	Retró
 36000502	Polaroid
 36000503	Lágy
@@ -1844,9 +1846,11 @@ letters	ŐőŰű
 50000512	Tekintet iránya
 50000513	Árnyékok
 50000514	Pózcsoportok
+50000515	Normál
 50000516	Szerkesztés
 50000517	Póz
 50000518	Irány
+50000519	Normál
 50000520	Tükrözött
 50000521	Kategória
 50000522	Animáció
@@ -1866,7 +1870,9 @@ letters	ŐőŰű
 50000550	Elöl
 50000551	Hátul
 50000552	Sötét
+50000553	Normál
 50000554	Világos
+50000555	Normál
 50000556	Retró
 50000557	Polaroid
 50000558	Lágy
@@ -1883,6 +1889,7 @@ letters	ŐőŰű
 50000569	Balra lent
 50000570	Jobbra fent
 50000571	Balra fent
+50001000	Normál
 50001001	Győzelem
 50001002	Szív
 50001003	Jellegzetes póz
@@ -1955,6 +1962,7 @@ letters	ŐőŰű
 50001071	Férfiasan (állva) 2
 50001072	Férfiasan (ülve) 1
 50001073	Férfiasan (ülve) 2
+50001100	Normál
 50001101	Csukott szem
 50001102	Elszántság
 50001103	Fájdalom
@@ -2008,6 +2016,7 @@ letters	ŐőŰű
 50001153	Könnyek 2
 50001154	Könnyek 3
 50001155	Könnyek 4
+50001200	Normál
 50001206	Meglepetés
 50001207	Lefelé
 50001208	Lefelé (kicsit)

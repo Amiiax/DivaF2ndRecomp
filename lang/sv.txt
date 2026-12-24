@@ -39,21 +39,21 @@ name	Svenska
 200004	: Flytta   : OK   : Tillbaka
 200005	: Flytta   : Rotera   : Zoom   : Återställ rotation   : OK
 200006	: Flytta   : Rotera   : Rotera/Zoom   : Återställ rotation   : OK
-200007	: Hjälp   : Flytta   : Svårighet   : Byt sida   : Provlyssna   : Sortera   : OK   : Tillbaka   
+200007	: Hjälp   : Flytta   : Svårighet   : Byt sida   : Förhandsvisa   : Sortera   : OK   : Tillbaka   
 200008	: Flytta   : Svårighet   : OK   : Tillbaka
 200009	: Flytta   : OK   : Tillbaka
 200010	: OK   : Tillbaka
 200011	: Flytta   : OK   : Stäng
 200012	: Flytta   : OK   : Tillbaka
-200013	: Flytta   : Ändra   : Provlyssna   : Stäng
+200013	: Flytta   : Ändra   : Förhandsvisa   : Stäng
 200014	: Flytta   : OK   : Stäng
 200015	: Flytta   : OK
 200016	: Stäng
 200017	: Hjälp   : Flytta   : Byt flik   : Byt sida   : OK   : Tillbaka
 200018	: Flytta   : Favorit   : OK   : Tillbaka
 200019	: Flytta   : Favorit   : OK   : Tillbaka
-200020	: Redigera ljudkälla   : Byt flik   : Flytta   : Byt sida   : Provlyssna   : OK   : Tillbaka
-200021	: Redigera ljudkälla   : Byt flik   : Flytta   : Byt sida   : Provlyssna   : OK   : Tillbaka
+200020	: Redigera ljudkälla   : Byt flik   : Flytta   : Byt sida   : Förhandsvisa   : OK   : Tillbaka
+200021	: Redigera ljudkälla   : Byt flik   : Flytta   : Byt sida   : Förhandsvisa   : OK   : Tillbaka
 200022	: Flytta   : OK   : Tillbaka
 200023	: Flytta   : Byt sida   : OK   : Tillbaka
 200024	: Flytta   : Byt sida   : OK   : Tillbaka
@@ -67,7 +67,7 @@ name	Svenska
 200032	Sparar... Vänta.
 200033	: Flytta   : OK   : Tillbaka
 200034	: Flytta   : Typ av spår   : Byt sida   : OK   : Tillbaka
-200035	: Hjälp   : Byt flik   : Flytta   : Byt sida   : Provlyssna   : OK   : Tillbaka
+200035	: Hjälp   : Byt flik   : Flytta   : Byt sida   : Förhandsvisa   : OK   : Tillbaka
 200036	: Hjälp   : Byt markörläge   : OK   : Tillbaka
 200037	: Hjälp   : Flytta   : Zoom   : OK   : Tillbaka
 200038	: Paus   : Visa hjälp   : Zoom   : Visa ram   : Text på/av
@@ -89,9 +89,9 @@ name	Svenska
 200054	: Hjälp   : Alternativ   : Huvudskärm   : Linjer på/av   : Snabbflytt   : Flytta   : Välj   : Zoom   : Visa video   : Redigeringsmeny   : OK
 200055	: Hjälp   : Alternativ   : Huvudskärm   : Linjer på/av   : Snabbflytt   : Flytta   : Välj   : Zoom   : Visa video   : Redigeringsmeny
 200056	: Flytta   : OK   : Tillbaka
-200057	: Byt flik   : Flytta   : Byt sida   : Provlyssna   : OK   : Tillbaka
-200058	: Hjälp   : Flytta   : BPM/Taktart   : Provlyssna   : Metronom   : OK   : Tillbaka
-200059	: Provlyssna   : Mät BPM   : Tillbaka
+200057	: Byt flik   : Flytta   : Byt sida   : Förhandsvisa   : OK   : Tillbaka
+200058	: Hjälp   : Flytta   : BPM/Taktart   : Förhandsvisa   : Metronom   : OK   : Tillbaka
+200059	: Förhandsvisa   : Mät BPM   : Tillbaka
 200060	: Flytta   : OK   : Tillbaka
 200061	: Flytta   : OK   : Tillbaka
 200062	: Ställ in   : OK/Tangentbord   : Tillbaka
@@ -102,42 +102,42 @@ name	Svenska
 200067	: Flytta   : Byt kategori   : Till paletten   : Byt sida   : OK   : Tillbaka
 200068	: Flytta   : Byt kategori   : Ändra palett   : Byt sida   : OK   : Tillbaka
 200069	: Hjälp   : Flytta   : Ställ in   : Flytta vyn   : Flytta figur   : OK/Tangentbord   : Tillbaka
-200070	: Hjälp   : Flytta   : Byt kategori   : Flytta vyn   : Zoom   : Provlyssna   : Till paletten   : Byt sida   : OK   : Tillbaka
-200071	: Hjälp   : Flytta   : Byt kategori   : Flytta vyn   : Zoom   : Provlyssna   : Ändra palett   : Byt sida   : OK   : Tillbaka
-200072	: Flytta   : Ställ in   : Övergångar av   : Flytta vyn   : Zoom   : Provlyssna   : OK/Tangentbord   : Tillbaka
-200073	: Flytta   : Byt kategori   : Flytta vyn   : Zoom   : Provlyssna   : Byt sida   : OK   : Tillbaka
+200070	: Hjälp   : Flytta   : Byt kategori   : Flytta vyn   : Zoom   : Förhandsvisa   : Till paletten   : Byt sida   : OK   : Tillbaka
+200071	: Hjälp   : Flytta   : Byt kategori   : Flytta vyn   : Zoom   : Förhandsvisa   : Ändra palett   : Byt sida   : OK   : Tillbaka
+200072	: Flytta   : Ställ in   : Övergångar av   : Flytta vyn   : Zoom   : Förhandsvisa   : OK/Tangentbord   : Tillbaka
+200073	: Flytta   : Byt kategori   : Flytta vyn   : Zoom   : Förhandsvisa   : Byt sida   : OK   : Tillbaka
 200074	: Flytta   : Byt kategori   : Till paletten   : Byt sida   : OK   : Tillbaka
 200075	: Flytta   : Byt kategori   : Ändra palett   : Byt sida   : OK   : Tillbaka
-200076	: Flytta   : Ställ in   : Övergångar av   : Provlyssna   : OK/Tangentbord   : Tillbaka
+200076	: Flytta   : Ställ in   : Övergångar av   : Förhandsvisa   : OK/Tangentbord   : Tillbaka
 200077	: Välj   : Byt sida   : OK   : Tillbaka
 200078	: Flytta   : Byt kategori   : Till paletten   : Byt sida   : OK   : Tillbaka
 200079	: Flytta   : Byt kategori   : Ändra palett   : Byt sida   : OK   : Tillbaka
-200080	: Ställ in   : Övergångar av   : Provlyssna   : OK/Tangentbord   : Tillbaka
-200081	: Flytta   : Ställ in   : Övergångar av   : Provlyssna   : OK/Tangentbord   : Tillbaka
+200080	: Ställ in   : Övergångar av   : Förhandsvisa   : OK/Tangentbord   : Tillbaka
+200081	: Flytta   : Ställ in   : Övergångar av   : Förhandsvisa   : OK/Tangentbord   : Tillbaka
 200082	: Flytta   : Byt kategori   : Flytta vyn   : Zoom   : Till paletten   : Byt sida   : OK   : Tillbaka
 200083	: Flytta   : Byt kategori   : Flytta vyn   : Zoom   : Ändra palett   : Byt sida   : OK   : Tillbaka
-200084	: Flytta   : Ställ in   : Övergångar av   : Flytta vyn   : Zoom   : Provlyssna   : OK/Tangentbord   : Tillbaka
+200084	: Flytta   : Ställ in   : Övergångar av   : Flytta vyn   : Zoom   : Förhandsvisa   : OK/Tangentbord   : Tillbaka
 200085	: Flytta   : Byt kategori   : Till paletten   : Byt sida   : OK   : Tillbaka
 200086	: Flytta   : Byt kategori   : Ändra palett   : Byt sida   : OK   : Tillbaka
-200087	: Flytta   : Ställ in   : Övergångar av   : Provlyssna   : OK/Tangentbord   : Tillbaka
+200087	: Flytta   : Ställ in   : Övergångar av   : Förhandsvisa   : OK/Tangentbord   : Tillbaka
 200088	: Flytta   : Byt kategori   : Byt sida   : OK   : Tillbaka
-200089	: Flytta   : Provlyssna   : Byt sida   : OK   : Tillbaka
-200090	: Flytta   : Byt kategori   : Provlyssna   : Till paletten   : Byt sida   : OK   : Tillbaka
-200091	: Flytta   : Byt kategori   : Provlyssna   : Ändra palett   : Byt sida   : OK   : Tillbaka
-200092	: Hjälp   : Flytta   : Ställ in   /: Flytta kamera   +/: Kamera och fokus   +/: Flytta fokus   : Provlyssna   : OK/Tangentbord   : Tillbaka
+200089	: Flytta   : Förhandsvisa   : Byt sida   : OK   : Tillbaka
+200090	: Flytta   : Byt kategori   : Förhandsvisa   : Till paletten   : Byt sida   : OK   : Tillbaka
+200091	: Flytta   : Byt kategori   : Förhandsvisa   : Ändra palett   : Byt sida   : OK   : Tillbaka
+200092	: Hjälp   : Flytta   : Ställ in   /: Flytta kamera   +/: Kamera och fokus   +/: Flytta fokus   : Förhandsvisa   : OK/Tangentbord   : Tillbaka
 200093	: Flytta   : Ställ in   : OK   : Tillbaka
 200094	: Ställ in   : Återställ   : Byt mönster   : OK   : Tillbaka
-200095	: Flytta   : Byt kategori   : Provlyssna   : Till paletten   : Byt sida   : OK   : Tillbaka
-200096	: Flytta   : Byt kategori   : Provlyssna   : Ändra palett   : Byt sida   : OK   : Tillbaka
-200097	: Flytta   : Ställ in   : Provlyssna   : OK/Tangentbord   : Tillbaka
-200098	: Flytta   : Byt kategori   : Provlyssna   : Till paletten   : Byt sida   : OK   : Tillbaka
-200099	: Flytta   : Byt kategori   : Provlyssna   : Ändra palett   : Byt sida   : OK   : Tillbaka
-200100	: Flytta   : Ställ in   : Provlyssna   : OK/Tangentbord   : Tillbaka
+200095	: Flytta   : Byt kategori   : Förhandsvisa   : Till paletten   : Byt sida   : OK   : Tillbaka
+200096	: Flytta   : Byt kategori   : Förhandsvisa   : Ändra palett   : Byt sida   : OK   : Tillbaka
+200097	: Flytta   : Ställ in   : Förhandsvisa   : OK/Tangentbord   : Tillbaka
+200098	: Flytta   : Byt kategori   : Förhandsvisa   : Till paletten   : Byt sida   : OK   : Tillbaka
+200099	: Flytta   : Byt kategori   : Förhandsvisa   : Ändra palett   : Byt sida   : OK   : Tillbaka
+200100	: Flytta   : Ställ in   : Förhandsvisa   : OK/Tangentbord   : Tillbaka
 200101	: Flytta   : Byt sida   : OK   : Tillbaka
 200102	: Flytta   : OK   : Tillbaka
 200103	: Flytta   : OK   : Tillbaka
 200104	: Flytta   : OK   : Tillbaka
-200105	: Flytta   : Ställ in   : Provlyssna   : Metronom   : OK/Tangentbord   : Tillbaka
+200105	: Flytta   : Ställ in   : Förhandsvisa   : Metronom   : OK/Tangentbord   : Tillbaka
 200106	: Flytta   : Ställ in   : OK   : Tillbaka
 200107	: Hjälp   : Flytta   : OK   : Tillbaka
 200108	: Flytta   : OK   : Tillbaka
@@ -163,9 +163,9 @@ name	Svenska
 200128	: Flytta   : Ställ in   : Byt sida   : OK   : Stäng
 200129	: Flytta   : OK   : Tillbaka
 200130	: Avsluta   : Återställ läge
-200131	: Flytta   : Byt sida   : Provlyssna   /: Flytta kamera   : OK   : Tillbaka
-200132	: Flytta   : Provlyssna   : Metronom   : OK   : Tillbaka
-200133	: Flytta   : Provlyssna   : Metronom   : OK   : Tillbaka
+200131	: Flytta   : Byt sida   : Förhandsvisa   /: Flytta kamera   : OK   : Tillbaka
+200132	: Flytta   : Förhandsvisa   : Metronom   : OK   : Tillbaka
+200133	: Flytta   : Förhandsvisa   : Metronom   : OK   : Tillbaka
 200134	: Tillbaka
 200135	: OK   : Tillbaka
 200136	: Hjälp   : Byt sida   : Flytta   : OK   : Tillbaka
@@ -175,7 +175,7 @@ name	Svenska
 200140	: Flytta   : Byt sida   : Lägg till/Ta bort ur ranking   : Ladda om   : OK   : Tillbaka
 200141	: Flytta   : Vecka/Totalt   : Byt sida   : OK   : Tillbaka
 200142	: Flytta   : OK   : Tillbaka
-200143	: Flytta   : Volym   : Provlyssna   : Standard   : Tillbaka
+200143	: Flytta   : Volym   : Förhandsvisa   : Standard   : Tillbaka
 200144	: Flytta   : Ändra   : Standard   : Tillbaka
 200145	: Flytta   : Standard   : OK   : Tillbaka
 200146	: Stäng   : Fortsätt   : Tillbaka
@@ -186,7 +186,7 @@ name	Svenska
 200151	: Flytta   : OK   : Tillbaka
 200152	: Tillbaka
 200153	: Ändra tid   : OK   : Tillbaka
-200154	: Typ av alarm   : Flytta   : Byt sida   : Provlyssna   : OK   : Tillbaka
+200154	: Typ av alarm   : Flytta   : Byt sida   : Förhandsvisa   : OK   : Tillbaka
 200155	: Hjälp   : Välj/välj bort alla   : Flytta   : Byt sida   : Valmeny   : Välj/välj bort   : OK   : Tillbaka
 200156	: Flytta   : OK   : Tillbaka
 200157	: Flytta fritt   : Flytta   : Välj   : Zoom   : Fäst   : Tillbaka
@@ -204,8 +204,8 @@ name	Svenska
 200169	: Hjälp   : Byt flik   : Flytta   : Byt sida   : OK   : Tillbaka
 200170	: Flytta   : Byt sida   : OK   : Tillbaka
 200171	: Flytta   : Byt sida   : OK   : Tillbaka
-200172	: Ändra   : Flytta   : Provlyssna   : OK   : Tillbaka
-200173	: Flytta   : Byt sida   : Provlyssna   : OK   : Tillbaka
+200172	: Ändra   : Flytta   : Förhandsvisa   : OK   : Tillbaka
+200173	: Flytta   : Byt sida   : Förhandsvisa   : OK   : Tillbaka
 200174	: Flytta   : Byt sida   : OK   : Tillbaka
 200175	: Flytta   : Byt sida   : OK   : Tillbaka
 200176	: Flytta   : OK   : Tillbaka
@@ -220,13 +220,13 @@ name	Svenska
 200185	: Flytta läge   : Ta bort alla   : Placera/Byt   : Tillbaka
 200186	: Flytta läge   : Ta bort alla   : Placera/Byt   : Tillbaka
 200187	: Flytta läge   : Ta bort alla   : Placera/Byt   : Tillbaka
-200188	: Flytta   : Snabbflytt   : Provlyssna   : OK   : Tillbaka
+200188	: Flytta   : Snabbflytt   : Förhandsvisa   : OK   : Tillbaka
 200189	: Skapa miniatyr   : Ta bort miniatyr   : Tillbaka
 200190	: Flytta   : Byt sida   : OK   : Tillbaka
 200191	: Hjälp   : Byt flik   : Flytta   : Byt sida   : Tillbaka
 200192	: Flytta   : Byt sida   : OK   : Tillbaka
-200193	: Redigera ljudkälla   : Byt flik   : Flytta   : Byt sida   : Provlyssna   : OK
-200194	: Redigera ljudkälla   : Byt flik   : Flytta   : Byt sida   : Provlyssna   : OK
+200193	: Redigera ljudkälla   : Byt flik   : Flytta   : Byt sida   : Förhandsvisa   : OK
+200194	: Redigera ljudkälla   : Byt flik   : Flytta   : Byt sida   : Förhandsvisa   : OK
 200195	: Byt figur   : Flytta   : Ställ in   : Flytta menyn   : Stäng
 200196	: Visa meny   : Byt figur   : Flytta   : Ställ in   : Flytta menyn   : Stäng
 200197	: Flytta   : OK   : Tillbaka
@@ -240,12 +240,12 @@ name	Svenska
 200205	: Flytta   : Byt sida   : OK   : Tillbaka
 200206	: Flytta   : OK   : Tillbaka
 200207	: Flytta   : Byt sida   : OK   : Tillbaka
-300000	: Hjälp   : Flytta   : Svårighet   : Byt sida   : Provlyssna   : Sortera   : OK   : Tillbaka
+300000	: Hjälp   : Flytta   : Svårighet   : Byt sida   : Förhandsvisa   : Sortera   : OK   : Tillbaka
 300001	: Flytta   : OK   /: Stäng
 300002	: Hjälp   : Flytta   : Byt flik   : Byt sida   : OK   : Tillbaka
-300003	: Redigera ljudkälla   : Byt flik   : Flytta   : Byt sida   : Provlyssna   : OK   : Tillbaka
-300004	: Redigera ljudkälla   : Byt flik   : Flytta   : Byt sida   : Provlyssna   : OK   : Tillbaka
-300005	: Redigera ljudkälla   : Byt flik   : Flytta   : Byt sida   : Provlyssna   : OK
+300003	: Redigera ljudkälla   : Byt flik   : Flytta   : Byt sida   : Förhandsvisa   : OK   : Tillbaka
+300004	: Redigera ljudkälla   : Byt flik   : Flytta   : Byt sida   : Förhandsvisa   : OK   : Tillbaka
+300005	: Redigera ljudkälla   : Byt flik   : Flytta   : Byt sida   : Förhandsvisa   : OK
 300006	: Redigera ljudkälla   : Byt flik   : Flytta   : Byt sida   : Provlyssna  : OK
 300007	: Flytta   : Snabbflytt   : Rotera   : Förhandsvisa   : OK   : Tillbaka
 300008	: Flytta   : Snabbflytt   : Rotera   : Zoom   : Förhandsvisa   : OK   : Tillbaka
@@ -258,24 +258,24 @@ name	Svenska
 300015	: Flytta   : Byt sida   : OK   : Tillbaka
 300016	: Flytta   : Byt sida   : Tillbaka
 300017	: Hjälp   : Byt flik   : Flytta   : Byt sida   : OK   : Tillbaka
-300018	: Typ av alarm   : Flytta   +/: Snabbflytt   : Provlyssna   : OK   : Tillbaka
+300018	: Typ av alarm   : Flytta   +/: Snabbflytt   : Förhandsvisa   : OK   : Tillbaka
 300019	: Hjälp   : Välj/välj bort alla   : Flytta   : Byt sida   : Valmeny   : Välj/välj bort   : OK   : Tillbaka
 300020	: Flytta   : Byt sida   : Tillbaka
 300021	: Hjälp   : Flytta   +/: Snabbflytt   : OK   : Tillbaka
 300022	: Flytta   +/: Snabbflytt   : OK   : Tillbaka
-300023	: Ändra   : Flytta   +/: Snabbflytt   : Provlyssna   : OK   : Tillbaka
-300024	: Byt flik   : Flytta   ＋/: Snabbflytt   : Provlyssna   : OK   : Tillbaka
+300023	: Ändra   : Flytta   +/: Snabbflytt   : Förhandsvisa   : OK   : Tillbaka
+300024	: Byt flik   : Flytta   ＋/: Snabbflytt   : Förhandsvisa   : OK   : Tillbaka
 300025	: Flytta   +/: Snabbflytt   : OK   : Tillbaka
 300026	: Flytta   +/: Snabbflytt   : OK   : Tillbaka
 300027	: Visa hjälp   : Hjälp   : Byt figur   : Ta foto   : Flytta figur   : Rotera/Zoom   : Axel/Lutning   : Meny   : Återställ läge   : Tillbaka
 300028	: Byt figur   : Flytta   : Flytta menyn   : OK   : Stäng
-300029	: Flytta   : Byt sida   : Provlyssna   : OK   : Tillbaka
-300030	: Byt flik   : Flytta   : Byt sida   : Provlyssna   : OK   : Tillbaka
-300031	: Flytta   : Byt sida   : Provlyssna   /: Flytta kamera   : OK   : Tillbaka
+300029	: Flytta   : Byt sida   : Förhandsvisa   : OK   : Tillbaka
+300030	: Byt flik   : Flytta   : Byt sida   : Förhandsvisa   : OK   : Tillbaka
+300031	: Flytta   : Byt sida   : Förhandsvisa   /: Flytta kamera   : OK   : Tillbaka
 300032	: Flytta   : OK   : Tillbaka
 300033	: Välj   : Snabbflytt   : OK/Byt färg   : Tillbaka
 300034	: Hjälp   : Flytta   : Ställ in   : Flytta vyn   : Flytta figur   : OK/Tangentbord   : Tillbaka
-300035	: Flytta   : Byt kategori   : Flytta vyn   : Zoom   : Provlyssna   : Byt sida   : OK   : Tillbaka
+300035	: Flytta   : Byt kategori   : Flytta vyn   : Zoom   : Förhandsvisa   : Byt sida   : OK   : Tillbaka
 300036	: Välj   : Byt sida   : OK   : Tillbaka
 300037	: Flytta   : Byt kategori   : Byt sida   : OK   : Tillbaka
 300038	: Flytta   : Ställ in   : OK   : Tillbaka

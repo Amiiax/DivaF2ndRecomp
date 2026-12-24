@@ -2365,9 +2365,9 @@ cstm_skin.26.name	Pierretta (circo)
 34000079	Stick
 35000000	Marcas
 35000002	Exibir modelo
-35000003	Exibir personalização
+35000003	Exibir acessórios
 35000004	Exibir sombra
-35000005	Posição do personagem
+35000005	Posicionamento
 35000006	Animação 1P
 35000007	Itens 1P
 35000008	Expressão 1P
@@ -2376,11 +2376,11 @@ cstm_skin.26.name	Pierretta (circo)
 35000011	Mão direita 1P
 35000012	Olhar 1P
 35000013	Piscada 1P
-35000014	Movimento dos lábios 1P
+35000014	Lábios 1P
 35000016	Exibir modelo
-35000017	Exibir personalização
+35000017	Exibir acessórios
 35000018	Exibir sombra
-35000019	Posição do personagem
+35000019	Posicionamento
 35000020	Animação 2P
 35000021	Itens 2P
 35000022	Expressão 2P
@@ -2389,11 +2389,11 @@ cstm_skin.26.name	Pierretta (circo)
 35000025	Mão direita 2P
 35000026	Olhar 2P
 35000027	Piscada 2P
-35000028	Movimento dos lábios 2P
+35000028	Lábios 2P
 35000030	Exibir modelo
-35000031	Exibir personalização
+35000031	Exibir acessórios
 35000032	Exibir sombra
-35000033	Posição do personagem
+35000033	Posicionamento
 35000034	Animação 3P
 35000035	Itens 3P
 35000036	Expressão 3P
@@ -2402,25 +2402,25 @@ cstm_skin.26.name	Pierretta (circo)
 35000039	Mão direita 3P
 35000040	Olhar 3P
 35000041	Piscada 3P
-35000042	Movimento dos lábios 3P
+35000042	Lábios 3P
 35000052	Piscada
-35000053	Exibir personalização
+35000053	Exibir acessórios
 35000055	Olhar
 35000057	Escolher movimento labial
-35000058	Posição do personagem
+35000058	Posicionamento
 35000059	Exibir sombra
 35000060	Efeitos faciais
 35000061	Exibir modelo
 35000100	▼Personagem
 35000101	▲Personagem
-36000001	Duração da transição
+36000001	Duração transição
 36000002	Exibir modelo
-36000003	Velocidade de reprodução
+36000003	Velocidade
 36000004	Posição inicial
 36000006	Abrir/fechar
 36000007	Piscada
 36000011	Direção
-36000012	Círculo do personagem
+36000012	Círculo personagem
 36000013	Modificar a chave
 36000014	Apagar a chave
 36000015	Adicionar uma chave
@@ -2529,10 +2529,10 @@ cstm_skin.26.name	Pierretta (circo)
 36000214	Brilho (olho dir.)
 36000215	Reserva
 36000218	Tamanho
-36000222	Velocidade de reprodução
+36000222	Velocidade
 36000223	Ajustar o loop
 36000224	Cancelar o loop
-36000225	Não é possível adicionar mais letras.
+36000225	Não cabem mais letras.
 36000226	Posição e ângulo
 36000227	Só posição
 36000228	Só ângulo
@@ -2560,8 +2560,8 @@ cstm_skin.26.name	Pierretta (circo)
 36000250	Fade-out  Turquesa
 36000251	Fade-out  Laranja
 36000252	Fade-out  Roxo
-36000254	Posição inicial da reprodução
-36000255	Posição inicial da reprodução
+36000254	Posição inicial
+36000255	Posição inicial
 36000256	Posição do efeito
 36000302	Centro-direita
 36000303	Centro-esquerda

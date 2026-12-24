@@ -39,21 +39,21 @@ name	Català
 200004	: Mou   : D'acord   : Enrere
 200005	: Mou   : Gira   : Zoom   : Reinicia gir   : D'acord
 200006	: Mou   : Gira   : Gira/Zoom   : Reinicia gir   : D'acord
-200007	: Ajuda   : Mou   : Dificultat   : Pàgina   : Escolta   : Ordena   : D'acord   : Enrere   
+200007	: Ajuda   : Mou   : Dificultat   : Pàgina   : Vista prèvia   : Ordena   : D'acord   : Enrere   
 200008	: Mou   : Dificultat   : D'acord   : Enrere
 200009	: Mou   : D'acord   : Enrere
 200010	: D'acord   : Enrere
 200011	: Mou   : D'acord   : Tanca
 200012	: Mou   : D'acord   : Enrere
-200013	: Mou   : Canvia   : Escolta   : Tanca
+200013	: Mou   : Canvia   : Vista prèvia   : Tanca
 200014	: Mou   : D'acord   : Tanca
 200015	: Mou   : D'acord
 200016	: Tanca
 200017	: Ajuda   : Mou   : Pestanya   : Pàgina   : D'acord   : Enrere
 200018	: Mou   : Preferit   : D'acord   : Enrere
 200019	: Mou   : Preferit   : D'acord   : Enrere
-200020	: Edita font d'àudio   : Pestanya   : Mou   : Pàgina   : Escolta   : D'acord   : Enrere
-200021	: Edita font d'àudio   : Pestanya   : Mou   : Pàgina   : Escolta   : D'acord   : Enrere
+200020	: Edita font d'àudio   : Pestanya   : Mou   : Pàgina   : Vista prèvia   : D'acord   : Enrere
+200021	: Edita font d'àudio   : Pestanya   : Mou   : Pàgina   : Vista prèvia   : D'acord   : Enrere
 200022	: Mou   : D'acord   : Enrere
 200023	: Mou   : Pàgina   : D'acord   : Enrere
 200024	: Mou   : Pàgina   : D'acord   : Enrere
@@ -67,7 +67,7 @@ name	Català
 200032	S'està desant... Espera.
 200033	: Mou   : D'acord   : Enrere
 200034	: Mou   : Tipus de pista   : Pàgina   : D'acord   : Enrere
-200035	: Ajuda   : Pestanya   : Mou   : Pàgina   : Escolta   : D'acord   : Enrere
+200035	: Ajuda   : Pestanya   : Mou   : Pàgina   : Vista prèvia   : D'acord   : Enrere
 200036	: Ajuda   : Mode de marcador   : D'acord   : Enrere
 200037	: Ajuda   : Mou   : Zoom   : D'acord   : Enrere
 200038	: Pausa   : Mostra ajuda   : Zoom   : Mostra marc   : Lletra sí/no
@@ -89,9 +89,9 @@ name	Català
 200054	: Ajuda   : Opcions   : Pantalla principal   : Línies sí/no   : Moviment ràpid   : Mou   : Tria   : Zoom   : Mira vídeo   : Menú d'edició   : D'acord
 200055	: Ajuda   : Opcions   : Pantalla principal   : Línies sí/no   : Moviment ràpid   : Mou   : Tria   : Zoom   : Mira vídeo   : Menú d'edició
 200056	: Mou   : D'acord   : Enrere
-200057	: Pestanya   : Mou   : Pàgina   : Escolta   : D'acord   : Enrere
-200058	: Ajuda   : Mou   : BPM/Compàs   : Escolta   : Metrònom   : D'acord   : Enrere
-200059	: Escolta   : Mesura BPM   : Enrere
+200057	: Pestanya   : Mou   : Pàgina   : Vista prèvia   : D'acord   : Enrere
+200058	: Ajuda   : Mou   : BPM/Compàs   : Vista prèvia   : Metrònom   : D'acord   : Enrere
+200059	: Vista prèvia   : Mesura BPM   : Enrere
 200060	: Mou   : D'acord   : Enrere
 200061	: Mou   : D'acord   : Enrere
 200062	: Ajusta   : D'acord/Teclat   : Enrere
@@ -102,42 +102,42 @@ name	Català
 200067	: Mou   : Categoria   : Desa a la paleta   : Pàgina   : D'acord   : Enrere
 200068	: Mou   : Categoria   : Edita paleta   : Pàgina   : D'acord   : Enrere
 200069	: Ajuda   : Mou   : Ajusta   : Mou la vista   : Mou personatge   : D'acord/Teclat   : Enrere
-200070	: Ajuda   : Mou   : Categoria   : Mou la vista   : Zoom   : Escolta   : Desa a la paleta   : Pàgina   : D'acord   : Enrere
-200071	: Ajuda   : Mou   : Categoria   : Mou la vista   : Zoom   : Escolta   : Edita paleta   : Pàgina   : D'acord   : Enrere
-200072	: Mou   : Ajusta   : Sense transicions   : Mou la vista   : Zoom   : Escolta   : D'acord/Teclat   : Enrere
-200073	: Mou   : Categoria   : Mou la vista   : Zoom   : Escolta   : Pàgina   : D'acord   : Enrere
+200070	: Ajuda   : Mou   : Categoria   : Mou la vista   : Zoom   : Vista prèvia   : Desa a la paleta   : Pàgina   : D'acord   : Enrere
+200071	: Ajuda   : Mou   : Categoria   : Mou la vista   : Zoom   : Vista prèvia   : Edita paleta   : Pàgina   : D'acord   : Enrere
+200072	: Mou   : Ajusta   : Sense transicions   : Mou la vista   : Zoom   : Vista prèvia   : D'acord/Teclat   : Enrere
+200073	: Mou   : Categoria   : Mou la vista   : Zoom   : Vista prèvia   : Pàgina   : D'acord   : Enrere
 200074	: Mou   : Categoria   : Desa a la paleta   : Pàgina   : D'acord   : Enrere
 200075	: Mou   : Categoria   : Edita paleta   : Pàgina   : D'acord   : Enrere
-200076	: Mou   : Ajusta   : Sense transicions   : Escolta   : D'acord/Teclat   : Enrere
+200076	: Mou   : Ajusta   : Sense transicions   : Vista prèvia   : D'acord/Teclat   : Enrere
 200077	: Tria   : Pàgina   : D'acord   : Enrere
 200078	: Mou   : Categoria   : Desa a la paleta   : Pàgina   : D'acord   : Enrere
 200079	: Mou   : Categoria   : Edita paleta   : Pàgina   : D'acord   : Enrere
-200080	: Ajusta   : Sense transicions   : Escolta   : D'acord/Teclat   : Enrere
-200081	: Mou   : Ajusta   : Sense transicions   : Escolta   : D'acord/Teclat   : Enrere
+200080	: Ajusta   : Sense transicions   : Vista prèvia   : D'acord/Teclat   : Enrere
+200081	: Mou   : Ajusta   : Sense transicions   : Vista prèvia   : D'acord/Teclat   : Enrere
 200082	: Mou   : Categoria   : Mou la vista   : Zoom   : Desa a la paleta   : Pàgina   : D'acord   : Enrere
 200083	: Mou   : Categoria   : Mou la vista   : Zoom   : Edita paleta   : Pàgina   : D'acord   : Enrere
-200084	: Mou   : Ajusta   : Sense transicions   : Mou la vista   : Zoom   : Escolta   : D'acord/Teclat   : Enrere
+200084	: Mou   : Ajusta   : Sense transicions   : Mou la vista   : Zoom   : Vista prèvia   : D'acord/Teclat   : Enrere
 200085	: Mou   : Categoria   : Desa a la paleta   : Pàgina   : D'acord   : Enrere
 200086	: Mou   : Categoria   : Edita paleta   : Pàgina   : D'acord   : Enrere
-200087	: Mou   : Ajusta   : Sense transicions   : Escolta   : D'acord/Teclat   : Enrere
+200087	: Mou   : Ajusta   : Sense transicions   : Vista prèvia   : D'acord/Teclat   : Enrere
 200088	: Mou   : Categoria   : Pàgina   : D'acord   : Enrere
-200089	: Mou   : Escolta   : Pàgina   : D'acord   : Enrere
-200090	: Mou   : Categoria   : Escolta   : Desa a la paleta   : Pàgina   : D'acord   : Enrere
-200091	: Mou   : Categoria   : Escolta   : Edita paleta   : Pàgina   : D'acord   : Enrere
-200092	: Ajuda   : Mou   : Ajusta   /: Mou càmera   +/: Càmera i focus   +/: Mou focus   : Escolta   : D'acord/Teclat   : Enrere
+200089	: Mou   : Vista prèvia   : Pàgina   : D'acord   : Enrere
+200090	: Mou   : Categoria   : Vista prèvia   : Desa a la paleta   : Pàgina   : D'acord   : Enrere
+200091	: Mou   : Categoria   : Vista prèvia   : Edita paleta   : Pàgina   : D'acord   : Enrere
+200092	: Ajuda   : Mou   : Ajusta   /: Mou càmera   +/: Càmera i focus   +/: Mou focus   : Vista prèvia   : D'acord/Teclat   : Enrere
 200093	: Mou   : Ajusta   : D'acord   : Enrere
 200094	: Ajusta   : Reinicia   : Canvia patró   : D'acord   : Enrere
-200095	: Mou   : Categoria   : Escolta   : Desa a la paleta   : Pàgina   : D'acord   : Enrere
-200096	: Mou   : Categoria   : Escolta   : Edita paleta   : Pàgina   : D'acord   : Enrere
-200097	: Mou   : Ajusta   : Escolta   : D'acord/Teclat   : Enrere
-200098	: Mou   : Categoria   : Escolta   : Desa a la paleta   : Pàgina   : D'acord   : Enrere
-200099	: Mou   : Categoria   : Escolta   : Edita paleta   : Pàgina   : D'acord   : Enrere
-200100	: Mou   : Ajusta   : Escolta   : D'acord/Teclat   : Enrere
+200095	: Mou   : Categoria   : Vista prèvia   : Desa a la paleta   : Pàgina   : D'acord   : Enrere
+200096	: Mou   : Categoria   : Vista prèvia   : Edita paleta   : Pàgina   : D'acord   : Enrere
+200097	: Mou   : Ajusta   : Vista prèvia   : D'acord/Teclat   : Enrere
+200098	: Mou   : Categoria   : Vista prèvia   : Desa a la paleta   : Pàgina   : D'acord   : Enrere
+200099	: Mou   : Categoria   : Vista prèvia   : Edita paleta   : Pàgina   : D'acord   : Enrere
+200100	: Mou   : Ajusta   : Vista prèvia   : D'acord/Teclat   : Enrere
 200101	: Mou   : Pàgina   : D'acord   : Enrere
 200102	: Mou   : D'acord   : Enrere
 200103	: Mou   : D'acord   : Enrere
 200104	: Mou   : D'acord   : Enrere
-200105	: Mou   : Ajusta   : Escolta   : Metrònom   : D'acord/Teclat   : Enrere
+200105	: Mou   : Ajusta   : Vista prèvia   : Metrònom   : D'acord/Teclat   : Enrere
 200106	: Mou   : Ajusta   : D'acord   : Enrere
 200107	: Ajuda   : Mou   : D'acord   : Enrere
 200108	: Mou   : D'acord   : Enrere
@@ -163,9 +163,9 @@ name	Català
 200128	: Mou   : Ajusta   : Pàgina   : D'acord   : Tanca
 200129	: Mou   : D'acord   : Enrere
 200130	: Surt   : Reinicia posició
-200131	: Mou   : Pàgina   : Escolta   /: Mou càmera   : D'acord   : Enrere
-200132	: Mou   : Escolta   : Metrònom   : D'acord   : Enrere
-200133	: Mou   : Escolta   : Metrònom   : D'acord   : Enrere
+200131	: Mou   : Pàgina   : Vista prèvia   /: Mou càmera   : D'acord   : Enrere
+200132	: Mou   : Vista prèvia   : Metrònom   : D'acord   : Enrere
+200133	: Mou   : Vista prèvia   : Metrònom   : D'acord   : Enrere
 200134	: Enrere
 200135	: D'acord   : Enrere
 200136	: Ajuda   : Pàgina   : Mou   : D'acord   : Enrere
@@ -175,7 +175,7 @@ name	Català
 200140	: Mou   : Pàgina   : Afegeix/treu del rànquing   : Recarrega   : D'acord   : Enrere
 200141	: Mou   : Setmana/Total   : Pàgina   : D'acord   : Enrere
 200142	: Mou   : D'acord   : Enrere
-200143	: Mou   : Volum   : Escolta   : Per defecte   : Enrere
+200143	: Mou   : Volum   : Vista prèvia   : Per defecte   : Enrere
 200144	: Mou   : Canvia   : Per defecte   : Enrere
 200145	: Mou   : Per defecte   : D'acord   : Enrere
 200146	: Tanca   : Continua   : Enrere
@@ -186,7 +186,7 @@ name	Català
 200151	: Mou   : D'acord   : Enrere
 200152	: Enrere
 200153	: Canvia hora   : D'acord   : Enrere
-200154	: Tipus d'alarma   : Mou   : Pàgina   : Escolta   : D'acord   : Enrere
+200154	: Tipus d'alarma   : Mou   : Pàgina   : Vista prèvia   : D'acord   : Enrere
 200155	: Ajuda   : Marca/desmarca tot   : Mou   : Pàgina   : Menú de selecció   : Marca/desmarca   : D'acord   : Enrere
 200156	: Mou   : D'acord   : Enrere
 200157	: Mou lliurement   : Mou   : Tria   : Zoom   : Enganxa   : Enrere
@@ -204,8 +204,8 @@ name	Català
 200169	: Ajuda   : Pestanya   : Mou   : Pàgina   : D'acord   : Enrere
 200170	: Mou   : Pàgina   : D'acord   : Enrere
 200171	: Mou   : Pàgina   : D'acord   : Enrere
-200172	: Canvia   : Mou   : Escolta   : D'acord   : Enrere
-200173	: Mou   : Pàgina   : Escolta   : D'acord   : Enrere
+200172	: Canvia   : Mou   : Vista prèvia   : D'acord   : Enrere
+200173	: Mou   : Pàgina   : Vista prèvia   : D'acord   : Enrere
 200174	: Mou   : Pàgina   : D'acord   : Enrere
 200175	: Mou   : Pàgina   : D'acord   : Enrere
 200176	: Mou   : D'acord   : Enrere
@@ -220,13 +220,13 @@ name	Català
 200185	: Mou posició   : Treu-ho tot   : Col·loca/Canvia   : Enrere
 200186	: Mou posició   : Treu-ho tot   : Col·loca/Canvia   : Enrere
 200187	: Mou posició   : Treu-ho tot   : Col·loca/Canvia   : Enrere
-200188	: Mou   : Moviment ràpid   : Escolta   : D'acord   : Enrere
+200188	: Mou   : Moviment ràpid   : Vista prèvia   : D'acord   : Enrere
 200189	: Crea miniatura   : Esborra miniatura   : Enrere
 200190	: Mou   : Pàgina   : D'acord   : Enrere
 200191	: Ajuda   : Pestanya   : Mou   : Pàgina   : Enrere
 200192	: Mou   : Pàgina   : D'acord   : Enrere
-200193	: Edita font d'àudio   : Pestanya   : Mou   : Pàgina   : Escolta   : D'acord
-200194	: Edita font d'àudio   : Pestanya   : Mou   : Pàgina   : Escolta   : D'acord
+200193	: Edita font d'àudio   : Pestanya   : Mou   : Pàgina   : Vista prèvia   : D'acord
+200194	: Edita font d'àudio   : Pestanya   : Mou   : Pàgina   : Vista prèvia   : D'acord
 200195	: Canvia personatge   : Mou   : Ajusta   : Mou el menú   : Tanca
 200196	: Mostra menú   : Canvia personatge   : Mou   : Ajusta   : Mou el menú   : Tanca
 200197	: Mou   : D'acord   : Enrere
@@ -240,12 +240,12 @@ name	Català
 200205	: Mou   : Pàgina   : D'acord   : Enrere
 200206	: Mou   : D'acord   : Enrere
 200207	: Mou   : Pàgina   : D'acord   : Enrere
-300000	: Ajuda   : Mou   : Dificultat   : Pàgina   : Escolta   : Ordena   : D'acord   : Enrere
+300000	: Ajuda   : Mou   : Dificultat   : Pàgina   : Vista prèvia   : Ordena   : D'acord   : Enrere
 300001	: Mou   : D'acord   /: Tanca
 300002	: Ajuda   : Mou   : Pestanya   : Pàgina   : D'acord   : Enrere
-300003	: Edita font d'àudio   : Pestanya   : Mou   : Pàgina   : Escolta   : D'acord   : Enrere
-300004	: Edita font d'àudio   : Pestanya   : Mou   : Pàgina   : Escolta   : D'acord   : Enrere
-300005	: Edita font d'àudio   : Pestanya   : Mou   : Pàgina   : Escolta   : D'acord
+300003	: Edita font d'àudio   : Pestanya   : Mou   : Pàgina   : Vista prèvia   : D'acord   : Enrere
+300004	: Edita font d'àudio   : Pestanya   : Mou   : Pàgina   : Vista prèvia   : D'acord   : Enrere
+300005	: Edita font d'àudio   : Pestanya   : Mou   : Pàgina   : Vista prèvia   : D'acord
 300006	: Edita font d'àudio   : Pestanya   : Mou   : Pàgina   : Escolta  : D'acord
 300007	: Mou   : Moviment ràpid   : Gira   : Vista prèvia   : D'acord   : Enrere
 300008	: Mou   : Moviment ràpid   : Gira   : Zoom   : Vista prèvia   : D'acord   : Enrere
@@ -258,24 +258,24 @@ name	Català
 300015	: Mou   : Pàgina   : D'acord   : Enrere
 300016	: Mou   : Pàgina   : Enrere
 300017	: Ajuda   : Pestanya   : Mou   : Pàgina   : D'acord   : Enrere
-300018	: Tipus d'alarma   : Mou   +/: Mou ràpid   : Escolta   : D'acord   : Enrere
+300018	: Tipus d'alarma   : Mou   +/: Mou ràpid   : Vista prèvia   : D'acord   : Enrere
 300019	: Ajuda   : Marca/desmarca tot   : Mou   : Pàgina   : Menú de selecció   : Marca/desmarca   : D'acord   : Enrere
 300020	: Mou   : Pàgina   : Enrere
 300021	: Ajuda   : Mou   +/: Mou ràpid   : D'acord   : Enrere
 300022	: Mou   +/: Mou ràpid   : D'acord   : Enrere
-300023	: Canvia   : Mou   +/: Mou ràpid   : Escolta   : D'acord   : Enrere
-300024	: Pestanya   : Mou   ＋/: Mou ràpid   : Escolta   : D'acord   : Enrere
+300023	: Canvia   : Mou   +/: Mou ràpid   : Vista prèvia   : D'acord   : Enrere
+300024	: Pestanya   : Mou   ＋/: Mou ràpid   : Vista prèvia   : D'acord   : Enrere
 300025	: Mou   +/: Mou ràpid   : D'acord   : Enrere
 300026	: Mou   +/: Mou ràpid   : D'acord   : Enrere
 300027	: Mostra ajuda   : Ajuda   : Canvia personatge   : Fes foto   : Mou personatge   : Gira/Zoom   : Eix/Inclinació   : Menú   : Reinicia posició   : Enrere
 300028	: Canvia personatge   : Mou   : Mou el menú   : D'acord   : Tanca
-300029	: Mou   : Pàgina   : Escolta   : D'acord   : Enrere
-300030	: Pestanya   : Mou   : Pàgina   : Escolta   : D'acord   : Enrere
-300031	: Mou   : Pàgina   : Escolta   /: Mou càmera   : D'acord   : Enrere
+300029	: Mou   : Pàgina   : Vista prèvia   : D'acord   : Enrere
+300030	: Pestanya   : Mou   : Pàgina   : Vista prèvia   : D'acord   : Enrere
+300031	: Mou   : Pàgina   : Vista prèvia   /: Mou càmera   : D'acord   : Enrere
 300032	: Mou   : D'acord   : Enrere
 300033	: Tria   : Moviment ràpid   : D'acord/Color   : Enrere
 300034	: Ajuda   : Mou   : Ajusta   : Mou la vista   : Mou personatge   : D'acord/Teclat   : Enrere
-300035	: Mou   : Categoria   : Mou la vista   : Zoom   : Escolta   : Pàgina   : D'acord   : Enrere
+300035	: Mou   : Categoria   : Mou la vista   : Zoom   : Vista prèvia   : Pàgina   : D'acord   : Enrere
 300036	: Tria   : Pàgina   : D'acord   : Enrere
 300037	: Mou   : Categoria   : Pàgina   : D'acord   : Enrere
 300038	: Mou   : Ajusta   : D'acord   : Enrere
@@ -1331,7 +1331,7 @@ name	Català
 35000002	Mostra model
 35000003	Mostra estil
 35000004	Mostra ombra
-35000005	Posició del personatge
+35000005	Posició personatge
 35000006	1P Animació
 35000007	1P Objectes
 35000008	1P Expressió
@@ -1344,7 +1344,7 @@ name	Català
 35000016	Mostra model
 35000017	Mostra estil
 35000018	Mostra ombra
-35000019	Posició del personatge
+35000019	Posició personatge
 35000020	2P Animació
 35000021	2P Objectes
 35000022	2P Expressió
@@ -1357,7 +1357,7 @@ name	Català
 35000030	Mostra model
 35000031	Mostra estil
 35000032	Mostra ombra
-35000033	Posició del personatge
+35000033	Posició personatge
 35000034	3P Animació
 35000035	3P Objectes
 35000036	3P Expressió
@@ -1380,7 +1380,7 @@ name	Català
 35000055	Mirada
 35000056	Animació
 35000057	Moviment de boca
-35000058	Posició del personatge
+35000058	Posició personatge
 35000059	Mostra ombra
 35000060	Efectes facials
 35000061	Mostra model
@@ -1399,13 +1399,13 @@ name	Català
 36000009	Vertical
 36000010	Profunditat
 36000011	Gir
-36000012	Cercle de personatges
+36000012	Cercle personatge
 36000013	Edita punt
 36000014	Esborra punt
 36000015	Afegeix punt
 36000016	Tria on va el punt nou.
 36000017	Tria un punt.
-36000018	Trajectòria de càmera
+36000018	Trajectòria
 36000019	Acceleració
 36000020	Constant
 36000021	Suau
@@ -1547,7 +1547,7 @@ name	Català
 36000253	Temps de joc
 36000254	Punt inicial
 36000255	Punt inicial
-36000256	Posició de l'efecte
+36000256	Posició efecte
 36000301	Centre
 36000302	Centre-dreta
 36000303	Centre-esq.

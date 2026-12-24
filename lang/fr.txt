@@ -1568,9 +1568,9 @@ letters	Œœ
 34000081	Réglages du skin
 35000000	Repères
 35000002	Afficher le modèle
-35000003	Afficher la personnalisation
+35000003	Voir accessoires
 35000004	Afficher l'ombre
-35000005	Position du personnage
+35000005	Placement
 35000006	Animation 1P
 35000007	Objets 1P
 35000008	Expression 1P
@@ -1579,11 +1579,11 @@ letters	Œœ
 35000011	Main droite 1P
 35000012	Regard 1P
 35000013	Clignement 1P
-35000014	Mouvement des lèvres 1P
+35000014	Lèvres 1P
 35000016	Afficher le modèle
-35000017	Afficher la personnalisation
+35000017	Voir accessoires
 35000018	Afficher l'ombre
-35000019	Position du personnage
+35000019	Placement
 35000020	Animation 2P
 35000021	Objets 2P
 35000022	Expression 2P
@@ -1592,11 +1592,11 @@ letters	Œœ
 35000025	Main droite 2P
 35000026	Regard 2P
 35000027	Clignement 2P
-35000028	Mouvement des lèvres 2P
+35000028	Lèvres 2P
 35000030	Afficher le modèle
-35000031	Afficher la personnalisation
+35000031	Voir accessoires
 35000032	Afficher l'ombre
-35000033	Position du personnage
+35000033	Placement
 35000034	Animation 3P
 35000035	Objets 3P
 35000036	Expression 3P
@@ -1605,7 +1605,7 @@ letters	Œœ
 35000039	Main droite 3P
 35000040	Regard 3P
 35000041	Clignement 3P
-35000042	Mouvement des lèvres 3P
+35000042	Lèvres 3P
 35000043	Scène sonore
 35000044	Caméra
 35000045	Fondu
@@ -1614,12 +1614,12 @@ letters	Œœ
 35000048	Rythme
 35000049	Cibles
 35000052	Clignement
-35000053	Afficher la personnalisation
+35000053	Voir accessoires
 35000054	Objets
 35000055	Regard
 35000056	Animation
 35000057	Mouvement des lèvres
-35000058	Position du personnage
+35000058	Placement
 35000059	Afficher l'ombre
 35000060	Effets faciaux
 35000061	Afficher le modèle
@@ -1638,17 +1638,17 @@ letters	Œœ
 36000009	Vertical
 36000010	Profondeur
 36000011	Direction
-36000012	Cercle du personnage
+36000012	Cercle personnage
 36000013	Modifier la clé
 36000014	Supprimer la clé
 36000015	Ajouter une clé
 36000016	Choisissez la position \nde la nouvelle clé.
 36000017	Choisissez la clé à modifier.
-36000018	Trajet de la caméra
+36000018	Trajet de caméra
 36000019	Accélération
 36000020	Linéaire
 36000021	Courbe
-36000022	Inclinaison de la caméra
+36000022	Inclinaison de caméra
 36000023	Copier la dernière position
 36000024	Effets de mise en scène
 36000025	Réinitialiser l'angle
@@ -1755,7 +1755,7 @@ letters	Œœ
 36000222	Vitesse de lecture
 36000223	Régler la boucle
 36000224	Annuler la boucle
-36000225	Impossible d'ajouter d'autres paroles.
+36000225	Plus de place pour les paroles.
 36000226	Position et angle ensemble
 36000227	Position seulement
 36000228	Angle seulement
@@ -1784,8 +1784,8 @@ letters	Œœ
 36000251	Fondu sortant  Orange
 36000252	Fondu sortant  Violet
 36000253	Durée de lecture
-36000254	Position de départ de la lecture
-36000255	Position de départ de la lecture
+36000254	Point de départ
+36000255	Point de départ
 36000256	Position de l'effet
 36000301	Centre
 36000302	Centre-droite

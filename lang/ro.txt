@@ -40,21 +40,21 @@ letters	ĂăōȘșȚț
 200004	: Mișcă   : OK   : Înapoi
 200005	: Mișcă   : Rotește   : Zoom   : Resetează rotația   : OK
 200006	: Mișcă   : Rotește   : Rotire/Zoom   : Resetează rotația   : OK
-200007	: Ajutor   : Mișcă   : Dificultate   : Pagină   : Ascultă   : Sortează   : OK   : Înapoi   
+200007	: Ajutor   : Mișcă   : Dificultate   : Pagină   : Previzualizare   : Sortează   : OK   : Înapoi   
 200008	: Mișcă   : Dificultate   : OK   : Înapoi
 200009	: Mișcă   : OK   : Înapoi
 200010	: OK   : Înapoi
 200011	: Mișcă   : OK   : Închide
 200012	: Mișcă   : OK   : Înapoi
-200013	: Mișcă   : Schimbă   : Ascultă   : Închide
+200013	: Mișcă   : Schimbă   : Previzualizare   : Închide
 200014	: Mișcă   : OK   : Închide
 200015	: Mișcă   : OK
 200016	: Închide
 200017	: Ajutor   : Mișcă   : Altă filă   : Pagină   : OK   : Înapoi
 200018	: Mișcă   : Favorite   : OK   : Înapoi
 200019	: Mișcă   : Favorite   : OK   : Înapoi
-200020	: Editează sursa audio   : Altă filă   : Mișcă   : Pagină   : Ascultă   : OK   : Înapoi
-200021	: Editează sursa audio   : Altă filă   : Mișcă   : Pagină   : Ascultă   : OK   : Înapoi
+200020	: Editează sursa audio   : Altă filă   : Mișcă   : Pagină   : Previzualizare   : OK   : Înapoi
+200021	: Editează sursa audio   : Altă filă   : Mișcă   : Pagină   : Previzualizare   : OK   : Înapoi
 200022	: Mișcă   : OK   : Înapoi
 200023	: Mișcă   : Pagină   : OK   : Înapoi
 200024	: Mișcă   : Pagină   : OK   : Înapoi
@@ -68,7 +68,7 @@ letters	ĂăōȘșȚț
 200032	Se salvează... Așteaptă.
 200033	: Mișcă   : OK   : Înapoi
 200034	: Mișcă   : Tipul piesei   : Pagină   : OK   : Înapoi
-200035	: Ajutor   : Altă filă   : Mișcă   : Pagină   : Ascultă   : OK   : Înapoi
+200035	: Ajutor   : Altă filă   : Mișcă   : Pagină   : Previzualizare   : OK   : Înapoi
 200036	: Ajutor   : Mod marcaje   : OK   : Înapoi
 200037	: Ajutor   : Mișcă   : Zoom   : OK   : Înapoi
 200038	: Pauză   : Ajutor   : Zoom   : Arată cadrul   : Versuri da/nu
@@ -90,9 +90,9 @@ letters	ĂăōȘșȚț
 200054	: Ajutor   : Opțiuni   : Ecran principal   : Linii da/nu   : Mișcare rapidă   : Mută   : Alege   : Zoom   : Vezi clipul   : Meniu editare   : OK
 200055	: Ajutor   : Opțiuni   : Ecran principal   : Linii da/nu   : Mișcare rapidă   : Mută   : Alege   : Zoom   : Vezi clipul   : Meniu editare
 200056	: Mișcă   : OK   : Înapoi
-200057	: Altă filă   : Mișcă   : Pagină   : Ascultă   : OK   : Înapoi
-200058	: Ajutor   : Mișcă   : BPM/Măsură   : Ascultă   : Metronom   : OK   : Înapoi
-200059	: Ascultă   : Măsoară BPM   : Înapoi
+200057	: Altă filă   : Mișcă   : Pagină   : Previzualizare   : OK   : Înapoi
+200058	: Ajutor   : Mișcă   : BPM/Măsură   : Previzualizare   : Metronom   : OK   : Înapoi
+200059	: Previzualizare   : Măsoară BPM   : Înapoi
 200060	: Mișcă   : OK   : Înapoi
 200061	: Mișcă   : OK   : Înapoi
 200062	: Reglează   : OK/Tastatură   : Înapoi
@@ -103,42 +103,42 @@ letters	ĂăōȘșȚț
 200067	: Mișcă   : Categorie   : Pune în paletă   : Pagină   : OK   : Înapoi
 200068	: Mișcă   : Categorie   : Editează paleta   : Pagină   : OK   : Înapoi
 200069	: Ajutor   : Mișcă   : Reglează   : Mută vederea   : Mută personajul   : OK/Tastatură   : Înapoi
-200070	: Ajutor   : Mișcă   : Categorie   : Mută vederea   : Zoom   : Ascultă   : Pune în paletă   : Pagină   : OK   : Înapoi
-200071	: Ajutor   : Mișcă   : Categorie   : Mută vederea   : Zoom   : Ascultă   : Editează paleta   : Pagină   : OK   : Înapoi
-200072	: Mișcă   : Reglează   : Fără tranziții   : Mută vederea   : Zoom   : Ascultă   : OK/Tastatură   : Înapoi
-200073	: Mișcă   : Categorie   : Mută vederea   : Zoom   : Ascultă   : Pagină   : OK   : Înapoi
+200070	: Ajutor   : Mișcă   : Categorie   : Mută vederea   : Zoom   : Previzualizare   : Pune în paletă   : Pagină   : OK   : Înapoi
+200071	: Ajutor   : Mișcă   : Categorie   : Mută vederea   : Zoom   : Previzualizare   : Editează paleta   : Pagină   : OK   : Înapoi
+200072	: Mișcă   : Reglează   : Fără tranziții   : Mută vederea   : Zoom   : Previzualizare   : OK/Tastatură   : Înapoi
+200073	: Mișcă   : Categorie   : Mută vederea   : Zoom   : Previzualizare   : Pagină   : OK   : Înapoi
 200074	: Mișcă   : Categorie   : Pune în paletă   : Pagină   : OK   : Înapoi
 200075	: Mișcă   : Categorie   : Editează paleta   : Pagină   : OK   : Înapoi
-200076	: Mișcă   : Reglează   : Fără tranziții   : Ascultă   : OK/Tastatură   : Înapoi
+200076	: Mișcă   : Reglează   : Fără tranziții   : Previzualizare   : OK/Tastatură   : Înapoi
 200077	: Alege   : Pagină   : OK   : Înapoi
 200078	: Mișcă   : Categorie   : Pune în paletă   : Pagină   : OK   : Înapoi
 200079	: Mișcă   : Categorie   : Editează paleta   : Pagină   : OK   : Înapoi
-200080	: Reglează   : Fără tranziții   : Ascultă   : OK/Tastatură   : Înapoi
-200081	: Mișcă   : Reglează   : Fără tranziții   : Ascultă   : OK/Tastatură   : Înapoi
+200080	: Reglează   : Fără tranziții   : Previzualizare   : OK/Tastatură   : Înapoi
+200081	: Mișcă   : Reglează   : Fără tranziții   : Previzualizare   : OK/Tastatură   : Înapoi
 200082	: Mișcă   : Categorie   : Mută vederea   : Zoom   : Pune în paletă   : Pagină   : OK   : Înapoi
 200083	: Mișcă   : Categorie   : Mută vederea   : Zoom   : Editează paleta   : Pagină   : OK   : Înapoi
-200084	: Mișcă   : Reglează   : Fără tranziții   : Mută vederea   : Zoom   : Ascultă   : OK/Tastatură   : Înapoi
+200084	: Mișcă   : Reglează   : Fără tranziții   : Mută vederea   : Zoom   : Previzualizare   : OK/Tastatură   : Înapoi
 200085	: Mișcă   : Categorie   : Pune în paletă   : Pagină   : OK   : Înapoi
 200086	: Mișcă   : Categorie   : Editează paleta   : Pagină   : OK   : Înapoi
-200087	: Mișcă   : Reglează   : Fără tranziții   : Ascultă   : OK/Tastatură   : Înapoi
+200087	: Mișcă   : Reglează   : Fără tranziții   : Previzualizare   : OK/Tastatură   : Înapoi
 200088	: Mișcă   : Categorie   : Pagină   : OK   : Înapoi
-200089	: Mișcă   : Ascultă   : Pagină   : OK   : Înapoi
-200090	: Mișcă   : Categorie   : Ascultă   : Pune în paletă   : Pagină   : OK   : Înapoi
-200091	: Mișcă   : Categorie   : Ascultă   : Editează paleta   : Pagină   : OK   : Înapoi
-200092	: Ajutor   : Mișcă   : Reglează   /: Mută camera   +/: Cameră și focalizare   +/: Mută focalizarea   : Ascultă   : OK/Tastatură   : Înapoi
+200089	: Mișcă   : Previzualizare   : Pagină   : OK   : Înapoi
+200090	: Mișcă   : Categorie   : Previzualizare   : Pune în paletă   : Pagină   : OK   : Înapoi
+200091	: Mișcă   : Categorie   : Previzualizare   : Editează paleta   : Pagină   : OK   : Înapoi
+200092	: Ajutor   : Mișcă   : Reglează   /: Mută camera   +/: Cameră și focalizare   +/: Mută focalizarea   : Previzualizare   : OK/Tastatură   : Înapoi
 200093	: Mișcă   : Reglează   : OK   : Înapoi
 200094	: Reglează   : Resetează   : Schimbă modelul   : OK   : Înapoi
-200095	: Mișcă   : Categorie   : Ascultă   : Pune în paletă   : Pagină   : OK   : Înapoi
-200096	: Mișcă   : Categorie   : Ascultă   : Editează paleta   : Pagină   : OK   : Înapoi
-200097	: Mișcă   : Reglează   : Ascultă   : OK/Tastatură   : Înapoi
-200098	: Mișcă   : Categorie   : Ascultă   : Pune în paletă   : Pagină   : OK   : Înapoi
-200099	: Mișcă   : Categorie   : Ascultă   : Editează paleta   : Pagină   : OK   : Înapoi
-200100	: Mișcă   : Reglează   : Ascultă   : OK/Tastatură   : Înapoi
+200095	: Mișcă   : Categorie   : Previzualizare   : Pune în paletă   : Pagină   : OK   : Înapoi
+200096	: Mișcă   : Categorie   : Previzualizare   : Editează paleta   : Pagină   : OK   : Înapoi
+200097	: Mișcă   : Reglează   : Previzualizare   : OK/Tastatură   : Înapoi
+200098	: Mișcă   : Categorie   : Previzualizare   : Pune în paletă   : Pagină   : OK   : Înapoi
+200099	: Mișcă   : Categorie   : Previzualizare   : Editează paleta   : Pagină   : OK   : Înapoi
+200100	: Mișcă   : Reglează   : Previzualizare   : OK/Tastatură   : Înapoi
 200101	: Mișcă   : Pagină   : OK   : Înapoi
 200102	: Mișcă   : OK   : Înapoi
 200103	: Mișcă   : OK   : Înapoi
 200104	: Mișcă   : OK   : Înapoi
-200105	: Mișcă   : Reglează   : Ascultă   : Metronom   : OK/Tastatură   : Înapoi
+200105	: Mișcă   : Reglează   : Previzualizare   : Metronom   : OK/Tastatură   : Înapoi
 200106	: Mișcă   : Reglează   : OK   : Înapoi
 200107	: Ajutor   : Mișcă   : OK   : Înapoi
 200108	: Mișcă   : OK   : Înapoi
@@ -164,9 +164,9 @@ letters	ĂăōȘșȚț
 200128	: Mișcă   : Reglează   : Pagină   : OK   : Închide
 200129	: Mișcă   : OK   : Înapoi
 200130	: Ieșire   : Resetează poziția
-200131	: Mișcă   : Pagină   : Ascultă   /: Mută camera   : OK   : Înapoi
-200132	: Mișcă   : Ascultă   : Metronom   : OK   : Înapoi
-200133	: Mișcă   : Ascultă   : Metronom   : OK   : Înapoi
+200131	: Mișcă   : Pagină   : Previzualizare   /: Mută camera   : OK   : Înapoi
+200132	: Mișcă   : Previzualizare   : Metronom   : OK   : Înapoi
+200133	: Mișcă   : Previzualizare   : Metronom   : OK   : Înapoi
 200134	: Înapoi
 200135	: OK   : Înapoi
 200136	: Ajutor   : Pagină   : Mișcă   : OK   : Înapoi
@@ -176,7 +176,7 @@ letters	ĂăōȘșȚț
 200140	: Mișcă   : Pagină   : Clasament: da/nu   : Actualizează   : OK   : Înapoi
 200141	: Mișcă   : Săptămână/Total   : Pagină   : OK   : Înapoi
 200142	: Mișcă   : OK   : Înapoi
-200143	: Mișcă   : Volum   : Ascultă   : Implicit   : Înapoi
+200143	: Mișcă   : Volum   : Previzualizare   : Implicit   : Înapoi
 200144	: Mișcă   : Schimbă   : Implicit   : Înapoi
 200145	: Mișcă   : Implicit   : OK   : Înapoi
 200146	: Închide   : Continuă   : Înapoi
@@ -187,7 +187,7 @@ letters	ĂăōȘșȚț
 200151	: Mișcă   : OK   : Înapoi
 200152	: Înapoi
 200153	: Schimbă ora   : OK   : Înapoi
-200154	: Tip de alarmă   : Mișcă   : Pagină   : Ascultă   : OK   : Înapoi
+200154	: Tip de alarmă   : Mișcă   : Pagină   : Previzualizare   : OK   : Înapoi
 200155	: Ajutor   : Bifează tot/nimic   : Mișcă   : Pagină   : Meniu selecție   : Bifează/debifează   : OK   : Înapoi
 200156	: Mișcă   : OK   : Înapoi
 200157	: Mișcare liberă   : Mută   : Alege   : Zoom   : Lipește   : Înapoi
@@ -205,8 +205,8 @@ letters	ĂăōȘșȚț
 200169	: Ajutor   : Altă filă   : Mișcă   : Pagină   : OK   : Înapoi
 200170	: Mișcă   : Pagină   : OK   : Înapoi
 200171	: Mișcă   : Pagină   : OK   : Înapoi
-200172	: Schimbă   : Mișcă   : Ascultă   : OK   : Înapoi
-200173	: Mișcă   : Pagină   : Ascultă   : OK   : Înapoi
+200172	: Schimbă   : Mișcă   : Previzualizare   : OK   : Înapoi
+200173	: Mișcă   : Pagină   : Previzualizare   : OK   : Înapoi
 200174	: Mișcă   : Pagină   : OK   : Înapoi
 200175	: Mișcă   : Pagină   : OK   : Înapoi
 200176	: Mișcă   : OK   : Înapoi
@@ -221,13 +221,13 @@ letters	ĂăōȘșȚț
 200185	: Mută poziția   : Dă jos tot   : Pune/Schimbă   : Înapoi
 200186	: Mută poziția   : Dă jos tot   : Pune/Schimbă   : Înapoi
 200187	: Mută poziția   : Dă jos tot   : Pune/Schimbă   : Înapoi
-200188	: Mișcă   : Mișcare rapidă   : Ascultă   : OK   : Înapoi
+200188	: Mișcă   : Mișcare rapidă   : Previzualizare   : OK   : Înapoi
 200189	: Creează miniatură   : Șterge miniatura   : Înapoi
 200190	: Mișcă   : Pagină   : OK   : Înapoi
 200191	: Ajutor   : Altă filă   : Mișcă   : Pagină   : Înapoi
 200192	: Mișcă   : Pagină   : OK   : Înapoi
-200193	: Editează sursa audio   : Altă filă   : Mișcă   : Pagină   : Ascultă   : OK
-200194	: Editează sursa audio   : Altă filă   : Mișcă   : Pagină   : Ascultă   : OK
+200193	: Editează sursa audio   : Altă filă   : Mișcă   : Pagină   : Previzualizare   : OK
+200194	: Editează sursa audio   : Altă filă   : Mișcă   : Pagină   : Previzualizare   : OK
 200195	: Alt personaj   : Mișcă   : Reglează   : Mută meniul   : Închide
 200196	: Arată meniul   : Alt personaj   : Mișcă   : Reglează   : Mută meniul   : Închide
 200197	: Mișcă   : OK   : Înapoi
@@ -241,12 +241,12 @@ letters	ĂăōȘșȚț
 200205	: Mișcă   : Pagină   : OK   : Înapoi
 200206	: Mișcă   : OK   : Înapoi
 200207	: Mișcă   : Pagină   : OK   : Înapoi
-300000	: Ajutor   : Mișcă   : Dificultate   : Pagină   : Ascultă   : Sortează   : OK   : Înapoi
+300000	: Ajutor   : Mișcă   : Dificultate   : Pagină   : Previzualizare   : Sortează   : OK   : Înapoi
 300001	: Mișcă   : OK   /: Închide
 300002	: Ajutor   : Mișcă   : Altă filă   : Pagină   : OK   : Înapoi
-300003	: Editează sursa audio   : Altă filă   : Mișcă   : Pagină   : Ascultă   : OK   : Înapoi
-300004	: Editează sursa audio   : Altă filă   : Mișcă   : Pagină   : Ascultă   : OK   : Înapoi
-300005	: Editează sursa audio   : Altă filă   : Mișcă   : Pagină   : Ascultă   : OK
+300003	: Editează sursa audio   : Altă filă   : Mișcă   : Pagină   : Previzualizare   : OK   : Înapoi
+300004	: Editează sursa audio   : Altă filă   : Mișcă   : Pagină   : Previzualizare   : OK   : Înapoi
+300005	: Editează sursa audio   : Altă filă   : Mișcă   : Pagină   : Previzualizare   : OK
 300006	: Editează sursa audio   : Altă filă   : Mișcă   : Pagină   : Ascultă  : OK
 300007	: Mișcă   : Mișcare rapidă   : Rotește   : Previzualizare   : OK   : Înapoi
 300008	: Mișcă   : Mișcare rapidă   : Rotește   : Zoom   : Previzualizare   : OK   : Înapoi
@@ -259,24 +259,24 @@ letters	ĂăōȘșȚț
 300015	: Mișcă   : Pagină   : OK   : Înapoi
 300016	: Mișcă   : Pagină   : Înapoi
 300017	: Ajutor   : Altă filă   : Mișcă   : Pagină   : OK   : Înapoi
-300018	: Tip de alarmă   : Mișcă   +/: Mișcare rapidă   : Ascultă   : OK   : Înapoi
+300018	: Tip de alarmă   : Mișcă   +/: Mișcare rapidă   : Previzualizare   : OK   : Înapoi
 300019	: Ajutor   : Bifează tot/nimic   : Mișcă   : Pagină   : Meniu selecție   : Bifează/debifează   : OK   : Înapoi
 300020	: Mișcă   : Pagină   : Înapoi
 300021	: Ajutor   : Mișcă   +/: Mișcare rapidă   : OK   : Înapoi
 300022	: Mișcă   +/: Mișcare rapidă   : OK   : Înapoi
-300023	: Schimbă   : Mișcă   +/: Mișcare rapidă   : Ascultă   : OK   : Înapoi
-300024	: Altă filă   : Mișcă   ＋/: Mișcare rapidă   : Ascultă   : OK   : Înapoi
+300023	: Schimbă   : Mișcă   +/: Mișcare rapidă   : Previzualizare   : OK   : Înapoi
+300024	: Altă filă   : Mișcă   ＋/: Mișcare rapidă   : Previzualizare   : OK   : Înapoi
 300025	: Mișcă   +/: Mișcare rapidă   : OK   : Înapoi
 300026	: Mișcă   +/: Mișcare rapidă   : OK   : Înapoi
 300027	: Ajutor   : Ajutor   : Alt personaj   : Fă o poză   : Mută personajul   : Rotire/Zoom   : Axă/Înclinare   : Meniu   : Resetează poziția   : Înapoi
 300028	: Alt personaj   : Mișcă   : Mută meniul   : OK   : Închide
-300029	: Mișcă   : Pagină   : Ascultă   : OK   : Înapoi
-300030	: Altă filă   : Mișcă   : Pagină   : Ascultă   : OK   : Înapoi
-300031	: Mișcă   : Pagină   : Ascultă   /: Mută camera   : OK   : Înapoi
+300029	: Mișcă   : Pagină   : Previzualizare   : OK   : Înapoi
+300030	: Altă filă   : Mișcă   : Pagină   : Previzualizare   : OK   : Înapoi
+300031	: Mișcă   : Pagină   : Previzualizare   /: Mută camera   : OK   : Înapoi
 300032	: Mișcă   : OK   : Înapoi
 300033	: Alege   : Mișcare rapidă   : OK/Culoare   : Înapoi
 300034	: Ajutor   : Mișcă   : Reglează   : Mută vederea   : Mută personajul   : OK/Tastatură   : Înapoi
-300035	: Mișcă   : Categorie   : Mută vederea   : Zoom   : Ascultă   : Pagină   : OK   : Înapoi
+300035	: Mișcă   : Categorie   : Mută vederea   : Zoom   : Previzualizare   : Pagină   : OK   : Înapoi
 300036	: Alege   : Pagină   : OK   : Înapoi
 300037	: Mișcă   : Categorie   : Pagină   : OK   : Înapoi
 300038	: Mișcă   : Reglează   : OK   : Înapoi
@@ -1332,7 +1332,7 @@ letters	ĂăōȘșȚț
 35000002	Arată modelul
 35000003	Arată stilul
 35000004	Arată umbra
-35000005	Poziția personajului
+35000005	Poziție personaj
 35000006	1P Animație
 35000007	1P Obiecte
 35000008	1P Expresie
@@ -1345,7 +1345,7 @@ letters	ĂăōȘșȚț
 35000016	Arată modelul
 35000017	Arată stilul
 35000018	Arată umbra
-35000019	Poziția personajului
+35000019	Poziție personaj
 35000020	2P Animație
 35000021	2P Obiecte
 35000022	2P Expresie
@@ -1358,7 +1358,7 @@ letters	ĂăōȘșȚț
 35000030	Arată modelul
 35000031	Arată stilul
 35000032	Arată umbra
-35000033	Poziția personajului
+35000033	Poziție personaj
 35000034	3P Animație
 35000035	3P Obiecte
 35000036	3P Expresie
@@ -1381,7 +1381,7 @@ letters	ĂăōȘșȚț
 35000055	Privire
 35000056	Animație
 35000057	Mișcarea buzelor
-35000058	Poziția personajului
+35000058	Poziție personaj
 35000059	Arată umbra
 35000060	Efecte faciale
 35000061	Arată modelul

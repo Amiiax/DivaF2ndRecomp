@@ -1214,6 +1214,7 @@ letters	ČčĎďĚěňŘřŠšťŮůŽž
 32000028	                Pozice Y
 32000029	                Pozice Z
 32000030	Nic
+32000031	Normální
 32000032	Pohled
 32000035	Pozice animace
 32000036	Klip
@@ -1607,6 +1608,7 @@ letters	ČčĎďĚěňŘřŠšťŮůŽž
 36000401	Určit začátek
 36000402	Určit konec
 36000403	Kopírovat minulou pozici
+36000500	Normální
 36000501	Retro
 36000502	Polaroid
 36000503	Jemný
@@ -1844,9 +1846,11 @@ letters	ČčĎďĚěňŘřŠšťŮůŽž
 50000512	Směr pohledu
 50000513	Stíny
 50000514	Skupiny póz
+50000515	Normální
 50000516	Upravit
 50000517	Póza
 50000518	Natočení
+50000519	Normální
 50000520	Zrcadlově
 50000521	Kategorie
 50000522	Animace
@@ -1866,7 +1870,9 @@ letters	ČčĎďĚěňŘřŠšťŮůŽž
 50000550	Vpředu
 50000551	Vzadu
 50000552	Tmavý
+50000553	Normální
 50000554	Světlý
+50000555	Normální
 50000556	Retro
 50000557	Polaroid
 50000558	Jemný
@@ -1883,6 +1889,7 @@ letters	ČčĎďĚěňŘřŠšťŮůŽž
 50000569	Vlevo dole
 50000570	Vpravo nahoře
 50000571	Vlevo nahoře
+50001000	Normální
 50001001	Véčko
 50001002	Srdce
 50001003	Typická póza
@@ -1955,6 +1962,7 @@ letters	ČčĎďĚěňŘřŠšťŮůŽž
 50001071	Chlapsky (vestoje) 2
 50001072	Chlapsky (vsedě) 1
 50001073	Chlapsky (vsedě) 2
+50001100	Normální
 50001101	Zavřené oči
 50001102	Odhodlání
 50001103	Bolest
@@ -2008,6 +2016,7 @@ letters	ČčĎďĚěňŘřŠšťŮůŽž
 50001153	Slzy 2
 50001154	Slzy 3
 50001155	Slzy 4
+50001200	Normální
 50001206	Překvapení
 50001207	Koutky dolů
 50001208	Koutky dolů (mírně)

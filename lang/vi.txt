@@ -40,21 +40,21 @@ letters	ĂăĐđĩũơƯưẠạẢảẤấầẨẩẫậắằẳẵẶặẹ
 200004	: Di chuyển   : OK   : Quay lại
 200005	: Di chuyển   : Xoay   : Zoom   : Đặt lại góc xoay   : OK
 200006	: Di chuyển   : Xoay   : Xoay/Zoom   : Đặt lại góc xoay   : OK
-200007	: Trợ giúp   : Di chuyển   : Độ khó   : Trang   : Nghe thử   : Sắp xếp   : OK   : Quay lại   
+200007	: Trợ giúp   : Di chuyển   : Độ khó   : Trang   : Xem trước   : Sắp xếp   : OK   : Quay lại   
 200008	: Di chuyển   : Độ khó   : OK   : Quay lại
 200009	: Di chuyển   : OK   : Quay lại
 200010	: OK   : Quay lại
 200011	: Di chuyển   : OK   : Đóng
 200012	: Di chuyển   : OK   : Quay lại
-200013	: Di chuyển   : Đổi   : Nghe thử   : Đóng
+200013	: Di chuyển   : Đổi   : Xem trước   : Đóng
 200014	: Di chuyển   : OK   : Đóng
 200015	: Di chuyển   : OK
 200016	: Đóng
 200017	: Trợ giúp   : Di chuyển   : Đổi thẻ   : Trang   : OK   : Quay lại
 200018	: Di chuyển   : Yêu thích   : OK   : Quay lại
 200019	: Di chuyển   : Yêu thích   : OK   : Quay lại
-200020	: Sửa nguồn âm   : Đổi thẻ   : Di chuyển   : Trang   : Nghe thử   : OK   : Quay lại
-200021	: Sửa nguồn âm   : Đổi thẻ   : Di chuyển   : Trang   : Nghe thử   : OK   : Quay lại
+200020	: Sửa nguồn âm   : Đổi thẻ   : Di chuyển   : Trang   : Xem trước   : OK   : Quay lại
+200021	: Sửa nguồn âm   : Đổi thẻ   : Di chuyển   : Trang   : Xem trước   : OK   : Quay lại
 200022	: Di chuyển   : OK   : Quay lại
 200023	: Di chuyển   : Trang   : OK   : Quay lại
 200024	: Di chuyển   : Trang   : OK   : Quay lại
@@ -68,7 +68,7 @@ letters	ĂăĐđĩũơƯưẠạẢảẤấầẨẩẫậắằẳẵẶặẹ
 200032	Đang lưu... Vui lòng chờ.
 200033	: Di chuyển   : OK   : Quay lại
 200034	: Di chuyển   : Loại bài   : Trang   : OK   : Quay lại
-200035	: Trợ giúp   : Đổi thẻ   : Di chuyển   : Trang   : Nghe thử   : OK   : Quay lại
+200035	: Trợ giúp   : Đổi thẻ   : Di chuyển   : Trang   : Xem trước   : OK   : Quay lại
 200036	: Trợ giúp   : Chế độ đánh dấu   : OK   : Quay lại
 200037	: Trợ giúp   : Di chuyển   : Zoom   : OK   : Quay lại
 200038	: Tạm dừng   : Trợ giúp   : Zoom   : Hiện khung   : Bật/tắt lời
@@ -90,9 +90,9 @@ letters	ĂăĐđĩũơƯưẠạẢảẤấầẨẩẫậắằẳẵẶặẹ
 200054	: Trợ giúp   : Tùy chọn   : Màn hình chính   : Bật/tắt đường kẻ   : Di chuyển nhanh   : Dời   : Chọn   : Zoom   : Xem clip   : Menu chỉnh sửa   : OK
 200055	: Trợ giúp   : Tùy chọn   : Màn hình chính   : Bật/tắt đường kẻ   : Di chuyển nhanh   : Dời   : Chọn   : Zoom   : Xem clip   : Menu chỉnh sửa
 200056	: Di chuyển   : OK   : Quay lại
-200057	: Đổi thẻ   : Di chuyển   : Trang   : Nghe thử   : OK   : Quay lại
-200058	: Trợ giúp   : Di chuyển   : BPM/Nhịp   : Nghe thử   : Máy đếm nhịp   : OK   : Quay lại
-200059	: Nghe thử   : Đo BPM   : Quay lại
+200057	: Đổi thẻ   : Di chuyển   : Trang   : Xem trước   : OK   : Quay lại
+200058	: Trợ giúp   : Di chuyển   : BPM/Nhịp   : Xem trước   : Máy đếm nhịp   : OK   : Quay lại
+200059	: Xem trước   : Đo BPM   : Quay lại
 200060	: Di chuyển   : OK   : Quay lại
 200061	: Di chuyển   : OK   : Quay lại
 200062	: Chỉnh   : OK/Bàn phím   : Quay lại
@@ -103,42 +103,42 @@ letters	ĂăĐđĩũơƯưẠạẢảẤấầẨẩẫậắằẳẵẶặẹ
 200067	: Di chuyển   : Danh mục   : Thêm vào bảng   : Trang   : OK   : Quay lại
 200068	: Di chuyển   : Danh mục   : Sửa bảng   : Trang   : OK   : Quay lại
 200069	: Trợ giúp   : Di chuyển   : Chỉnh   : Dời khung nhìn   : Dời nhân vật   : OK/Bàn phím   : Quay lại
-200070	: Trợ giúp   : Di chuyển   : Danh mục   : Dời khung nhìn   : Zoom   : Nghe thử   : Thêm vào bảng   : Trang   : OK   : Quay lại
-200071	: Trợ giúp   : Di chuyển   : Danh mục   : Dời khung nhìn   : Zoom   : Nghe thử   : Sửa bảng   : Trang   : OK   : Quay lại
-200072	: Di chuyển   : Chỉnh   : Tắt chuyển tiếp   : Dời khung nhìn   : Zoom   : Nghe thử   : OK/Bàn phím   : Quay lại
-200073	: Di chuyển   : Danh mục   : Dời khung nhìn   : Zoom   : Nghe thử   : Trang   : OK   : Quay lại
+200070	: Trợ giúp   : Di chuyển   : Danh mục   : Dời khung nhìn   : Zoom   : Xem trước   : Thêm vào bảng   : Trang   : OK   : Quay lại
+200071	: Trợ giúp   : Di chuyển   : Danh mục   : Dời khung nhìn   : Zoom   : Xem trước   : Sửa bảng   : Trang   : OK   : Quay lại
+200072	: Di chuyển   : Chỉnh   : Tắt chuyển tiếp   : Dời khung nhìn   : Zoom   : Xem trước   : OK/Bàn phím   : Quay lại
+200073	: Di chuyển   : Danh mục   : Dời khung nhìn   : Zoom   : Xem trước   : Trang   : OK   : Quay lại
 200074	: Di chuyển   : Danh mục   : Thêm vào bảng   : Trang   : OK   : Quay lại
 200075	: Di chuyển   : Danh mục   : Sửa bảng   : Trang   : OK   : Quay lại
-200076	: Di chuyển   : Chỉnh   : Tắt chuyển tiếp   : Nghe thử   : OK/Bàn phím   : Quay lại
+200076	: Di chuyển   : Chỉnh   : Tắt chuyển tiếp   : Xem trước   : OK/Bàn phím   : Quay lại
 200077	: Chọn   : Trang   : OK   : Quay lại
 200078	: Di chuyển   : Danh mục   : Thêm vào bảng   : Trang   : OK   : Quay lại
 200079	: Di chuyển   : Danh mục   : Sửa bảng   : Trang   : OK   : Quay lại
-200080	: Chỉnh   : Tắt chuyển tiếp   : Nghe thử   : OK/Bàn phím   : Quay lại
-200081	: Di chuyển   : Chỉnh   : Tắt chuyển tiếp   : Nghe thử   : OK/Bàn phím   : Quay lại
+200080	: Chỉnh   : Tắt chuyển tiếp   : Xem trước   : OK/Bàn phím   : Quay lại
+200081	: Di chuyển   : Chỉnh   : Tắt chuyển tiếp   : Xem trước   : OK/Bàn phím   : Quay lại
 200082	: Di chuyển   : Danh mục   : Dời khung nhìn   : Zoom   : Thêm vào bảng   : Trang   : OK   : Quay lại
 200083	: Di chuyển   : Danh mục   : Dời khung nhìn   : Zoom   : Sửa bảng   : Trang   : OK   : Quay lại
-200084	: Di chuyển   : Chỉnh   : Tắt chuyển tiếp   : Dời khung nhìn   : Zoom   : Nghe thử   : OK/Bàn phím   : Quay lại
+200084	: Di chuyển   : Chỉnh   : Tắt chuyển tiếp   : Dời khung nhìn   : Zoom   : Xem trước   : OK/Bàn phím   : Quay lại
 200085	: Di chuyển   : Danh mục   : Thêm vào bảng   : Trang   : OK   : Quay lại
 200086	: Di chuyển   : Danh mục   : Sửa bảng   : Trang   : OK   : Quay lại
-200087	: Di chuyển   : Chỉnh   : Tắt chuyển tiếp   : Nghe thử   : OK/Bàn phím   : Quay lại
+200087	: Di chuyển   : Chỉnh   : Tắt chuyển tiếp   : Xem trước   : OK/Bàn phím   : Quay lại
 200088	: Di chuyển   : Danh mục   : Trang   : OK   : Quay lại
-200089	: Di chuyển   : Nghe thử   : Trang   : OK   : Quay lại
-200090	: Di chuyển   : Danh mục   : Nghe thử   : Thêm vào bảng   : Trang   : OK   : Quay lại
-200091	: Di chuyển   : Danh mục   : Nghe thử   : Sửa bảng   : Trang   : OK   : Quay lại
-200092	: Trợ giúp   : Di chuyển   : Chỉnh   /: Dời camera   +/: Camera và tiêu điểm   +/: Dời tiêu điểm   : Nghe thử   : OK/Bàn phím   : Quay lại
+200089	: Di chuyển   : Xem trước   : Trang   : OK   : Quay lại
+200090	: Di chuyển   : Danh mục   : Xem trước   : Thêm vào bảng   : Trang   : OK   : Quay lại
+200091	: Di chuyển   : Danh mục   : Xem trước   : Sửa bảng   : Trang   : OK   : Quay lại
+200092	: Trợ giúp   : Di chuyển   : Chỉnh   /: Dời camera   +/: Camera và tiêu điểm   +/: Dời tiêu điểm   : Xem trước   : OK/Bàn phím   : Quay lại
 200093	: Di chuyển   : Chỉnh   : OK   : Quay lại
 200094	: Chỉnh   : Đặt lại   : Đổi mẫu   : OK   : Quay lại
-200095	: Di chuyển   : Danh mục   : Nghe thử   : Thêm vào bảng   : Trang   : OK   : Quay lại
-200096	: Di chuyển   : Danh mục   : Nghe thử   : Sửa bảng   : Trang   : OK   : Quay lại
-200097	: Di chuyển   : Chỉnh   : Nghe thử   : OK/Bàn phím   : Quay lại
-200098	: Di chuyển   : Danh mục   : Nghe thử   : Thêm vào bảng   : Trang   : OK   : Quay lại
-200099	: Di chuyển   : Danh mục   : Nghe thử   : Sửa bảng   : Trang   : OK   : Quay lại
-200100	: Di chuyển   : Chỉnh   : Nghe thử   : OK/Bàn phím   : Quay lại
+200095	: Di chuyển   : Danh mục   : Xem trước   : Thêm vào bảng   : Trang   : OK   : Quay lại
+200096	: Di chuyển   : Danh mục   : Xem trước   : Sửa bảng   : Trang   : OK   : Quay lại
+200097	: Di chuyển   : Chỉnh   : Xem trước   : OK/Bàn phím   : Quay lại
+200098	: Di chuyển   : Danh mục   : Xem trước   : Thêm vào bảng   : Trang   : OK   : Quay lại
+200099	: Di chuyển   : Danh mục   : Xem trước   : Sửa bảng   : Trang   : OK   : Quay lại
+200100	: Di chuyển   : Chỉnh   : Xem trước   : OK/Bàn phím   : Quay lại
 200101	: Di chuyển   : Trang   : OK   : Quay lại
 200102	: Di chuyển   : OK   : Quay lại
 200103	: Di chuyển   : OK   : Quay lại
 200104	: Di chuyển   : OK   : Quay lại
-200105	: Di chuyển   : Chỉnh   : Nghe thử   : Máy đếm nhịp   : OK/Bàn phím   : Quay lại
+200105	: Di chuyển   : Chỉnh   : Xem trước   : Máy đếm nhịp   : OK/Bàn phím   : Quay lại
 200106	: Di chuyển   : Chỉnh   : OK   : Quay lại
 200107	: Trợ giúp   : Di chuyển   : OK   : Quay lại
 200108	: Di chuyển   : OK   : Quay lại
@@ -164,9 +164,9 @@ letters	ĂăĐđĩũơƯưẠạẢảẤấầẨẩẫậắằẳẵẶặẹ
 200128	: Di chuyển   : Chỉnh   : Trang   : OK   : Đóng
 200129	: Di chuyển   : OK   : Quay lại
 200130	: Thoát   : Đặt lại vị trí
-200131	: Di chuyển   : Trang   : Nghe thử   /: Dời camera   : OK   : Quay lại
-200132	: Di chuyển   : Nghe thử   : Máy đếm nhịp   : OK   : Quay lại
-200133	: Di chuyển   : Nghe thử   : Máy đếm nhịp   : OK   : Quay lại
+200131	: Di chuyển   : Trang   : Xem trước   /: Dời camera   : OK   : Quay lại
+200132	: Di chuyển   : Xem trước   : Máy đếm nhịp   : OK   : Quay lại
+200133	: Di chuyển   : Xem trước   : Máy đếm nhịp   : OK   : Quay lại
 200134	: Quay lại
 200135	: OK   : Quay lại
 200136	: Trợ giúp   : Trang   : Di chuyển   : OK   : Quay lại
@@ -176,7 +176,7 @@ letters	ĂăĐđĩũơƯưẠạẢảẤấầẨẩẫậắằẳẵẶặẹ
 200140	: Di chuyển   : Trang   : Bảng xếp hạng: thêm/bỏ   : Làm mới   : OK   : Quay lại
 200141	: Di chuyển   : Tuần/Tổng   : Trang   : OK   : Quay lại
 200142	: Di chuyển   : OK   : Quay lại
-200143	: Di chuyển   : Âm lượng   : Nghe thử   : Mặc định   : Quay lại
+200143	: Di chuyển   : Âm lượng   : Xem trước   : Mặc định   : Quay lại
 200144	: Di chuyển   : Đổi   : Mặc định   : Quay lại
 200145	: Di chuyển   : Mặc định   : OK   : Quay lại
 200146	: Đóng   : Tiếp tục   : Quay lại
@@ -187,7 +187,7 @@ letters	ĂăĐđĩũơƯưẠạẢảẤấầẨẩẫậắằẳẵẶặẹ
 200151	: Di chuyển   : OK   : Quay lại
 200152	: Quay lại
 200153	: Đổi giờ   : OK   : Quay lại
-200154	: Kiểu báo thức   : Di chuyển   : Trang   : Nghe thử   : OK   : Quay lại
+200154	: Kiểu báo thức   : Di chuyển   : Trang   : Xem trước   : OK   : Quay lại
 200155	: Trợ giúp   : Chọn/bỏ tất cả   : Di chuyển   : Trang   : Menu lựa chọn   : Chọn/bỏ   : OK   : Quay lại
 200156	: Di chuyển   : OK   : Quay lại
 200157	: Di chuyển tự do   : Dời   : Chọn   : Zoom   : Dán   : Quay lại
@@ -205,8 +205,8 @@ letters	ĂăĐđĩũơƯưẠạẢảẤấầẨẩẫậắằẳẵẶặẹ
 200169	: Trợ giúp   : Đổi thẻ   : Di chuyển   : Trang   : OK   : Quay lại
 200170	: Di chuyển   : Trang   : OK   : Quay lại
 200171	: Di chuyển   : Trang   : OK   : Quay lại
-200172	: Đổi   : Di chuyển   : Nghe thử   : OK   : Quay lại
-200173	: Di chuyển   : Trang   : Nghe thử   : OK   : Quay lại
+200172	: Đổi   : Di chuyển   : Xem trước   : OK   : Quay lại
+200173	: Di chuyển   : Trang   : Xem trước   : OK   : Quay lại
 200174	: Di chuyển   : Trang   : OK   : Quay lại
 200175	: Di chuyển   : Trang   : OK   : Quay lại
 200176	: Di chuyển   : OK   : Quay lại
@@ -221,13 +221,13 @@ letters	ĂăĐđĩũơƯưẠạẢảẤấầẨẩẫậắằẳẵẶặẹ
 200185	: Dời vị trí   : Tháo hết   : Đặt/Đổi   : Quay lại
 200186	: Dời vị trí   : Tháo hết   : Đặt/Đổi   : Quay lại
 200187	: Dời vị trí   : Tháo hết   : Đặt/Đổi   : Quay lại
-200188	: Di chuyển   : Di chuyển nhanh   : Nghe thử   : OK   : Quay lại
+200188	: Di chuyển   : Di chuyển nhanh   : Xem trước   : OK   : Quay lại
 200189	: Tạo ảnh thu nhỏ   : Xóa ảnh thu nhỏ   : Quay lại
 200190	: Di chuyển   : Trang   : OK   : Quay lại
 200191	: Trợ giúp   : Đổi thẻ   : Di chuyển   : Trang   : Quay lại
 200192	: Di chuyển   : Trang   : OK   : Quay lại
-200193	: Sửa nguồn âm   : Đổi thẻ   : Di chuyển   : Trang   : Nghe thử   : OK
-200194	: Sửa nguồn âm   : Đổi thẻ   : Di chuyển   : Trang   : Nghe thử   : OK
+200193	: Sửa nguồn âm   : Đổi thẻ   : Di chuyển   : Trang   : Xem trước   : OK
+200194	: Sửa nguồn âm   : Đổi thẻ   : Di chuyển   : Trang   : Xem trước   : OK
 200195	: Đổi nhân vật   : Di chuyển   : Chỉnh   : Dời menu   : Đóng
 200196	: Hiện menu   : Đổi nhân vật   : Di chuyển   : Chỉnh   : Dời menu   : Đóng
 200197	: Di chuyển   : OK   : Quay lại
@@ -241,12 +241,12 @@ letters	ĂăĐđĩũơƯưẠạẢảẤấầẨẩẫậắằẳẵẶặẹ
 200205	: Di chuyển   : Trang   : OK   : Quay lại
 200206	: Di chuyển   : OK   : Quay lại
 200207	: Di chuyển   : Trang   : OK   : Quay lại
-300000	: Trợ giúp   : Di chuyển   : Độ khó   : Trang   : Nghe thử   : Sắp xếp   : OK   : Quay lại
+300000	: Trợ giúp   : Di chuyển   : Độ khó   : Trang   : Xem trước   : Sắp xếp   : OK   : Quay lại
 300001	: Di chuyển   : OK   /: Đóng
 300002	: Trợ giúp   : Di chuyển   : Đổi thẻ   : Trang   : OK   : Quay lại
-300003	: Sửa nguồn âm   : Đổi thẻ   : Di chuyển   : Trang   : Nghe thử   : OK   : Quay lại
-300004	: Sửa nguồn âm   : Đổi thẻ   : Di chuyển   : Trang   : Nghe thử   : OK   : Quay lại
-300005	: Sửa nguồn âm   : Đổi thẻ   : Di chuyển   : Trang   : Nghe thử   : OK
+300003	: Sửa nguồn âm   : Đổi thẻ   : Di chuyển   : Trang   : Xem trước   : OK   : Quay lại
+300004	: Sửa nguồn âm   : Đổi thẻ   : Di chuyển   : Trang   : Xem trước   : OK   : Quay lại
+300005	: Sửa nguồn âm   : Đổi thẻ   : Di chuyển   : Trang   : Xem trước   : OK
 300006	: Sửa nguồn âm   : Đổi thẻ   : Di chuyển   : Trang   : Nghe thử  : OK
 300007	: Di chuyển   : Di chuyển nhanh   : Xoay   : Xem trước   : OK   : Quay lại
 300008	: Di chuyển   : Di chuyển nhanh   : Xoay   : Zoom   : Xem trước   : OK   : Quay lại
@@ -259,24 +259,24 @@ letters	ĂăĐđĩũơƯưẠạẢảẤấầẨẩẫậắằẳẵẶặẹ
 300015	: Di chuyển   : Trang   : OK   : Quay lại
 300016	: Di chuyển   : Trang   : Quay lại
 300017	: Trợ giúp   : Đổi thẻ   : Di chuyển   : Trang   : OK   : Quay lại
-300018	: Kiểu báo thức   : Di chuyển   +/: Di chuyển nhanh   : Nghe thử   : OK   : Quay lại
+300018	: Kiểu báo thức   : Di chuyển   +/: Di chuyển nhanh   : Xem trước   : OK   : Quay lại
 300019	: Trợ giúp   : Chọn/bỏ tất cả   : Di chuyển   : Trang   : Menu lựa chọn   : Chọn/bỏ   : OK   : Quay lại
 300020	: Di chuyển   : Trang   : Quay lại
 300021	: Trợ giúp   : Di chuyển   +/: Di chuyển nhanh   : OK   : Quay lại
 300022	: Di chuyển   +/: Di chuyển nhanh   : OK   : Quay lại
-300023	: Đổi   : Di chuyển   +/: Di chuyển nhanh   : Nghe thử   : OK   : Quay lại
-300024	: Đổi thẻ   : Di chuyển   ＋/: Di chuyển nhanh   : Nghe thử   : OK   : Quay lại
+300023	: Đổi   : Di chuyển   +/: Di chuyển nhanh   : Xem trước   : OK   : Quay lại
+300024	: Đổi thẻ   : Di chuyển   ＋/: Di chuyển nhanh   : Xem trước   : OK   : Quay lại
 300025	: Di chuyển   +/: Di chuyển nhanh   : OK   : Quay lại
 300026	: Di chuyển   +/: Di chuyển nhanh   : OK   : Quay lại
 300027	: Trợ giúp   : Trợ giúp   : Đổi nhân vật   : Chụp ảnh   : Dời nhân vật   : Xoay/Zoom   : Trục/Nghiêng   : Menu   : Đặt lại vị trí   : Quay lại
 300028	: Đổi nhân vật   : Di chuyển   : Dời menu   : OK   : Đóng
-300029	: Di chuyển   : Trang   : Nghe thử   : OK   : Quay lại
-300030	: Đổi thẻ   : Di chuyển   : Trang   : Nghe thử   : OK   : Quay lại
-300031	: Di chuyển   : Trang   : Nghe thử   /: Dời camera   : OK   : Quay lại
+300029	: Di chuyển   : Trang   : Xem trước   : OK   : Quay lại
+300030	: Đổi thẻ   : Di chuyển   : Trang   : Xem trước   : OK   : Quay lại
+300031	: Di chuyển   : Trang   : Xem trước   /: Dời camera   : OK   : Quay lại
 300032	: Di chuyển   : OK   : Quay lại
 300033	: Chọn   : Di chuyển nhanh   : OK/Màu   : Quay lại
 300034	: Trợ giúp   : Di chuyển   : Chỉnh   : Dời khung nhìn   : Dời nhân vật   : OK/Bàn phím   : Quay lại
-300035	: Di chuyển   : Danh mục   : Dời khung nhìn   : Zoom   : Nghe thử   : Trang   : OK   : Quay lại
+300035	: Di chuyển   : Danh mục   : Dời khung nhìn   : Zoom   : Xem trước   : Trang   : OK   : Quay lại
 300036	: Chọn   : Trang   : OK   : Quay lại
 300037	: Di chuyển   : Danh mục   : Trang   : OK   : Quay lại
 300038	: Di chuyển   : Chỉnh   : OK   : Quay lại
@@ -1214,6 +1214,7 @@ letters	ĂăĐđĩũơƯưẠạẢảẤấầẨẩẫậắằẳẵẶặẹ
 32000028	                Vị trí Y
 32000029	                Vị trí Z
 32000030	Không có
+32000031	Bình thường
 32000032	Ánh nhìn
 32000035	Vị trí động tác
 32000036	Clip
@@ -1607,6 +1608,7 @@ letters	ĂăĐđĩũơƯưẠạẢảẤấầẨẩẫậắằẳẵẶặẹ
 36000401	Đặt điểm đầu
 36000402	Đặt điểm cuối
 36000403	Chép vị trí trước
+36000500	Bình thường
 36000501	Hoài cổ
 36000502	Polaroid
 36000503	Dịu
@@ -1844,9 +1846,11 @@ letters	ĂăĐđĩũơƯưẠạẢảẤấầẨẩẫậắằẳẵẶặẹ
 50000512	Hướng nhìn
 50000513	Bóng
 50000514	Nhóm tư thế
+50000515	Bình thường
 50000516	Sửa
 50000517	Tư thế
 50000518	Hướng
+50000519	Bình thường
 50000520	Đảo ngược
 50000521	Thể loại
 50000522	Động tác
@@ -1866,7 +1870,9 @@ letters	ĂăĐđĩũơƯưẠạẢảẤấầẨẩẫậắằẳẵẶặẹ
 50000550	Trước
 50000551	Sau
 50000552	Tối
+50000553	Bình thường
 50000554	Sáng
+50000555	Bình thường
 50000556	Cổ điển
 50000557	Ảnh lấy liền
 50000558	Mềm mại
@@ -1883,6 +1889,7 @@ letters	ĂăĐđĩũơƯưẠạẢảẤấầẨẩẫậắằẳẵẶặẹ
 50000569	Dưới trái
 50000570	Trên phải
 50000571	Trên trái
+50001000	Bình thường
 50001001	Chữ V
 50001002	Trái tim
 50001003	Tư thế đặc trưng
@@ -1955,6 +1962,7 @@ letters	ĂăĐđĩũơƯưẠạẢảẤấầẨẩẫậắằẳẵẶặẹ
 50001071	Nam tính (đứng) 2
 50001072	Nam tính (ngồi) 1
 50001073	Nam tính (ngồi) 2
+50001100	Bình thường
 50001101	Nhắm mắt
 50001102	Quyết tâm
 50001103	Đau đớn
@@ -2008,6 +2016,7 @@ letters	ĂăĐđĩũơƯưẠạẢảẤấầẨẩẫậắằẳẵẶặẹ
 50001153	Nước mắt 2
 50001154	Nước mắt 3
 50001155	Nước mắt 4
+50001200	Bình thường
 50001206	Ngạc nhiên
 50001207	Trễ xuống
 50001208	Trễ xuống (nhẹ)

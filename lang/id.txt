@@ -39,21 +39,21 @@ name	Bahasa Indonesia
 200004	: Gerak   : OK   : Kembali
 200005	: Gerak   : Putar   : Zoom   : Reset putaran   : OK
 200006	: Gerak   : Putar   : Putar/Zoom   : Reset putaran   : OK
-200007	: Bantuan   : Gerak   : Kesulitan   : Ganti halaman   : Cuplikan   : Urutkan   : OK   : Kembali   
+200007	: Bantuan   : Gerak   : Kesulitan   : Ganti halaman   : Pratinjau   : Urutkan   : OK   : Kembali   
 200008	: Gerak   : Kesulitan   : OK   : Kembali
 200009	: Gerak   : OK   : Kembali
 200010	: OK   : Kembali
 200011	: Gerak   : OK   : Tutup
 200012	: Gerak   : OK   : Kembali
-200013	: Gerak   : Ubah   : Cuplikan   : Tutup
+200013	: Gerak   : Ubah   : Pratinjau   : Tutup
 200014	: Gerak   : OK   : Tutup
 200015	: Gerak   : OK
 200016	: Tutup
 200017	: Bantuan   : Gerak   : Ganti tab   : Ganti halaman   : OK   : Kembali
 200018	: Gerak   : Favorit   : OK   : Kembali
 200019	: Gerak   : Favorit   : OK   : Kembali
-200020	: Edit sumber audio   : Ganti tab   : Gerak   : Ganti halaman   : Cuplikan   : OK   : Kembali
-200021	: Edit sumber audio   : Ganti tab   : Gerak   : Ganti halaman   : Cuplikan   : OK   : Kembali
+200020	: Edit sumber audio   : Ganti tab   : Gerak   : Ganti halaman   : Pratinjau   : OK   : Kembali
+200021	: Edit sumber audio   : Ganti tab   : Gerak   : Ganti halaman   : Pratinjau   : OK   : Kembali
 200022	: Gerak   : OK   : Kembali
 200023	: Gerak   : Ganti halaman   : OK   : Kembali
 200024	: Gerak   : Ganti halaman   : OK   : Kembali
@@ -67,7 +67,7 @@ name	Bahasa Indonesia
 200032	Menyimpan... Mohon tunggu.
 200033	: Gerak   : OK   : Kembali
 200034	: Gerak   : Jenis trek   : Ganti halaman   : OK   : Kembali
-200035	: Bantuan   : Ganti tab   : Gerak   : Ganti halaman   : Cuplikan   : OK   : Kembali
+200035	: Bantuan   : Ganti tab   : Gerak   : Ganti halaman   : Pratinjau   : OK   : Kembali
 200036	: Bantuan   : Mode penanda   : OK   : Kembali
 200037	: Bantuan   : Gerak   : Zoom   : OK   : Kembali
 200038	: Jeda   : Tampilkan panduan   : Zoom   : Tampilkan bingkai   : Lirik on/off
@@ -89,9 +89,9 @@ name	Bahasa Indonesia
 200054	: Bantuan   : Opsi   : Layar utama   : Garis on/off   : Gerak cepat   : Geser   : Pilih   : Zoom   : Putar video   : Menu edit   : OK
 200055	: Bantuan   : Opsi   : Layar utama   : Garis on/off   : Gerak cepat   : Geser   : Pilih   : Zoom   : Putar video   : Menu edit
 200056	: Gerak   : OK   : Kembali
-200057	: Ganti tab   : Gerak   : Ganti halaman   : Cuplikan   : OK   : Kembali
-200058	: Bantuan   : Gerak   : BPM/Birama   : Cuplikan   : Metronom   : OK   : Kembali
-200059	: Cuplikan   : Ukur BPM   : Kembali
+200057	: Ganti tab   : Gerak   : Ganti halaman   : Pratinjau   : OK   : Kembali
+200058	: Bantuan   : Gerak   : BPM/Birama   : Pratinjau   : Metronom   : OK   : Kembali
+200059	: Pratinjau   : Ukur BPM   : Kembali
 200060	: Gerak   : OK   : Kembali
 200061	: Gerak   : OK   : Kembali
 200062	: Atur   : OK/Keyboard   : Kembali
@@ -102,42 +102,42 @@ name	Bahasa Indonesia
 200067	: Gerak   : Ganti kategori   : Simpan ke palet   : Ganti halaman   : OK   : Kembali
 200068	: Gerak   : Ganti kategori   : Edit palet   : Ganti halaman   : OK   : Kembali
 200069	: Bantuan   : Gerak   : Atur   : Geser tampilan   : Geser karakter   : OK/Keyboard   : Kembali
-200070	: Bantuan   : Gerak   : Ganti kategori   : Geser tampilan   : Zoom   : Cuplikan   : Simpan ke palet   : Ganti halaman   : OK   : Kembali
-200071	: Bantuan   : Gerak   : Ganti kategori   : Geser tampilan   : Zoom   : Cuplikan   : Edit palet   : Ganti halaman   : OK   : Kembali
-200072	: Gerak   : Atur   : Tanpa transisi   : Geser tampilan   : Zoom   : Cuplikan   : OK/Keyboard   : Kembali
-200073	: Gerak   : Ganti kategori   : Geser tampilan   : Zoom   : Cuplikan   : Ganti halaman   : OK   : Kembali
+200070	: Bantuan   : Gerak   : Ganti kategori   : Geser tampilan   : Zoom   : Pratinjau   : Simpan ke palet   : Ganti halaman   : OK   : Kembali
+200071	: Bantuan   : Gerak   : Ganti kategori   : Geser tampilan   : Zoom   : Pratinjau   : Edit palet   : Ganti halaman   : OK   : Kembali
+200072	: Gerak   : Atur   : Tanpa transisi   : Geser tampilan   : Zoom   : Pratinjau   : OK/Keyboard   : Kembali
+200073	: Gerak   : Ganti kategori   : Geser tampilan   : Zoom   : Pratinjau   : Ganti halaman   : OK   : Kembali
 200074	: Gerak   : Ganti kategori   : Simpan ke palet   : Ganti halaman   : OK   : Kembali
 200075	: Gerak   : Ganti kategori   : Edit palet   : Ganti halaman   : OK   : Kembali
-200076	: Gerak   : Atur   : Tanpa transisi   : Cuplikan   : OK/Keyboard   : Kembali
+200076	: Gerak   : Atur   : Tanpa transisi   : Pratinjau   : OK/Keyboard   : Kembali
 200077	: Pilih   : Ganti halaman   : OK   : Kembali
 200078	: Gerak   : Ganti kategori   : Simpan ke palet   : Ganti halaman   : OK   : Kembali
 200079	: Gerak   : Ganti kategori   : Edit palet   : Ganti halaman   : OK   : Kembali
-200080	: Atur   : Tanpa transisi   : Cuplikan   : OK/Keyboard   : Kembali
-200081	: Gerak   : Atur   : Tanpa transisi   : Cuplikan   : OK/Keyboard   : Kembali
+200080	: Atur   : Tanpa transisi   : Pratinjau   : OK/Keyboard   : Kembali
+200081	: Gerak   : Atur   : Tanpa transisi   : Pratinjau   : OK/Keyboard   : Kembali
 200082	: Gerak   : Ganti kategori   : Geser tampilan   : Zoom   : Simpan ke palet   : Ganti halaman   : OK   : Kembali
 200083	: Gerak   : Ganti kategori   : Geser tampilan   : Zoom   : Edit palet   : Ganti halaman   : OK   : Kembali
-200084	: Gerak   : Atur   : Tanpa transisi   : Geser tampilan   : Zoom   : Cuplikan   : OK/Keyboard   : Kembali
+200084	: Gerak   : Atur   : Tanpa transisi   : Geser tampilan   : Zoom   : Pratinjau   : OK/Keyboard   : Kembali
 200085	: Gerak   : Ganti kategori   : Simpan ke palet   : Ganti halaman   : OK   : Kembali
 200086	: Gerak   : Ganti kategori   : Edit palet   : Ganti halaman   : OK   : Kembali
-200087	: Gerak   : Atur   : Tanpa transisi   : Cuplikan   : OK/Keyboard   : Kembali
+200087	: Gerak   : Atur   : Tanpa transisi   : Pratinjau   : OK/Keyboard   : Kembali
 200088	: Gerak   : Ganti kategori   : Ganti halaman   : OK   : Kembali
-200089	: Gerak   : Cuplikan   : Ganti halaman   : OK   : Kembali
-200090	: Gerak   : Ganti kategori   : Cuplikan   : Simpan ke palet   : Ganti halaman   : OK   : Kembali
-200091	: Gerak   : Ganti kategori   : Cuplikan   : Edit palet   : Ganti halaman   : OK   : Kembali
-200092	: Bantuan   : Gerak   : Atur   /: Geser kamera   +/: Kamera & fokus   +/: Geser fokus   : Cuplikan   : OK/Keyboard   : Kembali
+200089	: Gerak   : Pratinjau   : Ganti halaman   : OK   : Kembali
+200090	: Gerak   : Ganti kategori   : Pratinjau   : Simpan ke palet   : Ganti halaman   : OK   : Kembali
+200091	: Gerak   : Ganti kategori   : Pratinjau   : Edit palet   : Ganti halaman   : OK   : Kembali
+200092	: Bantuan   : Gerak   : Atur   /: Geser kamera   +/: Kamera & fokus   +/: Geser fokus   : Pratinjau   : OK/Keyboard   : Kembali
 200093	: Gerak   : Atur   : OK   : Kembali
 200094	: Atur   : Reset   : Ganti pola   : OK   : Kembali
-200095	: Gerak   : Ganti kategori   : Cuplikan   : Simpan ke palet   : Ganti halaman   : OK   : Kembali
-200096	: Gerak   : Ganti kategori   : Cuplikan   : Edit palet   : Ganti halaman   : OK   : Kembali
-200097	: Gerak   : Atur   : Cuplikan   : OK/Keyboard   : Kembali
-200098	: Gerak   : Ganti kategori   : Cuplikan   : Simpan ke palet   : Ganti halaman   : OK   : Kembali
-200099	: Gerak   : Ganti kategori   : Cuplikan   : Edit palet   : Ganti halaman   : OK   : Kembali
-200100	: Gerak   : Atur   : Cuplikan   : OK/Keyboard   : Kembali
+200095	: Gerak   : Ganti kategori   : Pratinjau   : Simpan ke palet   : Ganti halaman   : OK   : Kembali
+200096	: Gerak   : Ganti kategori   : Pratinjau   : Edit palet   : Ganti halaman   : OK   : Kembali
+200097	: Gerak   : Atur   : Pratinjau   : OK/Keyboard   : Kembali
+200098	: Gerak   : Ganti kategori   : Pratinjau   : Simpan ke palet   : Ganti halaman   : OK   : Kembali
+200099	: Gerak   : Ganti kategori   : Pratinjau   : Edit palet   : Ganti halaman   : OK   : Kembali
+200100	: Gerak   : Atur   : Pratinjau   : OK/Keyboard   : Kembali
 200101	: Gerak   : Ganti halaman   : OK   : Kembali
 200102	: Gerak   : OK   : Kembali
 200103	: Gerak   : OK   : Kembali
 200104	: Gerak   : OK   : Kembali
-200105	: Gerak   : Atur   : Cuplikan   : Metronom   : OK/Keyboard   : Kembali
+200105	: Gerak   : Atur   : Pratinjau   : Metronom   : OK/Keyboard   : Kembali
 200106	: Gerak   : Atur   : OK   : Kembali
 200107	: Bantuan   : Gerak   : OK   : Kembali
 200108	: Gerak   : OK   : Kembali
@@ -163,9 +163,9 @@ name	Bahasa Indonesia
 200128	: Gerak   : Atur   : Ganti halaman   : OK   : Tutup
 200129	: Gerak   : OK   : Kembali
 200130	: Keluar   : Reset posisi
-200131	: Gerak   : Ganti halaman   : Cuplikan   /: Geser kamera   : OK   : Kembali
-200132	: Gerak   : Cuplikan   : Metronom   : OK   : Kembali
-200133	: Gerak   : Cuplikan   : Metronom   : OK   : Kembali
+200131	: Gerak   : Ganti halaman   : Pratinjau   /: Geser kamera   : OK   : Kembali
+200132	: Gerak   : Pratinjau   : Metronom   : OK   : Kembali
+200133	: Gerak   : Pratinjau   : Metronom   : OK   : Kembali
 200134	: Kembali
 200135	: OK   : Kembali
 200136	: Bantuan   : Ganti halaman   : Gerak   : OK   : Kembali
@@ -175,7 +175,7 @@ name	Bahasa Indonesia
 200140	: Gerak   : Ganti halaman   : Tambah/hapus peringkat   : Muat ulang   : OK   : Kembali
 200141	: Gerak   : Minggu/Total   : Ganti halaman   : OK   : Kembali
 200142	: Gerak   : OK   : Kembali
-200143	: Gerak   : Volume   : Cuplikan   : Default   : Kembali
+200143	: Gerak   : Volume   : Pratinjau   : Default   : Kembali
 200144	: Gerak   : Ubah   : Default   : Kembali
 200145	: Gerak   : Default   : OK   : Kembali
 200146	: Tutup   : Lanjut   : Kembali
@@ -186,7 +186,7 @@ name	Bahasa Indonesia
 200151	: Gerak   : OK   : Kembali
 200152	: Kembali
 200153	: Ubah waktu   : OK   : Kembali
-200154	: Jenis alarm   : Gerak   : Ganti halaman   : Cuplikan   : OK   : Kembali
+200154	: Jenis alarm   : Gerak   : Ganti halaman   : Pratinjau   : OK   : Kembali
 200155	: Bantuan   : Pilih/batal semua   : Gerak   : Ganti halaman   : Menu pilihan   : Pilih/batal   : OK   : Kembali
 200156	: Gerak   : OK   : Kembali
 200157	: Gerak bebas   : Geser   : Pilih   : Zoom   : Tempel   : Kembali
@@ -204,8 +204,8 @@ name	Bahasa Indonesia
 200169	: Bantuan   : Ganti tab   : Gerak   : Ganti halaman   : OK   : Kembali
 200170	: Gerak   : Ganti halaman   : OK   : Kembali
 200171	: Gerak   : Ganti halaman   : OK   : Kembali
-200172	: Ubah   : Gerak   : Cuplikan   : OK   : Kembali
-200173	: Gerak   : Ganti halaman   : Cuplikan   : OK   : Kembali
+200172	: Ubah   : Gerak   : Pratinjau   : OK   : Kembali
+200173	: Gerak   : Ganti halaman   : Pratinjau   : OK   : Kembali
 200174	: Gerak   : Ganti halaman   : OK   : Kembali
 200175	: Gerak   : Ganti halaman   : OK   : Kembali
 200176	: Gerak   : OK   : Kembali
@@ -220,13 +220,13 @@ name	Bahasa Indonesia
 200185	: Geser posisi   : Lepas semua   : Taruh/Tukar   : Kembali
 200186	: Geser posisi   : Lepas semua   : Taruh/Tukar   : Kembali
 200187	: Geser posisi   : Lepas semua   : Taruh/Tukar   : Kembali
-200188	: Gerak   : Gerak cepat   : Cuplikan   : OK   : Kembali
+200188	: Gerak   : Gerak cepat   : Pratinjau   : OK   : Kembali
 200189	: Buat thumbnail   : Hapus thumbnail   : Kembali
 200190	: Gerak   : Ganti halaman   : OK   : Kembali
 200191	: Bantuan   : Ganti tab   : Gerak   : Ganti halaman   : Kembali
 200192	: Gerak   : Ganti halaman   : OK   : Kembali
-200193	: Edit sumber audio   : Ganti tab   : Gerak   : Ganti halaman   : Cuplikan   : OK
-200194	: Edit sumber audio   : Ganti tab   : Gerak   : Ganti halaman   : Cuplikan   : OK
+200193	: Edit sumber audio   : Ganti tab   : Gerak   : Ganti halaman   : Pratinjau   : OK
+200194	: Edit sumber audio   : Ganti tab   : Gerak   : Ganti halaman   : Pratinjau   : OK
 200195	: Ganti karakter   : Gerak   : Atur   : Pindah menu   : Tutup
 200196	: Tampilkan menu   : Ganti karakter   : Gerak   : Atur   : Pindah menu   : Tutup
 200197	: Gerak   : OK   : Kembali
@@ -240,12 +240,12 @@ name	Bahasa Indonesia
 200205	: Gerak   : Ganti halaman   : OK   : Kembali
 200206	: Gerak   : OK   : Kembali
 200207	: Gerak   : Ganti halaman   : OK   : Kembali
-300000	: Bantuan   : Gerak   : Kesulitan   : Ganti halaman   : Cuplikan   : Urutkan   : OK   : Kembali
+300000	: Bantuan   : Gerak   : Kesulitan   : Ganti halaman   : Pratinjau   : Urutkan   : OK   : Kembali
 300001	: Gerak   : OK   /: Tutup
 300002	: Bantuan   : Gerak   : Ganti tab   : Ganti halaman   : OK   : Kembali
-300003	: Edit sumber audio   : Ganti tab   : Gerak   : Ganti halaman   : Cuplikan   : OK   : Kembali
-300004	: Edit sumber audio   : Ganti tab   : Gerak   : Ganti halaman   : Cuplikan   : OK   : Kembali
-300005	: Edit sumber audio   : Ganti tab   : Gerak   : Ganti halaman   : Cuplikan   : OK
+300003	: Edit sumber audio   : Ganti tab   : Gerak   : Ganti halaman   : Pratinjau   : OK   : Kembali
+300004	: Edit sumber audio   : Ganti tab   : Gerak   : Ganti halaman   : Pratinjau   : OK   : Kembali
+300005	: Edit sumber audio   : Ganti tab   : Gerak   : Ganti halaman   : Pratinjau   : OK
 300006	: Edit sumber audio   : Ganti tab   : Gerak   : Ganti halaman   : Cuplikan  : OK
 300007	: Gerak   : Gerak cepat   : Putar   : Pratinjau   : OK   : Kembali
 300008	: Gerak   : Gerak cepat   : Putar   : Zoom   : Pratinjau   : OK   : Kembali
@@ -258,24 +258,24 @@ name	Bahasa Indonesia
 300015	: Gerak   : Ganti halaman   : OK   : Kembali
 300016	: Gerak   : Ganti halaman   : Kembali
 300017	: Bantuan   : Ganti tab   : Gerak   : Ganti halaman   : OK   : Kembali
-300018	: Jenis alarm   : Gerak   +/: Gerak cepat   : Cuplikan   : OK   : Kembali
+300018	: Jenis alarm   : Gerak   +/: Gerak cepat   : Pratinjau   : OK   : Kembali
 300019	: Bantuan   : Pilih/batal semua   : Gerak   : Ganti halaman   : Menu pilihan   : Pilih/batal   : OK   : Kembali
 300020	: Gerak   : Ganti halaman   : Kembali
 300021	: Bantuan   : Gerak   +/: Gerak cepat   : OK   : Kembali
 300022	: Gerak   +/: Gerak cepat   : OK   : Kembali
-300023	: Ubah   : Gerak   +/: Gerak cepat   : Cuplikan   : OK   : Kembali
-300024	: Ganti tab   : Gerak   ＋/: Gerak cepat   : Cuplikan   : OK   : Kembali
+300023	: Ubah   : Gerak   +/: Gerak cepat   : Pratinjau   : OK   : Kembali
+300024	: Ganti tab   : Gerak   ＋/: Gerak cepat   : Pratinjau   : OK   : Kembali
 300025	: Gerak   +/: Gerak cepat   : OK   : Kembali
 300026	: Gerak   +/: Gerak cepat   : OK   : Kembali
 300027	: Tampilkan panduan   : Bantuan   : Ganti karakter   : Foto   : Geser karakter   : Putar/Zoom   : Sumbu/Miring   : Menu   : Reset posisi   : Kembali
 300028	: Ganti karakter   : Gerak   : Pindah menu   : OK   : Tutup
-300029	: Gerak   : Ganti halaman   : Cuplikan   : OK   : Kembali
-300030	: Ganti tab   : Gerak   : Ganti halaman   : Cuplikan   : OK   : Kembali
-300031	: Gerak   : Ganti halaman   : Cuplikan   /: Geser kamera   : OK   : Kembali
+300029	: Gerak   : Ganti halaman   : Pratinjau   : OK   : Kembali
+300030	: Ganti tab   : Gerak   : Ganti halaman   : Pratinjau   : OK   : Kembali
+300031	: Gerak   : Ganti halaman   : Pratinjau   /: Geser kamera   : OK   : Kembali
 300032	: Gerak   : OK   : Kembali
 300033	: Pilih   : Gerak cepat   : OK/Ganti warna   : Kembali
 300034	: Bantuan   : Gerak   : Atur   : Geser tampilan   : Geser karakter   : OK/Keyboard   : Kembali
-300035	: Gerak   : Ganti kategori   : Geser tampilan   : Zoom   : Cuplikan   : Ganti halaman   : OK   : Kembali
+300035	: Gerak   : Ganti kategori   : Geser tampilan   : Zoom   : Pratinjau   : Ganti halaman   : OK   : Kembali
 300036	: Pilih   : Ganti halaman   : OK   : Kembali
 300037	: Gerak   : Ganti kategori   : Ganti halaman   : OK   : Kembali
 300038	: Gerak   : Atur   : OK   : Kembali
@@ -1213,6 +1213,7 @@ name	Bahasa Indonesia
 32000028	                Posisi Y
 32000029	                Posisi Z
 32000030	Tanpa
+32000031	Biasa
 32000032	Pandangan
 32000035	Posisi animasi
 32000036	Video
@@ -1606,6 +1607,7 @@ name	Bahasa Indonesia
 36000401	Atur awal
 36000402	Atur akhir
 36000403	Salin posisi terakhir
+36000500	Biasa
 36000501	Retro
 36000502	Polaroid
 36000503	Lembut
@@ -1843,9 +1845,11 @@ name	Bahasa Indonesia
 50000512	Arah Pandangan
 50000513	Bayangan
 50000514	Grup Pose
+50000515	Biasa
 50000516	Edit
 50000517	Pose
 50000518	Arah
+50000519	Biasa
 50000520	Terbalik
 50000521	Kategori
 50000522	Animasi
@@ -1865,7 +1869,9 @@ name	Bahasa Indonesia
 50000550	Depan
 50000551	Belakang
 50000552	Gelap
+50000553	Biasa
 50000554	Terang
+50000555	Biasa
 50000556	Retro
 50000557	Polaroid
 50000558	Lembut
@@ -1882,6 +1888,7 @@ name	Bahasa Indonesia
 50000569	Kiri Bawah
 50000570	Kanan Atas
 50000571	Kiri Atas
+50001000	Biasa
 50001001	Peace
 50001002	Hati
 50001003	Pose Khas
@@ -1954,6 +1961,7 @@ name	Bahasa Indonesia
 50001071	Gagah (Berdiri) 2
 50001072	Gagah (Duduk) 1
 50001073	Gagah (Duduk) 2
+50001100	Biasa
 50001101	Mata Terpejam
 50001102	Bertekad
 50001103	Kesakitan
@@ -2007,6 +2015,7 @@ name	Bahasa Indonesia
 50001153	Air Mata 2
 50001154	Air Mata 3
 50001155	Air Mata 4
+50001200	Biasa
 50001206	Kaget
 50001207	Melengkung Turun
 50001208	Melengkung Turun (Sedikit)

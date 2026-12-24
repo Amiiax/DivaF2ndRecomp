@@ -39,21 +39,21 @@ name	Dansk
 200004	: Flyt   : OK   : Tilbage
 200005	: Flyt   : Drej   : Zoom   : Nulstil drejning   : OK
 200006	: Flyt   : Drej   : Drej/Zoom   : Nulstil drejning   : OK
-200007	: Hjælp   : Flyt   : Sværhed   : Skift side   : Lyt   : Sorter   : OK   : Tilbage   
+200007	: Hjælp   : Flyt   : Sværhed   : Skift side   : Forhåndsvis   : Sorter   : OK   : Tilbage   
 200008	: Flyt   : Sværhed   : OK   : Tilbage
 200009	: Flyt   : OK   : Tilbage
 200010	: OK   : Tilbage
 200011	: Flyt   : OK   : Luk
 200012	: Flyt   : OK   : Tilbage
-200013	: Flyt   : Skift   : Lyt   : Luk
+200013	: Flyt   : Skift   : Forhåndsvis   : Luk
 200014	: Flyt   : OK   : Luk
 200015	: Flyt   : OK
 200016	: Luk
 200017	: Hjælp   : Flyt   : Skift fane   : Skift side   : OK   : Tilbage
 200018	: Flyt   : Favorit   : OK   : Tilbage
 200019	: Flyt   : Favorit   : OK   : Tilbage
-200020	: Rediger lydkilde   : Skift fane   : Flyt   : Skift side   : Lyt   : OK   : Tilbage
-200021	: Rediger lydkilde   : Skift fane   : Flyt   : Skift side   : Lyt   : OK   : Tilbage
+200020	: Rediger lydkilde   : Skift fane   : Flyt   : Skift side   : Forhåndsvis   : OK   : Tilbage
+200021	: Rediger lydkilde   : Skift fane   : Flyt   : Skift side   : Forhåndsvis   : OK   : Tilbage
 200022	: Flyt   : OK   : Tilbage
 200023	: Flyt   : Skift side   : OK   : Tilbage
 200024	: Flyt   : Skift side   : OK   : Tilbage
@@ -67,7 +67,7 @@ name	Dansk
 200032	Gemmer... Vent.
 200033	: Flyt   : OK   : Tilbage
 200034	: Flyt   : Nummertype   : Skift side   : OK   : Tilbage
-200035	: Hjælp   : Skift fane   : Flyt   : Skift side   : Lyt   : OK   : Tilbage
+200035	: Hjælp   : Skift fane   : Flyt   : Skift side   : Forhåndsvis   : OK   : Tilbage
 200036	: Hjælp   : Markørtilstand   : OK   : Tilbage
 200037	: Hjælp   : Flyt   : Zoom   : OK   : Tilbage
 200038	: Pause   : Vis hjælp   : Zoom   : Vis ramme   : Tekst til/fra
@@ -89,9 +89,9 @@ name	Dansk
 200054	: Hjælp   : Indstillinger   : Hovedskærm   : Linjer til/fra   : Hurtig flytning   : Flyt   : Vælg   : Zoom   : Vis video   : Redigeringsmenu   : OK
 200055	: Hjælp   : Indstillinger   : Hovedskærm   : Linjer til/fra   : Hurtig flytning   : Flyt   : Vælg   : Zoom   : Vis video   : Redigeringsmenu
 200056	: Flyt   : OK   : Tilbage
-200057	: Skift fane   : Flyt   : Skift side   : Lyt   : OK   : Tilbage
-200058	: Hjælp   : Flyt   : BPM/Taktart   : Lyt   : Metronom   : OK   : Tilbage
-200059	: Lyt   : Mål BPM   : Tilbage
+200057	: Skift fane   : Flyt   : Skift side   : Forhåndsvis   : OK   : Tilbage
+200058	: Hjælp   : Flyt   : BPM/Taktart   : Forhåndsvis   : Metronom   : OK   : Tilbage
+200059	: Forhåndsvis   : Mål BPM   : Tilbage
 200060	: Flyt   : OK   : Tilbage
 200061	: Flyt   : OK   : Tilbage
 200062	: Indstil   : OK/Tastatur   : Tilbage
@@ -102,42 +102,42 @@ name	Dansk
 200067	: Flyt   : Skift kategori   : Til paletten   : Skift side   : OK   : Tilbage
 200068	: Flyt   : Skift kategori   : Rediger palet   : Skift side   : OK   : Tilbage
 200069	: Hjælp   : Flyt   : Indstil   : Flyt udsyn   : Flyt figur   : OK/Tastatur   : Tilbage
-200070	: Hjælp   : Flyt   : Skift kategori   : Flyt udsyn   : Zoom   : Lyt   : Til paletten   : Skift side   : OK   : Tilbage
-200071	: Hjælp   : Flyt   : Skift kategori   : Flyt udsyn   : Zoom   : Lyt   : Rediger palet   : Skift side   : OK   : Tilbage
-200072	: Flyt   : Indstil   : Overgange fra   : Flyt udsyn   : Zoom   : Lyt   : OK/Tastatur   : Tilbage
-200073	: Flyt   : Skift kategori   : Flyt udsyn   : Zoom   : Lyt   : Skift side   : OK   : Tilbage
+200070	: Hjælp   : Flyt   : Skift kategori   : Flyt udsyn   : Zoom   : Forhåndsvis   : Til paletten   : Skift side   : OK   : Tilbage
+200071	: Hjælp   : Flyt   : Skift kategori   : Flyt udsyn   : Zoom   : Forhåndsvis   : Rediger palet   : Skift side   : OK   : Tilbage
+200072	: Flyt   : Indstil   : Overgange fra   : Flyt udsyn   : Zoom   : Forhåndsvis   : OK/Tastatur   : Tilbage
+200073	: Flyt   : Skift kategori   : Flyt udsyn   : Zoom   : Forhåndsvis   : Skift side   : OK   : Tilbage
 200074	: Flyt   : Skift kategori   : Til paletten   : Skift side   : OK   : Tilbage
 200075	: Flyt   : Skift kategori   : Rediger palet   : Skift side   : OK   : Tilbage
-200076	: Flyt   : Indstil   : Overgange fra   : Lyt   : OK/Tastatur   : Tilbage
+200076	: Flyt   : Indstil   : Overgange fra   : Forhåndsvis   : OK/Tastatur   : Tilbage
 200077	: Vælg   : Skift side   : OK   : Tilbage
 200078	: Flyt   : Skift kategori   : Til paletten   : Skift side   : OK   : Tilbage
 200079	: Flyt   : Skift kategori   : Rediger palet   : Skift side   : OK   : Tilbage
-200080	: Indstil   : Overgange fra   : Lyt   : OK/Tastatur   : Tilbage
-200081	: Flyt   : Indstil   : Overgange fra   : Lyt   : OK/Tastatur   : Tilbage
+200080	: Indstil   : Overgange fra   : Forhåndsvis   : OK/Tastatur   : Tilbage
+200081	: Flyt   : Indstil   : Overgange fra   : Forhåndsvis   : OK/Tastatur   : Tilbage
 200082	: Flyt   : Skift kategori   : Flyt udsyn   : Zoom   : Til paletten   : Skift side   : OK   : Tilbage
 200083	: Flyt   : Skift kategori   : Flyt udsyn   : Zoom   : Rediger palet   : Skift side   : OK   : Tilbage
-200084	: Flyt   : Indstil   : Overgange fra   : Flyt udsyn   : Zoom   : Lyt   : OK/Tastatur   : Tilbage
+200084	: Flyt   : Indstil   : Overgange fra   : Flyt udsyn   : Zoom   : Forhåndsvis   : OK/Tastatur   : Tilbage
 200085	: Flyt   : Skift kategori   : Til paletten   : Skift side   : OK   : Tilbage
 200086	: Flyt   : Skift kategori   : Rediger palet   : Skift side   : OK   : Tilbage
-200087	: Flyt   : Indstil   : Overgange fra   : Lyt   : OK/Tastatur   : Tilbage
+200087	: Flyt   : Indstil   : Overgange fra   : Forhåndsvis   : OK/Tastatur   : Tilbage
 200088	: Flyt   : Skift kategori   : Skift side   : OK   : Tilbage
-200089	: Flyt   : Lyt   : Skift side   : OK   : Tilbage
-200090	: Flyt   : Skift kategori   : Lyt   : Til paletten   : Skift side   : OK   : Tilbage
-200091	: Flyt   : Skift kategori   : Lyt   : Rediger palet   : Skift side   : OK   : Tilbage
-200092	: Hjælp   : Flyt   : Indstil   /: Flyt kamera   +/: Kamera og fokus   +/: Flyt fokus   : Lyt   : OK/Tastatur   : Tilbage
+200089	: Flyt   : Forhåndsvis   : Skift side   : OK   : Tilbage
+200090	: Flyt   : Skift kategori   : Forhåndsvis   : Til paletten   : Skift side   : OK   : Tilbage
+200091	: Flyt   : Skift kategori   : Forhåndsvis   : Rediger palet   : Skift side   : OK   : Tilbage
+200092	: Hjælp   : Flyt   : Indstil   /: Flyt kamera   +/: Kamera og fokus   +/: Flyt fokus   : Forhåndsvis   : OK/Tastatur   : Tilbage
 200093	: Flyt   : Indstil   : OK   : Tilbage
 200094	: Indstil   : Nulstil   : Skift mønster   : OK   : Tilbage
-200095	: Flyt   : Skift kategori   : Lyt   : Til paletten   : Skift side   : OK   : Tilbage
-200096	: Flyt   : Skift kategori   : Lyt   : Rediger palet   : Skift side   : OK   : Tilbage
-200097	: Flyt   : Indstil   : Lyt   : OK/Tastatur   : Tilbage
-200098	: Flyt   : Skift kategori   : Lyt   : Til paletten   : Skift side   : OK   : Tilbage
-200099	: Flyt   : Skift kategori   : Lyt   : Rediger palet   : Skift side   : OK   : Tilbage
-200100	: Flyt   : Indstil   : Lyt   : OK/Tastatur   : Tilbage
+200095	: Flyt   : Skift kategori   : Forhåndsvis   : Til paletten   : Skift side   : OK   : Tilbage
+200096	: Flyt   : Skift kategori   : Forhåndsvis   : Rediger palet   : Skift side   : OK   : Tilbage
+200097	: Flyt   : Indstil   : Forhåndsvis   : OK/Tastatur   : Tilbage
+200098	: Flyt   : Skift kategori   : Forhåndsvis   : Til paletten   : Skift side   : OK   : Tilbage
+200099	: Flyt   : Skift kategori   : Forhåndsvis   : Rediger palet   : Skift side   : OK   : Tilbage
+200100	: Flyt   : Indstil   : Forhåndsvis   : OK/Tastatur   : Tilbage
 200101	: Flyt   : Skift side   : OK   : Tilbage
 200102	: Flyt   : OK   : Tilbage
 200103	: Flyt   : OK   : Tilbage
 200104	: Flyt   : OK   : Tilbage
-200105	: Flyt   : Indstil   : Lyt   : Metronom   : OK/Tastatur   : Tilbage
+200105	: Flyt   : Indstil   : Forhåndsvis   : Metronom   : OK/Tastatur   : Tilbage
 200106	: Flyt   : Indstil   : OK   : Tilbage
 200107	: Hjælp   : Flyt   : OK   : Tilbage
 200108	: Flyt   : OK   : Tilbage
@@ -163,9 +163,9 @@ name	Dansk
 200128	: Flyt   : Indstil   : Skift side   : OK   : Luk
 200129	: Flyt   : OK   : Tilbage
 200130	: Afslut   : Nulstil position
-200131	: Flyt   : Skift side   : Lyt   /: Flyt kamera   : OK   : Tilbage
-200132	: Flyt   : Lyt   : Metronom   : OK   : Tilbage
-200133	: Flyt   : Lyt   : Metronom   : OK   : Tilbage
+200131	: Flyt   : Skift side   : Forhåndsvis   /: Flyt kamera   : OK   : Tilbage
+200132	: Flyt   : Forhåndsvis   : Metronom   : OK   : Tilbage
+200133	: Flyt   : Forhåndsvis   : Metronom   : OK   : Tilbage
 200134	: Tilbage
 200135	: OK   : Tilbage
 200136	: Hjælp   : Skift side   : Flyt   : OK   : Tilbage
@@ -175,7 +175,7 @@ name	Dansk
 200140	: Flyt   : Skift side   : Føj til/Fjern fra rangliste   : Genindlæs   : OK   : Tilbage
 200141	: Flyt   : Uge/I alt   : Skift side   : OK   : Tilbage
 200142	: Flyt   : OK   : Tilbage
-200143	: Flyt   : Lydstyrke   : Lyt   : Standard   : Tilbage
+200143	: Flyt   : Lydstyrke   : Forhåndsvis   : Standard   : Tilbage
 200144	: Flyt   : Skift   : Standard   : Tilbage
 200145	: Flyt   : Standard   : OK   : Tilbage
 200146	: Luk   : Fortsæt   : Tilbage
@@ -186,7 +186,7 @@ name	Dansk
 200151	: Flyt   : OK   : Tilbage
 200152	: Tilbage
 200153	: Skift tid   : OK   : Tilbage
-200154	: Alarmtype   : Flyt   : Skift side   : Lyt   : OK   : Tilbage
+200154	: Alarmtype   : Flyt   : Skift side   : Forhåndsvis   : OK   : Tilbage
 200155	: Hjælp   : Vælg/fravælg alle   : Flyt   : Skift side   : Valgmenu   : Vælg/fravælg   : OK   : Tilbage
 200156	: Flyt   : OK   : Tilbage
 200157	: Flyt frit   : Flyt   : Vælg   : Zoom   : Sæt fast   : Tilbage
@@ -204,8 +204,8 @@ name	Dansk
 200169	: Hjælp   : Skift fane   : Flyt   : Skift side   : OK   : Tilbage
 200170	: Flyt   : Skift side   : OK   : Tilbage
 200171	: Flyt   : Skift side   : OK   : Tilbage
-200172	: Skift   : Flyt   : Lyt   : OK   : Tilbage
-200173	: Flyt   : Skift side   : Lyt   : OK   : Tilbage
+200172	: Skift   : Flyt   : Forhåndsvis   : OK   : Tilbage
+200173	: Flyt   : Skift side   : Forhåndsvis   : OK   : Tilbage
 200174	: Flyt   : Skift side   : OK   : Tilbage
 200175	: Flyt   : Skift side   : OK   : Tilbage
 200176	: Flyt   : OK   : Tilbage
@@ -220,13 +220,13 @@ name	Dansk
 200185	: Flyt position   : Fjern alle   : Placer/Byt   : Tilbage
 200186	: Flyt position   : Fjern alle   : Placer/Byt   : Tilbage
 200187	: Flyt position   : Fjern alle   : Placer/Byt   : Tilbage
-200188	: Flyt   : Hurtig flytning   : Lyt   : OK   : Tilbage
+200188	: Flyt   : Hurtig flytning   : Forhåndsvis   : OK   : Tilbage
 200189	: Lav miniature   : Slet miniature   : Tilbage
 200190	: Flyt   : Skift side   : OK   : Tilbage
 200191	: Hjælp   : Skift fane   : Flyt   : Skift side   : Tilbage
 200192	: Flyt   : Skift side   : OK   : Tilbage
-200193	: Rediger lydkilde   : Skift fane   : Flyt   : Skift side   : Lyt   : OK
-200194	: Rediger lydkilde   : Skift fane   : Flyt   : Skift side   : Lyt   : OK
+200193	: Rediger lydkilde   : Skift fane   : Flyt   : Skift side   : Forhåndsvis   : OK
+200194	: Rediger lydkilde   : Skift fane   : Flyt   : Skift side   : Forhåndsvis   : OK
 200195	: Skift figur   : Flyt   : Indstil   : Flyt menuen   : Luk
 200196	: Vis menu   : Skift figur   : Flyt   : Indstil   : Flyt menuen   : Luk
 200197	: Flyt   : OK   : Tilbage
@@ -240,12 +240,12 @@ name	Dansk
 200205	: Flyt   : Skift side   : OK   : Tilbage
 200206	: Flyt   : OK   : Tilbage
 200207	: Flyt   : Skift side   : OK   : Tilbage
-300000	: Hjælp   : Flyt   : Sværhed   : Skift side   : Lyt   : Sorter   : OK   : Tilbage
+300000	: Hjælp   : Flyt   : Sværhed   : Skift side   : Forhåndsvis   : Sorter   : OK   : Tilbage
 300001	: Flyt   : OK   /: Luk
 300002	: Hjælp   : Flyt   : Skift fane   : Skift side   : OK   : Tilbage
-300003	: Rediger lydkilde   : Skift fane   : Flyt   : Skift side   : Lyt   : OK   : Tilbage
-300004	: Rediger lydkilde   : Skift fane   : Flyt   : Skift side   : Lyt   : OK   : Tilbage
-300005	: Rediger lydkilde   : Skift fane   : Flyt   : Skift side   : Lyt   : OK
+300003	: Rediger lydkilde   : Skift fane   : Flyt   : Skift side   : Forhåndsvis   : OK   : Tilbage
+300004	: Rediger lydkilde   : Skift fane   : Flyt   : Skift side   : Forhåndsvis   : OK   : Tilbage
+300005	: Rediger lydkilde   : Skift fane   : Flyt   : Skift side   : Forhåndsvis   : OK
 300006	: Rediger lydkilde   : Skift fane   : Flyt   : Skift side   : Lyt  : OK
 300007	: Flyt   : Hurtig flytning   : Drej   : Vis eksempel   : OK   : Tilbage
 300008	: Flyt   : Hurtig flytning   : Drej   : Zoom   : Vis eksempel   : OK   : Tilbage
@@ -258,24 +258,24 @@ name	Dansk
 300015	: Flyt   : Skift side   : OK   : Tilbage
 300016	: Flyt   : Skift side   : Tilbage
 300017	: Hjælp   : Skift fane   : Flyt   : Skift side   : OK   : Tilbage
-300018	: Alarmtype   : Flyt   +/: Flyt hurtigt   : Lyt   : OK   : Tilbage
+300018	: Alarmtype   : Flyt   +/: Flyt hurtigt   : Forhåndsvis   : OK   : Tilbage
 300019	: Hjælp   : Vælg/fravælg alle   : Flyt   : Skift side   : Valgmenu   : Vælg/fravælg   : OK   : Tilbage
 300020	: Flyt   : Skift side   : Tilbage
 300021	: Hjælp   : Flyt   +/: Flyt hurtigt   : OK   : Tilbage
 300022	: Flyt   +/: Flyt hurtigt   : OK   : Tilbage
-300023	: Skift   : Flyt   +/: Flyt hurtigt   : Lyt   : OK   : Tilbage
-300024	: Skift fane   : Flyt   ＋/: Flyt hurtigt   : Lyt   : OK   : Tilbage
+300023	: Skift   : Flyt   +/: Flyt hurtigt   : Forhåndsvis   : OK   : Tilbage
+300024	: Skift fane   : Flyt   ＋/: Flyt hurtigt   : Forhåndsvis   : OK   : Tilbage
 300025	: Flyt   +/: Flyt hurtigt   : OK   : Tilbage
 300026	: Flyt   +/: Flyt hurtigt   : OK   : Tilbage
 300027	: Vis hjælp   : Hjælp   : Skift figur   : Tag foto   : Flyt figur   : Drej/Zoom   : Akse/Hældning   : Menu   : Nulstil position   : Tilbage
 300028	: Skift figur   : Flyt   : Flyt menuen   : OK   : Luk
-300029	: Flyt   : Skift side   : Lyt   : OK   : Tilbage
-300030	: Skift fane   : Flyt   : Skift side   : Lyt   : OK   : Tilbage
-300031	: Flyt   : Skift side   : Lyt   /: Flyt kamera   : OK   : Tilbage
+300029	: Flyt   : Skift side   : Forhåndsvis   : OK   : Tilbage
+300030	: Skift fane   : Flyt   : Skift side   : Forhåndsvis   : OK   : Tilbage
+300031	: Flyt   : Skift side   : Forhåndsvis   /: Flyt kamera   : OK   : Tilbage
 300032	: Flyt   : OK   : Tilbage
 300033	: Vælg   : Hurtig flytning   : OK/Skift farve   : Tilbage
 300034	: Hjælp   : Flyt   : Indstil   : Flyt udsyn   : Flyt figur   : OK/Tastatur   : Tilbage
-300035	: Flyt   : Skift kategori   : Flyt udsyn   : Zoom   : Lyt   : Skift side   : OK   : Tilbage
+300035	: Flyt   : Skift kategori   : Flyt udsyn   : Zoom   : Forhåndsvis   : Skift side   : OK   : Tilbage
 300036	: Vælg   : Skift side   : OK   : Tilbage
 300037	: Flyt   : Skift kategori   : Skift side   : OK   : Tilbage
 300038	: Flyt   : Indstil   : OK   : Tilbage

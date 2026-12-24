@@ -1213,6 +1213,7 @@ name	Nederlands
 32000028	                Y-positie
 32000029	                Z-positie
 32000030	Geen
+32000031	Normaal
 32000032	Blik
 32000035	Animatiepositie
 32000036	Video
@@ -1399,7 +1400,7 @@ name	Nederlands
 36000009	Verticaal
 36000010	Diepte
 36000011	Richting
-36000012	Cirkel van personage
+36000012	Personagecirkel
 36000013	Punt bewerken
 36000014	Punt wissen
 36000015	Punt toevoegen
@@ -1606,6 +1607,7 @@ name	Nederlands
 36000401	Beginpositie instellen
 36000402	Eindpositie instellen
 36000403	Laatste positie kopiëren
+36000500	Normaal
 36000501	Vintage
 36000502	Instant
 36000503	Zacht
@@ -1843,9 +1845,11 @@ name	Nederlands
 50000512	Kijkrichting
 50000513	Schaduwen
 50000514	Posegroepen
+50000515	Normaal
 50000516	Bewerken
 50000517	Pose
 50000518	Richting
+50000519	Normaal
 50000520	Gespiegeld
 50000521	Categorie
 50000522	Animatie
@@ -1865,7 +1869,9 @@ name	Nederlands
 50000550	Voor
 50000551	Achter
 50000552	Donker
+50000553	Normaal
 50000554	Licht
+50000555	Normaal
 50000556	Retro
 50000557	Polaroid
 50000558	Zacht
@@ -1882,6 +1888,7 @@ name	Nederlands
 50000569	Linksonder
 50000570	Rechtsboven
 50000571	Linksboven
+50001000	Normaal
 50001001	Peace
 50001002	Hart
 50001003	Eigen pose
@@ -1954,6 +1961,7 @@ name	Nederlands
 50001071	Stoer (staand) 2
 50001072	Stoer (zittend) 1
 50001073	Stoer (zittend) 2
+50001100	Normaal
 50001101	Ogen dicht
 50001102	Vastberaden
 50001103	Pijnlijk
@@ -2007,6 +2015,7 @@ name	Nederlands
 50001153	Tranen 2
 50001154	Tranen 3
 50001155	Tranen 4
+50001200	Normaal
 50001206	Verrast
 50001207	Omlaag
 50001208	Omlaag (licht)
