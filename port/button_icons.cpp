@@ -78,17 +78,19 @@ bool load_atlas(void)
     return true;
 }
 
-/* A DXT5 picture holds words too, which a language may have changed: it is known
- * by the blocks under its first symbol only (FNV-1a; tools/make_button_icons.py). */
-const ButtonIconTexture* find_dxt5(const uint8_t* p, uint32_t pitch, uint32_t w, uint32_t h)
+/* A picture that holds words too, which a language may have changed (all the DXT5
+ * ones, a few RGBA8 ones), is known by the blocks (77) or texels (28) under its
+ * first symbol only (FNV-1a; tools/make_button_icons.py). */
+const ButtonIconTexture* find_spot(const uint8_t* p, uint32_t pitch, uint32_t w, uint32_t h, uint32_t dxgi)
 {
-    char k[48], size[24]; snprintf(size, sizeof size, "_%ux%u_77", w, h);
+    const uint32_t c = dxgi == 77 ? 4 : 1, bytes = 4 * c;     /* a cell: c x c texels, 16 or 4 bytes */
+    char k[48], size[24]; snprintf(size, sizeof size, "_%ux%u_%u", w, h, dxgi);
     for (const ButtonIconTexture& t : kIconTextures) {
-        if (!strstr(t.key, size)) continue;
+        if (strcmp(t.key + 8, size)) continue;          /* 8 digits; a whole texture's key has 16 */
         const ButtonIconSpot& s = t.spots[0];
         uint32_t f = 2166136261u;
-        for (uint32_t y = (h - s.y - s.h) / 4; y <= (h - 1 - s.y) / 4; y++)
-            for (uint32_t x = s.x / 4 * 16; x < ((s.x + s.w - 1u) / 4 + 1) * 16; x++) f = (f ^ p[(size_t)y * pitch + x]) * 16777619u;
+        for (uint32_t y = (h - s.y - s.h) / c; y <= (h - 1 - s.y) / c; y++)
+            for (uint32_t x = s.x / c * bytes; x < ((s.x + s.w - 1u) / c + 1) * bytes; x++) f = (f ^ p[(size_t)y * pitch + x]) * 16777619u;
         snprintf(k, sizeof k, "%08x%s", f, size);
         if (!strcmp(t.key, k)) return &t;
     }
@@ -356,7 +358,8 @@ void bc3_encode(const uint8_t* in, size_t stride, uint8_t* b)
 void patch(const char* key, uint8_t* p, uint32_t pitch, uint32_t w, uint32_t h, uint32_t dxgi)
 {
     if (!s_xbox || (dxgi != 28 && dxgi != 77)) return;
-    const ButtonIconTexture* t = dxgi == 77 ? find_dxt5(p, pitch, w, h) : find(key);
+    const ButtonIconTexture* t = find(key);       /* the 77s come back here unpacked, with the table's key */
+    if (!t) t = find_spot(p, pitch, w, h, dxgi);
     if (!t || !load_atlas()) return;
     if (dxgi == 77) {   /* painted unpacked; only the blocks that changed are packed again */
         const size_t row = (size_t)w * 4;
