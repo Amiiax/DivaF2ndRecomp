@@ -538,7 +538,7 @@ void translate_dlcs(const std::string& rom, const std::string& prefix, const Div
         std::vector<uint8_t> d(1 << 16);         /* they are under 1 KB */
         d.resize(fread(d.data(), 1, d.size(), in));
         fclose(in);
-        if (!translate_dlc(d, (const char*)lg.txt, lg.size)) continue;
+        if (!translate_dlc(d, (const char*)lg.game, lg.game_size)) continue;
         const std::string out = prefix + name;
         FILE* o = fopen(out.c_str(), "wb");
         if (!o) continue;
@@ -689,7 +689,7 @@ bool translate_letters(std::vector<uint8_t>& farc, const char* txt, size_t len)
         uint8_t* g = &d[at + 8 * i];
         const uint32_t k = (g[5] + rows - kFontRows) * kFontCols + g[4];
         if (!taken(g)) continue;
-        const bool narrow = letters[k] < 0x1100 || (letters[k] >= 0x1E00 && letters[k] < 0x2000);
+        const bool narrow = letters[k] < 0x1100 || (letters[k] >= 0x1E00 && letters[k] < 0x2000) || (letters[k] >= 0x3400 && letters[k] < 0x4DC0);
         gone[letters[k]] = g[0] << 8 | g[1];
         g[0] = (uint8_t)(letters[k] >> 8); g[1] = (uint8_t)letters[k];
         g[2] = narrow; g[6] = narrow ? 1 : 2; g[7] = narrow ? 11 : 20;
@@ -895,7 +895,7 @@ extern "C" void diva_mods_init(const char* root, const char* rom)
             { "spr_gam_pv700.farc", translate_board },      /* tutorial blackboard */
             { "spr_gam_pv741.farc", translate_board },      /* ... and the EXTREME one */
         };
-        if (!lang_line((const char*)lg.txt, lg.size, "letters").empty()) {
+        if (!lang_line((const char*)lg.game, lg.game_size, "letters").empty()) {
             kFiles.push_back({ "spr_fnt_24.farc", translate_font });
             kFiles.push_back({ "fontmap_fnm.farc", translate_letters });
         }
@@ -904,13 +904,13 @@ extern "C" void diva_mods_init(const char* root, const char* rom)
         const std::string cache = dir + "\\.cache", sigf = cache + "\\lang_" + lg.code + ".sig";
         auto out_of = [&](const LangFile& lf) { return cache + "\\" + lg.code + "_" + lf.entry; };
         uint32_t hash = 2166136261u;   /* FNV-1a of the translation: rebuilt when it changes */
-        for (unsigned i = 0; i < lg.size; i++) hash = (hash ^ lg.txt[i]) * 16777619u;
+        for (unsigned i = 0; i < lg.game_size; i++) hash = (hash ^ lg.game[i]) * 16777619u;
         for (unsigned i = 0; i < g_buttons_size; i++) hash = (hash ^ g_buttons[i]) * 16777619u;
         for (unsigned i = 0; i < g_font_size; i++) hash = (hash ^ g_font[i]) * 16777619u;
         for (unsigned i = 0; i < g_tutorial_size; i++) hash = (hash ^ g_tutorial[i]) * 16777619u;
         WIN32_FILE_ATTRIBUTE_DATA a;
         char key[64];
-        snprintf(key, sizeof key, "%08x|%u|%llu", hash, lg.size,
+        snprintf(key, sizeof key, "%08x|%u|%llu", hash, lg.game_size,
                  GetFileAttributesExA((std::string(rom) + "\\data.psarc").c_str(), GetFileExInfoStandard, &a)
                      ? (unsigned long long)((uint64_t)a.nFileSizeHigh << 32 | a.nFileSizeLow) : 0ull);
         std::string old;
@@ -930,7 +930,7 @@ extern "C" void diva_mods_init(const char* root, const char* rom)
                 const std::string out = out_of(lf);
                 std::vector<uint8_t> file;
                 DeleteFileA(out.c_str());
-                if (p.read(lf.entry, file) && lf.make(file, (const char*)lg.txt, lg.size))
+                if (p.read(lf.entry, file) && lf.make(file, (const char*)lg.game, lg.game_size))
                     if (FILE* f = fopen(out.c_str(), "wb")) {
                         built[i] = fwrite(file.data(), 1, file.size(), f) == file.size();
                         built[i] = (fclose(f) == 0) && built[i];

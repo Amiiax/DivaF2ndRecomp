@@ -6,7 +6,10 @@ file's "letters" line; port/mods.cpp lays them over the font's last rows, in the
 player's own copy. Our drawings and positions only, nothing of the game's font.
 Same format as lang/buttons.bin (see make_buttons.py).
 
-Usage: python tools/make_font.py CODE.ttf KR.ttf SC.ttf MONO.ttf [--preview FILE.png]
+Arabic, Hebrew, Thai and Hindi: the game's texts go into lang/shaped/<code>.txt, in
+cells drawn here (tools/shape.py).
+
+Usage: python tools/make_font.py CODE.ttf KR.ttf SC.ttf MONO.ttf CASCADIA.ttf THAI.ttf DEVANAGARI.ttf [--preview FILE.png]
   (Pillow, numpy, pycryptodome; the game extracted in game/. Fonts used, SIL OFL:
   M PLUS 1 Code, Noto Sans KR, Noto Sans SC, JetBrains Mono)
 """
@@ -21,6 +24,7 @@ from PIL import Image, ImageDraw, ImageFont
 
 from hd_textures import FARC_KEY, farc_entries, psarc_files
 from make_tutorial import ROOT, dxt5
+from shape import SCRIPT, cells
 
 COLS, ROWS, CELL, HEIGHT = 157, 78, 26, 2048      # as in port/mods.cpp
 SS = 8
@@ -84,7 +88,12 @@ def main():
         new = {c for c in "".join(text) if c not in have and not 0xE000 <= ord(c) < 0xF900}
         if any(map(greek, new)):                         # the game's Greek is slanted maths signs: drawn too
             new |= set(filter(greek, "".join(text)))
-        new = sorted(new)
+        new, drawn = sorted(new), None
+        if code in SCRIPT:
+            shaped, drawn = cells(code, text, sys.argv[{"th": 6, "hi": 7}.get(code, 5)])
+            new = [chr(0x3400 + i) for i in range(len(drawn))]
+            absent = {c for s in shaped.values() for c in s} - have - set(new)
+            assert all(0xE000 <= ord(c) < 0xF900 for c in absent), f"{code}: not in the game's font: {absent}"
         raw = re.sub(r"letters\t.*\r?\n", "", raw)
         if new:
             raw = re.sub(r"(name\t.*?(\r?\n))", lambda m: f"{m[1]}letters\t{''.join(new)}{m[2]}", raw, count=1)
@@ -93,7 +102,7 @@ def main():
             px = np.zeros((rows * CELL, cols * CELL), np.float32)
             for k, c in enumerate(new):
                 y, x = divmod(k, COLS)
-                px[y * CELL:y * CELL + CELL, x * CELL:x * CELL + CELL] = cell(c, fonts)
+                px[y * CELL:y * CELL + CELL, x * CELL:x * CELL + CELL] = drawn[k] if drawn else cell(c, fonts)
             px = px[:, :4096]
             show.append(px[:, :1560])
             H, W = px.shape
@@ -104,6 +113,12 @@ def main():
             by = (HEIGHT - ROWS * CELL) // 4
             data += struct.pack(">32s5I", f"{code}:spr_fnt_24.spr".encode(), 0, 0, by, W // 4, H // 4) + b.tobytes()
             print(f"{code}: {len(new)} letters, {rows} rows")
+        if drawn:                                        # the text stays readable, the game gets the cells
+            lines = [l.split("\t", 1) for l in raw.splitlines() if re.match(r"(name|letters|\d+|room\.\d+|\S+\.\d+\.name|edit\.[^\t]+)\t", l)]
+            (ROOT / "lang/shaped").mkdir(exist_ok=True)
+            (ROOT / "lang/shaped" / f"{code}.txt").write_bytes(
+                (f"# Made by tools/make_font.py from lang/{code}.txt: do not edit.\n" + "".join(f"{k}\t{shaped.get(v, v)}\n" for k, v in lines)).encode("utf-8"))
+            raw = re.sub(r"letters\t.*\r?\n", "", raw)
         (ROOT / "lang" / f"{code}.txt").write_bytes(raw.encode("utf-8"))
     if "--preview" in sys.argv and show:
         im = Image.new("L", (1560, sum(len(p) for p in show)))

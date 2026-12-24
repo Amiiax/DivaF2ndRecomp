@@ -1,0 +1,192 @@
+"""Arabic, Hebrew, Thai and Hindi for a game that puts one letter after the other, from left to right.
+
+The game's text (lang/<code>.txt, written as usual) is cut into groups of letters, shaped by
+HarfBuzz, put in the order they are seen, and drawn in cells of 12 px: each different cell takes
+a character of its own (from FIRST), drawn by make_font.py over the game's font.
+For the pictures, words() gives a font where a whole word is one character.
+
+(uharfbuzz, fonttools, python-bidi. Fonts, SIL OFL: Cascadia Mono for Arabic and Hebrew in the
+game's text, Noto Sans Thai, Noto Sans Devanagari; Noto Sans Arabic / Hebrew for the pictures)
+"""
+import io
+import re
+
+import numpy as np
+import uharfbuzz as hb
+from bidi import get_display
+from fontTools.pens.ttGlyphPen import TTGlyphPen
+from fontTools.ttLib import TTFont
+from fontTools.varLib import instancer
+from PIL import Image, ImageDraw, ImageFont
+
+CELL, WIDE, SS, FIRST = 26, 12, 8, 0x3400           # the game's cell, a narrow letter; codes its font does not have
+SCRIPT = {"ar": "\u0600-\u06ff", "he": "\u0590-\u05ff", "th": "\u0e00-\u0e7f", "hi": "\u0900-\u097f\u200c\u200d"}
+RTL = ("ar", "he")
+PAIR = dict(zip("()[]", ")(]["))
+SPEC = re.compile(r"%[-+0 #]*\d*(?:\.\d+)?l*[a-zA-Z%]")
+SIZE = {"ar": (18, 420), "he": (20, 400), "th": (19, 420), "hi": (18, 440)}     # height of the em, weight
+FOOT = {"ar": 18.5, "he": 20, "th": 19, "hi": 18.5}      # the line the letters stand on: the game shows 24 rows
+
+
+class Shaper:
+    def __init__(self, path, weight):
+        f = TTFont(path)
+        axes = {a.axisTag: a.defaultValue for a in f["fvar"].axes}
+        axes["wght"] = weight
+        self.tt = instancer.instantiateVariableFont(f, axes)
+        out = io.BytesIO()
+        self.tt.save(out)
+        self.hb = hb.Font(hb.Face(out.getvalue()))
+        self.upem, self.order = self.tt["head"].unitsPerEm, self.tt.getGlyphOrder()
+
+    def shape(self, text):
+        """[(start in the text, [(glyph, x, y)], width)] from left to right, one for each group of letters."""
+        b = hb.Buffer()
+        b.add_str(text)
+        b.guess_segment_properties()
+        hb.shape(self.hb, b)
+        out = []
+        for i, p in zip(b.glyph_infos, b.glyph_positions):
+            if not out or out[-1][0] != i.cluster and out[-1][2]:      # no width: a piece of the next one (lam-alef)
+                out.append([i.cluster, [], 0])
+            out[-1][1].append((self.order[i.codepoint], out[-1][2] + p.x_offset, p.y_offset))
+            out[-1][2] += p.x_advance
+        return out
+
+
+def compose(shaper, groups):
+    """A font whose characters U+F0000... are the given [(glyphs, width)]; the plain letters stay."""
+    out = io.BytesIO()
+    shaper.tt.save(out)
+    f = TTFont(io.BytesIO(out.getvalue()))
+    for t in ("GSUB", "GPOS", "GDEF", "HVAR", "kern", "DSIG", "vmtx", "vhea", "VORG"):
+        if t in f:
+            del f[t]
+    glyf, order, cmap = f["glyf"], f.getGlyphOrder()[:], {k: v for k, v in f.getBestCmap().items() if k < 0x3000}
+    for i, (glyphs, width) in enumerate(groups):
+        pen = TTGlyphPen(glyf)
+        for g, x, y in glyphs:
+            pen.addComponent(g, (1, 0, 0, 1, x, y))
+        name = f"group{i}"
+        order.append(name)
+        glyf.glyphs[name] = pen.glyph()
+        f["hmtx"][name] = (width, 0)
+        cmap[0xF0000 + i] = name
+    f.setGlyphOrder(order)
+    glyf.glyphOrder = order
+    for i in range(len(groups)):
+        f["hmtx"][f"group{i}"] = (groups[i][1], getattr(glyf[f"group{i}"], "xMin", 0) or 0)
+    from fontTools.ttLib import newTable
+    from fontTools.ttLib.tables._c_m_a_p import CmapSubtable
+    t = f["cmap"] = newTable("cmap")
+    t.tableVersion, s = 0, CmapSubtable.newSubtable(12)
+    s.platformID, s.platEncID, s.language, s.cmap, t.tables = 3, 10, 0, cmap, [s]
+    for g in order[-len(groups):] if groups else []:
+        glyf[g].recalcBounds(glyf)
+        f["hmtx"][g] = (f["hmtx"][g][0], getattr(glyf[g], "xMin", 0) or 0)
+    out = io.BytesIO()
+    f.save(out)
+    return out.getvalue()
+
+
+def mirror(line):
+    """The brackets around a right-to-left text face the other way (get_display leaves them)."""
+    out, open_, turned = list(line), [], []
+    for i, c in enumerate(line):
+        if c in "([":
+            if turned and turned[-1] == PAIR[c]:
+                turned.pop()
+                out[i] = PAIR[c]
+            else:
+                open_.append(i)
+        elif c in ")]":
+            if open_:
+                open_.pop()
+            else:
+                turned.append(c)
+                out[i] = PAIR[c]
+    for i in open_:
+        out[i] = PAIR[out[i]]
+    return "".join(out)
+
+
+def groups_of(code, text, shaper):
+    """A line as it is seen, from left to right: letters the game has, or (glyphs, width) of ours."""
+    keep, marks = [], {}
+
+    def hide(m):                                    # "%d" is one thing, whatever the direction
+        keep.append(m[0])
+        return chr(0x100000 + len(keep) - 1)
+
+    text = SPEC.sub(hide, text)
+    out, at = "", 0
+    for m in re.finditer(f"[{SCRIPT[code]}]+", text):
+        out += text[at:m.start()]
+        run = shaper.shape(m[0])
+        for _, glyphs, width in (run[::-1] if code in RTL else run):      # in the order they are read
+            c = chr(0x10800 + len(marks))           # one right-to-left character for each
+            marks[c] = (tuple(glyphs), width)
+            out += c
+        at = m.end()
+    out += text[at:]
+    if code in RTL:
+        out = mirror(get_display(out, base_dir="R"))
+    order = [ord(c) for c in out if 0x100000 <= ord(c) < 0x10FFFE]
+    if order != sorted(order):
+        raise SystemExit(f"{code}: the values would change places: {text!r} {keep}")
+    return [marks.get(c) or (keep[ord(c) - 0x100000] if ord(c) >= 0x100000 else c) for c in out]
+
+
+def lead(glyphs):
+    return re.match(r"(uni0E4[0-4]|sara(E|Ae|O|AiMaimuan|AiMaimalai)-?)", glyphs[0][0]) is not None
+
+
+def cells(code, texts, path):
+    """The texts in the game's characters, and the pictures (26 x 26) of ours, from FIRST."""
+    size, weight = SIZE[code]
+    shaper = Shaper(path, weight)
+    lines = {l: groups_of(code, l, shaper) for t in texts for l in t.split("\\n")}
+    groups = sorted({g for l in lines.values() for g in l if isinstance(g, tuple)})
+    font = ImageFont.truetype(io.BytesIO(compose(shaper, groups)), size * SS)
+    unit = shaper.hb.get_glyph_h_advance(shaper.hb.get_nominal_glyph(ord("n"))) if code in RTL else WIDE * shaper.upem / size
+    tiles, made = {}, {}
+    for i, (_, width) in enumerate(groups):
+        n = max(1, round(width / unit - (0.12 if code == "hi" else 0.2)))
+        big = Image.new("L", ((n * WIDE + 40) * SS, CELL * SS))
+        g = Image.new("L", (round(width * size * SS / shaper.upem) + 40 * SS, CELL * SS))
+        ImageDraw.Draw(g).text((20 * SS, FOOT[code] * SS), chr(0xF0000 + i), 255, font, "ls")
+        real, room = width * size * SS / shaper.upem, n * WIDE * SS
+        k = room / real if code != "th" else min(1, room / real)
+        side = 0.5
+        if code == "hi" and k > 1.5:                # a full stop: not stretched
+            k = 1
+        if code == "th" and lead(groups[i][0]):     # a vowel written before its consonant stays near it
+            side = 1
+        g = g.resize((round(g.width * k), g.height), Image.LANCZOS)
+        big.paste(g, (round(20 * SS - 20 * SS * k + (room - real * k) * side), 0))
+        px = np.asarray(big.resize((big.width // SS, CELL), Image.BOX))
+        s = ""
+        for j in range(n):
+            t = np.zeros((CELL, CELL), np.uint8)
+            t[:, :WIDE] = px[:, 20 + j * WIDE:32 + j * WIDE]
+            if code == "th" or code == "he":        # nothing beside: what sticks out goes along
+                t[:, WIDE:WIDE + 2] = px[:, 20 + j * WIDE + WIDE:22 + j * WIDE + WIDE]
+            s += tiles.setdefault(t.tobytes(), chr(FIRST + len(tiles)))
+        made[groups[i]] = s
+    seen = {l: "".join(made[g] if isinstance(g, tuple) else g for g in v) for l, v in lines.items()}
+    return ({t: "\\n".join(seen[l] for l in t.split("\\n")) for t in texts},
+            [np.frombuffer(t, np.uint8).reshape(CELL, CELL) for t in tiles])
+
+
+def words(code, texts, path, weight):
+    """A font (bytes) and each text as one character of it."""
+    shaper = Shaper(path, weight)
+    groups = []
+    for t in texts:
+        glyphs, x = [], 0
+        for g in groups_of(code, t, shaper):
+            for gl, w in ([g] if isinstance(g, tuple) else [(r[1], r[2]) for r in shaper.shape(g)]):
+                glyphs += [(n, x + dx, dy) for n, dx, dy in gl]
+                x += w
+        groups.append((tuple(glyphs), x))
+    return compose(shaper, groups), {t: chr(0xF0000 + i) for i, t in enumerate(texts)}
