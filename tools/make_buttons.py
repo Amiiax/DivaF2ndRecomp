@@ -451,7 +451,7 @@ def main():
         for tex, W, H, x, y, w, h, ink, word in SWITCH:
             if words.get(word):
                 a = np.zeros((H, W), np.float32)
-                t = alpha(words[word], w - 4, h - 4, -1, 12, font, "") / 255
+                t = alpha(words[word], w - 4, h, -1, 10, font, "") / 255      # tails too: one size for all
                 a[y:y + h, x:x + w] = t[:h, :w]
                 data += flat(f"{lang}:spr_edit_cmn.spr".encode(), tex, H, [(x, y + i, w) for i in range(0, h, 8)], a, DARK, ink)
                 n += 1
