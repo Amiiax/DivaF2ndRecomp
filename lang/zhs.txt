@@ -2695,6 +2695,17 @@ button.NAME	曲名
 button.DIFF	难度
 button.CLEARS	通关
 button.Favorites	收藏
+button.SOLD OUT	已售罄
+button.EMPTY	空位
+button.Placed	已摆放
+button.Edit Data	Edit数据
+button.SKIN	面板
+button.WATCH EDIT VIDEO	观赏Edit视频
+button.Current DP	当前DP
+button.Editing Options	编辑设置
+button.Change Settings	更改设置
+button.Position	位置
+button.Path	轨迹
 module.0.name	初音未来 原版
 module.1.name	初音未来 APPEND
 module.2.name	深空

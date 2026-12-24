@@ -2693,6 +2693,17 @@ button.NAME	NAAM
 button.DIFF	NIVEAU
 button.CLEARS	GEHAALD
 button.Favorites	Favorieten
+button.SOLD OUT	UITVERKOCHT
+button.EMPTY	LEEG
+button.Placed	Geplaatst
+button.Edit Data	Edits
+button.SKIN	SKIN
+button.WATCH EDIT VIDEO	EDIT-VIDEO BEKIJKEN
+button.Current DP	Huidige DP
+button.Editing Options	Editoropties
+button.Change Settings	Instellingen
+button.Position	Positie
+button.Path	Baan
 module.2.name	Diepe hemel
 module.3.name	Paarse vlinder
 module.5.name	Labmeisje

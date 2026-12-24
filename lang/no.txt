@@ -2693,6 +2693,17 @@ button.NAME	NAVN
 button.DIFF	NIVÅ
 button.CLEARS	KLART
 button.Favorites	Favoritter
+button.SOLD OUT	UTSOLGT
+button.EMPTY	TOM
+button.Placed	Plassert
+button.Edit Data	Edits
+button.SKIN	SKIN
+button.WATCH EDIT VIDEO	SE EDIT-VIDEOEN
+button.Current DP	Dine DP
+button.Editing Options	Redigeringsvalg
+button.Change Settings	Innstillinger
+button.Position	Posisjon
+button.Path	Bane
 module.2.name	Dyp himmel
 module.3.name	Fiolett sommerfugl
 module.5.name	Labjente

@@ -2694,6 +2694,17 @@ button.NAME	ΟΝΟΜΑ
 button.DIFF	ΕΠΙΠ.
 button.CLEARS	ΕΠΙΤΥΧΙΕΣ
 button.Favorites	Αγαπημένα
+button.SOLD OUT	ΕΞΑΝΤΛΗΘΗΚΕ
+button.EMPTY	ΚΕΝΟ
+button.Placed	Σε χρήση
+button.Edit Data	Edits
+button.SKIN	SKIN
+button.WATCH EDIT VIDEO	ΔΕΣ ΤΟ ΒΙΝΤΕΟ ΤΟΥ EDIT
+button.Current DP	Τα DP σου
+button.Editing Options	Επιλογές επεξεργασίας
+button.Change Settings	Αλλαγή ρυθμίσεων
+button.Position	Θέση
+button.Path	Τροχιά
 module.2.name	Βαθύς ουρανός
 module.3.name	Μοβ πεταλούδα
 module.5.name	Κορίτσι του εργαστηρίου

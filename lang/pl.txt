@@ -2695,6 +2695,17 @@ button.NAME	NAZWA
 button.DIFF	POZIOM
 button.CLEARS	UKOŃCZONE
 button.Favorites	Ulubione
+button.SOLD OUT	WYPRZEDANE
+button.EMPTY	PUSTE
+button.Placed	W pokoju
+button.Edit Data	Edity
+button.SKIN	SKÓRKA
+button.WATCH EDIT VIDEO	OBEJRZYJ KLIP EDITU
+button.Current DP	Twoje DP
+button.Editing Options	Opcje edytora
+button.Change Settings	Ustawienia
+button.Position	Pozycja
+button.Path	Tor
 module.2.name	Głębokie niebo
 module.3.name	Fioletowy motyl
 module.5.name	Laborantka

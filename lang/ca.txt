@@ -2693,6 +2693,17 @@ button.NAME	NOM
 button.DIFF	NIVELL
 button.CLEARS	SUPERADES
 button.Favorites	Preferides
+button.SOLD OUT	EXHAURIT
+button.EMPTY	BUIT
+button.Placed	Posats
+button.Edit Data	Edits
+button.SKIN	SKIN
+button.WATCH EDIT VIDEO	MIRA EL VÍDEO DE L'EDIT
+button.Current DP	DP actuals
+button.Editing Options	Opcions de l'editor
+button.Change Settings	Canvia els ajustos
+button.Position	Posició
+button.Path	Trajecte
 module.2.name	Cel profund
 module.3.name	Papallona violeta
 module.5.name	Noia de laboratori

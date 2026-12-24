@@ -2694,6 +2694,17 @@ button.NAME	ИМЯ
 button.DIFF	УРОВ.
 button.CLEARS	ПРОЙДЕНО
 button.Favorites	Избранное
+button.SOLD OUT	ПРОДАНО
+button.EMPTY	ПУСТО
+button.Placed	Стоит
+button.Edit Data	Edit
+button.SKIN	ОБЛИК
+button.WATCH EDIT VIDEO	СМОТРЕТЬ КЛИП EDIT
+button.Current DP	Ваши DP
+button.Editing Options	Настройки редактора
+button.Change Settings	Настройки
+button.Position	Позиция
+button.Path	Путь
 module.2.name	Глубокое небо
 module.3.name	Лиловая бабочка
 module.5.name	Лаборантка

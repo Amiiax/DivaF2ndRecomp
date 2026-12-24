@@ -3029,6 +3029,17 @@ button.NAME	NOME
 button.DIFF	NÍVEL
 button.CLEARS	CONCLUÍDAS
 button.Favorites	Favoritas
+button.SOLD OUT	ESGOTADO
+button.EMPTY	VAZIO
+button.Placed	Usados
+button.Edit Data	Edits
+button.SKIN	SKIN
+button.WATCH EDIT VIDEO	VER VÍDEO DO EDIT
+button.Current DP	DP atuais
+button.Editing Options	Opções do editor
+button.Change Settings	Mudar ajustes
+button.Position	Posição
+button.Path	Trajeto
 room.18032	Cyberpod (Miku)
 room.18090	Cyberpod (Rin)
 room.18147	Cyberpod (Len)

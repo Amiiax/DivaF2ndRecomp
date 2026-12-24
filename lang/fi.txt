@@ -2694,6 +2694,17 @@ button.NAME	NIMI
 button.DIFF	TASO
 button.CLEARS	LÄPÄISTY
 button.Favorites	Suosikit
+button.SOLD OUT	LOPPUUNMYYTY
+button.EMPTY	TYHJÄ
+button.Placed	Esillä
+button.Edit Data	Editit
+button.SKIN	SKINI
+button.WATCH EDIT VIDEO	KATSO EDIT-VIDEO
+button.Current DP	DP nyt
+button.Editing Options	Editorin asetukset
+button.Change Settings	Muuta asetuksia
+button.Position	Sijainti
+button.Path	Rata
 module.2.name	Syvä taivas
 module.3.name	Violetti perhonen
 module.5.name	Laboratoriotyttö

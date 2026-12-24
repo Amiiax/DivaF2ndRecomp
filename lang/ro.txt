@@ -2695,6 +2695,17 @@ button.NAME	NUME
 button.DIFF	NIVEL
 button.CLEARS	TERMINATE
 button.Favorites	Favorite
+button.SOLD OUT	EPUIZAT
+button.EMPTY	GOL
+button.Placed	Puse
+button.Edit Data	Edituri
+button.SKIN	SKIN
+button.WATCH EDIT VIDEO	VEZI CLIPUL EDITULUI
+button.Current DP	DP actuale
+button.Editing Options	Opțiunile editorului
+button.Change Settings	Schimbă setările
+button.Position	Poziție
+button.Path	Traseu
 module.2.name	Cer adânc
 module.3.name	Fluture violet
 module.5.name	Fata din laborator

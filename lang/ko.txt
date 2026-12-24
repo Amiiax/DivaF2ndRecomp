@@ -2695,6 +2695,17 @@ button.NAME	곡명
 button.DIFF	난이도
 button.CLEARS	클리어
 button.Favorites	즐겨찾기
+button.SOLD OUT	품절
+button.EMPTY	비어 있음
+button.Placed	배치 수
+button.Edit Data	에디트
+button.SKIN	스킨
+button.WATCH EDIT VIDEO	에디트 PV 감상
+button.Current DP	보유 DP
+button.Editing Options	에디트 설정
+button.Change Settings	설정 변경
+button.Position	위치
+button.Path	궤도
 module.0.name	하츠네 미쿠 오리지널
 module.1.name	하츠네 미쿠 어펜드
 module.2.name	딥 스카이

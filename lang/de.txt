@@ -3065,6 +3065,17 @@ button.NAME	NAME
 button.DIFF	STUFE
 button.CLEARS	GESCHAFFT
 button.Favorites	Favoriten
+button.SOLD OUT	AUSVERKAUFT
+button.EMPTY	LEER
+button.Placed	Platziert
+button.Edit Data	Edits
+button.SKIN	SKIN
+button.WATCH EDIT VIDEO	EDIT-VIDEO ANSEHEN
+button.Current DP	Aktuelle DP
+button.Editing Options	Editor-Optionen
+button.Change Settings	Einstellungen
+button.Position	Position
+button.Path	Bahn
 room.18032	Cyberpod (Miku)
 room.18090	Cyberpod (Rin)
 room.18147	Cyberpod (Len)

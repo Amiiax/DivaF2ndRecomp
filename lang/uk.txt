@@ -2695,6 +2695,17 @@ button.NAME	НАЗВА
 button.DIFF	РІВЕНЬ
 button.CLEARS	ПРОЙДЕНО
 button.Favorites	Улюблене
+button.SOLD OUT	ПРОДАНО
+button.EMPTY	ПУСТО
+button.Placed	Стоїть
+button.Edit Data	Edit
+button.SKIN	СКІН
+button.WATCH EDIT VIDEO	ДИВИТИСЯ КЛІП EDIT
+button.Current DP	Ваші DP
+button.Editing Options	Налаштування редактора
+button.Change Settings	Налаштування
+button.Position	Позиція
+button.Path	Шлях
 module.2.name	Глибоке небо
 module.3.name	Фіолетовий метелик
 module.5.name	Лаборантка

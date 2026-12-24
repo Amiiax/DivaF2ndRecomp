@@ -2693,6 +2693,17 @@ button.NAME	NAMN
 button.DIFF	NIVÅ
 button.CLEARS	KLARADE
 button.Favorites	Favoriter
+button.SOLD OUT	SLUTSÅLD
+button.EMPTY	TOM
+button.Placed	I rummet
+button.Edit Data	Edits
+button.SKIN	SKIN
+button.WATCH EDIT VIDEO	SE EDIT-VIDEON
+button.Current DP	Dina DP
+button.Editing Options	Redigerarens val
+button.Change Settings	Ändra inställningar
+button.Position	Position
+button.Path	Bana
 module.2.name	Djup himmel
 module.3.name	Violett fjäril
 module.5.name	Labbtjej

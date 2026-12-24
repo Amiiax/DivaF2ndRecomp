@@ -3067,6 +3067,17 @@ button.NAME	TÍTULO
 button.DIFF	NIVEL
 button.CLEARS	SUPERADAS
 button.Favorites	Favoritas
+button.SOLD OUT	AGOTADO
+button.EMPTY	VACÍO
+button.Placed	Puestos
+button.Edit Data	Edits
+button.SKIN	SKIN
+button.WATCH EDIT VIDEO	VER VÍDEO DEL EDIT
+button.Current DP	DP actuales
+button.Editing Options	Opciones del editor
+button.Change Settings	Cambiar ajustes
+button.Position	Posición
+button.Path	Trayecto
 room.18032	Cibercápsula (Miku)
 room.18090	Cibercápsula (Rin)
 room.18147	Cibercápsula (Len)

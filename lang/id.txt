@@ -2694,6 +2694,17 @@ button.NAME	NAMA
 button.DIFF	LEVEL
 button.CLEARS	LULUS
 button.Favorites	Favorit
+button.SOLD OUT	HABIS
+button.EMPTY	KOSONG
+button.Placed	Terpasang
+button.Edit Data	Edit
+button.SKIN	SKIN
+button.WATCH EDIT VIDEO	TONTON VIDEO EDIT
+button.Current DP	DP saat ini
+button.Editing Options	Opsi Editor
+button.Change Settings	Ubah Pengaturan
+button.Position	Posisi
+button.Path	Jalur
 module.2.name	Langit Dalam
 module.3.name	Kupu-Kupu Ungu
 module.5.name	Gadis Laboratorium

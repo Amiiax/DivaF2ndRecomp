@@ -2693,6 +2693,17 @@ button.NAME	NAVN
 button.DIFF	NIVEAU
 button.CLEARS	KLARET
 button.Favorites	Favoritter
+button.SOLD OUT	UDSOLGT
+button.EMPTY	TOM
+button.Placed	Opstillet
+button.Edit Data	Edits
+button.SKIN	SKIN
+button.WATCH EDIT VIDEO	SE EDIT-VIDEOEN
+button.Current DP	Dine DP
+button.Editing Options	Editorens valg
+button.Change Settings	Ret indstillinger
+button.Position	Position
+button.Path	Bane
 module.2.name	Dyb himmel
 module.3.name	Violet sommerfugl
 module.5.name	Laboratoriepige

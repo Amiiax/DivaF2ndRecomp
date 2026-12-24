@@ -2692,6 +2692,17 @@ button.NAME	曲名
 button.DIFF	難易度
 button.CLEARS	クリア
 button.Favorites	お気に入り
+button.SOLD OUT	売り切れ
+button.EMPTY	空き
+button.Placed	配置数
+button.Edit Data	エディット
+button.SKIN	スキン
+button.WATCH EDIT VIDEO	エディットPV鑑賞
+button.Current DP	所持DP
+button.Editing Options	エディット設定
+button.Change Settings	設定を変更
+button.Position	位置
+button.Path	軌道
 module.0.name	初音ミク オリジナル
 module.1.name	初音ミク アペンド
 module.2.name	ディープスカイ

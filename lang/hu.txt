@@ -2695,6 +2695,17 @@ button.NAME	NÉV
 button.DIFF	SZINT
 button.CLEARS	TELJESÍTVE
 button.Favorites	Kedvencek
+button.SOLD OUT	ELFOGYOTT
+button.EMPTY	ÜRES
+button.Placed	Kirakva
+button.Edit Data	Editek
+button.SKIN	SKIN
+button.WATCH EDIT VIDEO	EDIT-VIDEÓ NÉZÉSE
+button.Current DP	DP most
+button.Editing Options	Szerkesztő beállításai
+button.Change Settings	Beállítások
+button.Position	Hely
+button.Path	Pálya
 module.2.name	Mély ég
 module.3.name	Lila pillangó
 module.5.name	Laborlány

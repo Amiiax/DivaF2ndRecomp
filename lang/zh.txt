@@ -2695,6 +2695,17 @@ button.NAME	曲名
 button.DIFF	難度
 button.CLEARS	通關
 button.Favorites	收藏
+button.SOLD OUT	已售完
+button.EMPTY	空位
+button.Placed	已擺放
+button.Edit Data	Edit資料
+button.SKIN	面板
+button.WATCH EDIT VIDEO	觀賞Edit影片
+button.Current DP	目前DP
+button.Editing Options	編輯設定
+button.Change Settings	變更設定
+button.Position	位置
+button.Path	軌跡
 module.0.name	初音未來 Original
 module.1.name	初音未來 Append
 module.3.name	深紫鳳蝶

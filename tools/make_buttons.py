@@ -24,7 +24,7 @@ from make_tutorial_fr import ROOT, dxt5
 SS = 8
 ORANGE = (255, 196, 41)
 # (archive, texture, its height, colour, side the words stand on): (x, y, w, h, top and foot of the capitals, word);
-# translated by the "button.<word>" lines of lang/<code>.txt; "/" there: two lines
+# translated by the "button.<word>" lines of lang/<code>.txt; "/" there: two lines (a space after the word here: one)
 SHEETS = {
     ("spr_gam_win", 4, 512, 255, ""): [
         (826, 110, 46, 24, 1, 22, "Yes"),
@@ -41,6 +41,14 @@ SHEETS = {
     ],
     ("spr_cmn_listthmb00", 3, 512, 255, ""): [
         (306, 82, 72, 22, 1, 19, "Owned"),
+    ],
+    ("spr_room_list", 3, 2048, 255, ""): [
+        (602, 970, 72, 22, 1, 19, "Owned"),
+        (518, 974, 80, 22, 1, 19, "Placed"),
+    ],
+    ("spr_edit_cmn", 4, 512, 255, "left"): [
+        (2, 466, 248, 28, 2, 23, "Editing Options"),
+        (570, 462, 126, 22, 1, 19, "Change Settings"),
     ],
     ("spr_sel_shopsw", 0, 512, 255, ""): [
         (2, 330, 276, 30, 3, 23, "Modules/Customization Items"),
@@ -63,9 +71,13 @@ SHEETS = {
         (1994, 1706, 48, 20, 1, 18, "DIFF"),
         (1958, 1902, 76, 20, 1, 18, "CLEARS"),
         (1718, 546, 164, 26, 3, 23, "Favorites"),
+        (498, 1930, 162, 26, 3, 23, "Edit Data"),
     ],
     ("spr_sel_pv", 4, 2048, 54, ""): [
         (1870, 1458, 160, 24, 1, 21, "Favorites"),        # the tab when it is not chosen
+    ],
+    ("spr_sel_pv", 4, 2048, 62, ""): [
+        (666, 1930, 156, 24, 0, 20, "Edit Data"),         # its tab when it is not chosen
     ],
     ("spr_sel_pv", 4, 2048, 0, "right"): [
         (1906, 1654, 138, 22, 1, 17, "High Score:"),
@@ -81,6 +93,15 @@ SHEETS = {
         (1734, 234, 80, 42, 2, 18, "BUTTON SOUNDS"),
         (1598, 234, 130, 42, 2, 18, "RHYTHM GAME ITEMS"),
         (1818, 234, 66, 42, 2, 18, "BONUS EVENT"),
+        (330, 938, 236, 24, 1, 23, "WATCH VIDEO"),
+        (2, 938, 324, 24, 1, 23, "WATCH EDIT VIDEO"),
+        (1830, 798, 180, 24, 1, 23, "Edit Play"),
+        (1894, 106, 92, 16, 1, 15, "Current DP"),
+    ],
+    ("spr_sel_start", 3, 1024, 239, "left"): [
+        (718, 822, 176, 26, 2, 24, "BONUS EVENT "),
+        (1402, 914, 146, 20, 1, 19, "BUTTON SOUNDS "),
+        (1934, 886, 58, 20, 1, 19, "SKIN"),
     ],
     ("spr_sel_start", 3, 1024, ORANGE, "left"): [
         (570, 938, 166, 22, 2, 20, "CLEAR GRADE"),
@@ -116,6 +137,98 @@ HOME = [
     (50, 92, 48, 7, 30, (255, 0, 81), (255, 90, 90), "Play"),
     (51, 108, 48, 7, 30, (164, 234, 65), (48, 111, 64), "Shop"),
 ]
+
+# Words on a flat colour, in textures of format 11: the colour is drawn again with the word on it.
+# Colours: Y, Cb, Cr, alpha.
+GREEN, FADED, RED, WHITE = (110, 148, 58, 212), (118, 134, 105, 212), (34, 130, 200, 212), (240, 129, 126, 251)
+CYAN, GREY, DARK = (194, 152, 35, 255), (144, 128, 128, 255), (0, 128, 128, 179)
+# ... the ribbons across the pictures of the lists: (archive, texture, colour, word)
+RIBBONS = [
+    ("spr_room_list", 10, GREEN, "EMPTY"), ("spr_room_list", 11, GREEN, "EMPTY"),
+    ("spr_cmn_listthmb00", 7, GREEN, "EMPTY"), ("spr_cmn_listthmb00", 8, FADED, "EMPTY"),
+    ("spr_room_list", 12, RED, "SOLD OUT"), ("spr_room_list", 13, RED, "SOLD OUT"),
+    ("spr_cmn_listthmb00", 9, RED, "SOLD OUT"),
+]
+# ... the editor's switch, twice: (texture, its size, x, y, w, h, colour, word)
+SWITCH = [
+    (0, 1024, 256, 704, 224, 80, 16, CYAN, "Position"), (0, 1024, 256, 832, 224, 72, 16, GREY, "Path"),
+    (1, 512, 32, 32, 8, 80, 16, GREY, "Position"), (1, 512, 32, 160, 8, 72, 16, CYAN, "Path"),
+]
+# The bars "EMPTY" and "SOLD OUT" of the lists: a gradient, its colour every 20 px from x = first
+# (archive, texture, its height, x in the sprite, y in the texture, w, first, colours, word)
+BARS = [
+    ("spr_room_list", 3, 2048, 402, 4, 212, 400, [(0, 113, 126, 147), (0, 125, 140, 149), (0, 136, 153, 150), (0, 148, 167, 152),
+        (0, 160, 178, 154), (0, 171, 192, 155), (0, 182, 206, 157), (0, 191, 214, 158), (0, 203, 225, 159), (0, 211, 236, 161),
+        (0, 217, 244, 162), (0, 224, 249, 162)], "EMPTY"),
+    ("spr_shop_cmn", 1, 512, 402, 4, 212, 400, [(93, 0, 24, 143), (107, 0, 24, 146), (123, 0, 33, 148), (140, 0, 35, 150),
+        (153, 0, 41, 152), (167, 0, 41, 154), (181, 0, 49, 156), (195, 0, 49, 158), (206, 0, 51, 159), (216, 0, 57, 161),
+        (228, 0, 57, 162), (233, 0, 60, 163)], "SOLD OUT"),
+]
+
+
+def bc4(px):
+    """One channel (H, W) in blocks of 8 bytes, between the block's lowest and highest value."""
+    H, W = px.shape
+    b = px.reshape(H // 4, 4, W // 4, 4).transpose(0, 2, 1, 3).reshape(-1, 16)
+    hi, lo = b.max(1).round(), b.min(1).round()
+    k = np.rint((hi[:, None] - b) / np.maximum(hi - lo, 1)[:, None] * 7).clip(0, 7).astype(np.uint64)
+    k = np.where(k == 0, 0, np.where(k == 7, 1, k + 1)).astype(np.uint64)       # 0 = highest, 1 = lowest, 2.. between
+    out = np.zeros((len(b), 8), np.uint8)
+    out[:, 0], out[:, 1] = hi, lo
+    out[:, 2:] = (k << (3 * np.arange(16, dtype=np.uint64))).sum(1, dtype=np.uint64).astype("<u8").view(np.uint8).reshape(-1, 8)[:, :6]
+    return out
+
+
+def flat(name, tex, height, cells, a, ground, ink, levels=(0, 1), h=8):
+    """Records for a word (coverage a, the whole texture) on a flat colour, in the runs (x, y, w) of 8x8 cells given.
+    Format 11 has two levels: brightness and alpha, then the two colours at half the size."""
+    out = b""
+    for x, y, w in cells:
+        t = a[y:y + h, x:x + w, None]
+        c = np.array(ground) * (1 - t) + np.array(ink) * t
+        half = c.reshape(h // 2, 2, w // 2, 2, 4).mean((1, 3))
+        for level, px, k in ((0, c, (0, 3)), (1, half, (1, 2))):
+            if level not in levels:
+                continue
+            s = 4 << level
+            b = np.concatenate([bc4(px[::-1, :, i]) for i in k], 1)
+            out += struct.pack(">32s5I", name, level << 16 | tex, x // s, (height - y - h) // s, w // s, h // s) + b.tobytes()
+    return out
+
+
+def bar(text, x, w, h, first, stops, font):
+    """The word on its gradient: DXT5 blocks from the bar's colour to the word's."""
+    a = np.zeros((h, w))
+    if text:
+        t = alpha(text, w - 4, 26, 5, 27, font, "right")[:h, :w] / 255
+        a[:len(t)] = t
+    g = np.array([[np.interp(x + i, first + 20 * np.arange(len(stops)), [s[k] for s in stops]) for k in range(4)] for i in range(w)])
+    A = g[:, 3] * (1 - a) + 255 * a
+    blocks = lambda p: p[::-1].reshape(h // 4, 4, w // 4, 4).transpose(0, 2, 1, 3).reshape(-1, 16)
+    code = np.array([0, 2, 3, 1])[np.rint(blocks(a) * 3).astype(int)]           # 0 = the bar ... 1 = the word
+    rgb = lambda c: (int(c[0]) >> 3) << 11 | (int(c[1]) >> 2) << 5 | int(c[2]) >> 3
+    out = np.zeros((len(code), 16), np.uint8)
+    out[:, :8] = bc4(A[::-1])
+    out[:, 8:10] = np.tile(np.array([rgb(g[i:i + 4].mean(0)) for i in range(0, w, 4)], "<u2").view(np.uint8).reshape(-1, 2), (h // 4, 1))
+    out[:, 10:12] = np.frombuffer(struct.pack("<H", rgb((214, 215, 214))), np.uint8)
+    out[:, 12:] = (code.astype(np.uint32) << (2 * np.arange(16, dtype=np.uint32))).sum(1, dtype=np.uint32).astype("<u4").view(np.uint8).reshape(-1, 4)
+    return out.tobytes()
+
+
+def ribbon(text, font):
+    """The coverage of a word rising across a 512x256 texture, as the game's ribbons (x + y = 260 is their middle)."""
+    x0, y0, x1, y1 = font.getbbox(text, anchor="ls")
+    cap = -font.getbbox("H", anchor="ls")[1]
+    k = min(30 / cap, 40 / (y1 - y0))
+    im = Image.new("L", (x1 - x0, y1 - y0))
+    ImageDraw.Draw(im).text((-x0, -y0), text, 255, font, "ls")
+    im = im.resize((round(min((x1 - x0) * k * 0.92, 196) * 4), round((y1 - y0) * k * 4)), Image.LANCZOS)
+    big = Image.new("L", (1200, 1200))
+    big.paste(im, ((1200 - im.width) // 2, (1200 - im.height) // 2))
+    big = big.rotate(45, Image.BICUBIC).resize((300, 300), Image.BOX)
+    out = Image.new("L", (512, 256))
+    out.paste(big, (159 - 150, 101 - 150))
+    return np.asarray(out, np.float32) / 255
 
 
 def home(text, w, h, top, foot, ink, shade, font):
@@ -167,9 +280,11 @@ def main():
         for x, y, w, h, top, foot, word in places:
             assert x % 4 == 2 and y % 4 == 2, (name, x, y)
             for lang, (words, font) in langs.items():
-                text = words.get(word)
+                text = words.get(word.rstrip())
                 if not text:
                     continue
+                if word[-1] == " ":
+                    text = text.replace("-/", "-").replace("/", "" if font is sc else " ")
                 one, _, two = text.partition("/") if h > 40 else (text, "", "")
                 if two:
                     one, two = (alpha(t, w, 20, top, foot, font, side) for t in (one, two))     # 22 px apart, as the game's
@@ -191,6 +306,34 @@ def main():
                 data += struct.pack(">32s5I", f"{lang}:{name}.spr".encode(), tex, (x - 2) // 4, by, W // 4, H // 4) + b.tobytes()
                 n += 1
                 show.append((ink, a, lang))
+    cells = []                                       # of a ribbon: whole ones between its white edges
+    for y in range(0, 184, 8):
+        xs = [x for x in range(0, 264, 8) if x + y >= 213 and x + y + 14 <= 308]
+        cells.append((xs[0], y, 8 * len(xs)))
+    foot = [(80, 184, 32)]                           # the S of SOLD OUT ends just above the name's plate
+    for lang, (words, font) in langs.items():
+        drawn = {w: ribbon(words[w], font) for w in ("EMPTY", "SOLD OUT") if words.get(w)}
+        for name, tex, ground, word in RIBBONS:
+            if word in drawn:
+                data += flat(f"{lang}:{name}.spr".encode(), tex, 256, cells, drawn[word], ground, WHITE)
+                if tex in (9, 12):
+                    data += flat(f"{lang}:{name}.spr".encode(), tex, 256, foot, drawn[word], ground, WHITE)
+                elif tex == 13:                      # lower, the plate's tab is there already
+                    data += flat(f"{lang}:{name}.spr".encode(), tex, 256, [(92, 184, 8)], drawn[word], ground, WHITE, (0,), 4)
+                n += 1
+        for tex, W, H, x, y, w, h, ink, word in SWITCH:
+            if words.get(word):
+                a = np.zeros((H, W), np.float32)
+                t = alpha(words[word], w - 4, h - 4, -1, 12, font, "") / 255
+                a[y:y + h, x:x + w] = t[:h, :w]
+                data += flat(f"{lang}:spr_edit_cmn.spr".encode(), tex, H, [(x, y + i, w) for i in range(0, h, 8)], a, DARK, ink)
+                n += 1
+        for name, tex, H, x, y, w, first, stops, word in BARS:
+            if words.get(word):
+                for word_, x_, w_, h_ in ((words[word], x, w, 32), ("", x + w, 8, 16)):      # past the word: the end of the English one
+                    data += struct.pack(">32s5I", f"{lang}:{name}.spr".encode(), tex, (x_ + 2) // 4, (H - y - h_) // 4, w_ // 4, h_ // 4)
+                    data += bar(word_, x_, w_, h_, first, stops, font)
+                n += 1
     homes = []
     for tex, w, h, top, foot, ink, shade, word in HOME:
         for lang, (words, font) in langs.items():

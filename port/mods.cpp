@@ -462,15 +462,17 @@ bool translate_pictures(std::vector<uint8_t>& farc, const unsigned char* bin, un
         if (f == files.end()) continue;          /* another archive or language */
         /* TXP set: count at 4, a table of texture offsets at 12; texture: its
          * level 0's offset at 12; level: w, h, format (9 = DXT5) at 4, data at 24.
-         * Format 2 = RGBA: 4 texels of one row are 16 bytes too, a block one row high. */
+         * Format 2 = RGBA: 4 texels of one row are 16 bytes too, a block one row high.
+         * Format 11 = two-channel blocks: brightness + alpha, then the colours in
+         * level 1, whose offset follows; ours say which level above bit 16. */
         std::vector<uint8_t>& d = f->data;
         static const uint8_t kSet[4] = { 3, 'P', 'X', 'T' };
         const uint64_t set = std::search(d.begin(), d.end(), kSet, kSet + 4) - d.begin();
         auto u32 = [&](uint64_t at) { return at + 4 <= d.size() ? be(&d[at], 4) : ~0ull; };
-        if (u32(set + 4) == ~0ull || tex >= u32(set + 4)) return false;
-        const uint64_t t = set + u32(set + 12 + 4 * tex), m = t + u32(t + 12);
+        if (u32(set + 4) == ~0ull || (tex & 0xFFFF) >= u32(set + 4)) return false;
+        const uint64_t t = set + u32(set + 12 + 4 * (tex & 0xFFFF)), m = t + u32(t + 12 + 4 * (tex >> 16));
         const uint64_t fmt = u32(m + 12), w = u32(m + 4) / 4, h = u32(m + 8) / (fmt == 2 ? 1 : 4);
-        if ((fmt != 9 && fmt != 2) || bx + bw > w || by + bh > h || m + 24 + w * h * 16 > d.size()) return false;
+        if ((fmt != 9 && fmt != 2 && fmt != 11) || (tex >> 16 && fmt != 11) || tex >> 17 || bx + bw > w || by + bh > h || m + 24 + w * h * 16 > d.size()) return false;
         for (uint64_t y = 0; y < bh; y++)
             memcpy(&d[m + 24 + ((by + y) * w + bx) * 16], &b[src + y * bw * 16], bw * 16);
         done++;
@@ -724,6 +726,8 @@ extern "C" void diva_mods_init(const char* root, const char* rom)
             { "spr_sel_pvsw.farc", translate_buttons },  /* Play menu */
             { "spr_sel_start.farc", translate_buttons },
             { "spr_cmn_info.farc", translate_buttons },  /* screen titles */
+            { "spr_room_list.farc", translate_buttons }, /* DIVA Room */
+            { "spr_edit_cmn.farc", translate_buttons },  /* Edit mode */
         };
         if (lang == 1) {
             kFiles.push_back({ "spr_gam_pv700.farc", translate_board });   /* tutorial blackboard */

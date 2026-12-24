@@ -2695,6 +2695,17 @@ button.NAME	TÊN
 button.DIFF	ĐỘ KHÓ
 button.CLEARS	ĐÃ QUA
 button.Favorites	Yêu thích
+button.SOLD OUT	HẾT HÀNG
+button.EMPTY	TRỐNG
+button.Placed	Đã đặt
+button.Edit Data	Bản Edit
+button.SKIN	SKIN
+button.WATCH EDIT VIDEO	XEM VIDEO BẢN EDIT
+button.Current DP	DP hiện có
+button.Editing Options	Tùy chọn trình chỉnh sửa
+button.Change Settings	Đổi cài đặt
+button.Position	Vị trí
+button.Path	Quỹ đạo
 module.2.name	Trời thẳm
 module.3.name	Bướm tím
 module.5.name	Cô gái phòng lab

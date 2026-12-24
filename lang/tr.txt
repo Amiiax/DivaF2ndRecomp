@@ -2695,6 +2695,17 @@ button.NAME	AD
 button.DIFF	SEVİYE
 button.CLEARS	GEÇİLEN
 button.Favorites	Favoriler
+button.SOLD OUT	TÜKENDİ
+button.EMPTY	BOŞ
+button.Placed	Odada
+button.Edit Data	Edit'ler
+button.SKIN	SKIN
+button.WATCH EDIT VIDEO	EDIT KLİBİNİ İZLE
+button.Current DP	Mevcut DP
+button.Editing Options	Editör Seçenekleri
+button.Change Settings	Ayarları Değiştir
+button.Position	Konum
+button.Path	Yol
 module.2.name	Derin Gökyüzü
 module.3.name	Mor Kelebek
 module.5.name	Laboratuvar Kızı

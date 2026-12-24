@@ -2695,6 +2695,17 @@ button.NAME	NÁZEV
 button.DIFF	ÚROV.
 button.CLEARS	ZVLÁDNUTO
 button.Favorites	Oblíbené
+button.SOLD OUT	VYPRODÁNO
+button.EMPTY	PRÁZDNÉ
+button.Placed	V pokoji
+button.Edit Data	Edity
+button.SKIN	SKIN
+button.WATCH EDIT VIDEO	PŘEHRÁT KLIP EDITU
+button.Current DP	Tvoje DP
+button.Editing Options	Možnosti editoru
+button.Change Settings	Nastavení
+button.Position	Pozice
+button.Path	Dráha
 module.2.name	Hluboká obloha
 module.3.name	Fialový motýl
 module.5.name	Laborantka
