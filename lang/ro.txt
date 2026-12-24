@@ -888,7 +888,7 @@ letters	ĂăōȘșȚț
 6050011	Cap
 6050012	Față
 6050013	Piept
-6050014	Înapoi
+6050014	Spate
 6050015	Alege stilul
 6050016	Magazin
 6050017	Erou
@@ -1513,7 +1513,7 @@ letters	ĂăōȘșȚț
 36000217	Piept
 36000218	Talie
 36000219	Cap
-36000220	Înapoi
+36000220	Spate
 36000222	Viteză
 36000223	Reglează bucla
 36000224	Șterge bucla

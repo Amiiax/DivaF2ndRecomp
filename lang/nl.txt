@@ -887,7 +887,7 @@ name	Nederlands
 6050011	Hoofd
 6050012	Gezicht
 6050013	Borst
-6050014	Terug
+6050014	Rug
 6050015	Aanpassen
 6050016	Winkel
 6050017	Pers.
@@ -1513,7 +1513,7 @@ name	Nederlands
 36000217	Borst
 36000218	Middel
 36000219	Hoofd
-36000220	Terug
+36000220	Rug
 36000222	Snelheid
 36000223	Lus instellen
 36000224	Lus opheffen

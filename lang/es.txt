@@ -386,7 +386,7 @@ name	Español
 1000097	Has conseguido el título\n"%s".
 1000105	Guardado.
 1000113	Comprobando los datos guardados...
-1100009	Espalda
+1100009	Atrás
 1100140	No se pudo escribir el texto.
 1400000	¿Redecorar esta sala?
 1400001	¿Ir al menú de personalización?
@@ -733,7 +733,7 @@ name	Español
 6100005	Reintentar
 6100006	Opciones
 6100007	Ajustes 3D
-6100008	Espalda
+6100008	Atrás
 6110000	Skin
 11000000	Vídeo de apertura
 11001001	Vídeo de apertura

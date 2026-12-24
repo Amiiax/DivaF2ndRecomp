@@ -887,7 +887,7 @@ name	Norsk
 6050011	Hode
 6050012	Ansikt
 6050013	Bryst
-6050014	Tilbake
+6050014	Rygg
 6050015	Velg stil
 6050016	Butikk
 6050017	Figur
@@ -1512,7 +1512,7 @@ name	Norsk
 36000217	Bryst
 36000218	Midje
 36000219	Hode
-36000220	Tilbake
+36000220	Rygg
 36000222	Hastighet
 36000223	Still inn sløyfe
 36000224	Slett sløyfe

@@ -887,7 +887,7 @@ name	Dansk
 6050011	Hoved
 6050012	Ansigt
 6050013	Bryst
-6050014	Tilbage
+6050014	Ryg
 6050015	Vælg stil
 6050016	Butik
 6050017	Figur
@@ -1512,7 +1512,7 @@ name	Dansk
 36000217	Bryst
 36000218	Talje
 36000219	Hoved
-36000220	Tilbage
+36000220	Ryg
 36000222	Hastighed
 36000223	Indstil løkke
 36000224	Slet løkke

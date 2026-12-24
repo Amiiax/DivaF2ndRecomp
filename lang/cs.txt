@@ -888,7 +888,7 @@ letters	ČčĎďĚěňŘřŠšťŮůŽž
 6050011	Hlava
 6050012	Obličej
 6050013	Hruď
-6050014	Zpět
+6050014	Záda
 6050015	Vybrat vzhled
 6050016	Obchod
 6050017	Postava
@@ -1514,7 +1514,7 @@ letters	ČčĎďĚěňŘřŠšťŮůŽž
 36000217	Hruď
 36000218	Pas
 36000219	Hlava
-36000220	Zpět
+36000220	Záda
 36000222	Rychlost
 36000223	Nastavit smyčku
 36000224	Smazat smyčku

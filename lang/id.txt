@@ -887,7 +887,7 @@ name	Bahasa Indonesia
 6050011	Kepala
 6050012	Wajah
 6050013	Dada
-6050014	Kembali
+6050014	Punggung
 6050015	Atur gaya
 6050016	Toko
 6050017	Karakter
@@ -1513,7 +1513,7 @@ name	Bahasa Indonesia
 36000217	Dada
 36000218	Pinggang
 36000219	Kepala
-36000220	Kembali
+36000220	Punggung
 36000222	Kecepatan
 36000223	Atur loop
 36000224	Hapus loop

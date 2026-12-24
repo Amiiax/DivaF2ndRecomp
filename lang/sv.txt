@@ -887,7 +887,7 @@ name	Svenska
 6050011	Huvud
 6050012	Ansikte
 6050013	Bröst
-6050014	Tillbaka
+6050014	Rygg
 6050015	Välj stil
 6050016	Butik
 6050017	Figur
@@ -1512,7 +1512,7 @@ name	Svenska
 36000217	Bröst
 36000218	Midja
 36000219	Huvud
-36000220	Tillbaka
+36000220	Rygg
 36000222	Hastighet
 36000223	Ställ in slinga
 36000224	Ta bort slinga

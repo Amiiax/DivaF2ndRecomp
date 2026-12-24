@@ -887,7 +887,7 @@ name	Català
 6050011	Cap
 6050012	Cara
 6050013	Pit
-6050014	Enrere
+6050014	Esquena
 6050015	Tria l'estil
 6050016	Botiga
 6050017	Figura
@@ -1512,7 +1512,7 @@ name	Català
 36000217	Pit
 36000218	Cintura
 36000219	Cap
-36000220	Enrere
+36000220	Esquena
 36000222	Velocitat
 36000223	Marca el bucle
 36000224	Esborra el bucle

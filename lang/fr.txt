@@ -449,7 +449,7 @@ letters	Œœ
 1100006	Données publiques
 1100007	Données privées
 1100008	Connexion ad hoc
-1100009	Dos
+1100009	Retour
 1100010	Connexion au réseau avec des données privées.\nVoulez-vous continuer ?
 1100012	Ajout aux favoris...
 1100013	Ajouté\naux favoris.
@@ -914,7 +914,7 @@ letters	Œœ
 3100106	Rien que pour vous, une petite astuce !\nFinissez le Chance Time par un double scratch sur la\ndernière étoile ☆ : le clip se jouera sans scène bonus.
 3101101	Bienvenue dans le jeu de rythme ! Voyons les bases.\nChoisissez d'abord une chanson et une difficulté.\nDans « Personnaliser », changez la tenue des personnages\net l'habillage de l'écran de jeu (le « skin ») !
 3101102	Un conseil important !\nCertains téléviseurs affichent l'image avec un léger\nretard. Si vos appuis vous semblent décalés, réglez le\ntiming des boutons.
-3101103	Pour cela, mettez la partie en pause, choisissez\n« Options », puis « Calibrer le timing des boutons ».\nVous trouverez aussi ce réglage dans les options du jeu,\nau menu Autres.
+3101103	Pour cela, mettez la partie en pause, choisissez\n« Options », puis « Timing des boutons ».\nVous trouverez aussi ce réglage dans les options du jeu,\nau menu Autres.
 3101104	Dans la DIVA Room, appuyez sur  pour passer en mode\nCommunication et faire connaissance ! Le stick gauche\ndéplace la main, et  sert à toucher le personnage.
 3101105	Caressez-lui la tête pour gonfler le ballon coeur, mais\nsans le faire éclater ! Si vous en faites trop, ou si\nvous touchez là où il ne faut pas, il va se fâcher.\nAttention où vous mettez les doigts !
 3101106	Avec un peu de doigté, vous déclencherez la « Fever »\nde l'amitié ! D'habitude, mieux vaut ne pas embêter les\npersonnages, mais pendant la Fever, tout est permis !
@@ -963,7 +963,7 @@ letters	Œœ
 6010003	Musique
 6010004	Bruitages
 6010005	Commandes des étoiles
-6010006	Calibrer le timing des boutons
+6010006	Timing des boutons
 6010007	Chant après une erreur
 6010008	Sauvegarde auto
 6010009	Sauvegarder
@@ -980,7 +980,7 @@ letters	Œœ
 6010021	Volume de la musique
 6010022	Volume des boutons
 6010023	Volume des bruitages
-6010024	Calibrer le timing des boutons
+6010024	Timing des boutons
 6010025	Timing d'Edit Play
 6010026	Régler la profondeur 3D
 6010027	Régler le jaillissement 3D
@@ -1006,7 +1006,7 @@ letters	Œœ
 6010049	Stick
 6010050	Auto
 6010051	Manuel
-6010052	Sensibilité des coups de stick
+6010052	Sensibilité des sticks
 6010053	Zone d'affichage
 6010054	Tutoriel
 6010055	Jeu de rythme
@@ -1109,7 +1109,7 @@ letters	Œœ
 6050010	Module
 6050011	Tête
 6050012	Visage
-6050013	Face
+6050013	Buste
 6050014	Dos
 6050015	Réglages de personnalisation
 6050016	Boutique
@@ -1153,7 +1153,7 @@ letters	Œœ
 6070002	Objets de chambre
 6070003	Objets de tête
 6070004	Objets de visage
-6070005	Objets de face
+6070005	Objets de buste
 6070006	Objets de dos
 6080001	Nouveau
 6080002	 Données d'installation
@@ -1194,7 +1194,7 @@ letters	Œœ
 6100005	Réessayer
 6100006	Options
 6100007	Réglages 3D
-6100008	Dos
+6100008	Retour
 6110000	Skin
 11000000	Film d'ouverture
 11001001	Film d'ouverture
@@ -1748,7 +1748,7 @@ letters	Œœ
 36000214	Éclat (oeil droit)
 36000215	Réserve
 36000216	Visage
-36000217	Face
+36000217	Buste
 36000218	Taille
 36000219	Tête
 36000220	Dos

@@ -888,7 +888,7 @@ letters	ĄąĆćĘęŁłńōŚśŹźŻż
 6050011	Głowa
 6050012	Twarz
 6050013	Pierś
-6050014	Wróć
+6050014	Plecy
 6050015	Ustaw strój
 6050016	Sklep
 6050017	Postać
@@ -1514,7 +1514,7 @@ letters	ĄąĆćĘęŁłńōŚśŹźŻż
 36000217	Pierś
 36000218	Talia
 36000219	Głowa
-36000220	Wróć
+36000220	Plecy
 36000222	Szybkość
 36000223	Ustaw pętlę
 36000224	Usuń pętlę

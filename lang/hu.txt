@@ -888,7 +888,7 @@ letters	ŐőŰű
 6050011	Fej
 6050012	Arc
 6050013	Mell
-6050014	Vissza
+6050014	Hát
 6050015	Stílus beállítása
 6050016	Bolt
 6050017	Figura
@@ -1514,7 +1514,7 @@ letters	ŐőŰű
 36000217	Mell
 36000218	Derék
 36000219	Fej
-36000220	Vissza
+36000220	Hát
 36000222	Sebesség
 36000223	Hurok beállítása
 36000224	Hurok törlése

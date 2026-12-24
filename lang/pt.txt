@@ -386,7 +386,7 @@ name	Português
 1000097	Você ganhou o título\n"%s".
 1000105	Salvo.
 1000113	Verificando os dados salvos...
-1100009	Costas
+1100009	Voltar
 1100140	Não foi possível digitar o texto.
 1400000	Redecorar este quarto?
 1400001	Ir para o menu de personalização?
@@ -733,7 +733,7 @@ name	Português
 6100005	Tentar de novo
 6100006	Opções
 6100007	Ajustes 3D
-6100008	Costas
+6100008	Voltar
 6110000	Skin
 11000000	Vídeo de abertura
 11001001	Vídeo de abertura

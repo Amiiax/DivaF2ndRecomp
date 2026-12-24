@@ -386,7 +386,7 @@ name	Deutsch
 1000097	Du hast einen Titel verdient:\n"%s".
 1000105	Gespeichert.
 1000113	Speicherdaten werden geprüft...
-1100009	Rücken
+1100009	Zurück
 1100140	Text konnte nicht eingegeben werden.
 1400000	Dieses Zimmer umgestalten?
 1400001	Zum Anpassungsmenü wechseln?
@@ -733,7 +733,7 @@ name	Deutsch
 6100005	Wiederholen
 6100006	Optionen
 6100007	3D-Einstellungen
-6100008	Rücken
+6100008	Zurück
 6110000	Skin
 11000000	Eröffnungsfilm
 11001001	Eröffnungsfilm

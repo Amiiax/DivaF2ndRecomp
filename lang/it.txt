@@ -386,7 +386,7 @@ name	Italiano
 1000097	Hai ottenuto il titolo\n"%s".
 1000105	Salvato.
 1000113	Controllo dei salvataggi...
-1100009	Schiena
+1100009	Indietro
 1100140	Impossibile inserire il testo.
 1400000	Rinnovare questa stanza?
 1400001	Andare al menu di personalizzazione?
@@ -733,7 +733,7 @@ name	Italiano
 6100005	Riprova
 6100006	Opzioni
 6100007	Impostazioni 3D
-6100008	Schiena
+6100008	Indietro
 6110000	Skin
 11000000	Filmato iniziale
 11001001	Filmato iniziale

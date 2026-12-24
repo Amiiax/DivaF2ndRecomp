@@ -887,7 +887,7 @@ name	Suomi
 6050011	Pää
 6050012	Kasvot
 6050013	Rinta
-6050014	Takaisin
+6050014	Selkä
 6050015	Valitse asu
 6050016	Kauppa
 6050017	Hahmo
@@ -1513,7 +1513,7 @@ name	Suomi
 36000217	Rinta
 36000218	Vyötärö
 36000219	Pää
-36000220	Takaisin
+36000220	Selkä
 36000222	Nopeus
 36000223	Aseta silmukka
 36000224	Poista silmukka
