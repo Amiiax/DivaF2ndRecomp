@@ -3,7 +3,7 @@
 The game's text (lang/<code>.txt, written as usual) is cut into groups of letters, shaped by
 HarfBuzz, put in the order they are seen, and drawn in cells of 12 px: each different cell takes
 a character of its own (from FIRST), drawn by make_font.py over the game's font.
-For the pictures, words() gives a font where a whole word is one character.
+For the pictures, words() gives a font where a whole piece of text is one character.
 
 (uharfbuzz, fonttools, python-bidi. Fonts, SIL OFL: Cascadia Mono for Arabic and Hebrew in the
 game's text, Noto Sans Thai, Noto Sans Devanagari; Noto Sans Arabic / Hebrew for the pictures)
@@ -14,6 +14,7 @@ import re
 import numpy as np
 import uharfbuzz as hb
 from bidi import get_display
+from fontTools.pens.transformPen import TransformPen
 from fontTools.pens.ttGlyphPen import TTGlyphPen
 from fontTools.ttLib import TTFont
 from fontTools.varLib import instancer
@@ -23,7 +24,7 @@ CELL, WIDE, SS, FIRST = 26, 12, 8, 0x3400           # the game's cell, a narrow 
 SCRIPT = {"ar": "\u0600-\u06ff", "he": "\u0590-\u05ff", "th": "\u0e00-\u0e7f", "hi": "\u0900-\u097f\u200c\u200d"}
 RTL = ("ar", "he")
 PAIR = dict(zip("()[]", ")(]["))
-SPEC = re.compile(r"%[-+0 #]*\d*(?:\.\d+)?l*[a-zA-Z%]")
+SPEC = re.compile(r"%[-+0#]*\d*(?:\.\d+)?l*[a-zA-Z%]")
 SIZE = {"ar": (18, 420), "he": (20, 400), "th": (19, 420), "hi": (18, 440)}     # height of the em, weight
 FOOT = {"ar": 18.5, "he": 20, "th": 19, "hi": 18.5}      # the line the letters stand on: the game shows 24 rows
 
@@ -54,15 +55,15 @@ class Shaper:
         return out
 
 
-def compose(shaper, groups):
-    """A font whose characters U+F0000... are the given [(glyphs, width)]; the plain letters stay."""
+def compose(shaper, groups, plain={}):
+    """A font whose characters U+F0000... are the given [(glyphs, width)], plus the plain ones."""
     out = io.BytesIO()
     shaper.tt.save(out)
     f = TTFont(io.BytesIO(out.getvalue()))
     for t in ("GSUB", "GPOS", "GDEF", "HVAR", "kern", "DSIG", "vmtx", "vhea", "VORG"):
         if t in f:
             del f[t]
-    glyf, order, cmap = f["glyf"], f.getGlyphOrder()[:], {k: v for k, v in f.getBestCmap().items() if k < 0x3000}
+    glyf, order, cmap = f["glyf"], f.getGlyphOrder()[:], dict(plain)
     for i, (glyphs, width) in enumerate(groups):
         pen = TTGlyphPen(glyf)
         for g, x, y in glyphs:
@@ -178,15 +179,50 @@ def cells(code, texts, path):
             [np.frombuffer(t, np.uint8).reshape(CELL, CELL) for t in tiles])
 
 
-def words(code, texts, path, weight):
-    """A font (bytes) and each text as one character of it."""
-    shaper = Shaper(path, weight)
+def words(code, table, path, latin):
+    """The pictures' words ({key: text}): a font (bytes) in which a piece of text is one character, and the table written
+    with it. "/", "|" and "_" (a symbol drawn there) stay; the letters that are not of the script are those of the font latin."""
+    shaper, other = Shaper(path, 500), TTFont(latin)
+    f, k = shaper.tt, shaper.upem / other["head"].unitsPerEm
+    glyphs, cmap, plain = other.getGlyphSet(), other.getBestCmap(), {}
+    order = f.getGlyphOrder()[:]
+    for c in sorted({*"H/\u25a1", *"".join(table.values())} - set("|_")):
+        if not re.match(f"[{SCRIPT[code]}]", c):
+            pen = TTGlyphPen(None)
+            glyphs[cmap[ord(c)]].draw(DecomposingPen(pen, glyphs, k))
+            plain[ord(c)] = name = f"plain{ord(c)}"
+            order.append(name)
+            f["glyf"].glyphs[name], f["hmtx"][name] = pen.glyph(), (round(glyphs[cmap[ord(c)]].width * k), 0)
+    f.setGlyphOrder(order)
+    f["glyf"].glyphOrder = order
     groups = []
-    for t in texts:
-        glyphs, x = [], 0
-        for g in groups_of(code, t, shaper):
-            for gl, w in ([g] if isinstance(g, tuple) else [(r[1], r[2]) for r in shaper.shape(g)]):
-                glyphs += [(n, x + dx, dy) for n, dx, dy in gl]
+
+    def one(text):
+        out, x, first = [], 0, len(groups)
+        for g in groups_of(code, text, shaper):
+            if x > 6 * shaper.upem:                 # FreeType does not draw a wider character
+                groups.append((tuple(out), x))
+                out, x = [], 0
+            for gl, w in [g] if isinstance(g, tuple) else [([(plain[ord(c)], 0, 0)], f["hmtx"][plain[ord(c)]][0]) for c in g]:
+                out += [(n, x + dx, dy) for n, dx, dy in gl]
                 x += w
-        groups.append((tuple(glyphs), x))
-    return compose(shaper, groups), {t: chr(0xF0000 + i) for i, t in enumerate(texts)}
+        groups.append((tuple(out), x))
+        return "".join(chr(0xF0000 + i) for i in range(first, len(groups)))
+
+    def line(text):                                 # the symbols are at their places: around them, the first part is on the right
+        parts = re.split("([_\u25a1])", text)
+        parts = [p if p in ("_", "\u25a1") else one(p.strip() if "_" in parts else p) for p in parts if p]
+        return "".join(parts[::-1] if code in RTL else parts)
+
+    done = {key: "".join(p if p in ("/", "|") else line(p) for p in re.split("([/|])", t) if p) for key, t in table.items()}
+    return compose(shaper, groups, plain), done
+
+
+class DecomposingPen(TransformPen):
+    """Draws the pieces of an accented letter, larger or smaller."""
+    def __init__(self, out, glyphs, k):
+        super().__init__(out, (k, 0, 0, k, 0, 0))
+        self.glyphs = glyphs
+
+    def addComponent(self, name, transformation):
+        self.glyphs[name].draw(TransformPen(self, transformation))

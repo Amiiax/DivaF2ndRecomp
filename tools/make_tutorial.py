@@ -15,10 +15,10 @@ lang/tutorial.bin: "TBFR", BE u32 size, then zlib data, a list of
   "<language>:square", x, y, w, h, 0: where the EXTREME tutorial's square button
   is written, for tools/make_button_icons.py.
 
-Usage: python tools/make_tutorial.py FONT.ttf KR.ttf SC.ttf
-  (Pillow, numpy; M PLUS Rounded 1c Medium, the Korean and the simplified
-  Chinese fonts of tools/make_font.py, all SIL OFL)
+Usage: python tools/make_tutorial.py FONT.ttf KR.ttf SC.ttf AR.ttf HE.ttf TH.ttf HI.ttf
+  (the fonts of tools/make_buttons.py)
 """
+import io
 import re
 import struct
 import sys
@@ -27,6 +27,8 @@ from pathlib import Path
 
 import numpy as np
 from PIL import Image, ImageDraw, ImageFont
+
+from shape import SCRIPT, words as shaped
 
 ROOT = Path(__file__).resolve().parent.parent
 SS = 4                      # supersampling
@@ -198,6 +200,9 @@ def main():
             continue
         print(code)
         font = {"ko": kr, "zh": sc, "zhs": sc}.get(code, round_)[0]
+        if code in SCRIPT:
+            font, words = shaped(code, words, sys.argv[4 + list(SCRIPT).index(code)], sys.argv[1])
+            font = ImageFont.truetype(io.BytesIO(font), 46 * SS)
         absent = bytes(font.getmask("\U0010fffe"))
         for c in set("".join(words.values())) - set(" |_"):
             assert bytes(font.getmask(c)) != absent, f"not in the font: {code} {c}"

@@ -57,6 +57,14 @@ The translated sentences of the tutorials (lang/tutorial.bin, made by tools/make
 are drawn with the font M PLUS Rounded 1c (https://fonts.google.com/specimen/M+PLUS+Rounded+1c),
 SIL Open Font License 1.1. The font itself is not included.
 
+## Noto Sans, Cascadia Mono
+
+The Arabic, Hebrew, Thai and Hindi texts (lang/font.bin, lang/buttons.bin, lang/tutorial.bin,
+made by tools/make_font.py, make_buttons.py and make_tutorial.py) are drawn with Noto Sans
+Arabic, Hebrew, Thai and Devanagari (https://fonts.google.com/noto) and Cascadia Mono
+(https://github.com/microsoft/cascadia-code), SIL Open Font License 1.1. The fonts themselves
+are not included.
+
 ## DirectXTex (texconv)
 
 The same tool converts textures with texconv from DirectXTex

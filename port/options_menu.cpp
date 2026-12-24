@@ -243,7 +243,12 @@ const wchar_t* diva_tr(const wchar_t* en)
     /* all read once: the game's threads ask too, and keep what they get */
     static const auto s_tr = [] {
         std::vector<std::map<std::wstring, std::wstring>> v(1);
-        for (int n = 1; n <= (int)g_lang_count; n++) v.push_back(lang_lines(n, "menu."));
+        for (int n = 1; n <= (int)g_lang_count; n++) {
+            v.push_back(lang_lines(n, "menu."));
+            for (auto& l : v.back())            /* Hebrew, Arabic: read from the right, final points and values included */
+                if (std::any_of(l.second.begin(), l.second.end(), [](wchar_t c) { return c >= 0x590 && c < 0x700; }))
+                    l.second = L"\x202B" + l.second + L"\x202C";
+        }
         return v;
     }();
     if (!en || s_opt.language < 1 || s_opt.language >= (int)s_tr.size()) return en;

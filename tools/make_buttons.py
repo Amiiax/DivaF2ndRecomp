@@ -6,10 +6,11 @@ the textures. Our drawings and positions only, nothing of the game's pictures.
 Same format as lang/tutorial.bin (see make_tutorial.py), each name with
 its language in front: "fr:spr_gam_win.spr".
 
-Usage: python tools/make_buttons.py FONT.ttf KR.ttf SC.ttf [--preview FILE.png]
-  (Pillow, numpy; fonts used, SIL OFL: M PLUS Rounded 1c Medium,
-  Noto Sans KR for "ko", Noto Sans SC for "zh" and "zhs")
+Usage: python tools/make_buttons.py FONT.ttf KR.ttf SC.ttf AR.ttf HE.ttf TH.ttf HI.ttf [--preview FILE.png]
+  (Pillow, numpy, those of shape.py; fonts used, SIL OFL: M PLUS Rounded 1c Medium,
+  Noto Sans KR for "ko", Noto Sans SC for "zh" and "zhs", Noto Sans Arabic, Hebrew, Thai, Devanagari)
 """
+import io
 import re
 import struct
 import sys
@@ -20,6 +21,7 @@ from PIL import Image, ImageDraw, ImageFilter, ImageFont
 
 from make_font import languages
 from make_tutorial import ROOT, dxt5
+from shape import RTL, SCRIPT, words as shaped
 
 SS = 8
 ORANGE = (255, 196, 41)
@@ -597,9 +599,14 @@ def main():
         f.set_variation_by_axes([500])
     langs = {c: (dict(re.findall(r"^button\.(.*?)\t(.*?)\r?$", raw, re.M)), {"ko": kr, "zh": sc, "zhs": sc}.get(c, round_))
              for c, raw in languages().items()}
+    for c, path in zip(SCRIPT, sys.argv[4:8]):
+        font, words = shaped(c, langs[c][0], path, sys.argv[1])
+        langs[c] = words, ImageFont.truetype(io.BytesIO(font), 200)
+        if c in RTL and "(of" in words:              # around a number: the first word is on the right
+            words["(of"], words["Tracks)"] = words["Tracks)"], words["(of"]
     for words, font in langs.values():                   # a letter the font lacks would vanish silently
         absent = bytes(font.getmask("\U0010fffe"))
-        for c in set("".join(words.values())) - {" ", "/"}:
+        for c in set("".join(words.values())) - set(" /_"):
             assert bytes(font.getmask(c)) != absent, f"not in the font: {c}"
     data, n, show = b"", 0, []
     for (name, tex, height, ink, side), places in SHEETS.items():
@@ -609,8 +616,10 @@ def main():
                 text = words.get(word.rstrip())
                 if not text:
                     continue
+                if lang in RTL and h <= 40:          # on one line, the first word is on the right
+                    text = "/".join(text.split("/")[::-1])
                 if word[-1] == " ":
-                    text = text.replace("-/", "-").replace("/", "" if font is sc else " ")
+                    text = text.replace("-/", "-").replace("/", "" if font is sc or lang == "th" else " ")
                 one, _, two = text.partition("/") if h > 40 else (text, "", "")
                 if two:
                     one, two = (alpha(t, w, 20, top, foot, font, side) for t in (one, two))     # 22 px apart, as the game's
@@ -688,6 +697,7 @@ def main():
             if not text:
                 continue
             mark = symbol(word) if word in SYMBOL else None
+            side = "right" if lang in RTL and len(feet) > 1 else side
             a, at = rows(text.split("/"), w, h, cap, feet, side, font, mark)
             white = name == "spr_gam_mini01" or word in ("next", "choose", "push", "flick")
             px = np.empty((height, x + w + 16, 4), np.float32)
@@ -741,7 +751,7 @@ def main():
                 n += 1
                 homes.append((px, list(langs).index(lang), tex - 45))
     if "--preview" in sys.argv:
-        sheet = Image.new("RGB", (1400, 1250), (170, 200, 230))
+        sheet = Image.new("RGB", (1400, 50 * len(langs)), (170, 200, 230))
         for px, c, r in homes:
             m = Image.fromarray(px)
             sheet.paste(m, (r * 200, c * 50), m)
