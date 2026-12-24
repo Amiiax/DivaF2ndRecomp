@@ -22,8 +22,9 @@ bool diva_read_ull(std::vector<uint8_t>& out);   /* mods.cpp */
 static const uint32_t SAVE = 0xFD4B88;           /* the save as the game holds it (func_0049DF78) */
 static std::atomic<int> s_state{0};              /* 0 idle, 1 asked, 2 done, -1 no save loaded, -2 failed */
 
-/* The format word at +4 comes from the save file: 0 until one is loaded. */
-static bool loaded(void) { return vm_base[SAVE + 7] != 0; }
+/* The format word at +4 comes from the save file: 0 until one is loaded, but
+ * also set in the first seconds, before the dates that follow it. */
+static bool loaded(void) { return vm_base[SAVE + 7] != 0 && vm_base[SAVE + 8] != 0; }
 
 static bool backup(void)
 {
