@@ -4236,3 +4236,13 @@ button.ROOM	RUM
 button.Jukebox	Jukebox
 button.Alarm rings at the time set.	Ringer på det valgte tidspunkt.
 button.Alarm rings after set amount of time passes.	Ringer, når tiden er gået.
+dlc.Rin & Len & Cats	Rin, Len og katte
+dlc.Miku & Luka (Heart)	Miku & Luka (hjerte)
+dlc.Miku (Honeycomb)	Miku (bikage)
+dlc.All Stars (Stationery)	All Stars (papirvarer)
+dlc.Summer Memories (Pink)	Sommerminder (lyserød)
+dlc.Rin & Len (Green Field)	Rin & Len (grøn eng)
+dlc.Blue Moon	Blå måne
+dlc.Rin & Len (Buddies)	Rin & Len (makkere)
+dlc.Butterfly & Blossom (SLV)	Sommerfugl & blomst (sølv)
+dlc.Chinese Debut	Debut i Kina

@@ -4308,3 +4308,13 @@ button.ROOM	룸
 button.Jukebox	주크박스
 button.Alarm rings at the time set.	설정한 시각에 울려요.
 button.Alarm rings after set amount of time passes.	설정한 시간이 지나면 울려요.
+dlc.Rin & Len & Cats	린, 렌과 고양이
+dlc.Miku & Luka (Heart)	미쿠와 루카(하트)
+dlc.Miku (Honeycomb)	미쿠(벌집)
+dlc.All Stars (Stationery)	올스타(문구)
+dlc.Summer Memories (Pink)	서머 메모리(핑크)
+dlc.Rin & Len (Green Field)	린과 렌(초원)
+dlc.Blue Moon	블루 문
+dlc.Rin & Len (Buddies)	린과 렌(단짝)
+dlc.Butterfly & Blossom (SLV)	나비와 꽃(은색)
+dlc.Chinese Debut	차이나 데뷔

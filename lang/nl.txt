@@ -4242,3 +4242,13 @@ button.ROOM	KAMER
 button.Jukebox	Jukebox
 button.Alarm rings at the time set.	Gaat af op de ingestelde tijd.
 button.Alarm rings after set amount of time passes.	Gaat af als de tijd om is.
+dlc.Rin & Len & Cats	Rin, Len en katten
+dlc.Miku & Luka (Heart)	Miku & Luka (hart)
+dlc.Miku (Honeycomb)	Miku (honingraat)
+dlc.All Stars (Stationery)	All Stars (schrijfwaren)
+dlc.Summer Memories (Pink)	Zomerherinneringen (roze)
+dlc.Rin & Len (Green Field)	Rin & Len (groene weide)
+dlc.Blue Moon	Blauwe maan
+dlc.Rin & Len (Buddies)	Rin & Len (maatjes)
+dlc.Butterfly & Blossom (SLV)	Vlinder & bloesem (zilver)
+dlc.Chinese Debut	Debuut in China

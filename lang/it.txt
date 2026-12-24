@@ -1946,7 +1946,6 @@ module.108.name	Orbitale
 module.109.name	Gotico
 module.110.name	Naturale
 module.111.name	Demoni e morti
-module.112.name	???
 module.113.name	Nobile
 module.114.name	Hatsune Miku V3
 module.115.name	Suprema
@@ -2147,7 +2146,6 @@ cstm_item.125.name	Maschera da saldatore
 cstm_item.126.name	Cerchietto da Yurei
 cstm_item.127.name	Orecchie da cane
 cstm_item.128.name	Parabola
-cstm_item.129.name	???
 cstm_item.130.name	Fumo da rabbia
 cstm_item.131.name	Gocce di sudore (destra)
 cstm_item.132.name	Gocce di sudore (sinistra)
@@ -4303,3 +4301,13 @@ button.ROOM	STANZA
 button.Jukebox	Jukebox
 button.Alarm rings at the time set.	Suona all'ora impostata.
 button.Alarm rings after set amount of time passes.	Suona allo scadere del tempo.
+dlc.Rin & Len & Cats	Rin, Len e i gatti
+dlc.Miku & Luka (Heart)	Miku e Luka (cuore)
+dlc.Miku (Honeycomb)	Miku (nido d'ape)
+dlc.All Stars (Stationery)	Tutti (cancelleria)
+dlc.Summer Memories (Pink)	Ricordi d'estate (rosa)
+dlc.Rin & Len (Green Field)	Rin e Len (prato verde)
+dlc.Blue Moon	Luna blu
+dlc.Rin & Len (Buddies)	Rin e Len (amiconi)
+dlc.Butterfly & Blossom (SLV)	Farfalla e fiore (argento)
+dlc.Chinese Debut	Debutto in Cina

@@ -4251,3 +4251,13 @@ button.ROOM	POKOJ
 button.Jukebox	Jukebox
 button.Alarm rings at the time set.	Zazvoní v nastavený čas.
 button.Alarm rings after set amount of time passes.	Zazvoní, až čas vyprší.
+dlc.Rin & Len & Cats	Rin, Len a kočky
+dlc.Miku & Luka (Heart)	Miku a Luka (srdce)
+dlc.Miku (Honeycomb)	Miku (medová plástev)
+dlc.All Stars (Stationery)	All Stars (papírnictví)
+dlc.Summer Memories (Pink)	Letní vzpomínky (růžová)
+dlc.Rin & Len (Green Field)	Rin a Len (zelená louka)
+dlc.Blue Moon	Modrý měsíc
+dlc.Rin & Len (Buddies)	Rin a Len (parťáci)
+dlc.Butterfly & Blossom (SLV)	Motýl a květ (stříbrná)
+dlc.Chinese Debut	Debut v Číně

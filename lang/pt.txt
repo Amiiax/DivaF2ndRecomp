@@ -4255,3 +4255,13 @@ button.ROOM	QUARTO
 button.Jukebox	Jukebox
 button.Alarm rings at the time set.	Toca na hora marcada.
 button.Alarm rings after set amount of time passes.	Toca quando o tempo acaba.
+dlc.Rin & Len & Cats	Rin, Len e gatos
+dlc.Miku & Luka (Heart)	Miku e Luka (coração)
+dlc.Miku (Honeycomb)	Miku (favo de mel)
+dlc.All Stars (Stationery)	Todos (papelaria)
+dlc.Summer Memories (Pink)	Memórias de verão (rosa)
+dlc.Rin & Len (Green Field)	Rin e Len (campo verde)
+dlc.Blue Moon	Lua azul
+dlc.Rin & Len (Buddies)	Rin e Len (parceiros)
+dlc.Butterfly & Blossom (SLV)	Borboleta e flor (prata)
+dlc.Chinese Debut	Estreia na China

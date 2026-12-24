@@ -4250,3 +4250,13 @@ button.ROOM	ΔΩΜΑ
 button.Jukebox	Τζουκμπόξ
 button.Alarm rings at the time set.	Χτυπάει την ώρα που ορίζεις.
 button.Alarm rings after set amount of time passes.	Χτυπάει όταν τελειώσει ο χρόνος.
+dlc.Rin & Len & Cats	Rin, Len και γάτες
+dlc.Miku & Luka (Heart)	Miku και Luka (καρδιά)
+dlc.Miku (Honeycomb)	Miku (κηρήθρα)
+dlc.All Stars (Stationery)	All Stars (γραφική ύλη)
+dlc.Summer Memories (Pink)	Καλοκαιρινές αναμνήσεις (ροζ)
+dlc.Rin & Len (Green Field)	Rin και Len (πράσινο λιβάδι)
+dlc.Blue Moon	Μπλε φεγγάρι
+dlc.Rin & Len (Buddies)	Rin και Len (φιλαράκια)
+dlc.Butterfly & Blossom (SLV)	Πεταλούδα και άνθος (ασημί)
+dlc.Chinese Debut	Ντεμπούτο στην Κίνα

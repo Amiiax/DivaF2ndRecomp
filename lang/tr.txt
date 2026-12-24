@@ -4239,3 +4239,13 @@ button.ROOM	ODA
 button.Jukebox	Jukebox
 button.Alarm rings at the time set.	Ayarlanan saatte çalar.
 button.Alarm rings after set amount of time passes.	Süre dolunca çalar.
+dlc.Rin & Len & Cats	Rin, Len ve Kediler
+dlc.Miku & Luka (Heart)	Miku ve Luka (Kalp)
+dlc.Miku (Honeycomb)	Miku (Petek)
+dlc.All Stars (Stationery)	All Stars (Kırtasiye)
+dlc.Summer Memories (Pink)	Yaz Anıları (Pembe)
+dlc.Rin & Len (Green Field)	Rin ve Len (Yeşil Çayır)
+dlc.Blue Moon	Mavi Ay
+dlc.Rin & Len (Buddies)	Rin ve Len (Kankalar)
+dlc.Butterfly & Blossom (SLV)	Kelebek ve Çiçek (Gümüş)
+dlc.Chinese Debut	Çin'de İlk Sahne

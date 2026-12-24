@@ -4306,3 +4306,13 @@ button.ROOM	房间
 button.Jukebox	点唱机
 button.Alarm rings at the time set.	到设定的时间就会响。
 button.Alarm rings after set amount of time passes.	经过设定的时间后就会响。
+dlc.Rin & Len & Cats	铃、连与猫
+dlc.Miku & Luka (Heart)	初音与流歌（爱心）
+dlc.Miku (Honeycomb)	初音（蜂巢）
+dlc.All Stars (Stationery)	全明星（文具）
+dlc.Summer Memories (Pink)	夏日回忆（粉红）
+dlc.Rin & Len (Green Field)	铃与连（草原）
+dlc.Blue Moon	蓝月
+dlc.Rin & Len (Buddies)	铃与连（好伙伴）
+dlc.Butterfly & Blossom (SLV)	蝶与花（银）
+dlc.Chinese Debut	中国风初登场

@@ -4233,3 +4233,13 @@ button.ROOM	CASA
 button.Jukebox	Gramola
 button.Alarm rings at the time set.	Sona a l'hora fixada.
 button.Alarm rings after set amount of time passes.	Sona quan s'acaba el temps.
+dlc.Rin & Len & Cats	Rin, Len i gats
+dlc.Miku & Luka (Heart)	Miku i Luka (cor)
+dlc.Miku (Honeycomb)	Miku (bresca)
+dlc.All Stars (Stationery)	All Stars (papereria)
+dlc.Summer Memories (Pink)	Records d'estiu (rosa)
+dlc.Rin & Len (Green Field)	Rin i Len (prat verd)
+dlc.Blue Moon	Lluna blava
+dlc.Rin & Len (Buddies)	Rin i Len (companys)
+dlc.Butterfly & Blossom (SLV)	Papallona i flor (plata)
+dlc.Chinese Debut	Debut a la Xina

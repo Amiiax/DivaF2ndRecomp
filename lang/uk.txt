@@ -4260,3 +4260,13 @@ button.ROOM	У ДОМІ
 button.Jukebox	Джукбокс
 button.Alarm rings at the time set.	Дзвонить у заданий час.
 button.Alarm rings after set amount of time passes.	Дзвонить, коли час сплине.
+dlc.Rin & Len & Cats	Рін, Лен і коти
+dlc.Miku & Luka (Heart)	Міку і Лука (серце)
+dlc.Miku (Honeycomb)	Міку (стільники)
+dlc.All Stars (Stationery)	All Stars (канцелярія)
+dlc.Summer Memories (Pink)	Літні спогади (рожевий)
+dlc.Rin & Len (Green Field)	Рін і Лен (зелена галявина)
+dlc.Blue Moon	Блакитний місяць
+dlc.Rin & Len (Buddies)	Рін і Лен (друзі)
+dlc.Butterfly & Blossom (SLV)	Метелик і квітка (срібло)
+dlc.Chinese Debut	Дебют у Китаї

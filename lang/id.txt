@@ -4246,3 +4246,13 @@ button.ROOM	KAMAR
 button.Jukebox	Jukebox
 button.Alarm rings at the time set.	Berbunyi pada jam yang diatur.
 button.Alarm rings after set amount of time passes.	Berbunyi setelah waktunya habis.
+dlc.Rin & Len & Cats	Rin, Len & Kucing
+dlc.Miku & Luka (Heart)	Miku & Luka (Hati)
+dlc.Miku (Honeycomb)	Miku (Sarang Madu)
+dlc.All Stars (Stationery)	All Stars (Alat Tulis)
+dlc.Summer Memories (Pink)	Kenangan Musim Panas (Pink)
+dlc.Rin & Len (Green Field)	Rin & Len (Padang Hijau)
+dlc.Blue Moon	Bulan Biru
+dlc.Rin & Len (Buddies)	Rin & Len (Sahabat)
+dlc.Butterfly & Blossom (SLV)	Kupu-kupu & Bunga (Perak)
+dlc.Chinese Debut	Debut di Tiongkok

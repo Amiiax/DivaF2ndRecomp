@@ -4259,3 +4259,13 @@ button.ROOM	В ДОМЕ
 button.Jukebox	Джукбокс
 button.Alarm rings at the time set.	Звонит в заданное время.
 button.Alarm rings after set amount of time passes.	Звонит, когда время истечёт.
+dlc.Rin & Len & Cats	Рин, Лен и коты
+dlc.Miku & Luka (Heart)	Мику и Лука (сердце)
+dlc.Miku (Honeycomb)	Мику (соты)
+dlc.All Stars (Stationery)	All Stars (канцелярия)
+dlc.Summer Memories (Pink)	Летние воспоминания (розовый)
+dlc.Rin & Len (Green Field)	Рин и Лен (зелёный луг)
+dlc.Blue Moon	Голубая луна
+dlc.Rin & Len (Buddies)	Рин и Лен (друзья)
+dlc.Butterfly & Blossom (SLV)	Бабочка и цветок (серебро)
+dlc.Chinese Debut	Дебют в Китае

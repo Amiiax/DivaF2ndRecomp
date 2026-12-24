@@ -4796,3 +4796,13 @@ button.ROOM	CHAMBRE
 button.Jukebox	Juke-box
 button.Alarm rings at the time set.	Sonne à l'heure réglée.
 button.Alarm rings after set amount of time passes.	Sonne une fois le temps écoulé.
+dlc.Rin & Len & Cats	Rin, Len et des chats
+dlc.Miku & Luka (Heart)	Miku et Luka (cœur)
+dlc.Miku (Honeycomb)	Miku (nid d'abeille)
+dlc.All Stars (Stationery)	All Stars (papeterie)
+dlc.Summer Memories (Pink)	Souvenirs d'été (rose)
+dlc.Rin & Len (Green Field)	Rin et Len (pré vert)
+dlc.Blue Moon	Lune bleue
+dlc.Rin & Len (Buddies)	Rin et Len (complices)
+dlc.Butterfly & Blossom (SLV)	Papillon et fleur (argent)
+dlc.Chinese Debut	Débuts en Chine

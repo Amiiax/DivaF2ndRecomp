@@ -4237,3 +4237,13 @@ button.ROOM	CAMERĂ
 button.Jukebox	Tonomat
 button.Alarm rings at the time set.	Sună la ora setată.
 button.Alarm rings after set amount of time passes.	Sună când expiră timpul.
+dlc.Rin & Len & Cats	Rin, Len și pisici
+dlc.Miku & Luka (Heart)	Miku și Luka (inimă)
+dlc.Miku (Honeycomb)	Miku (fagure)
+dlc.All Stars (Stationery)	All Stars (papetărie)
+dlc.Summer Memories (Pink)	Amintiri de vară (roz)
+dlc.Rin & Len (Green Field)	Rin și Len (câmp verde)
+dlc.Blue Moon	Luna albastră
+dlc.Rin & Len (Buddies)	Rin și Len (prieteni)
+dlc.Butterfly & Blossom (SLV)	Fluture și floare (argint)
+dlc.Chinese Debut	Debut în China

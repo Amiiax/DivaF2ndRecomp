@@ -4251,3 +4251,13 @@ button.ROOM	SZOBA
 button.Jukebox	Zenegép
 button.Alarm rings at the time set.	A beállított időben csörög.
 button.Alarm rings after set amount of time passes.	Csörög, ha lejárt az idő.
+dlc.Rin & Len & Cats	Rin, Len és a macskák
+dlc.Miku & Luka (Heart)	Miku és Luka (szív)
+dlc.Miku (Honeycomb)	Miku (lép)
+dlc.All Stars (Stationery)	All Stars (írószerek)
+dlc.Summer Memories (Pink)	Nyári emlékek (rózsaszín)
+dlc.Rin & Len (Green Field)	Rin és Len (zöld mező)
+dlc.Blue Moon	Kék hold
+dlc.Rin & Len (Buddies)	Rin és Len (pajtások)
+dlc.Butterfly & Blossom (SLV)	Pillangó és virág (ezüst)
+dlc.Chinese Debut	Debütálás Kínában

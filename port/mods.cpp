@@ -502,6 +502,51 @@ bool translate_names(std::vector<uint8_t>& farc, const char* txt, size_t len)
     return done > 0;
 }
 
+std::string lang_line(const char* txt, size_t len, const char* key);
+
+/* The names in a DLC's own table (each starts again at 0): "dlc.<English name>". */
+bool translate_dlc(std::vector<uint8_t>& farc, const char* txt, size_t len)
+{
+    std::vector<FarcFile> files;
+    if (!farc_read(farc, files) || files.size() != 1) return false;
+    std::string text(files[0].data.begin(), files[0].data.end());
+    bool done = false;
+    for (size_t a = 0; (a = text.find(".name=", a)) != std::string::npos;) {
+        a += 6;
+        const size_t n = std::min(text.find_first_of("\r\n", a), text.size()) - a;
+        const std::string t = lang_line(txt, len, ("dlc." + text.substr(a, n)).c_str());
+        if (t.empty()) continue;
+        text.replace(a, n, t);
+        done = true;
+    }
+    if (!done) return false;
+    files[0].data.assign(text.begin(), text.end());
+    farc = farc_write(files);
+    return true;
+}
+
+/* ... of every DLC installed, laid over the game's reads. */
+void translate_dlcs(const std::string& rom, const std::string& prefix, const DivaLang& lg)
+{
+    std::vector<ModFile> found;
+    scan(rom + "\\..\\..\\..\\game\\NPUB31488\\USRDIR\\dlc", "", found);
+    for (const ModFile& f : found) {
+        const std::string name = lower(f.rel.substr(f.rel.rfind('/') + 1));
+        if (name.find("_gm_") == std::string::npos || name.size() < 9 || name.compare(name.size() - 9, 9, "_tbl.farc")) continue;
+        FILE* in = fopen(f.host.c_str(), "rb");
+        if (!in) continue;
+        std::vector<uint8_t> d(1 << 16);         /* they are under 1 KB */
+        d.resize(fread(d.data(), 1, d.size(), in));
+        fclose(in);
+        if (!translate_dlc(d, (const char*)lg.txt, lg.size)) continue;
+        const std::string out = prefix + name;
+        FILE* o = fopen(out.c_str(), "wb");
+        if (!o) continue;
+        const bool ok = fwrite(d.data(), 1, d.size(), o) == d.size();
+        if (fclose(o) == 0 && ok) s_loose["data/" + name] = out;
+    }
+}
+
 /* The blackboard's sentences come as letters alone (DXT5 colour words, rows
  * bottom first): their blocks, with 3 px of outline and a soft shadow. Same
  * whole numbers as expand() in tools/make_tutorial.py: the button icons know
@@ -895,6 +940,7 @@ extern "C" void diva_mods_init(const char* root, const char* rom)
         }
         for (size_t i = 0; i < nfiles; i++)
             if (built[i]) chosen[kFiles[i].entry] = { kFiles[i].entry, out_of(kFiles[i]) };
+        translate_dlcs(rom, cache + "\\" + lg.code + "_", lg);
     }
     for (const char* old : { "\\data.psarc", "\\data.sig" }) {   /* the 2.9 GB copy earlier versions made */
         const std::string f = dir + "\\.cache" + old;

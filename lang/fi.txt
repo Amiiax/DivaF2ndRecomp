@@ -4250,3 +4250,13 @@ button.ROOM	HUONE
 button.Jukebox	Jukeboksi
 button.Alarm rings at the time set.	Soi asetettuun aikaan.
 button.Alarm rings after set amount of time passes.	Soi, kun aika on kulunut.
+dlc.Rin & Len & Cats	Rin, Len ja kissat
+dlc.Miku & Luka (Heart)	Miku ja Luka (sydän)
+dlc.Miku (Honeycomb)	Miku (hunajakenno)
+dlc.All Stars (Stationery)	All Stars (paperitarvikkeet)
+dlc.Summer Memories (Pink)	Kesämuistot (pinkki)
+dlc.Rin & Len (Green Field)	Rin ja Len (vihreä niitty)
+dlc.Blue Moon	Sininen kuu
+dlc.Rin & Len (Buddies)	Rin ja Len (kaverukset)
+dlc.Butterfly & Blossom (SLV)	Perhonen ja kukka (hopea)
+dlc.Chinese Debut	Debyytti Kiinassa

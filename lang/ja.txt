@@ -4305,3 +4305,13 @@ button.ROOM	ルーム
 button.Jukebox	ジュークボックス
 button.Alarm rings at the time set.	設定した時刻に鳴ります。
 button.Alarm rings after set amount of time passes.	設定した時間がたつと鳴ります。
+dlc.Rin & Len & Cats	リン＆レンとねこ
+dlc.Miku & Luka (Heart)	ミク＆ルカ（ハート）
+dlc.Miku (Honeycomb)	ミク（ハニカム）
+dlc.All Stars (Stationery)	オールスター（文房具）
+dlc.Summer Memories (Pink)	サマーメモリー（桃）
+dlc.Rin & Len (Green Field)	リン＆レン（草原）
+dlc.Blue Moon	ブルームーン
+dlc.Rin & Len (Buddies)	リン＆レン（なかよし）
+dlc.Butterfly & Blossom (SLV)	蝶と花（銀）
+dlc.Chinese Debut	チャイナデビュー

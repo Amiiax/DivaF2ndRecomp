@@ -1946,7 +1946,6 @@ module.108.name	Orbit
 module.109.name	Gothic
 module.110.name	Natural
 module.111.name	Totenreichfee
-module.112.name	??????
 module.113.name	Edel
 module.114.name	Hatsune Miku (V3)
 module.115.name	Supreme
@@ -2147,7 +2146,6 @@ cstm_item.125.name	Schweißermaske
 cstm_item.126.name	Gespensterkopfschmuck
 cstm_item.127.name	Hundeohren
 cstm_item.128.name	Satellitenschüssel
-cstm_item.129.name	??????
 cstm_item.130.name	Dampfende Wut
 cstm_item.131.name	Schweißtropfen (rechts)
 cstm_item.132.name	Schweißtropfen (links)
@@ -4291,3 +4289,13 @@ button.ROOM	ZIMMER
 button.Jukebox	Jukebox
 button.Alarm rings at the time set.	Klingelt zur eingestellten Zeit.
 button.Alarm rings after set amount of time passes.	Klingelt, wenn die Zeit abgelaufen ist.
+dlc.Rin & Len & Cats	Rin, Len und Katzen
+dlc.Miku & Luka (Heart)	Miku & Luka (Herz)
+dlc.Miku (Honeycomb)	Miku (Honigwabe)
+dlc.All Stars (Stationery)	Alle (Schreibwaren)
+dlc.Summer Memories (Pink)	Sommererinnerungen (Rosa)
+dlc.Rin & Len (Green Field)	Rin & Len (Grüne Wiese)
+dlc.Blue Moon	Blauer Mond
+dlc.Rin & Len (Buddies)	Rin & Len (Kumpel)
+dlc.Butterfly & Blossom (SLV)	Falter & Blüte (Silber)
+dlc.Chinese Debut	China-Debüt

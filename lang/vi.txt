@@ -4251,3 +4251,13 @@ button.ROOM	PHÒNG
 button.Jukebox	Máy hát
 button.Alarm rings at the time set.	Reo vào giờ đã đặt.
 button.Alarm rings after set amount of time passes.	Reo khi hết thời gian đã đặt.
+dlc.Rin & Len & Cats	Rin, Len và những chú mèo
+dlc.Miku & Luka (Heart)	Miku & Luka (trái tim)
+dlc.Miku (Honeycomb)	Miku (tổ ong)
+dlc.All Stars (Stationery)	All Stars (văn phòng phẩm)
+dlc.Summer Memories (Pink)	Ký ức mùa hè (hồng)
+dlc.Rin & Len (Green Field)	Rin & Len (đồng cỏ xanh)
+dlc.Blue Moon	Trăng xanh
+dlc.Rin & Len (Buddies)	Rin & Len (bạn thân)
+dlc.Butterfly & Blossom (SLV)	Bướm và hoa (bạc)
+dlc.Chinese Debut	Ra mắt ở Trung Quốc
