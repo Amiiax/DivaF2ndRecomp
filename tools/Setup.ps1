@@ -247,16 +247,20 @@ $patch = "$Root\patches-ps3recomp.diff"
 if (-not (Test-Path "$sdk\.git")) {
     Invoke-Native git @('clone', $Ps3recompUrl, $sdk)
 }
-$head = (& git -C $sdk rev-parse HEAD).Trim()
-if ($head -ne $Ps3recompCommit) {
-    if (& git -C $sdk status --porcelain) { Fail "ext\ps3recomp has local changes and is not at $Ps3recompCommit; move it away and rerun" }
-    Invoke-Native git @('-C', $sdk, 'fetch', 'origin')
-    Invoke-Native git @('-C', $sdk, 'checkout', '-q', $Ps3recompCommit)
-}
 cmd /c "git -C `"$sdk`" apply --reverse --check --ignore-whitespace `"$patch`" >nul 2>nul"
-if ($LASTEXITCODE -eq 0) {
+$patched = $LASTEXITCODE -eq 0
+if ($patched -and (& git -C $sdk rev-parse HEAD).Trim() -eq $Ps3recompCommit) {
     Skip 'patch applied'
 } else {
+    # An update: the earlier release's patch is in the way. Put aside, not deleted.
+    if (& git -C $sdk status --porcelain) {
+        Invoke-Native git @('-C', $sdk, '-c', 'user.name=setup', '-c', 'user.email=setup@localhost', 'stash', 'push', '-q', '-u', '-m', 'before an update of the port')
+        Write-Host '   earlier changes put aside (git stash)'
+    }
+    if ((& git -C $sdk rev-parse HEAD).Trim() -ne $Ps3recompCommit) {
+        Invoke-Native git @('-C', $sdk, 'fetch', 'origin')
+        Invoke-Native git @('-C', $sdk, 'checkout', '-q', $Ps3recompCommit)
+    }
     Invoke-Native git @('-C', $sdk, 'apply', '--ignore-whitespace', $patch)
     Write-Host '   patch applied'
 }
