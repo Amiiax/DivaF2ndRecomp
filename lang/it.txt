@@ -1617,7 +1617,7 @@ name	Italiano
 1200020	Password errata!\nPremi  per annullare e\ntornare alle opzioni.
 1200021	Password errata!\nRitorno alle opzioni.
 1200022	Password accettata
-1200023	Premi  per far partire il brano.\nPremi  a tempo per\n30 secondi per calcolare\nla media dei BPM.
+1200023	Premi  per avviare il brano.\nPremi  a tempo per\n30 secondi per calcolare\nla media dei BPM.
 1200024	Le note da questa battuta in poi verranno\neliminate e si passerà al tempo reale.\nSe i BPM non corrispondono, canzone e note\npotrebbero non essere sincronizzate.\nNota: in tempo reale non potrai annullare\nle modifiche con "Annulla".
 1200025	Le note nel ciclo verranno eliminate\ne si passerà al tempo reale.\nSe i BPM non corrispondono, canzone e note\npotrebbero non essere sincronizzate.\nNota: in tempo reale non potrai annullare\nle modifiche con "Annulla".
 1200026	Spazio per gli oggetti\nesaurito.
