@@ -30,7 +30,21 @@ program loads at run time.
 
 PlayStation and other non-XInput controllers are read through SDL2
 (https://libsdl.org), licensed under the zlib license. It is not part of this repository:
-tools/Setup.ps1 downloads the official release, which the program loads at run time.
+tools/Setup.ps1 downloads the official release, which the program loads at run time. On
+Linux it is the system's own, and tools/Make-Android.ps1 builds it into the app.
+
+## glslang, SPIRV-Tools and the Vulkan headers
+
+The Vulkan renderer (Linux, Android, optional on Windows) turns the game's shaders into
+SPIR-V with glslang (https://github.com/KhronosGroup/glslang, BSD, MIT and Apache 2.0
+licenses, see its LICENSE.txt) and SPIRV-Tools (https://github.com/KhronosGroup/SPIRV-Tools,
+Apache 2.0). They are not part of this repository: tools/Get-Vulkan.ps1 downloads their
+sources, which are built into the program.
+
+## Cairo and Pango
+
+On Linux, the F1 menu is drawn with the system's own Cairo (https://cairographics.org) and
+Pango (https://pango.org), licensed under the GNU LGPL. None of their code is included here.
 
 ## RPCS3
 
