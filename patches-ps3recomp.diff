@@ -716,10 +716,16 @@ index f6c94890..c2a0a5ac 100644
  s32 cellJpgDecClose(CellJpgDecMainHandle mainHandle,
                      CellJpgDecSubHandle subHandle);
 diff --git a/libs/codec/cellVdec.c b/libs/codec/cellVdec.c
-index 7e222c92..e4c6f4d5 100644
+index 7e222c92..d3517f45 100644
 --- a/libs/codec/cellVdec.c
 +++ b/libs/codec/cellVdec.c
-@@ -80,9 +80,18 @@ typedef struct {
+@@ -75,14 +75,23 @@ typedef struct {
+     VdecPic queue[VDEC_QUEUE];
+     u32 qHead, qCount;
+     CellVdecAuInfo aus[VDEC_AU_RING];   /* by auCount % VDEC_AU_RING */
+-    u32 newPics;        /* pictures queued by the current decode call */
++    u32 newPics;        /* pictures queued and not announced yet, by whichever thread decoded them */
+     u64 nextPts;        /* synthesized PTS for an AU that carries none (90 kHz) */
      u32 picsDecoded;    /* pictures the decoder has given back, this sequence */
      u64 lastAuMs;       /* when the last AU arrived (idle drain) */
      int idleDrained;    /* the idle drain already ran since that AU */
@@ -763,7 +769,15 @@ index 7e222c92..e4c6f4d5 100644
  }
  
  /* vdec_ff_emit_fn: queue a decoded picture under the item of the AU it was
-@@ -372,6 +392,8 @@ s32 cellVdecEndSeq(CellVdecHandle handle)
+@@ -357,6 +377,7 @@ s32 cellVdecStartSeq(CellVdecHandle handle)
+         vdec_queue_clear(&s_vdec[handle]);
+         s_vdec[handle].auCount = 0;
+         s_vdec[handle].picsDecoded = 0;
++        s_vdec[handle].newPics = 0;
+         s_vdec[handle].lastAuMs = 0;
+         s_vdec[handle].idleDrained = 0;
+     }
+@@ -372,6 +393,8 @@ s32 cellVdecEndSeq(CellVdecHandle handle)
      if (handle >= MAX_VDEC || !s_vdec[handle].in_use)
          return (s32)CELL_VDEC_ERROR_ARG;
  
@@ -772,7 +786,7 @@ index 7e222c92..e4c6f4d5 100644
      /* Pictures the decoder still holds for reordering come out now, each
       * with its PICOUT, before SEQDONE. */
      VDEC_LOCK();
-@@ -417,16 +439,34 @@ s32 cellVdecDecodeAu(CellVdecHandle handle, s32 mode, const CellVdecAuInfo* auIn
+@@ -417,20 +440,37 @@ s32 cellVdecDecodeAu(CellVdecHandle handle, s32 mode, const CellVdecAuInfo* auIn
       * VDEC_TRACE, or PS3_VERBOSE. */
      { static int s_log = -1;
        if (s_log < 0) s_log = (getenv("VDEC_TRACE") || ps3_log_verbose()) ? 1 : 0;
@@ -813,6 +827,10 @@ index 7e222c92..e4c6f4d5 100644
          }
          v->auCount++;
          v->aus[v->auCount % VDEC_AU_RING] = au;
+-        v->newPics = 0;
+         if (au.size)   /* an empty packet would mean end of stream to FFmpeg */
+             vdec_ff_decode(v->ff, vm_ptr8(au.startAddr), au.size, v->auCount,
+                            vdec_on_picture, v);
 @@ -522,9 +562,42 @@ static void vdec_write_pic_type(CellVdecHandle handle, const VdecPic* q)
      u32 info = VDEC_INFO_EA(handle);
      int t = q->pictType;
@@ -891,7 +909,7 @@ index 7e222c92..e4c6f4d5 100644
      if (dst)                                           /* NULL: a skip */
          vdec_store_picture(dst, q->yuv, q->item.width, q->item.height,
                             type, matrix, alpha);
-@@ -606,6 +691,36 @@ static s32 vdec_take_picture(VdecSlot* v, u32 dst, u32 type, u32 matrix, u8 alph
+@@ -606,6 +691,35 @@ static s32 vdec_take_picture(VdecSlot* v, u32 dst, u32 type, u32 matrix, u8 alph
      return CELL_OK;
  }
  
@@ -915,7 +933,6 @@ index 7e222c92..e4c6f4d5 100644
 +        v->pend[i].data = NULL;
 +        v->auCount++;
 +        v->aus[v->auCount % VDEC_AU_RING] = au;
-+        v->newPics = 0;
 +        if (au.size && data)
 +            vdec_ff_decode(v->ff, data, au.size, v->auCount, vdec_on_picture, v);
 +        VDEC_UNLOCK();
@@ -928,7 +945,7 @@ index 7e222c92..e4c6f4d5 100644
  s32 cellVdecGetPicture(CellVdecHandle handle, const void* format, void* outBuff)
  {
      handle = VDEC_SLOT_OF(handle);
-@@ -618,6 +733,7 @@ s32 cellVdecGetPicture(CellVdecHandle handle, const void* format, void* outBuff)
+@@ -618,6 +732,7 @@ s32 cellVdecGetPicture(CellVdecHandle handle, const void* format, void* outBuff)
          s32 rc = vdec_take_picture(v, dst, vm_read32(fmt_ea + 0),
                                     vm_read32(fmt_ea + 4), vm_read8(fmt_ea + 8));
          VDEC_UNLOCK();
