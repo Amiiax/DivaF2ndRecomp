@@ -1005,10 +1005,18 @@ index 6f4fd64d..c44b0ea3 100644
  }
  #endif
 diff --git a/libs/input/cellPad.c b/libs/input/cellPad.c
-index ab241cfa..4f8d8b73 100644
+index ab241cfa..2c84c287 100644
 --- a/libs/input/cellPad.c
 +++ b/libs/input/cellPad.c
-@@ -20,6 +20,12 @@
+@@ -13,6 +13,7 @@
+ 
+ #include <time.h>
+ #include "cellPad.h"
++#include "pad_player.h"
+ #include <stdio.h>
+ #include <stdlib.h>
+ #include <string.h>
+@@ -20,6 +21,12 @@
  #include "../../runtime/platform/win32_compat.h"   /* GetTickCount64 on POSIX */
  #include "../../runtime/ppu/ppu_memory.h"   /* GUEST_PTR, vm_write*: guest EA -> host */
  #include "ps3emu/log_first.h"
@@ -1021,7 +1029,7 @@ index ab241cfa..4f8d8b73 100644
  
  /* PAD_CLOCK=flips: PAD_SCRIPT and PAD_STICK times count guest flips instead of
   * wall-clock seconds. A loaded machine runs a title at a third of its usual
-@@ -97,6 +103,14 @@ static int           s_pad_initialized = 0;
+@@ -97,6 +104,22 @@ static int           s_pad_initialized = 0;
  static u32           s_max_connect = 0;
  static u32           s_port_setting[CELL_PAD_MAX_PORT_NUM];
  static PadHostState  s_host_state[PAD_MAX_HOST_PORTS];
@@ -1031,12 +1039,20 @@ index ab241cfa..4f8d8b73 100644
 +volatile int g_pad_suppress = 0;
 +/* CELL_PAD_CTRL_* bits a port keeps for its menu: hidden from the title. */
 +volatile u16 g_pad_menu_buttons = 0;
-+static int s_kb_port0 = 0;                /* port 0 holds the keyboard fallback */
++/* A game for one player: port 0 is the device in use, whichever port it is on
++ * (pad_player.h). Off: port 0 is the first controller, or the keyboard. */
++volatile int g_pad_one_player = 0;
++static PadHostState s_kb_state;           /* the keyboard and the touch screen */
++static PadPlayer    s_player = { PAD_PLAYER_KB, { 0 } };
++static PadHostState* pad_port(u32 port)   /* what the title reads there */
++{
++    return port ? &s_host_state[port] : s_player.seat == PAD_PLAYER_KB ? &s_kb_state : &s_host_state[s_player.seat];
++}
 +static volatile int s_keymap_reload = 0;  /* cellPad_reload_keymap() */
  /* Per-port "a report has arrived since your last read" flag; see cellPadGetData. */
  static int s_data_fresh[PAD_MAX_HOST_PORTS];
  
-@@ -184,11 +198,16 @@ static PadRumble s_rumble[PAD_MAX_HOST_PORTS];
+@@ -184,11 +207,16 @@ static PadRumble s_rumble[PAD_MAX_HOST_PORTS];
  
  static unsigned long long pad_now_ms(void);
  
@@ -1055,7 +1071,7 @@ index ab241cfa..4f8d8b73 100644
  }
  
  /* Keyboard fallback for port 0.
-@@ -237,6 +256,42 @@ static int pad_key_down(int key) { return (GetAsyncKeyState(key) & 0x8000) != 0;
+@@ -237,6 +265,42 @@ static int pad_key_down(int key) { return (GetAsyncKeyState(key) & 0x8000) != 0;
  #define PADKEY_2 '2'
  #define PADKEY_RETURN VK_RETURN
  #define PADKEY_TAB VK_TAB
@@ -1098,7 +1114,7 @@ index ab241cfa..4f8d8b73 100644
  #elif defined(__APPLE__) && !defined(PS3RECOMP_PAD_KEYBOARD_SDL)
  /* macOS: virtual key codes (Carbon HIToolbox/Events.h kVK_*), polled with CGEventSourceKeyState,
   * which needs no event tap and no window. "Focused" is NSApplication.isActive of this process,
-@@ -285,6 +340,37 @@ static int pad_key_down(int key)
+@@ -285,6 +349,37 @@ static int pad_key_down(int key)
  {
      return SDL_GetKeyboardState(NULL)[key] != 0;
  }
@@ -1136,10 +1152,11 @@ index ab241cfa..4f8d8b73 100644
  #define PADKEY_UP SDL_SCANCODE_UP
  #define PADKEY_DOWN SDL_SCANCODE_DOWN
  #define PADKEY_LEFT SDL_SCANCODE_LEFT
-@@ -301,6 +387,42 @@ static int pad_key_down(int key)
+@@ -301,13 +396,48 @@ static int pad_key_down(int key)
  #define PADKEY_TAB SDL_SCANCODE_TAB
  #endif
  
+-static void pad_poll_keyboard(void)
 +#if PAD_BACKEND_XINPUT || !defined(__APPLE__) || defined(PS3RECOMP_PAD_KEYBOARD_SDL)
 +#define PAD_KEYMAP 1
 +/* Key for one button from PAD_KEYMAP_FILE, 0 to keep the default. */
@@ -1176,10 +1193,17 @@ index ab241cfa..4f8d8b73 100644
 +}
 +#endif
 +
- static void pad_poll_keyboard(void)
++static void pad_poll_keyboard(PadHostState* hs)
  {
      static int off = -1;
-@@ -318,7 +440,7 @@ static void pad_poll_keyboard(void)
+     if (off < 0) off = getenv("PAD_NO_KEYBOARD") ? 1 : 0;
+     if (off) return;
+ 
+-    PadHostState* hs = &s_host_state[0];
+     if (!pad_host_window_focused()) {
+         /* Release everything on focus loss, or a key held while alt-tabbing
+          * would stay down forever. */
+@@ -318,7 +448,7 @@ static void pad_poll_keyboard(void)
          return;
      }
  
@@ -1188,7 +1212,7 @@ index ab241cfa..4f8d8b73 100644
          { PADKEY_UP,     CELL_PAD_CTRL_UP },      { PADKEY_DOWN,  CELL_PAD_CTRL_DOWN },
          { PADKEY_LEFT,   CELL_PAD_CTRL_LEFT },    { PADKEY_RIGHT, CELL_PAD_CTRL_RIGHT },
          { PADKEY_Z,      CELL_PAD_CTRL_CROSS },   { PADKEY_X,     CELL_PAD_CTRL_CIRCLE },
-@@ -328,6 +450,28 @@ static void pad_poll_keyboard(void)
+@@ -328,6 +458,28 @@ static void pad_poll_keyboard(void)
          { PADKEY_RETURN, CELL_PAD_CTRL_START },   { PADKEY_TAB,   CELL_PAD_CTRL_SELECT },
      };
  
@@ -1217,24 +1241,18 @@ index ab241cfa..4f8d8b73 100644
      u16 btns = 0;
      for (unsigned i = 0; i < sizeof map / sizeof map[0]; i++)
          if (pad_key_down(map[i].vk)) btns |= map[i].btn;
-@@ -417,6 +561,16 @@ static u8 pad_xinput_stick_to_u8(short raw, short deadzone)
+@@ -417,6 +569,10 @@ static u8 pad_xinput_stick_to_u8(short raw, short deadzone)
  #define PAD_EMPTY_RECHECK_MS 1000
  static unsigned long long s_pad_empty_until[PAD_MAX_HOST_PORTS];
  
-+/* Host ports an XInput (Xbox) controller fills; cellPad_xinput_pads counts
-+ * them (the port's "Button icons: Auto" option). */
++/* Host ports an XInput (Xbox) controller fills. */
 +static volatile int s_host_xinput[PAD_MAX_HOST_PORTS];
-+int cellPad_xinput_pads(void)
-+{
-+    int n = 0;
-+    for (int i = 0; i < PAD_MAX_HOST_PORTS; i++) n += s_host_xinput[i] != 0;
-+    return n;
-+}
++static int pad_has_letters(int i) { return s_host_xinput[i]; }
 +
  static void pad_poll_xinput(void)
  {
      const unsigned long long now = pad_now_ms();
-@@ -431,12 +585,14 @@ static void pad_poll_xinput(void)
+@@ -431,12 +587,14 @@ static void pad_poll_xinput(void)
          DWORD result = p_xi_get_state ? p_xi_get_state((DWORD)i, &state)
                                        : ERROR_DEVICE_NOT_CONNECTED;
          if (result != ERROR_SUCCESS) {
@@ -1249,7 +1267,7 @@ index ab241cfa..4f8d8b73 100644
  
          s_host_state[i].connected = 1;
          XINPUT_GAMEPAD* gp = &state.Gamepad;
-@@ -489,6 +645,160 @@ static void pad_poll_xinput(void)
+@@ -489,6 +647,177 @@ static void pad_poll_xinput(void)
      }
  }
  
@@ -1274,6 +1292,7 @@ index ab241cfa..4f8d8b73 100644
 +    int  (*GetType)(pad_sdlrt_gc*);
 +    const char* (*Name)(pad_sdlrt_gc*);
 +    void (*Update)(void);
++    int  (*Rumble)(pad_sdlrt_gc*, u16 lo, u16 hi, unsigned ms);
 +} s_sdlrt;
 +static int s_sdlrt_ok = -1;                         /* -1 untried, 0 none, 1 loaded */
 +static pad_sdlrt_gc* s_sdlrt_gc[PAD_MAX_HOST_PORTS];
@@ -1310,6 +1329,7 @@ index ab241cfa..4f8d8b73 100644
 +    PAD_SDLRT_SYM(GetType, "SDL_GameControllerGetType")
 +    PAD_SDLRT_SYM(Name, "SDL_GameControllerName")
 +    PAD_SDLRT_SYM(Update, "SDL_GameControllerUpdate")
++    PAD_SDLRT_SYM(Rumble, "SDL_GameControllerRumble")
 +#undef PAD_SDLRT_SYM
 +    /* No SDL window here: read pads whatever window has the focus (the
 +     * keyboard path has its own focus test), and map face buttons by
@@ -1323,6 +1343,20 @@ index ab241cfa..4f8d8b73 100644
 +    printf("[cellPad] SDL2 loaded: PlayStation and other non-XInput pads enabled\n");
 +    s_sdlrt_ok = 1;
 +    return 1;
++}
++
++/* Port i's motors, as last asked for. XInput's stay so; SDL's need a renewal. */
++static void pad_rumble_send(int i)
++{
++    PadRumble* r = &s_rumble[i];
++    if (s_host_xinput[i]) {
++        XINPUT_VIBRATION vib = { (WORD)r->lo, (WORD)r->hi };
++        if (p_xi_set_state) p_xi_set_state((DWORD)i, &vib);
++    } else if (s_sdlrt_gc[i]) {
++        const int on = r->lo || r->hi;
++        s_sdlrt.Rumble(s_sdlrt_gc[i], r->lo, r->hi, on ? PAD_RUMBLE_HOLD_MS : 0);
++        r->sent_ms = on ? pad_now_ms() : 0;
++    }
 +}
 +
 +static u8 pad_sdlrt_axis(short raw)
@@ -1368,6 +1402,7 @@ index ab241cfa..4f8d8b73 100644
 +    for (int i = 0; i < PAD_MAX_HOST_PORTS; i++) {
 +        pad_sdlrt_gc* gc = s_sdlrt_gc[i];
 +        if (!gc || s_host_state[i].connected) continue;   /* XInput got this port first */
++        if (s_rumble[i].sent_ms && now - s_rumble[i].sent_ms >= PAD_RUMBLE_RENEW_MS) pad_rumble_send(i);
 +        PadHostState* hs = &s_host_state[i];
 +        hs->connected = 1;
 +        u16 b = 0;
@@ -1410,31 +1445,40 @@ index ab241cfa..4f8d8b73 100644
  static void pad_init_backend(void)
  {
      /* XInput needs no explicit init, only the run-time load of the DLL */
-@@ -508,6 +818,23 @@ static void pad_shutdown_backend(void)
+@@ -508,6 +837,18 @@ static void pad_shutdown_backend(void)
  
  #if PAD_BACKEND_SDL2
  
-+/* Pads with Xbox letters among them (the port's "Button icons: Auto" option):
-+ * all but Sony's and Nintendo's, a make SDL does not know has those letters. */
-+int cellPad_xinput_pads(void)
++/* Xbox letters on it: all but Sony's and Nintendo's, a make SDL does not know has those letters. */
++static int pad_has_letters(int i)
 +{
-+    int n = 0;
-+    for (int i = 0; i < PAD_MAX_HOST_PORTS; i++) {
-+        SDL_GameController* gc = s_sdl_controllers[i];
-+        if (!gc) continue;
-+        switch ((int)SDL_GameControllerGetType(gc)) {
-+        case 3: case 4: case 7:                  /* PS3, PS4, PS5 */
-+        case 5: case 11: case 12: case 13: break;   /* Switch Pro, Joy-Cons (numbers: older SDL2 headers lack some names) */
-+        default: n++;
-+        }
++    SDL_GameController* gc = s_sdl_controllers[i];
++    if (!gc) return 0;
++    switch ((int)SDL_GameControllerGetType(gc)) {
++    case 3: case 4: case 7:                      /* PS3, PS4, PS5 */
++    case 5: case 11: case 12: case 13: return 0; /* Switch Pro, Joy-Cons (numbers: older SDL2 headers lack some names) */
 +    }
-+    return n;
++    return 1;
 +}
 +
  static u8 pad_sdl_axis_to_u8(int raw)
  {
      /* SDL axis: -32768..32767 -> 0..255 with center at 128 */
-@@ -664,6 +991,9 @@ static void pad_poll_sdl2(void)
+@@ -527,7 +868,7 @@ static u8 pad_sdl_trigger_to_u8(int raw)
+ }
+ 
+ /* Send port i's rumble state to its controller, with a fresh duration. */
+-static void pad_sdl_rumble_send(int i)
++static void pad_rumble_send(int i)
+ {
+     SDL_GameController* gc = s_sdl_controllers[i];
+     if (!gc) return;
+@@ -660,10 +1001,13 @@ static void pad_poll_sdl2(void)
+ 
+         /* Keep a rumble the title set going (see PAD_RUMBLE_HOLD_MS). */
+         if (s_rumble[i].sent_ms && pad_now_ms() - s_rumble[i].sent_ms >= PAD_RUMBLE_RENEW_MS)
+-            pad_sdl_rumble_send(i);
++            pad_rumble_send(i);
  
          u16 btns = 0;
          if (SDL_GameControllerGetButton(gc, SDL_CONTROLLER_BUTTON_BACK))          btns |= CELL_PAD_CTRL_SELECT;
@@ -1444,7 +1488,7 @@ index ab241cfa..4f8d8b73 100644
          if (SDL_GameControllerGetButton(gc, SDL_CONTROLLER_BUTTON_LEFTSTICK))     btns |= CELL_PAD_CTRL_L3;
          if (SDL_GameControllerGetButton(gc, SDL_CONTROLLER_BUTTON_RIGHTSTICK))    btns |= CELL_PAD_CTRL_R3;
          if (SDL_GameControllerGetButton(gc, SDL_CONTROLLER_BUTTON_START))         btns |= CELL_PAD_CTRL_START;
-@@ -777,6 +1107,26 @@ static void pad_shutdown_backend(void)
+@@ -777,6 +1121,35 @@ static void pad_shutdown_backend(void)
   * including one sampling for button-press edges. */
  #define PAD_POLL_INTERVAL_MS 4
  
@@ -1452,14 +1496,23 @@ index ab241cfa..4f8d8b73 100644
 + * Gives the buttons held; sticks: left x, y, right x, y (0-255, 128 = middle). */
 +u16 (*volatile g_pad_touch)(u8 sticks[4]) = 0;
 +/* Is a controller (not the keyboard, not the touch screen) on port 0? */
-+int cellPad_controller(void) { return s_host_state[0].connected && !s_kb_port0; }
++int cellPad_controller(void) { return s_player.seat != PAD_PLAYER_KB; }
 +
-+static void pad_add_touch(void)
++/* The player's controller has Xbox letters, or one that is there while the
++ * keyboard plays (the port's "Button icons: Auto" option). */
++int cellPad_xinput_pads(void)
++{
++    if (s_player.seat != PAD_PLAYER_KB) return pad_has_letters(s_player.seat);
++    int n = 0;
++    for (int i = 0; i < PAD_MAX_HOST_PORTS; i++) n += pad_has_letters(i);
++    return n;
++}
++
++static void pad_add_touch(PadHostState* hs)
 +{
 +    if (!g_pad_touch) return;
 +    u8 at[4];
 +    const u16 v = g_pad_touch(at);
-+    PadHostState* hs = &s_host_state[0];
 +    u8* const stick[4] = { &hs->analog_lx, &hs->analog_ly, &hs->analog_rx, &hs->analog_ry };
 +    if (v) hs->connected = 1;
 +    hs->buttons |= v;
@@ -1471,7 +1524,7 @@ index ab241cfa..4f8d8b73 100644
  static unsigned long long pad_now_ms(void)
  {
  #ifdef _WIN32
-@@ -789,7 +1139,21 @@ static unsigned long long pad_now_ms(void)
+@@ -789,7 +1162,57 @@ static unsigned long long pad_now_ms(void)
  #endif
  }
  
@@ -1489,11 +1542,47 @@ index ab241cfa..4f8d8b73 100644
 +    g_pad_poll_s += d; g_pad_poll_n++;
 +    if (d > g_pad_poll_max_s) g_pad_poll_max_s = d;
 +}
++static int pad_used(const PadHostState* hs)
++{
++    return hs->buttons || (u8)(hs->analog_lx - 64) > 128 || (u8)(hs->analog_ly - 64) > 128
++                       || (u8)(hs->analog_rx - 64) > 128 || (u8)(hs->analog_ry - 64) > 128;
++}
++
++static void pad_choose_player(unsigned long long now)
++{
++    const int before = s_player.seat;
++    if (g_pad_one_player || !s_host_state[0].connected) {
++        PadHostState kb;                      /* whole when the title sees it */
++        pad_host_release(&kb);
++        pad_poll_keyboard(&kb);
++        pad_add_touch(&kb);
++        s_kb_state = kb;
++    }
++    if (g_pad_one_player) {
++        int used[PAD_PLAYER_SEATS], there[PAD_PLAYER_SEATS];
++        for (int i = 0; i < PAD_PLAYER_SEATS; i++) {
++            const PadHostState* hs = i == PAD_PLAYER_KB ? &s_kb_state : &s_host_state[i];
++            there[i] = i == PAD_PLAYER_KB || hs->connected;
++            used[i] = there[i] && pad_used(hs);
++        }
++        pad_player_pick(&s_player, used, there, now);
++    } else s_player.seat = s_host_state[0].connected ? 0 : PAD_PLAYER_KB;
++    if (s_player.seat == before) return;
++    if (before != PAD_PLAYER_KB && s_host_state[before].connected) {   /* nobody holds it: its motors stop */
++        s_rumble[before].lo = s_rumble[before].hi = 0;
++        pad_rumble_send(before);
++    }
++    if (g_pad_one_player) {
++        if (s_player.seat == PAD_PLAYER_KB) printf("[cellPad] keyboard or touch screen in use\n");
++        else                                printf("[cellPad] controller of port %d in use\n", s_player.seat);
++    }
++}
++
 +static void pad_poll_backend_inner(void)
  {
      static unsigned long long s_last_ms = 0;
      unsigned long long now = pad_now_ms();
-@@ -803,14 +1167,38 @@ static void pad_poll_backend(void)
+@@ -803,14 +1226,37 @@ static void pad_poll_backend(void)
  
  #if PAD_BACKEND_XINPUT
      pad_poll_xinput();
@@ -1502,8 +1591,7 @@ index ab241cfa..4f8d8b73 100644
      pad_poll_sdl2();
  #endif
 -    if (!s_host_state[0].connected) pad_poll_keyboard();
-+    s_kb_port0 = !s_host_state[0].connected;
-+    if (s_kb_port0) { pad_poll_keyboard(); pad_add_touch(); }
++    pad_choose_player(now);
      pad_track_assign();
      pad_unlock();
  }
@@ -1517,7 +1605,7 @@ index ab241cfa..4f8d8b73 100644
 +    u16 b = 0;
 +    for (int i = 0; i < PAD_MAX_HOST_PORTS; i++) {
 +        const PadHostState* hs = &s_host_state[i];
-+        if (!hs->connected || (i == 0 && s_kb_port0)) continue;
++        if (!hs->connected) continue;
 +        b |= hs->buttons;
 +        if (hs->analog_ly < 64)  b |= CELL_PAD_CTRL_UP;
 +        if (hs->analog_ly > 192) b |= CELL_PAD_CTRL_DOWN;
@@ -1533,10 +1621,39 @@ index ab241cfa..4f8d8b73 100644
  /* ---------------------------------------------------------------------------
   * API implementations
   * -----------------------------------------------------------------------*/
-@@ -956,6 +1344,18 @@ skip_inject: ;
+@@ -834,6 +1280,7 @@ s32 cellPadInit(u32 max_connect)
+     memset(s_port_setting, 0, sizeof(s_port_setting));
+     for (int i = 0; i < PAD_MAX_HOST_PORTS; i++)
+         pad_host_release(&s_host_state[i]);
++    pad_host_release(&s_kb_state);
+ 
+     pad_lock();
+     pad_init_backend();
+@@ -941,9 +1388,9 @@ s32 cellPadGetData(u32 port_no, CellPadData* data_guest)
+         /* Delay past init, then a single clean pulse every ~180 calls (press 15, release 165). */
+         if (_pc > delay) {
+             long ph = (_pc - delay) % 180;
+-            if (ph < 15) s_host_state[port_no].buttons |= btn;
+-            else         s_host_state[port_no].buttons &= ~btn;
+-            s_host_state[port_no].connected = 1;
++            if (ph < 15) pad_port(port_no)->buttons |= btn;
++            else         pad_port(port_no)->buttons &= ~btn;
++            pad_port(port_no)->connected = 1;
+         }
+     }
+ skip_inject: ;
+@@ -951,11 +1398,23 @@ skip_inject: ;
+     if (port_no >= PAD_MAX_HOST_PORTS || (!s_host_state[port_no].connected && port_no != 0)) {
+         goto emit;   /* data stays zeroed -> len=0 */
+     }
+-    /* port 0 is always a valid (virtual) pad; s_host_state[0] is neutral if no
+-     * physical device, which yields no-buttons-pressed data below. */
++    /* port 0 is always a valid (virtual) pad, neutral if no physical device,
++     * which yields no-buttons-pressed data below. */
  
      {
-     PadHostState* hs = &s_host_state[port_no];
+-    PadHostState* hs = &s_host_state[port_no];
++    PadHostState* hs = pad_port(port_no);
 +    PadHostState idle;
 +    if (g_pad_suppress) {                 /* a port's menu has the controls */
 +        idle = *hs;
@@ -1552,7 +1669,7 @@ index ab241cfa..4f8d8b73 100644
      u32 setting = s_port_setting[port_no];
  
      /* Determine data length based on port settings */
-@@ -1065,6 +1465,7 @@ skip_inject: ;
+@@ -1065,6 +1524,7 @@ skip_inject: ;
       *
       *   echo 0x0008 > pad.txt    # START
       *   echo 0x4000 > pad.txt    # CROSS
@@ -1560,7 +1677,7 @@ index ab241cfa..4f8d8b73 100644
       *   echo 0x0040 4 > pad.txt  # DOWN for 4 reports (menus auto-repeat a
       *                            # long hold; the default is 40)
       */
-@@ -1092,7 +1493,14 @@ skip_inject: ;
+@@ -1092,7 +1552,14 @@ skip_inject: ;
            if (held_n > 0) {
                if (data->len > 0) held_n--;
                data->button[CELL_PAD_BTN_OFFSET_DIGITAL1] |= (u16)(held_mask & 0xFF);
@@ -1576,6 +1693,86 @@ index ab241cfa..4f8d8b73 100644
        } }
  
      /* Analog sticks */
+@@ -1499,27 +1966,14 @@ s32 cellPadSetActDirect(u32 port_no, CellPadActParam* param)
+     if (port_no >= PAD_MAX_HOST_PORTS)
+         return CELL_OK;
+ 
+-    u16 lo, hi;
+-    pad_rumble_levels(param->motor[CELL_PAD_ACTUATOR_PARAM_SMALL],
+-                      param->motor[CELL_PAD_ACTUATOR_PARAM_LARGE], &lo, &hi);
+-    s_rumble[port_no].lo = lo;
+-    s_rumble[port_no].hi = hi;
+-
+-#if PAD_BACKEND_XINPUT
+-    /* XInput keeps the motors at what they were last set to: no renewal. */
+-    if (s_host_state[port_no].connected) {
+-        XINPUT_VIBRATION vib;
+-        vib.wLeftMotorSpeed  = (WORD)lo;
+-        vib.wRightMotorSpeed = (WORD)hi;
+-        if (p_xi_set_state) p_xi_set_state((DWORD)port_no, &vib);
+-    }
+-#endif
+-
+-#if PAD_BACKEND_SDL2
+     pad_lock();
+-    pad_sdl_rumble_send((int)port_no);
++    const int at = port_no ? (int)port_no : s_player.seat;
++    if (at != PAD_PLAYER_KB) {
++        pad_rumble_levels(param->motor[CELL_PAD_ACTUATOR_PARAM_SMALL],
++                          param->motor[CELL_PAD_ACTUATOR_PARAM_LARGE], &s_rumble[at].lo, &s_rumble[at].hi);
++        pad_rumble_send(at);
++    }
+     pad_unlock();
+-#endif
+ 
+     return CELL_OK;
+ }
+diff --git a/libs/input/pad_player.h b/libs/input/pad_player.h
+new file mode 100644
+index 00000000..d5cb33bc
+--- /dev/null
++++ b/libs/input/pad_player.h
+@@ -0,0 +1,40 @@
++/* Which device plays in a game for one player (cellPad.c, g_pad_one_player).
++ *
++ * The game reads port 0 only, but several devices may be there: two
++ * controllers, the keyboard or a touch screen, a phone's fingerprint reader
++ * that says it is a joystick. The one in use plays, and another takes over
++ * when it is used while the current one is at rest.
++ *
++ * Between a controller and another device that takes 100 ms: Steam and
++ * DS4Windows show one controller twice (or as a keyboard too), the two are
++ * pressed together, and the player's must not alternate between them. */
++#ifndef PAD_PLAYER_H
++#define PAD_PLAYER_H
++
++#define PAD_PLAYER_SEATS  5       /* the four host ports, then the keyboard and touch screen */
++#define PAD_PLAYER_KB     (PAD_PLAYER_SEATS - 1)
++#define PAD_PLAYER_MS     100
++
++typedef struct {
++    int seat;                                       /* who plays */
++    unsigned long long since[PAD_PLAYER_SEATS];     /* first used while the player was at rest, 0 = not */
++} PadPlayer;
++
++/* used[]: a button or a stick of that device is pushed; there[]: it is connected. Returns who plays. */
++static int pad_player_pick(PadPlayer* p, const int used[PAD_PLAYER_SEATS], const int there[PAD_PLAYER_SEATS],
++                           unsigned long long now_ms)
++{
++    if (!there[p->seat]) p->seat = PAD_PLAYER_KB;   /* unplugged: whoever moves next */
++    for (int i = 0; i < PAD_PLAYER_SEATS; i++) {
++        if (used[p->seat] || !there[i]) { p->since[i] = 0; continue; }
++        if (i == p->seat || !used[i]) continue;
++        if (!p->since[i]) p->since[i] = now_ms;
++        if (p->seat != PAD_PLAYER_KB && now_ms - p->since[i] < PAD_PLAYER_MS) continue;
++        for (int k = 0; k < PAD_PLAYER_SEATS; k++) p->since[k] = 0;
++        p->seat = i;
++        break;
++    }
++    return p->seat;
++}
++
++#endif
 diff --git a/libs/misc/osk_native.c b/libs/misc/osk_native.c
 index 2178c226..dd01cd34 100644
 --- a/libs/misc/osk_native.c

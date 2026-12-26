@@ -50,6 +50,7 @@ extern volatile float g_rsx_fps;
 extern volatile int g_ps3_paused;                          /* cellAudio.c */
 extern volatile int g_pad_suppress;                        /* cellPad.c */
 extern volatile unsigned short g_pad_menu_buttons;         /* cellPad.c */
+extern volatile int g_pad_one_player;
 static bool s_menu_ready = false;
 void diva_button_icons_tick(void);
 int  diva_button_icons_xbox(void);
@@ -1634,6 +1635,7 @@ extern "C" void diva_options_menu_init(void)
     build_model();
 
     host_hook();
+    g_pad_one_player = 1;           /* the controller in use plays, whichever was plugged in first */
     s_pick_done = CreateEventW(NULL, FALSE, FALSE, NULL);
     HANDLE th = getenv("DIVA_NO_MENU") ? NULL : CreateThread(NULL, 0, menu_thread, NULL, 0, NULL);
     if (th) { CloseHandle(th); g_pad_menu_buttons = B_SELECT; }

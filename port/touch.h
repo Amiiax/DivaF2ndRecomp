@@ -1,5 +1,5 @@
 /* The touch screen, on Android: touch_pad.h's pad for the game, drawn while no
- * controller is connected; in the menu a finger taps, and scrolls by dragging.
+ * controller is in use; in the menu a finger taps, and scrolls by dragging.
  * Back opens the menu, and leaves it. Included by options_menu.cpp only. */
 #pragma once
 #include <mutex>
@@ -98,8 +98,8 @@ static void touch_draw(bool game, int W, int H, double)
     static unsigned drawn[3] = { ~0u, ~0u, ~0u }; static int dw, dh, dx;
     TouchPad p;
     { std::lock_guard<std::mutex> lock(s_touch_mu); s_touch.size((float)W, (float)H); s_touch.forget(touch_now()); if (!s_touch_at) s_touch_at = touch_now(); p = s_touch; }
-    /* Out of the way of a clip: gone after 10 s without a finger. The buttons still work, and show up again. */
-    if (!game || cellPad_controller() || touch_now() - s_touch_at > 10000) {
+    /* Out of the way of a clip: gone after 10 s without a finger, 2 with a controller. They still work, and show up again. */
+    if (!game || touch_now() - s_touch_at > (cellPad_controller() ? 2000 : 10000)) {
         for (int i = 0; i < 3; i++) { layer_hide(s_layers[3 + i]); drawn[i] = ~0u; }
         return;
     }

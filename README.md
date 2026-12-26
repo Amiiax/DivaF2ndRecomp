@@ -268,7 +268,7 @@ From a terminal: `ext\python\python.exe tools\hd_textures.py --what ui` (menus a
 
 ## Controls
 
-A controller is used when one is connected: Xbox pads through XInput, PlayStation pads (DualShock 4, DualSense,
+With several controllers, or a controller and the keyboard, the one in use plays. Xbox pads work through XInput, PlayStation pads (DualShock 4, DualSense,
 USB or Bluetooth) and other controllers through SDL2. On a PlayStation pad, Options is Start and Share or the
 touchpad click is Select. `PAD_SDL=0` turns SDL2 off. The keyboard works when the game window has focus.
 
