@@ -6,7 +6,7 @@
  * note preview of the options.
  *
  * The renderer hands over every RGBA8 or DXT5 texture of a size listed in
- * button_icons_table.h as it uploads it (g_rsx_tex_patch, rsx_d3d12_backend.c),
+ * button_icons_table.h as it uploads it (g_rsx_tex_patch, rsx_port.h),
  * with its key; when the key is one of the table's, each symbol's rectangle is
  * cleared and the matching icon (assets/button_icons_xbox.png, Kenney's
  * "Input Prompts", CC0, embedded in the exe) is drawn there, scaled to fit.
@@ -26,7 +26,7 @@
 
 extern "C" {
 extern int (*g_rsx_tex_patch_shape)(uint32_t w, uint32_t h, uint32_t dxgi);
-extern void (*g_rsx_tex_patch)(const char* key, uint8_t* p, uint32_t pitch, uint32_t w, uint32_t h, uint32_t dxgi);
+extern int (*g_rsx_tex_patch)(const char* key, uint8_t* p, uint32_t pitch, uint32_t w, uint32_t h, uint32_t dxgi);
 void rsx_tex_invalidate_all(void);
 int cellPad_xinput_pads(void);
 unsigned char* stbi_load_from_memory(const unsigned char* buf, int len, int* x, int* y, int* comp, int req);
@@ -355,12 +355,12 @@ void bc3_encode(const uint8_t* in, size_t stride, uint8_t* b)
     for (int i = 0; i < 4; i++) b[12 + i] = (uint8_t)(ci >> (8 * i));
 }
 
-void patch(const char* key, uint8_t* p, uint32_t pitch, uint32_t w, uint32_t h, uint32_t dxgi)
+int patch(const char* key, uint8_t* p, uint32_t pitch, uint32_t w, uint32_t h, uint32_t dxgi)
 {
-    if (!s_xbox || (dxgi != 28 && dxgi != 77)) return;
+    if (!s_xbox || (dxgi != 28 && dxgi != 77)) return 0;
     const ButtonIconTexture* t = find(key);       /* the 77s come back here unpacked, with the table's key */
     if (!t) t = find_spot(p, pitch, w, h, dxgi);
-    if (!t || !load_atlas()) return;
+    if (!t || !load_atlas()) return 0;
     if (dxgi == 77) {   /* painted unpacked; only the blocks that changed are packed again */
         const size_t row = (size_t)w * 4;
         std::vector<uint8_t> px(row * h), was;
@@ -375,7 +375,7 @@ void patch(const char* key, uint8_t* p, uint32_t pitch, uint32_t w, uint32_t h, 
                 for (int i = 0; i < 4 && same; i++) same = !memcmp(&px[at + i * row], &was[at + i * row], 16);
                 if (!same) bc3_encode(&px[at], row, p + (size_t)(y / 4) * pitch + x * 4);
             }
-        return;
+        return 1;
     }
     bool kept = false;
     for (int i = 0; i < t->count; i++)          /* the crosses first, as the game drew them */
@@ -410,6 +410,7 @@ void patch(const char* key, uint8_t* p, uint32_t pitch, uint32_t w, uint32_t h, 
     }
     static int logged = 0;
     if (logged++ < 8) { printf("[icons] Xbox icons painted into %s (%d)\n", key, t->count); fflush(stdout); }
+    return 1;
 }
 
 }  // namespace
