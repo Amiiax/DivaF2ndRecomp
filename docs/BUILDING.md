@@ -132,6 +132,23 @@ When RecompLauncher starts the game it sets `RECOMPLAUNCHER_DATA`; `DivaF2nd.exe
 and a fresh `DivaF2nd.exe` and `DivaF2nd Setup.exe` (`tools\setup\Setup.cs`, built with
 the C# compiler that ships with Windows) at the top. Attach it to the GitHub release.
 
+## Vulkan renderer (optional, in progress)
+
+Direct3D 12 is the renderer to play with. A Vulkan one is being brought to the same
+level: it is what a native Linux or an Android port needs. To build both into one
+executable, in a folder of its own (`port\build-vulkan\`):
+
+```bat
+powershell -ExecutionPolicy Bypass -File tools\Get-Vulkan.ps1
+set DIVA_VULKAN=1
+build.cmd
+```
+
+`Get-Vulkan.ps1` downloads the Vulkan headers and glslang (pinned commits) into
+`ext\vulkan` and builds glslang, once. Then set `DIVA_RENDERER=vulkan` before starting
+`port\build-vulkan\MyGameRecomp.exe game\PS3_GAME\USRDIR\EBOOT.elf` to use Vulkan; without
+it that executable draws with Direct3D 12.
+
 ## Debug switches
 
 All are environment variables read by the port or the runtime:
@@ -153,6 +170,8 @@ All are environment variables read by the port or the runtime:
 | `PS3_FULLSCREEN=1` | Start in borderless fullscreen |
 | `PS3_WINDOW_SIZE=<W>x<H>` | Client size of the window (the image is scaled to it) |
 | `D3D12_VSYNC=0` | Present without waiting for the vblank |
+| `DIVA_RENDERER=vulkan` | The Vulkan renderer, in a build that has it (above) |
+| `PS3RECOMP_VK_PERF=1` | Vulkan: time, draws, passes and GPU waits per frame, every 120 frames |
 | `PS3_TITLE_STATS=1` | Frame rate, draw count and size in the title bar |
 | `PS3_MUTE=1` | Silence at the audio device (unattended runs) |
 | `PS3_WINDOW_BACKGROUND=1` | Open the window behind the others, without focus |

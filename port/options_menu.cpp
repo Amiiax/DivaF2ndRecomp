@@ -59,7 +59,7 @@ int  diva_button_icons_xbox(void);
 unsigned short cellPad_menu_buttons(void);
 void cellPad_reload_keymap(void);
 void diva_request_fps(int fps);                            /* game_hooks.cpp */
-void rsx_d3d12_set_render_height(int h);                   /* rsx_d3d12_backend.c */
+void rsx_port_set_render_height(int h);                    /* rsx_port.c */
 }
 #include "../ext/ps3recomp/libs/misc/osk_native.h"
 #define RSX_WM_SET_DISPLAY (WM_APP + 0x51)                 /* rsx_d3d12_backend.c */
@@ -734,7 +734,7 @@ static void change(int dir)
     }
     if (r.id == ID_MODE || r.id == ID_SIZE || r.id == ID_ASPECT) { apply_runtime(); apply_display(s_game); }
     if (r.id == ID_HD) hd_apply();
-    if (r.id == ID_RES) rsx_d3d12_set_render_height(_wtoi(diva_render_heights[s_opt.res]));
+    if (r.id == ID_RES) rsx_port_set_render_height(_wtoi(diva_render_heights[s_opt.res]));
     if (r.id == ID_RESTORE) {
         const std::wstring ask = backups_root() + L"\\restore.txt";
         DeleteFileW(ask.c_str());
