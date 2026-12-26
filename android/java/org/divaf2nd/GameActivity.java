@@ -21,6 +21,10 @@ public class GameActivity extends SDLActivity {
         nativeSetenv("DIVA_HOME", home.getPath());
     }
 
+    /** SDL would let the screen turn upright, over the manifest's sensorLandscape. */
+    @Override
+    public void setOrientationBis(int w, int h, boolean resizable, String hint) { }
+
     /** The game starts once per process: the next start needs a new one. */
     @Override
     protected void onDestroy() {
