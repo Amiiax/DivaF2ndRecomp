@@ -85,8 +85,8 @@ if (-not (Test-Path $conf)) { Set-Content $conf "#define AV_HAVE_BIGENDIAN 0`n#d
 Invoke-Tool powershell @('-NoProfile', '-ExecutionPolicy', 'Bypass', '-File', "$PSScriptRoot\Get-Vulkan.ps1", '-SourcesOnly')
 
 # ---------------------------------------------------------------------------
-# One compiler per 3 GB of free memory (the lifted code is big), and some of the PC left to its user.
-$free = (Get-CimInstance Win32_OperatingSystem).FreePhysicalMemory / 3MB
+# One compiler per 5 GB of free memory (the biggest file takes 4.8), and some of the PC left to its user.
+$free = (Get-CimInstance Win32_OperatingSystem).FreePhysicalMemory / 5MB
 $jobs = [string][math]::Max(1, [math]::Min([math]::Floor($free), [Environment]::ProcessorCount - 4))
 if ($env:BUILD_JOBS) { $jobs = $env:BUILD_JOBS }
 $common = @('-G', 'Ninja', '-DCMAKE_BUILD_TYPE=Release', "-DCMAKE_TOOLCHAIN_FILE=$A\ndk\build\cmake\android.toolchain.cmake", "-DANDROID_ABI=$Abi",
