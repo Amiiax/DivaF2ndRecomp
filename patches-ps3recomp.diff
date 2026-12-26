@@ -988,7 +988,7 @@ index 6f4fd64d..c44b0ea3 100644
  }
  #endif
 diff --git a/libs/input/cellPad.c b/libs/input/cellPad.c
-index ab241cfa..cbffad66 100644
+index ab241cfa..4f8d8b73 100644
 --- a/libs/input/cellPad.c
 +++ b/libs/input/cellPad.c
 @@ -20,6 +20,12 @@
@@ -1427,41 +1427,34 @@ index ab241cfa..cbffad66 100644
          if (SDL_GameControllerGetButton(gc, SDL_CONTROLLER_BUTTON_LEFTSTICK))     btns |= CELL_PAD_CTRL_L3;
          if (SDL_GameControllerGetButton(gc, SDL_CONTROLLER_BUTTON_RIGHTSTICK))    btns |= CELL_PAD_CTRL_R3;
          if (SDL_GameControllerGetButton(gc, SDL_CONTROLLER_BUTTON_START))         btns |= CELL_PAD_CTRL_START;
-@@ -777,6 +1107,33 @@ static void pad_shutdown_backend(void)
+@@ -777,6 +1107,26 @@ static void pad_shutdown_backend(void)
   * including one sampling for button-press edges. */
  #define PAD_POLL_INTERVAL_MS 4
  
 +/* A pad the port draws on a touch screen: it joins port 0 while no controller has it.
-+ * sticks: left x, y, right x, y (0-255, 128 = middle). Any thread. */
-+static volatile uint64_t s_touch = 0x808080800000ull;
-+void cellPad_touch(u16 buttons, const u8 sticks[4])
-+{
-+    uint64_t v = buttons;
-+    for (int i = 0; i < 4; i++) v |= (uint64_t)sticks[i] << (16 + 8 * i);
-+    __atomic_store_n(&s_touch, v, __ATOMIC_RELEASE);
-+}
++ * Gives the buttons held; sticks: left x, y, right x, y (0-255, 128 = middle). */
++u16 (*volatile g_pad_touch)(u8 sticks[4]) = 0;
 +/* Is a controller (not the keyboard, not the touch screen) on port 0? */
 +int cellPad_controller(void) { return s_host_state[0].connected && !s_kb_port0; }
 +
 +static void pad_add_touch(void)
 +{
-+    const uint64_t v = __atomic_load_n(&s_touch, __ATOMIC_ACQUIRE);
++    if (!g_pad_touch) return;
++    u8 at[4];
++    const u16 v = g_pad_touch(at);
 +    PadHostState* hs = &s_host_state[0];
 +    u8* const stick[4] = { &hs->analog_lx, &hs->analog_ly, &hs->analog_rx, &hs->analog_ry };
-+    if ((u16)v) hs->connected = 1;
-+    hs->buttons |= (u16)v;
++    if (v) hs->connected = 1;
++    hs->buttons |= v;
 +    if (v & CELL_PAD_CTRL_L2) hs->trigger_l2 = 255;
 +    if (v & CELL_PAD_CTRL_R2) hs->trigger_r2 = 255;
-+    for (int i = 0; i < 4; i++) {
-+        const u8 a = (u8)(v >> (16 + 8 * i));
-+        if (a != 128) *stick[i] = a;
-+    }
++    for (int i = 0; i < 4; i++) if (at[i] != 128) *stick[i] = at[i];
 +}
 +
  static unsigned long long pad_now_ms(void)
  {
  #ifdef _WIN32
-@@ -789,7 +1146,21 @@ static unsigned long long pad_now_ms(void)
+@@ -789,7 +1139,21 @@ static unsigned long long pad_now_ms(void)
  #endif
  }
  
@@ -1483,7 +1476,7 @@ index ab241cfa..cbffad66 100644
  {
      static unsigned long long s_last_ms = 0;
      unsigned long long now = pad_now_ms();
-@@ -803,14 +1174,38 @@ static void pad_poll_backend(void)
+@@ -803,14 +1167,38 @@ static void pad_poll_backend(void)
  
  #if PAD_BACKEND_XINPUT
      pad_poll_xinput();
@@ -1523,7 +1516,7 @@ index ab241cfa..cbffad66 100644
  /* ---------------------------------------------------------------------------
   * API implementations
   * -----------------------------------------------------------------------*/
-@@ -956,6 +1351,18 @@ skip_inject: ;
+@@ -956,6 +1344,18 @@ skip_inject: ;
  
      {
      PadHostState* hs = &s_host_state[port_no];
@@ -1542,7 +1535,7 @@ index ab241cfa..cbffad66 100644
      u32 setting = s_port_setting[port_no];
  
      /* Determine data length based on port settings */
-@@ -1065,6 +1472,7 @@ skip_inject: ;
+@@ -1065,6 +1465,7 @@ skip_inject: ;
       *
       *   echo 0x0008 > pad.txt    # START
       *   echo 0x4000 > pad.txt    # CROSS
@@ -1550,7 +1543,7 @@ index ab241cfa..cbffad66 100644
       *   echo 0x0040 4 > pad.txt  # DOWN for 4 reports (menus auto-repeat a
       *                            # long hold; the default is 40)
       */
-@@ -1092,7 +1500,14 @@ skip_inject: ;
+@@ -1092,7 +1493,14 @@ skip_inject: ;
            if (held_n > 0) {
                if (data->len > 0) held_n--;
                data->button[CELL_PAD_BTN_OFFSET_DIGITAL1] |= (u16)(held_mask & 0xFF);

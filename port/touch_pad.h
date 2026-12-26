@@ -13,7 +13,8 @@ struct TouchPad {
     enum : unsigned { SELECT = 0x0001, START = 0x0008, UP = 0x0010, RIGHT = 0x0020, DOWN = 0x0040, LEFT = 0x0080, L2 = 0x0100, R2 = 0x0200,
                       L1 = 0x0400, R1 = 0x0800, TRIANGLE = 0x1000, CIRCLE = 0x2000, CROSS = 0x4000, SQUARE = 0x8000 };   /* cellPad's */
     struct Small { unsigned bit; float x, y, w, h; };
-    struct Finger { int64_t id; int part; float x0, y0, x, y; };   /* part: 0/1 = left/right cross, 2/3 = left/right stick, 4+n = small button n */
+    struct Finger { int64_t id; int part; float x0, y0, x, y; double since; bool gone; };
+    /* part: 0/1 = left/right cross, 2/3 = left/right stick, 4+n = small button n. since: when it began to press what it presses */
 
     float W = 0, H = 0, k = 1;       /* k: pixels for one of the 720 lines the sizes are written in */
     std::vector<Finger> fingers;
@@ -21,6 +22,7 @@ struct TouchPad {
     static constexpr float R = 62, D = 100;                        /* a button of a cross, and how far it is from the middle */
     static constexpr float REACH = 190;                            /* a finger this near a cross is on it */
     static constexpr float THROW = 60;                             /* a stick is pushed fully this far */
+    double keep = 50;                                              /* ms: a shorter press lasts this long, or a game at 20-30 fps would miss it */
 
     void size(float w, float h) { if (w != W || h != H) { W = w; H = h; k = h / 720; fingers.clear(); } }
     float cx(int side) const { return side ? W - 210 * k : 210 * k; }
@@ -39,18 +41,38 @@ struct TouchPad {
         return side ? (dy > 0 ? CROSS : TRIANGLE) : (dy > 0 ? DOWN : UP);
     }
 
-    void down(int64_t id, float x, float y)
+    bool pushed(const Finger& f) const { return hypotf(f.x - f.x0, f.y - f.y0) > THROW * k / 2; }
+
+    /* now: ms */
+    void down(int64_t id, float x, float y, double now)
     {
-        up(id);
+        up(id, now);
         int part = x < W / 2 ? 2 : 3;
         for (int s = 0; s < 2; s++) if (hypotf(x - cx(s), y - cy()) < REACH * k) part = s;
         const auto b = small();
         for (int i = 0; i < (int)b.size(); i++)
             if (x >= b[i].x - 6 * k && x < b[i].x + b[i].w + 6 * k && y >= b[i].y - 6 * k && y < b[i].y + b[i].h + 6 * k) part = 4 + i;
-        fingers.push_back({ id, part, x, y, x, y });
+        fingers.push_back({ id, part, x, y, x, y, now, false });
     }
-    void move(int64_t id, float x, float y) { for (Finger& f : fingers) if (f.id == id) { f.x = x; f.y = y; } }
-    void up(int64_t id) { std::erase_if(fingers, [id](const Finger& f) { return f.id == id; }); }
+    void move(int64_t id, float x, float y, double now)
+    {
+        for (Finger& f : fingers) {
+            if (f.id != id || f.gone) continue;
+            const Finger was = f;
+            f.x = x; f.y = y;
+            if (f.part < 2 ? cross(f.part, x, y) != cross(f.part, was.x, was.y) : f.part < 4 && pushed(f) && !pushed(was)) f.since = now;
+        }
+    }
+    void up(int64_t id, double now)
+    {
+        for (Finger& f : fingers) if (f.id == id) f.gone = true;
+        forget(now);
+    }
+    /* Before reading the pad: the fingers that left and have been seen. */
+    void forget(double now)
+    {
+        std::erase_if(fingers, [&](const Finger& f) { return f.gone && (now - f.since >= keep || ((f.part == 2 || f.part == 3) && !pushed(f))); });
+    }
 
     unsigned buttons() const
     {

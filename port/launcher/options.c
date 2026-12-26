@@ -7,6 +7,12 @@ const int diva_window_size_count = (int)(sizeof diva_window_sizes / sizeof *diva
 const wchar_t *const diva_render_heights[] = { L"720", L"1080", L"1440", L"2160" };
 const int diva_render_height_count = 4;
 
+#ifdef __ANDROID__
+enum { DEFAULT_RES = 0, DEFAULT_ANISO = 0 };   /* a phone: the game's own 720p, as light as it gets */
+#else
+enum { DEFAULT_RES = 1, DEFAULT_ANISO = 4 };
+#endif
+
 void diva_options_load(const wchar_t *ini, DivaOptions *o)
 {
     wchar_t v[32];
@@ -25,11 +31,11 @@ void diva_options_load(const wchar_t *ini, DivaOptions *o)
     if (o->volume < 0) o->volume = 0;
     if (o->volume > 100) o->volume = 100;
     o->mute_bg = GetPrivateProfileIntW(L"Options", L"MuteInBackground", 0, ini) != 0;
-    o->res = (int)GetPrivateProfileIntW(L"Options", L"RenderResolution", 1, ini);
-    if (o->res < 0 || o->res >= diva_render_height_count) o->res = 1;
+    o->res = (int)GetPrivateProfileIntW(L"Options", L"RenderResolution", DEFAULT_RES, ini);
+    if (o->res < 0 || o->res >= diva_render_height_count) o->res = DEFAULT_RES;
     o->hd_textures = GetPrivateProfileIntW(L"Options", L"HdTextures", 1, ini) != 0;
-    o->aniso = (int)GetPrivateProfileIntW(L"Options", L"Anisotropy", 4, ini);
-    if (o->aniso < 0 || o->aniso > 4) o->aniso = 4;
+    o->aniso = (int)GetPrivateProfileIntW(L"Options", L"Anisotropy", DEFAULT_ANISO, ini);
+    if (o->aniso < 0 || o->aniso > 4) o->aniso = DEFAULT_ANISO;
     o->stretch = GetPrivateProfileIntW(L"Options", L"Stretch", 0, ini) != 0;
     o->skip_logos = GetPrivateProfileIntW(L"Options", L"SkipLogos", 0, ini) != 0;
     o->live_cheer = GetPrivateProfileIntW(L"Options", L"LiveCheer", 1, ini) != 0;

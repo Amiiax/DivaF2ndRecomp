@@ -1498,6 +1498,9 @@ static void pad_input(double t)
 static DWORD WINAPI menu_thread(LPVOID)
 {
     host_open();
+#ifdef __ANDROID__
+    touch_init();
+#endif
     s_menu_ready = true;
     double hd_at = 0, fps_at = 0;
     while (host_pump()) {
