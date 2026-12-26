@@ -556,6 +556,14 @@ static void build_model(void)
     mods.rows.push_back({ L"Open the Edits folder", R_ACTION, nullptr, {}, 0, 0,
                           L"Put .divaedit files there to get them in Edit Mode; yours are in \"my edits\"", false, ID_EDITSDIR });
     s_tabs.push_back(mods);
+#ifdef __ANDROID__                       /* no window, no folder to open; the background always pauses */
+    for (Tab& t : s_tabs)
+        std::erase_if(t.rows, [](const Row& r) {
+            static const int out[] = { ID_MODE, ID_SIZE, ID_HD, ID_HDMAKE, ID_PAUSE, ID_MUTE, ID_SHOTSDIR, ID_PHOTOSDIR, ID_BACKUPSDIR,
+                                       ID_MODSDIR, ID_DLCDIR, ID_EDITSDIR };
+            return std::find(std::begin(out), std::end(out), r.id) != std::end(out);
+        });
+#endif
 }
 
 static std::wstring row_value(const Row& r)
@@ -1537,7 +1545,7 @@ static DWORD WINAPI menu_thread(LPVOID)
 
         /* Paused only with the window in the background (option). The menu
          * itself does not pause: volume and other changes are heard live. */
-        g_ps3_paused = s_opt.pause_bg && !hidden_run() && !game_focused();
+        g_ps3_paused = (s_opt.pause_bg || kPhone) && !hidden_run() && !game_focused();
         diva_button_icons_tick();
 
         /* FPS counter: top-left of the game, refreshed twice a second. */

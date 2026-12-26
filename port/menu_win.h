@@ -83,6 +83,7 @@ static bool game_area(int* w, int* h)
 
 static bool game_fullscreen(void) { return (GetWindowLongPtrW(s_game, GWL_STYLE) & WS_POPUP) != 0; }
 
+static const bool kPhone = false;
 static bool game_focused(void)
 {
     HWND fg = GetForegroundWindow();

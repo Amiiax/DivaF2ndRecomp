@@ -77,7 +77,13 @@ static UINT key_place(int vk)
 
 static bool game_area(int* w, int* h) { return rsx_vulkan_window_state(w, h) && *w > 0 && *h > 0; }
 static bool game_fullscreen(void) { int w, h; return rsx_vulkan_window_state(&w, &h) == 2; }
+#ifdef __ANDROID__
+static const bool kPhone = true;
+static bool game_focused(void) { int w, h; return game_area(&w, &h); }   /* the game is what the screen shows */
+#else
+static const bool kPhone = false;
 static bool game_focused(void) { return SDL_GetKeyboardFocus() != nullptr; }
+#endif
 static bool enter_held(void) { const Uint8* k = SDL_GetKeyboardState(nullptr); return k[SDL_SCANCODE_RETURN] || k[SDL_SCANCODE_ESCAPE]; }
 static bool menu_focus(bool) { return true; }
 static void track_window_pos(double) {}   /* the desktop places the windows */
