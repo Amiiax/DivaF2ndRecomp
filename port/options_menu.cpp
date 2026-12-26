@@ -764,6 +764,10 @@ static void draw_glyph(Graphics& g, int kind, float cx, float cy, float r, float
     }
 }
 
+#ifdef __ANDROID__
+#include "touch.h"
+#endif
+
 static void slant(GraphicsPath& p, float x, float y, float w, float h)
 {
     const float o = h * 0.2126f / 2;       /* skewX(-12deg) */
@@ -1558,6 +1562,10 @@ static DWORD WINAPI menu_thread(LPVOID)
             if (fw) layer_show(s_fps_layer, (int)(12 * k), (int)(12 * k));
             fps_at = t + 500;
         } else layer_move(s_fps_layer, (int)(12 * k), (int)(12 * k));
+
+#ifdef __ANDROID__
+        touch_draw(visible && !s_open, W, H, t);
+#endif
 
         /* HD textures badge: while the tool runs, and 6 s after it ends. */
         const HdJob j = hd_job();

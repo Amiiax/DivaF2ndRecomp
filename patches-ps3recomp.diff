@@ -988,7 +988,7 @@ index 6f4fd64d..c44b0ea3 100644
  }
  #endif
 diff --git a/libs/input/cellPad.c b/libs/input/cellPad.c
-index ab241cfa..010aa0b3 100644
+index ab241cfa..cbffad66 100644
 --- a/libs/input/cellPad.c
 +++ b/libs/input/cellPad.c
 @@ -20,6 +20,12 @@
@@ -1393,18 +1393,23 @@ index ab241cfa..010aa0b3 100644
  static void pad_init_backend(void)
  {
      /* XInput needs no explicit init, only the run-time load of the DLL */
-@@ -508,6 +818,18 @@ static void pad_shutdown_backend(void)
+@@ -508,6 +818,23 @@ static void pad_shutdown_backend(void)
  
  #if PAD_BACKEND_SDL2
  
-+/* Xbox pads among them (the port's "Button icons: Auto" option). */
++/* Pads with Xbox letters among them (the port's "Button icons: Auto" option):
++ * all but Sony's and Nintendo's, a make SDL does not know has those letters. */
 +int cellPad_xinput_pads(void)
 +{
 +    int n = 0;
 +    for (int i = 0; i < PAD_MAX_HOST_PORTS; i++) {
 +        SDL_GameController* gc = s_sdl_controllers[i];
-+        const SDL_GameControllerType t = gc ? SDL_GameControllerGetType(gc) : SDL_CONTROLLER_TYPE_UNKNOWN;
-+        n += t == SDL_CONTROLLER_TYPE_XBOX360 || t == SDL_CONTROLLER_TYPE_XBOXONE;
++        if (!gc) continue;
++        switch ((int)SDL_GameControllerGetType(gc)) {
++        case 3: case 4: case 7:                  /* PS3, PS4, PS5 */
++        case 5: case 11: case 12: case 13: break;   /* Switch Pro, Joy-Cons (numbers: older SDL2 headers lack some names) */
++        default: n++;
++        }
 +    }
 +    return n;
 +}
@@ -1412,7 +1417,7 @@ index ab241cfa..010aa0b3 100644
  static u8 pad_sdl_axis_to_u8(int raw)
  {
      /* SDL axis: -32768..32767 -> 0..255 with center at 128 */
-@@ -664,6 +986,9 @@ static void pad_poll_sdl2(void)
+@@ -664,6 +991,9 @@ static void pad_poll_sdl2(void)
  
          u16 btns = 0;
          if (SDL_GameControllerGetButton(gc, SDL_CONTROLLER_BUTTON_BACK))          btns |= CELL_PAD_CTRL_SELECT;
@@ -1422,7 +1427,41 @@ index ab241cfa..010aa0b3 100644
          if (SDL_GameControllerGetButton(gc, SDL_CONTROLLER_BUTTON_LEFTSTICK))     btns |= CELL_PAD_CTRL_L3;
          if (SDL_GameControllerGetButton(gc, SDL_CONTROLLER_BUTTON_RIGHTSTICK))    btns |= CELL_PAD_CTRL_R3;
          if (SDL_GameControllerGetButton(gc, SDL_CONTROLLER_BUTTON_START))         btns |= CELL_PAD_CTRL_START;
-@@ -789,7 +1114,21 @@ static unsigned long long pad_now_ms(void)
+@@ -777,6 +1107,33 @@ static void pad_shutdown_backend(void)
+  * including one sampling for button-press edges. */
+ #define PAD_POLL_INTERVAL_MS 4
+ 
++/* A pad the port draws on a touch screen: it joins port 0 while no controller has it.
++ * sticks: left x, y, right x, y (0-255, 128 = middle). Any thread. */
++static volatile uint64_t s_touch = 0x808080800000ull;
++void cellPad_touch(u16 buttons, const u8 sticks[4])
++{
++    uint64_t v = buttons;
++    for (int i = 0; i < 4; i++) v |= (uint64_t)sticks[i] << (16 + 8 * i);
++    __atomic_store_n(&s_touch, v, __ATOMIC_RELEASE);
++}
++/* Is a controller (not the keyboard, not the touch screen) on port 0? */
++int cellPad_controller(void) { return s_host_state[0].connected && !s_kb_port0; }
++
++static void pad_add_touch(void)
++{
++    const uint64_t v = __atomic_load_n(&s_touch, __ATOMIC_ACQUIRE);
++    PadHostState* hs = &s_host_state[0];
++    u8* const stick[4] = { &hs->analog_lx, &hs->analog_ly, &hs->analog_rx, &hs->analog_ry };
++    if ((u16)v) hs->connected = 1;
++    hs->buttons |= (u16)v;
++    if (v & CELL_PAD_CTRL_L2) hs->trigger_l2 = 255;
++    if (v & CELL_PAD_CTRL_R2) hs->trigger_r2 = 255;
++    for (int i = 0; i < 4; i++) {
++        const u8 a = (u8)(v >> (16 + 8 * i));
++        if (a != 128) *stick[i] = a;
++    }
++}
++
+ static unsigned long long pad_now_ms(void)
+ {
+ #ifdef _WIN32
+@@ -789,7 +1146,21 @@ static unsigned long long pad_now_ms(void)
  #endif
  }
  
@@ -1444,7 +1483,7 @@ index ab241cfa..010aa0b3 100644
  {
      static unsigned long long s_last_ms = 0;
      unsigned long long now = pad_now_ms();
-@@ -803,14 +1142,38 @@ static void pad_poll_backend(void)
+@@ -803,14 +1174,38 @@ static void pad_poll_backend(void)
  
  #if PAD_BACKEND_XINPUT
      pad_poll_xinput();
@@ -1454,7 +1493,7 @@ index ab241cfa..010aa0b3 100644
  #endif
 -    if (!s_host_state[0].connected) pad_poll_keyboard();
 +    s_kb_port0 = !s_host_state[0].connected;
-+    if (s_kb_port0) pad_poll_keyboard();
++    if (s_kb_port0) { pad_poll_keyboard(); pad_add_touch(); }
      pad_track_assign();
      pad_unlock();
  }
@@ -1484,7 +1523,7 @@ index ab241cfa..010aa0b3 100644
  /* ---------------------------------------------------------------------------
   * API implementations
   * -----------------------------------------------------------------------*/
-@@ -956,6 +1319,18 @@ skip_inject: ;
+@@ -956,6 +1351,18 @@ skip_inject: ;
  
      {
      PadHostState* hs = &s_host_state[port_no];
@@ -1503,7 +1542,7 @@ index ab241cfa..010aa0b3 100644
      u32 setting = s_port_setting[port_no];
  
      /* Determine data length based on port settings */
-@@ -1065,6 +1440,7 @@ skip_inject: ;
+@@ -1065,6 +1472,7 @@ skip_inject: ;
       *
       *   echo 0x0008 > pad.txt    # START
       *   echo 0x4000 > pad.txt    # CROSS
@@ -1511,7 +1550,7 @@ index ab241cfa..010aa0b3 100644
       *   echo 0x0040 4 > pad.txt  # DOWN for 4 reports (menus auto-repeat a
       *                            # long hold; the default is 40)
       */
-@@ -1092,7 +1468,14 @@ skip_inject: ;
+@@ -1092,7 +1500,14 @@ skip_inject: ;
            if (held_n > 0) {
                if (data->len > 0) held_n--;
                data->button[CELL_PAD_BTN_OFFSET_DIGITAL1] |= (u16)(held_mask & 0xFF);
@@ -7909,7 +7948,7 @@ index 00000000..53180b31
 +}
 diff --git a/libs/video/rsx_port.h b/libs/video/rsx_port.h
 new file mode 100644
-index 00000000..8962f69c
+index 00000000..9038a5f9
 --- /dev/null
 +++ b/libs/video/rsx_port.h
 @@ -0,0 +1,102 @@
@@ -7966,7 +8005,7 @@ index 00000000..8962f69c
 +int  rsx_port_guest_read_size(u32* w, u32* h);   /* 0 = off */
 +
 +/* The Vulkan renderer's SDL window (not on Windows), from any thread.
-+ * overlay: a picture of the port's (0 = its menu, 1 and 2 = small ones under
++ * overlay: a picture of the port's (0 = its menu, 1 to 5 = small ones under
 + * it) at x, y in the window: premultiplied BGRA, `pitch` bytes a row, copied;
 + * NULL hides it. set_display: fullscreen, or windowed at w x h.
 + * window_state: 0 = no window, 1 = windowed, 2 = fullscreen, and the size
@@ -8191,7 +8230,7 @@ index 113553a8..b7ea58ae 100644
                  }
                  handled = 0;
 diff --git a/libs/video/rsx_vulkan_backend.c b/libs/video/rsx_vulkan_backend.c
-index 6f325854..132c5986 100644
+index 6f325854..1230dd75 100644
 --- a/libs/video/rsx_vulkan_backend.c
 +++ b/libs/video/rsx_vulkan_backend.c
 @@ -59,8 +59,10 @@
@@ -8685,7 +8724,7 @@ index 6f325854..132c5986 100644
 + * -------------------------------------------------------------------------*/
 +#define VK_PT_SHOW_SLOTS 3   /* command buffers of the present thread's window presents (below) */
 +#ifndef _WIN32
-+#define VK_OV_COUNT 3
++#define VK_OV_COUNT 6
 +#define VK_OV_SLOTS (VK_PRESENT_SLOTS + VK_PT_SHOW_SLOTS)   /* command buffers that may be in flight */
 +typedef struct {
 +    u8*  px; size_t cap; u32 w, h; int x, y, shown, dirty;   /* s_ov_mu */

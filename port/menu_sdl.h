@@ -30,8 +30,8 @@ struct Layer {
     bool shown = false;
     std::vector<uint32_t> px;
 };
-static Layer s_menu_layer, s_fps_layer, s_hd_layer;
-static int layer_number(const Layer& L) { return &L == &s_menu_layer ? 0 : &L == &s_fps_layer ? 1 : 2; }
+static Layer s_layers[6], &s_menu_layer = s_layers[0], &s_fps_layer = s_layers[1], &s_hd_layer = s_layers[2];   /* 3 to 5: touch.h */
+static int layer_number(const Layer& L) { return (int)(&L - s_layers); }
 
 static bool layer_size(Layer& L, int w, int h)
 {
@@ -128,11 +128,18 @@ static void post_text(const char* utf8)   /* in UTF-16 units, as the game counts
     }
 }
 
+#ifdef __ANDROID__
+static int touch_event(const SDL_Event& e, bool open);   /* touch.h; 0: not a finger's */
+#endif
+
 /* On the thread that pumps SDL's events. Non-zero: the menu took it. */
 static int host_event(const void* ev)
 {
     const SDL_Event& e = *(const SDL_Event*)ev;
     const bool open = s_menu_layer.shown;
+#ifdef __ANDROID__
+    if (touch_event(e, open)) return 1;
+#endif
     switch (e.type) {
     case SDL_KEYDOWN:
         if (open && (e.key.keysym.mod & KMOD_CTRL) && e.key.keysym.sym == SDLK_v) {
@@ -152,7 +159,14 @@ static int host_event(const void* ev)
     return 0;
 }
 
-static void host_hook(void) { g_rsx_event_hook = host_event; }
+static void host_hook(void)
+{
+#ifdef __ANDROID__
+    SDL_SetHint(SDL_HINT_ANDROID_TRAP_BACK_BUTTON, "1");      /* Back is a key: touch.h */
+    SDL_SetHint(SDL_HINT_ACCELEROMETER_AS_JOYSTICK, "0");
+#endif
+    g_rsx_event_hook = host_event;
+}
 
 static void host_open(void) { int w, h; while (!rsx_vulkan_window_state(&w, &h)) Sleep(100); }
 
