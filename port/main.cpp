@@ -148,6 +148,7 @@ static bool use_vulkan(void)
 #  define rsx_backend_pump    (use_vulkan() ? rsx_vulkan_backend_pump_messages : rsx_d3d12_backend_pump_messages)
 #  define RSX_BACKEND_NAME    (use_vulkan() ? "Vulkan" : "D3D12")
 #  else
+static constexpr bool use_vulkan(void) { return false; }
 #  define rsx_backend_init    rsx_d3d12_backend_init
 #  define rsx_backend_present rsx_d3d12_backend_present
 #  define rsx_backend_pump    rsx_d3d12_backend_pump_messages
@@ -184,6 +185,7 @@ static void diva_fs_redirect(const char* guest, char* host, size_t cap)
 extern "C" int  rsx_metal_backend_init(uint32_t w, uint32_t h, const char* title);
 extern "C" void rsx_metal_backend_present(void);
 extern "C" int  rsx_metal_backend_pump_messages(void);
+static constexpr bool use_vulkan(void) { return false; }
 #  define rsx_backend_init    rsx_metal_backend_init
 #  define rsx_backend_present rsx_metal_backend_present
 #  define rsx_backend_pump    rsx_metal_backend_pump_messages
@@ -192,6 +194,7 @@ extern "C" int  rsx_metal_backend_pump_messages(void);
 extern "C" int  rsx_vulkan_backend_init(uint32_t w, uint32_t h, const char* title);
 extern "C" void rsx_vulkan_backend_present(void);
 extern "C" int  rsx_vulkan_backend_pump_messages(void);
+static constexpr bool use_vulkan(void) { return true; }
 #  define rsx_backend_init    rsx_vulkan_backend_init
 #  define rsx_backend_present rsx_vulkan_backend_present
 #  define rsx_backend_pump    rsx_vulkan_backend_pump_messages
@@ -200,6 +203,7 @@ extern "C" int  rsx_vulkan_backend_pump_messages(void);
 extern "C" int  rsx_null_backend_init(uint32_t w, uint32_t h, const char* title);
 extern "C" void rsx_null_backend_present(void);
 extern "C" int  rsx_null_backend_pump_messages(void);
+static constexpr bool use_vulkan(void) { return false; }
 #  define rsx_backend_init    rsx_null_backend_init
 #  define rsx_backend_present rsx_null_backend_present
 #  define rsx_backend_pump    rsx_null_backend_pump_messages
@@ -406,6 +410,7 @@ static DWORD WINAPI frame_clock(LPVOID)
             if (fc != last_flip) {
                 present_guest_frame();
                 last_flip = fc;
+                if (use_vulkan()) cellGcm_take_flip_pending();   /* shown: not once more before the next drain */
             } else if (fc == 0) {
                 rsx_backend_present();
             }
