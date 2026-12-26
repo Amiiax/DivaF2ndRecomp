@@ -1041,7 +1041,11 @@ static void draw_text(int W, int H, double t)
     g.SetTextRenderingHint(TextRenderingHintAntiAliasGridFit);
     const double e = ease_out((t - s_anim_t0) / 280.0);
     const float a = (float)(s_closing ? 1 - e : e);
+#ifdef __ANDROID__
+    const float k = std::min(H / 480.0f, W / 800.0f);   /* letters as large as a fingertip */
+#else
     const float k = std::min(H / 720.0f, W / 800.0f);
+#endif
     const float w = 700 * k, h = 430 * k, x = (W - w) / 2, y = (H - h) / 2 + (1 - a) * 30 * k;
     s_hits.clear();
     s_panel_rect = RectF(x, y, w, h);
