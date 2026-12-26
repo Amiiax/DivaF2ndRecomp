@@ -10,6 +10,7 @@ if (-not (Test-Path "$Root\toolchain\path.txt")) { throw 'The build tools are mi
 $env:PATH = (Get-Content "$Root\toolchain\path.txt" -Raw).Trim() + ";$Root\ext\python;$env:PATH"
 
 function Invoke-Tool { param([string] $Exe, [string[]] $Arguments)
+    $ErrorActionPreference = 'Continue'   # a warning on stderr is not a failure, even redirected
     & $Exe @Arguments
     if ($LASTEXITCODE) { throw "$Exe failed (exit code $LASTEXITCODE)" } }
 function Get-Commit { param([string] $Repo, [string] $Commit, [string] $Dir)
