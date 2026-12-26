@@ -154,6 +154,8 @@ powershell -ExecutionPolicy Bypass -File tools\Make-SteamDeck.ps1
 
 It writes `out\DivaF2nd-SteamDeck` (add `-Saves` to take your saves along): copy it to the Deck and follow the `README-SteamDeck.txt` inside. The folder holds your own game files: do not share it.
 
+With `-Native` it makes the Linux version instead (`out\DivaF2nd-Linux`), which needs no Proton: it builds it first, about 20 minutes the first time.
+
 **This has not been tried on a real Steam Deck yet.** If you try it, please open an issue with what happened and the `run.log` and `run.err` files.
 
 <br>

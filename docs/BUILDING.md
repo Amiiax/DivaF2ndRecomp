@@ -168,24 +168,16 @@ or on another PC, then copy the folder. Linux from 2022 on is needed (glibc 2.34
 The game there draws with Vulkan, sounds and takes controllers through SDL2, and draws its F1
 menu with Cairo and Pango (`port/menu_sdl.h`, `port/gfx.h`, `port/gfx_cairo.h`). HD textures are not available.
 
-The same executable can be built from Windows, once `Setup.ps1` and `Get-Vulkan.ps1` have run,
-with the folders of `toolchain\path.txt` first on `PATH`, at the repository root:
+The same executable can be built from Windows, from a game already built for this PC:
 
 ```bat
-ext\python\python tools\linux_sysroot.py
-set R=%CD:\=/%
-set X=-G Ninja -DCMAKE_BUILD_TYPE=Release "-DCMAKE_TOOLCHAIN_FILE=%R%/port/cmake/linux-cross.cmake"
-set V=%R%/ext/vulkan
-cmake -S ext/vulkan/glslang -B ext/vulkan/glslang-build-linux %X% "-DCMAKE_INSTALL_PREFIX=%V%/glslang-install-linux" -DENABLE_OPT=ON -DENABLE_GLSLANG_BINARIES=OFF -DGLSLANG_TESTS=OFF -DBUILD_SHARED_LIBS=OFF
-cmake --build ext/vulkan/glslang-build-linux
-cmake --install ext/vulkan/glslang-build-linux
-cmake -S port -B port/build-linux %X% "-DPython3_EXECUTABLE=%R%/ext/python/python.exe" "-Dglslang_DIR=%V%/glslang-install-linux/lib/cmake/glslang" "-DCMAKE_FIND_ROOT_PATH=%V%/glslang-install-linux;%R%/ext/linux-sysroot"
-cmake --build port/build-linux --target MyGameRecomp -j 2
+powershell -ExecutionPolicy Bypass -File tools\Make-SteamDeck.ps1 -Native
 ```
 
-`linux_sysroot.py` downloads the development files of Debian 12 (440 MB, checked by their
-SHA-256) into `ext/linux-sysroot`. Some files of the game need 2.7 GB of memory each, hence
-two jobs. For the movies, put FFmpeg's Linux libraries next to the executable.
+It makes `out\DivaF2nd-Linux`, a folder to copy to a Steam Deck or a Linux PC, with the game's files in
+it (`README-SteamDeck.txt` there says how to start it). The tools it downloads, checked by their
+SHA-256, are private to `ext\`: Debian 12's development files (`tools\linux_sysroot.py`, 440 MB) and
+FFmpeg's Linux libraries.
 
 ## Android (experimental)
 
