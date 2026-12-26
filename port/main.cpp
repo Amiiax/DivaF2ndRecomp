@@ -52,6 +52,10 @@
 #include <locale.h>
 #include "guest_arena.h"   /* the 4 GB aligned guest arena, see alloc_guest_vm */
 #endif
+#ifdef __ANDROID__
+#include <SDL2/SDL.h>        /* its SDL_main.h renames main: the activity calls it */
+#include <unistd.h>
+#endif
 
 #if defined(__APPLE__)
 #include <CoreFoundation/CoreFoundation.h>   /* the main thread's run loop, see run_guest */
@@ -624,6 +628,18 @@ static int run_guest(uint32_t entry, uint32_t stack_top)
     pthread_join(th, nullptr);
     return g.rc;
 }
+#elif defined(__ANDROID__)
+/* main runs on a Java thread, whose stack is 1 MB: the guest gets one like its other threads'. */
+static int run_guest(uint32_t entry, uint32_t stack_top)
+{
+    static uint32_t g[2] = { entry, stack_top };
+    HANDLE t = CreateThread(NULL, 256u * 1024 * 1024, [](LPVOID) -> DWORD { return (DWORD)ppu_run(g[0], g[1]); }, NULL, 0, NULL);
+    if (!t) { fprintf(stderr, "[boot] could not start the guest thread\n"); return -1; }
+    WaitForSingleObject(t, INFINITE);
+    DWORD rc = 0;
+    GetExitCodeThread(t, &rc);
+    return (int)rc;
+}
 #else
 static int run_guest(uint32_t entry, uint32_t stack_top) { return ppu_run(entry, stack_top); }
 #endif
@@ -670,6 +686,20 @@ static void vulkan_defaults(void)
 
 int main(int argc, char** argv)
 {
+#ifdef __ANDROID__
+    std::error_code made;
+    std::filesystem::create_directories(os_exe_dir(), made);   /* paths go through it: <there>/../.. */
+    /* The system drops what is printed: it goes to a file beside the settings. */
+    if (freopen((os_home() + "/run.log").c_str(), "w", stdout)) { setvbuf(stdout, nullptr, _IOLBF, 4096); dup2(fileno(stdout), 2); }
+    /* For tests: an app has no command line, so variables come from env.txt, one NAME=VALUE a line. */
+    if (FILE* f = fopen((os_home() + "/env.txt").c_str(), "r")) {
+        for (char l[512]; fgets(l, sizeof l, f);) {
+            l[strcspn(l, "\r\n")] = 0;
+            if (char* v = strchr(l, '=')) { *v = 0; setenv(l, v + 1, 1); }
+        }
+        fclose(f);
+    }
+#endif
     /* tools/Prepare.ps1: compile the shaders tools/extract_shaders.py wrote into the cache. */
 #ifndef _WIN32
     /* The game's folder is the working directory, as DivaF2nd.exe does it; no
@@ -733,6 +763,10 @@ int main(int argc, char** argv)
     uint32_t entry = ppu_load_elf(argv[1]);
     if (!entry) {
         fprintf(stderr, "ERROR: could not load %s\n", argv[1]);
+#ifdef __ANDROID__
+        SDL_ShowSimpleMessageBox(SDL_MESSAGEBOX_ERROR, "DIVA F 2nd", ("The game's files are not on this device yet. Connect it to the PC "
+            "and run tools\\Make-Android.ps1 -Install, or copy the folder \"game\" of the PC version to:\n\n" + os_home()).c_str(), nullptr);
+#endif
         return 1;
     }
 

@@ -196,7 +196,13 @@ else()
     message(STATUS "Lifted libsre:   none (SPURS LFQueue stays HLE)")
 endif()
 
-add_executable(${PROJECT_NAME}
+# On Android an activity loads the game: a library, not a program.
+if(ANDROID)
+    add_library(${PROJECT_NAME} SHARED)
+else()
+    add_executable(${PROJECT_NAME})
+endif()
+target_sources(${PROJECT_NAME} PRIVATE
     main.cpp
     stubs.cpp
     port_extension.cpp
@@ -250,6 +256,10 @@ target_compile_definitions(ps3recomp_runtime PRIVATE PS3RECOMP_NATIVE_OSK_PORT=1
 if(WIN32)
     target_link_libraries(${PROJECT_NAME} PRIVATE imm32)
     target_link_libraries(${PROJECT_NAME} PRIVATE gdiplus)
+elseif(ANDROID)
+    target_sources(${PROJECT_NAME} PRIVATE os_posix.cpp)     # the menu is drawn by android/java/org/divaf2nd/Draw.java
+    find_package(SDL2 REQUIRED CONFIG)
+    target_link_libraries(${PROJECT_NAME} PRIVATE SDL2::SDL2)
 else()
     target_sources(${PROJECT_NAME} PRIVATE os_posix.cpp)
     # What the menu is drawn with; no pkg-config, so that a cross build finds them too.

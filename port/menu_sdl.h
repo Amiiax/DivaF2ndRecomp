@@ -7,7 +7,7 @@
 #include <spawn.h>
 #include <unistd.h>
 #include "../ext/ps3recomp/libs/video/rsx_port.h"
-#include "gfx_cairo.h"
+#include "gfx.h"
 
 typedef uintptr_t WPARAM;
 typedef intptr_t  LPARAM;

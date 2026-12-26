@@ -1,13 +1,22 @@
 /* What os.h promises, off Windows. */
 #include "os.h"
+#ifdef __ANDROID__
+#include <SDL2/SDL_system.h>
+#endif
 
 namespace fs = std::filesystem;
 
 std::string os_exe_dir()
 {
+#ifdef __ANDROID__
+    /* The app's folder a PC sees (Android/data/<app>/files), laid out like the PC version's. */
+    const char* d = SDL_AndroidGetExternalStoragePath();
+    return std::string(d ? d : ".") + "/port/build";
+#else
     std::error_code ec;
     const fs::path p = fs::read_symlink("/proc/self/exe", ec);
     return ec ? "." : p.parent_path().string();
+#endif
 }
 
 std::vector<std::pair<std::string, bool>> os_list(const std::string& dir)

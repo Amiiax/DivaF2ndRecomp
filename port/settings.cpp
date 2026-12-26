@@ -98,6 +98,9 @@ void settings_init()
     set_default("PS3_VERBOSE", "0");
     set_default("PS3_VFS_ROOT", home + "/game");
     set_default("PS3RECOMP_VK_WINDOW", "1");
+#ifdef __ANDROID__
+    set_default("PS3_FULLSCREEN", "1");
+#endif
 #endif
     diva_options_load(g_settings_ini, &g_opt);
     if (const char* kp = getenv("PAD_KEYMAP_FILE"); !kp || !*kp) _putenv_s("PAD_KEYMAP_FILE", (os_exe_dir() + SEP ".." SEP ".." SEP "keys.ini").c_str());   /* cellPad reads it */

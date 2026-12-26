@@ -166,7 +166,7 @@ install the firmware: answer Yes. Compile jobs are counted as on Windows (sectio
 or on another PC, then copy the folder. Linux from 2022 on is needed (glibc 2.34).
 
 The game there draws with Vulkan, sounds and takes controllers through SDL2, and draws its F1
-menu with Cairo and Pango (`port/menu_sdl.h`, `port/gfx_cairo.h`). HD textures are not available.
+menu with Cairo and Pango (`port/menu_sdl.h`, `port/gfx.h`, `port/gfx_cairo.h`). HD textures are not available.
 
 The same executable can be built from Windows, once `Setup.ps1` and `Get-Vulkan.ps1` have run,
 with the folders of `toolchain\path.txt` first on `PATH`, at the repository root:

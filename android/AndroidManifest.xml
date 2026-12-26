@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- tools\Make-Android.ps1 gives the version, the icon and the SDK numbers. -->
+<manifest xmlns:android="http://schemas.android.com/apk/res/android" package="org.divaf2nd">
+    <uses-feature android:name="android.hardware.vulkan.version" android:version="0x401000" android:required="true" />
+    <uses-feature android:name="android.hardware.touchscreen" android:required="false" />
+    <uses-feature android:name="android.hardware.gamepad" android:required="false" />
+    <uses-feature android:name="android.hardware.usb.host" android:required="false" />
+    <uses-permission android:name="android.permission.VIBRATE" />
+    <!-- hasFragileUserData: removing the app asks whether to keep the game's files and the saves. -->
+    <application android:label="DIVA F 2nd" android:icon="@mipmap/icon" android:appCategory="game" android:allowBackup="false"
+        android:hasFragileUserData="true" android:theme="@android:style/Theme.DeviceDefault.NoActionBar.Fullscreen">
+        <activity android:name=".GameActivity" android:exported="true" android:launchMode="singleInstance" android:alwaysRetainTaskState="true"
+            android:screenOrientation="sensorLandscape" android:preferMinimalPostProcessing="true"
+            android:configChanges="layoutDirection|locale|orientation|uiMode|screenLayout|screenSize|smallestScreenSize|keyboard|keyboardHidden|navigation">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN" />
+                <category android:name="android.intent.category.LAUNCHER" />
+            </intent-filter>
+        </activity>
+    </application>
+</manifest>
