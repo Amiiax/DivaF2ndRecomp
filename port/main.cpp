@@ -711,6 +711,11 @@ int main(int argc, char** argv)
     static char* const alone[] = { argv[0], eboot, nullptr };
     if (argc < 2) { argv = (char**)alone; argc = 2; }
 #endif
+    /* As on the PS3, a new thread of higher priority runs until it waits before
+     * its creator goes on. The game's sound counts on it: its thread writes the
+     * key the creator registers next. Late, it left the whole session without
+     * sound and every song standing still at its start. */
+    if (!getenv("PS3_PRIO_START")) _putenv_s("PS3_PRIO_START", "1");
     if (use_vulkan()) vulkan_defaults();
     if (argc == 3 && !strcmp(argv[1], "--prepare-shaders"))
         return prepare_shaders(argv[2], 0) < 0 ? 1 : 0;

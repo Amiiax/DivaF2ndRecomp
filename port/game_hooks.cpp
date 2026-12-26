@@ -1025,6 +1025,26 @@ extern "C" uint32_t cellGcm_fifo_at(void);
 extern volatile int g_diva_walker_idle;   /* main.cpp: the thread that draws waits for work */
 void func_006AF174_lifted(ppu_context* ctx);
 void diva_unlock_tick(void);   /* unlock_all.cpp */
+
+/* A song's clock (0xF5B538: flags, +4 the time) follows its music when bit 8
+ * is set. Seen once, never again: it stood still for ever after a few seconds
+ * of song, the game going on around it. Say what the music player was doing. */
+static void song_watch()
+{
+    static uint32_t last; static unsigned long long moved; static bool said;
+    auto rd = [](uint32_t a) { return (uint32_t)vm_base[a] << 24 | (uint32_t)vm_base[a + 1] << 16 | (uint32_t)vm_base[a + 2] << 8 | vm_base[a + 3]; };
+    const unsigned long long now = GetTickCount64();
+    const uint32_t t = rd(0xF5B53C);
+    if ((vm_base[0xF5B539] & 0xE) != 0xA || t != last) { last = t; moved = now; said = false; return; }   /* 2 runs, 4 paused, 8 follows the music */
+    if (said || now - moved < 3000) return;
+    said = true;
+    const uint32_t player = 0xF5B450, slot = rd(player + 0x60), box = slot ? rd(slot) : 0, ogg = box ? rd(box) : 0;
+    fprintf(stderr, "[diva] the song's clock stands still at %.3f s: player %08X", be_float(0xF5B53C), rd(player));
+    if (ogg) fprintf(stderr, " ogg state %u, asked %u, paused %u, read %u, decoded %u of %u, end %u, time %08X%08X",
+                     rd(ogg + 0xBC), rd(ogg + 0xC0), rd(ogg + 0xF8), rd(ogg + 0x58), rd(ogg + 0x5C), rd(ogg + 0x50), rd(ogg + 0x48), rd(ogg + 0xF0), rd(ogg + 0xF4));
+    fprintf(stderr, "\n");
+    fflush(stderr);
+}
 void func_006AF174(ppu_context* ctx)
 {
     static int sync = -1;
@@ -1073,6 +1093,7 @@ void func_006AF174(ppu_context* ctx)
     diva_altscan_tick();
     diva_test_credits_tick(ctx);
     diva_unlock_tick();
+    song_watch();
     diva_frame_rate_tick();
     if (s_fps_now >= 120) {
         /* 120 fps: the limiter waits for no vblank (step 0); one frame every
