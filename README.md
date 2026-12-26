@@ -135,7 +135,16 @@ The settings of the options menu and the keyboard layout are on the game's page.
 
 ## Steam Deck and Linux
 
-There is no native Linux version yet. Build the game on a Windows PC, then make a folder for the Deck, to run through Proton:
+**On Linux**, a native version is being made. It was only run in a virtual machine so far, never on a real graphics card. Install the packages listed at the top of `tools/setup-linux.sh`, then:
+
+```sh
+tools/setup-linux.sh <your BLUS31431 ISO> [<disc key .dkey>]
+./DivaF2nd
+```
+
+[docs/BUILDING.md](docs/BUILDING.md#linux-experimental) has the details.
+
+**On a Steam Deck**, build the game on a Windows PC, then make a folder for the Deck, to run through Proton:
 
 ```
 powershell -ExecutionPolicy Bypass -File tools\Make-SteamDeck.ps1

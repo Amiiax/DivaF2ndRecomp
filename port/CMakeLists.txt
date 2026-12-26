@@ -243,15 +243,28 @@ endif()
 if(WIN32 AND EXISTS "${CMAKE_CURRENT_SOURCE_DIR}/app.rc")
     target_sources(${PROJECT_NAME} PRIVATE "${CMAKE_CURRENT_SOURCE_DIR}/app.rc")
 endif()
-# F1 options menu drawn over the game window (options_menu.cpp).
+# F1 options menu drawn over the game window (options_menu.cpp). It is also
+# where the player types (cellOskDialog).
+target_sources(${PROJECT_NAME} PRIVATE options_menu.cpp)
+target_compile_definitions(ps3recomp_runtime PRIVATE PS3RECOMP_NATIVE_OSK_PORT=1)
 if(WIN32)
-    target_sources(${PROJECT_NAME} PRIVATE options_menu.cpp)
-    # It is also where the player types (cellOskDialog).
-    target_compile_definitions(ps3recomp_runtime PRIVATE PS3RECOMP_NATIVE_OSK_PORT=1)
     target_link_libraries(${PROJECT_NAME} PRIVATE imm32)
     target_link_libraries(${PROJECT_NAME} PRIVATE gdiplus)
 else()
-    target_sources(${PROJECT_NAME} PRIVATE os_posix.cpp menu_none.cpp)
+    target_sources(${PROJECT_NAME} PRIVATE os_posix.cpp)
+    # What the menu is drawn with; no pkg-config, so that a cross build finds them too.
+    foreach(_h cairo.h:cairo pango/pangocairo.h:pango-1.0 glib.h:glib-2.0 glibconfig.h:glib-2.0/include hb.h:harfbuzz)
+        string(REPLACE ":" ";" _h "${_h}")
+        list(GET _h 0 _f)
+        list(GET _h 1 _d)
+        string(MAKE_C_IDENTIFIER "MENU_${_f}" _v)
+        find_path(${_v} ${_f} PATH_SUFFIXES ${_d} lib/${CMAKE_LIBRARY_ARCHITECTURE}/${_d} lib64/${_d} lib/${_d} REQUIRED)
+        set_property(SOURCE options_menu.cpp APPEND PROPERTY INCLUDE_DIRECTORIES "${${_v}}")
+    endforeach()
+    foreach(_l pangocairo-1.0 pango-1.0 cairo gobject-2.0)
+        find_library(MENU_LIB_${_l} ${_l} REQUIRED)
+        target_link_libraries(${PROJECT_NAME} PRIVATE "${MENU_LIB_${_l}}")
+    endforeach()
     # FFmpeg's libraries sit next to the executable, as on Windows. The old kind
     # of rpath also serves what those libraries load themselves.
     target_link_options(${PROJECT_NAME} PRIVATE "LINKER:-rpath,$ORIGIN" "LINKER:--disable-new-dtags")

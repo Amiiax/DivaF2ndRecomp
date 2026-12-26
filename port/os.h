@@ -18,6 +18,7 @@
 #ifndef _stricmp
 #define _stricmp  strcasecmp
 #endif
+#define _strnicmp strncasecmp
 typedef struct SYSTEMTIME { WORD wYear, wMonth, wDay, wHour, wMinute, wSecond, wMilliseconds; } SYSTEMTIME;
 #ifdef __cplusplus
 extern "C" {
@@ -53,6 +54,15 @@ std::vector<std::pair<std::string, bool>> os_list(const std::string& dir);
 uint64_t os_size(const std::string& file);
 std::wstring os_wide(const char* utf8);
 std::string  os_utf8(const wchar_t* w);
+/* A path as the menu shows and joins it. */
+inline std::wstring os_name(const std::filesystem::path& p)
+{
+#ifdef _WIN32
+    return p.wstring();
+#else
+    return os_wide(p.c_str());
+#endif
+}
 /* Rename; replace = false leaves a file already there alone and fails. */
 bool os_move(const std::filesystem::path& from, const std::filesystem::path& to, bool replace);
 FILE* os_fopen(const std::filesystem::path& p, const char* mode);

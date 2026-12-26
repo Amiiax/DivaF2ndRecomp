@@ -157,7 +157,6 @@ static constexpr bool use_vulkan(void) { return false; }
 #  define rsx_backend_pump    rsx_d3d12_backend_pump_messages
 #  define RSX_BACKEND_NAME    "D3D12"
 #  endif
-extern "C" void diva_options_menu_init(void);   /* options_menu.c: F1 */
 #elif defined(__APPLE__)
 extern "C" int  rsx_metal_backend_init(uint32_t w, uint32_t h, const char* title);
 extern "C" void rsx_metal_backend_present(void);
@@ -186,7 +185,7 @@ static constexpr bool use_vulkan(void) { return false; }
 #  define rsx_backend_pump    rsx_null_backend_pump_messages
 #  define RSX_BACKEND_NAME    "null (headless software)"
 #endif
-void settings_init();                      /* settings.cpp */
+extern "C" void diva_options_menu_init(void);   /* options_menu.cpp: the settings, and F1 */
 extern "C" void diva_mods_init(const char* root, const char* rom);   /* mods.cpp */
 extern "C" void diva_backup_saves(void);   /* save_backup.cpp */
 extern "C" void diva_edits_init(const char* root);   /* edit_share.cpp */
@@ -367,8 +366,12 @@ static DWORD WINAPI frame_clock(LPVOID)
                 mx = tot = 0; n = late2 = 0;
             }
         }
+        /* Late ticks are made up for only where they are the game's vblanks. With
+         * a thread of their own, a drain per late tick on a slow GPU made
+         * the next round later still: the window went 30 s without an event. */
+        const int make_up = own_vblank ? 1 : 240;
         int fired = 0;
-        while (now >= next_tick && fired < 240) {
+        while (now >= next_tick && fired < make_up) {
             if (!own_vblank) {
                 cellGcmTickVBlank();
                 cellGcmTickFlip();
@@ -389,7 +392,7 @@ static DWORD WINAPI frame_clock(LPVOID)
             next_tick += period;         /* 59.94 Hz */
             fired++;
         }
-        if (fired >= 240) next_tick = now;   /* fell too far behind -- resync */
+        if (fired >= make_up && next_tick < now) next_tick = now;   /* fell too far behind -- resync */
         if (auto poll = port_extension()->frame_poll) poll();
 
         /* Drain at the outer cadence too, not only on the 16 ms tick: titles
@@ -713,7 +716,7 @@ int main(int argc, char** argv)
                                     prepare_shaders(d, 1); } }
     diva_options_menu_init();
 #else
-    settings_init();
+    diva_options_menu_init();
     prepare_shaders((os_exe_dir() + "/../../shaders").c_str(), 1);   /* once, so no song freezes */
 #endif
 

@@ -149,6 +149,44 @@ build.cmd
 `port\build-vulkan\MyGameRecomp.exe game\PS3_GAME\USRDIR\EBOOT.elf` to use Vulkan; without
 it that executable draws with Direct3D 12.
 
+## Linux (experimental)
+
+`tools/setup-linux.sh` does everything `Setup.ps1`, `Get-Vulkan.ps1` and `build.cmd` do on
+Windows, with the same pinned versions; run it again after a failure or an update, it skips
+what is done. The packages to install first are at the top of the script.
+
+```sh
+tools/setup-linux.sh <BLUS31431.iso, or the extracted disc> [<disc key .dkey>]
+./DivaF2nd
+```
+
+RPCS3 (an AppImage, kept in `ext/rpcs3-linux` with settings of its own) opens a window to
+install the firmware: answer Yes. Compile jobs are counted as on Windows (section 8);
+`BUILD_JOBS` overrides them. SteamOS is read-only and has no compiler: build in a container (`distrobox`)
+or on another PC, then copy the folder. Linux from 2022 on is needed (glibc 2.34).
+
+The game there draws with Vulkan, sounds and takes controllers through SDL2, and draws its F1
+menu with Cairo and Pango (`port/menu_sdl.h`, `port/gfx_cairo.h`). HD textures are not available.
+
+The same executable can be built from Windows, once `Setup.ps1` and `Get-Vulkan.ps1` have run,
+with the folders of `toolchain\path.txt` first on `PATH`, at the repository root:
+
+```bat
+ext\python\python tools\linux_sysroot.py
+set R=%CD:\=/%
+set X=-G Ninja -DCMAKE_BUILD_TYPE=Release "-DCMAKE_TOOLCHAIN_FILE=%R%/port/cmake/linux-cross.cmake"
+set V=%R%/ext/vulkan
+cmake -S ext/vulkan/glslang -B ext/vulkan/glslang-build-linux %X% "-DCMAKE_INSTALL_PREFIX=%V%/glslang-install-linux" -DENABLE_OPT=ON -DENABLE_GLSLANG_BINARIES=OFF -DGLSLANG_TESTS=OFF -DBUILD_SHARED_LIBS=OFF
+cmake --build ext/vulkan/glslang-build-linux
+cmake --install ext/vulkan/glslang-build-linux
+cmake -S port -B port/build-linux %X% "-DPython3_EXECUTABLE=%R%/ext/python/python.exe" "-Dglslang_DIR=%V%/glslang-install-linux/lib/cmake/glslang" "-DCMAKE_FIND_ROOT_PATH=%V%/glslang-install-linux;%R%/ext/linux-sysroot"
+cmake --build port/build-linux --target MyGameRecomp -j 2
+```
+
+`linux_sysroot.py` downloads the development files of Debian 12 (440 MB, checked by their
+SHA-256) into `ext/linux-sysroot`. Some files of the game need 2.7 GB of memory each, hence
+two jobs. For the movies, put FFmpeg's Linux libraries next to the executable.
+
 ## Debug switches
 
 All are environment variables read by the port or the runtime:

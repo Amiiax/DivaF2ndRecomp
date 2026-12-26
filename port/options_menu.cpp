@@ -1,7 +1,8 @@
 /* F1 in the game window: the options menu, drawn over the game.
  *
- * A layered (per-pixel alpha) window owned by the game window, drawn with
- * GDI+ on a thread of its own: the D3D12 backend is not involved. The style is
+ * Drawn on a thread of its own. On Windows, with GDI+ in a layered (per-pixel
+ * alpha) window owned by the game window, the renderer is not involved; elsewhere
+ * menu_sdl.h gives the same calls on Cairo, Pango and the Vulkan renderer. The style is
  * the song selection's: slanted bars on the right, the chosen one standing
  * out, sliding in from the right. Controller (d-pad / left stick, Cross,
  * Circle, L1/R1), keyboard and mouse all work; Select opens and closes it
@@ -14,9 +15,13 @@
  * FPS counter. */
 #define WIN32_LEAN_AND_MEAN
 #define NOMINMAX
+#ifdef _WIN32
 #include <windows.h>
 #include <objidl.h>
 #include <gdiplus.h>
+#include <shellapi.h>
+#include <imm.h>
+#endif
 #include <math.h>
 #include <stdio.h>
 #include <stdlib.h>
@@ -27,18 +32,20 @@
 #include <vector>
 #include <algorithm>
 #include <climits>
-#include <shellapi.h>
-#include <imm.h>
+#include "os.h"
 #include "settings.h"
 #include "text_entry.h"
-
+#ifdef _WIN32
 #pragma comment(lib, "gdiplus.lib")
-
 using namespace Gdiplus;
+#endif
+namespace fs = std::filesystem;
 
 extern "C" {
+#ifdef _WIN32
 extern int (*g_rsx_key_hook)(void* hwnd, unsigned vk);    /* rsx_d3d12_backend.c */
 void* rsx_d3d12_window(void);
+#endif
 extern volatile float g_rsx_fps;
 extern volatile int g_ps3_paused;                          /* cellAudio.c */
 extern volatile int g_pad_suppress;                        /* cellPad.c */
@@ -52,7 +59,11 @@ void diva_request_fps(int fps);                            /* game_hooks.cpp */
 void rsx_port_set_render_height(int h);                    /* rsx_port.c */
 }
 #include "../ext/ps3recomp/libs/misc/osk_native.h"
-#define RSX_WM_SET_DISPLAY (WM_APP + 0x51)                 /* rsx_d3d12_backend.c */
+#ifdef _WIN32
+#include "menu_win.h"
+#else
+#include "menu_sdl.h"
+#endif
 
 /* cellPad button bits */
 enum : unsigned {
@@ -177,11 +188,11 @@ static void keys_save(void)
     cellPad_reload_keymap();
 }
 
-static void apply_display(HWND game)
+static void apply_display()
 {
     int w = 1280, h = 720;
     swscanf(diva_window_sizes[s_opt.size], L"%dx%d", &w, &h);
-    PostMessageW(game, RSX_WM_SET_DISPLAY, (WPARAM)s_opt.fullscreen, MAKELPARAM(w, h));
+    set_display(s_opt.fullscreen, w, h);
 }
 
 /* ------------------------------------------------------------------------
@@ -189,12 +200,6 @@ static void apply_display(HWND game)
  * ---------------------------------------------------------------------- */
 
 #include "lang.h"
-static std::wstring lang_wide(const char* s, size_t n)
-{
-    std::wstring w(MultiByteToWideChar(CP_UTF8, 0, s, (int)n, nullptr, 0), 0);
-    MultiByteToWideChar(CP_UTF8, 0, s, (int)n, w.data(), (int)w.size());
-    return w;
-}
 static std::vector<std::wstring> lang_names()
 {
     std::vector<std::wstring> v = { L"English" };
@@ -267,24 +272,17 @@ static HdJob hd_job(void)
     return j;
 }
 
-static std::wstring wide(const char* s)
-{
-    wchar_t b[1024];
-    if (!MultiByteToWideChar(CP_ACP, 0, s, -1, b, 1024)) b[0] = 0;
-    return b;
-}
-
 /* HD textures are not ready: both rows show SOON and none are loaded
  * (settings.ini keeps HdTextures for later). PS3_HD_TEXTURES still works. */
 static const bool kHdSoon = true;
 
-static std::string hd_dir(void) { return std::string(s_root) + "\\hd_textures"; }
+static std::string hd_dir(void) { return std::string(s_root) + SEP "hd_textures"; }
 
 /* Point the renderer at hd_textures (or at nothing), live. */
 static void hd_apply(void)
 {
     const std::string d = hd_dir();
-    const bool on = !kHdSoon && s_opt.hd_textures && GetFileAttributesA(d.c_str()) != INVALID_FILE_ATTRIBUTES;
+    const bool on = !kHdSoon && s_opt.hd_textures && fs::exists(d);
     rsx_hd_reload(on ? d.c_str() : "");
 }
 
@@ -299,6 +297,14 @@ static double hd_frac(const char* stage, int done, int total)
         if (!strcmp(stage, s.name))
             return s.from + (s.to - s.from) * (total > 0 ? (double)done / total : 0.0);
     return 0;
+}
+
+#ifdef _WIN32
+static std::wstring wide(const char* s)
+{
+    wchar_t b[1024];
+    if (!MultiByteToWideChar(CP_ACP, 0, s, -1, b, 1024)) b[0] = 0;
+    return b;
 }
 
 static void hd_line(const std::string& l)
@@ -318,6 +324,7 @@ static void hd_line(const std::string& l)
     LeaveCriticalSection(&s_hd_cs);
 }
 
+#endif
 static void hd_finish(HdState st, const wchar_t* why)
 {
     EnterCriticalSection(&s_hd_cs);
@@ -328,6 +335,9 @@ static void hd_finish(HdState st, const wchar_t* why)
     LeaveCriticalSection(&s_hd_cs);
 }
 
+#ifndef _WIN32   /* shortcut: only Windows runs the tool, to be written when HD textures are ready (kHdSoon) */
+static DWORD WINAPI hd_thread(LPVOID) { hd_finish(HD_FAILED, L"Not on this system yet"); return 0; }
+#else
 static DWORD WINAPI hd_thread(LPVOID)
 {
     wchar_t py[MAX_PATH], tool[MAX_PATH], cmd[3 * MAX_PATH + 64];
@@ -389,6 +399,8 @@ static DWORD WINAPI hd_thread(LPVOID)
     return 0;
 }
 
+#endif
+
 static void hd_start(void)
 {
     EnterCriticalSection(&s_hd_cs);
@@ -447,6 +459,16 @@ static bool s_grid;                 /* a controller is used: its chosen letter s
 static unsigned s_text_vk;          /* the key held down, if it went down here */
 static PointF s_caret_at;
 
+/* Names of the folders in a folder. */
+static std::vector<std::wstring> folders(const std::wstring& dir)
+{
+    std::vector<std::wstring> v;
+    std::error_code ec, e2;
+    for (fs::directory_iterator it(dir, ec), end; !ec && it != end; it.increment(ec))
+        if (it->is_directory(e2)) v.push_back(os_name(it->path().filename()));
+    return v;
+}
+
 static void build_model(void)
 {
     s_tabs.clear();
@@ -457,16 +479,9 @@ static void build_model(void)
     s_backups.clear(); s_restore = 0;
     std::vector<std::wstring> copies{ L"No" };
     {
-        WIN32_FIND_DATAW fd;
-        HANDLE h = FindFirstFileW((backups_root() + L"\\*").c_str(), &fd);
-        if (h != INVALID_HANDLE_VALUE) {
-            do {
-                const std::wstring n = fd.cFileName;
-                if ((fd.dwFileAttributes & FILE_ATTRIBUTE_DIRECTORY) && n.size() > 19 && n.find(L".part") == std::wstring::npos
-                    && (n.rfind(L"savedata_", 0) == 0 || n.rfind(L"before_", 0) == 0)) s_backups.push_back(n);
-            } while (FindNextFileW(h, &fd));
-            FindClose(h);
-        }
+        for (const std::wstring& n : folders(backups_root()))
+            if (n.size() > 19 && n.find(L".part") == std::wstring::npos && (n.rfind(L"savedata_", 0) == 0 || n.rfind(L"before_", 0) == 0))
+                s_backups.push_back(n);
         auto date = [](const std::wstring& n) { return n.substr(n.size() - 19); };   /* 2026-12-23_21-50-07 */
         std::sort(s_backups.begin(), s_backups.end(), [&](const std::wstring& a, const std::wstring& b) { return date(a) > date(b); });
         for (const std::wstring& n : s_backups) {
@@ -522,17 +537,7 @@ static void build_model(void)
     s_tabs.push_back(keys);
 
     s_mod_dirs.clear(); s_mod_labels.clear(); s_mod_on.clear();
-    {
-        WIN32_FIND_DATAW fd;
-        HANDLE h = FindFirstFileW((mods_root() + L"\\*").c_str(), &fd);
-        if (h != INVALID_HANDLE_VALUE) {
-            do {
-                if (!(fd.dwFileAttributes & FILE_ATTRIBUTE_DIRECTORY) || fd.cFileName[0] == L'.') continue;
-                s_mod_dirs.push_back(fd.cFileName);
-            } while (FindNextFileW(h, &fd));
-            FindClose(h);
-        }
-    }
+    for (const std::wstring& n : folders(mods_root())) if (n[0] != L'.') s_mod_dirs.push_back(n);
     auto bare = [](const std::wstring& d) { return d[0] == L'_' ? d.substr(1) : d; };
     std::sort(s_mod_dirs.begin(), s_mod_dirs.end(),
               [&](const std::wstring& a, const std::wstring& b) { return _wcsicmp(bare(a).c_str(), bare(b).c_str()) < 0; });
@@ -562,11 +567,9 @@ static std::wstring row_value(const Row& r)
         if (j.state == HD_RUNNING) return hd_stage_text(j);
         if (j.state == HD_DONE) { wchar_t b[48]; swprintf(b, 48, L"Done: %d textures", j.made); return b; }
         if (j.state == HD_FAILED) return L"Failed - try again";
-        WIN32_FIND_DATAA fd;
-        HANDLE fh = FindFirstFileA((hd_dir() + "\\*.dds").c_str(), &fd);
-        if (fh == INVALID_HANDLE_VALUE) return L"Start";
-        FindClose(fh);
-        return L"Update";
+        std::error_code ec;
+        for (const auto& e : fs::directory_iterator(hd_dir(), ec)) if (e.path().extension() == ".dds") return L"Update";
+        return L"Start";
     }
     if (r.kind == R_ACTION) return L"";
     if (r.choices.empty()) { wchar_t b[16]; swprintf(b, 16, L"%d %%", *r.value); return b; }
@@ -579,7 +582,6 @@ static std::wstring row_value(const Row& r)
  * State
  * ---------------------------------------------------------------------- */
 
-static HWND s_game, s_menu, s_fpsw;
 static volatile LONG s_toggle_req;
 static bool s_open, s_closing;
 static double s_anim_t0, s_tab_t0;      /* open / tab-change times (ms) */
@@ -604,23 +606,21 @@ static std::wstring ini_dir(void)   /* the folder of settings.ini (the repositor
     return k == std::wstring::npos ? std::wstring(L".") : d.substr(0, k);
 }
 
-static std::wstring mods_root(void) { return ini_dir() + L"\\mods"; }
+static std::wstring mods_root(void) { return ini_dir() + L"" SEP "mods"; }
 
-/* Where save_backup.cpp puts its copies: <PS3_GAMEDATA_ROOT or gamedata>\backups. */
+/* Where save_backup.cpp puts its copies: <PS3_GAMEDATA_ROOT or gamedata>/backups. */
 static std::wstring backups_root(void)
 {
-    wchar_t v[MAX_PATH];
-    const DWORD n = GetEnvironmentVariableW(L"PS3_GAMEDATA_ROOT", v, MAX_PATH);
-    std::wstring d = (n && n < MAX_PATH) ? std::wstring(v) : std::wstring(L"gamedata");
-    wchar_t full[MAX_PATH];
-    if (GetFullPathNameW(d.c_str(), MAX_PATH, full, nullptr)) d = full;
-    return d + L"\\backups";
+    const char* v = getenv("PS3_GAMEDATA_ROOT");
+    std::error_code ec;
+    return os_name(fs::absolute(v && *v ? v : "gamedata", ec) / "backups");
 }
 
 static void open_folder(const std::wstring& d)
 {
-    CreateDirectoryW(d.c_str(), nullptr);
-    ShellExecuteW(nullptr, L"open", d.c_str(), nullptr, nullptr, SW_SHOWNORMAL);
+    std::error_code ec;
+    fs::create_directory(d, ec);
+    show_folder(d);
 }
 
 static void open_menu(void);
@@ -656,10 +656,10 @@ static void change(int dir)
             s_unlock_sure = !s_unlock_sure;
         }
         if (dir == 0 && r.id == ID_MODSDIR) open_folder(mods_root());
-        if (dir == 0 && r.id == ID_DLCDIR) open_folder(ini_dir() + L"\\dlc");
-        if (dir == 0 && r.id == ID_EDITSDIR) open_folder(ini_dir() + L"\\edits");
-        if (dir == 0 && r.id == ID_SHOTSDIR) open_folder(ini_dir() + L"\\screenshots");
-        if (dir == 0 && r.id == ID_PHOTOSDIR) open_folder(ini_dir() + L"\\photos");
+        if (dir == 0 && r.id == ID_DLCDIR) open_folder(ini_dir() + L"" SEP "dlc");
+        if (dir == 0 && r.id == ID_EDITSDIR) open_folder(ini_dir() + L"" SEP "edits");
+        if (dir == 0 && r.id == ID_SHOTSDIR) open_folder(ini_dir() + L"" SEP "screenshots");
+        if (dir == 0 && r.id == ID_PHOTOSDIR) open_folder(ini_dir() + L"" SEP "photos");
         if (dir == 0 && r.id == ID_BACKUPSDIR) open_folder(backups_root());
         if (dir == 0 && r.id == ID_PICK) { s_pick_result = r.key; close_menu("row chosen"); }
         return;
@@ -671,22 +671,23 @@ static void change(int dir)
         const int n = (int)r.choices.size();
         *r.value = ((*r.value + (dir ? dir : 1)) % n + n) % n;
     }
-    if (r.id == ID_MODE || r.id == ID_SIZE || r.id == ID_ASPECT) { settings_apply(); apply_display(s_game); }
+    if (r.id == ID_MODE || r.id == ID_SIZE || r.id == ID_ASPECT) { settings_apply(); apply_display(); }
     if (r.id == ID_HD) hd_apply();
-    if (r.id == ID_RES) rsx_port_set_render_height(_wtoi(diva_render_heights[s_opt.res]));
+    if (r.id == ID_RES) rsx_port_set_render_height((int)wcstol(diva_render_heights[s_opt.res], nullptr, 10));
     if (r.id == ID_RESTORE) {
-        const std::wstring ask = backups_root() + L"\\restore.txt";
-        DeleteFileW(ask.c_str());
+        const fs::path ask = backups_root() + L"" SEP "restore.txt";
+        std::error_code ec;
+        fs::remove(ask, ec);
         if (s_restore)
-            if (FILE* f = _wfopen(ask.c_str(), L"wb")) { fprintf(f, "%ls", s_backups[s_restore - 1].c_str()); fclose(f); }
+            if (FILE* f = os_fopen(ask, "wb")) { fprintf(f, "%ls", s_backups[s_restore - 1].c_str()); fclose(f); }
         return;
     }
     if (r.id == ID_MOD) {                   /* rename the folder: '_' in front = off */
         const size_t i = (size_t)r.key;
         const std::wstring want = (*r.value ? L"" : L"_") + s_mod_labels[i];
         if (want != s_mod_dirs[i]) {
-            const std::wstring from = mods_root() + L"\\" + s_mod_dirs[i], to = mods_root() + L"\\" + want;
-            if (MoveFileW(from.c_str(), to.c_str())) s_mod_dirs[i] = want;
+            const std::wstring from = mods_root() + L"" SEP + s_mod_dirs[i], to = mods_root() + L"" SEP + want;
+            if (os_move(from, to, false)) s_mod_dirs[i] = want;
             else *r.value = !*r.value;     /* in use (a file the game has open) or a name clash */
         }
         return;
@@ -762,33 +763,6 @@ static void slant(GraphicsPath& p, float x, float y, float w, float h)
     p.AddPolygon(pt, 4);
 }
 
-struct Layer { HDC dc = 0; HBITMAP bmp = 0; void* bits = nullptr; int w = 0, h = 0; };
-static Layer s_menu_layer, s_fps_layer;
-
-static bool layer_size(Layer& L, int w, int h)
-{
-    if (L.w == w && L.h == h && L.bmp) return true;
-    if (L.bmp) { DeleteObject(L.bmp); L.bmp = 0; }
-    if (!L.dc) L.dc = CreateCompatibleDC(NULL);
-    BITMAPINFO bi = {};
-    bi.bmiHeader.biSize = sizeof bi.bmiHeader;
-    bi.bmiHeader.biWidth = w; bi.bmiHeader.biHeight = -h;
-    bi.bmiHeader.biPlanes = 1; bi.bmiHeader.biBitCount = 32;
-    L.bmp = CreateDIBSection(L.dc, &bi, DIB_RGB_COLORS, &L.bits, NULL, 0);
-    if (!L.bmp) return false;
-    SelectObject(L.dc, L.bmp);
-    L.w = w; L.h = h;
-    return true;
-}
-
-static void layer_show(HWND hw, Layer& L, int x, int y)
-{
-    POINT dst = { x, y }, src = { 0, 0 };
-    SIZE sz = { L.w, L.h };
-    BLENDFUNCTION bf = { AC_SRC_OVER, 0, 255, AC_SRC_ALPHA };
-    UpdateLayeredWindow(hw, NULL, &dst, &sz, L.dc, &src, 0, &bf, ULW_ALPHA);
-}
-
 /* Hit-test boxes of the last frame (mouse). */
 struct Hit { RectF r; int kind; int idx; };   /* kind 0 = tab, 1 = row, 3 = ◀, 4 = ▶ */
 static std::vector<Hit> s_hits;
@@ -815,6 +789,7 @@ static void draw_menu(int W, int H, double t)
 
     const float pw = W * 0.48f;
     const float px = W - pw + (float)(slide * pw);
+    s_menu_layer.left = (int)px;
     const float a = (float)alpha;
     s_hits.clear();
     s_panel_rect = RectF(px, 0, pw, (REAL)H);
@@ -1030,6 +1005,14 @@ static void draw_menu(int W, int H, double t)
     }
 }
 
+/* The game's UTF-16, a unit a letter (TextEntry). */
+static std::wstring units(const uint16_t* s)
+{
+    std::wstring w;
+    while (*s) w += (wchar_t)*s++;
+    return w;
+}
+
 static std::wstring text_shown(const std::wstring& s)
 {
     return s_text_req.panels & 0x20000000 ? std::wstring(s.size(), L'\u2022') : s;   /* a password */
@@ -1038,6 +1021,7 @@ static std::wstring text_shown(const std::wstring& s)
 static void draw_text(int W, int H, double t)
 {
     if (!layer_size(s_menu_layer, W, H)) return;
+    s_menu_layer.left = 0;
     memset(s_menu_layer.bits, 0, (size_t)W * H * 4);
     Bitmap bmp(W, H, W * 4, PixelFormat32bppPARGB, (BYTE*)s_menu_layer.bits);
     Graphics g(&bmp);
@@ -1069,7 +1053,7 @@ static void draw_text(int W, int H, double t)
     /* What is asked, and how many letters are left */
     wchar_t n[32]; swprintf(n, 32, L"%zu / %zu", s_entry.text.size(), s_entry.limit);
     RectF nb; g.MeasureString(n, -1, &fs, PointF(0, 0), &nb);
-    g.DrawString((const wchar_t*)s_text_req.message, -1, &ft, RectF(x0, y + 16 * k, iw - nb.Width - 8 * k, 26 * k), &one, &white);
+    g.DrawString(units(s_text_req.message).c_str(), -1, &ft, RectF(x0, y + 16 * k, iw - nb.Width - 8 * k, 26 * k), &one, &white);
     g.DrawString(n, -1, &fs, PointF(x0 + iw - nb.Width, y + 21 * k), &grey);
 
     /* The text: it slides so that the caret is always seen */
@@ -1171,7 +1155,6 @@ static void draw_fps(int* w, int* h, float k)
 
 /* The HD textures badge over the game, top-left (under the FPS counter):
  * the same dark pill, a turquoise gauge, the percent and the time left. */
-static Layer s_hd_layer;
 static void draw_hd_badge(const HdJob& j, int* w, int* h, float k)
 {
     std::wstring txt;
@@ -1225,43 +1208,21 @@ static void draw_hd_badge(const HdJob& j, int* w, int* h, float k)
  * Windows and the thread
  * ---------------------------------------------------------------------- */
 
-/* Remember where the windowed game window is (WindowX / WindowY in
- * settings.ini, read back at the next start): saved once it has stayed put
- * for a second, so a drag does not write the file at every step. Fullscreen
- * and minimized windows are not tracked, but a switch between windowed and
- * fullscreen is saved (Fullscreen). */
-static void track_window_pos(double t)
+/* Fullscreen switched with F11 / Alt+Enter (not through this menu) is kept for
+ * the next start too; so is the window's place. */
+static void track_window(double t)
 {
-    static double next = 0, moved_at = -1;
-    static RECT seen = { 0, 0, 0, 0 }, saved = { INT_MIN, INT_MIN, 0, 0 };
+    static double next = 0;
     static int fs_seen = -1;
     if (t < next) return;
     next = t + 250;
-    /* Fullscreen switched with F11 / Alt+Enter (not through this menu) is
-     * kept for the next start too. */
-    const int fs = (GetWindowLongPtrW(s_game, GWL_STYLE) & WS_POPUP) != 0;
-    if (fs_seen >= 0 && fs != fs_seen) {
-        s_opt.fullscreen = fs;
-        WritePrivateProfileStringW(L"Options", L"Fullscreen", fs ? L"1" : L"0", s_ini);
+    const int full = game_fullscreen();
+    if (fs_seen >= 0 && full != fs_seen) {
+        s_opt.fullscreen = full;
+        WritePrivateProfileStringW(L"Options", L"Fullscreen", full ? L"1" : L"0", s_ini);
     }
-    fs_seen = fs;
-    if (fs || IsIconic(s_game) || IsZoomed(s_game)) return;
-    RECT r; if (!GetWindowRect(s_game, &r)) return;
-    if (r.left != seen.left || r.top != seen.top) { seen = r; moved_at = t; return; }
-    if (moved_at < 0 || t - moved_at < 1000) return;
-    moved_at = -1;
-    if (r.left == saved.left && r.top == saved.top) return;
-    saved = r;
-    wchar_t v[16];
-    swprintf(v, 16, L"%ld", r.left); WritePrivateProfileStringW(L"Options", L"WindowX", v, s_ini);
-    swprintf(v, 16, L"%ld", r.top);  WritePrivateProfileStringW(L"Options", L"WindowY", v, s_ini);
-}
-
-/* PS3_WINDOW_HIDDEN=1 (unattended tests): nothing of the port is shown. */
-static bool hidden_run(void)
-{
-    static const char* e = getenv("PS3_WINDOW_HIDDEN");
-    return e && *e && *e != '0';
+    fs_seen = full;
+    if (!full) track_window_pos(t);
 }
 
 static void open_menu(void)
@@ -1269,22 +1230,15 @@ static void open_menu(void)
     if (s_open && !s_closing) return;
     keys_load();
     diva_options_load(s_ini, &s_opt);
-    s_opt.fullscreen = (GetWindowLongPtrW(s_game, GWL_STYLE) & WS_POPUP) != 0;
+    s_opt.fullscreen = game_fullscreen();
     s_open = true; s_closing = false; s_capture = false;
     s_anim_t0 = now_ms(); s_tab_t0 = -1e9;
     s_prev_btn = cellPad_menu_buttons();   /* a button already held does not act */
     g_pad_suppress = 1;
-    BOOL fg = FALSE;
-    if (!hidden_run()) {
-        ShowWindow(s_menu, SW_SHOW);
-        fg = SetForegroundWindow(s_menu);
-        SetFocus(s_menu);
-    }
+    const bool fg = menu_focus(true);
     /* What a menu that opened but was not seen would need to be explained. */
-    RECT cr = {}; GetClientRect(s_game, &cr);
-    printf("[options] menu opened: game %ldx%ld visible=%d iconic=%d fullscreen=%d foreground=%d menu-visible=%d\n",
-           cr.right, cr.bottom, IsWindowVisible(s_game) ? 1 : 0, IsIconic(s_game) ? 1 : 0,
-           s_opt.fullscreen ? 1 : 0, fg ? 1 : 0, IsWindowVisible(s_menu) ? 1 : 0);
+    int w, h; const bool seen = game_area(&w, &h);
+    printf("[options] menu opened: game %dx%d visible=%d fullscreen=%d foreground=%d\n", w, h, seen, s_opt.fullscreen, fg);
     fflush(stdout);
 }
 
@@ -1347,10 +1301,10 @@ extern "C" void osk_native_confirm(uint64_t) {}
 
 static void text_begin(void)
 {
-    s_entry.start((const wchar_t*)s_text_req.initial, s_text_req.limit, s_text_req.prohibit & 1);
+    s_entry.start(units(s_text_req.initial).c_str(), s_text_req.limit, s_text_req.prohibit & 1);
     s_text = true;
     open_menu();
-    s_pages = text_pages(s_opt.language ? lang_wide((const char*)g_langs[s_opt.language - 1].txt, g_langs[s_opt.language - 1].size) : L"");
+    s_pages = text_pages(s_opt.language ? os_wide(std::string((const char*)g_langs[s_opt.language - 1].txt, g_langs[s_opt.language - 1].size).c_str()) : L"");
     s_page = 0; s_cell = 10;
     s_grid = s_prev_btn != 0;       /* opened with a controller's button */
     s_text_vk = 0;
@@ -1360,7 +1314,8 @@ static void text_begin(void)
 static void text_end(bool ok)
 {
     if (s_closing) return;
-    osk_native_did_finish(s_text_req.token, ok ? 0 : 1, (const uint16_t*)s_entry.text.c_str(), (uint32_t)s_entry.text.size());
+    const std::vector<uint16_t> t(s_entry.text.c_str(), s_entry.text.c_str() + s_entry.text.size() + 1);
+    osk_native_did_finish(s_text_req.token, ok ? 0 : 1, t.data(), (uint32_t)s_entry.text.size());
     close_menu(ok ? "text entered" : "text cancelled");
 }
 
@@ -1380,19 +1335,10 @@ static void text_move(int dx, int dy)
     s_cell = std::min(y * TEXT_COLS + x, n - 1);
 }
 
-static void text_paste(HWND hw)
-{
-    if (!OpenClipboard(hw)) return;
-    if (HANDLE h = GetClipboardData(CF_UNICODETEXT))
-        if (const wchar_t* s = (const wchar_t*)GlobalLock(h)) {
-            for (; *s; s++) s_entry.insert(*s);
-            GlobalUnlock(h);
-        }
-    CloseClipboard();
-}
+static const PointF* menu_caret(void) { return s_text && s_open ? &s_caret_at : nullptr; }
 
 /* Keyboard and mouse while a text is written. False: the message is not for it. */
-static bool text_msg(HWND hw, UINT msg, WPARAM wp, LPARAM lp)
+static bool text_msg(UINT msg, WPARAM wp, LPARAM lp)
 {
     switch (msg) {
     case WM_KEYDOWN: {
@@ -1414,16 +1360,8 @@ static bool text_msg(HWND hw, UINT msg, WPARAM wp, LPARAM lp)
     }
     case WM_CHAR:
         if (s_closing || ((lp & (1 << 30)) && !s_text_vk)) return true;
-        if (wp == 0x16) text_paste(hw); else s_entry.insert((wchar_t)wp);
+        s_entry.insert((wchar_t)wp);
         return true;
-    case WM_IME_STARTCOMPOSITION:    /* what an IME is composing shows where it will go */
-        if (HIMC c = ImmGetContext(hw)) {
-            COMPOSITIONFORM f = {}; f.dwStyle = CFS_POINT;
-            f.ptCurrentPos = { (LONG)s_caret_at.X, (LONG)s_caret_at.Y };
-            ImmSetCompositionWindow(c, &f);
-            ImmReleaseContext(hw, c);
-        }
-        return false;
     case WM_LBUTTONDOWN:
         if (s_closing) return true;
         for (auto& h : s_hits) {
@@ -1441,12 +1379,12 @@ static bool text_msg(HWND hw, UINT msg, WPARAM wp, LPARAM lp)
     return false;
 }
 
-static LRESULT CALLBACK menu_proc(HWND hw, UINT msg, WPARAM wp, LPARAM lp)
+static bool menu_msg(UINT msg, WPARAM wp, LPARAM lp)
 {
-    if (s_text && s_open) { if (text_msg(hw, msg, wp, lp)) return 0; if (msg == WM_SYSKEYDOWN) return DefWindowProcW(hw, msg, wp, lp); }
+    if (s_text && s_open) { if (text_msg(msg, wp, lp)) return true; if (msg == WM_SYSKEYDOWN) return false; }
     switch (msg) {
     case WM_KEYDOWN: case WM_SYSKEYDOWN: {
-        if (!s_open || s_closing) return 0;
+        if (!s_open || s_closing) return true;
         const int vk = (int)wp;
         if (s_capture) {
             if (vk != VK_ESCAPE && vk != VK_F1 && !key_name(vk).empty()) {
@@ -1454,7 +1392,7 @@ static LRESULT CALLBACK menu_proc(HWND hw, UINT msg, WPARAM wp, LPARAM lp)
                 keys_save();
             }
             s_capture = false;
-            return 0;
+            return true;
         }
         int cross = 0, circle = 0, l1 = 0, r1 = 0;
         for (auto& kb : s_keys) {
@@ -1465,7 +1403,7 @@ static LRESULT CALLBACK menu_proc(HWND hw, UINT msg, WPARAM wp, LPARAM lp)
         }
         /* ZQSD on AZERTY, WASD on QWERTY: the physical keys, by scan code.
          * Checked before the pad bindings (cross is Z, L1 is Q by default). */
-        const UINT sc = MapVirtualKeyW((UINT)vk, MAPVK_VK_TO_VSC);
+        const UINT sc = key_place(vk);
         if (vk == VK_ESCAPE || vk == VK_F1 || vk == VK_BACK || vk == circle) {
             char why[48]; snprintf(why, sizeof why, "key %s", key_name(vk).c_str());
             close_menu(why);
@@ -1477,15 +1415,15 @@ static LRESULT CALLBACK menu_proc(HWND hw, UINT msg, WPARAM wp, LPARAM lp)
         else if (vk == VK_RETURN || vk == VK_SPACE || vk == cross) change(0);
         else if (vk == VK_PRIOR || vk == l1) select_tab(s_tab - 1);
         else if (vk == VK_NEXT || vk == VK_TAB || vk == r1) select_tab(s_tab + 1);
-        return 0;
+        return true;
     }
     case WM_MOUSEWHEEL:
         if (s_open && !s_closing) move_sel(GET_WHEEL_DELTA_WPARAM(wp) > 0 ? -1 : 1);
-        return 0;
+        return true;
     case WM_LBUTTONDOWN: {
-        if (!s_open || s_closing) return 0;
+        if (!s_open || s_closing) return true;
         const float mx = (float)(short)LOWORD(lp), my = (float)(short)HIWORD(lp);
-        if (!s_panel_rect.Contains(mx, my)) { close_menu("click outside the panel"); return 0; }
+        if (!s_panel_rect.Contains(mx, my)) { close_menu("click outside the panel"); return true; }
         for (auto& h : s_hits) {
             if (!h.r.Contains(mx, my)) continue;
             if (h.kind == 0) select_tab(h.idx);
@@ -1498,15 +1436,13 @@ static LRESULT CALLBACK menu_proc(HWND hw, UINT msg, WPARAM wp, LPARAM lp)
             }
             break;
         }
-        return 0;
+        return true;
     }
     case WM_RBUTTONDOWN:
         close_menu("right click");
-        return 0;
-    case WM_MOUSEACTIVATE:
-        return MA_ACTIVATE;
+        return true;
     }
-    return DefWindowProcW(hw, msg, wp, lp);
+    return false;
 }
 
 static bool s_select_held;   /* Select's last state while the menu is closed */
@@ -1547,44 +1483,12 @@ static void pad_input(double t)
         close_menu(act & B_CIRCLE ? "controller circle" : act & B_START ? "controller start" : "controller select");
 }
 
-static bool game_focused(void)
-{
-    HWND fg = GetForegroundWindow();
-    DWORD pid = 0;
-    if (fg) GetWindowThreadProcessId(fg, &pid);
-    return fg && pid == GetCurrentProcessId();
-}
-
 static DWORD WINAPI menu_thread(LPVOID)
 {
-    GdiplusStartupInput gsi; ULONG_PTR gtok;
-    GdiplusStartup(&gtok, &gsi, NULL);
-    while (!(s_game = (HWND)rsx_d3d12_window())) Sleep(100);
-
-    WNDCLASSEXW wc = { sizeof wc };
-    wc.lpfnWndProc = menu_proc;
-    wc.hInstance = GetModuleHandleW(NULL);
-    wc.hCursor = LoadCursorW(NULL, (LPCWSTR)IDC_ARROW);
-    wc.lpszClassName = L"DivaF2ndMenu";
-    RegisterClassExW(&wc);
-    wc.lpfnWndProc = DefWindowProcW;
-    wc.lpszClassName = L"DivaF2ndFps";
-    RegisterClassExW(&wc);
-    s_menu = CreateWindowExW(WS_EX_LAYERED | WS_EX_TOOLWINDOW, L"DivaF2ndMenu", L"Options",
-                             WS_POPUP, 0, 0, 16, 16, s_game, NULL, wc.hInstance, NULL);
-    s_fpsw = CreateWindowExW(WS_EX_LAYERED | WS_EX_TOOLWINDOW | WS_EX_TRANSPARENT | WS_EX_NOACTIVATE,
-                             L"DivaF2ndFps", L"FPS", WS_POPUP, 0, 0, 16, 16, s_game, NULL, wc.hInstance, NULL);
-    HWND hdw = CreateWindowExW(WS_EX_LAYERED | WS_EX_TOOLWINDOW | WS_EX_TRANSPARENT | WS_EX_NOACTIVATE,
-                               L"DivaF2ndFps", L"HD", WS_POPUP, 0, 0, 16, 16, s_game, NULL, wc.hInstance, NULL);
-    double hd_at = 0;
-    bool hd_shown = false;
-
-    double fps_at = 0;
-    bool fps_shown = false;
-    for (;;) {
-        MSG m;
-        while (PeekMessageW(&m, NULL, 0, 0, PM_REMOVE)) { TranslateMessage(&m); DispatchMessageW(&m); }
-        if (!IsWindow(s_game)) break;
+    host_open();
+    s_menu_ready = true;
+    double hd_at = 0, fps_at = 0;
+    while (host_pump()) {
         const double t = now_ms();
 
         if (InterlockedExchange(&s_toggle_req, 0)) { if (s_open && !s_closing) close_menu("F1"); else open_menu(); }
@@ -1595,29 +1499,26 @@ static DWORD WINAPI menu_thread(LPVOID)
             LeaveCriticalSection(&s_text_cs);
             if (s_text_req.token && osk_native_is_pending(s_text_req.token)) text_begin();
         } else if (s_text && !s_closing && !osk_native_is_open(s_text_req.token)) close_menu("the game took the text back");
-        track_window_pos(t);
+        track_window(t);
 
-        RECT cr; GetClientRect(s_game, &cr);
-        POINT org = { 0, 0 }; ClientToScreen(s_game, &org);
-        const int W = cr.right, H = cr.bottom;
-        const bool visible = IsWindowVisible(s_game) && !IsIconic(s_game) && W > 0 && H > 0;
+        int W, H;
+        const bool visible = game_area(&W, &H);
 
         if (s_open) {
             pad_input(t);
             if (s_closing && t - s_anim_t0 >= 280) {
                 s_open = s_closing = false;
-                ShowWindow(s_menu, SW_HIDE);
+                layer_hide(s_menu_layer);
                 s_release_wait = true;
-                if (!hidden_run()) SetForegroundWindow(s_game);
+                menu_focus(false);
                 if (s_pick) pick_end();
                 s_text = false;
             } else if (visible) {
                 if (s_text) draw_text(W, H, t); else draw_menu(W, H, t);
-                layer_show(s_menu, s_menu_layer, org.x, org.y);
+                layer_show(s_menu_layer, 0, 0);
             }
         } else if (s_release_wait) {
-            /* Enter and Escape are also the game's keys. */
-            const unsigned held = cellPad_menu_buttons() | (GetAsyncKeyState(VK_RETURN) < 0 || GetAsyncKeyState(VK_ESCAPE) < 0 ? B_START : 0u);
+            const unsigned held = cellPad_menu_buttons() | (enter_held() ? B_START : 0u);
             if (!held) { s_release_wait = false; g_pad_suppress = 0; s_select_held = false; }
             else if (held & B_SELECT) {   /* Select ignored: buttons still held since the last close */
                 static double s_last_log = -1e9;
@@ -1640,51 +1541,40 @@ static DWORD WINAPI menu_thread(LPVOID)
         diva_button_icons_tick();
 
         /* FPS counter: top-left of the game, refreshed twice a second. */
+        const float k = H / 720.0f;
         const bool want_fps = s_opt.show_fps && visible;
-        if (want_fps && (t >= fps_at || !fps_shown)) {
+        if (!want_fps) layer_hide(s_fps_layer);
+        else if (t >= fps_at || !s_fps_layer.shown) {
             int fw = 0, fh = 0;
-            draw_fps(&fw, &fh, (float)H / 720.0f);
-            if (fw) layer_show(s_fpsw, s_fps_layer, org.x + (int)(12 * H / 720.0f), org.y + (int)(12 * H / 720.0f));
-            if (!fps_shown) { ShowWindow(s_fpsw, SW_SHOWNOACTIVATE); fps_shown = true; }
+            draw_fps(&fw, &fh, k);
+            if (fw) layer_show(s_fps_layer, (int)(12 * k), (int)(12 * k));
             fps_at = t + 500;
-        } else if (!want_fps && fps_shown) { ShowWindow(s_fpsw, SW_HIDE); fps_shown = false; }
-        else if (want_fps) {
-            /* follow the window when it moves */
-            SetWindowPos(s_fpsw, NULL, org.x + (int)(12 * H / 720.0f), org.y + (int)(12 * H / 720.0f), 0, 0,
-                         SWP_NOSIZE | SWP_NOZORDER | SWP_NOACTIVATE);
-        }
+        } else layer_move(s_fps_layer, (int)(12 * k), (int)(12 * k));
 
         /* HD textures badge: while the tool runs, and 6 s after it ends. */
-        {
-            const HdJob j = hd_job();
-            const bool want = visible && !s_open && j.state != HD_IDLE &&
-                              (j.state == HD_RUNNING || t - j.t_end < 6000);
-            const float k = (float)H / 720.0f;
-            const int bx = org.x + (int)(12 * k), by = org.y + (int)((want_fps ? 44 : 12) * k);
-            if (want && (t >= hd_at || !hd_shown)) {
-                int bw = 0, bh = 0;
-                draw_hd_badge(j, &bw, &bh, k);
-                if (bw) layer_show(hdw, s_hd_layer, bx, by);
-                if (!hd_shown) { ShowWindow(hdw, SW_SHOWNOACTIVATE); hd_shown = true; }
-                hd_at = t + 500;
-            } else if (!want && hd_shown) { ShowWindow(hdw, SW_HIDE); hd_shown = false; }
-            else if (want) SetWindowPos(hdw, NULL, bx, by, 0, 0, SWP_NOSIZE | SWP_NOZORDER | SWP_NOACTIVATE);
-        }
+        const HdJob j = hd_job();
+        const int by = (int)((want_fps ? 44 : 12) * k);
+        if (!visible || s_open || j.state == HD_IDLE || (j.state != HD_RUNNING && t - j.t_end >= 6000)) layer_hide(s_hd_layer);
+        else if (t >= hd_at || !s_hd_layer.shown) {
+            int bw = 0, bh = 0;
+            draw_hd_badge(j, &bw, &bh, k);
+            if (bw) layer_show(s_hd_layer, (int)(12 * k), by);
+            hd_at = t + 500;
+        } else layer_move(s_hd_layer, (int)(12 * k), by);
 
-        MsgWaitForMultipleObjects(0, NULL, FALSE, s_open ? 15 : 40, QS_ALLINPUT);
+        host_wait(s_open ? 15 : 40);
     }
     s_menu_ready = false;
     if (s_pick_done) SetEvent(s_pick_done);   /* the game is closing: cancels a list being shown */
-    GdiplusShutdown(gtok);
     return 0;
 }
 
 /* Keys pressed in the game window. While the menu is open they are its own
  * (Windows may have kept the focus on the game window): passed on, and the
  * game window does not act on them. */
-static int key_hook(void*, unsigned vk)
+static int menu_key(unsigned vk, LPARAM lp)
 {
-    if (s_open && !s_closing) { PostMessageW(s_menu, WM_KEYDOWN, vk, 0); return 1; }
+    if (s_open && !s_closing) { menu_post(WM_KEYDOWN, vk, lp); return 1; }
     if (vk == VK_F1) { InterlockedExchange(&s_toggle_req, 1); return 1; }
     return 0;
 }
@@ -1692,25 +1582,19 @@ static int key_hook(void*, unsigned vk)
 extern "C" void diva_options_menu_init(void)
 {
     settings_init();
-    wchar_t root[MAX_PATH];
-    GetModuleFileNameW(NULL, root, MAX_PATH);
-    for (int i = 0; i < 3; i++) { wchar_t* s = wcsrchr(root, L'\\'); if (s) *s = 0; }
     snprintf(s_keys_path, sizeof s_keys_path, "%s", getenv("PAD_KEYMAP_FILE"));
     InitializeCriticalSection(&s_hd_cs);
     InitializeCriticalSection(&s_text_cs);
     /* HD textures: hd_textures beside the game folder, made by tools/hd_textures.py. */
     {
-        char d[MAX_PATH];
         const char* vfs = getenv("PS3_VFS_ROOT");
-        if (vfs && *vfs) snprintf(d, sizeof d, "%s", vfs);
-        else snprintf(d, sizeof d, "%ls\\game", root);
-        char* sl = strrchr(d, '\\');
-        if (sl && !sl[1]) { *sl = 0; sl = strrchr(d, '\\'); }
-        if (sl) {
-            *sl = 0; snprintf(s_root, sizeof s_root, "%s", d);
-            snprintf(sl, sizeof d - (size_t)(sl - d), "\\hd_textures");
-            if (!getenv("PS3_HD_TEXTURES") && !kHdSoon && s_opt.hd_textures && GetFileAttributesA(d) != INVALID_FILE_ATTRIBUTES)
-                _putenv_s("PS3_HD_TEXTURES", d);
+        std::string d = vfs && *vfs ? vfs : os_home() + SEP "game";
+        while (d.size() > 1 && strchr("/" SEP, d.back())) d.pop_back();
+        const size_t up = d.find_last_of("/" SEP);
+        if (up != std::string::npos) {
+            snprintf(s_root, sizeof s_root, "%s", d.substr(0, up).c_str());
+            if (!getenv("PS3_HD_TEXTURES") && !kHdSoon && s_opt.hd_textures && fs::exists(hd_dir()))
+                _putenv_s("PS3_HD_TEXTURES", hd_dir().c_str());
         }
     }
     if (!getenv("PS3_WINDOW_POS")) {   /* where the window was last time (see track_window_pos) */
@@ -1726,10 +1610,10 @@ extern "C" void diva_options_menu_init(void)
     }
     build_model();
 
-    g_rsx_key_hook = key_hook;
+    host_hook();
     s_pick_done = CreateEventW(NULL, FALSE, FALSE, NULL);
     HANDLE th = getenv("DIVA_NO_MENU") ? NULL : CreateThread(NULL, 0, menu_thread, NULL, 0, NULL);
-    if (th) { CloseHandle(th); g_pad_menu_buttons = B_SELECT; s_menu_ready = true; }
+    if (th) { CloseHandle(th); g_pad_menu_buttons = B_SELECT; }
     printf("[options] F1 menu ready, settings: %ls\n", s_ini);
 }
 

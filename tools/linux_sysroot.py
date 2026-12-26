@@ -1,6 +1,6 @@
 """Debian 12 development files (headers and libraries) to build the Linux version from Windows.
 
-    python tools/linux_sysroot.py [<folder>]        default: ext/linux-sysroot, about 320 MB
+    python tools/linux_sysroot.py [<folder>]        default: ext/linux-sysroot, about 440 MB
 
 Used by port/cmake/linux-cross.cmake. Every package is checked against the SHA-256 of
 Debian's index, itself read over HTTPS. Symbolic links become copies: Windows only lets an
@@ -19,7 +19,7 @@ import tarfile
 import urllib.request
 
 MIRROR = "https://deb.debian.org/debian/"
-WANTED = ["libc6-dev", "libstdc++-12-dev", "libgcc-12-dev", "libsdl2-dev", "libgcc-s1"]
+WANTED = ["libc6-dev", "libstdc++-12-dev", "libgcc-12-dev", "libsdl2-dev", "libpango1.0-dev", "libgcc-s1"]
 # Programs and services the libraries depend on, of no use to link against.
 SKIP = re.compile(r"^(debconf|dpkg|tar|perl|python3|install-info|gcc|cpp|binutils|libc-bin|libc-l10n|locales|init"
                   r"|systemd|udev|adduser|sensible|ucf|media-types|libllvm|mesa|libgl1-mesa-dri|dbus|pkg)")
@@ -102,7 +102,8 @@ if __name__ == "__main__":
             unpack(deb, out, links)
     copy_links(out, links)
     (out / "usr/bin").mkdir(parents=True, exist_ok=True)   # SDL2's CMake files want the folder to exist
-    for needed in ("usr/include/SDL2/SDL.h", "usr/lib/x86_64-linux-gnu/libSDL2.so", "usr/lib/x86_64-linux-gnu/libc.so"):
+    for needed in ("usr/include/SDL2/SDL.h", "usr/lib/x86_64-linux-gnu/libSDL2.so",
+                   "usr/include/pango-1.0/pango/pangocairo.h", "usr/lib/x86_64-linux-gnu/libc.so"):
         if not (out / needed).is_file():
             sys.exit(f"{needed} is missing")
     print("ready:", out)
