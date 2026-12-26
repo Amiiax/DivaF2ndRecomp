@@ -1,16 +1,13 @@
 /* What os.h promises, off Windows. */
 #include "os.h"
-#ifdef __ANDROID__
-#include <SDL2/SDL_system.h>
-#endif
 
 namespace fs = std::filesystem;
 
 std::string os_exe_dir()
 {
 #ifdef __ANDROID__
-    /* The app's folder a PC sees (Android/data/<app>/files), laid out like the PC version's. */
-    const char* d = SDL_AndroidGetExternalStoragePath();
+    /* The app's folder that a PC and the phone's file managers can fill (GameActivity.java), laid out like the PC version's. */
+    const char* d = getenv("DIVA_HOME");
     return std::string(d ? d : ".") + "/port/build";
 #else
     std::error_code ec;

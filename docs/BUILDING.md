@@ -187,6 +187,24 @@ cmake --build port/build-linux --target MyGameRecomp -j 2
 SHA-256) into `ext/linux-sysroot`. Some files of the game need 2.7 GB of memory each, hence
 two jobs. For the movies, put FFmpeg's Linux libraries next to the executable.
 
+## Android (experimental)
+
+`tools\Make-Android.ps1` makes the app from a game already built for this PC, with tools of its
+own in `ext\android` (Google's NDK and SDK, Java, SDL2, FFmpeg; pinned and checked). With
+`-Install` it also puts the app and the game on the phone plugged in by USB:
+
+```powershell
+powershell -ExecutionPolicy Bypass -File tools\Make-Android.ps1 -Install
+```
+
+The app holds the game's code: it is for your own devices. It needs Android 10, Vulkan 1.1 and about
+6 GB. The top of the script says how to turn on USB debugging, and how to do without it. The game's
+files, saves, `settings.ini` and `run.log` are in `Android/media/org.divaf2nd`, laid out like this
+folder; an `env.txt` there (`NAME=value` lines) sets the switches below.
+
+Everything is the Linux version's but the window (`android/java`), the text (`port/gfx_android.h`)
+and the pad on the screen (`port/touch.h`, rules in `port/touch_pad.h`).
+
 ## Debug switches
 
 All are environment variables read by the port or the runtime:

@@ -144,6 +144,8 @@ tools/setup-linux.sh <your BLUS31431 ISO> [<disc key .dkey>]
 
 [docs/BUILDING.md](docs/BUILDING.md#linux-experimental) has the details.
 
+**On Android**, a version is being made too, with a pad drawn on the touch screen. It was only run on a virtual phone so far. You make the app yourself, from the game built on your PC: see [docs/BUILDING.md](docs/BUILDING.md#android-experimental).
+
 **On a Steam Deck**, build the game on a Windows PC, then make a folder for the Deck, to run through Proton:
 
 ```

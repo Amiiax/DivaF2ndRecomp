@@ -422,6 +422,11 @@ else()
     # the build's time and memory go into these files, -O2 buys little on them.
     set_source_files_properties(${RECOMP_SOURCES} PROPERTIES
         COMPILE_OPTIONS "-w;-ffp-contract=off;-O1;-g0")
+    # The clang 19 of NDK r28c crashes at -O1 on func_00711184 (register coalescer, ARM only).
+    if(ANDROID_ABI STREQUAL "arm64-v8a")
+        set_source_files_properties("${RECOMP_DIR}/ppu_recomp_003.cpp" PROPERTIES
+            COMPILE_OPTIONS "-w;-ffp-contract=off;-O2;-g0")
+    endif()
 endif()
 
 # ---------------------------------------------------------------------------
