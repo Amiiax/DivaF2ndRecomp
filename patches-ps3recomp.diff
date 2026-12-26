@@ -2038,7 +2038,7 @@ index 00000000..2352de02
 +
 +#endif /* PS3RECOMP_CELL_SEARCH_H */
 diff --git a/libs/video/cellGcmSys.c b/libs/video/cellGcmSys.c
-index 4929d89c..c4578e6c 100644
+index 4929d89c..df76ed19 100644
 --- a/libs/video/cellGcmSys.c
 +++ b/libs/video/cellGcmSys.c
 @@ -127,6 +127,32 @@ static volatile int s_flip_pending = 0;
@@ -2159,7 +2159,23 @@ index 4929d89c..c4578e6c 100644
              } else {
                  cellGcmSetFlipCommand(w & 0xFFu);
              }
-@@ -3628,6 +3688,7 @@ static int gcm_flip_into_fifo(u32 ctx, u32 bufferId)
+@@ -2727,7 +2787,14 @@ static void gcm_rsx_process_fifo_unlocked(void)
+              * 3 MB ring at boot, wraps, and a walker stopping at every flip
+              * then crawled ~1 KB a tick while the title wrote over the
+              * commands ahead of it. */
+-            if (gcm_fifo_backlog(put, s_fifo_getoff) < GCM_FIFO_CATCHUP_BYTES)
++            /* The draw engine draws at once instead of recording a batch: past
++             * the flip, the next frame's clear empties the one display buffer
++             * Project DIVA F 2nd uses before the host presents it (black
++             * menus as soon as two frames were queued). Always stop there.
++             * shortcut: one flip a drain, fine for a title that waits for
++             * vsync; one that floods its ring needs a present right here. */
++            if (rsx_draw_engine_enabled() ||
++                gcm_fifo_backlog(put, s_fifo_getoff) < GCM_FIFO_CATCHUP_BYTES)
+                 { why = "flip"; break; }
+             continue;
+         }
+@@ -3628,6 +3695,7 @@ static int gcm_flip_into_fifo(u32 ctx, u32 bufferId)
      const u32 end = vm_read32(ctx + 4), cur = vm_read32(ctx + 8);
      if (gcm_ea2io(cur) == 0xFFFFFFFFu) return 0;
      vm_write32(cur, GCM_FLIP_MARKER | bufferId);
@@ -2167,7 +2183,7 @@ index 4929d89c..c4578e6c 100644
      s_fifo_flips_queued++;
      /* Wrap here, on the guest thread, once the ring is nearly used -- what the
       * SDK's buffer-full callback does. Otherwise the drain thread recycles it
-@@ -3803,6 +3864,29 @@ s32 cellGcmGetOffsetTable(CellGcmOffsetTable* table)
+@@ -3803,6 +3871,29 @@ s32 cellGcmGetOffsetTable(CellGcmOffsetTable* table)
  /* NID: 0xDB769B32 */
  static u32 gcm_io_alloc(u32 size);   /* defined below */
  
@@ -6983,6 +6999,168 @@ index 90238150..a53be404 100644
 +    { FILE* m = fopen(mark, "wb"); if (m) fclose(m); }
 +    return (int)(s_prep_fail + bad);
 +}
+diff --git a/libs/video/rsx_draw_engine.c b/libs/video/rsx_draw_engine.c
+index f8a97a62..f303f95e 100644
+--- a/libs/video/rsx_draw_engine.c
++++ b/libs/video/rsx_draw_engine.c
+@@ -874,27 +874,36 @@ static void eng_churn_note(u32 kind, u32 location, u32 offset, u32 ofmt, u32 ow,
+  * Only on the same sample grid, though: an antialiased target is stored at
+  * sample resolution, so the same memory declared without antialiasing is a
+  * different layout, and drawing it into the larger target would squeeze the
+- * frame into its left part. */
++ * frame into its left part.
++ *
++ * One address can hold several views used in the same frame: Project DIVA F
++ * 2nd clears its FP16 1920x1080 scene target through a 3840x1080 A8R8G8B8
++ * surface (the same bytes), then draws into it and samples it as FP16. One
++ * slot per address re-created the target at every switch, and lost it. So
++ * another size or format gets a slot of its own, and takes over a slot of
++ * this address only when nothing used that one lately. */
+ static u32 eng_surface_get(u32 location, u32 offset, u32 want_w, u32 want_h,
+                           rsx_be_format want_fmt, u32 pitch, u32 aa_grid)
+ {
+     if (!want_w) want_w = g.width;
+     if (!want_h) want_h = g.height;
+ 
+-    u32 slot = ENG_MAX_SURFACES;
++    u32 slot = ENG_MAX_SURFACES, inside = ENG_INVALID, any = ENG_INVALID;
+     for (u32 i = 0; i < g.n_surfaces; i++)
+         if (g.surfaces[i].location == location && g.surfaces[i].offset == offset) {
+             const eng_surface* s = &g.surfaces[i];
+-            if (s->fmt == want_fmt &&
+-                ((s->w == want_w && s->h == want_h) ||
+-                 (pitch && s->pitch == pitch && s->aa_grid == aa_grid &&
+-                  s->w >= want_w && s->h >= want_h))) {
+-                g.surfaces[i].last_use = g.frames;
+-                return i;
++            if (s->fmt == want_fmt) {
++                if (s->w == want_w && s->h == want_h) { inside = i; break; }
++                if (pitch && s->pitch == pitch && s->aa_grid == aa_grid &&
++                    s->w >= want_w && s->h >= want_h) inside = i;
+             }
+-            slot = i;
+-            break;
++            any = i;
++            if (slot == ENG_MAX_SURFACES && g.frames - s->last_use >= ENG_EVICT_MIN_AGE) slot = i;
+         }
++    if (inside != ENG_INVALID) {
++        g.surfaces[inside].last_use = g.frames;
++        return inside;
++    }
+ 
+     /* Never destroy a usable render target because one malformed command
+      * decoded a guest pointer as clip dimensions. */
+@@ -903,8 +912,8 @@ static u32 eng_surface_get(u32 location, u32 offset, u32 want_w, u32 want_h,
+         if (PS3_LOG_FIRST(logs, 8))
+             fprintf(stderr, "[rsx engine] rejected implausible surface 0x%X %ux%u;"
+                             " keeping the %s target\n", offset, want_w, want_h,
+-                    slot < ENG_MAX_SURFACES ? "existing" : "absent");
+-        return slot < ENG_MAX_SURFACES ? slot : ENG_INVALID;
++                    any != ENG_INVALID ? "existing" : "absent");
++        return any;
+     }
+     int evicted = 0;
+     if (slot == ENG_MAX_SURFACES) {
+@@ -951,6 +960,29 @@ static u32 eng_surface_get(u32 location, u32 offset, u32 want_w, u32 want_h,
+     return slot;
+ }
+ 
++/* The surface a w x h read of this address means, among its views (above):
++ * the one of that size, else the one written last. */
++static u32 eng_surface_find(u32 location, u32 offset, u32 w, u32 h)
++{
++    u32 last = ENG_INVALID, same = ENG_INVALID, n_same = 0;
++    for (u32 i = 0; i < g.n_surfaces; i++) {
++        const eng_surface* s = &g.surfaces[i];
++        if (!s->handle || s->location != location || s->offset != offset) continue;
++        if (last == ENG_INVALID || s->color_serial > g.surfaces[last].color_serial) last = i;
++        if (s->w == w && s->h == h) { same = i; n_same++; }
++    }
++    return n_same == 1 ? same : last;
++}
++
++static u32 eng_format_bytes(rsx_be_format fmt)
++{
++    switch (fmt) {
++    case RSX_BE_FMT_R32G32B32A32F: return 16u;
++    case RSX_BE_FMT_R16G16B16A16F: return 8u;
++    default:                       return 4u;
++    }
++}
++
+ /* The colour targets SET_SURFACE_COLOR_TARGET names, as slots into
+  * g.surfaces, with A first. One for an ordinary draw; an MRT set adds B, C
+  * and D, each created at target A's size and format, which is the rule the
+@@ -1029,7 +1061,10 @@ static u32 eng_surface_at(u32 location, u32 offset, u32 pitch, u32* xb, u32* y)
+         if (!bpp || s->pitch != pitch) continue;
+         const u32 d = offset - s->offset;
+         if (d / pitch >= s->h || d % pitch >= s->w * bpp) continue;
+-        if (best != ENG_INVALID && g.surfaces[best].offset > s->offset) continue;
++        if (best != ENG_INVALID &&
++            (g.surfaces[best].offset > s->offset ||
++             (g.surfaces[best].offset == s->offset &&
++              g.surfaces[best].color_serial > s->color_serial))) continue;
+         best = i;
+         *xb = d % pitch;
+         *y = d / pitch;
+@@ -3058,18 +3093,16 @@ static u32 sink_bind_textures(const u32* target_slots, u32 n_targets,
+         const int compressed = base_fmt == RSX_TEX_FMT_DXT1 ||
+                                base_fmt == RSX_TEX_FMT_DXT23 ||
+                                base_fmt == RSX_TEX_FMT_DXT45;
+-        for (u32 i = 0; i < g.n_surfaces && !compressed; i++) {
+-            if (!g.surfaces[i].handle || g.surfaces[i].location != t.location ||
+-                g.surfaces[i].offset != t.offset)
+-                continue;
++        const u32 at = compressed ? ENG_INVALID
++                                  : eng_surface_find(t.location, t.offset, t.width, t.height);
++        if (at != ENG_INVALID) {
++            const u32 i = at;
+             surface_at = (int)i;
+             g.surfaces[i].last_use = g.frames;
+             /* A current attachment requires an ordered immutable copy; it
+              * cannot be sampled directly while the host pass writes it. */
+             for (u32 k = 0; k < n_targets; k++) if (target_slots[k] == i) own = 1;
+-            if (own) break;
+-            sampled = (int)i;
+-            break;
++            if (!own) sampled = (int)i;
+         }
+         /* The depth at this address, when it was written after any colour
+          * there: a depth-only pass names its zeta as a colour target too. */
+@@ -3924,6 +3957,20 @@ static void sink_clear(void* user, const rsx_dispatch* r, u32 mask)
+                 g.be->clear_color(g.be->user, s->handle, rgba);
+             wrote = 1;
+             g.surfaces[targets[i]].feedback_pass = 0;   /* its content was replaced */
++            /* The other views of the same bytes (eng_surface_get) are cleared
++             * with it: a zero colour is all-zero bits in every format. */
++            if (c || part != 1) continue;
++            for (u32 a = 0; a < g.n_surfaces; a++) {
++                eng_surface* v = &g.surfaces[a];
++                int is_target = 0;
++                for (u32 k = 0; k < n_targets; k++) if (targets[k] == a) is_target = 1;
++                if (is_target || !v->handle || v->location != s->location || v->offset != s->offset ||
++                    v->w * v->h * eng_format_bytes(v->fmt) != s->w * s->h * eng_format_bytes(s->fmt))
++                    continue;
++                g.be->clear_color(g.be->user, v->handle, rgba);
++                v->feedback_pass = 0;
++                eng_surfaces_wrote(&a, 1);
++            }
+         }
+         if (wrote) eng_surfaces_wrote(targets, n_targets);
+     }
+@@ -3994,10 +4041,8 @@ static u32 eng_present_surface(u32 buffer_id)
+ {
+     if (buffer_id < 8 && g.display_buffers[buffer_id].valid) {
+         const eng_display_buffer* d = &g.display_buffers[buffer_id];
+-        for (u32 i = 0; i < g.n_surfaces; i++)
+-            if (g.surfaces[i].handle && g.surfaces[i].location == d->location &&
+-                g.surfaces[i].offset == d->offset)
+-                return i;
++        const u32 i = eng_surface_find(d->location, d->offset, d->width, d->height);
++        if (i != ENG_INVALID) return i;
+     }
+     return eng_current_surface();
+ }
 diff --git a/libs/video/rsx_fp_decompiler.c b/libs/video/rsx_fp_decompiler.c
 index c2c760e8..a9aec1d0 100644
 --- a/libs/video/rsx_fp_decompiler.c
@@ -7057,6 +7235,19 @@ index c2c760e8..a9aec1d0 100644
      return h;
  }
  
+diff --git a/libs/video/rsx_present_thread.h b/libs/video/rsx_present_thread.h
+index d138a60e..ece16b41 100644
+--- a/libs/video/rsx_present_thread.h
++++ b/libs/video/rsx_present_thread.h
+@@ -108,6 +108,8 @@ static inline int  rsx_present_thread_submit(rsx_present_thread *pt, uint32_t su
+ static inline void rsx_present_thread_destroy(rsx_present_thread *pt) { (void)pt; }
+ static inline void rsx_present_thread_get_stats(rsx_present_thread *pt, rsx_present_thread_stats *out)
+ { (void)pt; if (out) memset(out, 0, sizeof *out); }
++/* The backends' show hooks read it; no present thread ever runs one here. */
++static inline uint64_t rsx_present_thread_now(void) { return 0; }
+ 
+ #else
+ 
 diff --git a/libs/video/rsx_vp_decompiler.c b/libs/video/rsx_vp_decompiler.c
 index 113553a8..b7ea58ae 100644
 --- a/libs/video/rsx_vp_decompiler.c
@@ -7084,6 +7275,73 @@ index 113553a8..b7ea58ae 100644
                      emit(&b, line);
                  }
                  handled = 0;
+diff --git a/libs/video/rsx_vulkan_backend.c b/libs/video/rsx_vulkan_backend.c
+index 6f325854..99a97cae 100644
+--- a/libs/video/rsx_vulkan_backend.c
++++ b/libs/video/rsx_vulkan_backend.c
+@@ -2276,12 +2276,40 @@ static void vk_dump_ppm(const unsigned char* rgba)
+  * on the fixed-function path, stay read-back presents.
+  * -------------------------------------------------------------------------*/
+ 
++/* rsx_vulkan_request_screenshot(path): the next presented frame as a PNG (the
++ * port's screenshot key). Any thread; the path is written before its first
++ * byte, which is what the present looks at. */
++extern int stbi_write_png(char const* filename, int w, int h, int comp, const void* data, int stride_in_bytes);   /* cellPngEnc.c */
++static char s_vk_shot[600];
++void rsx_vulkan_request_screenshot(const char* path)
++{
++    if (!path || !path[0] || strlen(path) >= sizeof s_vk_shot) return;
++    strcpy(s_vk_shot + 1, path + 1);
++    __atomic_store_n(&s_vk_shot[0], path[0], __ATOMIC_RELEASE);
++}
++
++/* present_mu held; `px` is the frame read back, RGBA. */
++static void vk_write_screenshot(const unsigned char* px)
++{
++    if (!__atomic_load_n(&s_vk_shot[0], __ATOMIC_ACQUIRE)) return;
++    const size_t n = (size_t)s_vk.width * s_vk.height;
++    unsigned char* rgb = (unsigned char*)malloc(n * 3);
++    if (rgb) {
++        for (size_t i = 0; i < n; i++) memcpy(rgb + i * 3, px + i * 4, 3);
++        if (!stbi_write_png(s_vk_shot, (int)s_vk.width, (int)s_vk.height, 3, rgb, (int)s_vk.width * 3))
++            VK_LOG("cannot write the screenshot %s\n", s_vk_shot);
++        free(rgb);
++    }
++    s_vk_shot[0] = 0;
++}
++
+ static int vk_present_direct_wanted(void)
+ {
+     static int enabled = -1;
+     if (enabled < 0) enabled = vk_env_on("PS3RECOMP_VK_DIRECT_PRESENT");
+     if (!enabled || !s_vk.eng_active) return 0;
+     /* A dump reads back only the presents it writes. */
++    if (s_vk_shot[0]) return 0;   /* so does a screenshot */
+     return !(s_vk.dump_path && ((s_vk.presented + 1u) % s_vk.dump_every) == 0);
+ }
+ 
+@@ -2313,6 +2341,7 @@ static void vk_present_complete_locked(void)
+     s_vk.presented++;
+     s_vk.present_readback_count++;
+     if (s_vk.dump_path && (s_vk.presented % s_vk.dump_every) == 0) vk_dump_ppm(px);
++    vk_write_screenshot(px);
+     if (s_vk.fps_on) metal_frame_rate_guest(&s_vk.fps);
+     vk_present_window();
+     if (s_vk.fps_on) vk_fps_report(0);
+diff --git a/libs/video/rsx_vulkan_backend.h b/libs/video/rsx_vulkan_backend.h
+index 30529c3e..78f465e3 100644
+--- a/libs/video/rsx_vulkan_backend.h
++++ b/libs/video/rsx_vulkan_backend.h
+@@ -95,6 +95,9 @@ void rsx_vulkan_backend_present(void);
+ void rsx_vulkan_backend_present_begin(void);
+ void rsx_vulkan_backend_present_finish(void);
+ 
++/* Write the next presented frame to `path` as a PNG. Any thread. */
++void rsx_vulkan_request_screenshot(const char* path);
++
+ /* Centre pixel of the last frame a present copied out, as 0xFFRRGGBB, or 0
+  * before the first. Unlike _readback_center(), which on the draw engine path
+  * reads the surface as it is now, this is what was shown. */
 diff --git a/runtime/ppu/ppu_fs.cpp b/runtime/ppu/ppu_fs.cpp
 index 76fc1973..87a7f66c 100644
 --- a/runtime/ppu/ppu_fs.cpp

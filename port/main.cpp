@@ -132,10 +132,27 @@ unsigned cellGcm_flip_request_count(void);
 extern "C" int  rsx_d3d12_backend_init(uint32_t w, uint32_t h, const char* title);
 extern "C" void rsx_d3d12_backend_present(void);
 extern "C" int  rsx_d3d12_backend_pump_messages(void);
+#  if defined(PS3RECOMP_RSX_VULKAN)
+extern "C" int  rsx_vulkan_backend_init(uint32_t w, uint32_t h, const char* title);
+extern "C" void rsx_vulkan_backend_present(void);
+extern "C" int  rsx_vulkan_backend_pump_messages(void);
+/* DIVA_RENDERER=vulkan: the Vulkan renderer (build.cmd with DIVA_VULKAN=1), the
+ * one a Linux or Android port needs. D3D12 stays the default. */
+static bool use_vulkan(void)
+{
+    static const bool v = [] { const char* e = getenv("DIVA_RENDERER"); return e && !strcmp(e, "vulkan"); }();
+    return v;
+}
+#  define rsx_backend_init    (use_vulkan() ? rsx_vulkan_backend_init : rsx_d3d12_backend_init)
+#  define rsx_backend_present (use_vulkan() ? rsx_vulkan_backend_present : rsx_d3d12_backend_present)
+#  define rsx_backend_pump    (use_vulkan() ? rsx_vulkan_backend_pump_messages : rsx_d3d12_backend_pump_messages)
+#  define RSX_BACKEND_NAME    (use_vulkan() ? "Vulkan" : "D3D12")
+#  else
 #  define rsx_backend_init    rsx_d3d12_backend_init
 #  define rsx_backend_present rsx_d3d12_backend_present
 #  define rsx_backend_pump    rsx_d3d12_backend_pump_messages
 #  define RSX_BACKEND_NAME    "D3D12"
+#  endif
 extern "C" void diva_options_menu_init(void);   /* options_menu.c: F1 */
 extern "C" void diva_mods_init(const char* root, const char* rom);   /* mods.cpp */
 extern "C" void diva_backup_saves(void);   /* save_backup.cpp */

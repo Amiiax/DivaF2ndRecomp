@@ -286,6 +286,17 @@ static void diva_ramdiff_tick(void)
  *   DIVA_STEPSCAN=<file>: scan when that file appears; its first line is the
  *   label (deleted once read). */
 extern "C" void rsx_d3d12_request_screenshot(const char* path);
+#ifdef PS3RECOMP_RSX_VULKAN
+extern "C" void rsx_vulkan_request_screenshot(const char* path);
+#endif
+/* Whichever renderer runs takes it (main.cpp, DIVA_RENDERER). */
+static void request_screenshot(const char* path)
+{
+    rsx_d3d12_request_screenshot(path);
+#ifdef PS3RECOMP_RSX_VULKAN
+    rsx_vulkan_request_screenshot(path);
+#endif
+}
 static void diva_stepscan_tick(void)
 {
     static int init = 0; static char path[512];
@@ -349,7 +360,7 @@ static void diva_stepscan_tick(void)
     fprintf(stderr, "[stepscan] %s: %zu floats with a steady step (%zu moved once), fps %d\n",
             fn, kept, cand.size(), s_fps_now);
     char shot[128]; snprintf(shot, sizeof shot, "stepscan_%s.png", label);
-    rsx_d3d12_request_screenshot(shot);
+    request_screenshot(shot);
     free(snap); snap = nullptr; cand.clear(); regs.clear(); phase = 0;
 }
 
@@ -469,7 +480,6 @@ static void diva_peek_tick(void)
  * the working directory), saves the next 4 presented frames as
  * f8/markNN_iii.bmp and runs the memory diff above into marks.txt. */
 extern "C" void rsx_d3d12_request_dump(const char* dir, const char* prefix, int n);
-extern "C" void rsx_d3d12_request_screenshot(const char* path);
 
 /* F12 in the game window: the next frame as a PNG in screenshots\ next to
  * settings.ini (DivaF2nd_<date>_<time>.png). DIVA_SHOT_AT=<frame>: a scripted
@@ -490,7 +500,7 @@ static void diva_screenshot_tick(unsigned long long frames, bool focused)
         if (FILE* f = fopen(sf, "r")) {
             if (fgets(to, sizeof to, f)) to[strcspn(to, "\r\n")] = 0;
             fclose(f); remove(sf);
-            if (to[0]) rsx_d3d12_request_screenshot(to);
+            if (to[0]) request_screenshot(to);
         }
     }
     if (!pressed) return;
@@ -510,7 +520,7 @@ static void diva_screenshot_tick(unsigned long long frames, bool focused)
     for (int k = 2; GetFileAttributesA(path) != INVALID_FILE_ATTRIBUTES && k < 100; k++)
         snprintf(path, sizeof path, "%s\\DivaF2nd_%04d-%02d-%02d_%02d-%02d-%02d_%d.png", dir,
                  t.wYear, t.wMonth, t.wDay, t.wHour, t.wMinute, t.wSecond, k);
-    rsx_d3d12_request_screenshot(path);
+    request_screenshot(path);
 }
 
 static void diva_f8_tick(void)
