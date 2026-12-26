@@ -50,7 +50,7 @@ $tools = @(
     @("$G/platform-tools_r37.0.3-win.zip", '7fea85bc18d0480bc81d3603952d666f49496e5a', 'sdk\platform-tools', 'platform-tools', ''),
     @('https://github.com/adoptium/temurin17-binaries/releases/download/jdk-17.0.21.1%2B2/OpenJDK17U-jdk_x64_windows_hotspot_17.0.21.1_2.zip',
       'eafba0944f777abdc74d5aad16049c9b5a1275b6ce99e2939ba9f7f3e6f08c87', 'jdk', 'jdk-17*', ''),
-    @('https://github.com/libsdl-org/SDL/releases/download/release-2.32.10/SDL2-2.32.10.tar.gz', '5f5993c530f084535c65a6879e9b26ad441169b3e25d789d83287040a9ca5165', 'sdl', 'SDL2-2.32.10', ''),
+    @('https://github.com/libsdl-org/SDL/releases/download/release-2.32.10/SDL2-2.32.10.zip', '12b2dc2eb8f2836100a7916b5d394a0c82f1f7e32693f95f98305403af242f08', 'sdl', 'SDL2-2.32.10', ''),
     @('https://ffmpeg.org/releases/ffmpeg-8.1.2.tar.xz', '464beb5e7bf0c311e68b45ae2f04e9cc2af88851abb4082231742a74d97b524c', 'ffmpeg-include', 'ffmpeg-8.1.2', 'ffmpeg-8.1.2\libav*\*.h'),
     @("https://repo1.maven.org/maven2/org/bytedeco/ffmpeg/$Ff/ffmpeg-$Ff-android-$FfArch.jar", $FfSha, "ffmpeg-$Abi", 'lib', "lib\$Abi\lib*.so")
 )
