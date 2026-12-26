@@ -56,7 +56,7 @@ inline std::vector<std::wstring> text_pages(const std::wstring& sample)
     more.erase(std::unique(more.begin(), more.end()), more.end());
     /* A smiley's letters, not the language's: only an alphabet that is there whole */
     for (const auto& [first, from, to] : { std::tuple{ 0x3B1, 0x370, 0x400 }, std::tuple{ 0x430, 0x400, 0x530 } })
-        if (more.find((wchar_t)first) == more.npos) std::erase_if(more, [&](wchar_t c) { return c >= from && c < to; });
+        if (more.find((wchar_t)first) == more.npos) std::erase_if(more, [from = from, to = to](wchar_t c) { return c >= from && c < to; });
     if (kana) {
         more.clear();
         for (wchar_t c = 0x3041; c <= 0x3093; c++) more += c;
