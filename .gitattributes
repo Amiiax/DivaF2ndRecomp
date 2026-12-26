@@ -1,0 +1,2 @@
+# bash refuses CRLF, also in a Windows clone used from WSL
+*.sh text eol=lf
