@@ -7645,6 +7645,141 @@ index d138a60e..ece16b41 100644
  
  #else
  
+diff --git a/libs/video/rsx_shader_spirv.cpp b/libs/video/rsx_shader_spirv.cpp
+index 4aa4a176..93abe7e7 100644
+--- a/libs/video/rsx_shader_spirv.cpp
++++ b/libs/video/rsx_shader_spirv.cpp
+@@ -37,6 +37,12 @@
+ #include <glslang/Public/ResourceLimits.h>
+ #include <glslang/SPIRV/GlslangToSpv.h>
+ 
++#include "rsx_fp_decompiler.h"
++#include "rsx_vp_decompiler.h"
++
++#include <atomic>
++#include <chrono>
++#include <filesystem>
+ #include <mutex>
+ #include <string>
+ #include <thread>
+@@ -282,6 +288,85 @@ extern "C" void rsx_hlsl_to_spirv_cache_stats(RsxSpirvCacheStats* out)
+     if (out) *out = c.stats;
+ }
+ 
++extern "C" int rsx_spirv_prepare_shaders(const char* dir, int once)
++{
++    namespace fs = std::filesystem;
++    Cache& c = cache();
++    std::lock_guard<std::mutex> guard(c.lock);
++    const std::string& out = cache_dir(c);
++    if (out.empty() || !glslang_ready()) return -1;
++    unsigned long long h = 0xcbf29ce484222325ull;
++    for (const char* p = __DATE__ __TIME__; *p; p++) { h ^= (unsigned char)*p; h *= 0x100000001b3ull; }
++    char mark[40];
++    snprintf(mark, sizeof mark, "/prepared-%016llx", h);
++    std::error_code ec;
++    if (once && fs::exists(out + mark, ec)) return 0;
++
++    std::vector<std::string> keys;                 /* stage, then the HLSL: what the draw engine asks for */
++    std::vector<char> hlsl(RSX_FP_HLSL_BUFFER_SIZE);
++    int unread = 0;
++    for (fs::directory_iterator it(dir, ec), end; !ec && it != end; it.increment(ec)) {
++        const std::string name = it->path().filename().string();
++        const bool vs = name.rfind("vp_", 0) == 0;
++        if (!vs && name.rfind("fp_", 0) != 0) continue;
++        u8 uc[8192 + 16] = {0};                    /* zero tail: the decompilers may read up to 4096 bytes */
++        FILE* f = fopen(it->path().string().c_str(), "rb");
++        const size_t len = f ? fread(uc, 1, 8192, f) : 0;
++        if (f) fclose(f);
++        u32 ctrl = 0;
++        memcpy(&ctrl, uc, sizeof ctrl);
++        /* Project DIVA binds its environment cube map on unit 5 under most 3D
++         * programs: each fragment program with unit 5 as 2D and as cube.
++         * shortcut: unit 5 only, add masks if a title binds others. */
++        for (int v = 0; v < (vs ? 1 : 2); v++) {
++            int n = -1;
++            if (vs) {
++                const u32 size = rsx_vp_program_size_instrs(uc, (u32)len) * 16u;
++                rsx_vp_input_analysis a = { 0xFFFFu, 0 };
++                const bool exact = rsx_vp_analyze_inputs(uc, size ? size : (u32)len, &a) > 0 && a.exact && a.input_mask;
++                rsx_vp_set_branch_bits(0);
++                if (len) n = rsx_vp_decompile_compact_ex(uc, size ? size : (u32)len, 0, exact ? a.input_mask : 0xFFFFu,
++                                                         hlsl.data(), (u32)hlsl.size());
++            } else if (len > 4) {
++                static const u8 none[16] = {0};
++                u32 constants = 0;
++                n = rsx_fp_decompile_buffered_shadow_color_expand_vol_ex(uc + 4, (u32)len - 4, ctrl, v ? 1u << 5 : 0, 0,
++                        nullptr, none, nullptr, hlsl.data(), (u32)hlsl.size(), &constants);
++            }
++            if (n <= 0) { unread++; break; }
++            keys.push_back(cache_key(hlsl.data(), vs ? RSX_SHADER_STAGE_VERTEX : RSX_SHADER_STAGE_FRAGMENT));
++        }
++    }
++    if (keys.empty()) { if (!once) fprintf(stderr, "[SPIRV] no shader in %s\n", dir); return -1; }
++
++    const auto t0 = std::chrono::steady_clock::now();
++    std::atomic<size_t> next{0};
++    std::atomic<int> failed{0}, had{0};
++    auto work = [&] {
++        for (size_t i; (i = next++) < keys.size(); ) {
++            const std::string path = cache_path(out, keys[i]);
++            std::vector<unsigned int> spirv;
++            if (cache_load(path, keys[i], spirv)) { had++; continue; }
++            char log[256];
++            if (translate(keys[i].c_str() + 1, keys[i][0] - '0', spirv, log, sizeof log)) failed++;
++            else cache_store(path, keys[i], spirv);
++        }
++    };
++    /* A quarter of the processors stays free. */
++    const unsigned cpus = std::thread::hardware_concurrency();
++    std::vector<std::thread> threads;
++    for (unsigned i = 1; i < cpus - (cpus + 3) / 4; i++) {
++        try { threads.emplace_back(work); } catch (const std::system_error&) { break; }
++    }
++    work();
++    for (std::thread& t : threads) t.join();
++    fprintf(stderr, "[SPIRV] %zu programs, %d already there, %d failed, %d not decompiled, %.1f s (%zu threads)\n",
++            keys.size(), had.load(), failed.load(), unread,
++            std::chrono::duration<double>(std::chrono::steady_clock::now() - t0).count(), threads.size() + 1);
++    if (FILE* m = fopen((out + mark).c_str(), "wb")) fclose(m);
++    return failed + unread;
++}
++
+ extern "C" void rsx_hlsl_to_spirv_cache_reset(void)
+ {
+     Cache& c = cache();
+@@ -313,4 +398,10 @@ extern "C" void rsx_hlsl_to_spirv_cache_stats(RsxSpirvCacheStats* out)
+ 
+ extern "C" void rsx_hlsl_to_spirv_cache_reset(void) {}
+ 
++extern "C" int rsx_spirv_prepare_shaders(const char* dir, int once)
++{
++    (void)dir; (void)once;
++    return -1;
++}
++
+ #endif
+diff --git a/libs/video/rsx_shader_spirv.h b/libs/video/rsx_shader_spirv.h
+index b9f67f57..9cc2a799 100644
+--- a/libs/video/rsx_shader_spirv.h
++++ b/libs/video/rsx_shader_spirv.h
+@@ -72,6 +72,16 @@ void rsx_hlsl_to_spirv_cache_stats(RsxSpirvCacheStats* out);
+  * PS3RECOMP_SPIRV_CACHE again on the next request. Disk files stay. */
+ void rsx_hlsl_to_spirv_cache_reset(void);
+ 
++/* Translate every program tools/extract_shaders.py wrote into `dir`
++ * (fp_*.bin: u32 shader control + ucode; vp_*.bin: ucode as the RSX state
++ * stores it) into the disk cache, on several threads, so no scene freezes on
++ * the programs it meets first. The HLSL is the draw engine's own, without the
++ * variants that depend on other state (cube maps on units other than 5, gamma,
++ * depth textures): those are translated at first use, as before. `once`: do
++ * nothing when this build already did it. Returns the number of failures, -1
++ * when there is nothing to read or no disk cache. */
++int rsx_spirv_prepare_shaders(const char* dir, int once);
++
+ #ifdef __cplusplus
+ }
+ #endif
 diff --git a/libs/video/rsx_vp_decompiler.c b/libs/video/rsx_vp_decompiler.c
 index 113553a8..b7ea58ae 100644
 --- a/libs/video/rsx_vp_decompiler.c

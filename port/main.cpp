@@ -629,6 +629,14 @@ static void port_extension_stop_once(void)
 }
 
 extern "C" int rsx_d3d12_prepare_shaders(const char* dir, int once);
+extern "C" int rsx_spirv_prepare_shaders(const char* dir, int once);
+static int prepare_shaders(const char* dir, int once)
+{
+#if defined(PS3RECOMP_RSX_VULKAN)
+    if (use_vulkan()) return rsx_spirv_prepare_shaders(dir, once);
+#endif
+    return rsx_d3d12_prepare_shaders(dir, once);
+}
 
 /* What this game needs from the Vulkan renderer: the guest's own programs,
  * draws in batches (one submission per draw is 10 times slower) and its
@@ -653,8 +661,9 @@ static void vulkan_defaults(void)
 int main(int argc, char** argv)
 {
     /* tools/Prepare.ps1: compile the shaders tools/extract_shaders.py wrote into the cache. */
+    if (use_vulkan()) vulkan_defaults();
     if (argc == 3 && !strcmp(argv[1], "--prepare-shaders"))
-        return rsx_d3d12_prepare_shaders(argv[2], 0) < 0 ? 1 : 0;
+        return prepare_shaders(argv[2], 0) < 0 ? 1 : 0;
     if (argc < 2) {
         printf("usage: %s <PPU ELF>\n", argv[0]);
         return 2;
@@ -683,11 +692,10 @@ int main(int argc, char** argv)
     /* Shaders not prepared yet in this cache (RecompLauncher's own folder, a
      * cleared cache, a new build): compile them now, once, so no song freezes. */
     { char d[MAX_PATH]; DWORD n = GetModuleFileNameA(NULL, d, MAX_PATH);
-      if (n && n < MAX_PATH - 20 && !use_vulkan()) { *strrchr(d, '\\') = 0; strcat(d, "\\..\\..\\shaders");
-                                    rsx_d3d12_prepare_shaders(d, 1); } }
+      if (n && n < MAX_PATH - 20) { *strrchr(d, '\\') = 0; strcat(d, "\\..\\..\\shaders");
+                                    prepare_shaders(d, 1); } }
     diva_options_menu_init();
 #endif
-    if (use_vulkan()) vulkan_defaults();
 
     printf("=== ps3recomp game runner ===\n");
 
