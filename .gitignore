@@ -90,3 +90,4 @@ mods/
 screenshots/
 crashes/
 port/build-vulkan/
+port/build-linux/

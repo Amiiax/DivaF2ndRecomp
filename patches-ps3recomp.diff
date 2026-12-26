@@ -1,10 +1,18 @@
 diff --git a/libs/audio/cellAudio.c b/libs/audio/cellAudio.c
-index a21adb80..4fca7b1f 100644
+index a21adb80..79ea2bbe 100644
 --- a/libs/audio/cellAudio.c
 +++ b/libs/audio/cellAudio.c
-@@ -365,6 +365,29 @@ static void audio_backend_shutdown(void)
-     }
- }
+@@ -102,6 +102,7 @@ extern uint32_t sys_event_queue_create_direct(uint64_t key, int32_t size);
+   #include <unistd.h>
+   #include <time.h>
+   #include <errno.h>   /* EINTR from clock_nanosleep */
++  #include "../../runtime/platform/win32_compat.h"   /* Sleep, GetTickCount64, QueryPerformanceCounter */
+   typedef pthread_t thread_t;
+   typedef pthread_mutex_t mutex_t;
+   #define mutex_init(m)    pthread_mutex_init(m, NULL)
+@@ -167,9 +168,64 @@ static float s_mix_buffer[CELL_AUDIO_BLOCK_SAMPLES * 2];
+  * Host audio output backend
+  * -----------------------------------------------------------------------*/
  
 +/* Set by a port's options menu:
 + *   g_ps3_paused             -- no blocks mixed, no notifications: a title
@@ -17,6 +25,7 @@ index a21adb80..4fca7b1f 100644
 +
 +static int audio_app_focused(void)
 +{
++#ifdef _WIN32
 +    static ULONGLONG s_at = 0; static int s_focused = 1;
 +    const ULONGLONG now = GetTickCount64();
 +    if (now - s_at >= 100) {
@@ -27,18 +36,110 @@ index a21adb80..4fca7b1f 100644
 +        s_focused = fg && pid == GetCurrentProcessId();
 +    }
 +    return s_focused;
++#elif AUDIO_BACKEND_SDL2
++    return !(SDL_WasInit(SDL_INIT_VIDEO) & SDL_INIT_VIDEO) || SDL_GetKeyboardFocus() != NULL;
++#else
++    return 1;
++#endif
 +}
 +
++/* The gain at the device right now. */
++static float audio_gain(void)
++{
++    return g_audio_mute_background && !audio_app_focused() ? 0.0f : g_audio_volume;
++}
++
+ #if AUDIO_BACKEND_SDL2
+ 
+ static SDL_AudioDeviceID s_sdl_audio_dev = 0;
++static SDL_AudioStream*  s_sdl_stream = NULL;   /* under SDL_LockAudioDevice */
++
++/* A callback and not SDL_QueueAudio: SDL gives the queue's thread a 64 KB stack,
++ * and glibc refuses one smaller than the program's thread-local variables. */
++static void SDLCALL sdl_audio_fill(void* user, Uint8* out, int len)
++{
++    (void)user;
++    int n = SDL_AudioStreamGet(s_sdl_stream, out, len);
++    if (n < 0) n = 0;
++    memset(out + n, 0, (size_t)(len - n));
++}
++
++static u32 audio_backend_queued_samples(void)
++{
++    if (!s_sdl_audio_dev) return 0;
++    SDL_LockAudioDevice(s_sdl_audio_dev);
++    const int bytes = SDL_AudioStreamAvailable(s_sdl_stream);
++    SDL_UnlockAudioDevice(s_sdl_audio_dev);
++    return (u32)bytes / (2 * sizeof(float));
++}
+ 
+ static int audio_backend_init(void)
+ {
+@@ -186,7 +242,9 @@ static int audio_backend_init(void)
+     want.format   = AUDIO_F32SYS;
+     want.channels = 2;
+     want.samples  = CELL_AUDIO_BLOCK_SAMPLES;
+-    want.callback = NULL; /* We'll use SDL_QueueAudio */
++    want.callback = sdl_audio_fill;
++    s_sdl_stream = SDL_NewAudioStream(AUDIO_F32SYS, 2, CELL_AUDIO_SAMPLE_RATE, AUDIO_F32SYS, 2, CELL_AUDIO_SAMPLE_RATE);
++    if (!s_sdl_stream) return -1;
+ 
+     s_sdl_audio_dev = SDL_OpenAudioDevice(NULL, 0, &want, &have, 0);
+     if (s_sdl_audio_dev == 0) {
+@@ -203,14 +261,23 @@ static void audio_backend_shutdown(void)
+     if (s_sdl_audio_dev) {
+         SDL_CloseAudioDevice(s_sdl_audio_dev);
+         s_sdl_audio_dev = 0;
++        SDL_FreeAudioStream(s_sdl_stream);
++        s_sdl_stream = NULL;
+     }
+ }
+ 
  static void audio_backend_submit(const float* stereo_samples, u32 num_samples)
  {
-     if (!s_wasapi_render) return;
-@@ -388,7 +411,13 @@ static void audio_backend_submit(const float* stereo_samples, u32 num_samples)
+     if (s_sdl_audio_dev) {
+-        SDL_QueueAudio(s_sdl_audio_dev, stereo_samples,
+-                       num_samples * 2 * sizeof(float));
++        static int mute = -1;               /* PS3_MUTE=1: see the WASAPI side */
++        if (mute < 0) mute = getenv("PS3_MUTE") ? 1 : 0;
++        const float vol = mute ? 0.0f : audio_gain();
++        float out[CELL_AUDIO_BLOCK_SAMPLES * 2];
++        if (num_samples > CELL_AUDIO_BLOCK_SAMPLES) num_samples = CELL_AUDIO_BLOCK_SAMPLES;
++        for (u32 i = 0; i < num_samples * 2; i++) out[i] = stereo_samples[i] * vol;
++        SDL_LockAudioDevice(s_sdl_audio_dev);
++        SDL_AudioStreamPut(s_sdl_stream, out, (int)(num_samples * 2 * sizeof(float)));
++        SDL_UnlockAudioDevice(s_sdl_audio_dev);
+     }
+ }
+ 
+@@ -218,20 +285,11 @@ static void audio_backend_submit(const float* stereo_samples, u32 num_samples)
+ static int audio_backend_room(void)
+ {
+     if (!s_sdl_audio_dev) return -1;
+-    return SDL_GetQueuedAudioSize(s_sdl_audio_dev) / (2 * sizeof(float)) <
+-           CELL_AUDIO_BLOCK_SAMPLES * 4 ? CELL_AUDIO_BLOCK_SAMPLES : 0;
++    return audio_backend_queued_samples() < CELL_AUDIO_BLOCK_SAMPLES * 4 ? CELL_AUDIO_BLOCK_SAMPLES : 0;
+ }
+ 
+ static void audio_backend_wait(void) { SDL_Delay(1); }
+ 
+-static u32 audio_backend_queued_samples(void)
+-{
+-    if (s_sdl_audio_dev) {
+-        return SDL_GetQueuedAudioSize(s_sdl_audio_dev) / (2 * sizeof(float));
+-    }
+-    return 0;
+-}
+-
+ #endif /* AUDIO_BACKEND_SDL2 */
+ 
+ #if AUDIO_BACKEND_WASAPI
+@@ -388,7 +446,12 @@ static void audio_backend_submit(const float* stereo_samples, u32 num_samples)
           * path. For unattended runs. */
          static int mute = -1;
          if (mute < 0) mute = getenv("PS3_MUTE") ? 1 : 0;
 -        memcpy(buf, stereo_samples, num_samples * 2 * sizeof(float));
-+        float vol = g_audio_volume;
-+        if (g_audio_mute_background && !audio_app_focused()) vol = 0.0f;
++        const float vol = audio_gain();
 +        if (vol >= 0.999f) memcpy(buf, stereo_samples, num_samples * 2 * sizeof(float));
 +        else {
 +            float* d = (float*)buf;
@@ -47,7 +148,7 @@ index a21adb80..4fca7b1f 100644
          s_wasapi_render->lpVtbl->ReleaseBuffer(s_wasapi_render, num_samples,
                                                 mute ? AUDCLNT_BUFFERFLAGS_SILENT : 0);
      }
-@@ -439,6 +468,63 @@ static inline float ld_be_f32(const float* p)
+@@ -439,6 +502,61 @@ static inline float ld_be_f32(const float* p)
  }
  
  /* Mix one block from all active ports into s_mix_buffer (stereo float) */
@@ -93,25 +194,23 @@ index a21adb80..4fca7b1f 100644
 +        mutex_unlock(&s_audio_mutex);
 +        if (!port.in_use || !port.running || !port.buffer || !s_port_prev_nz[p]) continue;
 +        if (!audio_port_block_incomplete(&port)) continue;
-+#ifdef _WIN32
 +        LARGE_INTEGER qf, t0, now; QueryPerformanceFrequency(&qf); QueryPerformanceCounter(&t0);
 +        int filled = 0;
 +        for (;;) {
-+            YieldProcessor(); Sleep(0);
++            Sleep(0);
 +            if (!s_ports[p].running) break;             /* stopped meanwhile */
 +            if (!audio_port_block_incomplete(&port)) { filled = 1; break; }
 +            QueryPerformanceCounter(&now);
 +            if ((now.QuadPart - t0.QuadPart) * 1000 >= (long long)late_ms * qf.QuadPart) break;
 +        }
 +        if (filled) g_audio_late_saved++; else g_audio_late_missed++;
-+#endif
 +    }
 +}
 +
  static void audio_mix_one_block(void)
  {
      memset(s_mix_buffer, 0, sizeof(s_mix_buffer));
-@@ -534,9 +620,31 @@ static void audio_mix_one_block(void)
+@@ -534,9 +652,31 @@ static void audio_mix_one_block(void)
              s_mix_buffer[s * 2 + 1] += right;
          }
  
@@ -143,7 +242,7 @@ index a21adb80..4fca7b1f 100644
          memset(src, 0, CELL_AUDIO_BLOCK_SAMPLES * nch * sizeof(float));
  
          /* Keep the monotonic counter for tags/timestamps, but publish the
-@@ -624,6 +732,7 @@ static unsigned __stdcall audio_mix_thread_func(void* arg)
+@@ -624,6 +764,7 @@ static unsigned __stdcall audio_mix_thread_func(void* arg)
      LARGE_INTEGER qf, q0; QueryPerformanceFrequency(&qf); QueryPerformanceCounter(&q0);
      unsigned long long blocks = 0;
      while (s_mix_thread_running) {
@@ -151,7 +250,7 @@ index a21adb80..4fca7b1f 100644
          const int room = audio_backend_room();
          if (room >= 0 && room < CELL_AUDIO_BLOCK_SAMPLES) { audio_backend_wait(); continue; }
  #if AUDIO_BACKEND_WASAPI
-@@ -632,7 +741,29 @@ static unsigned __stdcall audio_mix_thread_func(void* arg)
+@@ -632,7 +773,29 @@ static unsigned __stdcall audio_mix_thread_func(void* arg)
          if (room >= 0 && blocks > 64 &&
              (UINT32)room + CELL_AUDIO_BLOCK_SAMPLES / 2 >= s_wasapi_buf_frames) g_audio_underruns++;
  #endif
@@ -182,7 +281,7 @@ index a21adb80..4fca7b1f 100644
              LARGE_INTEGER now; QueryPerformanceCounter(&now);
              const long long due = q0.QuadPart +
                  (long long)(blocks * CELL_AUDIO_BLOCK_SAMPLES * qf.QuadPart / CELL_AUDIO_SAMPLE_RATE);
-@@ -644,6 +775,7 @@ static unsigned __stdcall audio_mix_thread_func(void* arg)
+@@ -644,6 +807,7 @@ static unsigned __stdcall audio_mix_thread_func(void* arg)
                      (long long)(blocks * CELL_AUDIO_BLOCK_SAMPLES * qf.QuadPart / CELL_AUDIO_SAMPLE_RATE);
          }
          blocks++;
@@ -190,7 +289,7 @@ index a21adb80..4fca7b1f 100644
          /* Mix and submit one block */
          audio_mix_one_block();
          /* AUDIO_PEAK=1: report the mixed block's peak amplitude periodically so
-@@ -661,15 +793,16 @@ static unsigned __stdcall audio_mix_thread_func(void* arg)
+@@ -661,15 +825,16 @@ static unsigned __stdcall audio_mix_thread_func(void* arg)
              { int nz = 0; for (u32 i = 0; i < CELL_AUDIO_BLOCK_SAMPLES * 2; i++) if (s_mix_buffer[i] != 0.0f) { nz = 1; break; }
                if (!nz) z++; }
              if (now - t0 >= 5000) {
@@ -212,6 +311,22 @@ index a21adb80..4fca7b1f 100644
                  n = z = 0; d0 = g_audio_dropped; u0 = g_audio_underruns; t0 = now; } } }
  
          /* Notify event queues */
+@@ -701,6 +866,7 @@ static void* audio_mix_thread_func(void* arg)
+ 
+     unsigned long blocks = 0; float peak = 0.0f;
+     while (s_mix_thread_running) {
++        if (g_ps3_paused) { Sleep(5); continue; }   /* the pacer drops what it missed */
+         clock_gettime(CLOCK_MONOTONIC, &clock);
+         now_ns = (uint64_t)clock.tv_sec * ns_per_second + (uint64_t)clock.tv_nsec;
+ 
+@@ -729,6 +895,7 @@ static void* audio_mix_thread_func(void* arg)
+         }
+         if (dec.action == AUDIO_PACE_ACTION_SKIP) continue;   /* the queue is at HI */
+ 
++        audio_wait_late_blocks();
+         audio_mix_one_block();
+         audio_dump_mix();
+         audio_backend_submit(s_mix_buffer, CELL_AUDIO_BLOCK_SAMPLES);
 diff --git a/libs/codec/cellAdec.c b/libs/codec/cellAdec.c
 index c32d7676..ab9fbae5 100644
 --- a/libs/codec/cellAdec.c
@@ -821,11 +936,61 @@ index 7e222c92..e4c6f4d5 100644
          return rc;
      }
      if (!v->hasPic)
+diff --git a/libs/filesystem/edat.c b/libs/filesystem/edat.c
+index edb4ac52..58d38e88 100644
+--- a/libs/filesystem/edat.c
++++ b/libs/filesystem/edat.c
+@@ -357,6 +357,17 @@ static uint64_t be64(const uint8_t* p) { return ((uint64_t)be32(p) << 32) | be32
+ /* ---------------------------------------------------------------------------
+  * Self-test
+  * -----------------------------------------------------------------------*/
++void edat_aes128_ecb(const uint8_t key[16], uint8_t* data, size_t n, int encrypt)
++{
++    uint8_t rk[176], o[16];
++    aes128_expand(key, rk);
++    for (size_t i = 0; i + 16 <= n; i += 16) {
++        if (encrypt) aes128_encrypt_block(rk, data + i, o);
++        else         aes128_decrypt_block(rk, data + i, o);
++        memcpy(data + i, o, 16);
++    }
++}
++
+ int edat_selftest(void)
+ {
+     /* FIPS-197 AES-128 */
+diff --git a/libs/filesystem/edat.h b/libs/filesystem/edat.h
+index 6f4fd64d..c44b0ea3 100644
+--- a/libs/filesystem/edat.h
++++ b/libs/filesystem/edat.h
+@@ -63,6 +63,10 @@ void edat_add_klicensee(const uint8_t klic[16]);
+  * expensive failure mode this file can have. */
+ int edat_selftest(void);
+ 
++/* AES-128-ECB over n bytes (a multiple of 16), in place: for a port whose title
++ * keeps its own files in it. */
++void edat_aes128_ecb(const uint8_t key[16], uint8_t* data, size_t n, int encrypt);
++
+ #ifdef __cplusplus
+ }
+ #endif
 diff --git a/libs/input/cellPad.c b/libs/input/cellPad.c
-index ab241cfa..7da42815 100644
+index ab241cfa..010aa0b3 100644
 --- a/libs/input/cellPad.c
 +++ b/libs/input/cellPad.c
-@@ -97,6 +97,14 @@ static int           s_pad_initialized = 0;
+@@ -20,6 +20,12 @@
+ #include "../../runtime/platform/win32_compat.h"   /* GetTickCount64 on POSIX */
+ #include "../../runtime/ppu/ppu_memory.h"   /* GUEST_PTR, vm_write*: guest EA -> host */
+ #include "ps3emu/log_first.h"
++#ifdef _WIN32
++  #define pad_stricmp _stricmp
++#else
++  #include <strings.h>
++  #define pad_stricmp strcasecmp
++#endif
+ 
+ /* PAD_CLOCK=flips: PAD_SCRIPT and PAD_STICK times count guest flips instead of
+  * wall-clock seconds. A loaded machine runs a title at a third of its usual
+@@ -97,6 +103,14 @@ static int           s_pad_initialized = 0;
  static u32           s_max_connect = 0;
  static u32           s_port_setting[CELL_PAD_MAX_PORT_NUM];
  static PadHostState  s_host_state[PAD_MAX_HOST_PORTS];
@@ -840,7 +1005,7 @@ index ab241cfa..7da42815 100644
  /* Per-port "a report has arrived since your last read" flag; see cellPadGetData. */
  static int s_data_fresh[PAD_MAX_HOST_PORTS];
  
-@@ -184,11 +192,16 @@ static PadRumble s_rumble[PAD_MAX_HOST_PORTS];
+@@ -184,11 +198,16 @@ static PadRumble s_rumble[PAD_MAX_HOST_PORTS];
  
  static unsigned long long pad_now_ms(void);
  
@@ -859,7 +1024,7 @@ index ab241cfa..7da42815 100644
  }
  
  /* Keyboard fallback for port 0.
-@@ -237,6 +250,74 @@ static int pad_key_down(int key) { return (GetAsyncKeyState(key) & 0x8000) != 0;
+@@ -237,6 +256,42 @@ static int pad_key_down(int key) { return (GetAsyncKeyState(key) & 0x8000) != 0;
  #define PADKEY_2 '2'
  #define PADKEY_RETURN VK_RETURN
  #define PADKEY_TAB VK_TAB
@@ -899,6 +1064,53 @@ index ab241cfa..7da42815 100644
 +    return 0;
 +}
 +
+ #elif defined(__APPLE__) && !defined(PS3RECOMP_PAD_KEYBOARD_SDL)
+ /* macOS: virtual key codes (Carbon HIToolbox/Events.h kVK_*), polled with CGEventSourceKeyState,
+  * which needs no event tap and no window. "Focused" is NSApplication.isActive of this process,
+@@ -285,6 +340,37 @@ static int pad_key_down(int key)
+ {
+     return SDL_GetKeyboardState(NULL)[key] != 0;
+ }
++/* The names of PAD_KEYMAP_FILE (see the XInput side). A letter is the key that
++ * types it on the player's own layout. */
++static int pad_key_from_name(const char* s)
++{
++    static const struct { const char* name; int key; } names[] = {
++        { "up", SDL_SCANCODE_UP }, { "down", SDL_SCANCODE_DOWN }, { "left", SDL_SCANCODE_LEFT }, { "right", SDL_SCANCODE_RIGHT },
++        { "enter", SDL_SCANCODE_RETURN }, { "tab", SDL_SCANCODE_TAB }, { "space", SDL_SCANCODE_SPACE },
++        { "escape", SDL_SCANCODE_ESCAPE }, { "backspace", SDL_SCANCODE_BACKSPACE }, { "shift", SDL_SCANCODE_LSHIFT },
++        { "ctrl", SDL_SCANCODE_LCTRL }, { "alt", SDL_SCANCODE_LALT }, { "lshift", SDL_SCANCODE_LSHIFT },
++        { "rshift", SDL_SCANCODE_RSHIFT }, { "lctrl", SDL_SCANCODE_LCTRL }, { "rctrl", SDL_SCANCODE_RCTRL },
++        { "insert", SDL_SCANCODE_INSERT }, { "delete", SDL_SCANCODE_DELETE }, { "home", SDL_SCANCODE_HOME },
++        { "end", SDL_SCANCODE_END }, { "pageup", SDL_SCANCODE_PAGEUP }, { "pagedown", SDL_SCANCODE_PAGEDOWN },
++        { "comma", SDL_SCANCODE_COMMA }, { "period", SDL_SCANCODE_PERIOD }, { "minus", SDL_SCANCODE_MINUS },
++        { "numpad0", SDL_SCANCODE_KP_0 }, { "numpad1", SDL_SCANCODE_KP_1 }, { "numpad2", SDL_SCANCODE_KP_2 },
++        { "numpad3", SDL_SCANCODE_KP_3 }, { "numpad4", SDL_SCANCODE_KP_4 }, { "numpad5", SDL_SCANCODE_KP_5 },
++        { "numpad6", SDL_SCANCODE_KP_6 }, { "numpad7", SDL_SCANCODE_KP_7 }, { "numpad8", SDL_SCANCODE_KP_8 },
++        { "numpad9", SDL_SCANCODE_KP_9 },
++    };
++    if (s[0] && !s[1]) {
++        const char c = s[0] >= 'A' && s[0] <= 'Z' ? (char)(s[0] - 'A' + 'a') : s[0];
++        if (c >= '0' && c <= '9') return c == '0' ? SDL_SCANCODE_0 : SDL_SCANCODE_1 + (c - '1');
++        return c >= 'a' && c <= 'z' ? (int)SDL_GetScancodeFromKey(c) : 0;
++    }
++    if ((s[0] == 'f' || s[0] == 'F') && s[1] >= '1' && s[1] <= '9') {
++        const int n = atoi(s + 1);
++        if (n >= 1 && n <= 24) return n <= 12 ? SDL_SCANCODE_F1 + n - 1 : SDL_SCANCODE_F13 + n - 13;
++    }
++    for (unsigned i = 0; i < sizeof names / sizeof names[0]; i++)
++        if (pad_stricmp(s, names[i].name) == 0) return names[i].key;
++    return 0;
++}
+ #define PADKEY_UP SDL_SCANCODE_UP
+ #define PADKEY_DOWN SDL_SCANCODE_DOWN
+ #define PADKEY_LEFT SDL_SCANCODE_LEFT
+@@ -301,6 +387,42 @@ static int pad_key_down(int key)
+ #define PADKEY_TAB SDL_SCANCODE_TAB
+ #endif
+ 
++#if PAD_BACKEND_XINPUT || !defined(__APPLE__) || defined(PS3RECOMP_PAD_KEYBOARD_SDL)
++#define PAD_KEYMAP 1
 +/* Key for one button from PAD_KEYMAP_FILE, 0 to keep the default. */
 +static int pad_keymap_lookup(u16 btn)
 +{
@@ -922,7 +1134,7 @@ index ab241cfa..7da42815 100644
 +        char btn_name[64], key_name[64];
 +        if (sscanf(line, " %63[^= \t] = %63s", btn_name, key_name) != 2) continue;
 +        for (unsigned i = 0; i < sizeof buttons / sizeof buttons[0]; i++) {
-+            if (buttons[i].btn != btn || _stricmp(btn_name, buttons[i].name) != 0) continue;
++            if (buttons[i].btn != btn || pad_stricmp(btn_name, buttons[i].name) != 0) continue;
 +            int k = pad_key_from_name(key_name);
 +            if (k) vk = k;
 +            else printf("[cellPad] %s: unknown key '%s' for %s\n", path, key_name, btn_name);
@@ -931,10 +1143,12 @@ index ab241cfa..7da42815 100644
 +    fclose(f);
 +    return vk;
 +}
- #elif defined(__APPLE__) && !defined(PS3RECOMP_PAD_KEYBOARD_SDL)
- /* macOS: virtual key codes (Carbon HIToolbox/Events.h kVK_*), polled with CGEventSourceKeyState,
-  * which needs no event tap and no window. "Focused" is NSApplication.isActive of this process,
-@@ -318,7 +399,7 @@ static void pad_poll_keyboard(void)
++#endif
++
+ static void pad_poll_keyboard(void)
+ {
+     static int off = -1;
+@@ -318,7 +440,7 @@ static void pad_poll_keyboard(void)
          return;
      }
  
@@ -943,11 +1157,11 @@ index ab241cfa..7da42815 100644
          { PADKEY_UP,     CELL_PAD_CTRL_UP },      { PADKEY_DOWN,  CELL_PAD_CTRL_DOWN },
          { PADKEY_LEFT,   CELL_PAD_CTRL_LEFT },    { PADKEY_RIGHT, CELL_PAD_CTRL_RIGHT },
          { PADKEY_Z,      CELL_PAD_CTRL_CROSS },   { PADKEY_X,     CELL_PAD_CTRL_CIRCLE },
-@@ -328,6 +409,28 @@ static void pad_poll_keyboard(void)
+@@ -328,6 +450,28 @@ static void pad_poll_keyboard(void)
          { PADKEY_RETURN, CELL_PAD_CTRL_START },   { PADKEY_TAB,   CELL_PAD_CTRL_SELECT },
      };
  
-+#if PAD_BACKEND_XINPUT
++#if PAD_KEYMAP
 +    static int keymap_loaded = 0;
 +    static int default_vk[sizeof map / sizeof map[0]];
 +    if (!keymap_loaded)
@@ -972,7 +1186,7 @@ index ab241cfa..7da42815 100644
      u16 btns = 0;
      for (unsigned i = 0; i < sizeof map / sizeof map[0]; i++)
          if (pad_key_down(map[i].vk)) btns |= map[i].btn;
-@@ -417,6 +520,16 @@ static u8 pad_xinput_stick_to_u8(short raw, short deadzone)
+@@ -417,6 +561,16 @@ static u8 pad_xinput_stick_to_u8(short raw, short deadzone)
  #define PAD_EMPTY_RECHECK_MS 1000
  static unsigned long long s_pad_empty_until[PAD_MAX_HOST_PORTS];
  
@@ -989,7 +1203,7 @@ index ab241cfa..7da42815 100644
  static void pad_poll_xinput(void)
  {
      const unsigned long long now = pad_now_ms();
-@@ -431,12 +544,14 @@ static void pad_poll_xinput(void)
+@@ -431,12 +585,14 @@ static void pad_poll_xinput(void)
          DWORD result = p_xi_get_state ? p_xi_get_state((DWORD)i, &state)
                                        : ERROR_DEVICE_NOT_CONNECTED;
          if (result != ERROR_SUCCESS) {
@@ -1004,7 +1218,7 @@ index ab241cfa..7da42815 100644
  
          s_host_state[i].connected = 1;
          XINPUT_GAMEPAD* gp = &state.Gamepad;
-@@ -489,6 +604,160 @@ static void pad_poll_xinput(void)
+@@ -489,6 +645,160 @@ static void pad_poll_xinput(void)
      }
  }
  
@@ -1165,7 +1379,36 @@ index ab241cfa..7da42815 100644
  static void pad_init_backend(void)
  {
      /* XInput needs no explicit init, only the run-time load of the DLL */
-@@ -789,7 +1058,21 @@ static unsigned long long pad_now_ms(void)
+@@ -508,6 +818,18 @@ static void pad_shutdown_backend(void)
+ 
+ #if PAD_BACKEND_SDL2
+ 
++/* Xbox pads among them (the port's "Button icons: Auto" option). */
++int cellPad_xinput_pads(void)
++{
++    int n = 0;
++    for (int i = 0; i < PAD_MAX_HOST_PORTS; i++) {
++        SDL_GameController* gc = s_sdl_controllers[i];
++        const SDL_GameControllerType t = gc ? SDL_GameControllerGetType(gc) : SDL_CONTROLLER_TYPE_UNKNOWN;
++        n += t == SDL_CONTROLLER_TYPE_XBOX360 || t == SDL_CONTROLLER_TYPE_XBOXONE;
++    }
++    return n;
++}
++
+ static u8 pad_sdl_axis_to_u8(int raw)
+ {
+     /* SDL axis: -32768..32767 -> 0..255 with center at 128 */
+@@ -664,6 +986,9 @@ static void pad_poll_sdl2(void)
+ 
+         u16 btns = 0;
+         if (SDL_GameControllerGetButton(gc, SDL_CONTROLLER_BUTTON_BACK))          btns |= CELL_PAD_CTRL_SELECT;
++#if SDL_VERSION_ATLEAST(2, 0, 14)
++        if (SDL_GameControllerGetButton(gc, SDL_CONTROLLER_BUTTON_TOUCHPAD))      btns |= CELL_PAD_CTRL_SELECT;
++#endif
+         if (SDL_GameControllerGetButton(gc, SDL_CONTROLLER_BUTTON_LEFTSTICK))     btns |= CELL_PAD_CTRL_L3;
+         if (SDL_GameControllerGetButton(gc, SDL_CONTROLLER_BUTTON_RIGHTSTICK))    btns |= CELL_PAD_CTRL_R3;
+         if (SDL_GameControllerGetButton(gc, SDL_CONTROLLER_BUTTON_START))         btns |= CELL_PAD_CTRL_START;
+@@ -789,7 +1114,21 @@ static unsigned long long pad_now_ms(void)
  #endif
  }
  
@@ -1187,7 +1430,7 @@ index ab241cfa..7da42815 100644
  {
      static unsigned long long s_last_ms = 0;
      unsigned long long now = pad_now_ms();
-@@ -803,14 +1086,38 @@ static void pad_poll_backend(void)
+@@ -803,14 +1142,38 @@ static void pad_poll_backend(void)
  
  #if PAD_BACKEND_XINPUT
      pad_poll_xinput();
@@ -1227,7 +1470,7 @@ index ab241cfa..7da42815 100644
  /* ---------------------------------------------------------------------------
   * API implementations
   * -----------------------------------------------------------------------*/
-@@ -956,6 +1263,18 @@ skip_inject: ;
+@@ -956,6 +1319,18 @@ skip_inject: ;
  
      {
      PadHostState* hs = &s_host_state[port_no];
@@ -1246,7 +1489,7 @@ index ab241cfa..7da42815 100644
      u32 setting = s_port_setting[port_no];
  
      /* Determine data length based on port settings */
-@@ -1065,6 +1384,7 @@ skip_inject: ;
+@@ -1065,6 +1440,7 @@ skip_inject: ;
       *
       *   echo 0x0008 > pad.txt    # START
       *   echo 0x4000 > pad.txt    # CROSS
@@ -1254,7 +1497,7 @@ index ab241cfa..7da42815 100644
       *   echo 0x0040 4 > pad.txt  # DOWN for 4 reports (menus auto-repeat a
       *                            # long hold; the default is 40)
       */
-@@ -1092,7 +1412,14 @@ skip_inject: ;
+@@ -1092,7 +1468,14 @@ skip_inject: ;
            if (held_n > 0) {
                if (data->len > 0) held_n--;
                data->button[CELL_PAD_BTN_OFFSET_DIGITAL1] |= (u16)(held_mask & 0xFF);
@@ -1392,7 +1635,7 @@ index 538c61df..0d28adde 100644
      char path[CELL_GAME_PATH_MAX];
      snprintf(path, sizeof(path), "%s/%s", content_root(), create_dir);
 diff --git a/libs/system/cellSaveData.c b/libs/system/cellSaveData.c
-index d9210823..7c05b6f8 100644
+index d9210823..4e935af7 100644
 --- a/libs/system/cellSaveData.c
 +++ b/libs/system/cellSaveData.c
 @@ -362,6 +362,23 @@ static s32 dispatch_func_stat_full(uint32_t func_opd, int is_new, const char* di
@@ -1695,7 +1938,7 @@ index d9210823..7c05b6f8 100644
  s32 cellSaveDataDelete2(u32 container)
  {
      printf("[cellSaveData] Delete2(container=%u)\n", container);
-@@ -1653,8 +1769,54 @@ static void hle_cellSaveDataUserListAutoSave(ppu_context* ctx)
+@@ -1653,8 +1769,64 @@ static void hle_cellSaveDataUserListAutoSave(ppu_context* ctx)
      savedata_user_list_auto(ctx, 1);
  }
  
@@ -1720,9 +1963,19 @@ index d9210823..7c05b6f8 100644
 +        return;
 +    }
 +    if (dir) {
++#ifdef _WIN32
 +        vm_write64(dir, (u64)st.st_atime);
 +        vm_write64(dir + 8, (u64)st.st_mtime);
 +        vm_write64(dir + 16, (u64)st.st_ctime);
++#elif defined(__APPLE__)
++        vm_write64(dir, (u64)st.st_atimespec.tv_sec);
++        vm_write64(dir + 8, (u64)st.st_mtimespec.tv_sec);
++        vm_write64(dir + 16, (u64)st.st_ctimespec.tv_sec);
++#else
++        vm_write64(dir, (u64)st.st_atim.tv_sec);
++        vm_write64(dir + 8, (u64)st.st_mtim.tv_sec);
++        vm_write64(dir + 16, (u64)st.st_ctim.tv_sec);
++#endif
 +        memset(vm_base + dir + 24, 0, CELL_SAVEDATA_DIRNAME_SIZE);
 +        memcpy(vm_base + dir + 24, name, len);
 +    }
@@ -2038,7 +2291,7 @@ index 00000000..2352de02
 +
 +#endif /* PS3RECOMP_CELL_SEARCH_H */
 diff --git a/libs/video/cellGcmSys.c b/libs/video/cellGcmSys.c
-index 4929d89c..df76ed19 100644
+index 4929d89c..044eecb2 100644
 --- a/libs/video/cellGcmSys.c
 +++ b/libs/video/cellGcmSys.c
 @@ -127,6 +127,32 @@ static volatile int s_flip_pending = 0;
@@ -2133,7 +2386,14 @@ index 4929d89c..df76ed19 100644
  
  /* PS3RECOMP_GCM_PPU_PUT_KICK=1 (default off; read once): a PPU store to the
   * control register's put word wakes the FIFO walker. libgcm's flush is inlined
-@@ -2299,11 +2354,13 @@ void cellGcm_rsx_process_fifo(void)
+@@ -2293,17 +2348,20 @@ static void wprof_note_walker(void) {}
+ 
+ /* Host thread that last walked the FIFO, for PS3_SAMPLE_DRAIN. */
+ volatile unsigned long g_gcm_drain_tid;
++u32 cellGcm_fifo_at(void) { return s_fifo_getoff; }   /* where the drain is in the command stream */
+ 
+ void cellGcm_rsx_process_fifo(void)
+ {
      wprof_note_walker();
      g_gcm_drain_tid = GetCurrentThreadId();
      const uint64_t ft_t0 = PS3_FT_ON() ? ps3_ft_now() : 0;
@@ -2147,7 +2407,7 @@ index 4929d89c..df76ed19 100644
      ReleaseSRWLockExclusive(&s_gcm_fifo_lock);
      if (ft_t0) {
          const uint64_t t1 = ps3_ft_now();
-@@ -2709,7 +2766,10 @@ static void gcm_rsx_process_fifo_unlocked(void)
+@@ -2709,7 +2767,10 @@ static void gcm_rsx_process_fifo_unlocked(void)
                  s_flip_request_count++;
                  /* Not past `queued`: a resync may already have written off
                   * this flip. */
@@ -2159,7 +2419,7 @@ index 4929d89c..df76ed19 100644
              } else {
                  cellGcmSetFlipCommand(w & 0xFFu);
              }
-@@ -2727,7 +2787,14 @@ static void gcm_rsx_process_fifo_unlocked(void)
+@@ -2727,7 +2788,14 @@ static void gcm_rsx_process_fifo_unlocked(void)
               * 3 MB ring at boot, wraps, and a walker stopping at every flip
               * then crawled ~1 KB a tick while the title wrote over the
               * commands ahead of it. */
@@ -2175,7 +2435,7 @@ index 4929d89c..df76ed19 100644
                  { why = "flip"; break; }
              continue;
          }
-@@ -3628,6 +3695,7 @@ static int gcm_flip_into_fifo(u32 ctx, u32 bufferId)
+@@ -3628,6 +3696,7 @@ static int gcm_flip_into_fifo(u32 ctx, u32 bufferId)
      const u32 end = vm_read32(ctx + 4), cur = vm_read32(ctx + 8);
      if (gcm_ea2io(cur) == 0xFFFFFFFFu) return 0;
      vm_write32(cur, GCM_FLIP_MARKER | bufferId);
@@ -2183,7 +2443,7 @@ index 4929d89c..df76ed19 100644
      s_fifo_flips_queued++;
      /* Wrap here, on the guest thread, once the ring is nearly used -- what the
       * SDK's buffer-full callback does. Otherwise the drain thread recycles it
-@@ -3803,6 +3871,29 @@ s32 cellGcmGetOffsetTable(CellGcmOffsetTable* table)
+@@ -3803,6 +3872,29 @@ s32 cellGcmGetOffsetTable(CellGcmOffsetTable* table)
  /* NID: 0xDB769B32 */
  static u32 gcm_io_alloc(u32 size);   /* defined below */
  
@@ -2383,7 +2643,7 @@ index 246ca166..ed0a3134 100644
      u32 shader_control;       /* SET_SHADER_CONTROL (0x40 = 32-bit colour exports) */
      u32 fragment_program_addr;
 diff --git a/libs/video/rsx_d3d12_backend.c b/libs/video/rsx_d3d12_backend.c
-index 90238150..fb28618e 100644
+index 90238150..030e0e62 100644
 --- a/libs/video/rsx_d3d12_backend.c
 +++ b/libs/video/rsx_d3d12_backend.c
 @@ -27,6 +27,7 @@
@@ -4397,7 +4657,7 @@ index 90238150..fb28618e 100644
  }
  
  /* RSX surface colour format (SET_SURFACE_FORMAT bits [4:0]) -> DXGI. Float
-@@ -3755,12 +5096,70 @@ static DXGI_FORMAT rsx_surface_dxgi(u32 fmt)
+@@ -3755,42 +5096,99 @@ static DXGI_FORMAT rsx_surface_dxgi(u32 fmt)
      }
  }
  
@@ -4418,11 +4678,18 @@ index 90238150..fb28618e 100644
 +        if (s_d3d.off_rt[i].res && s_d3d.off_rt[i].off == off &&
 +            (best < 0 || (int)(s_d3d.off_rt[i].seq - s_d3d.off_rt[best].seq) > 0)) best = i;
 +    return best;
-+}
-+
+ }
+ 
+-/* Ensure an RT resource exists for this surface; (re)creates the RTV at
+- * rt_rtv_heap[i] and the SRV at srv_heap[RT_SRV_BASE+i]. */
+-static int off_rt_get(u32 off, u32 w, u32 h, u32 rsx_fmt)
 +/* The view a texture of w x h at this address reads: same size first. */
 +static int off_rt_find_tex(u32 off, u32 w, u32 h)
-+{
+ {
+-    if (!off || !s_d3d.rt_rtv_heap || !s_d3d.srv_heap) return -1;
+-    if (!w) w = s_d3d.width;
+-    if (!h) h = s_d3d.height;
+-    DXGI_FORMAT want_fmt = rsx_surface_dxgi(rsx_fmt);
 +    if (!off) return -1;
 +    for (int i = 0; i < MAX_OFF_RTS; i++)
 +        if (s_d3d.off_rt[i].res && s_d3d.off_rt[i].off == off &&
@@ -4439,11 +4706,15 @@ index 90238150..fb28618e 100644
 +static DXGI_FORMAT off_rt_dxgi(u32 rsx_fmt)
 +{
 +    DXGI_FORMAT f = rsx_surface_dxgi(rsx_fmt);
-+    /* RT_FORCE_RGBA8=1: allocate every offscreen target as R8G8B8A8 rather than
-+     * its native format. A title whose final composite reads a half-float
-+     * surface cannot be shown with a plain CopyTextureRegion, and giving it an
-+     * 8-bit target costs HDR precision but makes the composite a same-format
-+     * copy. A stopgap for looking at the frame, not a rendering fix. */
+     /* RT_FORCE_RGBA8=1: allocate every offscreen target as R8G8B8A8 rather than
+      * its native format. A title whose final composite reads a half-float
+      * surface cannot be shown with a plain CopyTextureRegion, and giving it an
+      * 8-bit target costs HDR precision but makes the composite a same-format
+      * copy. A stopgap for looking at the frame, not a rendering fix. */
+-    { static int f8 = -1;
+-      if (f8 < 0) { const char* e = getenv("RT_FORCE_RGBA8"); f8 = e ? atoi(e) : 0; }
+-      if (f8) want_fmt = DXGI_FORMAT_R8G8B8A8_UNORM; }
+-    int slot = off_rt_find(off);
 +    static int f8 = -1;
 +    if (f8 < 0) { const char* e = getenv("RT_FORCE_RGBA8"); f8 = e ? atoi(e) : 0; }
 +    return f8 ? DXGI_FORMAT_R8G8B8A8_UNORM : f;
@@ -4468,23 +4739,15 @@ index 90238150..fb28618e 100644
 +    const u32 bpp = (r->dxgi == DXGI_FORMAT_R16G16B16A16_FLOAT) ? 8u :
 +                    (r->dxgi == DXGI_FORMAT_R32G32B32A32_FLOAT) ? 16u : 4u;
 +    return r->w * bpp * r->h;
- }
- 
- /* Ensure an RT resource exists for this surface; (re)creates the RTV at
-@@ -3770,27 +5169,26 @@ static int off_rt_get(u32 off, u32 w, u32 h, u32 rsx_fmt)
-     if (!off || !s_d3d.rt_rtv_heap || !s_d3d.srv_heap) return -1;
-     if (!w) w = s_d3d.width;
-     if (!h) h = s_d3d.height;
--    DXGI_FORMAT want_fmt = rsx_surface_dxgi(rsx_fmt);
--    /* RT_FORCE_RGBA8=1: allocate every offscreen target as R8G8B8A8 rather than
--     * its native format. A title whose final composite reads a half-float
--     * surface cannot be shown with a plain CopyTextureRegion, and giving it an
--     * 8-bit target costs HDR precision but makes the composite a same-format
--     * copy. A stopgap for looking at the frame, not a rendering fix. */
--    { static int f8 = -1;
--      if (f8 < 0) { const char* e = getenv("RT_FORCE_RGBA8"); f8 = e ? atoi(e) : 0; }
--      if (f8) want_fmt = DXGI_FORMAT_R8G8B8A8_UNORM; }
--    int slot = off_rt_find(off);
++}
++
++/* Ensure an RT resource exists for this surface; (re)creates the RTV at
++ * rt_rtv_heap[i] and the SRV at srv_heap[RT_SRV_BASE+i]. */
++static int off_rt_get(u32 off, u32 w, u32 h, u32 rsx_fmt)
++{
++    if (!off || !s_d3d.rt_rtv_heap || !s_d3d.srv_heap) return -1;
++    if (!w) w = s_d3d.width;
++    if (!h) h = s_d3d.height;
 +    DXGI_FORMAT want_fmt = off_rt_dxgi(rsx_fmt);
 +    int slot = -1;
 +    for (int i = 0; i < MAX_OFF_RTS; i++) {
@@ -6679,7 +6942,7 @@ index 90238150..fb28618e 100644
  int rsx_d3d12_backend_init(u32 w, u32 h, const char* t)
  {
      (void)w; (void)h; (void)t;
-@@ -8186,7 +10860,97 @@ int rsx_d3d12_backend_init(u32 w, u32 h, const char* t)
+@@ -8186,7 +10860,100 @@ int rsx_d3d12_backend_init(u32 w, u32 h, const char* t)
      return -1;
  }
  void rsx_d3d12_backend_shutdown(void) {}
@@ -6688,9 +6951,11 @@ index 90238150..fb28618e 100644
 +void rsx_d3d12_fence(void) {}
  int rsx_d3d12_backend_pump_messages(void) { return 0; }
  void rsx_d3d12_backend_present(void) {}
++int g_fpw_on; u32 g_fpw_lo, g_fpw_hi;   /* FPW_WATCH, read by cellGcmSys.c */
  
  #endif /* _WIN32 */
 +
++#ifdef _WIN32
 +/* --prepare-shaders <dir>: compile every program tools/extract_shaders.py wrote
 + * (fp_*.bin: u32 shader control + ucode; vp_*.bin: ucode as stored by the RSX
 + * state) into the shader cache, so no song freezes on its first compile. The
@@ -6777,6 +7042,7 @@ index 90238150..fb28618e 100644
 +    { FILE* m = fopen(mark, "wb"); if (m) fclose(m); }
 +    return (int)(s_prep_fail + bad);
 +}
++#endif
 diff --git a/libs/video/rsx_draw_engine.c b/libs/video/rsx_draw_engine.c
 index f8a97a62..97f5be80 100644
 --- a/libs/video/rsx_draw_engine.c
@@ -7262,10 +7528,10 @@ index c2c760e8..a9aec1d0 100644
  
 diff --git a/libs/video/rsx_port.c b/libs/video/rsx_port.c
 new file mode 100644
-index 00000000..87db7c97
+index 00000000..7017aae6
 --- /dev/null
 +++ b/libs/video/rsx_port.c
-@@ -0,0 +1,276 @@
+@@ -0,0 +1,278 @@
 +/* See rsx_port.h. */
 +#include "rsx_port.h"
 +#include <stdio.h>
@@ -7285,6 +7551,8 @@ index 00000000..87db7c97
 +volatile int   g_rsx_stretch = 0;
 +volatile float g_rsx_fps = 0.0f;
 +int (*g_rsx_key_hook)(void* hwnd, unsigned vk) = NULL;
++volatile unsigned g_rsx_fkeys = 0;
++volatile int   g_rsx_screen_hz = 0;
 +int (*g_rsx_tex_patch_shape)(u32 w, u32 h, u32 dxgi) = NULL;
 +int (*g_rsx_tex_patch)(const char* key, u8* p, u32 pitch, u32 w, u32 h, u32 dxgi) = NULL;
 +
@@ -7312,7 +7580,7 @@ index 00000000..87db7c97
 +void rsx_port_render_size(int h, u32 guest_w, u32 guest_h, u32* w, u32* h_out)
 +{
 +    *w = guest_w; *h_out = guest_h;
-+    if (h > (int)guest_h && h <= 4320 && guest_h) {
++    if (h >= 180 && h <= 4320 && guest_h) {   /* below the guest's: for a slow GPU */
 +        *h_out = (u32)h;
 +        *w = (u32)(((u64)guest_w * (u32)h + guest_h / 2) / guest_h);
 +    }
@@ -7544,10 +7812,10 @@ index 00000000..87db7c97
 +}
 diff --git a/libs/video/rsx_port.h b/libs/video/rsx_port.h
 new file mode 100644
-index 00000000..17b8b9e3
+index 00000000..cecb89f2
 --- /dev/null
 +++ b/libs/video/rsx_port.h
-@@ -0,0 +1,84 @@
+@@ -0,0 +1,89 @@
 +/*
 + * What a port may change in the picture while the game runs, whatever the
 + * renderer: options, texture patches and replacement (HD) textures. The
@@ -7576,6 +7844,11 @@ index 00000000..17b8b9e3
 +/* Called with every key pressed in the game window (Windows). Non-zero: the
 + * port took the key. */
 +extern int (*g_rsx_key_hook)(void* hwnd, unsigned vk);
++/* Bit n: the key Fn is held in the game window (the SDL window only; on
++ * Windows the port asks the system). */
++extern volatile unsigned g_rsx_fkeys;
++/* Refresh rate of the screen the SDL window is on, 0 = not known. */
++extern volatile int g_rsx_screen_hz;
 +
 +/* The display buffer is drawn `h` lines high (PS3_RENDER_HEIGHT; the guest's
 + * own height or less = as the guest) instead of the guest's, same shape: its
@@ -7808,7 +8081,7 @@ index 113553a8..b7ea58ae 100644
                  }
                  handled = 0;
 diff --git a/libs/video/rsx_vulkan_backend.c b/libs/video/rsx_vulkan_backend.c
-index 6f325854..8be93530 100644
+index 6f325854..359963b4 100644
 --- a/libs/video/rsx_vulkan_backend.c
 +++ b/libs/video/rsx_vulkan_backend.c
 @@ -59,6 +59,7 @@
@@ -8074,7 +8347,32 @@ index 6f325854..8be93530 100644
  }
  
  static int vk_create_window_surface(void)
-@@ -1986,6 +1946,25 @@ static int vk_window_minimized(void)
+@@ -1940,10 +1900,13 @@ static void vk_window_open(const char* title)
+      * aspect ratio inside whatever size the window has (vk_window_fit). */
+     Uint32 flags = SDL_WINDOW_VULKAN | SDL_WINDOW_SHOWN | SDL_WINDOW_RESIZABLE;
+     /* PS3RECOMP_FULLSCREEN=1 (--fullscreen), the same for every backend; PS3RECOMP_VK_FULLSCREEN is the older name. */
+-    if (vk_env_on("PS3RECOMP_FULLSCREEN") || vk_env_on("PS3RECOMP_VK_FULLSCREEN")) flags |= SDL_WINDOW_FULLSCREEN_DESKTOP;
++    if (vk_env_on("PS3_FULLSCREEN") || vk_env_on("PS3RECOMP_FULLSCREEN") || vk_env_on("PS3RECOMP_VK_FULLSCREEN")) flags |= SDL_WINDOW_FULLSCREEN_DESKTOP;
++    int win_w = (int)s_vk.width, win_h = (int)s_vk.height, w = 0, h = 0;
++    const char* ws = getenv("PS3_WINDOW_SIZE");      /* as for the D3D12 window */
++    if (ws && sscanf(ws, "%dx%d", &w, &h) == 2 && w >= 320 && h >= 180) { win_w = w; win_h = h; }
+     s_vk.window = SDL_CreateWindow(title && title[0] ? title : "ps3recomp",
+                                    SDL_WINDOWPOS_CENTERED, SDL_WINDOWPOS_CENTERED,
+-                                   (int)s_vk.width, (int)s_vk.height, flags);
++                                   win_w, win_h, flags);
+     s_vk.windowed = 1;          /* so vk_window_drop also shuts SDL video down */
+     if (!s_vk.window) {
+         char why[256];
+@@ -1952,6 +1915,8 @@ static void vk_window_open(const char* title)
+         return;
+     }
+     SDL_SetWindowMinimumSize(s_vk.window, 320, 180);
++    SDL_DisplayMode dm;
++    if (SDL_GetCurrentDisplayMode(SDL_GetWindowDisplayIndex(s_vk.window), &dm) == 0) g_rsx_screen_hz = dm.refresh_rate;
+     if (flags & SDL_WINDOW_FULLSCREEN_DESKTOP) SDL_ShowCursor(SDL_DISABLE);
+     unsigned n = 0;
+     if (!SDL_Vulkan_GetInstanceExtensions(s_vk.window, &n, NULL) || n == 0 || n > 16 ||
+@@ -1986,6 +1951,25 @@ static int vk_window_minimized(void)
  static const char* vk_window_error(void) { return SDL_GetError(); }
  #endif
  
@@ -8100,7 +8398,7 @@ index 6f325854..8be93530 100644
  /* 0 on success, 1 when the window has no drawable area right now (the old swapchain is kept), -1 on failure. */
  static int vk_create_swapchain(void)
  {
-@@ -2053,7 +2032,7 @@ static int vk_create_swapchain(void)
+@@ -2053,7 +2037,7 @@ static int vk_create_swapchain(void)
          .imageUsage = VK_IMAGE_USAGE_TRANSFER_DST_BIT,
          .imageSharingMode = VK_SHARING_MODE_EXCLUSIVE,
          .preTransform = caps.currentTransform, .compositeAlpha = alpha,
@@ -8109,7 +8407,7 @@ index 6f325854..8be93530 100644
          .clipped = VK_TRUE, .oldSwapchain = old,
      };
      VkSwapchainKHR sc = VK_NULL_HANDLE;
-@@ -2079,16 +2058,14 @@ static int vk_create_swapchain(void)
+@@ -2079,16 +2063,14 @@ static int vk_create_swapchain(void)
  
      s_vk.sc_extent = ext;
      s_vk.sc_count = n;
@@ -8129,7 +8427,7 @@ index 6f325854..8be93530 100644
  
  /* Minimized, or no drawable area: nothing can be presented, and a swapchain cannot be created for it. */
  static int vk_window_hidden(void)
-@@ -2099,6 +2076,19 @@ static int vk_window_hidden(void)
+@@ -2099,6 +2081,19 @@ static int vk_window_hidden(void)
      return w <= 0 || h <= 0;
  }
  
@@ -8149,7 +8447,7 @@ index 6f325854..8be93530 100644
  static void vk_swapchain_lost(void)
  {
      if (vk_window_hidden()) { s_vk_resized = 1; return; }   /* recreated once it is shown again */
-@@ -2116,7 +2106,7 @@ static vk_rect vk_window_fit(void)
+@@ -2116,7 +2111,7 @@ static vk_rect vk_window_fit(void)
  {
      const u32 dw = s_vk.sc_extent.width, dh = s_vk.sc_extent.height;
      vk_rect r = { 0, 0, dw, dh };
@@ -8158,7 +8456,7 @@ index 6f325854..8be93530 100644
      if ((u64)dw * s_vk.height > (u64)dh * s_vk.width) {
          r.w = (u32)(((u64)dh * s_vk.width + s_vk.height / 2) / s_vk.height);
          r.x = (dw - r.w) / 2;
-@@ -2171,7 +2161,7 @@ static void vk_present_window(void)
+@@ -2171,7 +2166,7 @@ static void vk_present_window(void)
  {
      if (!s_vk.windowed || !s_vk.swapchain) return;
      if (vk_window_hidden()) return;
@@ -8167,7 +8465,7 @@ index 6f325854..8be93530 100644
          vk_swapchain_lost();
          if (!s_vk.windowed || s_vk_resized) return;
      }
-@@ -2276,12 +2266,40 @@ static void vk_dump_ppm(const unsigned char* rgba)
+@@ -2276,12 +2271,40 @@ static void vk_dump_ppm(const unsigned char* rgba)
   * on the fixed-function path, stay read-back presents.
   * -------------------------------------------------------------------------*/
  
@@ -8209,7 +8507,7 @@ index 6f325854..8be93530 100644
      return !(s_vk.dump_path && ((s_vk.presented + 1u) % s_vk.dump_every) == 0);
  }
  
-@@ -2302,7 +2320,9 @@ static void vk_present_wait_gpu(void)
+@@ -2302,7 +2325,9 @@ static void vk_present_wait_gpu(void)
  static void vk_present_complete_locked(void)
  {
      if (!s_vk.present_inflight) return;
@@ -8219,7 +8517,7 @@ index 6f325854..8be93530 100644
      __atomic_store_n(&s_vk.present_busy[s_vk.present_slot], 0, __ATOMIC_RELEASE);
      __atomic_store_n(&s_vk.present_inflight, 0, __ATOMIC_RELEASE);
  
-@@ -2313,6 +2333,7 @@ static void vk_present_complete_locked(void)
+@@ -2313,6 +2338,7 @@ static void vk_present_complete_locked(void)
      s_vk.presented++;
      s_vk.present_readback_count++;
      if (s_vk.dump_path && (s_vk.presented % s_vk.dump_every) == 0) vk_dump_ppm(px);
@@ -8227,7 +8525,7 @@ index 6f325854..8be93530 100644
      if (s_vk.fps_on) metal_frame_rate_guest(&s_vk.fps);
      vk_present_window();
      if (s_vk.fps_on) vk_fps_report(0);
-@@ -2349,7 +2370,7 @@ static void vk_present_direct_end(VkCommandBuffer cb)
+@@ -2349,7 +2375,7 @@ static void vk_present_direct_end(VkCommandBuffer cb)
      const u32 slot = s_vk.present_slot;
      u32 idx = 0;
      int window = s_vk.windowed && s_vk.swapchain && !vk_window_hidden();
@@ -8236,7 +8534,7 @@ index 6f325854..8be93530 100644
          vk_swapchain_lost();
          window = s_vk.windowed && s_vk.swapchain && !s_vk_resized;
      }
-@@ -2476,7 +2497,9 @@ typedef struct vk_eng_obj {
+@@ -2476,7 +2502,9 @@ typedef struct vk_eng_obj {
      u8       kind;
      VkFormat fmt;
      u32      bpp;                    /* bytes per texel, 0 for depth     */
@@ -8247,7 +8545,7 @@ index 6f325854..8be93530 100644
      vk_image im;                     /* a VIEW owns only im.view            */
      u32      block;                  /* bytes per 4x4 block, 0 = not BC     */
      u32      surface, remap, rsx_fmt;/* VIEW: what it is a view of          */
-@@ -2510,6 +2533,7 @@ static VkFormat vk_eng_format(rsx_be_format f, u32* bpp)
+@@ -2510,6 +2538,7 @@ static VkFormat vk_eng_format(rsx_be_format f, u32* bpp)
      case RSX_BE_FMT_BC1:           *bpp = 8;  return VK_FORMAT_BC1_RGBA_UNORM_BLOCK;  /* per block */
      case RSX_BE_FMT_BC2:           *bpp = 16; return VK_FORMAT_BC2_UNORM_BLOCK;
      case RSX_BE_FMT_BC3:           *bpp = 16; return VK_FORMAT_BC3_UNORM_BLOCK;
@@ -8255,7 +8553,7 @@ index 6f325854..8be93530 100644
      default:                       *bpp = 0;  return VK_FORMAT_UNDEFINED;
      }
  }
-@@ -2749,8 +2773,15 @@ static void vk_eng_depth_target_release(void* user, u32 handle)
+@@ -2749,8 +2778,15 @@ static void vk_eng_depth_target_release(void* user, u32 handle)
  
  static void vk_eng_snapshot_pool_drain(void);
  
@@ -8271,7 +8569,7 @@ index 6f325854..8be93530 100644
      vk_pt_stop();   /* joins the show thread before anything it uses goes */
      vk_eng2_shutdown(user);
      for (u32 i = 1; i < VK_ENG_MAX_OBJ; i++) vk_eng_release(user, i);
-@@ -2763,7 +2794,66 @@ static void vk_eng_shutdown(void* user)
+@@ -2763,7 +2799,66 @@ static void vk_eng_shutdown(void* user)
  static void vk_eng_submit_and_wait(void* user, u32 reason)
  {
      (void)user; (void)reason;      /* every other submission has already completed */
@@ -8339,7 +8637,7 @@ index 6f325854..8be93530 100644
  }
  
  static u32 vk_eng_color_target_create(void* user, rsx_be_format fmt, u32 w, u32 h,
-@@ -2780,7 +2870,8 @@ static u32 vk_eng_color_target_create(void* user, rsx_be_format fmt, u32 w, u32
+@@ -2780,7 +2875,8 @@ static u32 vk_eng_color_target_create(void* user, rsx_be_format fmt, u32 w, u32
      const u32 hd = vk_eng_alloc();
      if (!hd) return 0;
      vk_eng_obj* o = &s_eobj[hd];
@@ -8349,7 +8647,7 @@ index 6f325854..8be93530 100644
                          VK_IMAGE_USAGE_COLOR_ATTACHMENT_BIT | VK_IMAGE_USAGE_SAMPLED_BIT |
                          VK_IMAGE_USAGE_TRANSFER_SRC_BIT | VK_IMAGE_USAGE_TRANSFER_DST_BIT,
                          VK_IMAGE_ASPECT_COLOR_BIT)) {
-@@ -2789,14 +2880,14 @@ static u32 vk_eng_color_target_create(void* user, rsx_be_format fmt, u32 w, u32
+@@ -2789,14 +2885,14 @@ static u32 vk_eng_color_target_create(void* user, rsx_be_format fmt, u32 w, u32
      o->kind = VK_ENG_COLOR; o->fmt = vf; o->bpp = bpp; o->w = w; o->h = h;
      /* UNDEFINED -> GENERAL, then the guest's own bytes when the engine could
       * resolve them, else transparent black so the contents are defined. */
@@ -8367,7 +8665,7 @@ index 6f325854..8be93530 100644
      return hd;
  }
  
-@@ -2807,7 +2898,8 @@ static u32 vk_eng_depth_target_create(void* user, u32 w, u32 h)
+@@ -2807,7 +2903,8 @@ static u32 vk_eng_depth_target_create(void* user, u32 w, u32 h)
      const u32 hd = vk_eng_alloc();
      if (!hd) return 0;
      vk_eng_obj* o = &s_eobj[hd];
@@ -8377,7 +8675,7 @@ index 6f325854..8be93530 100644
                          VK_IMAGE_USAGE_DEPTH_STENCIL_ATTACHMENT_BIT |
                          VK_IMAGE_USAGE_TRANSFER_DST_BIT | VK_IMAGE_USAGE_TRANSFER_SRC_BIT,
                          s_vk.depth_aspect)) {
-@@ -2815,12 +2907,12 @@ static u32 vk_eng_depth_target_create(void* user, u32 w, u32 h)
+@@ -2815,12 +2912,12 @@ static u32 vk_eng_depth_target_create(void* user, u32 w, u32 h)
      }
      o->kind = VK_ENG_DEPTH; o->fmt = s_vk.depth_format; o->w = w; o->h = h;
      /* Far plane, for the reason the display depth starts there. */
@@ -8392,7 +8690,7 @@ index 6f325854..8be93530 100644
      return hd;
  }
  
-@@ -2844,17 +2936,17 @@ static void vk_eng_clear_color(void* user, u32 surface, const float rgba[4])
+@@ -2844,17 +2941,17 @@ static void vk_eng_clear_color(void* user, u32 surface, const float rgba[4])
                         (u32)(rgba[2] * 255.0f + 0.5f);
      vk_eng_obj* o = vk_eng_get(surface, VK_ENG_COLOR);
      if (!o) return;
@@ -8414,7 +8712,7 @@ index 6f325854..8be93530 100644
  static void vk_eng_clear_depth_stencil(void* user, u32 depth, u32 flags,
                                         float depth_value, u8 stencil)
  {
-@@ -2864,14 +2956,17 @@ static void vk_eng_clear_depth_stencil(void* user, u32 depth, u32 flags,
+@@ -2864,14 +2961,17 @@ static void vk_eng_clear_depth_stencil(void* user, u32 depth, u32 flags,
      if (flags & RSX_BE_CLEAR_DEPTH) aspect |= VK_IMAGE_ASPECT_DEPTH_BIT;
      if (flags & RSX_BE_CLEAR_STENCIL) aspect |= s_vk.depth_aspect & VK_IMAGE_ASPECT_STENCIL_BIT;
      if (!o || !aspect) return;
@@ -8436,7 +8734,7 @@ index 6f325854..8be93530 100644
  }
  
  /* ---------------------------------------------------------------------------
-@@ -2982,13 +3077,13 @@ static int vk_pt_stage(void* user, uint32_t slot, uint32_t surface)
+@@ -2982,13 +3082,13 @@ static int vk_pt_stage(void* user, uint32_t slot, uint32_t surface)
                          s_vpt.img_fresh[slot] ? VK_IMAGE_LAYOUT_UNDEFINED : VK_IMAGE_LAYOUT_GENERAL);
      VkImageBlit blit = {
          .srcSubresource = { VK_IMAGE_ASPECT_COLOR_BIT, 0, 0, 1 },
@@ -8452,7 +8750,7 @@ index 6f325854..8be93530 100644
      /* PS3RECOMP_VK_DUMP: every dump_every-th staged frame is also copied from
       * its staging image into `readback` (which only a read-back present uses,
       * and there is none in this mode) and written out once the stage has run,
-@@ -3051,7 +3146,7 @@ static int vk_pt_show(void* user, uint32_t slot, rsx_present_show_timing* timing
+@@ -3051,7 +3151,7 @@ static int vk_pt_show(void* user, uint32_t slot, rsx_present_show_timing* timing
      }
      u32 idx = 0;
      int window = s_vk.windowed && s_vk.swapchain && !vk_window_hidden();
@@ -8461,7 +8759,7 @@ index 6f325854..8be93530 100644
          vk_swapchain_lost();
          window = s_vk.windowed && s_vk.swapchain && !s_vk_resized;
      }
-@@ -3185,18 +3280,89 @@ static void vk_pt_start(void)
+@@ -3185,18 +3285,89 @@ static void vk_pt_start(void)
  
  /* The named surface becomes the frame: blit it onto the display image, then
   * the existing present does the readback, the PPM dump and the window. */
@@ -8553,7 +8851,7 @@ index 6f325854..8be93530 100644
      vk_eng_obj* o = vk_eng_get(surface, VK_ENG_COLOR);
      pthread_mutex_lock(&s_vk.present_mu);
      VkCommandBuffer cb = vk_present_record_begin();
-@@ -3206,13 +3372,13 @@ static void vk_eng_present(void* user, u32 surface)
+@@ -3206,13 +3377,13 @@ static void vk_eng_present(void* user, u32 surface)
              vk_barrier_image_on(cb, s_vk.color.img, VK_IMAGE_ASPECT_COLOR_BIT, VK_IMAGE_LAYOUT_GENERAL);
              VkImageBlit blit = {
                  .srcSubresource = { VK_IMAGE_ASPECT_COLOR_BIT, 0, 0, 1 },
@@ -8569,7 +8867,7 @@ index 6f325854..8be93530 100644
                                                                          : VK_FILTER_LINEAR);
          }
          vk_present_record_end(cb);
-@@ -3220,6 +3386,8 @@ static void vk_eng_present(void* user, u32 surface)
+@@ -3220,6 +3391,8 @@ static void vk_eng_present(void* user, u32 surface)
      pthread_mutex_unlock(&s_vk.present_mu);
      s_g.last_draws = s_g.draws;
      s_g.draws = 0;
@@ -8578,7 +8876,7 @@ index 6f325854..8be93530 100644
  }
  
  /* Pixels a 2D transfer put into guest memory, pushed into the colour target
-@@ -3231,7 +3399,7 @@ static void vk_eng_color_target_write(void* user, u32 surface, u32 x, u32 y,
+@@ -3231,7 +3404,7 @@ static void vk_eng_color_target_write(void* user, u32 surface, u32 x, u32 y,
      vk_eng_obj* o = vk_eng_get(surface, VK_ENG_COLOR);
      if (!o || o->fmt != VK_FORMAT_R8G8B8A8_UNORM) return;   /* rows are R,G,B,A */
      if (!rows || !w || !h || x + w > o->w || y + h > o->h) return;
@@ -8587,7 +8885,7 @@ index 6f325854..8be93530 100644
  }
  
  static void vk_eng_readback(void* user, u32 surface, u32 x, u32 y, u32 w, u32 h,
-@@ -3243,13 +3411,17 @@ static void vk_eng_readback(void* user, u32 surface, u32 x, u32 y, u32 w, u32 h,
+@@ -3243,13 +3416,17 @@ static void vk_eng_readback(void* user, u32 surface, u32 x, u32 y, u32 w, u32 h,
      const size_t tight = (size_t)w * o->bpp;
      vk_buffer* const st = vk_stage_get(&s_rb_stage, (VkDeviceSize)tight * h, VK_BUFFER_USAGE_TRANSFER_DST_BIT);
      if (!st) return;
@@ -8607,7 +8905,7 @@ index 6f325854..8be93530 100644
          VkBufferMemoryBarrier hb = {
              .sType = VK_STRUCTURE_TYPE_BUFFER_MEMORY_BARRIER,
              .srcAccessMask = VK_ACCESS_TRANSFER_WRITE_BIT, .dstAccessMask = VK_ACCESS_HOST_READ_BIT,
-@@ -3279,7 +3451,8 @@ static u32 vk_eng_texture_create(void* user, rsx_be_format fmt, u32 w, u32 h,
+@@ -3279,7 +3456,8 @@ static u32 vk_eng_texture_create(void* user, rsx_be_format fmt, u32 w, u32 h,
      (void)user;
      u32 bpp;
      const VkFormat vf = vk_eng_format(fmt, &bpp);
@@ -8617,7 +8915,7 @@ index 6f325854..8be93530 100644
      if (vf == VK_FORMAT_UNDEFINED || !w || !h || w > vk_max_dim() || h > vk_max_dim() ||
          (bc && !s_vk.bc_ok))
          return 0;
-@@ -3311,9 +3484,9 @@ static u32 vk_eng_texture_create(void* user, rsx_be_format fmt, u32 w, u32 h,
+@@ -3311,9 +3489,9 @@ static u32 vk_eng_texture_create(void* user, rsx_be_format fmt, u32 w, u32 h,
      o->kind = VK_ENG_TEXTURE; o->fmt = vf; o->w = w; o->h = h; o->cube = (u8)cube; o->mips = mips;
      o->bpp = bc ? 0 : bpp; o->block = bc ? bpp : 0;
      /* UNDEFINED -> GENERAL for every level and face before the uploads arrive. */
@@ -8629,7 +8927,7 @@ index 6f325854..8be93530 100644
      return hd;
  fail:
      vk_destroy_image(&o->im);
-@@ -3378,8 +3551,8 @@ static void vk_eng_snapshot_recycle(vk_eng_obj* o)
+@@ -3378,8 +3556,8 @@ static void vk_eng_snapshot_recycle(vk_eng_obj* o)
      if (s_snap_pool_n < VK_SNAP_POOL && o->im.img) {
          s_snap_pool[s_snap_pool_n].im = o->im;
          s_snap_pool[s_snap_pool_n].fmt = o->fmt;
@@ -8640,7 +8938,7 @@ index 6f325854..8be93530 100644
          s_snap_pool_n++;
      } else {
          vk_destroy_image(&o->im);
-@@ -3403,13 +3576,13 @@ static u32 vk_eng_color_snapshot(void* user, u32 surface)
+@@ -3403,13 +3581,13 @@ static u32 vk_eng_color_snapshot(void* user, u32 surface)
      vk_eng_obj* o = &s_eobj[hd];
      int reused = 0;
      for (u32 i = 0; i < s_snap_pool_n; i++)
@@ -8656,7 +8954,7 @@ index 6f325854..8be93530 100644
                                     VK_IMAGE_USAGE_SAMPLED_BIT | VK_IMAGE_USAGE_TRANSFER_DST_BIT,
                                     VK_IMAGE_ASPECT_COLOR_BIT)) {
          vk_destroy_image(&o->im);
-@@ -3417,21 +3590,21 @@ static u32 vk_eng_color_snapshot(void* user, u32 surface)
+@@ -3417,21 +3595,21 @@ static u32 vk_eng_color_snapshot(void* user, u32 surface)
          return 0;
      }
      o->kind = VK_ENG_COLOR; o->snapshot = 1;
@@ -8682,7 +8980,7 @@ index 6f325854..8be93530 100644
      return hd;
  }
  
-@@ -3458,6 +3631,7 @@ static u32 vk_eng_depth_snapshot(void* user, u32 depth, u32 w, u32 h)
+@@ -3458,6 +3636,7 @@ static u32 vk_eng_depth_snapshot(void* user, u32 depth, u32 w, u32 h)
      }
      if (w > z->w) w = z->w;
      if (h > z->h) h = z->h;
@@ -8690,7 +8988,7 @@ index 6f325854..8be93530 100644
      if (!w || !h) return 0;
  
      u32 snap = z->surface;
-@@ -3476,9 +3650,9 @@ static u32 vk_eng_depth_snapshot(void* user, u32 depth, u32 w, u32 h)
+@@ -3476,9 +3655,9 @@ static u32 vk_eng_depth_snapshot(void* user, u32 depth, u32 w, u32 h)
          t->kind = VK_ENG_TEXTURE; t->fmt = VK_FORMAT_R32_SFLOAT; t->bpp = 4; t->w = w; t->h = h;
          z = vk_eng_get(depth, VK_ENG_DEPTH);          /* same slot; reload for clarity */
          z->surface = snap;
@@ -8702,7 +9000,7 @@ index 6f325854..8be93530 100644
      }
  
      /* The bounce buffer stays (device-local when the device has it, grown as
-@@ -3496,9 +3670,7 @@ static u32 vk_eng_depth_snapshot(void* user, u32 depth, u32 w, u32 h)
+@@ -3496,9 +3675,7 @@ static u32 vk_eng_depth_snapshot(void* user, u32 depth, u32 w, u32 h)
          }
      }
      vk_buffer st = s_snap_st;
@@ -8713,7 +9011,7 @@ index 6f325854..8be93530 100644
      if (!rc) {
          vk_barrier_image(z->im.img, s_vk.depth_aspect, VK_IMAGE_LAYOUT_GENERAL);
          vk_barrier_image(t->im.img, VK_IMAGE_ASPECT_COLOR_BIT, VK_IMAGE_LAYOUT_GENERAL);
-@@ -3515,11 +3687,7 @@ static u32 vk_eng_depth_snapshot(void* user, u32 depth, u32 w, u32 h)
+@@ -3515,11 +3692,7 @@ static u32 vk_eng_depth_snapshot(void* user, u32 depth, u32 w, u32 h)
          VkBufferImageCopy in = { .imageSubresource = { VK_IMAGE_ASPECT_COLOR_BIT, 0, 0, 1 },
                                   .imageExtent = { w, h, 1 } };
          pvkCmdCopyBufferToImage(s_vk.cmd, st.buf, t->im.img, VK_IMAGE_LAYOUT_GENERAL, 1, &in);
@@ -8726,7 +9024,7 @@ index 6f325854..8be93530 100644
      }
      return rc ? 0 : snap;
  }
-@@ -3530,7 +3698,8 @@ static int vk_eng_depth_readback(void* user, u32 depth, u32 x, u32 y, u32 w, u32
+@@ -3530,7 +3703,8 @@ static int vk_eng_depth_readback(void* user, u32 depth, u32 x, u32 y, u32 w, u32
  {
      (void)user;
      vk_eng_obj* z = vk_eng_get(depth, VK_ENG_DEPTH);
@@ -8736,7 +9034,7 @@ index 6f325854..8be93530 100644
          out_pitch < w * 4u || (s_vk.depth_format != VK_FORMAT_D32_SFLOAT &&
                                    s_vk.depth_format != VK_FORMAT_D32_SFLOAT_S8_UINT))
          return -1;
-@@ -3628,21 +3797,79 @@ static struct {
+@@ -3628,21 +3802,79 @@ static struct {
      u32                   dummy_2d;
  } s_e2;
  
@@ -8819,7 +9117,7 @@ index 6f325854..8be93530 100644
  static VkRenderPass vk_eng_render_pass(VkFormat cf, u32 n)
  {
      const int fi = vk_eng_rt_index(cf);
-@@ -3742,7 +3969,10 @@ static VkStencilOpState vk_gcm_stencil_face(u32 func, u32 fail, u32 zfail, u32 z
+@@ -3742,7 +3974,10 @@ static VkStencilOpState vk_gcm_stencil_face(u32 func, u32 fail, u32 zfail, u32 z
  static int vk_eng_translate(const char* hlsl, int stage, VkShaderModule* out)
  {
      u32 words = 0;
@@ -8831,7 +9129,7 @@ index 6f325854..8be93530 100644
          VK_LOG("engine: %s translation failed: %s\n",
                 stage == RSX_SHADER_STAGE_VERTEX ? "vertex" : "fragment", s_g.log);
          return -1;
-@@ -3851,7 +4081,7 @@ static u32 vk_eng_pipeline_create(void* user, const char* vs_hlsl, const char* p
+@@ -3851,7 +4086,7 @@ static u32 vk_eng_pipeline_create(void* user, const char* vs_hlsl, const char* p
  static void vk_eng_pipeline_release(void* user, u32 pipeline)
  {
      (void)user;
@@ -8840,7 +9138,7 @@ index 6f325854..8be93530 100644
      if (!pipeline || pipeline > VK_ENG_MAX_PIPE || !s_epipe[pipeline - 1].used) return;
      vk_eng_pipe* P = &s_epipe[pipeline - 1];
      for (u32 t = 0; t < VK_ENG_TOPOLOGIES; t++)
-@@ -4002,11 +4232,14 @@ static VkPipeline vk_eng_variant(vk_eng_pipe* P, u32 topo_idx)
+@@ -4002,11 +4237,14 @@ static VkPipeline vk_eng_variant(vk_eng_pipe* P, u32 topo_idx)
          .pViewportState = &vps, .pRasterizationState = &ras, .pMultisampleState = &ms,
          .pDepthStencilState = &ds, .pColorBlendState = &cb, .pDynamicState = &dy,
          .layout = layout, .renderPass = rp, .subpass = 0 };
@@ -8856,7 +9154,7 @@ index 6f325854..8be93530 100644
      return P->variant[topo_idx];
  }
  
-@@ -4153,6 +4386,8 @@ static VkFramebuffer vk_eng_framebuffer(VkRenderPass rp, const u32* rt, u32 n, V
+@@ -4153,6 +4391,8 @@ static VkFramebuffer vk_eng_framebuffer(VkRenderPass rp, const u32* rt, u32 n, V
      return fb;
  }
  
@@ -8865,7 +9163,7 @@ index 6f325854..8be93530 100644
  /* Depth when the draw names no zeta: one scratch image, grown as needed and
   * cleared to the far plane when (re)created. Key 0xFFFFFFFF in the cache. */
  static VkImageView vk_eng_scratch_depth(u32 w, u32 h)
-@@ -4193,7 +4428,8 @@ static VkSampler vk_eng_sampler(const rsx_be_sampler_desc* d)
+@@ -4193,7 +4433,8 @@ static VkSampler vk_eng_sampler(const rsx_be_sampler_desc* d)
      const u64 key = (u64)d->min_linear | ((u64)d->mag_linear << 1) | ((u64)d->mip_linear << 2)
                    | ((u64)d->mip_present << 3) | ((u64)(d->wrap_s & 0xF) << 4)
                    | ((u64)(d->wrap_t & 0xF) << 8) | ((u64)(d->wrap_r & 0xF) << 12)
@@ -8875,7 +9173,7 @@ index 6f325854..8be93530 100644
      for (u32 i = 0; i < s_esamp_count; i++) if (s_esamp[i].key == key) return s_esamp[i].s;
      if (s_esamp_count >= VK_ENG_SAMP_CACHE) return s_vk.sampler;
      float min_lod = d->min_lod, max_lod = d->mip_present ? d->max_lod : d->min_lod;
-@@ -4205,7 +4441,9 @@ static VkSampler vk_eng_sampler(const rsx_be_sampler_desc* d)
+@@ -4205,7 +4446,9 @@ static VkSampler vk_eng_sampler(const rsx_be_sampler_desc* d)
          .mipmapMode = d->mip_linear ? VK_SAMPLER_MIPMAP_MODE_LINEAR : VK_SAMPLER_MIPMAP_MODE_NEAREST,
          .addressModeU = vk_gcm_wrap(d->wrap_s), .addressModeV = vk_gcm_wrap(d->wrap_t),
          .addressModeW = vk_gcm_wrap(d->wrap_r),
@@ -8886,7 +9184,7 @@ index 6f325854..8be93530 100644
          .borderColor = VK_BORDER_COLOR_FLOAT_TRANSPARENT_BLACK };
      VkSampler smp;
      if (pvkCreateSampler(s_vk.device, &sci, NULL, &smp) != VK_SUCCESS) return s_vk.sampler;
-@@ -4260,36 +4498,79 @@ static VkImageView vk_eng_dummy_2d_view(void)
+@@ -4260,36 +4503,79 @@ static VkImageView vk_eng_dummy_2d_view(void)
  /* ---------------------------------------------------------------------------
   * Draw batching (VK_DRAW_BATCH=1)
   *
@@ -8988,7 +9286,7 @@ index 6f325854..8be93530 100644
  static int vk_eb_on(void)
  {
      if (s_eb.on >= 0) return s_eb.on;
-@@ -4309,76 +4590,152 @@ static int vk_eb_on(void)
+@@ -4309,76 +4595,152 @@ static int vk_eb_on(void)
      };
      VkDescriptorPoolCreateInfo pci = { .sType = VK_STRUCTURE_TYPE_DESCRIPTOR_POOL_CREATE_INFO,
                                         .maxSets = VK_EB_MAX_SETS, .poolSizeCount = 3, .pPoolSizes = ps };
@@ -9194,7 +9492,7 @@ index 6f325854..8be93530 100644
  }
  
  static VkDeviceSize vk_eb_take(VkDeviceSize* head, VkDeviceSize cap, VkDeviceSize bytes, VkDeviceSize align)
-@@ -4389,6 +4746,28 @@ static VkDeviceSize vk_eb_take(VkDeviceSize* head, VkDeviceSize cap, VkDeviceSiz
+@@ -4389,6 +4751,28 @@ static VkDeviceSize vk_eb_take(VkDeviceSize* head, VkDeviceSize cap, VkDeviceSiz
      return at;
  }
  
@@ -9223,7 +9521,7 @@ index 6f325854..8be93530 100644
  static VkDescriptorSet vk_eng_write_descriptors_to(const vk_eng_pipe* P, VkDescriptorSet set,
                                                     VkBuffer ubo, VkDeviceSize vs_off, VkDeviceSize ps_off);
  
-@@ -4473,10 +4852,18 @@ static void vk_eng_draw(void* user, rsx_topology topology, const void* vertices,
+@@ -4473,10 +4857,18 @@ static void vk_eng_draw(void* user, rsx_topology topology, const void* vertices,
          if (!(s_e2.warned & 32u)) { VK_LOG("engine: draw into colour format %d with a pipeline built for %d skipped\n", (int)rt0->fmt, (int)P->rt_fmt); s_e2.warned |= 32u; }
          return;
      }
@@ -9244,7 +9542,7 @@ index 6f325854..8be93530 100644
      const u32 dkey = (zo && dview == zo->im.view) ? s_eng_bound.depth : 0xFFFFFFFFu;
  
      VkPipeline pipe = vk_eng_variant(P, (u32)topology - 1u);
-@@ -4499,42 +4886,39 @@ static void vk_eng_draw(void* user, rsx_topology topology, const void* vertices,
+@@ -4499,42 +4891,39 @@ static void vk_eng_draw(void* user, rsx_topology topology, const void* vertices,
          /* Slices of the rings and a set from the pool; a full one flushes the
           * batch (which empties them all) and the draw takes its slices again. */
          for (int tries = 0; tries < 2; tries++) {
@@ -9302,7 +9600,7 @@ index 6f325854..8be93530 100644
          if (vk_ensure_vertex_buffer(vbytes)) return;
          memcpy(s_vk.vertices.ptr, vertices, (size_t)vbytes);
          if (ibytes) {
-@@ -4549,23 +4933,34 @@ static void vk_eng_draw(void* user, rsx_topology topology, const void* vertices,
+@@ -4549,23 +4938,34 @@ static void vk_eng_draw(void* user, rsx_topology topology, const void* vertices,
          if (!set) return;
          if (vk_begin()) return;
      }
@@ -9345,7 +9643,7 @@ index 6f325854..8be93530 100644
          if (x1 > w) x1 = w;
          if (y1 > h) y1 = h;
          sc.offset.x = (int32_t)x0; sc.offset.y = (int32_t)y0;
-@@ -4588,10 +4983,9 @@ static void vk_eng_draw(void* user, rsx_topology topology, const void* vertices,
+@@ -4588,10 +4988,9 @@ static void vk_eng_draw(void* user, rsx_topology topology, const void* vertices,
      } else {
          pvkCmdDraw(s_vk.cmd, vertex_count, 1, 0, 0);
      }
@@ -9359,7 +9657,7 @@ index 6f325854..8be93530 100644
  }
  
  static const rsx_draw_backend s_vk_engine_backend = {
-@@ -4630,8 +5024,9 @@ static const rsx_draw_backend s_vk_engine_backend = {
+@@ -4630,8 +5029,9 @@ static const rsx_draw_backend s_vk_engine_backend = {
      .readback             = vk_eng_readback,
      .depth_readback       = vk_eng_depth_readback,
      .color_target_write   = vk_eng_color_target_write,
@@ -9371,7 +9669,7 @@ index 6f325854..8be93530 100644
      .texture_upload_ordered = 1,
  };
  
-@@ -4650,12 +5045,15 @@ static rsx_backend s_vulkan_backend = {
+@@ -4650,12 +5050,15 @@ static rsx_backend s_vulkan_backend = {
  /* ---------------------------------------------------------------------------
   * Public entry points
   * -------------------------------------------------------------------------*/
@@ -9389,7 +9687,7 @@ index 6f325854..8be93530 100644
      s_vk.dump_path = getenv("PS3RECOMP_VK_DUMP");
      /* Writing a full frame to disk on every present costs more than the
       * present itself and slows a title enough to change what it does; a
-@@ -4713,6 +5111,10 @@ static int vk_init_all(u32 width, u32 height, const char* title)
+@@ -4713,6 +5116,10 @@ static int vk_init_all(u32 width, u32 height, const char* title)
      memset(&want, 0, sizeof want);
      pvkGetPhysicalDeviceFeatures(s_vk.phys, &have);
      want.textureCompressionBC = have.textureCompressionBC;
@@ -9400,7 +9698,7 @@ index 6f325854..8be93530 100644
      /* User clip planes (rsx_vp_apply_user_clip) write ClipDistance. */
      want.shaderClipDistance = have.shaderClipDistance;
      s_vk.bc_ok = have.textureCompressionBC ? 1 : 0;
-@@ -4765,14 +5167,10 @@ static int vk_init_all(u32 width, u32 height, const char* title)
+@@ -4765,14 +5172,10 @@ static int vk_init_all(u32 width, u32 height, const char* title)
      VK_CHECK(pvkCreateFence(s_vk.device, &fci, NULL, &s_vk.window_fence), "vkCreateFence");
  
      if (vk_pick_depth_format()) return -1;
@@ -9416,7 +9714,7 @@ index 6f325854..8be93530 100644
      if (vk_create_render_pass()) return -1;
      if (vk_create_pipeline_objects()) return -1;
      if (vk_guest_init()) {
-@@ -4823,7 +5221,7 @@ int rsx_vulkan_backend_init(u32 width, u32 height, const char* title)
+@@ -4823,7 +5226,7 @@ int rsx_vulkan_backend_init(u32 width, u32 height, const char* title)
       * Either way PS3RECOMP_RSX_ENGINE=dispatch|vtable overrides. */
      rsx_draw_engine_set_backend(&s_vk_engine_backend);
      rsx_draw_engine_set_default(s_g.on ? 1 : 0);
@@ -9425,7 +9723,7 @@ index 6f325854..8be93530 100644
          s_vk.eng_active = 1;
      else
          rsx_set_backend(&s_vulkan_backend);
-@@ -4915,14 +5313,7 @@ int rsx_vulkan_backend_pump_messages(void)
+@@ -4915,21 +5318,18 @@ int rsx_vulkan_backend_pump_messages(void)
      /* The message queue belongs to the thread that created the window: the
       * host pumps from that thread, as for the D3D12 backend. */
      if (!s_vk.windowed) return 0;
@@ -9441,6 +9739,27 @@ index 6f325854..8be93530 100644
  #else
      if (!s_vk.windowed) return 0;
      int quit = 0;
+     SDL_Event e;
+     while (SDL_PollEvent(&e)) {
++        if ((e.type == SDL_KEYDOWN || e.type == SDL_KEYUP) && e.key.keysym.sym >= SDLK_F1 && e.key.keysym.sym <= SDLK_F12) {
++            const unsigned bit = 1u << (e.key.keysym.sym - SDLK_F1 + 1);
++            if (e.type == SDL_KEYDOWN) g_rsx_fkeys |= bit; else g_rsx_fkeys &= ~bit;
++        }
+         if (e.type == SDL_QUIT) quit = 1;
+-        else if (e.type == SDL_KEYDOWN && e.key.keysym.sym == SDLK_ESCAPE) quit = 1;
++        /* Escape does not close the game, as with the D3D12 window: one stray press lost the session. */
+         else if (e.type == SDL_KEYDOWN && !e.key.repeat && s_vk.window &&
+                  (e.key.keysym.sym == SDLK_F11 ||
+                   (e.key.keysym.sym == SDLK_RETURN && (e.key.keysym.mod & KMOD_ALT)))) {
+@@ -4938,6 +5338,8 @@ int rsx_vulkan_backend_pump_messages(void)
+             if (SDL_SetWindowFullscreen(s_vk.window, full ? 0 : SDL_WINDOW_FULLSCREEN_DESKTOP) == 0)
+                 SDL_ShowCursor(full ? SDL_ENABLE : SDL_DISABLE);
+             s_vk_resized = 1;
++        } else if (e.type == SDL_WINDOWEVENT && e.window.event == SDL_WINDOWEVENT_FOCUS_LOST) {
++            g_rsx_fkeys = 0;
+         } else if (e.type == SDL_WINDOWEVENT &&
+                    (e.window.event == SDL_WINDOWEVENT_SIZE_CHANGED || e.window.event == SDL_WINDOWEVENT_RESTORED ||
+                     e.window.event == SDL_WINDOWEVENT_MAXIMIZED)) {
 diff --git a/libs/video/rsx_vulkan_backend.h b/libs/video/rsx_vulkan_backend.h
 index 30529c3e..78f465e3 100644
 --- a/libs/video/rsx_vulkan_backend.h
@@ -9456,10 +9775,18 @@ index 30529c3e..78f465e3 100644
   * before the first. Unlike _readback_center(), which on the draw engine path
   * reads the surface as it is now, this is what was shown. */
 diff --git a/runtime/ppu/ppu_fs.cpp b/runtime/ppu/ppu_fs.cpp
-index 76fc1973..87a7f66c 100644
+index 76fc1973..dda60c0b 100644
 --- a/runtime/ppu/ppu_fs.cpp
 +++ b/runtime/ppu/ppu_fs.cpp
-@@ -107,6 +107,7 @@ extern "C" const char* ppu_vfs_root = ".";
+@@ -32,6 +32,7 @@
+ #include <atomic>
+ #include <sys/stat.h>
+ #include "../platform/win32_dirent.h"   /* <dirent.h>, or a Win32 stand-in */
++#include "../platform/win32_compat.h"   /* GetTickCount64 */
+ #include "../platform/ps3_dev_flash.h"   /* ps3_dev_flash_path: PS3_DEV_FLASH may name several roots */
+ 
+ /* Guest-resolving host backtrace (ppu_loader.cpp). Must be declared at file scope:
+@@ -107,6 +108,7 @@ extern "C" const char* ppu_vfs_root = ".";
  #define CELL_FS_EMFILE       (-2147418068)   /* 0x8001002C: fd table full */
  #define CELL_FS_EINVAL       (-2147418110)   /* 0x80010002 */
  #define CELL_FS_ENOSYS       (-2147418109)   /* 0x80010003 */
@@ -9467,7 +9794,7 @@ index 76fc1973..87a7f66c 100644
  #define CELL_FS_S_IFDIR      0x4000u
  #define CELL_FS_S_IFREG      0x8000u
  #define CELL_FS_O_RDONLY     0
-@@ -148,7 +149,31 @@ extern "C" void ps3_vfs_ps3game_fallback(char* path, size_t cap);
+@@ -148,7 +150,31 @@ extern "C" void ps3_vfs_ps3game_fallback(char* path, size_t cap);
  
  /* Translate a guest path to a host path under ppu_vfs_root. Known PS3 mount
   * prefixes are stripped; the rest is appended to the root. */
@@ -9499,7 +9826,7 @@ index 76fc1973..87a7f66c 100644
  {
      if (guest && (strcmp(guest, "/dev/null") == 0 || strcmp(guest, "dev/null") == 0)) {
  #ifdef _WIN32
-@@ -235,6 +260,7 @@ static void host_path(char* out, size_t cap, const char* guest)
+@@ -235,6 +261,7 @@ static void host_path(char* out, size_t cap, const char* guest)
  #define FS_MAX 256
  static FILE* g_files[FS_MAX];
  static uint8_t g_fd_usm[FS_MAX];
@@ -9507,7 +9834,7 @@ index 76fc1973..87a7f66c 100644
  static char    g_fd_path[FS_MAX][192];   /* guest path per fd (diagnostics) */   /* 1 if this fd is an open .usm movie (read tracker) */
  static DIR*  g_dirs[FS_MAX];
  /* Last transfer direction on each fd's stream: 0 none, 1 read, 2 write.
-@@ -354,6 +380,8 @@ static void cellFsOpen(ppu_context* ctx)
+@@ -354,6 +381,8 @@ static void cellFsOpen(ppu_context* ctx)
              return;
          }
      }
@@ -9516,7 +9843,7 @@ index 76fc1973..87a7f66c 100644
      int hfd = open(hpath, oflags | O_BINARY, 0666);
      if (hfd < 0) {
          fprintf(stderr, "[fs] open FAIL '%s' -> '%s' (flags=0x%X)\n", gpath, hpath, flags);
-@@ -371,6 +399,7 @@ static void cellFsOpen(ppu_context* ctx)
+@@ -371,6 +400,7 @@ static void cellFsOpen(ppu_context* ctx)
      }
      int fd = fd_alloc_file(f);
      if (fd < 0) { fclose(f); ctx->gpr[3] = (uint64_t)(int64_t)CELL_FS_EMFILE; return; }
@@ -9524,7 +9851,7 @@ index 76fc1973..87a7f66c 100644
      if (fd_ptr) vm_write32(fd_ptr, (uint32_t)fd);
      g_fd_usm[fd] = (strstr(gpath, ".usm") != nullptr) ? 1 : 0;
      /* FS_CALLER=1: name the guest function that opened each file. A title whose
-@@ -497,7 +526,7 @@ static void cellFsClose(ppu_context* ctx)
+@@ -497,7 +527,7 @@ static void cellFsClose(ppu_context* ctx)
          if (f) {
              if (g_fd_usm[fd] && ps3_env_once("PS3_FSLOG_READS")) fprintf(stderr, "[USMRD] CLOSE usm fd=%d\n", fd);
              __atomic_store_n(&g_files[fd], (FILE*)nullptr, __ATOMIC_RELEASE);
@@ -9533,7 +9860,7 @@ index 76fc1973..87a7f66c 100644
          }
      }
      if (f) fclose(f);
-@@ -535,12 +564,17 @@ static void cellFsRead(ppu_context* ctx)
+@@ -535,12 +565,17 @@ static void cellFsRead(ppu_context* ctx)
      FILE* f = fd_file(fd);
      if (!f) { ctx->gpr[3] = (uint64_t)(int64_t)CELL_FS_EBADF; return; }
      uint64_t raw_nbytes = ctx->gpr[5];
@@ -9552,7 +9879,7 @@ index 76fc1973..87a7f66c 100644
      vm_note_write_check(n < (size_t)nbytes && ferror(f) && errno == EFAULT, "cellFsRead");
      /* PS3_FSLOG_EOF=<fd>,<bytes>: report end-of-file past <bytes> on one descriptor.
       * The intro cinematic is 28 seconds and this port renders it at a few frames
-@@ -556,16 +590,16 @@ static void cellFsRead(ppu_context* ctx)
+@@ -556,16 +591,16 @@ static void cellFsRead(ppu_context* ctx)
            if (!once++) fprintf(stderr, "[fs] PS3_FSLOG_EOF: fd=%d truncated at %ld bytes\n", fd, elim);
            n = 0;
        } }
@@ -9572,7 +9899,7 @@ index 76fc1973..87a7f66c 100644
  #ifdef _WIN32
      if (ps3_env_once("PS3_FSLOG") && buf==0 && raw_nbytes>0x10000) { static int _b=0; if(_b++<2){ void* fr[30]; unsigned short nn=RtlCaptureStackBackTrace(0,30,fr,0); uintptr_t mb=(uintptr_t)GetModuleHandleA(0); fprintf(stderr,"[FSBT] null-buf read caller rvas:"); for(unsigned short i=0;i<nn&&i<16;i++) fprintf(stderr," %llX",(unsigned long long)((uintptr_t)fr[i]-mb)); fprintf(stderr,"\n"); } }
  #endif
-@@ -580,9 +614,9 @@ static void cellFsRead(ppu_context* ctx)
+@@ -580,9 +615,9 @@ static void cellFsRead(ppu_context* ctx)
        if (fd>=0 && fd<64) { per_fd[fd]+=n; cnt_fd[fd]++; }
        int first_for_fd = (fd>=0 && fd<64 && cnt_fd[fd]==1);
        if(PS3_LOG_FIRST(_n, 50) || first_for_fd || ps3_env_once("FS_READ_ALL"))
@@ -9584,7 +9911,7 @@ index 76fc1973..87a7f66c 100644
        if (ps3_env_once("FS_READ_PATH") && fd>=0 && fd<64 && g_fd_path[fd][0])
            fprintf(stderr, "        from %s\n", g_fd_path[fd]);
        if ((_n % 2000)==0) { fprintf(stderr,"[fs] read summary after %d reads:",_n);
-@@ -704,6 +738,7 @@ static void cellFsLseek(ppu_context* ctx)
+@@ -704,6 +739,7 @@ static void cellFsLseek(ppu_context* ctx)
      if (wh > CELL_FS_SEEK_END) { ctx->gpr[3] = (uint64_t)(int64_t)CELL_FS_EINVAL; return; }
      int worigin = (wh == CELL_FS_SEEK_END) ? SEEK_END : (wh == CELL_FS_SEEK_CUR) ? SEEK_CUR : SEEK_SET;
      const int64_t before = FS_TELL64(f);
@@ -9592,7 +9919,7 @@ index 76fc1973..87a7f66c 100644
      if (FS_SEEK64(f, off, worigin) != 0) {
          if (before >= 0) FS_SEEK64(f, before, SEEK_SET);
          ctx->gpr[3] = (uint64_t)(int64_t)CELL_FS_EINVAL; return;
-@@ -746,6 +781,7 @@ static void cellFsStat(ppu_context* ctx)
+@@ -746,6 +782,7 @@ static void cellFsStat(ppu_context* ctx)
          ctx->gpr[3] = (uint64_t)(int64_t)CELL_FS_ENOENT; return;
      }
      if (ps3_env_once("PS3_FSLOG")) fprintf(stderr, "[fs] stat '%s' -> OK (size=%lld)\n", gpath, (long long)st.st_size);
@@ -9600,7 +9927,7 @@ index 76fc1973..87a7f66c 100644
      uint32_t mode = (st.st_mode & S_IFDIR) ? (CELL_FS_S_IFDIR | 0x1FF)
                                             : (CELL_FS_S_IFREG | 0x1B6);
      /* The file's own times; they used to be written as 0 (1970), and a title
-@@ -769,6 +805,7 @@ static void cellFsFstat(ppu_context* ctx)
+@@ -769,6 +806,7 @@ static void cellFsFstat(ppu_context* ctx)
      FS_SEEK64(f, 0, SEEK_END);
      int64_t sz = FS_TELL64(f);
      FS_SEEK64(f, cur, SEEK_SET);
@@ -9608,7 +9935,7 @@ index 76fc1973..87a7f66c 100644
      /* FS_FSTAT_CAP=<bytes>: DIAGNOSTIC. Report a smaller size than the file
       * has. You Don't Know Jack reads a 100 KB archive whole but only probes
       * (open/fstat/close) its 500 KB and 2.4 MB ones; if that branch is driven
-@@ -972,6 +1009,21 @@ static void cellFsUnlink(ppu_context* ctx)
+@@ -972,6 +1010,21 @@ static void cellFsUnlink(ppu_context* ctx)
      }
      ctx->gpr[3] = (uint64_t)(int64_t)(int32_t)error;
  }
@@ -9630,7 +9957,7 @@ index 76fc1973..87a7f66c 100644
  static void cellFsFsync(ppu_context* ctx)
  {
      int fd = (int)(uint32_t)ctx->gpr[3];
-@@ -1154,6 +1206,7 @@ static void fs_aio_submit(ppu_context* ctx, bool write)
+@@ -1154,6 +1207,7 @@ static void fs_aio_submit(ppu_context* ctx, bool write)
              n = write ? fwrite(vm_base + buf, 1, (size_t)size, f)
                        : fread(vm_base + buf, 1, (size_t)size, f);
              if (!write) vm_note_write_check(n < (size_t)size && ferror(f) && errno == EFAULT, "cellFs aio read");
@@ -9638,7 +9965,7 @@ index 76fc1973..87a7f66c 100644
          }
          if (write) fflush(f);
          if (pos >= 0) HOST_FSEEK64(f, pos);
-@@ -1206,6 +1259,7 @@ static void fs_io_with_offset(ppu_context* ctx, int write)
+@@ -1206,6 +1260,7 @@ static void fs_io_with_offset(ppu_context* ctx, int write)
      if (HOST_FSEEK64(f, offset) == 0)
          n = write ? fwrite(vm_base + buf, 1, (size_t)size, f)
                    : fread(vm_base + buf, 1, (size_t)size, f);
@@ -9646,7 +9973,7 @@ index 76fc1973..87a7f66c 100644
      if (pos >= 0) HOST_FSEEK64(f, pos);
      HOST_UNLOCKFILE(f);
      if (ps3_env_once("PS3_FSLOG"))
-@@ -1241,6 +1295,7 @@ extern "C" void ppu_fs_register(void)
+@@ -1241,6 +1296,7 @@ extern "C" void ppu_fs_register(void)
      ps3_hle_register_ctx(ps3_compute_nid("cellFsMkdir"),    "cellFsMkdir",    cellFsMkdir);
      ps3_hle_register_ctx(ps3_compute_nid("cellFsRmdir"),    "cellFsRmdir",    cellFsRmdir);
      ps3_hle_register_ctx(ps3_compute_nid("cellFsUnlink"),   "cellFsUnlink",   cellFsUnlink);

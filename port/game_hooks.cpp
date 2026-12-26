@@ -10,7 +10,7 @@
 #include <cmath>
 #include <cstring>
 #include <ctime>
-#include <windows.h>
+#include "os.h"
 #include <mutex>
 #include <thread>
 #include <unordered_map>
@@ -21,6 +21,10 @@
 
 extern "C" uint8_t* vm_base;
 extern "C" void ppu_dump_guest_stack(ppu_context* ctx, const char* tag);
+#ifndef _WIN32
+extern "C" volatile unsigned g_rsx_fkeys;    /* rsx_port.c: the SDL window's */
+extern "C" volatile int g_rsx_screen_hz;
+#endif
 extern "C" int g_rsx_vsync;   /* rsx_d3d12_backend.c: -1 until set, then 0 off / 1 on / 2 smooth */
 
 /* 60 fps: RPCS3 patch "60 FPS" by Brolijah (BLUS31431). The frame limiter in
@@ -101,8 +105,12 @@ static int diva_wants_120fps(void)
 static int diva_fps_allowed(int fps)
 {
     if (fps < 120) return fps;
+#ifdef _WIN32
     DEVMODEW dm = {}; dm.dmSize = sizeof dm;
     DWORD hz = EnumDisplaySettingsW(nullptr, ENUM_CURRENT_SETTINGS, &dm) ? dm.dmDisplayFrequency : 0;
+#else
+    DWORD hz = (DWORD)g_rsx_screen_hz;        /* 0 until the window is open */
+#endif
     if (const char* e = getenv("DIVA_SCREEN_HZ")) hz = (DWORD)atoi(e);   /* for testing this */
     int vsync = g_rsx_vsync;
     if (vsync < 0) { const char* e = getenv("D3D12_VSYNC"); vsync = !e ? 1 : *e == '0' ? 0 : *e == '2' ? 2 : 1; }
@@ -285,14 +293,19 @@ static void diva_ramdiff_tick(void)
  * that runs 2x fast there.
  *   DIVA_STEPSCAN=<file>: scan when that file appears; its first line is the
  *   label (deleted once read). */
+#ifdef _WIN32
 extern "C" void rsx_d3d12_request_screenshot(const char* path);
+extern "C" void rsx_d3d12_request_dump(const char* dir, const char* prefix, int n);
+#endif
 #ifdef PS3RECOMP_RSX_VULKAN
 extern "C" void rsx_vulkan_request_screenshot(const char* path);
 #endif
 /* Whichever renderer runs takes it (main.cpp, DIVA_RENDERER). */
 static void request_screenshot(const char* path)
 {
+#ifdef _WIN32
     rsx_d3d12_request_screenshot(path);
+#endif
 #ifdef PS3RECOMP_RSX_VULKAN
     rsx_vulkan_request_screenshot(path);
 #endif
@@ -368,6 +381,9 @@ static void diva_stepscan_tick(void)
  * host page holding it gets PAGE_GUARD; each write to the word records the
  * guest lr (the return address of the writer's last call, so inside or just
  * past the writing function) and r3; one line per new (lr) to stderr. */
+#ifndef _WIN32
+static void diva_watch_tick(void) {}      /* guard pages and single steps: Windows only */
+#else
 extern "C" PPU_THREAD_LOCAL ppu_context* g_active_ctx;
 static volatile uint32_t s_watch_ea = 0;
 static uint8_t* s_watch_page = nullptr;
@@ -416,6 +432,7 @@ static void diva_watch_tick(void)
     DWORD old; VirtualProtect(s_watch_page, 4096, PAGE_READWRITE | PAGE_GUARD, &old);
     fprintf(stderr, "[watch] watching %08X\n", s_watch_ea);
 }
+#endif
 
 /* DIVA_ALTSCAN=<file> (debug): when the file appears ("<hex lo> <hex hi>"),
  * snapshot that range on 5 consecutive frames and print each word that
@@ -479,17 +496,38 @@ static void diva_peek_tick(void)
  * Appends the time and frame to f8/marks.txt (next to the game folder, i.e.
  * the working directory), saves the next 4 presented frames as
  * f8/markNN_iii.bmp and runs the memory diff above into marks.txt. */
-extern "C" void rsx_d3d12_request_dump(const char* dir, const char* prefix, int n);
+static void request_dump(const char* dir, const char* prefix, int n)
+{
+#ifdef _WIN32
+    rsx_d3d12_request_dump(dir, prefix, n);
+#else
+    (void)n;                              /* shortcut: one frame, a PNG; the burst is D3D12's */
+    char to[128]; snprintf(to, sizeof to, "%s/%s.png", dir, prefix);
+    request_screenshot(to);
+#endif
+}
+
+/* F8 and F12, while the game has the focus. */
+static bool fkey_down(int n)
+{
+#ifdef _WIN32
+    DWORD pid = 0;
+    if (HWND fg = GetForegroundWindow()) GetWindowThreadProcessId(fg, &pid);
+    return pid == GetCurrentProcessId() && (GetAsyncKeyState(VK_F1 + n - 1) & 0x8000);
+#else
+    return g_rsx_fkeys >> n & 1;
+#endif
+}
 
 /* F12 in the game window: the next frame as a PNG in screenshots\ next to
  * settings.ini (DivaF2nd_<date>_<time>.png). DIVA_SHOT_AT=<frame>: a scripted
  * press (tests). */
-static void diva_screenshot_tick(unsigned long long frames, bool focused)
+static void diva_screenshot_tick(unsigned long long frames)
 {
     static int was_down = 0;
     static long long at = -2;
     if (at == -2) { const char* e = getenv("DIVA_SHOT_AT"); at = e ? atoll(e) : -1; }
-    const int down = focused && (GetAsyncKeyState(VK_F12) & 0x8000);
+    const int down = fkey_down(12);
     const bool pressed = (down && !was_down) || (long long)frames == at;
     was_down = down;
     /* DIVA_SHOT_FILE=<file>: when the file appears, the next frame is saved to
@@ -504,21 +542,15 @@ static void diva_screenshot_tick(unsigned long long frames, bool focused)
         }
     }
     if (!pressed) return;
-    char dir[MAX_PATH];
-    DWORD n = GetEnvironmentVariableA("DIVA_SETTINGS", dir, MAX_PATH);
-    if (n && n < MAX_PATH) { char* s = strrchr(dir, '\\'); if (s) *s = 0; else strcpy(dir, "."); }
-    else {
-        GetModuleFileNameA(NULL, dir, MAX_PATH);
-        for (int i = 0; i < 3; i++) { char* s = strrchr(dir, '\\'); if (s) *s = 0; }
-    }
-    strncat(dir, "\\screenshots", sizeof dir - strlen(dir) - 1);
+    const std::string home = os_home() + SEP "screenshots";
+    const char* dir = home.c_str();
     CreateDirectoryA(dir, nullptr);
     SYSTEMTIME t; GetLocalTime(&t);
     char path[MAX_PATH + 64];
-    snprintf(path, sizeof path, "%s\\DivaF2nd_%04d-%02d-%02d_%02d-%02d-%02d.png", dir,
+    snprintf(path, sizeof path, "%s" SEP "DivaF2nd_%04d-%02d-%02d_%02d-%02d-%02d.png", dir,
              t.wYear, t.wMonth, t.wDay, t.wHour, t.wMinute, t.wSecond);
     for (int k = 2; GetFileAttributesA(path) != INVALID_FILE_ATTRIBUTES && k < 100; k++)
-        snprintf(path, sizeof path, "%s\\DivaF2nd_%04d-%02d-%02d_%02d-%02d-%02d_%d.png", dir,
+        snprintf(path, sizeof path, "%s" SEP "DivaF2nd_%04d-%02d-%02d_%02d-%02d-%02d_%d.png", dir,
                  t.wYear, t.wMonth, t.wDay, t.wHour, t.wMinute, t.wSecond, k);
     request_screenshot(path);
 }
@@ -528,11 +560,8 @@ static void diva_f8_tick(void)
     static int was_down = 0, n = 0;
     static unsigned long long frames = 0;
     frames++;
-    HWND fg = GetForegroundWindow();
-    DWORD pid = 0;
-    if (fg) GetWindowThreadProcessId(fg, &pid);
-    diva_screenshot_tick(frames, pid == GetCurrentProcessId());
-    const int down = pid == GetCurrentProcessId() && (GetAsyncKeyState(VK_F8) & 0x8000);
+    diva_screenshot_tick(frames);
+    const int down = fkey_down(8);
     static long long auto_at = -2;   /* DIVA_F8_AT=<frame>: a scripted press (tests) */
     if (auto_at == -2) { const char* e = getenv("DIVA_F8_AT"); auto_at = e ? atoll(e) : -1; }
     const int pressed = (down && !was_down) || (long long)frames == auto_at;
@@ -549,7 +578,7 @@ static void diva_f8_tick(void)
               CreateDirectoryA("f8", nullptr);
               char pf[32]; snprintf(pf, sizeof pf, "dump%02d", ++nd);
               fprintf(stderr, "[DUMP] %s: %d frames from game frame %llu\n", pf, cnt, frames);
-              rsx_d3d12_request_dump("f8", pf, cnt);
+              request_dump("f8", pf, cnt);
           } } }
     if (!pressed) return;
     CreateDirectoryA("f8", nullptr);
@@ -570,7 +599,7 @@ static void diva_f8_tick(void)
     fprintf(s_rd_out, "[F8] mark %d at %s, game frame %llu -> f8/%s_*.bmp\n", n, ts, frames, prefix);
     fflush(s_rd_out);
     fprintf(stderr, "[F8] mark %d at %s\n", n, ts);
-    rsx_d3d12_request_dump("f8", prefix, 4);
+    request_dump("f8", prefix, 4);
     s_rd_force = 1;
 }
 
@@ -992,6 +1021,8 @@ static void diva_test_credits_tick(ppu_context* ctx)
 
 extern "C" uint32_t cellGcm_fifo_flips_behind(void);
 extern "C" void cellGcm_fifo_kick(void);
+extern "C" uint32_t cellGcm_fifo_at(void);
+extern volatile int g_diva_walker_idle;   /* main.cpp: the thread that draws waits for work */
 void func_006AF174_lifted(ppu_context* ctx);
 void diva_unlock_tick(void);   /* unlock_all.cpp */
 void func_006AF174(ppu_context* ctx)
@@ -1003,10 +1034,17 @@ void func_006AF174(ppu_context* ctx)
         /* Wake the walker first: it otherwise idles up to 4 ms before it
          * reaches the flip this wait is for, every frame. */
         if (cellGcm_fifo_flips_behind() > 1) cellGcm_fifo_kick();
+        /* Give up only when it stands still: a frame can take a slow GPU more
+         * than 250 ms, and a game that goes on writes over commands not drawn
+         * yet (seen with Mesa's software renderer: garbage jumps and draws). */
+        auto moved = t0;
+        uint32_t at = cellGcm_fifo_at();
         while (cellGcm_fifo_flips_behind() > 1) {
-            if (std::chrono::steady_clock::now() - t0 > std::chrono::milliseconds(250)) {
+            const auto now = std::chrono::steady_clock::now();
+            if (at != cellGcm_fifo_at()) { at = cellGcm_fifo_at(); moved = now; }
+            if (now - moved > std::chrono::milliseconds(g_diva_walker_idle ? 250 : 10000)) {
                 static unsigned n = 0;
-                if (n++ < 8) fprintf(stderr, "[diva] 60 fps: RSX still %u flips behind after 250 ms\n",
+                if (n++ < 8) fprintf(stderr, "[diva] 60 fps: RSX still %u flips behind and not moving\n",
                                      cellGcm_fifo_flips_behind());
                 break;
             }

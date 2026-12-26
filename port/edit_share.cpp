@@ -6,7 +6,7 @@
  * A .divaedit is the Edit's own SECURE.BIN, byte for byte: big-endian words
  * 0x64, 0x14062614 (format), CRC-32 of what follows offset 16, that size. It
  * holds neither the slot nor the music (an MP3 is found again by its title). */
-#include <windows.h>
+#include "os.h"
 #include <cstdio>
 #include <cstdlib>
 #include <cstring>
@@ -62,7 +62,7 @@ static bool read_file(const fs::path& p, Bytes& b)
     std::error_code ec;
     const auto n = fs::file_size(p, ec);
     if (ec || n > MAX_SIZE) return !ec;      /* too big: left empty, refused by edit_fault */
-    FILE* f = _wfopen(p.c_str(), L"rb");
+    FILE* f = os_fopen(p, "rb");
     if (!f) return false;                    /* still being copied: next time */
     b.resize((size_t)n);
     const bool ok = fread(b.data(), 1, b.size(), f) == b.size();
@@ -72,7 +72,7 @@ static bool read_file(const fs::path& p, Bytes& b)
 
 static bool write_file(const fs::path& p, const void* d, size_t n)
 {
-    FILE* f = _wfopen(p.c_str(), L"wb");
+    FILE* f = os_fopen(p, "wb");
     if (!f) return false;
     const bool ok = fwrite(d, 1, n, f) == n;
     return fclose(f) == 0 && ok;
@@ -84,13 +84,6 @@ static fs::path slot_dir(int i)
     return s_saves / n;
 }
 
-static std::wstring wide(const char* utf8)
-{
-    wchar_t w[256] = L"";
-    MultiByteToWideChar(CP_UTF8, 0, utf8, -1, w, 255);
-    return w;
-}
-
 /* Move without ever replacing a file: "name (2).divaedit"... */
 static void move_to(const fs::path& from, const fs::path& dir)
 {
@@ -99,7 +92,7 @@ static void move_to(const fs::path& from, const fs::path& dir)
     fs::path to = dir / from.filename();
     for (int i = 2; fs::exists(to, ec) && i < 1000; i++)
         to = dir / (from.stem().wstring() + L" (" + std::to_wstring(i) + L")" + from.extension().wstring());
-    if (!MoveFileW(from.c_str(), to.c_str())) printf("[edits] could not move %ls\n", from.c_str());
+    if (!os_move(from, to, false)) printf("[edits] could not move %ls\n", from.wstring().c_str());
 }
 
 static std::vector<fs::path> edit_files(const fs::path& dir)
@@ -107,7 +100,7 @@ static std::vector<fs::path> edit_files(const fs::path& dir)
     std::vector<fs::path> v;
     std::error_code ec;
     for (fs::directory_iterator it(dir, ec), end; !ec && it != end; it.increment(ec))
-        if (it->is_regular_file(ec) && !_wcsicmp(it->path().extension().c_str(), L".divaedit")) v.push_back(it->path());
+        if (it->is_regular_file(ec) && !_wcsicmp(it->path().extension().wstring().c_str(), L".divaedit")) v.push_back(it->path());
     return v;
 }
 
@@ -118,14 +111,13 @@ static std::string edit_detail(const Bytes& b)
     wchar_t name[20] = L"";                    /* UTF-16 at 0xD2, 19 characters at most */
     for (int i = 0; i < 19; i++) name[i] = (wchar_t)(b[0xD2 + 2 * i] << 8 | b[0xD3 + 2 * i]);
     for (wchar_t* c = name; *c; c++) if (*c < 32) *c = L' ';
-    char creator[64] = "";
-    WideCharToMultiByte(CP_UTF8, 0, name, -1, creator, sizeof creator - 1, nullptr, nullptr);
+    const std::string creator = os_utf8(name);
     const unsigned w = be32(b, 0x1C);
     float bpm; memcpy(&bpm, &w, 4);
     if (!(bpm >= 1 && bpm < 1000)) bpm = 120;
     const int half_stars = b[0x2C] <= 20 ? b[0x2C] : 0;
     char d[160];
-    int n = snprintf(d, sizeof d, "Edit Data\n%s\n\nBPM:%d\n", creator, (int)bpm);
+    int n = snprintf(d, sizeof d, "Edit Data\n%s\n\nBPM:%d\n", creator.c_str(), (int)bpm);
     if (b[0x2D]) snprintf(d + n, sizeof d - n, "VIDEO_ONLY");
     else snprintf(d + n, sizeof d - n, "Difficulty:%d.%d", half_stars / 2, half_stars % 2 * 5);
     return d;
@@ -138,11 +130,10 @@ static bool install(const Bytes& b, const fs::path& dst, const fs::path& file)
     std::error_code ec;
     fs::remove_all(tmp, ec);
     fs::create_directories(tmp, ec);
-    char title[256] = "";
-    WideCharToMultiByte(CP_UTF8, 0, file.stem().c_str(), -1, title, sizeof title - 1, nullptr, nullptr);
+    const std::string title = os_utf8(file.stem().wstring().c_str());
     unsigned char sfo[4096];
     const size_t n = ps3_psf_build(sfo, sizeof sfo, dst.filename().string().c_str(),
-                                   "Hatsune Miku: Project DIVA F 2nd", title, edit_detail(b).c_str(), 0, "");
+                                   "Hatsune Miku: Project DIVA F 2nd", title.c_str(), edit_detail(b).c_str(), 0, "");
     if (n && write_file(tmp / "SECURE.BIN", b.data(), b.size()) && write_file(tmp / "PARAM.PFD", "SECURE.BIN\n", 11) &&
         write_file(tmp / "PARAM.SFO", sfo, n)) {
         fs::rename(tmp, dst, ec);
@@ -169,17 +160,17 @@ static void import_all(void)
         Bytes b;
         if (!read_file(f, b)) continue;
         if (const char* why = edit_fault(b)) {
-            printf("[edits] %ls refused: %s\n", f.filename().c_str(), why);
+            printf("[edits] %ls refused: %s\n", f.filename().wstring().c_str(), why);
             move_to(f, s_edits / "_failed");
             continue;
         }
         if (!have.count(be32(b, 8))) {
-            if (next == free_slots.size()) { printf("[edits] all %d Edit slots are used: %ls waits\n", SLOTS, f.filename().c_str()); continue; }
+            if (next == free_slots.size()) { printf("[edits] all %d Edit slots are used: %ls waits\n", SLOTS, f.filename().wstring().c_str()); continue; }
             const fs::path dst = slot_dir(free_slots[next]);
-            if (!install(b, dst, f)) { printf("[edits] could not install %ls\n", f.filename().c_str()); continue; }
+            if (!install(b, dst, f)) { printf("[edits] could not install %ls\n", f.filename().wstring().c_str()); continue; }
             next++;
             have.insert(be32(b, 8));
-            printf("[edits] %ls -> %ls\n", f.filename().c_str(), dst.filename().c_str());
+            printf("[edits] %ls -> %ls\n", f.filename().wstring().c_str(), dst.filename().wstring().c_str());
         }
         move_to(f, s_edits / "_installed");
     }
@@ -195,7 +186,7 @@ static std::wstring save_title(const fs::path& dir)
     for (size_t i = 0; i < n && 20 + 16 * (i + 1) < b.size(); i++) {
         const unsigned char* e = &b[20 + 16 * i];
         const size_t k = keys + ps3_psf_get16(e), d = data + ps3_psf_get32(e + 12);
-        if (k < b.size() && d < b.size() && !strcmp((const char*)&b[k], "SUB_TITLE")) return wide((const char*)&b[d]);
+        if (k < b.size() && d < b.size() && !strcmp((const char*)&b[k], "SUB_TITLE")) return os_wide((const char*)&b[d]);
     }
     return L"";
 }
@@ -217,9 +208,9 @@ static void export_one(const fs::path& dir)
     const fs::path to = out / (L"Edit " + slot + (t.empty() ? L"" : L" - " + t) + L".divaedit");
     if (read_file(to, old) && old == b) return;
     fs::path part = to; part += L".part";
-    if (write_file(part, b.data(), b.size()) && MoveFileExW(part.c_str(), to.c_str(), MOVEFILE_REPLACE_EXISTING))
-        printf("[edits] saved a copy: %ls\n", to.filename().c_str());
-    else { fs::remove(part, ec); printf("[edits] could not write %ls\n", to.c_str()); }
+    if (write_file(part, b.data(), b.size()) && os_move(part, to, true))
+        printf("[edits] saved a copy: %ls\n", to.filename().wstring().c_str());
+    else { fs::remove(part, ec); printf("[edits] could not write %ls\n", to.wstring().c_str()); }
 }
 
 /* cellSaveData: before the game's saves are listed (name = the folders' prefix),
@@ -243,12 +234,12 @@ static int pick_edit(int op, const char* list, int count, const char* new_name, 
     std::vector<std::wstring> rows, names;
     int at = 0;
     const int first = *new_name ? 1 : 0;      /* the free slot comes first */
-    if (first) rows.push_back(std::wstring(diva_tr(L"New Edit (slot ")) + wide(new_name + sizeof PREFIX - 1) + L")");
+    if (first) rows.push_back(std::wstring(diva_tr(L"New Edit (slot ")) + os_wide(new_name + sizeof PREFIX - 1) + L")");
     for (int i = 0; i < count; i++) {
         const char* n = list + 48 * i;
         if (strnlen(n, 32) < sizeof PREFIX - 1 || strnlen(n, 32) == 32) return -2;
         const std::wstring t = save_title(s_saves / n);
-        names.push_back(wide(n + sizeof PREFIX - 1) + L" - " + (t.empty() ? diva_tr(L"(no name)") : t));
+        names.push_back(os_wide(n + sizeof PREFIX - 1) + L" - " + (t.empty() ? diva_tr(L"(no name)") : t));
         rows.push_back(std::wstring(op == 1 ? diva_tr(L"Replace ") : L"") + names.back());
         if (!strcmp(n, focus)) at = first + i;
     }

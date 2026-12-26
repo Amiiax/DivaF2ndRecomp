@@ -7,7 +7,7 @@
  * F1 > Game "Restore a save backup" writes the name of one in backups\restore.txt:
  * the next start puts it in place, the saves it replaces going to
  * backups\before_restore_<date>_<time>\. */
-#include <windows.h>
+#include "os.h"
 #include <algorithm>
 #include <cstdio>
 #include <cstdlib>
@@ -50,7 +50,7 @@ static void restore_asked(const fs::path& src, const fs::path& base)
 {
     const fs::path ask = base / "restore.txt";
     char name[128] = {0};
-    FILE* f = _wfopen(ask.c_str(), L"rb");
+    FILE* f = os_fopen(ask, "rb");
     if (!f) return;
     const size_t n = fread(name, 1, sizeof name - 1, f);
     fclose(f);
@@ -98,7 +98,7 @@ extern "C" void diva_backup_saves(void)
     char sigtxt[32];
     snprintf(sigtxt, sizeof sigtxt, "%016llx", sig);
     const fs::path sigfile = base / "last.sig";
-    if (FILE* f = _wfopen(sigfile.c_str(), L"rb")) {
+    if (FILE* f = os_fopen(sigfile, "rb")) {
         char old[32] = {0};
         const size_t n = fread(old, 1, sizeof old - 1, f);
         fclose(f);
@@ -114,8 +114,8 @@ extern "C" void diva_backup_saves(void)
     if (ec) { printf("[saves] backup FAILED (%s)\n", ec.message().c_str()); fs::remove_all(part, ec); return; }
     fs::rename(part, dst, ec);
     if (ec) { printf("[saves] backup FAILED (%s)\n", ec.message().c_str()); fs::remove_all(part, ec); return; }
-    if (FILE* f = _wfopen(sigfile.c_str(), L"wb")) { fputs(sigtxt, f); fclose(f); }
-    printf("[saves] %u files backed up to %ls\n", files, dst.c_str());
+    if (FILE* f = os_fopen(sigfile, "wb")) { fputs(sigtxt, f); fclose(f); }
+    printf("[saves] %u files backed up to %ls\n", files, dst.wstring().c_str());
 
     /* Keep the newest `keep` (names sort by date). */
     std::vector<fs::path> all;
@@ -126,6 +126,6 @@ extern "C" void diva_backup_saves(void)
     std::sort(all.begin(), all.end());
     for (size_t i = 0; i + keep < all.size(); i++) {
         fs::remove_all(all[i], ec);
-        printf("[saves] removed old backup %ls\n", all[i].filename().c_str());
+        printf("[saves] removed old backup %ls\n", all[i].filename().wstring().c_str());
     }
 }

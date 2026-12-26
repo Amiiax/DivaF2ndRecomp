@@ -207,6 +207,9 @@ add_executable(${PROJECT_NAME}
     edit_share.cpp
     photo.cpp
     diag.cpp
+    os.cpp
+    settings.cpp
+    launcher/options.c
     ${PS3RECOMP_SCAFFOLD}
     ${HLE_NID_TABLE}
     ${RECOMP_SOURCES}
@@ -242,55 +245,60 @@ if(WIN32 AND EXISTS "${CMAKE_CURRENT_SOURCE_DIR}/app.rc")
 endif()
 # F1 options menu drawn over the game window (options_menu.cpp).
 if(WIN32)
-    target_sources(${PROJECT_NAME} PRIVATE options_menu.cpp launcher/options.c)
+    target_sources(${PROJECT_NAME} PRIVATE options_menu.cpp)
     # It is also where the player types (cellOskDialog).
     target_compile_definitions(ps3recomp_runtime PRIVATE PS3RECOMP_NATIVE_OSK_PORT=1)
     target_link_libraries(${PROJECT_NAME} PRIVATE imm32)
-    # Xbox button icons (button_icons.cpp): the atlas, embedded as a byte array.
-    set(_icons_png "${CMAKE_CURRENT_SOURCE_DIR}/../assets/button_icons_xbox.png")
-    set(_icons_c "${CMAKE_CURRENT_BINARY_DIR}/button_icons_png.c")
-    set_property(DIRECTORY APPEND PROPERTY CMAKE_CONFIGURE_DEPENDS "${_icons_png}")
-    file(READ "${_icons_png}" _icons_hex HEX)
-    string(REGEX REPLACE "([0-9a-f][0-9a-f])" "0x\\1," _icons_hex "${_icons_hex}")
-    file(WRITE "${_icons_c}" "const unsigned char g_button_icons_png[] = {${_icons_hex}};\nconst unsigned int g_button_icons_png_size = sizeof g_button_icons_png;\n")
-    target_sources(${PROJECT_NAME} PRIVATE button_icons.cpp "${_icons_c}")
-    # Translated menus (mods.cpp, Language option): lang/<code>.txt, embedded.
-    # The order is settings.ini's Language: add new ones at the end.
-    set(_lang_c "${CMAKE_CURRENT_BINARY_DIR}/lang_txt.c")
-    set(_lang_src "")
-    set(_lang_tab "")
-    foreach(_code fr es de it pt nl ru ja zh zhs pl sv da no fi ca id cs hu ro tr uk el vi ko ar he th hi)
-        set(_game "g_lang_${_code}_txt")
-        foreach(_part "${_code}" "shaped/${_code}")      # the second: the game's texts in cells (tools/shape.py)
-            set(_txt "${CMAKE_CURRENT_SOURCE_DIR}/../lang/${_part}.txt")
-            if(EXISTS "${_txt}")
-                set_property(DIRECTORY APPEND PROPERTY CMAKE_CONFIGURE_DEPENDS "${_txt}")
-                file(READ "${_txt}" _hex HEX)
-                string(REGEX REPLACE "([0-9a-f][0-9a-f])" "0x\\1," _hex "${_hex}")
-                string(REPLACE "/" "_" _name "g_lang_${_part}_txt")
-                string(APPEND _lang_src "const unsigned char ${_name}[] = {${_hex}0};\n")
-                set(_game "${_name}")
-            endif()
-        endforeach()
-        string(APPEND _lang_tab "{\"${_code}\", g_lang_${_code}_txt, sizeof g_lang_${_code}_txt - 1, ${_game}, sizeof ${_game} - 1},\n")
-    endforeach()
-    string(APPEND _lang_src "const struct DivaLang { const char* code; const unsigned char* txt; unsigned int size; const unsigned char* game; unsigned int game_size; } g_langs[] = {\n${_lang_tab}};\nconst unsigned int g_lang_count = sizeof g_langs / sizeof g_langs[0];\n")
-    file(CONFIGURE OUTPUT "${_lang_c}" CONTENT "${_lang_src}" @ONLY)
-    target_sources(${PROJECT_NAME} PRIVATE "${_lang_c}")
-    # Pictures of words, embedded: the tutorials' blackboard (tools/make_tutorial.py),
-    # the buttons and titles in every language (tools/make_buttons.py), the letters
-    # the game's font lacks (tools/make_font.py).
-    foreach(_pic tutorial buttons font)
-        set(_pic_bin "${CMAKE_CURRENT_SOURCE_DIR}/../lang/${_pic}.bin")
-        set(_pic_c "${CMAKE_CURRENT_BINARY_DIR}/${_pic}_bin.c")
-        set_property(DIRECTORY APPEND PROPERTY CMAKE_CONFIGURE_DEPENDS "${_pic_bin}")
-        file(READ "${_pic_bin}" _pic_hex HEX)
-        string(REGEX REPLACE "([0-9a-f][0-9a-f])" "0x\\1," _pic_hex "${_pic_hex}")
-        file(WRITE "${_pic_c}" "const unsigned char g_${_pic}[] = {${_pic_hex}};\nconst unsigned int g_${_pic}_size = sizeof g_${_pic};\n")
-        target_sources(${PROJECT_NAME} PRIVATE "${_pic_c}")
-    endforeach()
     target_link_libraries(${PROJECT_NAME} PRIVATE gdiplus)
+else()
+    target_sources(${PROJECT_NAME} PRIVATE os_posix.cpp menu_none.cpp)
+    # FFmpeg's libraries sit next to the executable, as on Windows. The old kind
+    # of rpath also serves what those libraries load themselves.
+    target_link_options(${PROJECT_NAME} PRIVATE "LINKER:-rpath,$ORIGIN" "LINKER:--disable-new-dtags")
 endif()
+# Xbox button icons (button_icons.cpp): the atlas, embedded as a byte array.
+set(_icons_png "${CMAKE_CURRENT_SOURCE_DIR}/../assets/button_icons_xbox.png")
+set(_icons_c "${CMAKE_CURRENT_BINARY_DIR}/button_icons_png.c")
+set_property(DIRECTORY APPEND PROPERTY CMAKE_CONFIGURE_DEPENDS "${_icons_png}")
+file(READ "${_icons_png}" _icons_hex HEX)
+string(REGEX REPLACE "([0-9a-f][0-9a-f])" "0x\\1," _icons_hex "${_icons_hex}")
+file(WRITE "${_icons_c}" "const unsigned char g_button_icons_png[] = {${_icons_hex}};\nconst unsigned int g_button_icons_png_size = sizeof g_button_icons_png;\n")
+target_sources(${PROJECT_NAME} PRIVATE button_icons.cpp "${_icons_c}")
+# Translated menus (mods.cpp, Language option): lang/<code>.txt, embedded.
+# The order is settings.ini's Language: add new ones at the end.
+set(_lang_c "${CMAKE_CURRENT_BINARY_DIR}/lang_txt.c")
+set(_lang_src "")
+set(_lang_tab "")
+foreach(_code fr es de it pt nl ru ja zh zhs pl sv da no fi ca id cs hu ro tr uk el vi ko ar he th hi)
+    set(_game "g_lang_${_code}_txt")
+    foreach(_part "${_code}" "shaped/${_code}")      # the second: the game's texts in cells (tools/shape.py)
+        set(_txt "${CMAKE_CURRENT_SOURCE_DIR}/../lang/${_part}.txt")
+        if(EXISTS "${_txt}")
+            set_property(DIRECTORY APPEND PROPERTY CMAKE_CONFIGURE_DEPENDS "${_txt}")
+            file(READ "${_txt}" _hex HEX)
+            string(REGEX REPLACE "([0-9a-f][0-9a-f])" "0x\\1," _hex "${_hex}")
+            string(REPLACE "/" "_" _name "g_lang_${_part}_txt")
+            string(APPEND _lang_src "const unsigned char ${_name}[] = {${_hex}0};\n")
+            set(_game "${_name}")
+        endif()
+    endforeach()
+    string(APPEND _lang_tab "{\"${_code}\", g_lang_${_code}_txt, sizeof g_lang_${_code}_txt - 1, ${_game}, sizeof ${_game} - 1},\n")
+endforeach()
+string(APPEND _lang_src "const struct DivaLang { const char* code; const unsigned char* txt; unsigned int size; const unsigned char* game; unsigned int game_size; } g_langs[] = {\n${_lang_tab}};\nconst unsigned int g_lang_count = sizeof g_langs / sizeof g_langs[0];\n")
+file(CONFIGURE OUTPUT "${_lang_c}" CONTENT "${_lang_src}" @ONLY)
+target_sources(${PROJECT_NAME} PRIVATE "${_lang_c}")
+# Pictures of words, embedded: the tutorials' blackboard (tools/make_tutorial.py),
+# the buttons and titles in every language (tools/make_buttons.py), the letters
+# the game's font lacks (tools/make_font.py).
+foreach(_pic tutorial buttons font)
+    set(_pic_bin "${CMAKE_CURRENT_SOURCE_DIR}/../lang/${_pic}.bin")
+    set(_pic_c "${CMAKE_CURRENT_BINARY_DIR}/${_pic}_bin.c")
+    set_property(DIRECTORY APPEND PROPERTY CMAKE_CONFIGURE_DEPENDS "${_pic_bin}")
+    file(READ "${_pic_bin}" _pic_hex HEX)
+    string(REGEX REPLACE "([0-9a-f][0-9a-f])" "0x\\1," _pic_hex "${_pic_hex}")
+    file(WRITE "${_pic_c}" "const unsigned char g_${_pic}[] = {${_pic_hex}};\nconst unsigned int g_${_pic}_size = sizeof g_${_pic};\n")
+    target_sources(${PROJECT_NAME} PRIVATE "${_pic_c}")
+endforeach()
 
 target_include_directories(${PROJECT_NAME} PRIVATE
     "${RECOMP_DIR}"                            # the generated ppu_recomp.h

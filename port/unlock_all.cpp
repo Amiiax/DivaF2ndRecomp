@@ -8,7 +8,7 @@
  * which the automatic backups never remove. What exists, and the ids, come
  * from the game's own unlock_list.ull. High scores stay; back in the Home menu the game
  * gives the titles for complete collections itself. */
-#include <windows.h>
+#include "os.h"
 #include <atomic>
 #include <cstdint>
 #include <cstdio>
@@ -29,8 +29,8 @@ static bool loaded(void) { return vm_base[SAVE + 7] != 0 && vm_base[SAVE + 8] !=
 static bool backup(void)
 {
     namespace fs = std::filesystem;
-    const wchar_t* env = _wgetenv(L"PS3_GAMEDATA_ROOT");
-    const fs::path root = env && *env ? fs::path(env) : fs::path(L"gamedata");
+    const char* env = getenv("PS3_GAMEDATA_ROOT");
+    const fs::path root = env && *env ? fs::path(env) : fs::path("gamedata");
     const fs::path src = root / "dev_hdd0" / "home" / "00000001" / "savedata";
     SYSTEMTIME t; GetLocalTime(&t);
     char name[64];

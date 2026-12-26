@@ -19,9 +19,12 @@
  *
  * DIVA_MODS=0 turns mods off. The F1 menu (Mods tab) turns each one on or off by
  * renaming its folder. */
+#include "os.h"
 #ifdef _WIN32
-#include <windows.h>
 #include <bcrypt.h>
+#else
+#include "../ext/ps3recomp/libs/filesystem/edat.h"
+#endif
 #include <algorithm>
 #include <cstdint>
 #include <cstdio>
@@ -67,26 +70,25 @@ struct ModFile { std::string rel, host; };
 
 void scan(const std::string& dir, const std::string& rel, std::vector<ModFile>& out)
 {
-    WIN32_FIND_DATAA fd;
-    HANDLE h = FindFirstFileA((dir + "\\*").c_str(), &fd);
-    if (h == INVALID_HANDLE_VALUE) return;
-    do {
-        const std::string n = fd.cFileName;
-        if (n == "." || n == "..") continue;
+    for (const auto& [n, folder] : os_list(dir)) {
         const std::string r = rel.empty() ? n : rel + "/" + n;
-        if (fd.dwFileAttributes & FILE_ATTRIBUTE_DIRECTORY) scan(dir + "\\" + n, r, out);
-        else out.push_back({ r, dir + "\\" + n });
-    } while (FindNextFileA(h, &fd));
-    FindClose(h);
+        if (folder) scan(dir + SEP + n, r, out);
+        else out.push_back({ r, dir + SEP + n });
+    }
 }
 
 bool md5(const std::string& s, uint8_t out[16])
 {
+#ifndef _WIN32
+    os_md5(s.data(), s.size(), out);
+    return true;
+#else
     BCRYPT_ALG_HANDLE alg = nullptr;
     if (BCryptOpenAlgorithmProvider(&alg, BCRYPT_MD5_ALGORITHM, nullptr, 0) != 0) return false;
     const bool ok = BCryptHash(alg, nullptr, 0, (PUCHAR)s.data(), (ULONG)s.size(), out, 16) == 0;
     BCryptCloseAlgorithmProvider(alg, 0);
     return ok;
+#endif
 }
 
 uint64_t be(const uint8_t* p, int n) { uint64_t v = 0; for (int i = 0; i < n; i++) v = v << 8 | p[i]; return v; }
@@ -179,6 +181,11 @@ struct Psarc {
 /* DIVAFILE: "DIVAFILE", two LE sizes, then the file in AES-128-ECB. */
 bool aes_ecb_key(std::vector<uint8_t>& b, bool encrypt, const char* key16)
 {
+#ifndef _WIN32
+    if (b.size() % 16) return false;
+    edat_aes128_ecb((const uint8_t*)key16, b.data(), b.size(), encrypt);
+    return true;
+#else
     BCRYPT_ALG_HANDLE alg = nullptr;
     BCRYPT_KEY_HANDLE key = nullptr;
     bool ok = BCryptOpenAlgorithmProvider(&alg, BCRYPT_AES_ALGORITHM, nullptr, 0) == 0
@@ -194,6 +201,7 @@ bool aes_ecb_key(std::vector<uint8_t>& b, bool encrypt, const char* key16)
     if (key) BCryptDestroyKey(key);
     if (alg) BCryptCloseAlgorithmProvider(alg, 0);
     return ok;
+#endif
 }
 bool aes_ecb(std::vector<uint8_t>& b, bool encrypt) { return aes_ecb_key(b, encrypt, "file access deny"); }
 
@@ -529,7 +537,7 @@ bool translate_dlc(std::vector<uint8_t>& farc, const char* txt, size_t len)
 void translate_dlcs(const std::string& rom, const std::string& prefix, const DivaLang& lg)
 {
     std::vector<ModFile> found;
-    scan(rom + "\\..\\..\\..\\game\\NPUB31488\\USRDIR\\dlc", "", found);
+    scan(rom + SEP ".." SEP ".." SEP ".." SEP "game" SEP "NPUB31488" SEP "USRDIR" SEP "dlc", "", found);
     for (const ModFile& f : found) {
         const std::string name = lower(f.rel.substr(f.rel.rfind('/') + 1));
         if (name.find("_gm_") == std::string::npos || name.size() < 9 || name.compare(name.size() - 9, 9, "_tbl.farc")) continue;
@@ -823,7 +831,7 @@ bool diva_read_ull(std::vector<uint8_t>& out)
 {
     Psarc p;
     std::vector<uint8_t> f;
-    bool ok = p.open(s_rom + "\\data.psarc") && p.read("unlock_list.ull", f) && f.size() > 16 && !memcmp(f.data(), "DIVAFILE", 8);
+    bool ok = p.open(s_rom + SEP "data.psarc") && p.read("unlock_list.ull", f) && f.size() > 16 && !memcmp(f.data(), "DIVAFILE", 8);
     if (p.f) fclose(p.f);
     if (!ok) return false;
     out.assign(f.begin() + 16, f.end());
@@ -837,24 +845,16 @@ extern "C" void diva_mods_init(const char* root, const char* rom)
     s_rom = rom;
     const char* e = getenv("DIVA_MODS");
     if (e && !strcmp(e, "0")) return;
-    const std::string dir = std::string(root) + "\\mods";
+    const std::string dir = std::string(root) + SEP "mods";
     std::vector<std::string> mods;
-    WIN32_FIND_DATAA fd;
-    HANDLE h = FindFirstFileA((dir + "\\*").c_str(), &fd);
-    if (h != INVALID_HANDLE_VALUE) {
-        do {
-            if (!(fd.dwFileAttributes & FILE_ATTRIBUTE_DIRECTORY)) continue;
-            if (fd.cFileName[0] == '.' || fd.cFileName[0] == '_') continue;
-            mods.push_back(fd.cFileName);
-        } while (FindNextFileA(h, &fd));
-        FindClose(h);
-    }
+    for (const auto& [n, folder] : os_list(dir))
+        if (folder && n[0] != '.' && n[0] != '_') mods.push_back(n);
     std::sort(mods.begin(), mods.end(), [](const std::string& a, const std::string& b) { return lower(a) < lower(b); });
 
     std::map<std::string, ModFile> chosen;   /* lower rel -> file, later mods win */
     /* Language (F1 menu, settings.ini): the menus' text, built into the cache
      * from the game's own table, before the mods so that a mod still wins. */
-    const int lang = (int)GetPrivateProfileIntA("Options", "Language", 0, (std::string(root) + "\\settings.ini").c_str());
+    const int lang = (int)GetPrivateProfileIntW(L"Options", L"Language", 0, std::filesystem::path(std::string(root) + SEP "settings.ini").wstring().c_str());
     if (lang >= 1 && lang <= (int)g_lang_count) {
         const DivaLang& lg = g_langs[lang - 1];
         /* Each file of the game the translation changes, and how. */
@@ -901,18 +901,15 @@ extern "C" void diva_mods_init(const char* root, const char* rom)
         }
         const size_t nfiles = kFiles.size();
         s_lang_code = lg.code;
-        const std::string cache = dir + "\\.cache", sigf = cache + "\\lang_" + lg.code + ".sig";
-        auto out_of = [&](const LangFile& lf) { return cache + "\\" + lg.code + "_" + lf.entry; };
+        const std::string cache = dir + SEP ".cache", sigf = cache + SEP "lang_" + lg.code + ".sig";
+        auto out_of = [&](const LangFile& lf) { return cache + SEP + lg.code + "_" + lf.entry; };
         uint32_t hash = 2166136261u;   /* FNV-1a of the translation: rebuilt when it changes */
         for (unsigned i = 0; i < lg.game_size; i++) hash = (hash ^ lg.game[i]) * 16777619u;
         for (unsigned i = 0; i < g_buttons_size; i++) hash = (hash ^ g_buttons[i]) * 16777619u;
         for (unsigned i = 0; i < g_font_size; i++) hash = (hash ^ g_font[i]) * 16777619u;
         for (unsigned i = 0; i < g_tutorial_size; i++) hash = (hash ^ g_tutorial[i]) * 16777619u;
-        WIN32_FILE_ATTRIBUTE_DATA a;
         char key[64];
-        snprintf(key, sizeof key, "%08x|%u|%llu", hash, lg.game_size,
-                 GetFileAttributesExA((std::string(rom) + "\\data.psarc").c_str(), GetFileExInfoStandard, &a)
-                     ? (unsigned long long)((uint64_t)a.nFileSizeHigh << 32 | a.nFileSizeLow) : 0ull);
+        snprintf(key, sizeof key, "%08x|%u|%llu", hash, lg.game_size, (unsigned long long)os_size(std::string(rom) + SEP "data.psarc"));
         std::string old;
         if (FILE* f = fopen(sigf.c_str(), "rb")) { char b[64] = {}; old.assign(b, fread(b, 1, sizeof b - 1, f)); fclose(f); }
         bool fresh = old == key;
@@ -922,14 +919,14 @@ extern "C" void diva_mods_init(const char* root, const char* rom)
             Psarc p;
             CreateDirectoryA(dir.c_str(), nullptr);
             CreateDirectoryA(cache.c_str(), nullptr);
-            DeleteFileA(sigf.c_str());
-            const bool open = p.open(std::string(rom) + "\\data.psarc");
+            remove(sigf.c_str());
+            const bool open = p.open(std::string(rom) + SEP "data.psarc");
             bool all = open;
             for (size_t i = 0; open && i < nfiles; i++) {
                 const LangFile& lf = kFiles[i];
                 const std::string out = out_of(lf);
                 std::vector<uint8_t> file;
-                DeleteFileA(out.c_str());
+                remove(out.c_str());
                 if (p.read(lf.entry, file) && lf.make(file, (const char*)lg.game, lg.game_size))
                     if (FILE* f = fopen(out.c_str(), "wb")) {
                         built[i] = fwrite(file.data(), 1, file.size(), f) == file.size();
@@ -943,18 +940,20 @@ extern "C" void diva_mods_init(const char* root, const char* rom)
         }
         for (size_t i = 0; i < nfiles; i++)
             if (built[i]) chosen[kFiles[i].entry] = { kFiles[i].entry, out_of(kFiles[i]) };
-        translate_dlcs(rom, cache + "\\" + lg.code + "_", lg);
+        translate_dlcs(rom, cache + SEP + lg.code + "_", lg);
     }
+#ifdef _WIN32
     for (const char* old : { "\\data.psarc", "\\data.sig" }) {   /* the 2.9 GB copy earlier versions made */
         const std::string f = dir + "\\.cache" + old;
         SetFileAttributesA(f.c_str(), FILE_ATTRIBUTE_NORMAL);
         DeleteFileA(f.c_str());
     }
+#endif
     if (mods.empty() && chosen.empty()) return;
 
     for (const std::string& m : mods) {
         std::vector<ModFile> files;
-        scan(dir + "\\" + m, "", files);
+        scan(dir + SEP + m, "", files);
         for (ModFile& f : files) {
             FILE* in = fopen(f.host.c_str(), "rb");     /* one bad file must not cost the others */
             if (!in) { printf("[mods] cannot read %s: skipped\n", f.host.c_str()); continue; }
@@ -966,8 +965,8 @@ extern "C" void diva_mods_init(const char* root, const char* rom)
     std::vector<std::pair<std::string, std::string>> entries;
     for (auto& [key, f] : chosen) {
         const bool top = f.rel.find('/') == std::string::npos;
-        std::string loose = std::string(rom) + "\\" + f.rel;
-        for (char& c : loose) if (c == '/') c = '\\';
+        std::string loose = std::string(rom) + SEP + f.rel;
+        for (char& c : loose) if (c == '/') c = *SEP;
         if (top && !is_file(loose)) {
             entries.push_back({ f.rel, f.host });
         } else {
@@ -977,7 +976,7 @@ extern "C" void diva_mods_init(const char* root, const char* rom)
     printf("[mods] %zu loose file(s), %zu data.psarc entr%s\n", s_loose.size(), entries.size(), entries.size() == 1 ? "y" : "ies");
 
     if (!entries.empty()) {
-        const std::string src = std::string(rom) + "\\data.psarc";
+        const std::string src = std::string(rom) + SEP "data.psarc";
         static Psarc p;                      /* its file stays open: moved entries are read from it */
         if (!p.open(src)) printf("[mods] cannot read %s: data.psarc entries skipped\n", src.c_str());
         else if (!overlay(p, entries)) printf("[mods] a mod file cannot be read: data.psarc entries skipped\n");
@@ -991,4 +990,3 @@ extern "C" void diva_mods_init(const char* root, const char* rom)
     }
     if (!s_psarc.empty() || !s_loose.empty()) g_ps3_fs_redirect = redirect;
 }
-#endif

@@ -5,7 +5,7 @@
  * The runtime has none of these functions (cellJpgEnc, cellPngEnc, cellPhoto*):
  * the title was told "OK", then waited forever for the answer.
  * The structures are the ones this title fills and reads. */
-#include <windows.h>
+#include "os.h"
 #include <algorithm>
 #include <cstdio>
 #include <cstring>
@@ -55,7 +55,7 @@ static std::string guest_file(uint32_t dir, uint32_t file)
 }
 static bool write_file(const fs::path& p, const Bytes& b)
 {
-    FILE* f = _wfopen(p.c_str(), L"wb");
+    FILE* f = os_fopen(p, "wb");
     if (!f) return false;
     const bool ok = fwrite(b.data(), 1, b.size(), f) == b.size();
     return fclose(f) == 0 && ok;
@@ -64,7 +64,7 @@ static bool read_file(const fs::path& p, Bytes& b)
 {
     std::error_code ec;
     const auto n = fs::file_size(p, ec);
-    FILE* f = ec || n > 64u << 20 ? nullptr : _wfopen(p.c_str(), L"rb");
+    FILE* f = ec || n > 64u << 20 ? nullptr : os_fopen(p, "rb");
     if (!f) return false;
     b.resize((size_t)n);
     const bool ok = fread(b.data(), 1, b.size(), f) == b.size();

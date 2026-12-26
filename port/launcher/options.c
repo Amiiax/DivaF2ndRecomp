@@ -76,6 +76,7 @@ void diva_options_save(const wchar_t *ini, const DivaOptions *o)
     put_int(ini, L"Language", o->language);
 }
 
+#ifdef _WIN32
 /* .pkg files in a folder and its sub-folders (a few levels: DLC dumps come as
  * PS3\<title id>\packages\*.pkg). Not those the dlc folder is done with
  * (tools\Install-Dlc.ps1 -Inbox). */
@@ -103,3 +104,4 @@ int diva_count_pkgs(const wchar_t *dir, int depth)
     FindClose(h);
     return n;
 }
+#endif

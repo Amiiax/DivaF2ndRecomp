@@ -29,7 +29,7 @@
 #include <climits>
 #include <shellapi.h>
 #include <imm.h>
-#include "launcher/options.h"
+#include "settings.h"
 #include "text_entry.h"
 
 #pragma comment(lib, "gdiplus.lib")
@@ -39,21 +39,11 @@ using namespace Gdiplus;
 extern "C" {
 extern int (*g_rsx_key_hook)(void* hwnd, unsigned vk);    /* rsx_d3d12_backend.c */
 void* rsx_d3d12_window(void);
-extern int g_rsx_vsync;
 extern volatile float g_rsx_fps;
 extern volatile int g_ps3_paused;                          /* cellAudio.c */
-extern volatile float g_audio_volume;
-extern volatile int g_audio_mute_background;
 extern volatile int g_pad_suppress;                        /* cellPad.c */
 extern volatile unsigned short g_pad_menu_buttons;         /* cellPad.c */
 static bool s_menu_ready = false;
-extern volatile int g_pad_rumble_scale;                    /* cellPad.c */
-extern volatile int g_rsx_aniso;                           /* rsx_d3d12_backend.c */
-extern volatile int g_rsx_stretch;
-extern volatile int g_diva_skip_logos;                     /* game_hooks.cpp */
-extern volatile int g_diva_live_cheer;
-extern volatile int g_diva_birthday;
-void diva_button_icons_set(int mode);                       /* button_icons.cpp */
 void diva_button_icons_tick(void);
 int  diva_button_icons_xbox(void);
 unsigned short cellPad_menu_buttons(void);
@@ -76,9 +66,9 @@ enum : unsigned {
  * Settings
  * ---------------------------------------------------------------------- */
 
-static wchar_t s_ini[MAX_PATH];
+static wchar_t (&s_ini)[MAX_PATH] = g_settings_ini;
 static char s_keys_path[MAX_PATH];
-static DivaOptions s_opt;
+static DivaOptions& s_opt = g_opt;
 
 struct KeyBind { const char* name; const wchar_t* label; int vk; int def; int glyph; };
 static KeyBind s_keys[] = {
@@ -187,22 +177,6 @@ static void keys_save(void)
     cellPad_reload_keymap();
 }
 
-static void apply_runtime(void)
-{
-    g_rsx_vsync = s_opt.vsync;
-    const float v = (float)s_opt.volume / 100.0f;
-    g_audio_volume = v * v;                       /* perceptual curve */
-    g_audio_mute_background = s_opt.mute_bg;
-    static const int aniso[5] = { 0, 2, 4, 8, 16 };
-    g_rsx_aniso = aniso[s_opt.aniso];
-    g_rsx_stretch = s_opt.stretch;
-    g_diva_skip_logos = s_opt.skip_logos;
-    g_diva_live_cheer = s_opt.live_cheer;
-    g_pad_rumble_scale = s_opt.vibration;
-    g_diva_birthday = s_opt.bday_month ? s_opt.bday_month * 100 + s_opt.bday_day + 1 : 0;
-    diva_button_icons_set(s_opt.button_icons);
-}
-
 static void apply_display(HWND game)
 {
     int w = 1280, h = 720;
@@ -220,41 +194,6 @@ static std::wstring lang_wide(const char* s, size_t n)
     std::wstring w(MultiByteToWideChar(CP_UTF8, 0, s, (int)n, nullptr, 0), 0);
     MultiByteToWideChar(CP_UTF8, 0, s, (int)n, w.data(), (int)w.size());
     return w;
-}
-/* The "<prefix><key><TAB>text" lines of language n (1..), key -> text. */
-static std::map<std::wstring, std::wstring> lang_lines(int n, const std::string& prefix)
-{
-    std::map<std::wstring, std::wstring> m;
-    if (n < 1 || n > (int)g_lang_count) return m;
-    const std::string all((const char*)g_langs[n - 1].txt, g_langs[n - 1].size);
-    for (size_t a = 0; a < all.size();) {
-        size_t b = all.find('\n', a);
-        if (b == std::string::npos) b = all.size();
-        const size_t e = b > a && all[b - 1] == '\r' ? b - 1 : b, tab = all.find('\t', a);
-        if (tab < e && !all.compare(a, prefix.size(), prefix))
-            m[lang_wide(&all[a + prefix.size()], tab - a - prefix.size())] = lang_wide(all.data() + tab + 1, e - tab - 1);
-        a = b + 1;
-    }
-    return m;
-}
-/* A text of this menu in the player's language (settings.ini Language). */
-const wchar_t* diva_tr(const wchar_t* en)
-{
-    /* all read once: the game's threads ask too, and keep what they get */
-    static const auto s_tr = [] {
-        std::vector<std::map<std::wstring, std::wstring>> v(1);
-        for (int n = 1; n <= (int)g_lang_count; n++) {
-            v.push_back(lang_lines(n, "menu."));
-            for (auto& l : v.back())            /* Hebrew, Arabic: read from the right, final points and values included */
-                if (std::any_of(l.second.begin(), l.second.end(), [](wchar_t c) { return c >= 0x590 && c < 0x700; }))
-                    l.second = L"\x202B" + l.second + L"\x202C";
-        }
-        return v;
-    }();
-    if (!en || s_opt.language < 1 || s_opt.language >= (int)s_tr.size()) return en;
-    const auto& m = s_tr[s_opt.language];
-    const auto t = m.find(en);
-    return t == m.end() ? en : t->second.c_str();
 }
 static std::vector<std::wstring> lang_names()
 {
@@ -732,7 +671,7 @@ static void change(int dir)
         const int n = (int)r.choices.size();
         *r.value = ((*r.value + (dir ? dir : 1)) % n + n) % n;
     }
-    if (r.id == ID_MODE || r.id == ID_SIZE || r.id == ID_ASPECT) { apply_runtime(); apply_display(s_game); }
+    if (r.id == ID_MODE || r.id == ID_SIZE || r.id == ID_ASPECT) { settings_apply(); apply_display(s_game); }
     if (r.id == ID_HD) hd_apply();
     if (r.id == ID_RES) rsx_port_set_render_height(_wtoi(diva_render_heights[s_opt.res]));
     if (r.id == ID_RESTORE) {
@@ -752,7 +691,7 @@ static void change(int dir)
         }
         return;
     }
-    apply_runtime();
+    settings_apply();
     if (r.id == ID_RATE || r.id == ID_VSYNC)   /* after apply_runtime: 120 fps depends on VSync */
         diva_request_fps(s_opt.fps60 == 2 ? 120 : s_opt.fps60 ? 60 : 30);
     save_all();
@@ -1752,29 +1691,13 @@ static int key_hook(void*, unsigned vk)
 
 extern "C" void diva_options_menu_init(void)
 {
-    DWORD n = GetEnvironmentVariableW(L"DIVA_SETTINGS", s_ini, MAX_PATH);
+    settings_init();
     wchar_t root[MAX_PATH];
     GetModuleFileNameW(NULL, root, MAX_PATH);
     for (int i = 0; i < 3; i++) { wchar_t* s = wcsrchr(root, L'\\'); if (s) *s = 0; }
-    if (n == 0 || n >= MAX_PATH) swprintf(s_ini, MAX_PATH, L"%ls\\settings.ini", root);
-    const char* kp = getenv("PAD_KEYMAP_FILE");
-    if (kp && *kp) snprintf(s_keys_path, sizeof s_keys_path, "%s", kp);
-    else {
-        snprintf(s_keys_path, sizeof s_keys_path, "%ls\\keys.ini", root);
-        _putenv_s("PAD_KEYMAP_FILE", s_keys_path);   /* cellPad reads it */
-    }
-
-    diva_options_load(s_ini, &s_opt);
+    snprintf(s_keys_path, sizeof s_keys_path, "%s", getenv("PAD_KEYMAP_FILE"));
     InitializeCriticalSection(&s_hd_cs);
     InitializeCriticalSection(&s_text_cs);
-    /* Started without the launcher (run.cmd): take the display and frame
-     * rate from settings.ini too. Variables already set still win. */
-    if (!getenv("PS3_FULLSCREEN"))
-        _putenv_s("PS3_FULLSCREEN", s_opt.fullscreen ? "1" : "0");
-    if (!getenv("PS3_WINDOW_SIZE")) {
-        char s[32]; snprintf(s, sizeof s, "%ls", diva_window_sizes[s_opt.size]);
-        _putenv_s("PS3_WINDOW_SIZE", s);
-    }
     /* HD textures: hd_textures beside the game folder, made by tools/hd_textures.py. */
     {
         char d[MAX_PATH];
@@ -1790,14 +1713,6 @@ extern "C" void diva_options_menu_init(void)
                 _putenv_s("PS3_HD_TEXTURES", d);
         }
     }
-    if (!getenv("PS3_RENDER_HEIGHT")) {
-        char s[16]; snprintf(s, sizeof s, "%ls", diva_render_heights[s_opt.res]);
-        _putenv_s("PS3_RENDER_HEIGHT", s);
-    }
-    if (!getenv("DIVA_60FPS"))
-        _putenv_s("DIVA_60FPS", s_opt.fps60 ? "1" : "0");
-    if (!getenv("DIVA_FPS") && s_opt.fps60 == 2)
-        _putenv_s("DIVA_FPS", "120");
     if (!getenv("PS3_WINDOW_POS")) {   /* where the window was last time (see track_window_pos) */
         /* As strings: GetPrivateProfileInt turns a negative value (a monitor
          * left of or above the main one) into 0. */
@@ -1809,11 +1724,6 @@ extern "C" void diva_options_menu_init(void)
             char s[32]; snprintf(s, sizeof s, "%d,%d", x, y); _putenv_s("PS3_WINDOW_POS", s);
         }
     }
-    const char* vs = getenv("D3D12_VSYNC");
-    if (vs && *vs == '0') s_opt.vsync = 0;
-    else if (vs && *vs == '2') s_opt.vsync = 2;
-    apply_runtime();
-    if (s_opt.language > (int)g_lang_count) s_opt.language = 0;   /* a newer version's settings.ini */
     build_model();
 
     g_rsx_key_hook = key_hook;

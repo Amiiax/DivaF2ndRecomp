@@ -4,7 +4,7 @@
  *   DIVA_THREADDUMP=<s>[,<s>...]  after each delay (seconds from start), print
  *                                 every live guest thread's call chain.
  */
-#include <windows.h>
+#include "os.h"
 
 #include <cstdio>
 #include <cstdlib>

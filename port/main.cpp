@@ -49,6 +49,7 @@
 #include <string.h>
 
 #ifndef _WIN32
+#include <locale.h>
 #include "guest_arena.h"   /* the 4 GB aligned guest arena, see alloc_guest_vm */
 #endif
 
@@ -125,6 +126,7 @@ unsigned cellGcm_flip_request_count(void);
 /* ---------------------------------------------------------------------------
  * RSX present backend
  * -----------------------------------------------------------------------*/
+#include "os.h"
 /* D3D12 on Windows, Metal on Apple, and the null backend's headless software
  * path anywhere else -- the same selection runtime/host/host_posix.c and the
  * toolkit's boot harness make. All three expose the same three entry points,
@@ -156,32 +158,6 @@ static constexpr bool use_vulkan(void) { return false; }
 #  define RSX_BACKEND_NAME    "D3D12"
 #  endif
 extern "C" void diva_options_menu_init(void);   /* options_menu.c: F1 */
-extern "C" void diva_mods_init(const char* root, const char* rom);   /* mods.cpp */
-extern "C" void diva_backup_saves(void);   /* save_backup.cpp */
-extern "C" void diva_edits_init(const char* root);   /* edit_share.cpp */
-extern "C" void diva_photo_init(const char* root);   /* photo.cpp */
-extern "C" void diva_photo_register(void);
-extern "C" void (*g_ps3_fs_redirect)(const char* guest, char* host, size_t cap);   /* sys_fs.c */
-/* The game lists its DLC folder (/dev_hdd0/game/NPUB31488/USRDIR/dlc) with the
- * raw sys_fs syscalls, and sys_fs.c sends every path holding "USRDIR/" to
- * <root>/USRDIR/... (a workaround for another title), where nothing is: the
- * DLC were never found. Resolve /dev_hdd0 the way the cellFs layer (ppu_fs)
- * does, <root>/<rest>, then let the mods (mods.cpp) redirect as before. */
-static void (*s_mods_redirect)(const char* guest, char* host, size_t cap);
-static void diva_fs_redirect(const char* guest, char* host, size_t cap)
-{
-    static const char* hdd0_root = getenv("PS3_HDD0_ROOT");   /* sys_fs.c maps that one itself */
-    if (!hdd0_root && !strncmp(guest, "/dev_hdd0/", 10)) {
-        snprintf(host, cap, "%s/%s", ppu_vfs_root, guest + 10);
-        for (char* c = host; *c; c++) if (*c == '\\') *c = '/';
-    }
-    /* The player's own MP3 for Edit mode (cellSearch.c): music\ beside the port. */
-    if (!strncmp(guest, "/dev_hdd0/music/", 16)) {
-        snprintf(host, cap, "music/%s", guest + 16);
-        return;
-    }
-    if (s_mods_redirect) s_mods_redirect(guest, host, cap);
-}
 #elif defined(__APPLE__)
 extern "C" int  rsx_metal_backend_init(uint32_t w, uint32_t h, const char* title);
 extern "C" void rsx_metal_backend_present(void);
@@ -210,6 +186,33 @@ static constexpr bool use_vulkan(void) { return false; }
 #  define rsx_backend_pump    rsx_null_backend_pump_messages
 #  define RSX_BACKEND_NAME    "null (headless software)"
 #endif
+void settings_init();                      /* settings.cpp */
+extern "C" void diva_mods_init(const char* root, const char* rom);   /* mods.cpp */
+extern "C" void diva_backup_saves(void);   /* save_backup.cpp */
+extern "C" void diva_edits_init(const char* root);   /* edit_share.cpp */
+extern "C" void diva_photo_init(const char* root);   /* photo.cpp */
+extern "C" void diva_photo_register(void);
+extern "C" void (*g_ps3_fs_redirect)(const char* guest, char* host, size_t cap);   /* sys_fs.c */
+/* The game lists its DLC folder (/dev_hdd0/game/NPUB31488/USRDIR/dlc) with the
+ * raw sys_fs syscalls, and sys_fs.c sends every path holding "USRDIR/" to
+ * <root>/USRDIR/... (a workaround for another title), where nothing is: the
+ * DLC were never found. Resolve /dev_hdd0 the way the cellFs layer (ppu_fs)
+ * does, <root>/<rest>, then let the mods (mods.cpp) redirect as before. */
+static void (*s_mods_redirect)(const char* guest, char* host, size_t cap);
+static void diva_fs_redirect(const char* guest, char* host, size_t cap)
+{
+    static const char* hdd0_root = getenv("PS3_HDD0_ROOT");   /* sys_fs.c maps that one itself */
+    if (!hdd0_root && !strncmp(guest, "/dev_hdd0/", 10)) {
+        snprintf(host, cap, "%s/%s", ppu_vfs_root, guest + 10);
+        for (char* c = host; *c; c++) if (*c == '\\') *c = '/';
+    }
+    /* The player's own MP3 for Edit mode (cellSearch.c): music\ beside the port. */
+    if (!strncmp(guest, "/dev_hdd0/music/", 16)) {
+        snprintf(host, cap, "music/%s", guest + 16);
+        return;
+    }
+    if (s_mods_redirect) s_mods_redirect(guest, host, cap);
+}
 
 /* ---------------------------------------------------------------------------
  * Configuration
@@ -264,6 +267,7 @@ static void present_guest_frame(void)
  * PS3_VBLANK_THREAD=0 puts the ticks back in frame_clock. */
 extern "C" volatile int g_ps3_paused;   /* cellAudio.c; set by options_menu */
 static double g_vblank_period_ms = 1000.0 / 59.94;
+volatile int g_diva_walker_idle;   /* frame_clock waits for work (game_hooks.cpp) */
 static int vblank_thread_on(void)
 {
     static int v = -1;
@@ -343,7 +347,9 @@ static DWORD WINAPI frame_clock(LPVOID)
         {   /* wake for the next tick, not up to 4 ms after it */
             double left = next_tick - now_ms();
             unsigned ms = left <= 0.0 ? 0u : left >= 4.0 ? 4u : (unsigned)left;
+            g_diva_walker_idle = 1;
             if (ms) cellGcm_fifo_kick_wait(ms);
+            g_diva_walker_idle = 0;
             while (now_ms() < next_tick && next_tick - now_ms() < 1.0) YieldProcessor();
         }
         double now = now_ms();
@@ -628,14 +634,21 @@ static void port_extension_stop_once(void)
     if (auto stop = port_extension()->stop) stop();
 }
 
+#ifdef _WIN32
 extern "C" int rsx_d3d12_prepare_shaders(const char* dir, int once);
+#endif
 extern "C" int rsx_spirv_prepare_shaders(const char* dir, int once);
 static int prepare_shaders(const char* dir, int once)
 {
 #if defined(PS3RECOMP_RSX_VULKAN)
     if (use_vulkan()) return rsx_spirv_prepare_shaders(dir, once);
 #endif
+#ifdef _WIN32
     return rsx_d3d12_prepare_shaders(dir, once);
+#else
+    (void)dir; (void)once;
+    return 0;                 /* the null renderer has none */
+#endif
 }
 
 /* What this game needs from the Vulkan renderer: the guest's own programs,
@@ -649,18 +662,22 @@ static void vulkan_defaults(void)
     static const char* const v[][2] = { { "PS3RECOMP_VK_GUEST_PROGRAMS", "1" }, { "VK_DRAW_BATCH", "1" },
                                         { "PS3RECOMP_SPIRV_CACHE", "shadercache/spirv" } };
     for (auto& e : v)
-        if (!getenv(e[0])) {
-#ifdef _WIN32
-            _putenv_s(e[0], e[1]);
-#else
-            setenv(e[0], e[1], 1);
-#endif
-        }
+        if (!getenv(e[0])) _putenv_s(e[0], e[1]);
 }
 
 int main(int argc, char** argv)
 {
     /* tools/Prepare.ps1: compile the shaders tools/extract_shaders.py wrote into the cache. */
+#ifndef _WIN32
+    /* The game's folder is the working directory, as DivaF2nd.exe does it; no
+     * argument: the game installed there. */
+    setlocale(LC_CTYPE, "C.UTF-8");
+    std::error_code moved;
+    if (argc < 2) std::filesystem::current_path(os_home(), moved);
+    static char eboot[] = "game/PS3_GAME/USRDIR/EBOOT.elf";
+    static char* const alone[] = { argv[0], eboot, nullptr };
+    if (argc < 2) { argv = (char**)alone; argc = 2; }
+#endif
     if (use_vulkan()) vulkan_defaults();
     if (argc == 3 && !strcmp(argv[1], "--prepare-shaders"))
         return prepare_shaders(argv[2], 0) < 0 ? 1 : 0;
@@ -695,6 +712,9 @@ int main(int argc, char** argv)
       if (n && n < MAX_PATH - 20) { *strrchr(d, '\\') = 0; strcat(d, "\\..\\..\\shaders");
                                     prepare_shaders(d, 1); } }
     diva_options_menu_init();
+#else
+    settings_init();
+    prepare_shaders((os_exe_dir() + "/../../shaders").c_str(), 1);   /* once, so no song freezes */
 #endif
 
     printf("=== ps3recomp game runner ===\n");
@@ -717,17 +737,12 @@ int main(int argc, char** argv)
 
     derive_vfs_root(argv[1]);
     printf("[boot] VFS root: %s\n", ppu_vfs_root);
-#ifdef _WIN32
     {   /* mods\ next to settings.ini (mods.cpp) */
-        char root[MAX_PATH], rom[1100];
-        DWORD n = GetEnvironmentVariableA("DIVA_SETTINGS", root, MAX_PATH);
-        if (n && n < MAX_PATH) { char* s = strrchr(root, '\\'); if (s) *s = 0; else strcpy(root, "."); }
-        else {
-            GetModuleFileNameA(NULL, root, MAX_PATH);
-            for (int i = 0; i < 3; i++) { char* s = strrchr(root, '\\'); if (s) *s = 0; }
-        }
-        snprintf(rom, sizeof rom, "%s\\PS3_GAME\\USRDIR\\rom", ppu_vfs_root);
-        for (char* c = rom; *c; c++) if (*c == '/') *c = '\\';
+        const std::string home = os_home();
+        const char* root = home.c_str();
+        char rom[1100];
+        snprintf(rom, sizeof rom, "%s" SEP "PS3_GAME" SEP "USRDIR" SEP "rom", ppu_vfs_root);
+        for (char* c = rom; *c; c++) if (*c == '/') *c = *SEP;
         diva_mods_init(root, rom);
         s_mods_redirect = g_ps3_fs_redirect;
         g_ps3_fs_redirect = diva_fs_redirect;
@@ -735,7 +750,6 @@ int main(int argc, char** argv)
         diva_edits_init(root);
         diva_photo_init(root);
     }
-#endif
     {   /* Title id, category and version from PARAM.SFO. Without it cellGame
          * reported the placeholder BLES00000, so the game looked for its
          * install data under BLES00000_CACHE and showed "Installed game data
@@ -750,11 +764,11 @@ int main(int argc, char** argv)
     ppu_hle_init();          /* firmware import NID -> HLE handlers */
     ppu_sysprx_register();   /* boot-critical CRT */
     ppu_fs_register();       /* cellFs over the game directory */
-#ifdef _WIN32
     diva_photo_register();   /* the photo libraries the runtime does not have */
-#endif
     lv2_init_syscalls();     /* the lv2 syscall table */
+#ifdef _WIN32
     { extern void ps3_sampler_start(void); ps3_sampler_start(); }  /* PS3_SAMPLE=<ms>: CPU profile */
+#endif
 
     /* Install the guest-callback hook, then start the frame clock. It no-ops
      * until the title registers its vblank and flip handlers during init. */

@@ -1,8 +1,7 @@
 /* Player options (settings.ini), shared by DivaF2nd.exe and the game's F1
  * menu (options_menu.cpp). */
 #pragma once
-#define WIN32_LEAN_AND_MEAN
-#include <windows.h>
+#include "../os.h"
 
 #ifdef __cplusplus
 extern "C" {
