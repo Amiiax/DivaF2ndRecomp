@@ -3575,9 +3575,9 @@ room.33255	Schlag die Meiko-Klötze\neinzeln raus, bis nur der Kopf\nbleibt! Ein
 room.33352	Daruma-Otoshi: Meiko (Daneben!)
 room.33383	Guter Versuch mit den\nMeiko-Klötzen. Schade, dass\nder Schlag danebenging ...
 room.33457	Darts-Duell
-room.33472	Gut zielen, bevor du wirfst\n... Volltreffer! 393 Punkte!
+room.33472	Erst zielen, dann werfen ...\nVolltreffer! 393 Punkte!
 room.33573	Darts-Duell (Daneben)
-room.33599	Gut zielen, bevor du wirfst\n... Ups! Vielleicht beim\nnächsten Mal.
+room.33599	Erst zielen, dann werfen ...\nUps! Vielleicht beim\nnächsten Mal.
 room.33701	Wünsch dir was!
 room.33714	Wünsch dir was und wirf eine\nMünze in den Kasten. Ob der\nWunsch wohl in Erfüllung geht?
 room.33786	Wünsch dir was! (Spendabel)

@@ -3914,17 +3914,17 @@ room.23764	Voici notre nouveau poisson\nnoir. On dirait qu'il nous\nsalue avec s
 room.23853	Bonjour, poisson ! (blanc)
 room.23885	Voici notre nouveau poisson\nblanc. On dirait qu'il nous\nsalue avec ses nageoires.
 room.23973	Figurine Miku à la loupe
-room.24002	La figurine Miku est en place\n: l'occasion de l'admirer sous\ntous les angles.
+room.24002	La figurine Miku est en place :\nl'occasion de l'admirer sous\ntous les angles.
 room.24070	Figurine Rin à la loupe
 room.24098	La figurine Rin est en place :\nl'occasion de l'admirer sous\ntous les angles.
 room.24164	Figurine Len à la loupe
 room.24192	La figurine Len est en place :\nl'occasion de l'admirer sous\ntous les angles.
 room.24258	Figurine Luka à la loupe
-room.24287	La figurine Luka est en place\n: l'occasion de l'admirer sous\ntous les angles.
+room.24287	La figurine Luka est en place :\nl'occasion de l'admirer sous\ntous les angles.
 room.24354	Figurine Kaito à la loupe
-room.24384	La figurine Kaito est en place\n: l'occasion de l'admirer sous\ntous les angles.
+room.24384	La figurine Kaito est en\nplace : l'occasion de l'admirer\nsous tous les angles.
 room.24452	Figurine Meiko à la loupe
-room.24482	La figurine Meiko est en place\n: l'occasion de l'admirer sous\ntous les angles.
+room.24482	La figurine Meiko est en\nplace : l'occasion de l'admirer\nsous tous les angles.
 room.24550	Prédiction : MALCHANCE !
 room.24582	Aujourd'hui : MALCHANCE ! Au\nmoins, ça ne peut que\ns'arranger. Courage !
 room.24663	Prédiction : COUCI-COUÇA
@@ -3956,7 +3956,7 @@ room.25973	Les sushis, c'est bon, mais\nmangez doucement. Ils ne vont\npas s'env
 room.26070	Musculation à l'éventail
 room.26087	Avec un éventail pareil, il\nfaut s'éventer sans relâche.\nEt flap, flap, flap !
 room.26175	Dis « aaah » !
-room.26186	Une omurice partagée avec\nquelqu'un qu'on aime est bien\nmeilleure. Allez, dis « aaah »\n!
+room.26186	Une omurice partagée avec\nquelqu'un qu'on aime est bien\nmeilleure. Allez, dis\n« aaah » !
 room.26280	Chat-surprise
 room.26295	Qu'y a-t-il dans la boîte ?\nOh, un chaton blanc ! Trop\nmignon, mais quelle surprise !
 room.26390	Ça fait du bien ! (jus d'orange)
@@ -4020,11 +4020,11 @@ room.29616	Mettons notre fibre artistique\nà l'épreuve ! Euh... ça\nressemble
 room.29698	Fibre artistique (réussi) : Kaito
 room.29735	Mettons notre fibre artistique\nà l'épreuve ! N'est-ce pas\nKaito tout craché ?
 room.29810	Fibre artistique (raté) : Kaito
-room.29846	Mettons notre fibre artistique\nà l'épreuve ! Euh... ça\nressemble un peu à Kaito, non\n?
+room.29846	Mettons notre fibre artistique\nà l'épreuve ! Euh... ça\nressemble un peu à Kaito, non ?
 room.29929	Fibre artistique (réussi) : Meiko
 room.29966	Mettons notre fibre artistique\nà l'épreuve ! N'est-ce pas\nMeiko tout craché ?
 room.30041	Fibre artistique (raté) : Meiko
-room.30077	Mettons notre fibre artistique\nà l'épreuve ! Euh... ça\nressemble un peu à Meiko, non\n?
+room.30077	Mettons notre fibre artistique\nà l'épreuve ! Euh... ça\nressemble un peu à Meiko, non ?
 room.30160	Joyeux anniversaire, Miku !
 room.30181	L'anniversaire de Miku, c'est\nle 31 août ! Fêtons ça avec ce\nsuperbe gâteau !
 room.30253	Joyeux anniversaire, Rin et Len !
@@ -4052,17 +4052,17 @@ room.31403	Que cache ce chapeau magique ?\nUn, deux, trois...\nUne poupée PyloR
 room.31506	Marche à la trompette
 room.31520	Soufflez fort et marchez au\npas ! Et pour finir, visez la\nnote la plus haute.
 room.31600	Okonomiyaki : et hop !
-room.31621	Pour retourner un okonomiyaki,\ntout est dans la concentration\n!\nEt hop, bien joué !
+room.31621	Pour retourner un okonomiyaki,\nil faut de la concentration !\nEt hop, bien joué !
 room.31714	Pancake : et hop !
-room.31731	Pour retourner un pancake,\ntout est dans la concentration\n!\nEt hop, bien joué !
+room.31731	Pour retourner un pancake,\nil faut de la concentration !\nEt hop, bien joué !
 room.31820	Œuf au plat : et hop !
-room.31839	Pour retourner un œuf au plat,\ntout est dans la concentration\n!\nEt hop, bien joué !
+room.31839	Pour retourner un œuf au plat,\nil faut de la concentration !\nEt hop, bien joué !
 room.31927	Okonomiyaki : raté !
-room.31952	Pour retourner un okonomiyaki,\ntout est dans la concentration\n!\nHein ? Il est passé où ?
+room.31952	Pour retourner un okonomiyaki,\nil faut de la concentration !\nHein ? Il est passé où ?
 room.32044	Pancake : raté !
-room.32065	Pour retourner un pancake,\ntout est dans la concentration\n!\nHein ? Il est passé où ?
+room.32065	Pour retourner un pancake,\nil faut de la concentration !\nHein ? Il est passé où ?
 room.32153	Œuf au plat : raté !
-room.32176	Pour retourner un œuf au plat,\ntout est dans la concentration\n!\nHein ? Il est passé où ?
+room.32176	Pour retourner un œuf au plat,\nil faut de la concentration !\nHein ? Il est passé où ?
 room.32263	Faites sauter les blocs Miku\nun par un pour ne garder que\nla tête ! Un, deux, trois !\nHourra !
 room.32359	Daruma otoshi Miku (raté)
 room.32389	Bien tenté, avec les blocs\nMiku. Dommage que le coup soit\nparti dans le vide...
@@ -4088,17 +4088,17 @@ room.33599	Visez bien la cible avant de\nlancer... Oups ! Ça ira mieux\nla proc
 room.33701	Faites un vœu !
 room.33714	Faites un vœu et lancez une\npièce dans le tronc. Se\nréalisera-t-il ?
 room.33786	Faites un vœu ! (généreux)
-room.33813	Lancez une PLUIE de pièces\ndans le tronc et faites un vœu\n! Il va forcément se réaliser\n! Euh... non ?
+room.33813	Lancez une PLUIE de pièces dans\nle tronc et faites un vœu ! Il\nva forcément se réaliser !\nEuh... non ?
 room.33908	Flamenco
 room.33917	Place à la danse, place au\nflamenco ! Et pour finir en\nbeauté : « ¡Olé! »
 room.34004	Flamenco (la rose tombe)
 room.34028	Place à la danse, place au\nflamenco ! Mais la rose, elle,\nn'a pas tenu le rythme.
 room.34124	Fait maison (riz sauté)
-room.34155	Au menu : riz sauté au poireau\n! L'ingrédient secret ?\nL'amour ! Miam, quel délice !
+room.34155	Au menu : riz sauté au\npoireau ! L'ingrédient secret ?\nL'amour ! Miam, quel délice !
 room.34241	Fait maison (roulé aux baies)
 room.34272	En dessert : roulé aux fruits\nrouges ! L'ingrédient secret ?\nL'amour ! Miam, quel délice !
 room.34354	Fait maison (pudding)
-room.34388	En dessert : pudding à la mode\n! L'ingrédient secret ?\nL'amour ! Miam, quel délice !
+room.34388	En dessert : pudding à la\nmode ! L'ingrédient secret ?\nL'amour ! Miam, quel délice !
 room.34471	Onigiri maison (saumon)
 room.34494	Le bon riz fait les bons\nonigiris. Celui-ci est au\nsaumon, préparé rien que pour\nvous !
 room.34588	Onigiri maison (yukari)
@@ -4106,7 +4106,7 @@ room.34611	Le bon riz fait les bons\nonigiris. Celui-ci est au\nshiso rouge, pr�
 room.34714	Onigiri maison (takana)
 room.34737	Le bon riz fait les bons\nonigiris. Celui-ci est aux\nlégumes marinés, préparé rien\nque pour vous !
 room.34845	Tricoté main (écharpe)
-room.34862	Un tricot fait rien que pour\nvous : une écharpe toute neuve\n! J'espère que ça vous plaît !
+room.34862	Un tricot rien que pour vous :\nune écharpe toute neuve !\nJ'espère que ça vous plaît !
 room.34946	Tricoté main (gants)
 room.34964	Un tricot fait rien que pour\nvous : une paire de gants !\nJ'espère que ça vous plaît !
 room.35059	Tricoté main (bonnet)
@@ -4121,7 +4121,7 @@ room.35462	Attention à ne pas faire\ntomber les cubes ! Bon...\nc'est raté.
 room.35538	Un jus pour deux
 room.35552	Dis... euh... on partage ce\njus ? Mmm ! C'est bon, hein ?
 room.35614	Brioches toutes chaudes
-room.35628	Ces brioches au porc sortent\ndu cuiseur, attention, c'est\nbrûlant ! Et si on partageait\n?
+room.35628	Ces brioches au porc sortent du\ncuiseur, attention, c'est\nbrûlant ! Et si on partageait ?
 room.35715	L'heure des takoyaki
 room.35729	Se faire donner des takoyaki à\nla becquée, ça réchauffe le\ncorps et le cœur.
 room.35801	Le roi du barbecue
