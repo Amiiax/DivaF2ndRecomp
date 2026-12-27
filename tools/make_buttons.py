@@ -246,6 +246,9 @@ SHEETS = {
     ],
 }
 
+# The "s" of the Jukebox's tab "MP3s", chosen and not (spr_gam_gadget02, texture 1), wiped where the plural has none: x, y, w, h
+MP3S = [(252, 864, 20, 32), (848, 864, 20, 28)]
+
 # The names of the cubes of the Home menu (spr_sel_home), each a plain RGBA texture 64 high:
 # (texture, w, h, top and foot of the capitals, colour, shadow, word)
 HOME = [
@@ -593,6 +596,11 @@ def alpha(text, w, h, top, foot, font, side):
     return np.asarray(out.resize((W, H), Image.BOX), np.float32)
 
 
+def mp3s(lang):
+    return b"".join(struct.pack(">32s5I", f"{lang}:spr_gam_gadget02.spr".encode(), 1, x // 4, 1024 - y - h, w // 4, h) + bytes(4 * w * h)
+                    for x, y, w, h in MP3S)
+
+
 def main():
     round_, kr, sc = (ImageFont.truetype(p, 200) for p in sys.argv[1:4])
     for f in (kr, sc):
@@ -750,6 +758,7 @@ def main():
                 data += struct.pack(">32s5I", f"{lang}:spr_sel_home.spr".encode(), tex, 0, 64 - h, w // 4, h) + px[::-1].tobytes()
                 n += 1
                 homes.append((px, list(langs).index(lang), tex - 45))
+    data += b"".join(mp3s(lang) for lang in langs if lang != "de")
     if "--preview" in sys.argv:
         sheet = Image.new("RGB", (1400, 50 * len(langs)), (170, 200, 230))
         for px, c, r in homes:
