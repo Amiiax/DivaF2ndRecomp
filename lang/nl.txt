@@ -654,11 +654,11 @@ name	Nederlands
 3001301	Bekijk illustraties en de openingsfilm op volledig\nscherm.
 3001302	Druk op  voor het menu. Daar zet je afbeeldingen op\nhet scherm in de kamer of kies je welke je bij het\nladen ziet.
 3001303	Met  voeg je een afbeelding toe aan de laadschermen\nof haal je haar weg. Je kunt haar ook op het scherm in\nde DIVA Room zetten.
-3001304	En je kunt ook je eigen afbeeldingen laten zien.\nKies er een die op je systeem staat.
+3001304	En je kunt ook je eigen afbeeldingen laten zien.
 3001305	Afbeeldingen moeten tussen 256x256 en 1920x1080 zijn,\nhoogstens 10 MB, in JPEG of PNG. Progressive JPEG en\ninterlaced PNG werken niet.\nSorry!
 3001401	Je gaat je eigen Edit voor het ritmespel maken!\nJe maakt zelf video's en zet de knoppen en ☆-noten\nneer die je in het spel ziet.
 3001402	We beginnen bij het begin. Kies "Nieuw maken". Kies\ndaarna de eenvoudige modus (ideaal voor beginners!)\nof de normale modus (als je al meer\nervaring hebt!).
-3001403	Als muziek gebruik je een nummer uit het ritmespel of\neen MP3 op je systeem. Wissel tussen de tabbladen\nVideo en MP3 om er een te vinden.
+3001403	Als muziek gebruik je een nummer uit het ritmespel of\neen eigen MP3. Wissel tussen de tabbladen Video en\nMP3 om er een te vinden.
 3001404	Stel dan het tempo (BPM) en de maatsoort in. Bij een\nnummer uit het ritmespel kloppen die al.\nBij een MP3 moet je ze zelf\ninvullen.
 3001405	Kies dan een podium voor je video. Maak je geen zorgen!\nBPM, maatsoort, modules en podium kun je later nog\nwijzigen.
 3001406	Nu de modules en de items. In een Edit passen hoogstens\ndrie personages. Klaar met aanpassen? Dan kun je\nbeginnen met\nbewerken!

@@ -655,11 +655,11 @@ letters	ÀÁÂÃÄÅÆÇÈÉÊËÌÍÎÏÑÒÓÔÕÖØÙÚÛÜÝßŐőŰű
 3001301	Itt teljes képernyőn nézheted a képeket és a nyitóvideót.
 3001302	A menüt ez nyitja: . A képet kiteheted\na szoba monitorára, vagy képeket\nválaszthatsz a töltőképernyőkhöz.
 3001303	: a kép bekerül a töltőképernyők közé, vagy\nkikerül onnan. A DIVA Room monitorára is kiteheted.
-3001304	Saját képeket is megjeleníthetsz:\nválaszd ki őket a rendszer tárhelyéről.
+3001304	Saját képeket is megjeleníthetsz.
 3001305	A kép 256x256 és 1920x1080 közötti, legfeljebb\n10 MB-os JPEG vagy PNG lehet. A progresszív JPEG\nés a váltottsoros PNG nem működik. Sajnáljuk!
 3001401	Most saját Editet készítesz a ritmusjátékhoz!\nTe csinálod a videót, és te helyezed el a\ngombok hangjait és a ☆ hangokat.
 3001402	Kezdjük az alapokkal! Válaszd az "Új létrehozása"\npontot, majd a könnyű módot (kezdőknek ideális!)\nvagy a normál módot (haladóknak!).
-3001403	Zenének a ritmusjáték egyik dala vagy a\nrendszer tárhelyén lévő MP3 is jó. Nézd\nmeg a Videók és az MP3 lapot!
+3001403	Zenének a ritmusjáték egyik dala vagy egy\nsaját MP3 is jó. Nézd meg a Videók és\naz MP3 lapot!
 3001404	Ezután állítsd be a BPM-et és az ütemet!\nA ritmusjáték dalainál már jók az\nértékek. MP3-nál neked kell beállítani.
 3001405	Aztán válassz színpadot a videóhoz! Nyugi, a BPM, az\nütem, a modulok és a színpad később is módosíthatók.
 3001406	Jöhetnek a modulok és a tárgyak. Egy Editben legfeljebb\nhárom karakter lehet. Kész a stílus? Akkor kezdjük!

@@ -655,11 +655,11 @@ letters	ÀÁÂÃÄÅÆÇÈÉÊËÌÍÎÏÑÒÓÔÕÖØÙÚÛÜÝß
 3001301	Här kan du se bilder och öppningsfilmen i helskärm.
 3001302	Tryck på  för att öppna menyn. Du kan\nvisa bilden på skärmen i rummet eller\nvälja bilder till laddningsskärmarna.
 3001303	 lägger till bilden på laddningsskärmarna eller tar\nbort den. Du kan även visa den på skärmen i DIVA Room.
-3001304	Du kan även visa egna bilder:\nvälj dem från systemets lagring.
+3001304	Du kan även visa dina egna bilder.
 3001305	Bilden ska vara 256x256 till 1920x1080, högst\n10 MB, i JPEG eller PNG. Progressiv JPEG och\nsammanflätad PNG fungerar inte. Tyvärr!
 3001401	Nu ska du skapa en egen Edit till rytmspelet! Du\ngör videon själv och placerar ut knappnoter och ☆.
 3001402	Först grunderna. Välj "Skapa ny" och sedan\nenkelt läge (perfekt för nybörjare!) eller\nnormalt läge (för dig med mer erfarenhet!).
-3001403	Som musik kan du använda en låt från rytmspelet\neller en MP3 från systemets lagring. Titta\nunder flikarna Video och MP3.
+3001403	Som musik kan du använda en låt från rytmspelet\neller en egen MP3. Titta under flikarna\nVideo och MP3.
 3001404	Ställ sedan in BPM och taktart. För\nrytmspelets låtar stämmer värdena redan.\nFör MP3 måste du ställa in dem själv.
 3001405	Välj sedan en scen till videon. Ingen\nfara! BPM, taktart, moduler och scen\nkan ändras senare under redigeringen.
 3001406	Nu moduler och föremål. En Edit kan ha högst tre\nfigurer. Är stilarna klara? Då kan vi börja!

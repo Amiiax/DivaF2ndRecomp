@@ -655,11 +655,11 @@ letters	ÀÁÂÃÄÅÆÇÈÉÊËÌÍÎÏÑÒÓÔÕÖØÙÚÛÜÝßĂăōȘșȚț
 3001301	Aici vezi imaginile și clipul de început pe tot ecranul.
 3001302	Apasă  și deschizi meniul. Poți pune o\nimagine pe monitorul din cameră sau alege\nimagini pentru ecranele de încărcare.
 3001303	 pune o imagine în ecranele de încărcare sau o\nscoate. O poți pune și pe monitorul din DIVA Room.
-3001304	Poți afișa și propriile imagini:\nalege-le din memoria sistemului.
+3001304	Poți afișa și propriile imagini.
 3001305	Imaginea trebuie să aibă între 256x256 și 1920x1080,\ncel mult 10 MB, în format JPEG sau PNG. JPEG\nprogresiv și PNG întrețesut nu merg. Ne pare rău!
 3001401	Acum îți faci propriul Edit pentru jocul\nde ritm! Tu creezi clipul și tu așezi\nnotele pentru butoane și notele ☆.
 3001402	Începem cu bazele. Alege "Creează unul nou",\napoi modul ușor (perfect la început!) sau\nmodul normal (pentru cei cu experiență!).
-3001403	Ca muzică, folosești o melodie din jocul\nde ritm sau un MP3 din memoria sistemului.\nUită-te în filele Clipuri și MP3.
+3001403	Ca muzică, folosești o melodie din jocul\nde ritm sau un MP3 de-al tău. Uită-te în\nfilele Clipuri și MP3.
 3001404	Apoi reglează BPM-ul și măsura. La melodiile\ndin jocul de ritm valorile sunt deja bune.\nLa MP3-uri trebuie să le reglezi tu.
 3001405	După aceea alege scena clipului. Fără griji! BPM-ul,\nmăsura, modulele și scena se pot schimba și mai târziu.
 3001406	Acum modulele și obiectele. Într-un Edit pot fi cel\nmult trei personaje. Stilul e gata? Atunci începem!

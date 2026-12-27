@@ -655,11 +655,11 @@ letters	ÀÁÂÃÄÅÆÇÈÉÊËÌÍÎÏÑÒÓÔÕÖØÙÚÛÜÝß
 3001301	Täällä voit katsella kuvia ja alkuvideon koko ruudulla.
 3001302	Avaa valikko painamalla . Voit laittaa kuvan\nhuoneen näytölle tai valita kuvia latausruutuihin.
 3001303	 lisää kuvan latausruutuihin tai poistaa sen.\nVoit myös näyttää sen DIVA Roomin näytöllä.
-3001304	Voit näyttää myös omia kuviasi:\nvalitse ne järjestelmän muistista.
+3001304	Voit näyttää myös omia kuviasi.
 3001305	Kuvan koon pitää olla 256x256 - 1920x1080, enintään\n10 MB, muoto JPEG tai PNG. Progressiivinen JPEG ja\nlomitettu PNG eivät toimi. Pahoittelut!
 3001401	Nyt pääset tekemään oman Editin rytmipeliin!\nTeet videon itse ja sijoitat nappinuotit ja ☆:t.
 3001402	Aloitetaan perusteista. Valitse "Luo uusi" ja\nsitten helppo tila (sopii aloittelijalle!)\ntai tavallinen tila (kokeneemmille!).
-3001403	Musiikiksi käy rytmipelin kappale tai MP3 järjestelmän\nmuistista. Katso välilehdet Videot ja MP3.
+3001403	Musiikiksi käy rytmipelin kappale tai oma MP3-tiedosto.\nKatso välilehdet Videot ja MP3.
 3001404	Aseta sitten BPM ja tahtilaji. Rytmipelin kappaleissa\narvot ovat valmiina. MP3:lle ne pitää asettaa itse.
 3001405	Valitse sitten videon lava. Ei huolta! BPM:ää,\ntahtilajia, moduuleja ja lavaa voi muuttaa myöhemminkin.
 3001406	Nyt moduulit ja esineet. Editissä voi olla enintään\nkolme hahmoa. Asut kunnossa? Sitten aloitetaan!

@@ -655,11 +655,11 @@ letters	ĄąĆćĘęŁłńōŚśŹźŻż
 3001301	Obejrzysz tu ilustracje i intro na pełnym ekranie.
 3001302	Naciśnij , aby otworzyć menu. Możesz\npokazać obraz na monitorze w pokoju albo\nwybrać obrazy na ekrany wczytywania.
 3001303	 dodaje obraz do ekranów wczytywania lub go usuwa.\nMożesz też pokazać obraz na monitorze w DIVA Room.
-3001304	Możesz też pokazać własne obrazy:\nwybierz je z pamięci systemu.
+3001304	Możesz też pokazać własne obrazy.
 3001305	Obraz musi mieć od 256x256 do 1920x1080, do\n10 MB, format JPEG lub PNG. Progresywny JPEG\ni PNG z przeplotem nie działają. Przykro nam!
 3001401	Zaraz stworzysz własny Edit do gry\nrytmicznej! Samodzielnie zrobisz teledysk\ni ustawisz nuty przycisków oraz ☆.
 3001402	Zacznijmy od podstaw. Wybierz "Utwórz nowy", a\npotem tryb prosty (świetny na początek!) lub\ntryb zwykły (dla bardziej doświadczonych!).
-3001403	Muzyką może być piosenka z gry rytmicznej albo MP3 z\npamięci systemu. Szukaj na kartach Teledyski i MP3.
+3001403	Muzyką może być piosenka z gry rytmicznej albo własny\nplik MP3. Szukaj na kartach Teledyski i MP3.
 3001404	Następnie ustaw BPM i metrum. W piosenkach\nz gry rytmicznej wartości są już poprawne.\nPrzy MP3 trzeba je ustawić samodzielnie.
 3001405	Potem wybierz scenę do teledysku. Bez obaw! BPM, metrum,\nmoduły i scenę zmienisz też później, podczas edycji.
 3001406	Teraz moduły i przedmioty. W jednym Edicie mogą być\nnajwyżej trzy postacie. Stroje gotowe? Można zaczynać!

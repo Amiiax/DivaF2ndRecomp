@@ -655,11 +655,11 @@ letters	ÀÁÂÃÄÅÆÇÈÉÊËÌÍÎÏÑÒÓÔÕÖØÙÚÛÜÝßČčĎďĚěň
 3001301	Tady si prohlédnete obrázky a\núvodní video na celou obrazovku.
 3001302	Stiskem  otevřete menu. Obrázek můžete dát na monitor\nv pokoji nebo vybrat obrázky pro načítací obrazovky.
 3001303	 přidá obrázek na načítací obrazovky nebo ho\nodebere. Můžete ho dát i na monitor v DIVA Room.
-3001304	Můžete zobrazit i vlastní obrázky:\nvyberte je z úložiště systému.
+3001304	Můžete zobrazit i vlastní obrázky.
 3001305	Obrázek musí mít 256x256 až 1920x1080, nejvýš\n10 MB, formát JPEG nebo PNG. Progresivní JPEG\na prokládané PNG nefungují. Omlouváme se!
 3001401	Teď si vytvoříte vlastní Edit do rytmické hry!\nSami uděláte klip a rozmístíte noty tlačítek a ☆.
 3001402	Začneme od základů. Vyberte "Vytvořit nový"\na pak snadný režim (ideální na začátek!)\nnebo běžný režim (pro zkušenější!).
-3001403	Jako hudba poslouží skladba z rytmické hry nebo MP3 z\núložiště systému. Hledejte na kartách Klipy a MP3.
+3001403	Jako hudba poslouží skladba z rytmické hry nebo vlastní\nMP3. Hledejte na kartách Klipy a MP3.
 3001404	Pak nastavte BPM a takt. U skladeb z rytmické hry\nuž hodnoty sedí. U MP3 je musíte nastavit sami.
 3001405	Potom vyberte scénu klipu. Žádný strach!\nBPM, takt, moduly i scénu změníte i později.
 3001406	A teď moduly a předměty. V jednom Editu mohou být\nnejvýš tři postavy. Vzhled hotový? Můžeme začít!

@@ -825,11 +825,11 @@ letters	ÀÁÂÃÄÅÆÇÈÉÊËÌÍÎÏÑÒÓÔÕÖØÙÚÛÜÝßŒœ
 3001301	Profitez des illustrations et du film d'ouverture en\nplein écran.
 3001302	Appuyez sur  pour ouvrir le menu : choisissez l'image\naffichée sur l'écran de la chambre, ou celles des écrans\nde chargement.
 3001303	Avec , ajoutez une image aux écrans de chargement\nou retirez-la. Vous pouvez aussi l'afficher sur l'écran\nde la DIVA Room.
-3001304	Et si vous montriez vos propres images ? Choisissez-les\nparmi celles de votre console.
+3001304	Et si vous montriez vos propres images ? C'est aussi\npossible !
 3001305	Il faut des images JPEG ou PNG de 256x256 à 1920x1080,\nde 10 Mo au maximum. Les JPEG progressifs et les PNG\nentrelacés ne passent pas, désolé !
 3001401	Prêt à créer votre propre Edit ? Imaginez le clip,\npuis placez les touches et les étoiles ☆ à jouer.
 3001402	Commençons par le commencement : choisissez\n« Nouvel Edit », puis le mode simple (pour débuter) ou\nle mode normal (pour les habitués).
-3001403	Côté musique, prenez une chanson du jeu ou un MP3 de\nvotre console. Passez de l'onglet Vidéo à l'onglet MP3\npour trouver votre bonheur.
+3001403	Côté musique, prenez une chanson du jeu ou l'un de vos\nMP3. Passez de l'onglet Vidéo à l'onglet MP3 pour\ntrouver votre bonheur.
 3001404	Réglez ensuite le BPM et la mesure. Avec une chanson du\njeu, il n'y a rien à toucher. Avec un MP3, en revanche,\nc'est à vous de jouer.
 3001405	Il faut maintenant un décor pour votre clip. Pas de\nstress : BPM, mesure, modules et décor se changent\naussi en cours de route.
 3001406	Au tour des personnages : trois au maximum, avec leurs\nmodules et leurs accessoires. Quand tout le monde est\nprêt, l'édition peut commencer !

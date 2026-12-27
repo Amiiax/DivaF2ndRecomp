@@ -654,11 +654,11 @@ name	Bahasa Indonesia
 3001301	Di sini kamu bisa melihat gambar\ndan video pembuka di layar penuh.
 3001302	Tekan  untuk membuka menu. Gambar bisa dipasang\ndi monitor kamar atau dipilih untuk layar loading.
 3001303	 menambah atau menghapus gambar dari layar loading.\nGambar juga bisa dipasang di monitor DIVA Room.
-3001304	Kamu juga bisa memakai gambar sendiri:\npilih dari penyimpanan sistem.
+3001304	Kamu juga bisa memakai gambarmu sendiri.
 3001305	Gambar harus berukuran 256x256 sampai 1920x1080,\nmaksimal 10 MB, format JPEG atau PNG. JPEG progresif\ndan PNG interlace tidak bisa dipakai. Maaf, ya!
 3001401	Sekarang saatnya membuat Edit sendiri untuk game ritme!\nKamu membuat videonya dan menata not tombol serta ☆.
 3001402	Mulai dari dasar. Pilih "Buat baru", lalu\nmode mudah (cocok untuk pemula!) atau\nmode biasa (untuk yang sudah terbiasa!).
-3001403	Musiknya bisa lagu dari game ritme atau MP3 dari\npenyimpanan sistem. Cari di tab Video dan MP3.
+3001403	Musiknya bisa lagu dari game ritme atau MP3\nmilikmu sendiri. Cari di tab Video dan MP3.
 3001404	Lalu atur BPM dan birama. Untuk lagu dari\ngame ritme nilainya sudah pas. Untuk MP3\nkamu harus mengaturnya sendiri.
 3001405	Setelah itu pilih panggung videonya.\nTenang saja! BPM, birama, modul, dan\npanggung bisa diubah lagi saat mengedit.
 3001406	Sekarang modul dan item. Satu Edit bisa berisi\nmaksimal tiga karakter. Gayanya sudah siap? Ayo mulai!

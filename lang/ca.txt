@@ -655,11 +655,11 @@ letters	ÀÁÂÃÄÅÆÇÈÉÊËÌÍÎÏÑÒÓÔÕÖØÙÚÛÜÝß
 3001301	Aquí pots veure imatges i el vídeo\nd'obertura a pantalla completa.
 3001302	Prem  per obrir el menú. Pots posar la\nimatge a la pantalla de l'habitació o triar\nimatges per a les pantalles de càrrega.
 3001303	 afegeix la imatge a les pantalles de càrrega o la'n\ntreu. També la pots posar a la pantalla de la DIVA Room.
-3001304	També pots mostrar les teves imatges:\ntria-les a l'emmagatzematge del sistema.
+3001304	També pots mostrar les teves pròpies imatges.
 3001305	La imatge ha de fer de 256x256 a 1920x1080, 10 MB\ncom a màxim, en JPEG o PNG. El JPEG progressiu i\nel PNG entrellaçat no funcionen. Ho sentim!
 3001401	Ara crearàs el teu propi Edit per al joc de ritme!\nFaràs el vídeo i col·locaràs les notes de botó i les ☆.
 3001402	Comencem pel principi. Tria "Crea nou" i\ndesprés el mode fàcil (ideal per començar!)\no el mode normal (si ja en saps!).
-3001403	Com a música pots fer servir una cançó del joc\nde ritme o un MP3 de l'emmagatzematge del\nsistema. Mira les pestanyes Vídeos i MP3.
+3001403	Com a música pots fer servir una cançó del joc\nde ritme o un MP3 teu. Mira les pestanyes\nVídeos i MP3.
 3001404	Després ajusta el BPM i el compàs. En les cançons del joc\nde ritme ja són correctes. Per als MP3, ho has de fer tu.
 3001405	Tot seguit tria un escenari per al vídeo.\nTranquil·litat! El BPM, el compàs, els mòduls\ni l'escenari es poden canviar després.
 3001406	Ara, mòduls i objectes. Un Edit pot\ntenir tres personatges com a màxim.\nEls tens a punt? Doncs comencem!

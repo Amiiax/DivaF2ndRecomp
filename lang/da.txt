@@ -655,11 +655,11 @@ letters	ÀÁÂÃÄÅÆÇÈÉÊËÌÍÎÏÑÒÓÔÕÖØÙÚÛÜÝß
 3001301	Her kan du se billeder og introfilmen i fuld skærm.
 3001302	Tryk på  for at åbne menuen. Du kan\nvise billedet på skærmen i rummet eller\nvælge billeder til indlæsningsskærmene.
 3001303	 føjer billedet til indlæsningsskærmene eller fjerner\ndet. Du kan også vise det på skærmen i DIVA Room.
-3001304	Du kan også vise dine egne billeder:\nvælg dem fra systemets lager.
+3001304	Du kan også vise dine egne billeder.
 3001305	Billedet skal være 256x256 til 1920x1080,\nhøjst 10 MB, i JPEG eller PNG. Progressiv\nJPEG og interlaced PNG virker ikke. Beklager!
 3001401	Nu skal du lave din egen Edit til rytmespillet!\nDu laver selv videoen og placerer knapnoder og ☆.
 3001402	Først det grundlæggende. Vælg "Opret ny" og\nså enkel tilstand (perfekt til begyndere!)\neller normal tilstand (til de øvede!).
-3001403	Som musik kan du bruge en sang fra\nrytmespillet eller en MP3 fra systemets\nlager. Kig under fanerne Video og MP3.
+3001403	Som musik kan du bruge en sang fra\nrytmespillet eller din egen MP3. Kig\nunder fanerne Video og MP3.
 3001404	Indstil så BPM og taktart. For rytmespillets sange passer\nværdierne allerede. For MP3 skal du selv indstille dem.
 3001405	Vælg så en scene til videoen. Bare rolig! BPM, taktart,\nmoduler og scene kan ændres senere under redigeringen.
 3001406	Nu moduler og genstande. En Edit kan højst have\ntre figurer. Er stilen klar? Så kan vi begynde!

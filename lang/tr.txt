@@ -655,11 +655,11 @@ letters	ÀÁÂÃÄÅÆÇÈÉÊËÌÍÎÏÑÒÓÔÕÖØÙÚÛÜÝßĞğİıŞş
 3001301	Resimlere ve açılış videosuna buradan tam ekran bakarsın.
 3001302	 menüyü açar. Bir resmi odadaki monitöre koyabilir\nveya yükleme ekranları için resim seçebilirsin.
 3001303	 resmi yükleme ekranlarına ekler veya çıkarır.\nResmi DIVA Room'daki monitöre de koyabilirsin.
-3001304	Kendi resimlerini de gösterebilirsin:\nsistem belleğinden seç.
+3001304	Kendi resimlerini de gösterebilirsin.
 3001305	Resim 256x256 ile 1920x1080 arasında, en çok\n10 MB'lık JPEG veya PNG olmalı. Progresif\nJPEG ve geçişmeli PNG çalışmaz. Kusura bakma!
 3001401	Şimdi ritim oyunu için kendi Editini yapacaksın! Klibi\nsen hazırlar, tuş ve ☆ notalarını sen yerleştirirsin.
 3001402	Temellerle başlayalım. "Yeni oluştur"u,\nsonra kolay modu (başlangıç için ideal!)\nveya normal modu (deneyimliler için!) seç.
-3001403	Müzik olarak ritim oyunundaki bir şarkıyı veya\nsistem belleğindeki bir MP3'ü kullanırsın.\nKlipler ve MP3 sekmelerine bak.
+3001403	Müzik olarak ritim oyunundaki bir şarkıyı veya\nkendi MP3'ünü kullanırsın. Klipler ve MP3\nsekmelerine bak.
 3001404	Sonra BPM'i ve ölçüyü ayarla. Ritim oyunu\nşarkılarında değerler zaten doğrudur.\nMP3'lerde kendin ayarlaman gerekir.
 3001405	Ardından klibin sahnesini seç. Dert etme! BPM, ölçü,\nmodüller ve sahne sonradan da değiştirilebilir.
 3001406	Sıra modüllerde ve eşyalarda. Bir Editte en çok üç\nkarakter olabilir. Stil hazır mı? O zaman başlayalım!
