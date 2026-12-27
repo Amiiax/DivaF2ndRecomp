@@ -130,7 +130,9 @@ static bool install(const Bytes& b, const fs::path& dst, const fs::path& file)
     std::error_code ec;
     fs::remove_all(tmp, ec);
     fs::create_directories(tmp, ec);
-    const std::string title = os_utf8(file.stem().wstring().c_str());
+    std::wstring name = file.stem().wstring();             /* "Edit 04 - Title" (export_one): the slot was the sender's */
+    if (name.size() > 10 && !name.compare(0, 5, L"Edit ") && iswdigit(name[5]) && iswdigit(name[6]) && !name.compare(7, 3, L" - ")) name.erase(0, 10);
+    const std::string title = os_utf8(name.c_str());
     unsigned char sfo[4096];
     const size_t n = ps3_psf_build(sfo, sizeof sfo, dst.filename().string().c_str(),
                                    "Hatsune Miku: Project DIVA F 2nd", title.c_str(), edit_detail(b).c_str(), 0, "");
