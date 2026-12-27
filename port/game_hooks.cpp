@@ -986,6 +986,41 @@ void func_00440630(ppu_context* ctx)
     func_00440630_lifted(ctx);
 }
 
+/* DIVA_TEST_AUTOPLAY=1: plays the notes at their exact time, to test what follows a
+ * cleared song without a player. Debug only. func_004425A8 judges one note, every
+ * frame (r3 = the game, r4 = the note): the pad's bits and the flicks it reads are
+ * set for this call only. Note +0x14 kind, +0x18 seconds left, +0xA0 being held,
+ * +0xA4 seconds left to hold; pad (+0xC) +0x1A down, +0x1C pressed, +0x1E released. */
+void func_004425A8_lifted(ppu_context* ctx);
+void func_004425A8(ppu_context* ctx)
+{
+    static const bool autoplay = getenv("DIVA_TEST_AUTOPLAY") != nullptr;
+    const uint32_t game = (uint32_t)ctx->gpr[3], note = (uint32_t)ctx->gpr[4];
+    if (!autoplay || !note) { func_004425A8_lifted(ctx); return; }
+    const uint32_t pad = vm_read32(game + 0xC), kind = vm_read32(note + 0x14);
+    const uint64_t was = vm_read64(pad + 0x18);
+    const uint32_t flick = vm_read32(game + 0x2EB4);
+    const uint16_t held = vm_read8(note + 0xA0) ? vm_read16(note + 0x84) : 0;
+    uint16_t press = 0;
+    uint32_t dir = 0;
+    if (!held && credits_f(vm_base + note + 0x18) <= 0) {
+        if (kind == 0x18) press = 4;                                     /* any button */
+        else if (kind <= 7) press = (uint16_t)(0x44 << (kind & 3));      /* a shape and its arrow */
+        else if (kind <= 11 || (kind >= 0x19 && kind <= 0x1C)) press = (uint16_t)(4 << (kind <= 11 ? kind - 8 : kind - 0x19));
+        else dir = kind == 14 ? 3 : 1;                                   /* stars; 14: both sticks */
+    }
+    vm_write16(pad + 0x1A, press | held);
+    vm_write16(pad + 0x1C, press);
+    vm_write16(pad + 0x1E, held && credits_f(vm_base + note + 0xA4) <= 0 ? held : 0);
+    vm_write32(game + 0x2EB4, dir);
+    func_004425A8_lifted(ctx);
+    vm_write64(pad + 0x18, was);
+    const int judged = (int)ctx->gpr[3];                                 /* 0 COOL ... 8 missed, 9 not yet */
+    if (judged >= 1 && judged <= 8)
+        fprintf(stderr, "[autoplay] kind %u: %d, %.3f s left, held %x, pressed %x\n", kind, judged, credits_f(vm_base + note + 0x18), held, press);
+    vm_write32(game + 0x2EB4, flick);
+}
+
 static void diva_frame_rate_tick(void)
 {
     s_frames++;
