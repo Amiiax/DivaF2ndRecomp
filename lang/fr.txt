@@ -3,7 +3,7 @@
 # Song names, lyrics and character names are left to the game.
 # "name": as listed in the F1 menu. "menu.<English>": the F1 menu itself. "button.<English>": the pictures of tools/make_buttons.py.
 name	Français
-letters	Œœ
+letters	ÀÁÂÃÄÅÆÇÈÉÊËÌÍÎÏÑÒÓÔÕÖØÙÚÛÜÝßŒœ
 100000	Jouez au jeu de rythme.
 100001	Passez du temps chez les personnages.
 100002	Achetez des modules et des objets.

@@ -3,6 +3,7 @@
 # Song names, lyrics and character names are left to the game.
 # "name": as listed in the F1 menu. "menu.<English>": the F1 menu itself. "button.<English>": the pictures of tools/make_buttons.py.
 name	Dansk
+letters	ÀÁÂÃÄÅÆÇÈÉÊËÌÍÎÏÑÒÓÔÕÖØÙÚÛÜÝß
 100000	Spil rytmespillet.
 100001	Vær sammen med figuren i dens rum.
 100002	Køb moduler og genstande.

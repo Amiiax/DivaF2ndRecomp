@@ -38,7 +38,8 @@ struct TextEntry {
 enum { TEXT_COLS = 10, TEXT_ROWS = 4 };
 
 /* Pages of TEXT_COLS x TEXT_ROWS letters: Latin, signs, then the player's own
- * language. `sample` is all its texts: the letters found there are the ones it needs. */
+ * language. `sample` is all its texts: the letters found there are the ones it needs
+ * (not its "letters" line: those drawn for the game's font, more than it uses). */
 inline std::vector<std::wstring> text_pages(const std::wstring& sample)
 {
     std::vector<std::wstring> p = {
@@ -48,7 +49,10 @@ inline std::vector<std::wstring> text_pages(const std::wstring& sample)
     };
     std::wstring more;
     bool kana = false;
-    for (wchar_t c : sample) {
+    const size_t drawn = sample.find(L"\nletters\t"), after = drawn == sample.npos ? drawn : sample.find(L'\n', drawn + 1);
+    for (size_t i = 0; i < sample.size(); i++) {
+        if (i == drawn && after != sample.npos) i = after;
+        const wchar_t c = sample[i];
         if (c >= 0x3041 && c <= 0x30FE) kana = true;
         else if ((c >= 0xC0 && c < 0x530 && c != 0xD7 && c != 0xF7) || (c >= 0x1E00 && c < 0x1F00)) more += c;
     }

@@ -3,7 +3,7 @@
 # Song names, lyrics and character names are left to the game.
 # "name": as listed in the F1 menu. "menu.<English>": the F1 menu itself. "button.<English>": the pictures of tools/make_buttons.py.
 name	Magyar
-letters	ŐőŰű
+letters	ÀÁÂÃÄÅÆÇÈÉÊËÌÍÎÏÑÒÓÔÕÖØÙÚÛÜÝßŐőŰű
 100000	Játssz a ritmusjátékkal!
 100001	Tölts időt a karakter szobájában!
 100002	Vegyél modulokat és tárgyakat!

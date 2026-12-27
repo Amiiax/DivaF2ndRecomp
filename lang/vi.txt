@@ -3,7 +3,7 @@
 # Song names, lyrics and character names are left to the game.
 # "name": as listed in the F1 menu. "menu.<English>": the F1 menu itself. "button.<English>": the pictures of tools/make_buttons.py.
 name	Tiếng Việt
-letters	ĂăĐđĩũơƯưẠạẢảẤấầẨẩẫậắằẳẵẶặẹẻẽếềểễỆệỉỊịọỏỐốỒồổỗộớỜờỞởỡợụỦủứỪừửữựỳỷỹ
+letters	ÀÁÂÃÄÅÆÇÈÉÊËÌÍÎÏÑÒÓÔÕÖØÙÚÛÜÝßĂăĐđĩũơƯưẠạẢảẤấầẨẩẫậắằẳẵẶặẹẻẽếềểễỆệỉỊịọỏỐốỒồổỗộớỜờỞởỡợụỦủứỪừửữựỳỷỹ
 100000	Chơi game nhịp điệu.
 100001	Ghé thăm phòng của nhân vật.
 100002	Mua module và vật phẩm.

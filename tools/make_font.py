@@ -30,6 +30,11 @@ COLS, ROWS, CELL, HEIGHT = 157, 78, 26, 2048      # as in port/mods.cpp
 SS = 8
 
 
+# The game has these, about one and a half times as heavy as its other letters: drawn
+# too, all of them wherever a text uses one (the player types Edit titles).
+HEAVY = set("ÀÁÂÃÄÅÆÇÈÉÊËÌÍÎÏÑÒÓÔÕÖØÙÚÛÜÝß")
+
+
 def game_letters():
     files, read = psarc_files(ROOT / "game/PS3_GAME/USRDIR/rom/data.psarc")
     entry = next(e for n, e in files if n.endswith("fontmap_fnm.farc"))
@@ -88,6 +93,8 @@ def main():
         new = {c for c in "".join(text) if c not in have and not 0xE000 <= ord(c) < 0xF900}
         if any(map(greek, new)):                         # the game's Greek is slanted maths signs: drawn too
             new |= set(filter(greek, "".join(text)))
+        if HEAVY & set("".join(text)) and code not in SCRIPT:
+            new |= HEAVY
         new, drawn = sorted(new), None
         if code in SCRIPT:
             shaped, drawn = cells(code, text, sys.argv[{"th": 6, "hi": 7}.get(code, 5)])
