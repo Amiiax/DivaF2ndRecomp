@@ -783,9 +783,9 @@ letters	ÀÁÂÃÄÅÆÇÈÉÊËÌÍÎÏÑÒÓÔÕÖØÙÚÛÜÝß
 6010033	Tots dos
 6010034	Sense veu
 6010035	Amb veu
-6010036	Baix
-6010037	Mitjà
-6010038	Alt
+6010036	Baixa
+6010037	Mitjana
+6010038	Alta
 6010039	Opcions de joc
 6010040	Opcions de so
 6010041	Opcions de TV

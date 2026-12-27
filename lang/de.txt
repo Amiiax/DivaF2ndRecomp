@@ -658,7 +658,7 @@ letters	ÀÁÂÃÄÅÆÇÈÉÊËÌÍÎÏÑÒÓÔÕÖØÙÚÛÜÝß
 6050002	Zufällig
 6050003	Nicht festgelegt
 6050004	Wechseln
-6050005	Part-Auswahl
+6050005	Rollenverteilung
 6050006	Video
 6050007	Favorit laden
 6050008	Favoriten bearbeiten

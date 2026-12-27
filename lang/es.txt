@@ -658,7 +658,7 @@ letters	ÀÁÂÃÄÅÆÇÈÉÊËÌÍÎÏÑÒÓÔÕÖØÙÚÛÜÝß
 6050002	Al azar
 6050003	Sin definir
 6050004	Cambiar
-6050005	Menú de partes
+6050005	Reparto de papeles
 6050006	Vídeo
 6050007	Cargar favorito
 6050008	Editar favoritos

@@ -992,9 +992,9 @@ letters	ÀÁÂÃÄÅÆÇÈÉÊËÌÍÎÏÑÒÓÔÕÖØÙÚÛÜÝßŒœ
 6010033	Les deux
 6010034	Pas chanté
 6010035	Chanté
-6010036	Bas
-6010037	Moyen
-6010038	Haut
+6010036	Faible
+6010037	Moyenne
+6010038	Élevée
 6010039	Options du jeu
 6010040	Options du son
 6010041	Options TV
@@ -1101,7 +1101,7 @@ letters	ÀÁÂÃÄÅÆÇÈÉÊËÌÍÎÏÑÒÓÔÕÖØÙÚÛÜÝßŒœ
 6050002	Aléatoire
 6050003	Non défini
 6050004	Changer
-6050005	Choix des parties
+6050005	Choix des rôles
 6050006	Vidéo
 6050007	Charger un favori
 6050008	Modifier les favoris

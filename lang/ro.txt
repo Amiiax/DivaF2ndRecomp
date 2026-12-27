@@ -783,8 +783,8 @@ letters	ÀÁÂÃÄÅÆÇÈÉÊËÌÍÎÏÑÒÓÔÕÖØÙÚÛÜÝßĂăōȘșȚț
 6010033	Ambele
 6010034	Fără voce
 6010035	Cu voce
-6010036	Mic
-6010037	Med.
+6010036	Mică
+6010037	Medie
 6010038	Mare
 6010039	Opțiuni de joc
 6010040	Opțiuni de sunet

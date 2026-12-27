@@ -658,7 +658,7 @@ letters	ÀÁÂÃÄÅÆÇÈÉÊËÌÍÎÏÑÒÓÔÕÖØÙÚÛÜÝß
 6050002	Aleatório
 6050003	Não definido
 6050004	Trocar
-6050005	Seleção de parte
+6050005	Escolha dos papéis
 6050006	Vídeo
 6050007	Carregar favorito
 6050008	Editar favoritos
