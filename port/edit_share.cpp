@@ -228,6 +228,8 @@ static void on_savedata(const char* name, int saved)
     else import_all();
 }
 
+bool g_edit_open;      /* the editor is on screen (game_hooks.cpp) */
+
 /* The console's "choose a save" screen, for the Edits: op 0 load, 1 save, 2 delete.
  * Other saves (one per player) keep the runtime's choice: -2. */
 static int pick_edit(int op, const char* list, int count, const char* new_name, const char* focus)
@@ -245,6 +247,7 @@ static int pick_edit(int op, const char* list, int count, const char* new_name, 
         rows.push_back(std::wstring(op == 1 ? diva_tr(L"Replace ") : L"") + names.back());
         if (!strcmp(n, focus)) at = first + i;
     }
+    if (first && !g_edit_open) at = 0;        /* "Duplicate an Edit": the game points at the original */
     for (;;) {
         const int r = diva_menu_pick(diva_tr(op == 0 ? L"LOAD AN EDIT" : op == 1 ? L"SAVE THE EDIT" : L"DELETE AN EDIT"), rows, at);
         if (r < 0) return r;
