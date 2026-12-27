@@ -207,6 +207,14 @@ function Get-Magic {
     try { $b = New-Object byte[] 3; [void]$fs.Read($b, 0, 3); return [Text.Encoding]::ASCII.GetString($b) } finally { $fs.Dispose() }
 }
 
+# Started from inside the zip, or unpacked in a temporary folder: RPCS3 refuses to run
+# there, in an error box that nobody sees (it is hidden), and Windows empties it anyway.
+foreach ($t in [IO.Path]::GetTempPath(), "$env:LOCALAPPDATA\Temp") {
+    if ("$Root\".StartsWith($t.TrimEnd('\') + '\', [StringComparison]::OrdinalIgnoreCase)) {
+        Fail 'this is a temporary folder: unpack the whole zip somewhere else, such as C:\DivaF2ndRecomp, and start again from there'
+    }
+}
+
 # ---------------------------------------------------------------------------
 Step '1/10 Build tools (private copy in toolchain\)'
 $downloads = "$Root\downloads"
