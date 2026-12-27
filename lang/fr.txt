@@ -791,8 +791,8 @@ letters	ÀÁÂÃÄÅÆÇÈÉÊËÌÍÎÏÑÒÓÔÕÖØÙÚÛÜÝßŒœ
 3000203	Un nom en blanc ? C'est déjà débloqué ! S'il est grisé,\nplacez le curseur dessus pour savoir comment l'obtenir.
 3000204	Chaque élément débloqué dévoile les conditions de ses\nvoisins du dessus et du dessous. Une fois ces conditions\nremplies, l'objet vous attend à la boutique !
 3000301	Ici, vous jouez aux Edits que vous avez téléchargés ou\ncréés. Pour faire le ménage, passez par le mode Edit.
-3000302	Un coup de coeur pour un Edit ? Sélectionnez-le et\nappuyez sur  pour l'ajouter à vos favoris !
-3000303	L'onglet « Favoris » n'affiche que vos coups de coeur.
+3000302	Un coup de cœur pour un Edit ? Sélectionnez-le et\nappuyez sur  pour l'ajouter à vos favoris !
+3000303	L'onglet « Favoris » n'affiche que vos coups de cœur.
 3000304	Quand vous vous connectez au réseau, vos favoris font\ngrimper le compteur de leurs créateurs. Pour voir le\nvôtre, rendez-vous dans le menu réseau.
 3000401	Changez ici la tenue des personnages (leur « module »)\net le skin du jeu de rythme. Et passez à la boutique :\nil y a des looks pour tous les goûts !
 3000402	Chaque personnage a son module, et vous pouvez confier\nla chanson à quelqu'un d'autre dans le choix des parties.\nUne fois débloqués, les modules conseillés pour chaque\nchanson sont aussi proposés !
@@ -894,7 +894,7 @@ letters	ÀÁÂÃÄÅÆÇÈÉÊËÌÍÎÏÑÒÓÔÕÖØÙÚÛÜÝßŒœ
 3002807	Si un Edit utilise un morceau Piapro, ce morceau se\ntélécharge tout seul.
 3002808	Les Edits créés avec un morceau Piapro portent la marque\nPiapro. Quand vous les envoyez sur le réseau, ils sont\naussi publiés à votre nom sur Piapro.
 3002901	Connectez-vous au « PSN » pour découvrir les Edits et les\nprofils des autres joueurs. Partagez-y aussi vos propres\ncréations !
-3002902	Jetez un oeil au classement des Edits : il change toutes\nles semaines, alors revenez souvent !
+3002902	Jetez un œil au classement des Edits : il change toutes\nles semaines, alors revenez souvent !
 3002903	« Nouveaux Edits » réunit les dernières créations, de la\nplus récente à la plus ancienne.
 3002904	Pour trouver un Edit, saisissez son ID d'envoi ou l'ID en\nligne de son auteur, ou regardez ce que vos amis ont\nenvoyé.
 3002905	Vous avez un compte Piapro ? Cherchez les Edits qui en\nutilisent les morceaux, par mot-clé ou parmi vos\nfavoris.
@@ -908,17 +908,17 @@ letters	ÀÁÂÃÄÅÆÇÈÉÊËÌÍÎÏÑÒÓÔÕÖØÙÚÛÜÝßŒœ
 3002913	Quand vous téléchargez un Edit, le profil de son auteur\nrejoint votre liste. Vous pouvez aussi en ajouter un en\nsaisissant un ID en ligne.
 3100101	Bienvenue dans le jeu de rythme ! Voyons les bases.\nChoisissez d'abord une chanson et une difficulté.\nDans « Personnaliser », changez la tenue des personnages\net l'habillage de l'écran de jeu (le « skin ») !
 3100102	Touchez un personnage pour passer en Communication.\nIdéal pour faire connaissance !
-3100103	Caressez-lui la tête pour gonfler le ballon coeur, mais\nsans le faire éclater ! Si vous en faites trop, ou si\nvous touchez là où il ne faut pas, il va se fâcher.\nAttention où vous mettez les doigts !
+3100103	Caressez-lui la tête pour gonfler le ballon cœur, mais\nsans le faire éclater ! Si vous en faites trop, ou si\nvous touchez là où il ne faut pas, il va se fâcher.\nAttention où vous mettez les doigts !
 3100104	Avec un peu de doigté, vous déclencherez la « Fever »\nde l'amitié ! D'habitude, mieux vaut ne pas embêter les\npersonnages, mais pendant la Fever, tout est permis !
-3100105	Pendant la Fever, le ballon coeur n'éclate pas :\nprofitez-en jusqu'à la dernière seconde ! Avec un peu\nd'entraînement, vous deviendrez ami avec tout le monde.
+3100105	Pendant la Fever, le ballon cœur n'éclate pas :\nprofitez-en jusqu'à la dernière seconde ! Avec un peu\nd'entraînement, vous deviendrez ami avec tout le monde.
 3100106	Rien que pour vous, une petite astuce !\nFinissez le Chance Time par un double scratch sur la\ndernière étoile ☆ : le clip se jouera sans scène bonus.
 3101101	Bienvenue dans le jeu de rythme ! Voyons les bases.\nChoisissez d'abord une chanson et une difficulté.\nDans « Personnaliser », changez la tenue des personnages\net l'habillage de l'écran de jeu (le « skin ») !
 3101102	Un conseil important !\nCertains téléviseurs affichent l'image avec un léger\nretard. Si vos appuis vous semblent décalés, réglez le\ntiming des boutons.
 3101103	Pour cela, mettez la partie en pause, choisissez\n« Options », puis « Timing des boutons ».\nVous trouverez aussi ce réglage dans les options du jeu,\nau menu Autres.
 3101104	Dans la DIVA Room, appuyez sur  pour passer en mode\nCommunication et faire connaissance ! Le stick gauche\ndéplace la main, et  sert à toucher le personnage.
-3101105	Caressez-lui la tête pour gonfler le ballon coeur, mais\nsans le faire éclater ! Si vous en faites trop, ou si\nvous touchez là où il ne faut pas, il va se fâcher.\nAttention où vous mettez les doigts !
+3101105	Caressez-lui la tête pour gonfler le ballon cœur, mais\nsans le faire éclater ! Si vous en faites trop, ou si\nvous touchez là où il ne faut pas, il va se fâcher.\nAttention où vous mettez les doigts !
 3101106	Avec un peu de doigté, vous déclencherez la « Fever »\nde l'amitié ! D'habitude, mieux vaut ne pas embêter les\npersonnages, mais pendant la Fever, tout est permis !
-3101107	Pendant la Fever, le ballon coeur n'éclate pas :\nprofitez-en jusqu'à la dernière seconde ! Avec un peu\nd'entraînement, vous deviendrez ami avec tout le monde.
+3101107	Pendant la Fever, le ballon cœur n'éclate pas :\nprofitez-en jusqu'à la dernière seconde ! Avec un peu\nd'entraînement, vous deviendrez ami avec tout le monde.
 3101108	Vos personnages préférés montent sur scène rien que pour\nvous ! Choisissez une chanson, ou toute une playlist.\nLes modules se changent dans le menu Personnaliser.
 3101109	Agitez votre bâton lumineux à coups de stick droit et\nmettez l'ambiance !
 3101110	 et  changent de caméra. Le stick gauche la\ndéplace, les touches directionnelles choisissent ce\nqu'elle regarde, et  et  servent à zoomer.
@@ -1742,10 +1742,10 @@ letters	ÀÁÂÃÄÅÆÇÈÉÊËÌÍÎÏÑÒÓÔÕÖØÙÚÛÜÝßŒœ
 36000208	Colère
 36000209	Goutte de sueur 1
 36000210	Goutte de sueur 2
-36000211	Éclat (oeil gauche)
+36000211	Éclat (œil gauche)
 36000212	Éclat (dents)
 36000213	Torrent de larmes
-36000214	Éclat (oeil droit)
+36000214	Éclat (œil droit)
 36000215	Réserve
 36000216	Visage
 36000217	Buste
@@ -2142,9 +2142,9 @@ letters	ÀÁÂÃÄÅÆÇÈÉÊËÌÍÎÏÑÒÓÔÕÖØÙÚÛÜÝßŒœ
 50000570	En haut à droite
 50000571	En haut à gauche
 50001001	Peace
-50001002	Coeur
+50001002	Cœur
 50001003	Pose signature
-50001004	Demi-coeur
+50001004	Demi-cœur
 50001006	Tout là-haut !
 50001007	Bye-bye !
 50001008	Miaou♪
@@ -2197,8 +2197,8 @@ letters	ÀÁÂÃÄÅÆÇÈÉÊËÌÍÎÏÑÒÓÔÕÖØÙÚÛÜÝßŒœ
 50001055	Être tenu
 50001056	Peace assis
 50001057	Peace penché assis
-50001058	Coeur assis
-50001059	Demi-coeur assis
+50001058	Cœur assis
+50001059	Demi-cœur assis
 50001060	Tope-là assis
 50001061	Frimeur assis
 50001062	Ouaiiis ! assis
@@ -2246,10 +2246,10 @@ letters	ÀÁÂÃÄÅÆÇÈÉÊËÌÍÎÏÑÒÓÔÕÖØÙÚÛÜÝßŒœ
 50001131	Grand choc
 50001132	Regard en coin
 50001133	Sexy
-50001134	Clin d'oeil (droit)
-50001135	Clin d'oeil (gauche)
-50001136	Clin d'oeil pétillant (droit)
-50001137	Clin d'oeil pétillant (gauche)
+50001134	Clin d'œil (droit)
+50001135	Clin d'œil (gauche)
+50001136	Clin d'œil pétillant (droit)
+50001137	Clin d'œil pétillant (gauche)
 50001138	Pleurs (><)
 50001139	Pleurs (><) + choc
 50001140	Yeux blancs
@@ -2334,12 +2334,12 @@ letters	ÀÁÂÃÄÅÆÇÈÉÊËÌÍÎÏÑÒÓÔÕÖØÙÚÛÜÝßŒœ
 60002004	S'inscrire sur Piapro
 60002006	Annuler
 60002007	Le jeu va se fermer et votre navigateur\nva ouvrir le site officiel de Piapro.\nLes données non sauvegardées seront perdues.\nVoulez-vous continuer ?
-60002008	Téléchargement d'oeuvres
+60002008	Téléchargement d'œuvres
 60002009	Pour télécharger, vous devez accepter\nles conditions de licence ci-dessous.
 60002010	J'accepte
 60002011	Je refuse
 60002012	Conditions de licence
-60002013	Les membres Piapro doivent respecter\nles conditions ci-dessous concernant la copie\net la diffusion de ces oeuvres.
+60002013	Les membres Piapro doivent respecter\nles conditions ci-dessous concernant la copie\net la diffusion de ces œuvres.
 60002014	Rechercher de la musique sur Piapro
 60002015	Impossible de charger les données Piapro.\nLe fichier est peut-être corrompu.\n\nEssayez de supprimer puis de retélécharger les données.
 60002016	Vérifiez que le nom de l'auteur (%s) est affiché.
@@ -2557,7 +2557,7 @@ letters	ÀÁÂÃÄÅÆÇÈÉÊËÌÍÎÏÑÒÓÔÕÖØÙÚÛÜÝßŒœ
 70000035	Challenger
 70000036	Réflexes éclair
 70000037	Calme et serein
-70000038	Oeil de lynx
+70000038	Œil de lynx
 70000039	Instrument de précision
 70000040	Relier les points
 70000041	As du déblocage
@@ -2850,7 +2850,7 @@ letters	ÀÁÂÃÄÅÆÇÈÉÊËÌÍÎÏÑÒÓÔÕÖØÙÚÛÜÝßŒœ
 90000063	Finir cette chanson en portant
 90000064	l'accessoire
 90000065	« Clé de remontoir ».
-90000067	l'accessoire « Coeur ».
+90000067	l'accessoire « Cœur ».
 90000070	l'accessoire
 90000071	« Ailes mécaniques ».
 90000073	l'accessoire « Monocle ».
@@ -2859,7 +2859,7 @@ letters	ÀÁÂÃÄÅÆÇÈÉÊËÌÍÎÏÑÒÓÔÕÖØÙÚÛÜÝßŒœ
 90000079	l'accessoire
 90000080	« Nid d'oiseau ».
 90000082	l'accessoire
-90000083	« Cache-oeil blanc ».
+90000083	« Cache-œil blanc ».
 90000085	l'accessoire
 90000086	« Masque blanc ».
 90000088	l'accessoire
@@ -3123,7 +3123,7 @@ module.98.name	Magicienne
 module.99.name	Chaperon rouge
 module.100.name	Tenue décontractée
 module.101.name	Hatsune Miku (papillons)
-module.102.name	Chasseuse de coeurs
+module.102.name	Chasseuse de cœurs
 module.103.name	Dualité
 module.104.name	Robe blanche
 module.105.name	Robe rétro
@@ -3223,14 +3223,14 @@ cstm_item.13.name	Visière cybernétique
 cstm_item.14.name	Monocle
 cstm_item.15.name	Masque de sommeil
 cstm_item.16.name	Masque de sommeil (anime)
-cstm_item.17.name	Cache-oeil noir
-cstm_item.18.name	Cache-oeil vert
-cstm_item.19.name	Cache-oeil jaune
-cstm_item.20.name	Cache-oeil orange
-cstm_item.21.name	Cache-oeil rose
-cstm_item.22.name	Cache-oeil bleu
-cstm_item.23.name	Cache-oeil rouge
-cstm_item.24.name	Cache-oeil blanc
+cstm_item.17.name	Cache-œil noir
+cstm_item.18.name	Cache-œil vert
+cstm_item.19.name	Cache-œil jaune
+cstm_item.20.name	Cache-œil orange
+cstm_item.21.name	Cache-œil rose
+cstm_item.22.name	Cache-œil bleu
+cstm_item.23.name	Cache-œil rouge
+cstm_item.24.name	Cache-œil blanc
 cstm_item.25.name	Masque de bian lian bleu
 cstm_item.26.name	Masque de bian lian rouge
 cstm_item.27.name	Masque de papillon
@@ -3263,9 +3263,9 @@ cstm_item.53.name	Épi jaune L
 cstm_item.54.name	Épi rose
 cstm_item.55.name	Épi bleu
 cstm_item.56.name	Épi marron
-cstm_item.57.name	Noeud papillon doré
-cstm_item.58.name	Noeud papillon noir
-cstm_item.59.name	Noeud papillon rouge
+cstm_item.57.name	Nœud papillon doré
+cstm_item.58.name	Nœud papillon noir
+cstm_item.59.name	Nœud papillon rouge
 cstm_item.60.name	Ruban bleu
 cstm_item.61.name	Ruban jaune
 cstm_item.62.name	Ruban rose
@@ -3339,7 +3339,7 @@ cstm_item.129.name	!?
 cstm_item.130.name	Fureur
 cstm_item.131.name	Gouttes de sueur (droite)
 cstm_item.132.name	Gouttes de sueur (gauche)
-cstm_item.133.name	Coeur flottant
+cstm_item.133.name	Cœur flottant
 cstm_item.134.name	Nid d'oiseau
 cstm_item.135.name	Ailes de démon (tête)
 cstm_item.136.name	Chapeau festif rouge
@@ -3355,7 +3355,7 @@ cstm_item.145.name	Lumière de signalisation rouge
 cstm_item.146.name	Harmonica
 cstm_item.147.name	Col détachable
 cstm_item.148.name	Badge de débutant
-cstm_item.149.name	Coeur
+cstm_item.149.name	Cœur
 cstm_item.150.name	Médaille d'or
 cstm_item.151.name	Médaille d'argent
 cstm_item.152.name	Médaille de bronze
@@ -3365,7 +3365,7 @@ cstm_item.155.name	Bavette Len
 cstm_item.156.name	Bavette Luka
 cstm_item.157.name	Bavette Kaito
 cstm_item.158.name	Bavette Meiko
-cstm_item.159.name	Coeur brisé
+cstm_item.159.name	Cœur brisé
 cstm_item.160.name	Ailes mécaniques
 cstm_item.161.name	Gros bouton rouge
 cstm_item.162.name	Queue de chien
