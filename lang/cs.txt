@@ -689,7 +689,7 @@ letters	ÀÁÂÃÄÅÆÇÈÉÊËÌÍÎÏÑÒÓÔÕÖØÙÚÛÜÝßČčĎďĚěň
 3002001	Tento řádek určuje, kde postava\nstojí, jak vysoko a kam se dívá.
 3002002	Aby se postava pohnula, určete počáteční a\nkoncovou pozici. Když jsou stejné, zůstane stát.
 3002101	Vyberte ze seznamu animaci a postava\nse rozhýbe. Nastavíte rychlost i\nzačátek a zapnete či vypnete přechody.
-3002201	Tady nastavíte pozici a ostření kamery a pod\n"Nastavit" její dráhu. Kamera jede podle\nbodů v bloku. Blok může mít šest bodů.
+3002201	Tady nastavíte pozici a ostření kamery a pod\n"Nastavení" její dráhu. Kamera jede podle\nbodů v bloku. Blok může mít šest bodů.
 3002301	Dvojím stiskem uděláte dvojnotu. Podržte tlačítko\na stiskněte směr: dlouhá nota. Pravá páčka vloží\nnotu ☆, která může být taky dvojitá nebo v řetězu.
 3002302	"Pozice" určuje, kde nota je. Dráhu\nnastavíte tak, že zvolíte "Dráha" a\nstisknete : pak vyberete tu, která se hodí.
 3002401	V možnostech si Edit vyzkoušíte a uložíte.\nNajdete tam i spoustu dalších nastavení.

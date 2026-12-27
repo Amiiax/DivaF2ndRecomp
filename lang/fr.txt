@@ -439,7 +439,7 @@ letters	ÀÁÂÃÄÅÆÇÈÉÊËÌÍÎÏÑÒÓÔÕÖØÙÚÛÜÝßŒœ
 1000119	Sauvegarde trouvée :\nchoisissez la sauvegarde à importer.
 1000120	Temps de jeu （%d:%d:%d）
 1000121	La sauvegarde importée deviendra les données système %d.\nSi les données système %d existent, elles seront écrasées. \nEnregistrer la sauvegarde japonaise de \n« Hatsune Miku: Project DIVA F 2nd » à cet endroit ?
-1000122	La sauvegarde japonaise de \n« Hatsune Miku: Project DIVA F 2nd » est enregistrée.  \nChoisissez-la dans « LOAD GAME » sur \nl'écran titre pour commencer.
+1000122	La sauvegarde japonaise de \n« Hatsune Miku: Project DIVA F 2nd » est enregistrée.  \nChoisissez-la dans « CHARGER LA PARTIE » sur \nl'écran titre pour commencer.
 1000123	Annuler l'importation de la sauvegarde ?
 1100000	Une erreur de connexion s'est produite.
 1100001	La connexion a été perdue.
@@ -814,7 +814,7 @@ letters	ÀÁÂÃÄÅÆÇÈÉÊËÌÍÎÏÑÒÓÔÕÖØÙÚÛÜÝßŒœ
 3001102	Avec les playlists, composez vos propres petits albums.\nPour commencer, choisissez « Nouvelle playlist » : elle\ns'ajoutera à la liste de gauche.
 3001103	Appuyez sur  sur une playlist pour la « Modifier »,\nla « Renommer », la « Réorganiser » ou la\n« Supprimer ».
 3001104	« Modifier », puis « Ajouter » : votre playlist gagne une\nchanson. Au choix, un titre du jeu qui a son clip, ou un\nde vos MP3.
-3001105	Dans la liste de droite, vous pouvez « Réorganiser » ou\n« Supprimer » les morceaux. Quand « Espace utilisé »\natteint 100 %, c'est plein ! Et attention, cet espace\nest partagé entre toutes vos playlists.
+3001105	Dans la liste de droite, vous pouvez « Réorganiser » ou\n« Supprimer » les morceaux. Quand « Occupé »\natteint 100 %, c'est plein ! Et attention, cet espace\nest partagé entre toutes vos playlists.
 3001106	Votre playlist est prête ? Écoutez-la, dans l'ordre,\nau hasard ou en boucle. Mettez « Chambre » sur « ON »\npour qu'elle résonne aussi dans la DIVA Room.
 3001201	Envie de regarder un clip ?\nIl n'y a qu'à choisir !
 3001202	Réunissez vos clips préférés dans une playlist pour les\nregarder à volonté. Choisissez « Nouvelle playlist » :\nelle s'ajoutera à la liste de gauche.
@@ -828,7 +828,7 @@ letters	ÀÁÂÃÄÅÆÇÈÉÊËÌÍÎÏÑÒÓÔÕÖØÙÚÛÜÝßŒœ
 3001304	Et si vous montriez vos propres images ? Choisissez-les\nparmi celles de votre console.
 3001305	Il faut des images JPEG ou PNG de 256x256 à 1920x1080,\nde 10 Mo au maximum. Les JPEG progressifs et les PNG\nentrelacés ne passent pas, désolé !
 3001401	Prêt à créer votre propre Edit ? Imaginez le clip,\npuis placez les touches et les étoiles ☆ à jouer.
-3001402	Commençons par le commencement : choisissez « Nouvelles\ndonnées », puis le mode simple (idéal pour débuter !) ou\nle mode normal (pour les habitués).
+3001402	Commençons par le commencement : choisissez\n« Nouvel Edit », puis le mode simple (pour débuter) ou\nle mode normal (pour les habitués).
 3001403	Côté musique, prenez une chanson du jeu ou un MP3 de\nvotre console. Passez de l'onglet Vidéo à l'onglet MP3\npour trouver votre bonheur.
 3001404	Réglez ensuite le BPM et la mesure. Avec une chanson du\njeu, il n'y a rien à toucher. Avec un MP3, en revanche,\nc'est à vous de jouer.
 3001405	Il faut maintenant un décor pour votre clip. Pas de\nstress : BPM, mesure, modules et décor se changent\naussi en cours de route.
@@ -856,7 +856,7 @@ letters	ÀÁÂÃÄÅÆÇÈÉÊËÌÍÎÏÑÒÓÔÕÖØÙÚÛÜÝßŒœ
 3001704	Une fois à l'aise, choisissez dans les options d'édition\nles lignes à afficher.\nEt maintenant, épatez-nous avec votre clip !
 3001801	Mikudayo est un cas à part : impossible de changer ses\naccessoires ou de lui mettre quelque chose en main.\nPour passer à un autre module, faites votre choix dans\nle menu Personnaliser.
 3001901	Affichez ou cachez ici les accessoires des personnages :\nchapeaux, lunettes et compagnie. Il y en a pour la tête,\nle visage, la face et le dos.
-3001902	Choisissez la tenue dans « Personnaliser », dans les\n« Options d'édition ». Elle n'apparaît dans l'aperçu\nqu'une fois réglée sur la ligne de personnalisation.
+3001902	Choisissez la tenue dans « Personnaliser », dans les\n« Options de l'éditeur ». Elle n'apparaît dans l'aperçu\nqu'une fois réglée sur la ligne de personnalisation.
 3002001	Cette ligne place le personnage : où il est, à quelle\nhauteur et de quel côté il regarde.
 3002002	Pour déplacer un personnage, donnez-lui un point de\ndépart et un point d'arrivée. S'ils sont identiques, il\nne bougera pas.
 3002101	Choisissez une animation dans la liste et le personnage\ns'anime ! Réglez aussi sa vitesse, le moment où elle\ncommence et l'enchaînement avec la suivante.

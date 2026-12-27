@@ -689,7 +689,7 @@ letters	ÀÁÂÃÄÅÆÇÈÉÊËÌÍÎÏÑÒÓÔÕÖØÙÚÛÜÝß
 3002001	Denne linje bestemmer, hvor figuren står,\nhvor højt oppe og hvilken vej den kigger.
 3002002	Angiv en start- og en slutposition for at flytte\nfiguren. Hvis de er ens, bliver figuren stående.
 3002101	Vælg en animation på listen for at bevæge\nfiguren. Du kan indstille hastighed og\nstartpunkt og slå overgange til eller fra.
-3002201	Her indstiller du kameraets position og fokus, og\nunder "Indstil" dets bane. Kameraet følger\npunkterne i blokken. En blok kan have seks punkter.
+3002201	Her indstiller du kameraets position og fokus, og\nunder "Indstillinger" dets bane. Kameraet følger\npunkterne i blokken. En blok kan have seks punkter.
 3002301	Tryk to gange på en knap for en dobbeltnode. Hold den, og\ntryk en retning for en lang node. Højre pind indsætter en\n☆-node, som også kan være dobbelt eller kædet.
 3002302	"Position" bestemmer, hvor noden er. For at\nindstille dens bane vælger du "Bane" og\ntrykker på : så kan du vælge en, der passer.
 3002401	I indstillingerne kan du prøvespille og gemme\ndin Edit. Der er også mange andre indstillinger.

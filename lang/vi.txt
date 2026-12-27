@@ -689,7 +689,7 @@ letters	ÀÁÂÃÄÅÆÇÈÉÊËÌÍÎÏÑÒÓÔÕÖØÙÚÛÜÝßĂăĐđĩũơ
 3002001	Hàng này định chỗ đứng, độ cao\nvà hướng nhìn của nhân vật.
 3002002	Muốn nhân vật di chuyển, hãy đặt vị trí đầu và vị\ntrí cuối. Nếu giống nhau thì nhân vật đứng yên.
 3002101	Chọn một động tác trong danh sách là nhân vật cử động.\nBạn chỉnh được tốc độ, điểm đầu và bật tắt chuyển tiếp.
-3002201	Ở đây bạn chỉnh vị trí và tiêu điểm của camera,\ncòn đường đi thì ở "Chỉnh". Camera chạy theo các\nđiểm trong khối. Mỗi khối có tối đa sáu điểm.
+3002201	Ở đây bạn chỉnh vị trí và tiêu điểm của camera,\ncòn đường đi thì ở "Cài đặt". Camera chạy theo các\nđiểm trong khối. Mỗi khối có tối đa sáu điểm.
 3002301	Bấm một nút hai lần để có nốt đôi. Giữ nút rồi\nbấm một hướng để có nốt giữ. Cần phải để chèn\nnốt ☆, nốt này cũng có thể là đôi hoặc chuỗi.
 3002302	"Vị trí" định chỗ của nốt. Muốn chỉnh đường bay, chọn\n"Đường bay" rồi bấm : sau đó chọn đường nào hợp.
 3002401	Trong tùy chọn, bạn chơi thử và lưu được\nEdit. Ở đó còn cả đống cài đặt khác nữa.

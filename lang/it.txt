@@ -1576,7 +1576,7 @@ letters	ÀÁÂÃÄÅÆÇÈÉÊËÌÍÎÏÑÒÓÔÕÖØÙÚÛÜÝß
 70030040	 
 70030052	 
 70030070	
-1000110	I dati di sistema sono stati eliminati. Il salvataggio\nautomatico è disattivato. Per riattivarlo, salva da\n"Salva" nel menu "Other".
+1000110	I dati di sistema sono stati eliminati. Il salvataggio\nautomatico è disattivato. Per riattivarlo, salva da\n"Salva" nel menu "Altro".
 1000112	Salvataggio non riuscito. Impossibile creare i tre\nspazi per i dati di sistema.
 1000114	Brano non trovato. È stato tolto dall'elenco.
 1000118	Nessun salvataggio trovato.
@@ -1726,7 +1726,7 @@ letters	ÀÁÂÃÄÅÆÇÈÉÊËÌÍÎÏÑÒÓÔÕÖØÙÚÛÜÝß
 3001102	Con le playlist crei i tuoi album personali. Scegli "Crea\nnuova playlist" per aggiungerne una a sinistra.
 3001103	Scegli una playlist e premi  per aprire il menu:\nmodificare, rinominare, riordinare o eliminare.
 3001104	Modifica la playlist e scegli "Aggiungi" per inserire una\ncanzone: una del gioco con il video, o un tuo MP3.
-3001105	Nell'elenco a destra puoi riordinare o eliminare i brani.\nQuando "Spazio usato" arriva al 100% non ce ne stanno\naltri. Lo spazio è comune a tutte le playlist.
+3001105	Nell'elenco a destra puoi riordinare o eliminare i brani.\nQuando "Occupato" arriva al 100% non ce ne stanno\naltri. Lo spazio è comune a tutte le playlist.
 3001106	Aggiungi brani e ascolta la tua playlist! Puoi ripeterla\no mescolarla. Con "Stanza" su "ON" suonerà nella DIVA\nRoom.
 3001201	Vuoi guardare un video? Scegline uno!
 3001202	Puoi fare una playlist con i tuoi video preferiti. Scegli\n"Crea nuova playlist" per aggiungerne una a sinistra.

@@ -689,7 +689,7 @@ letters	ÀÁÂÃÄÅÆÇÈÉÊËÌÍÎÏÑÒÓÔÕÖØÙÚÛÜÝßĞğİıŞş
 3002001	Bu satır karakterin nerede, ne yükseklikte\ndurduğunu ve nereye baktığını belirler.
 3002002	Karakterin hareket etmesi için bir başlangıç ve\nbir bitiş konumu ver. İkisi aynıysa yerinde durur.
 3002101	Listeden bir animasyon seç, karakter canlansın. Hızı ve\nbaşlangıcı ayarlayabilir, geçişleri açıp kapatabilirsin.
-3002201	Kameranın yerini ve odağını burada, yolunu\n"Ayarla"da belirlersin. Kamera bloktaki\nnoktaları izler. Bir blokta altı nokta olabilir.
+3002201	Kameranın yerini ve odağını burada, yolunu\n"Ayarlar"da belirlersin. Kamera bloktaki\nnoktaları izler. Bir blokta altı nokta olabilir.
 3002301	Bir tuşa iki kez basınca çift nota olur. Tuşu basılı\ntutup bir yöne basınca uzun nota olur. Sağ çubuk ☆\nnotası ekler; o da çift veya zincir olabilir.
 3002302	Notanın yerini "Konum" belirler. Yolu için "Yol"u\nseç ve  tuşuna bas: sonra uygun olanı seçersin.
 3002401	Ayarlarda Editini deneyip kaydedebilirsin.\nOrada daha bir sürü ayar var.

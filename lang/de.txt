@@ -371,7 +371,7 @@ letters	ÀÁÂÃÄÅÆÇÈÉÊËÌÍÎÏÑÒÓÔÕÖØÙÚÛÜÝß
 1000076	Diesen Titel hast du noch nicht freigeschaltet.
 1000077	Dieses Profil ist gesperrt und nicht löschbar.
 1000078	Dieses Profil löschen?
-1000081	Bei manchen Fernsehern muss die\nBildgröße angepasst werden.\nDer rote Rahmen muss ganz sichtbar sein.\nAuch im Menü "Sonstiges" einstellbar.
+1000081	Bei manchen Fernsehern muss die\nBildgröße angepasst werden.\nDer rote Rahmen muss ganz sichtbar sein.\nAuch im Menü "Andere" einstellbar.
 1000082	Freischaltbares ansehen?
 1000085	Neuer Song verfügbar:\n"%s".
 1000086	Du kannst jetzt das Tutorial "%s" spielen.
@@ -1576,7 +1576,7 @@ letters	ÀÁÂÃÄÅÆÇÈÉÊËÌÍÎÏÑÒÓÔÕÖØÙÚÛÜÝß
 70030040	 
 70030052	
 70030070	 
-1000110	Die Systemdaten wurden gelöscht. Automatisches\nSpeichern ist aus. Um es wieder einzuschalten,\nspeichere unter "Speichern" im Menü "Other".
+1000110	Die Systemdaten wurden gelöscht. Automatisches\nSpeichern ist aus. Um es wieder einzuschalten,\nspeichere unter "Speichern" im Menü "Andere".
 1000112	Speichern fehlgeschlagen. Die drei Plätze für\nSystemdaten konnten nicht angelegt werden.
 1000114	Titel nicht gefunden. Er wurde aus der Liste entfernt.
 1000118	Keine Speicherdaten gefunden.

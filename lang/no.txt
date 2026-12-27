@@ -689,7 +689,7 @@ letters	ÀÁÂÃÄÅÆÇÈÉÊËÌÍÎÏÑÒÓÔÕÖØÙÚÛÜÝß
 3002001	Denne linjen bestemmer hvor figuren står,\nhvor høyt oppe og hvilken vei den ser.
 3002002	Angi en start- og en sluttposisjon for å flytte\nfiguren. Hvis de er like, blir figuren stående.
 3002101	Velg en animasjon i listen for å bevege\nfiguren. Du kan stille inn hastighet og\nstartpunkt og slå overganger av eller på.
-3002201	Her stiller du inn kameraets posisjon og fokus,\nog under "Still inn" banen. Kameraet følger\npunktene i blokken. En blokk kan ha seks punkter.
+3002201	Her stiller du inn kameraets posisjon og fokus,\nog under "Innstillinger" banen. Kameraet følger\npunktene i blokken. En blokk kan ha seks punkter.
 3002301	Trykk to ganger på en knapp for en dobbeltnote. Hold den\nog trykk en retning for en lang note. Høyre spak setter\ninn en ☆-note, som også kan være dobbel eller lenket.
 3002302	"Posisjon" bestemmer hvor noten er. For å\nstille inn banen velger du "Bane" og trykker\npå : da kan du velge en som passer.
 3002401	I innstillingene kan du prøvespille og lagre Editen\ndin. Der er det mange andre innstillinger også.

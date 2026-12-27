@@ -689,7 +689,7 @@ letters	ĄąĆćĘęŁłńōŚśŹźŻż
 3002001	Ta linia ustala, gdzie stoi postać, na\njakiej wysokości i w którą stronę patrzy.
 3002002	Aby postać się przesunęła, ustaw pozycję początkową i\nkońcową. Jeśli są takie same, postać zostanie na miejscu.
 3002101	Wybierz animację z listy, aby postać się\nruszała. Możesz ustawić szybkość, punkt\npoczątkowy oraz włączyć lub wyłączyć przejścia.
-3002201	Tu ustawisz pozycję i punkt ostrości kamery, a w\n"Ustaw" jej tor. Kamera porusza się według punktów\nw bloku. W jednym bloku może być sześć punktów.
+3002201	Tu ustawisz pozycję i punkt ostrości kamery, a w\n"Ustawienia" jej tor. Kamera porusza się według punktów\nw bloku. W jednym bloku może być sześć punktów.
 3002301	Naciśnij przycisk dwa razy, a powstanie\npodwójna nuta. Przytrzymaj go i naciśnij\nkierunek: długa nuta. Prawa gałka wstawia nutę\n☆. Ona też może być podwójna lub w łańcuchu.
 3002302	"Pozycja" ustala miejsce nuty. Aby\nustawić jej tor, wybierz "Tor" i naciśnij\n: możesz wtedy wybrać odpowiedni.
 3002401	W opcjach edycji zagrasz na próbę i zapiszesz\nEdit. Jest tam też wiele innych ustawień.

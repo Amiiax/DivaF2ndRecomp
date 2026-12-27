@@ -689,7 +689,7 @@ letters	ÀÁÂÃÄÅÆÇÈÉÊËÌÍÎÏÑÒÓÔÕÖØÙÚÛÜÝß
 3002001	Den här raden bestämmer var figuren står,\nhur högt upp och åt vilket håll den tittar.
 3002002	Ange start- och slutposition för att flytta\nfiguren. Om de är likadana står figuren still.
 3002101	Välj en animation i listan för att röra\nfiguren. Du kan ställa in hastighet och\nstartpunkt och slå på eller av övergångar.
-3002201	Här ställer du in kamerans plats och fokus, och\nunder "Ställ in" dess bana. Kameran följer\npunkterna i blocket. Ett block kan ha sex punkter.
+3002201	Här ställer du in kamerans plats och fokus, och\nunder "Inställningar" dess bana. Kameran följer\npunkterna i blocket. Ett block kan ha sex punkter.
 3002301	Tryck två gånger på en knapp för en dubbelnot. Håll den\noch tryck en riktning för en lång not. Höger spak sätter\nin en ☆-not, som också kan vara dubbel eller länkad.
 3002302	"Läge" bestämmer var noten är. För att\nställa in dess bana väljer du "Bana" och\ntrycker på : då kan du välja en som passar.
 3002401	I alternativen kan du provspela och spara din\nEdit. Där finns många andra inställningar också.

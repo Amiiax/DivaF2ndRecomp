@@ -1576,7 +1576,7 @@ letters	ÀÁÂÃÄÅÆÇÈÉÊËÌÍÎÏÑÒÓÔÕÖØÙÚÛÜÝß
 70030040	 
 70030052	 
 70030070	 
-1000110	Los datos del sistema se han borrado. El autoguardado\nestá desactivado. Para volver a activarlo, guarda en\n"Guardar", dentro del menú "Other".
+1000110	Los datos del sistema se han borrado. El autoguardado\nestá desactivado. Para volver a activarlo, guarda en\n"Guardar", dentro del menú "Otros".
 1000112	Error al guardar. No se han podido crear los tres\nespacios de datos del sistema.
 1000114	No se ha encontrado la pista. Se ha quitado de la lista.
 1000118	No hay datos guardados.
@@ -1726,7 +1726,7 @@ letters	ÀÁÂÃÄÅÆÇÈÉÊËÌÍÎÏÑÒÓÔÕÖØÙÚÛÜÝß
 3001102	Con las listas puedes hacer tus propios álbumes. Elige\n"Crear lista nueva" para añadir una a la izquierda.
 3001103	Elige una lista y pulsa  para abrir el menú: editar,\ncambiar el nombre, ordenar o borrar.
 3001104	Edita la lista y elige "Añadir" para poner una canción:\ncualquiera del juego con vídeo, o un MP3 tuyo.
-3001105	En la lista de la derecha puedes ordenar o borrar pistas.\nCuando "Espacio usado" llegue al 100% no cabrán más. Este\nespacio es común a todas las listas.
+3001105	En la lista de la derecha puedes ordenar o borrar pistas.\nCuando "Ocupado" llegue al 100% no cabrán más. Este\nespacio es común a todas las listas.
 3001106	¡Añade pistas y escucha tu lista! Puedes repetirla o\nponerla en orden aleatorio. Con "Sala" en "ON" sonará en\nla DIVA Room.
 3001201	¿Quieres ver un vídeo? ¡Elige uno!
 3001202	Puedes hacer listas con tus vídeos favoritos. Elige\n"Crear lista nueva" para añadir una a la izquierda.

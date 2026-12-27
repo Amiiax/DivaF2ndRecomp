@@ -688,7 +688,7 @@ name	Nederlands
 3002001	Op deze lijn bepaal je waar het personage staat, op\nwelke hoogte en in welke richting het\nkijkt.
 3002002	Laat een personage bewegen met een begin- en een\neindpositie. Zijn die gelijk, dan blijft het\ngewoon staan.
 3002101	Kies een animatie uit de lijst om het personage te laten\nbewegen. Je stelt de snelheid in, het beginpunt en of er\novergangen\nzijn.
-3002201	Hier stel je de positie en de focus van de camera in,\nen via "Instellen" haar baan. Met punten in het blok\nbeweegt de camera. Er passen zes punten\nin een blok.
+3002201	Hier stel je de positie en de focus van de camera in,\nen via "Instellingen" haar baan. Met punten in het blok\nbeweegt de camera. Er passen zes punten\nin een blok.
 3002301	Druk twee keer op dezelfde knop voor een dubbele noot.\nHoud hem vast en druk op een richting voor een lange\nnoot. De rechter stick geeft een ☆-noot. Dubbel en als\nketen kan ook.
 3002302	Met "Positie" bepaal je waar een noot staat. Voor de baan\nvan een noot kies je "Baan" en druk je op  om de baan\nte kiezen.
 3002401	In de bewerkopties test je je Edit en sla je hem op.\nEr zijn nog veel meer instellingen om uit te\nproberen.

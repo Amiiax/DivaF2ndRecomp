@@ -623,7 +623,7 @@ letters	ÀÁÂÃÄÅÆÇÈÉÊËÌÍÎÏÑÒÓÔÕÖØÙÚÛÜÝß
 3000204	Quan desbloqueges un objecte, veus les\ncondicions dels de dalt i de baix. Compleix-les\ni podràs comprar l'objecte a la botiga!
 3000301	Al menú d'Edits pots jugar tots els que hagis baixat o\ncreat. Els que no necessitis, esborra'ls a l'Edit Mode.
 3000302	Marca un Edit amb un cor i serà un dels\nteus preferits! Tria'n un i prem .
-3000303	La pestanya "Preferits" només\nmostra les cançons que has marcat.
+3000303	La pestanya "Preferides" només\nmostra les cançons que has marcat.
 3000401	Aquí pots canviar els mòduls dels\npersonatges i l'skin del joc de ritme. Passa\ntambé per la botiga: hi ha un munt de roba!
 3000402	Cada personatge té el seu mòdul, i al menú de papers\nels pots intercanviar. Un cop desbloquejats, també\npots fer servir els mòduls recomanats per a la cançó!
 3000403	En algunes cançons hi ha convidats. Quan compleixis\nles condicions, també els podràs canviar el mòdul.
@@ -689,7 +689,7 @@ letters	ÀÁÂÃÄÅÆÇÈÉÊËÌÍÎÏÑÒÓÔÕÖØÙÚÛÜÝß
 3002001	Aquesta línia decideix on és el\npersonatge, a quina alçada i cap on mira.
 3002002	Perquè el personatge es mogui, marca una posició inicial\ni una de final. Si són iguals, es quedarà quiet.
 3002101	Tria una animació de la llista perquè el personatge\nes mogui. Pots ajustar la velocitat i el punt\ninicial, i activar o treure les transicions.
-3002201	Aquí ajustes la posició i el focus de la càmera i,\na "Ajusta", la trajectòria. La càmera segueix els\npunts del bloc. Cada bloc pot tenir sis punts.
+3002201	Aquí ajustes la posició i el focus de la càmera i,\na "Ajustos", la trajectòria. La càmera segueix els\npunts del bloc. Cada bloc pot tenir sis punts.
 3002301	Prem un botó dos cops per fer una nota doble.\nMantén-lo i prem una direcció per fer-ne una\nde llarga. La palanca dreta posa una nota ☆,\nque també pot ser doble o enllaçada.
 3002302	"Posició" decideix on és la nota. Per\najustar-ne la trajectòria, tria "Trajectòria"\ni prem : podràs escollir la que vagi millor.
 3002401	A les opcions pots provar i desar l'Edit.\nTambé hi trobaràs molts altres ajustos.

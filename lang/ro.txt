@@ -689,7 +689,7 @@ letters	ÀÁÂÃÄÅÆÇÈÉÊËÌÍÎÏÑÒÓÔÕÖØÙÚÛÜÝßĂăōȘșȚț
 3002001	Acest rând stabilește unde stă personajul,\nla ce înălțime și încotro privește.
 3002002	Ca personajul să se miște, alege o poziție de început\nși una de sfârșit. Dacă sunt la fel, stă pe loc.
 3002101	Alege o animație din listă și personajul\nprinde viață. Poți regla viteza și începutul\nși poți porni sau opri tranzițiile.
-3002201	Aici reglezi poziția și focalizarea camerei, iar\nla "Reglează", traseul ei. Camera urmează punctele\ndin bloc. Un bloc poate avea șase puncte.
+3002201	Aici reglezi poziția și focalizarea camerei, iar\nla "Setări", traseul ei. Camera urmează punctele\ndin bloc. Un bloc poate avea șase puncte.
 3002301	Apasă un buton de două ori pentru o notă\ndublă. Ține-l apăsat și apasă o direcție\npentru o notă lungă. Stickul drept pune o notă\n☆, care poate fi și ea dublă sau în lanț.
 3002302	"Poziție" stabilește unde e nota. Pentru traseu, alege\n"Traseu" și apasă : apoi îl alegi pe cel potrivit.
 3002401	Din opțiuni îți poți proba și salva Editul.\nMai sunt acolo o mulțime de alte setări.

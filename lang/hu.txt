@@ -689,7 +689,7 @@ letters	ÀÁÂÃÄÅÆÇÈÉÊËÌÍÎÏÑÒÓÔÕÖØÙÚÛÜÝßŐőŰű
 3002001	Ez a sor adja meg, hol áll a karakter,\nmilyen magasan van, és merre néz.
 3002002	Ha azt akarod, hogy a karakter mozogjon, adj meg kezdő-\nés véghelyzetet! Ha a kettő ugyanaz, egy helyben marad.
 3002101	Válassz animációt a listából, és a karakter\nmegmozdul. Állítható a sebesség és a\nkezdőpont, az átmenetek ki-be kapcsolhatók.
-3002201	Itt állítod be a kamera helyét és fókuszát, a\n"Beállítás" pontban pedig a pályáját. A kamera a\nblokk pontjait követi. Egy blokkban hat pont lehet.
+3002201	Itt állítod be a kamera helyét és fókuszát, a\n"Beállítások" pontban pedig a pályáját. A kamera a\nblokk pontjait követi. Egy blokkban hat pont lehet.
 3002301	Nyomj meg egy gombot kétszer: dupla hang. Tartsd\nnyomva, és nyomj egy irányt: hosszú hang. A jobb kar ☆\nhangot szúr be, amely szintén lehet dupla vagy lánc.
 3002302	A "Hely" adja meg, hol van a hang. A\npályájához válaszd a "Pálya" pontot, és nyomd\nmeg: . Ezután kiválaszthatod a megfelelőt.
 3002401	Az opciókban kipróbálhatod és elmentheted az\nEditet. Rengeteg más beállítás is van ott.

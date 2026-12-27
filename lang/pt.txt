@@ -1576,7 +1576,7 @@ letters	ÀÁÂÃÄÅÆÇÈÉÊËÌÍÎÏÑÒÓÔÕÖØÙÚÛÜÝß
 70030040	 
 70030052	 
 70030070	
-1000110	Os dados do sistema foram apagados. O salvamento\nautomático está desligado. Para ligá-lo de novo, salve\nem "Salvar", no menu "Other".
+1000110	Os dados do sistema foram apagados. O salvamento\nautomático está desligado. Para ligá-lo de novo, salve\nem "Salvar", no menu "Outros".
 1000112	Falha ao salvar. Não foi possível criar os três\nespaços de dados do sistema.
 1000114	Faixa não encontrada. Ela foi removida da lista.
 1000118	Nenhum dado salvo encontrado.
@@ -1726,7 +1726,7 @@ letters	ÀÁÂÃÄÅÆÇÈÉÊËÌÍÎÏÑÒÓÔÕÖØÙÚÛÜÝß
 3001102	Com as playlists você monta seus próprios álbuns. Escolha\n"Criar nova playlist" para adicionar uma à esquerda.
 3001103	Escolha uma playlist e aperte  para abrir o menu:\neditar, renomear, reordenar ou apagar.
 3001104	Edite a playlist e escolha "Adicionar" para pôr uma\nmúsica: qualquer uma do jogo com vídeo, ou um MP3 seu.
-3001105	Na lista da direita você pode reordenar ou apagar faixas.\nQuando "Espaço usado" chegar a 100%, não cabe mais nada.\nO espaço vale para todas as playlists juntas.
+3001105	Na lista da direita você pode reordenar ou apagar faixas.\nQuando "Ocupado" chegar a 100%, não cabe mais nada.\nO espaço vale para todas as playlists juntas.
 3001106	Adicione faixas e ouça sua playlist! Dá para repetir ou\nembaralhar. Com "Quarto" em "ON", ela toca na DIVA Room.
 3001201	Quer ver um vídeo? Escolha um!
 3001202	Você pode fazer uma playlist com seus vídeos favoritos.\nEscolha "Criar nova playlist" para adicionar uma à\nesquerda.

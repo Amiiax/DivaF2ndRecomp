@@ -689,7 +689,7 @@ letters	ÀÁÂÃÄÅÆÇÈÉÊËÌÍÎÏÑÒÓÔÕÖØÙÚÛÜÝß
 3002001	Tämä rivi määrää, missä hahmo seisoo, millä\nkorkeudella ja mihin suuntaan hän katsoo.
 3002002	Hahmo liikkuu, kun asetat alku- ja loppupaikan.\nJos ne ovat samat, hahmo pysyy paikallaan.
 3002101	Valitse luettelosta animaatio, niin hahmo alkaa\nliikkua. Voit säätää nopeutta ja alkukohtaa ja\nlaittaa siirtymät päälle tai pois.
-3002201	Täällä asetat kameran paikan ja tarkennuksen, ja\nkohdassa "Säädä" sen radan. Kamera kulkee lohkon\npisteiden mukaan. Lohkossa voi olla kuusi pistettä.
+3002201	Täällä asetat kameran paikan ja tarkennuksen, ja\nkohdassa "Asetukset" sen radan. Kamera kulkee lohkon\npisteiden mukaan. Lohkossa voi olla kuusi pistettä.
 3002301	Kaksi painallusta tekee tuplanuotin. Pidä nappi pohjassa\nja paina suuntaa, niin saat pitkän nuotin. Oikea sauva\nlisää ☆-nuotin, joka voi olla myös tupla tai ketju.
 3002302	"Paikka" määrää nuotin sijainnin. Rata\nsäädetään valitsemalla "Rata" ja\npainamalla : sitten voit valita sopivan.
 3002401	Asetuksista voit koepelata ja tallentaa\nEditin. Siellä on paljon muutakin säädettävää.

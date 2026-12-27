@@ -688,7 +688,7 @@ name	Bahasa Indonesia
 3002001	Baris ini menentukan di mana karakter berdiri,\nseberapa tinggi, dan menghadap ke mana.
 3002002	Supaya karakter berpindah, tentukan posisi awal\ndan akhir. Kalau sama, karakter diam di tempat.
 3002101	Pilih animasi dari daftar supaya karakter\nbergerak. Kecepatan dan titik awal bisa diatur,\ntransisi bisa dinyalakan atau dimatikan.
-3002201	Di sini kamu mengatur posisi dan fokus kamera, dan\ndi "Atur" lintasannya. Kamera bergerak mengikuti\ntitik dalam blok. Satu blok bisa berisi enam titik.
+3002201	Di sini kamu mengatur posisi dan fokus kamera, dan\ndi "Pengaturan" lintasannya. Kamera bergerak mengikuti\ntitik dalam blok. Satu blok bisa berisi enam titik.
 3002301	Tekan tombol dua kali untuk not ganda. Tahan lalu\ntekan arah untuk not panjang. Stik kanan memasukkan\nnot ☆, yang juga bisa ganda atau rantai.
 3002302	"Posisi" menentukan letak not. Untuk\nmengatur lintasannya, pilih "Lintasan"\ndan tekan : lalu pilih yang cocok.
 3002401	Di opsi kamu bisa main coba dan menyimpan\nEdit. Masih banyak pengaturan lain di sana.
