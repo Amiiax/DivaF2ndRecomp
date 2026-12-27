@@ -107,7 +107,7 @@ if ($Native) {
     Pop-Location
     Add-Folder 'shadercache' -Copy -Skip 'pipelines\.bin$'     # that one belongs to this PC's graphics driver
 }
-if ($Native -and -not (Test-Path "$Root\shaders")) {           # the Linux version prepares them at its first start
+if ($Native -and -not (Test-Path "$Root\shaders")) {           # the Linux version prepares them during its first start
     Invoke-Tool python @("$PSScriptRoot\extract_shaders.py", "$Root\game\PS3_GAME\USRDIR\rom\shader_ps3.farc", "$Out\shaders")
 } else { Add-Folder 'shaders' }
 
@@ -174,7 +174,8 @@ Hatsune Miku: Project DIVA F 2nd on the Steam Deck (Linux version, experimental)
 2. In Desktop Mode, open a terminal in the folder and run:  bash install-shortcut.sh
 3. Start it from Steam, or with ./DivaF2nd.sh. No Proton: if Steam forces it for
    every game, turn it off in this game's Properties, Compatibility.
-4. The first start is longer (a minute or two): the game prepares its shaders.
+4. During the first minute or two the game prepares its shaders: a song started
+   right away may stutter, once.
 
 F1 on a keyboard, or Select on the controller, opens the options.
 If it does not start, look at run.log in this folder. A PC needs SDL2 and Pango

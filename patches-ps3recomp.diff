@@ -8340,10 +8340,10 @@ index d138a60e..ece16b41 100644
  #else
  
 diff --git a/libs/video/rsx_shader_spirv.cpp b/libs/video/rsx_shader_spirv.cpp
-index 4aa4a176..93abe7e7 100644
+index 4aa4a176..b50b1172 100644
 --- a/libs/video/rsx_shader_spirv.cpp
 +++ b/libs/video/rsx_shader_spirv.cpp
-@@ -37,6 +37,12 @@
+@@ -37,12 +37,26 @@
  #include <glslang/Public/ResourceLimits.h>
  #include <glslang/SPIRV/GlslangToSpv.h>
  
@@ -8356,7 +8356,85 @@ index 4aa4a176..93abe7e7 100644
  #include <mutex>
  #include <string>
  #include <thread>
-@@ -282,6 +288,85 @@ extern "C" void rsx_hlsl_to_spirv_cache_stats(RsxSpirvCacheStats* out)
+ #include <unordered_map>
+ #include <vector>
+ 
++#if defined(_WIN32)
++#define WIN32_LEAN_AND_MEAN
++#define NOMINMAX
++#include <windows.h>
++#elif defined(__linux__)
++#include <sys/resource.h>
++#endif
++
+ namespace {
+ 
+ void put_log(char* log, u32 log_size, const char* what, const char* detail)
+@@ -224,6 +238,63 @@ void cache_store(const std::string& path, const std::string& key,
+     if (!ok || rename(tmp.c_str(), path.c_str()) != 0) remove(tmp.c_str());
+ }
+ 
++/* The translations of rsx_spirv_prepare_shaders. The last thread out ends the
++ * work; in the background, all of them end before the process does. */
++struct Preparation {
++    std::vector<std::string> keys;                 /* stage, then the HLSL: what the draw engine asks for */
++    std::string out, mark;
++    int unread = 0;
++    std::atomic<size_t> next{0};
++    std::atomic<int> failed{0}, had{0}, inside{1};  /* 1: the one that starts the threads */
++    std::atomic<bool> stop{false};
++    std::vector<std::thread> threads;
++    std::chrono::steady_clock::time_point t0;
++
++    void work()
++    {
++        for (size_t i; !stop && (i = next++) < keys.size(); ) {
++            const std::string path = cache_path(out, keys[i]);
++            std::vector<unsigned int> spirv;
++            if (cache_load(path, keys[i], spirv)) { had++; continue; }
++            char log[256];
++            if (translate(keys[i].c_str() + 1, keys[i][0] - '0', spirv, log, sizeof log)) failed++;
++            else cache_store(path, keys[i], spirv);
++        }
++    }
++    void leave()
++    {
++        if (--inside || stop) return;
++        fprintf(stderr, "[SPIRV] %zu programs, %d already there, %d failed, %d not decompiled, %.1f s (%zu threads)\n",
++                keys.size(), had.load(), failed.load(), unread,
++                std::chrono::duration<double>(std::chrono::steady_clock::now() - t0).count(), threads.size());
++        if (FILE* m = fopen(mark.c_str(), "wb")) fclose(m);
++        std::vector<std::string>().swap(keys);
++    }
++    void start(unsigned n, bool background)
++    {
++        t0 = std::chrono::steady_clock::now();
++        while (threads.size() < n) {
++            inside++;
++            try {
++                threads.emplace_back([this, background] {
++                    if (background) {              /* the game first */
++#if defined(_WIN32)
++                        SetThreadPriority(GetCurrentThread(), THREAD_PRIORITY_IDLE);
++#elif defined(__linux__)
++                        setpriority(PRIO_PROCESS, 0, 19);   /* this thread's, on Linux */
++#endif
++                    }
++                    work(); leave();
++                });
++            } catch (const std::system_error&) { inside--; break; }
++        }
++        if (threads.empty()) work();
++        leave();
++    }
++    void join() { for (std::thread& t : threads) t.join(); threads.clear(); }
++    ~Preparation() { stop = true; join(); }
++};
++
+ } // namespace
+ 
+ extern "C" int rsx_hlsl_to_spirv_available(void) { return 1; }
+@@ -282,6 +353,68 @@ extern "C" void rsx_hlsl_to_spirv_cache_stats(RsxSpirvCacheStats* out)
      if (out) *out = c.stats;
  }
  
@@ -8374,7 +8452,10 @@ index 4aa4a176..93abe7e7 100644
 +    std::error_code ec;
 +    if (once && fs::exists(out + mark, ec)) return 0;
 +
-+    std::vector<std::string> keys;                 /* stage, then the HLSL: what the draw engine asks for */
++    static Preparation p;                          /* after cache(): gone before it */
++    if (!p.threads.empty()) return 0;              /* already at it */
++    std::vector<std::string>& keys = p.keys;
++    keys.clear();
 +    std::vector<char> hlsl(RSX_FP_HLSL_BUFFER_SIZE);
 +    int unread = 0;
 +    for (fs::directory_iterator it(dir, ec), end; !ec && it != end; it.increment(ec)) {
@@ -8410,39 +8491,19 @@ index 4aa4a176..93abe7e7 100644
 +        }
 +    }
 +    if (keys.empty()) { if (!once) fprintf(stderr, "[SPIRV] no shader in %s\n", dir); return -1; }
-+
-+    const auto t0 = std::chrono::steady_clock::now();
-+    std::atomic<size_t> next{0};
-+    std::atomic<int> failed{0}, had{0};
-+    auto work = [&] {
-+        for (size_t i; (i = next++) < keys.size(); ) {
-+            const std::string path = cache_path(out, keys[i]);
-+            std::vector<unsigned int> spirv;
-+            if (cache_load(path, keys[i], spirv)) { had++; continue; }
-+            char log[256];
-+            if (translate(keys[i].c_str() + 1, keys[i][0] - '0', spirv, log, sizeof log)) failed++;
-+            else cache_store(path, keys[i], spirv);
-+        }
-+    };
-+    /* A quarter of the processors stays free. */
++    p.next = 0; p.failed = 0; p.had = 0; p.inside = 1;
++    p.out = out; p.mark = out + mark; p.unread = unread;
 +    const unsigned cpus = std::thread::hardware_concurrency();
-+    std::vector<std::thread> threads;
-+    for (unsigned i = 1; i < cpus - (cpus + 3) / 4; i++) {
-+        try { threads.emplace_back(work); } catch (const std::system_error&) { break; }
-+    }
-+    work();
-+    for (std::thread& t : threads) t.join();
-+    fprintf(stderr, "[SPIRV] %zu programs, %d already there, %d failed, %d not decompiled, %.1f s (%zu threads)\n",
-+            keys.size(), had.load(), failed.load(), unread,
-+            std::chrono::duration<double>(std::chrono::steady_clock::now() - t0).count(), threads.size() + 1);
-+    if (FILE* m = fopen((out + mark).c_str(), "wb")) fclose(m);
-+    return failed + unread;
++    if (once) { p.start(cpus > 3 ? cpus / 2 : 1, true); return 0; }
++    p.start(cpus > 2 ? cpus - (cpus + 3) / 4 : 1, false);   /* a quarter of the processors stays free */
++    p.join();
++    return p.failed + unread;
 +}
 +
  extern "C" void rsx_hlsl_to_spirv_cache_reset(void)
  {
      Cache& c = cache();
-@@ -313,4 +398,10 @@ extern "C" void rsx_hlsl_to_spirv_cache_stats(RsxSpirvCacheStats* out)
+@@ -313,4 +446,10 @@ extern "C" void rsx_hlsl_to_spirv_cache_stats(RsxSpirvCacheStats* out)
  
  extern "C" void rsx_hlsl_to_spirv_cache_reset(void) {}
  
@@ -8454,10 +8515,10 @@ index 4aa4a176..93abe7e7 100644
 +
  #endif
 diff --git a/libs/video/rsx_shader_spirv.h b/libs/video/rsx_shader_spirv.h
-index b9f67f57..9cc2a799 100644
+index b9f67f57..38262519 100644
 --- a/libs/video/rsx_shader_spirv.h
 +++ b/libs/video/rsx_shader_spirv.h
-@@ -72,6 +72,16 @@ void rsx_hlsl_to_spirv_cache_stats(RsxSpirvCacheStats* out);
+@@ -72,6 +72,17 @@ void rsx_hlsl_to_spirv_cache_stats(RsxSpirvCacheStats* out);
   * PS3RECOMP_SPIRV_CACHE again on the next request. Disk files stay. */
  void rsx_hlsl_to_spirv_cache_reset(void);
  
@@ -8467,8 +8528,9 @@ index b9f67f57..9cc2a799 100644
 + * the programs it meets first. The HLSL is the draw engine's own, without the
 + * variants that depend on other state (cube maps on units other than 5, gamma,
 + * depth textures): those are translated at first use, as before. `once`: do
-+ * nothing when this build already did it. Returns the number of failures, -1
-+ * when there is nothing to read or no disk cache. */
++ * nothing when this build already did it, else in the background, behind a game
++ * that goes on (0). Returns the number of failures, -1 when there is nothing to
++ * read or no disk cache. */
 +int rsx_spirv_prepare_shaders(const char* dir, int once);
 +
  #ifdef __cplusplus

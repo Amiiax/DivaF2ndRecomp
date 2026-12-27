@@ -745,7 +745,8 @@ int main(int argc, char** argv)
         if (auto off = (BOOL (WINAPI*)(DWORD))(void*)GetProcAddress(imm, "ImmDisableIME"))
             printf("[main] IME and text services off: %s\n", off((DWORD)-1) ? "yes" : "no");
     /* Shaders not prepared yet in this cache (RecompLauncher's own folder, a
-     * cleared cache, a new build): compile them now, once, so no song freezes. */
+     * cleared cache, a new build): compile them now, once, so no song freezes.
+     * Vulkan does it in the background. */
     { char d[MAX_PATH]; DWORD n = GetModuleFileNameA(NULL, d, MAX_PATH);
       if (n && n < MAX_PATH - 20) { *strrchr(d, '\\') = 0; strcat(d, "\\..\\..\\shaders");
                                     prepare_shaders(d, 1); } }
@@ -770,7 +771,7 @@ int main(int argc, char** argv)
         fprintf(stderr, "ERROR: could not load %s\n", argv[1]);
 #ifdef __ANDROID__
         SDL_ShowSimpleMessageBox(SDL_MESSAGEBOX_ERROR, "DIVA F 2nd", ("The game's files are not on this device yet. Connect it to the PC "
-            "and run tools\\Make-Android.ps1 -Install, or copy the folder \"game\" of the PC version to:\n\n" + os_home()).c_str(), nullptr);
+            "and run tools\\Make-Android.ps1 -Install, or copy the folders \"game\" and \"shaders\" of the PC version to:\n\n" + os_home()).c_str(), nullptr);
 #endif
         return 1;
     }

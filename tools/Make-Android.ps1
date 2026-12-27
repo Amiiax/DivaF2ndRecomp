@@ -13,7 +13,7 @@
 # devices, do not share it. Needs Android 10, Vulkan 1.1 and about 6 GB on the
 # phone (more with DLC).
 # Without USB debugging: open the .apk on the phone, start the app once, then copy the
-# folder "game" to Android\media\org.divaf2nd on it.
+# folders "game" and "shaders" to Android\media\org.divaf2nd on it.
 #
 # Everything is private to ext\android (about 5 GB); deleting that folder removes it, and
 # with it key.jks, the key your next app must be signed with to update this one: keep it.
@@ -158,6 +158,14 @@ $need = ($copy | ForEach-Object { Get-ChildItem "$Root\$_" -Recurse -File -Force
 $there = [double]((& $adb shell "mkdir -p $home_; du -sk $home_") -split '\s+')[0] / 1MB
 $room = [double](((& $adb shell "df -k $home_") | Select-Object -Last 1) -split '\s+')[3] / 1MB
 if ($need - $there + 0.3 -gt $room) { Fail ('the phone has {0:N1} GB free, the game needs {1:N1} more.' -f $room, ($need - $there + 0.3)) }
+# The game prepares these behind its first menus, so that no song stutters.
+$shaders = "$Root\shaders"
+if (-not (Test-Path $shaders)) {
+    $shaders = "$A\shaders"
+    if (-not (Test-Path $shaders)) { Invoke-Tool python @("$PSScriptRoot\extract_shaders.py", "$Root\game\PS3_GAME\USRDIR\rom\shader_ps3.farc", $shaders) -Quiet }
+}
+Write-Host '   shaders'
+Invoke-Tool $adb @('push', '--sync', $shaders, "$home_/")
 foreach ($c in $copy) {                # --sync: only what the phone lacks or has an older copy of
     $to = "$home_/" + ((Split-Path $c) -replace '\\', '/')
     Write-Host "   $c"
