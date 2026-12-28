@@ -196,6 +196,7 @@ extern "C" void diva_edits_init(const char* root);   /* edit_share.cpp */
 extern "C" void diva_photo_init(const char* root);   /* photo.cpp */
 extern "C" void diva_photo_register(void);
 extern "C" void (*g_ps3_fs_redirect)(const char* guest, char* host, size_t cap);   /* sys_fs.c */
+extern "C" const char* cellSearchHostName(const char* name);   /* cellSearch.c */
 /* The game lists its DLC folder (/dev_hdd0/game/NPUB31488/USRDIR/dlc) with the
  * raw sys_fs syscalls, and sys_fs.c sends every path holding "USRDIR/" to
  * <root>/USRDIR/... (a workaround for another title), where nothing is: the
@@ -211,7 +212,7 @@ static void diva_fs_redirect(const char* guest, char* host, size_t cap)
     }
     /* The player's own MP3 for Edit mode (cellSearch.c): music\ beside the port. */
     if (!strncmp(guest, "/dev_hdd0/music/", 16)) {
-        snprintf(host, cap, "music/%s", guest + 16);
+        snprintf(host, cap, "music/%s", cellSearchHostName(guest + 16));
         return;
     }
     if (s_mods_redirect) s_mods_redirect(guest, host, cap);
