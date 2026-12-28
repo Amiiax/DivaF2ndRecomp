@@ -241,7 +241,7 @@ In Edit Mode, Select on the controller is the game's own help: open the port's m
 ## Your photos
 
 Photos taken in the Photo Studio or a live show go in the `photos` folder next to `DivaF2nd.exe`
-(<kbd>F1</kbd> > Game > **Open the photos folder**). A JPG or PNG file you put there (256x256 to 1920x1080, 10 MB at most)
+(<kbd>F1</kbd> > Game > **Open the photos folder**). A JPG or PNG file you put there (256x256 or more; a large one is reduced)
 can be the Photo Studio's background: Image Setup > XMB photos ("My images" in the translated menus).
 
 ## Sharing Edits

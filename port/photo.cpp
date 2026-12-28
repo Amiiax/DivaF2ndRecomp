@@ -17,6 +17,7 @@
 #include "ppu_context.h"
 #include "../../libs/codec/stb_image.h"         /* from runtime/ppu, on the include path */
 #include "../../libs/codec/stb_image_write.h"
+#include "photo_fit.h"
 
 namespace fs = std::filesystem;
 typedef std::vector<unsigned char> Bytes;
@@ -199,8 +200,18 @@ static void import_run(std::string dir, uint32_t max_size, uint32_t func, uint32
         Bytes b;
         int w = 0, h = 0, n = 0;
         result = 0x8002C705u;                 /* COPY */
-        if (read_file(files[r], b) && b.size() <= max_size &&
-            stbi_info_from_memory(b.data(), (int)b.size(), &w, &h, &n)) {
+        if (read_file(files[r], b) && stbi_info_from_memory(b.data(), (int)b.size(), &w, &h, &n)) {
+            const int turn = photo_turn(b);
+            if ((turn > 1 || w > 1920 || h > 1080 || b.size() > max_size) && (int64_t)w * h <= 200000000) {
+                if (unsigned char* px = stbi_load_from_memory(b.data(), (int)b.size(), &w, &h, &n, 3)) {
+                    const Bytes rgb = photo_fit(px, w, h, turn, 1920, 1080);
+                    stbi_image_free(px);
+                    b.clear();
+                    stbi_write_jpg_to_func(put, &b, w, h, 3, rgb.data(), 90);
+                }
+            }
+        }
+        if (!b.empty() && b.size() <= max_size && w) {
             const bool png = b[0] == 0x89;
             const char* name = png ? "import.png" : "import.jpg";
             const fs::path to = host(dir + "/" + name);
