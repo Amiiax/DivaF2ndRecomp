@@ -11,6 +11,8 @@
 # stays in the release folder, as with a manual build.
 $ErrorActionPreference = 'Stop'
 $Root = Split-Path $PSScriptRoot -Parent
+# PowerShell reads [ ] in a path as a wildcard: nothing below would find its files.
+if ($Root -match '[\[\]]') { [Console]::Out.WriteLine('Setup failed: the folder of the program has [ or ] in its name, which the setup cannot read: rename it, or move it to one such as C:\DivaF2ndRecomp, and start again.'); exit 1 }
 Set-Location $Root
 # Inherited by every tool and compiler: the PC stays usable during the setup.
 try { (Get-Process -Id $PID).PriorityClass = 'BelowNormal' } catch { }

@@ -31,6 +31,8 @@ try { (Get-Process -Id $PID).PriorityClass = 'BelowNormal' } catch { }
 # every Python the tools start themselves.
 $env:PYTHONUTF8 = '1'
 $Root = Split-Path $PSScriptRoot -Parent
+# PowerShell reads [ ] in a path as a wildcard: nothing below would find its files.
+if ($Root -match '[\[\]]') { Write-Host 'ERROR: the folder of the program has [ or ] in its name, which the setup cannot read: rename it, or move it to one such as C:\DivaF2ndRecomp, and start again' -ForegroundColor Red; exit 1 }
 Set-Location $Root
 
 # Pinned versions (the ones the port was developed and tested with).
