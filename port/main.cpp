@@ -313,6 +313,20 @@ static DWORD WINAPI vblank_clock(LPVOID)
     return 0;
 }
 
+#ifdef _WIN32
+const wchar_t* diva_tr(const wchar_t* en);   /* settings.cpp */
+extern "C" int g_rsx_d3d12_software;
+static DWORD WINAPI graphics_problem(LPVOID)
+{
+    const char* hidden = getenv("PS3_WINDOW_HIDDEN");
+    std::wstring t = diva_tr(L"This PC's graphics card is not working with Direct3D 12. Install its latest driver (AMD, Intel or NVIDIA): without it, the game has no picture or is very slow.");
+    if (!strcmp(RSX_BACKEND_NAME, "Vulkan"))
+        if (const size_t at = t.find(L"Direct3D 12"); at != t.npos) t.replace(at, 11, L"Vulkan");
+    if (!(hidden && *hidden == '1')) MessageBoxW(NULL, t.c_str(), L"Project DIVA F 2nd", MB_ICONWARNING | MB_SETFOREGROUND);
+    return 0;
+}
+#endif
+
 static DWORD WINAPI frame_clock(LPVOID)
 {
     const char* title = getenv("PS3_TITLE");
@@ -321,6 +335,12 @@ static DWORD WINAPI frame_clock(LPVOID)
     int rsx_ok = (rsx_backend_init(WINDOW_WIDTH, WINDOW_HEIGHT, title) == 0);
     fprintf(stderr, "[rsx] %s backend init %s\n", RSX_BACKEND_NAME,
             rsx_ok ? "OK -- window open" : "FAILED");
+#ifdef _WIN32
+    if (!rsx_ok) { graphics_problem(nullptr); TerminateProcess(GetCurrentProcess(), 1); }
+    if (g_rsx_d3d12_software) CreateThread(NULL, 0, graphics_problem, NULL, 0, NULL);   /* it runs, at a few images a second */
+#else
+    if (!rsx_ok) _Exit(1);       /* it went on without any picture */
+#endif
 
     unsigned  last_flip = 0;
     /* The tick clock is QueryPerformanceCounter, in milliseconds. It used to
@@ -673,7 +693,6 @@ static int prepare_shaders(const char* dir, int once)
 
 #ifdef _WIN32
 extern "C" int rsx_d3d12_prepare_percent(void);
-const wchar_t* diva_tr(const wchar_t* en);   /* settings.cpp */
 static LRESULT CALLBACK wait_proc(HWND w, UINT m, WPARAM wp, LPARAM lp)
 {
     if (m == WM_CLOSE) TerminateProcess(GetCurrentProcess(), 0);   /* the next start goes on from here */
@@ -824,7 +843,7 @@ int main(int argc, char** argv)
 
     if (!alloc_guest_vm()) {
         fprintf(stderr, "ERROR: could not allocate the guest address space\n");
-        return 1;
+        return 3;                /* DivaF2nd.exe says so: it takes 1 for a kill */
     }
 
     uint32_t entry = ppu_load_elf(argv[1]);
@@ -834,7 +853,7 @@ int main(int argc, char** argv)
         SDL_ShowSimpleMessageBox(SDL_MESSAGEBOX_ERROR, "DIVA F 2nd", ("The game's files are not on this device yet. Connect it to the PC "
             "and run tools\\Make-Android.ps1 -Install, or copy the folders \"game\" and \"shaders\" of the PC version to:\n\n" + os_home()).c_str(), nullptr);
 #endif
-        return 1;
+        return 3;
     }
 
     diva_apply_60fps();      /* game_hooks.cpp, DIVA_60FPS */

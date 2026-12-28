@@ -3029,6 +3029,7 @@ menu.Yes, delete 	ใช่ ลบ
 menu.CHOOSE A PICTURE	เลือกภาพ
 menu.No picture: put JPG or PNG files in the "photos" folder	ไม่มีภาพ: ใส่ไฟล์ JPG หรือ PNG ในโฟลเดอร์ "photos"
 menu.Preparing the shaders, only this once. The game starts right after.	กำลังเตรียมเชดเดอร์ แค่ครั้งนี้ครั้งเดียว เสร็จแล้วเกมจะเริ่มทันที
+menu.This PC's graphics card is not working with Direct3D 12. Install its latest driver (AMD, Intel or NVIDIA): without it, the game has no picture or is very slow.	การ์ดจอของพีซีเครื่องนี้ใช้งาน Direct3D 12 ไม่ได้ ติดตั้งไดรเวอร์เวอร์ชันล่าสุด (AMD, Intel หรือ NVIDIA) หากไม่มี เกมจะไม่มีภาพหรือช้ามาก
 button.Yes	ใช่
 button.No	ไม่
 button.Return to Game	กลับสู่เกม

@@ -3029,6 +3029,7 @@ menu.Yes, delete 	نعم، حذف
 menu.CHOOSE A PICTURE	اختر صورة
 menu.No picture: put JPG or PNG files in the "photos" folder	لا توجد صور: ضع ملفات JPG أو PNG في مجلد "photos"
 menu.Preparing the shaders, only this once. The game starts right after.	يجري تجهيز المظللات (shaders)، هذه المرة فقط. ستبدأ اللعبة بعدها مباشرة.
+menu.This PC's graphics card is not working with Direct3D 12. Install its latest driver (AMD, Intel or NVIDIA): without it, the game has no picture or is very slow.	بطاقة الرسومات في هذا الحاسوب لا تعمل مع Direct3D 12. ثبّت أحدث تعريف لها (AMD أو Intel أو NVIDIA): من دونه لن تظهر صورة اللعبة أو ستكون بطيئة جدًا.
 button.Yes	نعم
 button.No	لا
 button.Return to Game	العودة إلى اللعبة

@@ -2664,6 +2664,7 @@ menu.Yes, delete 	はい、削除:
 menu.CHOOSE A PICTURE	画像を選択
 menu.No picture: put JPG or PNG files in the "photos" folder	画像がありません："photos"フォルダにJPGかPNGを入れてください
 menu.Preparing the shaders, only this once. The game starts right after.	シェーダーを準備しています（今回だけ）。終わるとすぐにゲームが始まります。
+menu.This PC's graphics card is not working with Direct3D 12. Install its latest driver (AMD, Intel or NVIDIA): without it, the game has no picture or is very slow.	このPCのグラフィックボードではDirect3D 12が動作していません。最新のドライバー（AMD、Intel、NVIDIA）をインストールしてください。そのままでは画面が映らないか、動作が非常に重くなります。
 button.Return to Game	ゲームに戻る
 button.Retry	リトライ
 button.Return to Song Select	選曲に戻る

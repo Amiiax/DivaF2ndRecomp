@@ -2663,6 +2663,7 @@ menu.Yes, delete 	Ano, smazat
 menu.CHOOSE A PICTURE	VYBERTE OBRÁZEK
 menu.No picture: put JPG or PNG files in the "photos" folder	Žádné obrázky: dejte soubory JPG nebo PNG do složky "photos"
 menu.Preparing the shaders, only this once. The game starts right after.	Připravují se shadery, jen tentokrát. Hra se spustí hned potom.
+menu.This PC's graphics card is not working with Direct3D 12. Install its latest driver (AMD, Intel or NVIDIA): without it, the game has no picture or is very slow.	Grafická karta tohoto počítače nefunguje s Direct3D 12. Nainstalujte její nejnovější ovladač (AMD, Intel nebo NVIDIA): bez něj hra nemá obraz nebo běží velmi pomalu.
 button.Yes	Ano
 button.No	Ne
 button.Return to Game	Zpět do hry

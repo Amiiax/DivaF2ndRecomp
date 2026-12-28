@@ -2655,6 +2655,7 @@ menu.Yes, delete 	Sí, esborra:
 menu.CHOOSE A PICTURE	TRIA UNA IMATGE
 menu.No picture: put JPG or PNG files in the "photos" folder	Cap imatge: posa fitxers JPG o PNG a la carpeta "photos"
 menu.Preparing the shaders, only this once. The game starts right after.	S'estan preparant els shaders, només aquesta vegada. El joc començarà tot seguit.
+menu.This PC's graphics card is not working with Direct3D 12. Install its latest driver (AMD, Intel or NVIDIA): without it, the game has no picture or is very slow.	La targeta gràfica d'aquest PC no funciona amb Direct3D 12. Instal·la'n el controlador més recent (AMD, Intel o NVIDIA): sense ell, el joc no té imatge o va molt lent.
 button.Yes	Sí
 button.No	No
 button.Return to Game	Torna al joc

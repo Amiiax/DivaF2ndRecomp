@@ -2663,6 +2663,7 @@ menu.Yes, delete 	Igen, törlés:
 menu.CHOOSE A PICTURE	VÁLASSZ KÉPET
 menu.No picture: put JPG or PNG files in the "photos" folder	Nincs kép: tegyél JPG vagy PNG fájlokat a "photos" mappába
 menu.Preparing the shaders, only this once. The game starts right after.	Shaderek előkészítése, csak most az egyszer. Utána rögtön indul a játék.
+menu.This PC's graphics card is not working with Direct3D 12. Install its latest driver (AMD, Intel or NVIDIA): without it, the game has no picture or is very slow.	A számítógép videokártyája nem működik a Direct3D 12-vel. Telepítsd a legújabb illesztőprogramot (AMD, Intel vagy NVIDIA): nélküle a játéknak nincs képe, vagy nagyon lassú.
 button.Yes	Igen
 button.No	Nem
 button.Return to Game	Vissza a játékhoz

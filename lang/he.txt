@@ -3029,6 +3029,7 @@ menu.Yes, delete 	כן, למחוק
 menu.CHOOSE A PICTURE	בחירת תמונה
 menu.No picture: put JPG or PNG files in the "photos" folder	אין תמונות: שימו קובצי JPG או PNG בתיקייה "photos"
 menu.Preparing the shaders, only this once. The game starts right after.	מכין את השיידרים, רק הפעם. המשחק יתחיל מיד אחר כך.
+menu.This PC's graphics card is not working with Direct3D 12. Install its latest driver (AMD, Intel or NVIDIA): without it, the game has no picture or is very slow.	כרטיס המסך של המחשב הזה לא עובד עם Direct3D 12. התקינו את מנהל ההתקן העדכני שלו (AMD, Intel או NVIDIA): בלעדיו אין תמונה במשחק או שהוא איטי מאוד.
 button.Yes	כן
 button.No	לא
 button.Return to Game	חזרה למשחק

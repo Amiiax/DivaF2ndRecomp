@@ -2661,6 +2661,7 @@ menu.Yes, delete 	Ja, wis
 menu.CHOOSE A PICTURE	KIES EEN AFBEELDING
 menu.No picture: put JPG or PNG files in the "photos" folder	Geen afbeelding: zet JPG- of PNG-bestanden in de map "photos"
 menu.Preparing the shaders, only this once. The game starts right after.	De shaders worden klaargemaakt, alleen deze keer. Daarna start het spel meteen.
+menu.This PC's graphics card is not working with Direct3D 12. Install its latest driver (AMD, Intel or NVIDIA): without it, the game has no picture or is very slow.	De videokaart van deze pc werkt niet met Direct3D 12. Installeer het nieuwste stuurprogramma (AMD, Intel of NVIDIA): zonder dat heeft het spel geen beeld of is het erg traag.
 button.Yes	Ja
 button.No	Nee
 button.Return to Game	Terug naar spel

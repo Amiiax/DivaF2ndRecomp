@@ -2663,6 +2663,7 @@ menu.Yes, delete 	Có, xóa
 menu.CHOOSE A PICTURE	CHỌN HÌNH
 menu.No picture: put JPG or PNG files in the "photos" folder	Không có hình: hãy đặt file JPG hoặc PNG vào thư mục "photos"
 menu.Preparing the shaders, only this once. The game starts right after.	Đang chuẩn bị shader, chỉ lần này thôi. Xong là trò chơi bắt đầu ngay.
+menu.This PC's graphics card is not working with Direct3D 12. Install its latest driver (AMD, Intel or NVIDIA): without it, the game has no picture or is very slow.	Card đồ họa của máy này không chạy được với Direct3D 12. Hãy cài trình điều khiển mới nhất (AMD, Intel hoặc NVIDIA): nếu không, trò chơi sẽ không có hình hoặc rất chậm.
 button.Yes	Có
 button.No	Không
 button.Return to Game	Về lại game

@@ -2655,6 +2655,7 @@ menu.Yes, delete 	Evet, sil:
 menu.CHOOSE A PICTURE	BİR RESİM SEÇ
 menu.No picture: put JPG or PNG files in the "photos" folder	Resim yok: "photos" klasörüne JPG veya PNG dosyaları koy
 menu.Preparing the shaders, only this once. The game starts right after.	Gölgelendiriciler hazırlanıyor, yalnızca bu seferlik. Oyun hemen ardından başlayacak.
+menu.This PC's graphics card is not working with Direct3D 12. Install its latest driver (AMD, Intel or NVIDIA): without it, the game has no picture or is very slow.	Bu bilgisayarın ekran kartı Direct3D 12 ile çalışmıyor. En yeni sürücüsünü (AMD, Intel veya NVIDIA) yükle: o olmadan oyunda görüntü olmaz ya da oyun çok yavaş çalışır.
 button.Yes	Evet
 button.No	Hayır
 button.Return to Game	Oyuna dön

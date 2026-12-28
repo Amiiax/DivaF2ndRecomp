@@ -2663,6 +2663,7 @@ menu.Yes, delete 	Kyllä, poista:
 menu.CHOOSE A PICTURE	VALITSE KUVA
 menu.No picture: put JPG or PNG files in the "photos" folder	Ei kuvia: laita JPG- tai PNG-tiedostoja kansioon "photos"
 menu.Preparing the shaders, only this once. The game starts right after.	Valmistellaan varjostimia, vain tämän kerran. Peli käynnistyy heti sen jälkeen.
+menu.This PC's graphics card is not working with Direct3D 12. Install its latest driver (AMD, Intel or NVIDIA): without it, the game has no picture or is very slow.	Tämän tietokoneen näytönohjain ei toimi Direct3D 12:n kanssa. Asenna uusin ajuri (AMD, Intel tai NVIDIA): ilman sitä peli ei näytä kuvaa tai toimii hyvin hitaasti.
 button.Yes	Kyllä
 button.No	Ei
 button.Return to Game	Jatka peliä

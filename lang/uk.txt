@@ -2664,6 +2664,7 @@ menu.Yes, delete 	Так, видалити
 menu.CHOOSE A PICTURE	ОБЕРІТЬ КАРТИНКУ
 menu.No picture: put JPG or PNG files in the "photos" folder	Картинок немає: покладіть файли JPG або PNG у теку "photos"
 menu.Preparing the shaders, only this once. The game starts right after.	Підготовка шейдерів, лише цього разу. Одразу після цього гра запуститься.
+menu.This PC's graphics card is not working with Direct3D 12. Install its latest driver (AMD, Intel or NVIDIA): without it, the game has no picture or is very slow.	Відеокарта цього ПК не працює з Direct3D 12. Встановіть найновіший драйвер (AMD, Intel або NVIDIA): без нього гра йде без зображення або дуже гальмує.
 button.Yes	Так
 button.No	Ні
 button.Return to Game	Назад до гри

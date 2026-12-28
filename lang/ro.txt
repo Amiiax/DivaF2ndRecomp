@@ -2654,6 +2654,7 @@ menu.Yes, delete 	Da, șterge
 menu.CHOOSE A PICTURE	ALEGE O IMAGINE
 menu.No picture: put JPG or PNG files in the "photos" folder	Nicio imagine: pune fișiere JPG sau PNG în dosarul "photos"
 menu.Preparing the shaders, only this once. The game starts right after.	Se pregătesc shaderele, doar de data aceasta. Jocul pornește imediat după.
+menu.This PC's graphics card is not working with Direct3D 12. Install its latest driver (AMD, Intel or NVIDIA): without it, the game has no picture or is very slow.	Placa video a acestui PC nu funcționează cu Direct3D 12. Instalează cel mai nou driver (AMD, Intel sau NVIDIA): fără el, jocul nu are imagine sau merge foarte încet.
 button.Yes	Da
 button.No	Nu
 button.Return to Game	Înapoi la joc

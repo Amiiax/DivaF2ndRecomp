@@ -3029,6 +3029,7 @@ menu.Yes, delete 	हाँ, हटाएँ:
 menu.CHOOSE A PICTURE	तस्वीर चुनें
 menu.No picture: put JPG or PNG files in the "photos" folder	कोई तस्वीर नहीं: "photos" फ़ोल्डर में JPG या PNG फ़ाइलें रखें
 menu.Preparing the shaders, only this once. The game starts right after.	शेडर तैयार किए जा रहे हैं, सिर्फ़ इस बार। इसके तुरंत बाद गेम शुरू होगा।
+menu.This PC's graphics card is not working with Direct3D 12. Install its latest driver (AMD, Intel or NVIDIA): without it, the game has no picture or is very slow.	इस PC का ग्राफ़िक्स कार्ड Direct3D 12 के साथ काम नहीं कर रहा। उसका नया ड्राइवर (AMD, Intel या NVIDIA) इंस्टॉल करें: उसके बिना गेम में तस्वीर नहीं आएगी या गेम बहुत धीमा चलेगा।
 button.Yes	हाँ
 button.No	नहीं
 button.Return to Game	गेम पर लौटें

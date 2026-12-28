@@ -2661,6 +2661,7 @@ menu.Yes, delete 	Ya, hapus
 menu.CHOOSE A PICTURE	PILIH GAMBAR
 menu.No picture: put JPG or PNG files in the "photos" folder	Tidak ada gambar: taruh file JPG atau PNG di folder "photos"
 menu.Preparing the shaders, only this once. The game starts right after.	Menyiapkan shader, hanya kali ini. Setelah itu game langsung dimulai.
+menu.This PC's graphics card is not working with Direct3D 12. Install its latest driver (AMD, Intel or NVIDIA): without it, the game has no picture or is very slow.	Kartu grafis PC ini tidak berfungsi dengan Direct3D 12. Pasang driver terbarunya (AMD, Intel, atau NVIDIA): tanpa itu, game tidak menampilkan gambar atau berjalan sangat lambat.
 button.Yes	Ya
 button.No	Tidak
 button.Return to Game	Lanjut main

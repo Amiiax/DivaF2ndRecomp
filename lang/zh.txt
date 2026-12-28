@@ -2664,6 +2664,7 @@ menu.Yes, delete 	是，刪除：
 menu.CHOOSE A PICTURE	選擇圖片
 menu.No picture: put JPG or PNG files in the "photos" folder	沒有圖片：請將JPG或PNG檔放入"photos"資料夾
 menu.Preparing the shaders, only this once. The game starts right after.	正在準備著色器，只需這一次。完成後遊戲會立即開始。
+menu.This PC's graphics card is not working with Direct3D 12. Install its latest driver (AMD, Intel or NVIDIA): without it, the game has no picture or is very slow.	這台電腦的顯示卡無法使用 Direct3D 12。請安裝最新的顯示卡驅動程式（AMD、Intel 或 NVIDIA），否則遊戲會沒有畫面或非常慢。
 button.Yes	是
 button.No	否
 button.Return to Game	返回遊戲
