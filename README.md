@@ -207,6 +207,7 @@ one for the same file. A folder whose name starts with `_` is turned off.
   They are laid over the archive as the game reads it: no copy is made, and a change costs no wait.
 - Files in sub-folders replace the loose files at the same place under `rom\`
   (`mods\MyMod\sound\bgm\opening.ogg`, `mods\MyMod\movie\...`).
+- A mod that holds the `rom` folder itself (`mods\MyMod\rom\...`) works too.
 
 The game files are never changed: delete or rename the mod folder to go back.
 Set `DIVA_MODS=0` to start without mods.

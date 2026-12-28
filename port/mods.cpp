@@ -958,6 +958,8 @@ extern "C" void diva_mods_init(const char* root, const char* rom)
             FILE* in = fopen(f.host.c_str(), "rb");     /* one bad file must not cost the others */
             if (!in) { printf("[mods] cannot read %s: skipped\n", f.host.c_str()); continue; }
             fclose(in);
+            const size_t r = lower("/" + f.rel).rfind("/rom/");   /* a mod that holds the rom folder itself */
+            if (r != std::string::npos) f.rel.erase(0, r + 4);
             chosen[lower(f.rel)] = f;
         }
         printf("[mods] %s: %zu file(s)\n", m.c_str(), files.size());
