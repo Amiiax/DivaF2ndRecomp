@@ -165,6 +165,9 @@ function Invoke-Rpcs3 {
     }
     $log = "$Root\ext\rpcs3\log\RPCS3.log"
     Remove-Item $log -ErrorAction SilentlyContinue
+    # On its very first run RPCS3 writes no log when this folder is missing: with an
+    # EBOOT.elf from an earlier setup, that run is --installfw and the wait never ended.
+    New-Item -ItemType Directory -Force (Split-Path $log) | Out-Null
     $p = Start-Process -FilePath $Rpcs3 -ArgumentList $Switch, "`"$Path`"" -PassThru -WindowStyle Hidden
     $deadline = (Get-Date).AddMinutes(15)
     while (-not $p.HasExited) {
