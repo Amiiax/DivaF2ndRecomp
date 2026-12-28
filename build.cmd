@@ -7,6 +7,8 @@ set CONFIG=%1
 if "%CONFIG%"=="" set CONFIG=Release
 set ROOT=%~dp0
 if not exist "%ROOT%toolchain\path.txt" (echo The build tools are missing: run tools\Setup.ps1 first. & exit /b 1)
+rem path.txt is UTF-8: the folder may have accents.
+chcp 65001 >nul
 set /p TOOLPATH=<"%ROOT%toolchain\path.txt"
 set PATH=%TOOLPATH%;%ROOT%ext\python;%PATH%
 rem Python's UTF-8 mode for the generators CMake runs (see tools\Setup.ps1).

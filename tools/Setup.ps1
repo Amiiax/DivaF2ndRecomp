@@ -275,7 +275,7 @@ foreach ($t in $Toolchain) {
 if (Test-Path $downloads) { Remove-Item -Recurse -Force $downloads -ErrorAction SilentlyContinue }
 # build.cmd reads the same PATH from here, so the versions live in this table only.
 $toolPath = ($Toolchain | ForEach-Object { "$ToolDir\$($_.Path)" }) -join ';'
-Set-Content "$ToolDir\path.txt" $toolPath -Encoding OEM   # as cmd reads it
+[IO.File]::WriteAllText("$ToolDir\path.txt", $toolPath + "`r`n")   # UTF-8 without a mark, as build.cmd reads it
 $env:Path = "$toolPath;$env:Path"
 
 # ---------------------------------------------------------------------------

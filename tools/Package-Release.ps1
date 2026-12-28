@@ -16,7 +16,7 @@ if (git status --porcelain --untracked-files=no) { throw 'commit your changes fi
 
 # The launcher and the setup window are the port's own code; the game is built
 # on the player's PC.
-$env:Path = (Get-Content "$Root\toolchain\path.txt" -Raw -Encoding OEM).Trim() + ";$env:Path"
+$env:Path = (Get-Content "$Root\toolchain\path.txt" -Raw -Encoding UTF8).Trim() + ";$env:Path"
 cmake --build port\build --target DivaF2nd DivaF2ndSetup
 if ($LASTEXITCODE -ne 0) { throw 'building DivaF2nd.exe or DivaF2nd Setup.exe failed' }
 

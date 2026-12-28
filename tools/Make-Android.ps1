@@ -35,7 +35,7 @@ function Invoke-Tool { param([string] $Exe, [string[]] $Arguments, [switch] $Qui
 
 foreach ($f in 'toolchain\path.txt', 'ext\python\python.exe', 'port\recompiled\ppu_recomp.h', 'game\PS3_GAME\USRDIR\EBOOT.elf') {
     if (-not (Test-Path "$Root\$f")) { Fail "$f is missing: build the game for this PC first (tools\Setup.ps1, build.cmd)." } }
-$env:PATH = (Get-Content "$Root\toolchain\path.txt" -Raw -Encoding OEM).Trim() + ";$Root\ext\python;$env:PATH"
+$env:PATH = (Get-Content "$Root\toolchain\path.txt" -Raw -Encoding UTF8).Trim() + ";$Root\ext\python;$env:PATH"
 
 # ---------------------------------------------------------------------------
 Step '1/5 Android tools (Google''s NDK and SDK, a private Java, SDL2, FFmpeg)'
