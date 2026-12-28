@@ -2667,6 +2667,7 @@ button.GRAPH	GRÀFIC
 button.WATCH VIDEO	MIRA EL VÍDEO
 button.CUSTOMIZE	ESTIL
 button.UNLOCKABLES	DESBLOQUEIG
+button.UNLOCKED	DESBLOQUEJAT
 button.PLAY	JUGA
 button.Unlockables	Desbloqueig
 button.Network	Xarxa

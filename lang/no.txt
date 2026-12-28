@@ -2666,6 +2666,7 @@ button.GRAPH	GRAF
 button.WATCH VIDEO	SE VIDEO
 button.CUSTOMIZE	STIL
 button.UNLOCKABLES	LÅS OPP
+button.UNLOCKED	LÅST OPP
 button.PLAY	SPILL
 button.Unlockables	Lås opp
 button.Network	Nettverk

@@ -3002,6 +3002,7 @@ button.GRAPH	GRÁFICO
 button.WATCH VIDEO	VER VÍDEO
 button.CUSTOMIZE	PERSONALIZAR
 button.UNLOCKABLES	DESBLOQUEÁVEIS
+button.UNLOCKED	DESBLOQUEADO
 button.PLAY	JOGAR
 button.Unlockables	Desbloqueáveis
 button.Network	Rede

@@ -2666,6 +2666,7 @@ button.GRAPH	GRAFIC
 button.WATCH VIDEO	VEZI CLIPUL
 button.CUSTOMIZE	STIL
 button.UNLOCKABLES	DE DEBLOCAT
+button.UNLOCKED	DEBLOCAT
 button.PLAY	JOACĂ
 button.Unlockables	De deblocat
 button.Network	Rețea

@@ -2675,6 +2675,7 @@ button.GRAPH	ГРАФИК
 button.WATCH VIDEO	СМОТРЕТЬ КЛИП
 button.CUSTOMIZE	НАРЯД
 button.UNLOCKABLES	ОТКРЫТИЯ
+button.UNLOCKED	ОТКРЫТО
 button.PLAY	ИГРАТЬ
 button.Unlockables	Открытия
 button.Network	Сеть

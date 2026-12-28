@@ -3037,6 +3037,7 @@ button.GRAPH	GRAFIK
 button.WATCH VIDEO	VIDEO ANSEHEN
 button.CUSTOMIZE	ANPASSEN
 button.UNLOCKABLES	FREISCHALTBAR
+button.UNLOCKED	FREIGESCHALTET
 button.Unlockables	Freischaltbar
 button.Network	Netzwerk
 button.Edit Mode	Edit-Modus

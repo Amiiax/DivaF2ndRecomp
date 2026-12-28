@@ -3041,6 +3041,7 @@ button.GRAPH	กราฟ
 button.WATCH VIDEO	ดูวิดีโอ
 button.CUSTOMIZE	ปรับแต่ง
 button.UNLOCKABLES	รายการปลดล็อก
+button.UNLOCKED	ปลดล็อกแล้ว
 button.PLAY	เล่น
 button.Unlockables	รายการปลดล็อก
 button.Network	เครือข่าย

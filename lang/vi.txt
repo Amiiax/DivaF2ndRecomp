@@ -2675,6 +2675,7 @@ button.GRAPH	BIỂU ĐỒ
 button.WATCH VIDEO	XEM CLIP
 button.CUSTOMIZE	PHONG CÁCH
 button.UNLOCKABLES	MỞ KHÓA
+button.UNLOCKED	ĐÃ MỞ KHÓA
 button.PLAY	CHƠI
 button.Unlockables	Mở khóa
 button.Network	Mạng

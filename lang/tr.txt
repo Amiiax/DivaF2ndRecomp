@@ -2667,6 +2667,7 @@ button.GRAPH	GRAFİK
 button.WATCH VIDEO	KLİBİ İZLE
 button.CUSTOMIZE	STİL
 button.UNLOCKABLES	AÇILACAKLAR
+button.UNLOCKED	AÇILDI
 button.PLAY	OYNA
 button.Unlockables	Açılacaklar
 button.Network	Ağ

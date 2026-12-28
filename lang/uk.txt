@@ -2676,6 +2676,7 @@ button.GRAPH	ГРАФІК
 button.WATCH VIDEO	ДИВИТИСЯ КЛІП
 button.CUSTOMIZE	СТИЛЬ
 button.UNLOCKABLES	ЩО ВІДКРИТИ
+button.UNLOCKED	ВІДКРИТО
 button.PLAY	ГРАТИ
 button.Unlockables	Що відкрити
 button.Network	Мережа

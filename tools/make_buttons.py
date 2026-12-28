@@ -35,6 +35,9 @@ SHEETS = {
         (266, 390, 64, 28, 0, 22, "Retry"),
         (2, 390, 258, 28, 1, 23, "Return to Song Select"),
     ],
+    ("spr_gam_win", 4, 512, (255, 255, 168, 128), "left"): [      # half transparent; the line under it is not touched
+        (450, 338, 124, 24, 4, 23, "UNLOCKED"),
+    ],
     ("spr_shop_cmn", 1, 512, 255, ""): [
         (794, 2, 48, 28, 1, 23, "Buy"),
         (862, 2, 84, 24, 1, 23, "Cancel"),
@@ -618,6 +621,7 @@ def main():
             assert bytes(font.getmask(c)) != absent, f"not in the font: {c}"
     data, n, show = b"", 0, []
     for (name, tex, height, ink, side), places in SHEETS.items():
+        ink, full = (ink[:3], ink[3] / 255) if isinstance(ink, tuple) and len(ink) == 4 else (ink, 1)
         for x, y, w, h, top, foot, word in places:
             assert x % 4 == 2 and y % 4 == 2, (name, x, y)
             for lang, (words, font) in langs.items():
@@ -641,7 +645,7 @@ def main():
                 H, W = a.shape
                 px = np.full((H, W, 4), 255, np.float32)
                 px[..., :3] = ink
-                px[..., 3] = a
+                px[..., 3] = a * full
                 n += 1
                 show.append((ink, a, lang))
                 if name in ("spr_edit_menu", "spr_gam_gadget02"):      # plain RGBA textures

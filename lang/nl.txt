@@ -2673,6 +2673,7 @@ button.GRAPH	GRAFIEK
 button.WATCH VIDEO	BEKIJK VIDEO
 button.CUSTOMIZE	AANPASSEN
 button.UNLOCKABLES	TE ONTGRENDELEN
+button.UNLOCKED	ONTGRENDELD
 button.PLAY	SPELEN
 button.Unlockables	Te ontgrendelen
 button.Network	Netwerk

@@ -2675,6 +2675,7 @@ button.GRAPH	WYKRES
 button.WATCH VIDEO	TELEDYSK
 button.CUSTOMIZE	STRÓJ
 button.UNLOCKABLES	DO ODKRYCIA
+button.UNLOCKED	ODBLOKOWANO
 button.PLAY	GRAJ
 button.Unlockables	Do odkrycia
 button.Network	Sieć

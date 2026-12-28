@@ -2676,6 +2676,7 @@ button.GRAPH	圖表
 button.WATCH VIDEO	觀賞影片
 button.CUSTOMIZE	造型
 button.UNLOCKABLES	解鎖清單
+button.UNLOCKED	已解鎖
 button.PLAY	開始
 button.Unlockables	解鎖清單
 button.Network	網路

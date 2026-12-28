@@ -3038,6 +3038,7 @@ button.GRAPH	GRÁFICA
 button.WATCH VIDEO	VER VÍDEO
 button.CUSTOMIZE	PERSONALIZAR
 button.UNLOCKABLES	DESBLOQUEABLES
+button.UNLOCKED	DESBLOQUEADO
 button.PLAY	JUGAR
 button.Unlockables	Desbloqueables
 button.Network	Red

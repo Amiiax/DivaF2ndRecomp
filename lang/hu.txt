@@ -2675,6 +2675,7 @@ button.GRAPH	GRAFIKON
 button.WATCH VIDEO	VIDEÓ
 button.CUSTOMIZE	STÍLUS
 button.UNLOCKABLES	FELOLDHATÓ
+button.UNLOCKED	FELOLDVA
 button.PLAY	JÁTÉK
 button.Unlockables	Feloldható
 button.Network	Hálózat

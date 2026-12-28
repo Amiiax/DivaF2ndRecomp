@@ -2677,6 +2677,7 @@ button.GRAPH	그래프
 button.WATCH VIDEO	PV 보기
 button.CUSTOMIZE	스타일
 button.UNLOCKABLES	해금 목록
+button.UNLOCKED	해금
 button.PLAY	플레이
 button.Unlockables	해금 목록
 button.Network	네트워크

@@ -3041,6 +3041,7 @@ button.GRAPH	גרף
 button.WATCH VIDEO	צפייה בסרטון
 button.CUSTOMIZE	התאמה
 button.UNLOCKABLES	פתיחות
+button.UNLOCKED	נפתח
 button.PLAY	שחק
 button.Unlockables	פתיחות
 button.Network	רשת

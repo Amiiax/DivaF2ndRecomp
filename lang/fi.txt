@@ -2675,6 +2675,7 @@ button.GRAPH	KAAVIO
 button.WATCH VIDEO	KATSO VIDEO
 button.CUSTOMIZE	ASU
 button.UNLOCKABLES	AVATTAVAT
+button.UNLOCKED	AVATTU
 button.PLAY	PELAA
 button.Unlockables	Avattavat
 button.Network	Verkko

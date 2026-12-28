@@ -2675,6 +2675,7 @@ button.GRAPH	GRAF
 button.WATCH VIDEO	PŘEHRÁT KLIP
 button.CUSTOMIZE	VZHLED
 button.UNLOCKABLES	K ODEMČENÍ
+button.UNLOCKED	ODEMČENO
 button.PLAY	HRÁT
 button.Unlockables	K odemčení
 button.Network	Síť

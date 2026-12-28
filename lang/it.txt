@@ -3047,6 +3047,7 @@ button.GRAPH	GRAFICO
 button.WATCH VIDEO	GUARDA VIDEO
 button.CUSTOMIZE	PERSONALIZZA
 button.UNLOCKABLES	SBLOCCABILI
+button.UNLOCKED	SBLOCCATO
 button.PLAY	GIOCA
 button.Unlockables	Sbloccabili
 button.Network	Rete

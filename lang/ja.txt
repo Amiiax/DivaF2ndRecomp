@@ -2674,6 +2674,7 @@ button.GRAPH	グラフ
 button.WATCH VIDEO	PV鑑賞
 button.CUSTOMIZE	カスタマイズ
 button.UNLOCKABLES	解放条件
+button.UNLOCKED	解放
 button.PLAY	プレイ
 button.Unlockables	解放条件
 button.Network	ネットワーク

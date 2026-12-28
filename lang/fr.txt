@@ -3544,6 +3544,7 @@ button.GRAPH	COURBE
 button.WATCH VIDEO	VOIR LE CLIP
 button.CUSTOMIZE	PERSONNALISER
 button.UNLOCKABLES	À DÉBLOQUER
+button.UNLOCKED	DÉBLOQUÉ
 button.PLAY	JOUER
 button.Unlockables	À débloquer
 button.Network	Réseau

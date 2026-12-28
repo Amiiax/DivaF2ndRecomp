@@ -3041,6 +3041,7 @@ button.GRAPH	المخطط
 button.WATCH VIDEO	مشاهدة الفيديو
 button.CUSTOMIZE	تخصيص
 button.UNLOCKABLES	قائمة الفتح
+button.UNLOCKED	تم الفتح
 button.PLAY	العب
 button.Unlockables	قائمة الفتح
 button.Network	الشبكة

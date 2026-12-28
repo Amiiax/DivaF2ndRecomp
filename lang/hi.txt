@@ -3041,6 +3041,7 @@ button.GRAPH	ग्राफ़
 button.WATCH VIDEO	वीडियो देखें
 button.CUSTOMIZE	कस्टमाइज़
 button.UNLOCKABLES	अनलॉक सूची
+button.UNLOCKED	अनलॉक हुआ
 button.PLAY	खेलें
 button.Unlockables	अनलॉक सूची
 button.Network	नेटवर्क
