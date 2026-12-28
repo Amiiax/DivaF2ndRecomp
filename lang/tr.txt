@@ -2654,6 +2654,7 @@ menu.Yes, replace 	Evet, üzerine yaz:
 menu.Yes, delete 	Evet, sil: 
 menu.CHOOSE A PICTURE	BİR RESİM SEÇ
 menu.No picture: put JPG or PNG files in the "photos" folder	Resim yok: "photos" klasörüne JPG veya PNG dosyaları koy
+menu.Preparing the shaders, only this once. The game starts right after.	Gölgelendiriciler hazırlanıyor, yalnızca bu seferlik. Oyun hemen ardından başlayacak.
 button.Yes	Evet
 button.No	Hayır
 button.Return to Game	Oyuna dön

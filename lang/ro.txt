@@ -2653,6 +2653,7 @@ menu.Yes, replace 	Da, înlocuiește
 menu.Yes, delete 	Da, șterge 
 menu.CHOOSE A PICTURE	ALEGE O IMAGINE
 menu.No picture: put JPG or PNG files in the "photos" folder	Nicio imagine: pune fișiere JPG sau PNG în dosarul "photos"
+menu.Preparing the shaders, only this once. The game starts right after.	Se pregătesc shaderele, doar de data aceasta. Jocul pornește imediat după.
 button.Yes	Da
 button.No	Nu
 button.Return to Game	Înapoi la joc

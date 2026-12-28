@@ -2663,6 +2663,7 @@ menu.Yes, replace 	Ναι, αντικατάσταση
 menu.Yes, delete 	Ναι, διαγραφή 
 menu.CHOOSE A PICTURE	ΔΙΑΛΕΞΕ ΕΙΚΟΝΑ
 menu.No picture: put JPG or PNG files in the "photos" folder	Καμία εικόνα: βάλε αρχεία JPG ή PNG στον φάκελο "photos"
+menu.Preparing the shaders, only this once. The game starts right after.	Προετοιμασία των shaders, μόνο αυτή τη φορά. Το παιχνίδι ξεκινά αμέσως μετά.
 button.Yes	Ναι
 button.No	Όχι
 button.Return to Game	Πίσω στο παιχνίδι

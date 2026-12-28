@@ -2654,6 +2654,7 @@ menu.Yes, replace 	Sí, substitueix:
 menu.Yes, delete 	Sí, esborra: 
 menu.CHOOSE A PICTURE	TRIA UNA IMATGE
 menu.No picture: put JPG or PNG files in the "photos" folder	Cap imatge: posa fitxers JPG o PNG a la carpeta "photos"
+menu.Preparing the shaders, only this once. The game starts right after.	S'estan preparant els shaders, només aquesta vegada. El joc començarà tot seguit.
 button.Yes	Sí
 button.No	No
 button.Return to Game	Torna al joc

@@ -2662,6 +2662,7 @@ menu.Yes, replace 	Ano, přepsat
 menu.Yes, delete 	Ano, smazat 
 menu.CHOOSE A PICTURE	VYBERTE OBRÁZEK
 menu.No picture: put JPG or PNG files in the "photos" folder	Žádné obrázky: dejte soubory JPG nebo PNG do složky "photos"
+menu.Preparing the shaders, only this once. The game starts right after.	Připravují se shadery, jen tentokrát. Hra se spustí hned potom.
 button.Yes	Ano
 button.No	Ne
 button.Return to Game	Zpět do hry

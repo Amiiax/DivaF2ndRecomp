@@ -2663,6 +2663,7 @@ menu.Yes, replace 	Так, замінити
 menu.Yes, delete 	Так, видалити 
 menu.CHOOSE A PICTURE	ОБЕРІТЬ КАРТИНКУ
 menu.No picture: put JPG or PNG files in the "photos" folder	Картинок немає: покладіть файли JPG або PNG у теку "photos"
+menu.Preparing the shaders, only this once. The game starts right after.	Підготовка шейдерів, лише цього разу. Одразу після цього гра запуститься.
 button.Yes	Так
 button.No	Ні
 button.Return to Game	Назад до гри

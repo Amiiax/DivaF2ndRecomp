@@ -670,6 +670,66 @@ static int prepare_shaders(const char* dir, int once)
 #endif
 }
 
+#ifdef _WIN32
+extern "C" int rsx_d3d12_prepare_percent(void);
+const wchar_t* diva_tr(const wchar_t* en);   /* settings.cpp */
+static LRESULT CALLBACK wait_proc(HWND w, UINT m, WPARAM wp, LPARAM lp)
+{
+    if (m == WM_CLOSE) TerminateProcess(GetCurrentProcess(), 0);   /* the next start goes on from here */
+    return DefWindowProcW(w, m, wp, lp);
+}
+/* Says that the preparation is going on: with an empty cache it takes a minute
+ * or more, before the game has a window. Stays until that one is there, so
+ * that Windows opens it in front. u: event set when the preparation is over. */
+static DWORD WINAPI wait_message(LPVOID u)
+{
+    HANDLE done = (HANDLE)u;
+    if (WaitForSingleObject(done, 700) != WAIT_TIMEOUT) return 0;
+    WNDCLASSW wc = {};
+    wc.lpfnWndProc = wait_proc;
+    wc.hInstance = GetModuleHandleW(NULL);
+    wc.hIcon = LoadIconW(wc.hInstance, MAKEINTRESOURCEW(1));
+    wc.hCursor = LoadCursorW(NULL, (LPCWSTR)IDC_ARROW);
+    wc.hbrBackground = (HBRUSH)(COLOR_BTNFACE + 1);
+    wc.lpszClassName = L"DivaF2ndWait";
+    RegisterClassW(&wc);
+    NONCLIENTMETRICSW nm = { sizeof nm };
+    SystemParametersInfoW(SPI_GETNONCLIENTMETRICS, sizeof nm, &nm, 0);
+    const int line = nm.lfMessageFont.lfHeight < 0 ? -nm.lfMessageFont.lfHeight : 12;   /* follows the screen's scaling */
+    const int W = 36 * line, H = 10 * line;
+    HWND w = CreateWindowExW(WS_EX_APPWINDOW, wc.lpszClassName, L"Project DIVA F 2nd", WS_CAPTION | WS_SYSMENU,
+                             (GetSystemMetrics(SM_CXSCREEN) - W) / 2, (GetSystemMetrics(SM_CYSCREEN) - H) / 2, W, H,
+                             NULL, NULL, wc.hInstance, NULL);
+    if (!w) return 0;
+    RECT r = {}; GetClientRect(w, &r);
+    HWND text = CreateWindowExW(0, L"STATIC", L"", WS_CHILD | WS_VISIBLE | SS_CENTER | SS_NOPREFIX,
+                                line, line, r.right - 2 * line, r.bottom - line, w, NULL, wc.hInstance, NULL);
+    SendMessageW(text, WM_SETFONT, (WPARAM)CreateFontIndirectW(&nm.lfMessageFont), 0);
+    ShowWindow(w, SW_SHOWNORMAL);
+    for (int shown = -1, late = 0; late < 40; ) {        /* 10 s after the end at most */
+        const int pc = rsx_d3d12_prepare_percent();
+        if (pc != shown)
+            SetWindowTextW(text, (std::wstring(diva_tr(L"Preparing the shaders, only this once. The game starts right after."))
+                                  + L"\n\n" + std::to_wstring(shown = pc) + L" %").c_str());
+        if (MsgWaitForMultipleObjects(0, NULL, FALSE, 250, QS_ALLINPUT) == WAIT_TIMEOUT && WaitForSingleObject(done, 0) == WAIT_OBJECT_0) late++;
+        for (MSG m; PeekMessageW(&m, NULL, 0, 0, PM_REMOVE); ) { TranslateMessage(&m); DispatchMessageW(&m); }
+        if (late && !EnumWindows([](HWND o, LPARAM mine) -> BOOL {
+                DWORD pid = 0; GetWindowThreadProcessId(o, &pid);
+                return pid != GetCurrentProcessId() || o == (HWND)mine || !IsWindowVisible(o); }, (LPARAM)w)) break;
+    }
+    DestroyWindow(w);
+    return 0;
+}
+static void prepare_shaders_at_start(const char* dir)
+{
+    const char* hidden = getenv("PS3_WINDOW_HIDDEN");
+    HANDLE done = CreateEventW(NULL, TRUE, FALSE, NULL);
+    if (HANDLE t = done && !(hidden && *hidden == '1') ? CreateThread(NULL, 0, wait_message, done, 0, NULL) : NULL) CloseHandle(t);
+    prepare_shaders(dir, 1);
+    if (done) SetEvent(done);
+}
+#endif
+
 /* What this game needs from the Vulkan renderer: the guest's own programs,
  * draws in batches (one submission per draw is 10 times slower) and its
  * compiled shaders kept on disk, beside D3D12's. Values already in the
@@ -744,13 +804,13 @@ int main(int argc, char** argv)
     if (HMODULE imm = LoadLibraryW(L"imm32.dll"))
         if (auto off = (BOOL (WINAPI*)(DWORD))(void*)GetProcAddress(imm, "ImmDisableIME"))
             printf("[main] IME and text services off: %s\n", off((DWORD)-1) ? "yes" : "no");
+    diva_options_menu_init();
     /* Shaders not prepared yet in this cache (RecompLauncher's own folder, a
      * cleared cache, a new build): compile them now, once, so no song freezes.
      * Vulkan does it in the background. */
     { char d[MAX_PATH]; DWORD n = GetModuleFileNameA(NULL, d, MAX_PATH);
       if (n && n < MAX_PATH - 20) { *strrchr(d, '\\') = 0; strcat(d, "\\..\\..\\shaders");
-                                    prepare_shaders(d, 1); } }
-    diva_options_menu_init();
+                                    prepare_shaders_at_start(d); } }
 #else
     diva_options_menu_init();
     prepare_shaders((os_exe_dir() + "/../../shaders").c_str(), 1);   /* once, so no song freezes */

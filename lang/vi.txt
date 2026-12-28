@@ -2662,6 +2662,7 @@ menu.Yes, replace 	Có, thay thế
 menu.Yes, delete 	Có, xóa 
 menu.CHOOSE A PICTURE	CHỌN HÌNH
 menu.No picture: put JPG or PNG files in the "photos" folder	Không có hình: hãy đặt file JPG hoặc PNG vào thư mục "photos"
+menu.Preparing the shaders, only this once. The game starts right after.	Đang chuẩn bị shader, chỉ lần này thôi. Xong là trò chơi bắt đầu ngay.
 button.Yes	Có
 button.No	Không
 button.Return to Game	Về lại game

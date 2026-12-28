@@ -3024,6 +3024,7 @@ menu.Yes, replace 	Ja, ersetzen:
 menu.Yes, delete 	Ja, löschen: 
 menu.CHOOSE A PICTURE	BILD WÄHLEN
 menu.No picture: put JPG or PNG files in the "photos" folder	Kein Bild: lege JPG oder PNG in den Ordner "photos"
+menu.Preparing the shaders, only this once. The game starts right after.	Die Shader werden vorbereitet, nur dieses eine Mal. Danach startet das Spiel.
 button.Yes	Ja
 button.No	Nein
 button.Return to Game	Zurück zum Spiel

@@ -3028,6 +3028,7 @@ menu.Yes, replace 	हाँ, बदलें:
 menu.Yes, delete 	हाँ, हटाएँ: 
 menu.CHOOSE A PICTURE	तस्वीर चुनें
 menu.No picture: put JPG or PNG files in the "photos" folder	कोई तस्वीर नहीं: "photos" फ़ोल्डर में JPG या PNG फ़ाइलें रखें
+menu.Preparing the shaders, only this once. The game starts right after.	शेडर तैयार किए जा रहे हैं, सिर्फ़ इस बार। इसके तुरंत बाद गेम शुरू होगा।
 button.Yes	हाँ
 button.No	नहीं
 button.Return to Game	गेम पर लौटें

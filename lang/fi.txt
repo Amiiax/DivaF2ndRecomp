@@ -2662,6 +2662,7 @@ menu.Yes, replace 	Kyllä, korvaa:
 menu.Yes, delete 	Kyllä, poista: 
 menu.CHOOSE A PICTURE	VALITSE KUVA
 menu.No picture: put JPG or PNG files in the "photos" folder	Ei kuvia: laita JPG- tai PNG-tiedostoja kansioon "photos"
+menu.Preparing the shaders, only this once. The game starts right after.	Valmistellaan varjostimia, vain tämän kerran. Peli käynnistyy heti sen jälkeen.
 button.Yes	Kyllä
 button.No	Ei
 button.Return to Game	Jatka peliä

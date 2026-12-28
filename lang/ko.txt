@@ -2664,6 +2664,7 @@ menu.Yes, replace 	예, 덮어쓰기:
 menu.Yes, delete 	예, 삭제: 
 menu.CHOOSE A PICTURE	이미지를 선택하세요
 menu.No picture: put JPG or PNG files in the "photos" folder	이미지 없음: "photos" 폴더에 JPG나 PNG 파일을 넣으세요
+menu.Preparing the shaders, only this once. The game starts right after.	셰이더를 준비하는 중입니다. 이번 한 번뿐이며, 끝나면 바로 게임이 시작됩니다.
 button.Yes	예
 button.No	아니요
 button.Return to Game	게임으로

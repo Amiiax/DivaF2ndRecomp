@@ -2985,7 +2985,7 @@ index 246ca166..ed0a3134 100644
      u32 shader_control;       /* SET_SHADER_CONTROL (0x40 = 32-bit colour exports) */
      u32 fragment_program_addr;
 diff --git a/libs/video/rsx_d3d12_backend.c b/libs/video/rsx_d3d12_backend.c
-index 90238150..252de3bb 100644
+index 90238150..0bfb33e5 100644
 --- a/libs/video/rsx_d3d12_backend.c
 +++ b/libs/video/rsx_d3d12_backend.c
 @@ -27,6 +27,7 @@
@@ -7305,7 +7305,7 @@ index 90238150..252de3bb 100644
  int rsx_d3d12_backend_init(u32 w, u32 h, const char* t)
  {
      (void)w; (void)h; (void)t;
-@@ -8186,7 +10874,100 @@ int rsx_d3d12_backend_init(u32 w, u32 h, const char* t)
+@@ -8186,7 +10874,106 @@ int rsx_d3d12_backend_init(u32 w, u32 h, const char* t)
      return -1;
  }
  void rsx_d3d12_backend_shutdown(void) {}
@@ -7342,6 +7342,12 @@ index 90238150..252de3bb 100644
 +        if (b) b->lpVtbl->Release(b);
 +        if (e) e->lpVtbl->Release(e);
 +    }
++}
++/* How far it is, 0..100, for a message shown from another thread. */
++int rsx_d3d12_prepare_percent(void)
++{
++    const LONG n = s_prep_n, i = s_prep_next;
++    return n <= 0 ? 0 : i >= n ? 100 : (int)(i * 100 / n);
 +}
 +int rsx_d3d12_prepare_shaders(const char* dir, int once)
 +{

@@ -3028,6 +3028,7 @@ menu.Yes, replace 	نعم، استبدال
 menu.Yes, delete 	نعم، حذف 
 menu.CHOOSE A PICTURE	اختر صورة
 menu.No picture: put JPG or PNG files in the "photos" folder	لا توجد صور: ضع ملفات JPG أو PNG في مجلد "photos"
+menu.Preparing the shaders, only this once. The game starts right after.	يجري تجهيز المظللات (shaders)، هذه المرة فقط. ستبدأ اللعبة بعدها مباشرة.
 button.Yes	نعم
 button.No	لا
 button.Return to Game	العودة إلى اللعبة

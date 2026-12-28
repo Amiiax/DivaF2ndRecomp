@@ -2989,6 +2989,7 @@ menu.Yes, replace 	Sim, substituir
 menu.Yes, delete 	Sim, excluir 
 menu.CHOOSE A PICTURE	ESCOLHA UMA IMAGEM
 menu.No picture: put JPG or PNG files in the "photos" folder	Nenhuma imagem: coloque JPG ou PNG na pasta "photos"
+menu.Preparing the shaders, only this once. The game starts right after.	Preparando os shaders, só desta vez. O jogo começa logo em seguida.
 button.Yes	Sim
 button.No	Não
 button.Return to Game	Voltar ao jogo

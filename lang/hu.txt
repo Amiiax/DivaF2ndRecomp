@@ -2662,6 +2662,7 @@ menu.Yes, replace 	Igen, csere:
 menu.Yes, delete 	Igen, törlés: 
 menu.CHOOSE A PICTURE	VÁLASSZ KÉPET
 menu.No picture: put JPG or PNG files in the "photos" folder	Nincs kép: tegyél JPG vagy PNG fájlokat a "photos" mappába
+menu.Preparing the shaders, only this once. The game starts right after.	Shaderek előkészítése, csak most az egyszer. Utána rögtön indul a játék.
 button.Yes	Igen
 button.No	Nem
 button.Return to Game	Vissza a játékhoz

@@ -3028,6 +3028,7 @@ menu.Yes, replace 	כן, להחליף
 menu.Yes, delete 	כן, למחוק 
 menu.CHOOSE A PICTURE	בחירת תמונה
 menu.No picture: put JPG or PNG files in the "photos" folder	אין תמונות: שימו קובצי JPG או PNG בתיקייה "photos"
+menu.Preparing the shaders, only this once. The game starts right after.	מכין את השיידרים, רק הפעם. המשחק יתחיל מיד אחר כך.
 button.Yes	כן
 button.No	לא
 button.Return to Game	חזרה למשחק

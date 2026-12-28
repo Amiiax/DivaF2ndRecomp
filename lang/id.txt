@@ -2660,6 +2660,7 @@ menu.Yes, replace 	Ya, timpa
 menu.Yes, delete 	Ya, hapus 
 menu.CHOOSE A PICTURE	PILIH GAMBAR
 menu.No picture: put JPG or PNG files in the "photos" folder	Tidak ada gambar: taruh file JPG atau PNG di folder "photos"
+menu.Preparing the shaders, only this once. The game starts right after.	Menyiapkan shader, hanya kali ini. Setelah itu game langsung dimulai.
 button.Yes	Ya
 button.No	Tidak
 button.Return to Game	Lanjut main

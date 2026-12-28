@@ -2653,6 +2653,7 @@ menu.Yes, replace 	Ja, erstatt
 menu.Yes, delete 	Ja, slett 
 menu.CHOOSE A PICTURE	VELG ET BILDE
 menu.No picture: put JPG or PNG files in the "photos" folder	Ingen bilder: legg JPG- eller PNG-filer i mappen "photos"
+menu.Preparing the shaders, only this once. The game starts right after.	Gjør klar shaderne, bare denne ene gangen. Spillet starter rett etterpå.
 button.Yes	Ja
 button.No	Nei
 button.Return to Game	Til spillet

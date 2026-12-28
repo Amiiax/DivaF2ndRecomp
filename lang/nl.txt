@@ -2660,6 +2660,7 @@ menu.Yes, replace 	Ja, vervang
 menu.Yes, delete 	Ja, wis 
 menu.CHOOSE A PICTURE	KIES EEN AFBEELDING
 menu.No picture: put JPG or PNG files in the "photos" folder	Geen afbeelding: zet JPG- of PNG-bestanden in de map "photos"
+menu.Preparing the shaders, only this once. The game starts right after.	De shaders worden klaargemaakt, alleen deze keer. Daarna start het spel meteen.
 button.Yes	Ja
 button.No	Nee
 button.Return to Game	Terug naar spel

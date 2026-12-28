@@ -3028,6 +3028,7 @@ menu.Yes, replace 	ใช่ แทนที่
 menu.Yes, delete 	ใช่ ลบ 
 menu.CHOOSE A PICTURE	เลือกภาพ
 menu.No picture: put JPG or PNG files in the "photos" folder	ไม่มีภาพ: ใส่ไฟล์ JPG หรือ PNG ในโฟลเดอร์ "photos"
+menu.Preparing the shaders, only this once. The game starts right after.	กำลังเตรียมเชดเดอร์ แค่ครั้งนี้ครั้งเดียว เสร็จแล้วเกมจะเริ่มทันที
 button.Yes	ใช่
 button.No	ไม่
 button.Return to Game	กลับสู่เกม

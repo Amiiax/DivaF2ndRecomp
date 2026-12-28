@@ -2662,6 +2662,7 @@ menu.Yes, replace 	Да, заменить:
 menu.Yes, delete 	Да, удалить: 
 menu.CHOOSE A PICTURE	ВЫБЕРИТЕ КАРТИНКУ
 menu.No picture: put JPG or PNG files in the "photos" folder	Нет картинок: положите файлы JPG или PNG в папку "photos"
+menu.Preparing the shaders, only this once. The game starts right after.	Подготовка шейдеров, только в этот раз. Сразу после этого игра запустится.
 button.Yes	Да
 button.No	Нет
 button.Return to Game	Вернуться в игру

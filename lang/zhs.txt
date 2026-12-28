@@ -2663,6 +2663,7 @@ menu.Yes, replace 	是，替换：
 menu.Yes, delete 	是，删除：
 menu.CHOOSE A PICTURE	选择图片
 menu.No picture: put JPG or PNG files in the "photos" folder	没有图片：请将JPG或PNG文件放入"photos"文件夹
+menu.Preparing the shaders, only this once. The game starts right after.	正在准备着色器，只需这一次。完成后游戏会立即开始。
 button.Yes	是
 button.No	否
 button.Return to Game	返回游戏

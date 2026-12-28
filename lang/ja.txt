@@ -2663,6 +2663,7 @@ menu.Yes, replace 	はい、上書き:
 menu.Yes, delete 	はい、削除: 
 menu.CHOOSE A PICTURE	画像を選択
 menu.No picture: put JPG or PNG files in the "photos" folder	画像がありません："photos"フォルダにJPGかPNGを入れてください
+menu.Preparing the shaders, only this once. The game starts right after.	シェーダーを準備しています（今回だけ）。終わるとすぐにゲームが始まります。
 button.Return to Game	ゲームに戻る
 button.Retry	リトライ
 button.Return to Song Select	選曲に戻る
