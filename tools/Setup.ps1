@@ -144,6 +144,20 @@ function Confirm-Rpcs3Firmware([int] $ProcessId) {
     } catch { }
 }
 
+# RPCS3 says in a box, hidden too, why it cannot install the firmware: its text, or ''.
+function Get-Rpcs3FirmwareError([int] $ProcessId) {
+    try {
+        $A = [Windows.Automation.AutomationElement]
+        $box = $A::RootElement.FindFirst([Windows.Automation.TreeScope]::Children, (New-Object Windows.Automation.AndCondition (
+            (New-Object Windows.Automation.PropertyCondition ($A::ProcessIdProperty, $ProcessId)),
+            (New-Object Windows.Automation.PropertyCondition ($A::NameProperty, 'Firmware Installation Failed')))))
+        if (-not $box) { return '' }
+        $text = $box.FindFirst([Windows.Automation.TreeScope]::Descendants,
+            (New-Object Windows.Automation.PropertyCondition ($A::ControlTypeProperty, [Windows.Automation.ControlType]::Text)))
+        if ($text) { return $text.Current.Name } else { return 'Firmware installation failed' }
+    } catch { return '' }
+}
+
 # RPCS3 is a GUI program: run it hidden and wait for it. --decrypt exits on its
 # own; --installfw stays open afterwards (it boots the firmware to precompile
 # it), so with -DoneLine we watch its log for that line and close it ourselves.
@@ -171,7 +185,15 @@ function Invoke-Rpcs3 {
     $p = Start-Process -FilePath $Rpcs3 -ArgumentList $Switch, "`"$Path`"" -PassThru -WindowStyle Hidden
     $deadline = (Get-Date).AddMinutes(15)
     while (-not $p.HasExited) {
-        if ($Switch -eq '--installfw') { Confirm-Rpcs3Firmware $p.Id }
+        if ($Switch -eq '--installfw') {
+            Confirm-Rpcs3Firmware $p.Id
+            $why = Get-Rpcs3FirmwareError $p.Id
+            if ($why) {
+                Stop-Process -Id $p.Id -Force -ErrorAction SilentlyContinue
+                Remove-Item $Path   # damaged: the next run downloads it again
+                Fail "RPCS3 could not install the PS3 firmware ($why). Its file was removed: start again to download a new one"
+            }
+        }
         if ($DoneLine -and (Test-LogLine $log $DoneLine)) {
             Start-Sleep -Seconds 2
             Stop-Process -Id $p.Id -Force -ErrorAction SilentlyContinue
