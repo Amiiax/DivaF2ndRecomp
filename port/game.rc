@@ -1,0 +1,3 @@
+// Paths as UTF-8 (Windows 10 1903 and later): the program's folder can have
+// letters that this PC's own code page lacks, such as Japanese ones.
+1 24 "game.manifest"

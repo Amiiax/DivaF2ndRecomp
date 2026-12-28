@@ -35,7 +35,7 @@ function Invoke-Tool([string] $Exe, [string[]] $Arguments) {
     if ($LASTEXITCODE) { Write-Host "ERROR: $(Split-Path $Exe -Leaf) failed (exit code $LASTEXITCODE)" -ForegroundColor Red; exit 1 }
 }
 function Build-Linux {
-    $env:PATH = (Get-Content "$Root\toolchain\path.txt" -Raw).Trim() + ";$Root\ext\python;$env:PATH"
+    $env:PATH = (Get-Content "$Root\toolchain\path.txt" -Raw -Encoding OEM).Trim() + ";$Root\ext\python;$env:PATH"
     $sys = "$Root\ext\linux-sysroot"; $vk = "$Root\ext\vulkan"; $ff = "$Root\ext\ffmpeg-linux"; $b = "$Root\port\build-linux"
     Invoke-Tool powershell @('-NoProfile', '-ExecutionPolicy', 'Bypass', '-File', "$PSScriptRoot\Get-Vulkan.ps1", '-SourcesOnly')
     if (-not (Test-Path "$sys\.ready")) {

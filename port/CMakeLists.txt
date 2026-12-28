@@ -243,11 +243,11 @@ if(SPU_SOURCES)
     endif()
 endif()
 
-# app.rc carries the icon, the version block and the manifest, and needs a
+# app.rc carries the icon and the version block, game.rc the manifest; they need a
 # resource compiler. Listing it as a source on a host that has none is not a
 # link error, it is a "no rule to make" for a file nothing can consume.
 if(WIN32 AND EXISTS "${CMAKE_CURRENT_SOURCE_DIR}/app.rc")
-    target_sources(${PROJECT_NAME} PRIVATE "${CMAKE_CURRENT_SOURCE_DIR}/app.rc")
+    target_sources(${PROJECT_NAME} PRIVATE "${CMAKE_CURRENT_SOURCE_DIR}/app.rc" "${CMAKE_CURRENT_SOURCE_DIR}/game.rc")
 endif()
 # F1 options menu drawn over the game window (options_menu.cpp). It is also
 # where the player types (cellOskDialog).

@@ -33,6 +33,9 @@ $env:PYTHONUTF8 = '1'
 $Root = Split-Path $PSScriptRoot -Parent
 # PowerShell reads [ ] in a path as a wildcard: nothing below would find its files.
 if ($Root -match '[\[\]]') { Write-Host 'ERROR: the folder of the program has [ or ] in its name, which the setup cannot read: rename it, or move it to one such as C:\DivaF2ndRecomp, and start again' -ForegroundColor Red; exit 1 }
+# RPCS3 cannot open a file whose path has letters outside this PC's code page.
+$ansi = [Text.Encoding]::Default
+if ($ansi.GetString($ansi.GetBytes($Root)) -cne $Root) { Write-Host 'ERROR: the folder of the program has letters that the language of this Windows lacks (Japanese ones, for example), which a tool of the setup cannot read: rename it, or move it to one such as C:\DivaF2ndRecomp, and start again' -ForegroundColor Red; exit 1 }
 Set-Location $Root
 
 # Pinned versions (the ones the port was developed and tested with).
@@ -247,7 +250,7 @@ foreach ($t in $Toolchain) {
 if (Test-Path $downloads) { Remove-Item -Recurse -Force $downloads -ErrorAction SilentlyContinue }
 # build.cmd reads the same PATH from here, so the versions live in this table only.
 $toolPath = ($Toolchain | ForEach-Object { "$ToolDir\$($_.Path)" }) -join ';'
-Set-Content "$ToolDir\path.txt" $toolPath -Encoding ASCII
+Set-Content "$ToolDir\path.txt" $toolPath -Encoding OEM   # as cmd reads it
 $env:Path = "$toolPath;$env:Path"
 
 # ---------------------------------------------------------------------------

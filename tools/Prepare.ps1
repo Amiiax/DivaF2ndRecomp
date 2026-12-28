@@ -13,6 +13,9 @@ $ErrorActionPreference = 'Stop'
 $Root = Split-Path $PSScriptRoot -Parent
 # PowerShell reads [ ] in a path as a wildcard: nothing below would find its files.
 if ($Root -match '[\[\]]') { [Console]::Out.WriteLine('Setup failed: the folder of the program has [ or ] in its name, which the setup cannot read: rename it, or move it to one such as C:\DivaF2ndRecomp, and start again.'); exit 1 }
+# RPCS3 cannot open a file whose path has letters outside this PC's code page.
+$ansi = [Text.Encoding]::Default
+if ($ansi.GetString($ansi.GetBytes($Root)) -cne $Root) { [Console]::Out.WriteLine('Setup failed: the folder of the program has letters that the language of this Windows lacks (Japanese ones, for example), which a tool of the setup cannot read: rename it, or move it to one such as C:\DivaF2ndRecomp, and start again.'); exit 1 }
 Set-Location $Root
 # Inherited by every tool and compiler: the PC stays usable during the setup.
 try { (Get-Process -Id $PID).PriorityClass = 'BelowNormal' } catch { }

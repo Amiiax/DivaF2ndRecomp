@@ -8,7 +8,7 @@ $Root = Split-Path $PSScriptRoot -Parent
 $Vk   = "$Root\ext\vulkan"
 if (-not $SourcesOnly -and (Test-Path "$Vk\glslang-install\lib\cmake\glslang\glslang-config.cmake")) { 'ext\vulkan is ready.'; exit 0 }
 if (-not (Test-Path "$Root\toolchain\path.txt")) { throw 'The build tools are missing: run tools\Setup.ps1 first.' }
-$env:PATH = (Get-Content "$Root\toolchain\path.txt" -Raw).Trim() + ";$Root\ext\python;$env:PATH"
+$env:PATH = (Get-Content "$Root\toolchain\path.txt" -Raw -Encoding OEM).Trim() + ";$Root\ext\python;$env:PATH"
 
 function Invoke-Tool { param([string] $Exe, [string[]] $Arguments)
     $ErrorActionPreference = 'Continue'   # a warning on stderr is not a failure, even redirected
