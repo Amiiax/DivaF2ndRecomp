@@ -8,7 +8,8 @@ extern "C" {
 #endif
 
 typedef struct DivaOptions {
-    int fps60;          /* frame rate: 0 the game's native 30, 1 the 60 fps patch, 2 120 fps (experimental) */
+    int fps60;          /* frame rate: 0 the game's native 30, 1 the 60 fps patch */
+    int framegen;       /* pictures made between the game's: 0 off, 1 one for each refresh of the screen, else that many a second */
     int fullscreen;     /* 1: borderless fullscreen */
     int size;           /* index in diva_window_sizes */
     int vsync;          /* 0 off, 1 on (present on the vblank), 2 smooth (newest frame at the vblank) */

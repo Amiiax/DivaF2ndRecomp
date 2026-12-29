@@ -17,7 +17,10 @@ void diva_options_load(const wchar_t *ini, DivaOptions *o)
 {
     wchar_t v[32];
     {   const UINT fps = GetPrivateProfileIntW(L"Options", L"Fps", 60, ini);
-        o->fps60 = fps == 30 ? 0 : fps == 120 ? 2 : 1; }
+        o->fps60 = fps != 30;
+        /* 120 fps, before frame generation: that now */
+        o->framegen = (int)GetPrivateProfileIntW(L"Options", L"FrameGeneration", fps == 120, ini); }
+    if (o->framegen < 0) o->framegen = 0;
     o->fullscreen = GetPrivateProfileIntW(L"Options", L"Fullscreen", 0, ini) != 0;
     GetPrivateProfileStringW(L"Options", L"WindowSize", L"1280x720", v, 32, ini);
     o->size = 0;
@@ -61,7 +64,8 @@ static void put_int(const wchar_t *ini, const wchar_t *key, int v)
 
 void diva_options_save(const wchar_t *ini, const DivaOptions *o)
 {
-    WritePrivateProfileStringW(L"Options", L"Fps", o->fps60 == 0 ? L"30" : o->fps60 == 2 ? L"120" : L"60", ini);
+    WritePrivateProfileStringW(L"Options", L"Fps", o->fps60 ? L"60" : L"30", ini);
+    put_int(ini, L"FrameGeneration", o->framegen);
     WritePrivateProfileStringW(L"Options", L"Fullscreen", o->fullscreen ? L"1" : L"0", ini);
     WritePrivateProfileStringW(L"Options", L"WindowSize", diva_window_sizes[o->size], ini);
     put_int(ini, L"VSync", o->vsync);

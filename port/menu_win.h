@@ -81,6 +81,13 @@ static bool game_area(int* w, int* h)
     return IsWindowVisible(s_game) && !IsIconic(s_game) && *w > 0 && *h > 0;
 }
 
+static int screen_hz(void)
+{
+    MONITORINFOEXW mi; mi.cbSize = sizeof mi;
+    DEVMODEW dm = {}; dm.dmSize = sizeof dm;
+    return GetMonitorInfoW(MonitorFromWindow(s_game, MONITOR_DEFAULTTOPRIMARY), &mi) &&
+           EnumDisplaySettingsW(mi.szDevice, ENUM_CURRENT_SETTINGS, &dm) ? (int)dm.dmDisplayFrequency : 0;
+}
 static bool game_fullscreen(void) { return (GetWindowLongPtrW(s_game, GWL_STYLE) & WS_POPUP) != 0; }
 
 static const bool kPhone = false;

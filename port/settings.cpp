@@ -6,6 +6,7 @@
 
 extern "C" {
 extern int g_rsx_vsync;                                    /* rsx_port.c */
+extern volatile int g_rsx_framegen;
 extern volatile int g_rsx_aniso;
 extern volatile int g_rsx_stretch;
 extern volatile float g_audio_volume;                      /* cellAudio.c */
@@ -23,6 +24,7 @@ wchar_t g_settings_ini[MAX_PATH];
 void settings_apply()
 {
     g_rsx_vsync = g_opt.vsync;
+    g_rsx_framegen = g_opt.framegen;
     const float v = (float)g_opt.volume / 100.0f;
     g_audio_volume = v * v;                       /* perceptual curve */
     g_audio_mute_background = g_opt.mute_bg;
@@ -109,7 +111,6 @@ void settings_init()
     set_default("PS3_WINDOW_SIZE", os_utf8(diva_window_sizes[g_opt.size]));
     set_default("PS3_RENDER_HEIGHT", os_utf8(diva_render_heights[g_opt.res]));
     set_default("DIVA_60FPS", g_opt.fps60 ? "1" : "0");
-    if (g_opt.fps60 == 2) set_default("DIVA_FPS", "120");
     const char* vs = getenv("D3D12_VSYNC");
     if (vs && *vs == '0') g_opt.vsync = 0;
     else if (vs && *vs == '2') g_opt.vsync = 2;

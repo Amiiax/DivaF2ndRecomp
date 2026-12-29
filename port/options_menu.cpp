@@ -47,6 +47,7 @@ extern int (*g_rsx_key_hook)(void* hwnd, unsigned vk);    /* rsx_d3d12_backend.c
 void* rsx_d3d12_window(void);
 #endif
 extern volatile float g_rsx_fps;
+extern volatile float g_rsx_framegen_fps;
 extern volatile int g_ps3_paused;                          /* cellAudio.c */
 extern volatile int g_pad_suppress;                        /* cellPad.c */
 extern volatile unsigned short g_pad_menu_buttons;         /* cellPad.c */
@@ -224,7 +225,7 @@ struct Row {
 void diva_unlock_all(void);     /* unlock_all.cpp */
 int  diva_unlock_state(void);
 static const wchar_t kUnlockHelp[] = L"Songs, modules, items, skins, DIVA Room, gallery. Your saves are copied first";
-enum { ID_NONE, ID_MODE, ID_SIZE, ID_VSYNC, ID_FPSC, ID_RATE, ID_PAUSE, ID_VOL, ID_MUTE, ID_RESETKEYS, ID_ANISO, ID_ASPECT,
+enum { ID_NONE, ID_MODE, ID_SIZE, ID_VSYNC, ID_FPSC, ID_RATE, ID_FRAMEGEN, ID_PAUSE, ID_VOL, ID_MUTE, ID_RESETKEYS, ID_ANISO, ID_ASPECT,
        ID_LOGOS, ID_RUMBLE, ID_BMONTH, ID_BDAY, ID_HD, ID_HDMAKE, ID_MOD, ID_MODSDIR, ID_DLCDIR, ID_EDITSDIR,
        ID_SHOTSDIR, ID_PHOTOSDIR, ID_BACKUPSDIR, ID_RES, ID_ICONS, ID_LANG, ID_UNLOCK, ID_PICK, ID_RESTORE };
 
@@ -470,6 +471,9 @@ static std::vector<std::wstring> folders(const std::wstring& dir)
     return v;
 }
 
+static const int kGenRates[3] = { 120, 144, 240 };
+static int s_framegen;              /* the row's choice: off, automatic, then kGenRates */
+
 static void build_model(void)
 {
     s_tabs.clear();
@@ -490,13 +494,21 @@ static void build_model(void)
             copies.push_back(d);
         }
     }
+    /* the rates below the screen's: at its own, Automatic is the same */
+    std::vector<std::wstring> gens{ L"Off", L"Automatic" };
+    s_framegen = s_opt.framegen ? 1 : 0;
+    const int hz = screen_hz();
+    for (int i = 0; i < 3 && kGenRates[i] + 2 < hz; i++) {
+        gens.push_back(std::to_wstring(kGenRates[i]) + L" fps");
+        if (s_opt.framegen == kGenRates[i]) s_framegen = 2 + i;
+    }
     s_tabs.push_back({ L"Display", 0, {
         { L"Display mode", R_CHOICE, &s_opt.fullscreen, { L"Windowed", L"Fullscreen" }, 0, 0, nullptr, false, ID_MODE },
         { L"Window size", R_CHOICE, &s_opt.size, sizes, 0, 0, L"Size of the window when not in fullscreen", false, ID_SIZE },
         { L"Render resolution", R_CHOICE, &s_opt.res, { L"720p (original)", L"1080p", L"1440p", L"2160p (4K)" }, 0, 0,
           L"Sharper image and interface", false, ID_RES },
         { L"VSync", R_CHOICE, &s_opt.vsync, { L"Off", L"On", L"Smooth" }, 0, 0,
-          L"Smooth: 120 fps on any screen, no tearing. Off: may tear", false, ID_VSYNC },
+          L"Smooth: does not wait for the screen, no tearing. Off: may tear", false, ID_VSYNC },
         { L"FPS counter", R_CHOICE, &s_opt.show_fps, { L"Off", L"On" }, 0, 0, nullptr, false, ID_FPSC },
         { L"Texture filtering", R_CHOICE, &s_opt.aniso, { L"As the game", L"Anisotropic 2x", L"Anisotropic 4x", L"Anisotropic 8x", L"Anisotropic 16x" },
           0, 0, L"Sharper textures seen at an angle (floors, stages)", false, ID_ANISO },
@@ -508,7 +520,9 @@ static void build_model(void)
         { L"Aspect ratio", R_CHOICE, &s_opt.stretch, { L"16:9 (black bars)", L"Stretch" }, 0, 0, L"On a screen that is not 16:9", false, ID_ASPECT },
     }});
     s_tabs.push_back({ L"Game", 1, {
-        { L"Frame rate", R_CHOICE, &s_opt.fps60, { L"30 fps (original)", L"60 fps", L"120 fps (experimental)" }, 0, 0, L"120: a 120 Hz screen, or VSync Smooth", false, ID_RATE },
+        { L"Frame rate", R_CHOICE, &s_opt.fps60, { L"30 fps (original)", L"60 fps" }, 0, 0, nullptr, false, ID_RATE },
+        { L"Frame generation", R_CHOICE, &s_framegen, gens, 0, 0,
+          L"Makes pictures between the game's own, up to your screen's refresh rate. What you see comes about one frame later", false, ID_FRAMEGEN },
         { L"Language", R_CHOICE, &s_opt.language, lang_names(), 0, 0,
           L"The game's menus (not the songs or the lyrics). Applies the next time the game starts", false, ID_LANG, true },
         { L"Pause in background", R_CHOICE, &s_opt.pause_bg, { L"Off", L"On" }, 0, 0, L"Pause while another window has the focus", false, ID_PAUSE },
@@ -701,9 +715,9 @@ static void change(int dir)
         }
         return;
     }
+    if (r.id == ID_FRAMEGEN) s_opt.framegen = s_framegen < 2 ? s_framegen : kGenRates[s_framegen - 2];
     settings_apply();
-    if (r.id == ID_RATE || r.id == ID_VSYNC)   /* after apply_runtime: 120 fps depends on VSync */
-        diva_request_fps(s_opt.fps60 == 2 ? 120 : s_opt.fps60 ? 60 : 30);
+    if (r.id == ID_RATE) diva_request_fps(s_opt.fps60 ? 60 : 30);
     save_all();
 }
 
@@ -1148,7 +1162,7 @@ static void draw_fps(int* w, int* h, float k)
 {
     wchar_t s[32];
     if (g_ps3_paused) swprintf(s, 32, L"%ls", diva_tr(L"PAUSED"));
-    else swprintf(s, 32, L"%.0f FPS", (double)g_rsx_fps);
+    else swprintf(s, 32, L"%.0f FPS", (double)(g_rsx_framegen_fps > 0 ? g_rsx_framegen_fps : g_rsx_fps));
     static int trace = -1;   /* DIVA_FPS_TRACE=1: log what the counter shows */
     if (trace < 0) trace = getenv("DIVA_FPS_TRACE") ? 1 : 0;
     if (trace) fprintf(stderr, "[fps counter] %llu ms: %ls\n", (unsigned long long)GetTickCount64(), s);
