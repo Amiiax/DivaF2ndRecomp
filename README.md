@@ -346,7 +346,7 @@ screen (**Auto**), or 120, 144 or 240 a second where the screen goes higher. Son
 - What you see comes about one frame later than without it (around 25 ms on a 100 Hz screen). If your timing feels off, redo the game's calibration, or turn it off.
 - The edges of very fast moves can be a little blurred, and lights that flash are blended.
 - It asks more of the graphics card. When the card cannot keep up, fewer pictures are made.
-- On a 60 Hz screen at 60 fps there is nothing to add. It needs Direct3D 12: the Linux and Android versions do not have it.
+- On a 60 Hz screen at 60 fps there is nothing to add. The Android version does not have it.
 - It has its own timing, so the VSync setting does nothing while it is on.
 </details>
 
