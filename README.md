@@ -231,7 +231,7 @@ on its next start. The `.rap` license files are not needed.
 
 ## Your own music in Edit Mode
 
-Create a `music` folder next to `DivaF2nd.exe` and put your `.mp3` files in it (not in sub-folders). They are listed
+Create a `music` folder next to `DivaF2nd.exe` and put your `.mp3` files in it (sub-folders work too). They are listed
 in Edit Mode, in the **MP3** tab of the song list, under their file name.
 
 When the game asks for a text (the name of a playlist, the title of an Edit, its comments...), type it on the keyboard,
