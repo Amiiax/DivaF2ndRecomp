@@ -2626,8 +2626,6 @@ menu.PAUSED	JEDA
 menu.Master volume	Volume utama
 menu.Mute in background	Bisu di latar belakang
 menu.Silence while another window has the focus	Tanpa suara saat jendela lain aktif
-menu.Controller vibration	Getaran controller
-menu.0 % turns it off	0 % mematikannya
 menu.Triangle	Segitiga
 menu.Circle	Lingkaran
 menu.Cross	Silang

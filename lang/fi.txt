@@ -2628,8 +2628,6 @@ menu.PAUSED	TAUKO
 menu.Master volume	Pää-äänenvoimakkuus
 menu.Mute in background	Mykistä taustalla
 menu.Silence while another window has the focus	Hiljaa, kun toinen ikkuna on aktiivinen
-menu.Controller vibration	Ohjaimen tärinä
-menu.0 % turns it off	0 % kytkee sen pois
 menu.Triangle	Kolmio
 menu.Circle	Ympyrä
 menu.Cross	Risti

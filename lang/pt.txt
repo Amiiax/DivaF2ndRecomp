@@ -2955,8 +2955,6 @@ menu.PAUSED	PAUSA
 menu.Master volume	Volume geral
 menu.Mute in background	Mudo em segundo plano
 menu.Silence while another window has the focus	Sem som quando outra janela está ativa
-menu.Controller vibration	Vibração do controle
-menu.0 % turns it off	0 % desativa
 menu.Triangle	Triângulo
 menu.Circle	Círculo
 menu.Cross	Cruz

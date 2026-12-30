@@ -2620,8 +2620,6 @@ menu.PAUSED	EN PAUSA
 menu.Master volume	Volum general
 menu.Mute in background	Silenci en segon pla
 menu.Silence while another window has the focus	Sense so si una altra finestra és activa
-menu.Controller vibration	Vibració del comandament
-menu.0 % turns it off	0 % la desactiva
 menu.Triangle	Triangle
 menu.Circle	Cercle
 menu.Cross	Creu

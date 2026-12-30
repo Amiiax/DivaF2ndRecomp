@@ -2630,8 +2630,6 @@ menu.PAUSED	일시 정지
 menu.Master volume	전체 음량
 menu.Mute in background	비활성 시 음소거
 menu.Silence while another window has the focus	다른 창을 쓰는 동안 소리를 끕니다
-menu.Controller vibration	컨트롤러 진동
-menu.0 % turns it off	0%면 꺼집니다
 menu.Triangle	세모
 menu.Circle	동그라미
 menu.Cross	엑스

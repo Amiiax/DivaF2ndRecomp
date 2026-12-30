@@ -2628,8 +2628,6 @@ menu.PAUSED	ПАУЗА
 menu.Master volume	Общая громкость
 menu.Mute in background	Без звука в фоне
 menu.Silence while another window has the focus	Тишина, пока активно другое окно
-menu.Controller vibration	Вибрация геймпада
-menu.0 % turns it off	0 % отключает её
 menu.Triangle	Треугольник
 menu.Circle	Круг
 menu.Cross	Крест

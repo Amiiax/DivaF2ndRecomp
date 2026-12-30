@@ -2629,8 +2629,6 @@ menu.PAUSED	暂停
 menu.Master volume	主音量
 menu.Mute in background	在背景时静音
 menu.Silence while another window has the focus	使用其他窗口时静音
-menu.Controller vibration	手柄震动
-menu.0 % turns it off	0 %为关闭
 menu.Triangle	三角
 menu.Circle	圆形
 menu.Cross	叉

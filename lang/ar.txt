@@ -2994,8 +2994,6 @@ menu.PAUSED	متوقف مؤقتًا
 menu.Master volume	مستوى الصوت
 menu.Mute in background	كتم الصوت في الخلفية
 menu.Silence while another window has the focus	بلا صوت عند استخدام نافذة أخرى
-menu.Controller vibration	اهتزاز يد التحكم
-menu.0 % turns it off	0 % يوقفه
 menu.Triangle	مثلث
 menu.Circle	دائرة
 menu.Cross	إكس

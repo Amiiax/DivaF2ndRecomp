@@ -2990,8 +2990,6 @@ menu.PAUSED	PAUSE
 menu.Master volume	Gesamtlautstärke
 menu.Mute in background	Stumm im Hintergrund
 menu.Silence while another window has the focus	Kein Ton, wenn ein anderes Fenster aktiv ist
-menu.Controller vibration	Controller-Vibration
-menu.0 % turns it off	0 % schaltet sie aus
 menu.Triangle	Dreieck
 menu.Circle	Kreis
 menu.Cross	Kreuz

@@ -2619,8 +2619,6 @@ menu.PAUSED	PAUSE
 menu.Master volume	Samlet lydstyrke
 menu.Mute in background	Lydløs i baggrunden
 menu.Silence while another window has the focus	Ingen lyd, når et andet vindue er aktivt
-menu.Controller vibration	Vibration
-menu.0 % turns it off	0 % slår den fra
 menu.Triangle	Trekant
 menu.Circle	Cirkel
 menu.Cross	Kryds

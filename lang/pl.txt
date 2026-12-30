@@ -2628,8 +2628,6 @@ menu.PAUSED	PAUZA
 menu.Master volume	Głośność ogólna
 menu.Mute in background	Wycisz w tle
 menu.Silence while another window has the focus	Cisza, gdy aktywne jest inne okno
-menu.Controller vibration	Wibracje pada
-menu.0 % turns it off	0 % wyłącza je
 menu.Triangle	Trójkąt
 menu.Circle	Kółko
 menu.Cross	Krzyżyk

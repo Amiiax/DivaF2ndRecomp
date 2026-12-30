@@ -2629,8 +2629,6 @@ menu.PAUSED	一時停止
 menu.Master volume	全体の音量
 menu.Mute in background	非アクティブ時に消音
 menu.Silence while another window has the focus	ほかのウィンドウを使用中は音を消します
-menu.Controller vibration	コントローラーの振動
-menu.0 % turns it off	0 %でオフ
 menu.Triangle	三角
 menu.Circle	丸
 menu.Cross	バツ

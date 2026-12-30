@@ -2619,8 +2619,6 @@ menu.PAUSED	PAUZĂ
 menu.Master volume	Volum general
 menu.Mute in background	Fără sunet în fundal
 menu.Silence while another window has the focus	Liniște când folosești altă fereastră
-menu.Controller vibration	Vibrația controlerului
-menu.0 % turns it off	0% o oprește
 menu.Triangle	Triunghi
 menu.Circle	Cerc
 menu.Cross	Cruce

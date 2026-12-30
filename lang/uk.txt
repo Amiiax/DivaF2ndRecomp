@@ -2629,8 +2629,6 @@ menu.PAUSED	ПАУЗА
 menu.Master volume	Загальна гучність
 menu.Mute in background	Без звуку у фоні
 menu.Silence while another window has the focus	Тиша, коли активне інше вікно
-menu.Controller vibration	Вібрація геймпада
-menu.0 % turns it off	0% вимикає її
 menu.Triangle	Трикутник
 menu.Circle	Коло
 menu.Cross	Хрестик

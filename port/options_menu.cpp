@@ -226,7 +226,7 @@ void diva_unlock_all(void);     /* unlock_all.cpp */
 int  diva_unlock_state(void);
 static const wchar_t kUnlockHelp[] = L"Songs, modules, items, skins, DIVA Room, gallery. Your saves are copied first";
 enum { ID_NONE, ID_MODE, ID_SIZE, ID_VSYNC, ID_FPSC, ID_RATE, ID_FRAMEGEN, ID_PAUSE, ID_VOL, ID_MUTE, ID_RESETKEYS, ID_ANISO, ID_ASPECT,
-       ID_LOGOS, ID_RUMBLE, ID_BMONTH, ID_BDAY, ID_HD, ID_HDMAKE, ID_MOD, ID_MODSDIR, ID_DLCDIR, ID_EDITSDIR,
+       ID_LOGOS, ID_BMONTH, ID_BDAY, ID_HD, ID_HDMAKE, ID_MOD, ID_MODSDIR, ID_DLCDIR, ID_EDITSDIR,
        ID_SHOTSDIR, ID_PHOTOSDIR, ID_BACKUPSDIR, ID_RES, ID_ICONS, ID_LANG, ID_UNLOCK, ID_PICK, ID_RESTORE };
 
 /* Mods tab: one row per folder of mods\ (mods.cpp), next to settings.ini. A
@@ -544,7 +544,6 @@ static void build_model(void)
         { L"Mute in background", R_CHOICE, &s_opt.mute_bg, { L"Off", L"On" }, 0, 0, L"Silence while another window has the focus", false, ID_MUTE },
     }});
     Tab keys{ L"Controls", 3, {} };
-    keys.rows.push_back({ L"Controller vibration", R_CHOICE, &s_opt.vibration, {}, 10, 0, L"0 % turns it off", false, ID_RUMBLE });
     for (int i = 0; i < N_KEYS; i++)
         keys.rows.push_back({ s_keys[i].label, R_KEY, nullptr, {}, 0, i,
                               L"Keyboard key. Cross / Enter, then press the new key (Esc cancels)", false, ID_NONE });

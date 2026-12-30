@@ -2628,8 +2628,6 @@ menu.PAUSED	SZÜNET
 menu.Master volume	Fő hangerő
 menu.Mute in background	Némítás a háttérben
 menu.Silence while another window has the focus	Csend, ha másik ablak aktív
-menu.Controller vibration	Kontroller rezgése
-menu.0 % turns it off	0 %: kikapcsolva
 menu.Triangle	Háromszög
 menu.Circle	Kör
 menu.Cross	Kereszt

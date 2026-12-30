@@ -2626,8 +2626,6 @@ menu.PAUSED	PAUZE
 menu.Master volume	Hoofdvolume
 menu.Mute in background	Stil op de achtergrond
 menu.Silence while another window has the focus	Geen geluid zolang een ander venster actief is
-menu.Controller vibration	Trilling controller
-menu.0 % turns it off	0 % schakelt het uit
 menu.Triangle	Driehoek
 menu.Circle	Cirkel
 menu.Cross	Kruis

@@ -2628,8 +2628,6 @@ menu.PAUSED	PAUZA
 menu.Master volume	Celková hlasitost
 menu.Mute in background	Ztlumit na pozadí
 menu.Silence while another window has the focus	Ticho, když je aktivní jiné okno
-menu.Controller vibration	Vibrace ovladače
-menu.0 % turns it off	0 % je vypne
 menu.Triangle	Trojúhelník
 menu.Circle	Kolečko
 menu.Cross	Křížek

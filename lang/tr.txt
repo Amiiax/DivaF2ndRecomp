@@ -2620,8 +2620,6 @@ menu.PAUSED	DURDU
 menu.Master volume	Ana ses
 menu.Mute in background	Arka planda sessiz
 menu.Silence while another window has the focus	Başka bir pencere öndeyken ses kapanır
-menu.Controller vibration	Kol titreşimi
-menu.0 % turns it off	%0 kapatır
 menu.Triangle	Üçgen
 menu.Circle	Daire
 menu.Cross	Çarpı

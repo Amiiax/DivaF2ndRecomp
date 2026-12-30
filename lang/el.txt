@@ -2629,8 +2629,6 @@ menu.PAUSED	ΠΑΥΣΗ
 menu.Master volume	Γενική ένταση
 menu.Mute in background	Σίγαση στο παρασκήνιο
 menu.Silence while another window has the focus	Ησυχία όταν χρησιμοποιείς άλλο παράθυρο
-menu.Controller vibration	Δόνηση χειριστηρίου
-menu.0 % turns it off	Στο 0% κλείνει
 menu.Triangle	Τρίγωνο
 menu.Circle	Κύκλος
 menu.Cross	Χι

@@ -2619,8 +2619,6 @@ menu.PAUSED	PAUS
 menu.Master volume	Huvudvolym
 menu.Mute in background	Tyst i bakgrunden
 menu.Silence while another window has the focus	Tyst när ett annat fönster är aktivt
-menu.Controller vibration	Vibration
-menu.0 % turns it off	0 % stänger av den
 menu.Triangle	Triangel
 menu.Circle	Cirkel
 menu.Cross	Kryss

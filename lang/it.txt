@@ -3000,8 +3000,6 @@ menu.PAUSED	PAUSA
 menu.Master volume	Volume generale
 menu.Mute in background	Muto in background
 menu.Silence while another window has the focus	Nessun suono quando un'altra finestra è attiva
-menu.Controller vibration	Vibrazione del controller
-menu.0 % turns it off	0 % la disattiva
 menu.Triangle	Triangolo
 menu.Circle	Cerchio
 menu.Cross	Croce
