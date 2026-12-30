@@ -66,11 +66,12 @@ std::string os_utf8(const wchar_t* w)
     return s;
 }
 
-bool os_move(const fs::path& from, const fs::path& to, bool replace)
+bool os_move(const fs::path& from, const fs::path& to, bool replace, std::error_code* why)
 {
     std::error_code ec;
-    if (!replace && fs::exists(to, ec)) return false;   /* shortcut: not atomic, fine while only this process writes there */
+    if (!replace && fs::exists(to, ec)) { if (why) *why = std::make_error_code(std::errc::file_exists); return false; }   /* shortcut: not atomic, fine while only this process writes there */
     fs::rename(from, to, ec);
+    if (why) *why = ec;
     return !ec;
 }
 

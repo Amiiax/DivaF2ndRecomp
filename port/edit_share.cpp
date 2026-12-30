@@ -138,8 +138,7 @@ static bool install(const Bytes& b, const fs::path& dst, const fs::path& file)
                                    "Hatsune Miku: Project DIVA F 2nd", title.c_str(), edit_detail(b).c_str(), 0, "");
     if (n && write_file(tmp / "SECURE.BIN", b.data(), b.size()) && write_file(tmp / "PARAM.PFD", "SECURE.BIN\n", 11) &&
         write_file(tmp / "PARAM.SFO", sfo, n)) {
-        fs::rename(tmp, dst, ec);
-        if (!ec) return true;
+        if (os_move(tmp, dst, false)) return true;
     }
     fs::remove_all(tmp, ec);
     return false;

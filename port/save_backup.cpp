@@ -68,12 +68,10 @@ static void restore_asked(const fs::path& src, const fs::path& base)
     fs::copy(from, part, fs::copy_options::recursive, ec);
     if (ec) { printf("[saves] restore FAILED (%s)\n", ec.message().c_str()); fs::remove_all(part, ec); return; }
     const bool had = fs::exists(src, ec);
-    if (had) fs::rename(src, old, ec);
+    if (had) os_move(src, old, false, &ec);
     if (!ec) {
-        fs::rename(part, src, ec);
-        if (!ec) { printf("[saves] restored %s (%u files)\n", name, files); return; }
-        std::error_code back;
-        if (had) fs::rename(old, src, back);
+        if (os_move(part, src, false, &ec)) { printf("[saves] restored %s (%u files)\n", name, files); return; }
+        if (had) os_move(old, src, false);
     }
     printf("[saves] restore FAILED (%s), the saves did not change\n", ec.message().c_str());
     fs::remove_all(part, ec);
@@ -112,8 +110,7 @@ extern "C" void diva_backup_saves(void)
     fs::remove_all(part, ec);
     fs::copy(src, part, fs::copy_options::recursive, ec);
     if (ec) { printf("[saves] backup FAILED (%s)\n", ec.message().c_str()); fs::remove_all(part, ec); return; }
-    fs::rename(part, dst, ec);
-    if (ec) { printf("[saves] backup FAILED (%s)\n", ec.message().c_str()); fs::remove_all(part, ec); return; }
+    if (!os_move(part, dst, false, &ec)) { printf("[saves] backup FAILED (%s)\n", ec.message().c_str()); fs::remove_all(part, ec); return; }
     if (FILE* f = os_fopen(sigfile, "wb")) { fputs(sigtxt, f); fclose(f); }
     printf("[saves] %u files backed up to %ls\n", files, dst.wstring().c_str());
 

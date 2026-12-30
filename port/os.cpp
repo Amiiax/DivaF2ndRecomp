@@ -57,9 +57,17 @@ std::string os_utf8(const wchar_t* w)
     return s;
 }
 
-bool os_move(const std::filesystem::path& from, const std::filesystem::path& to, bool replace)
+bool os_move(const std::filesystem::path& from, const std::filesystem::path& to, bool replace, std::error_code* why)
 {
-    return MoveFileExW(from.c_str(), to.c_str(), replace ? MOVEFILE_REPLACE_EXISTING : 0) != 0;
+    /* What was just written may be held for a moment by an antivirus or the search index: half a second for it. */
+    DWORD e = 0;
+    for (int i = 0; i < 11; i++) {
+        if (i) Sleep(50);
+        e = MoveFileExW(from.c_str(), to.c_str(), replace ? MOVEFILE_REPLACE_EXISTING : 0) ? 0 : GetLastError();
+        if (e != ERROR_ACCESS_DENIED && e != ERROR_SHARING_VIOLATION && e != ERROR_LOCK_VIOLATION) break;
+    }
+    if (why) *why = std::error_code((int)e, std::system_category());
+    return !e;
 }
 
 FILE* os_fopen(const std::filesystem::path& p, const char* mode)

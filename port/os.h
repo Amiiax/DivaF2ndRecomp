@@ -64,7 +64,7 @@ inline std::wstring os_name(const std::filesystem::path& p)
 #endif
 }
 /* Rename; replace = false leaves a file already there alone and fails. */
-bool os_move(const std::filesystem::path& from, const std::filesystem::path& to, bool replace);
+bool os_move(const std::filesystem::path& from, const std::filesystem::path& to, bool replace, std::error_code* why = nullptr);   /* why: the error, cleared if it worked */
 FILE* os_fopen(const std::filesystem::path& p, const char* mode);
 #ifndef _WIN32
 void os_md5(const void* data, size_t size, uint8_t out[16]);
