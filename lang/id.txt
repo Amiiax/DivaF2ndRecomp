@@ -2559,7 +2559,7 @@ menu.Render resolution	Resolusi render
 menu.720p (original)	720p (asli)
 menu.Sharper image and interface	Gambar dan menu lebih tajam
 menu.Smooth	Mulus
-menu.Smooth: 120 fps on any screen, no tearing. Off: may tear	Mulus: 120 fps di semua layar, tanpa tearing. Off: bisa tearing
+menu.Smooth: does not wait for the screen, no tearing. Off: may tear	Halus: tidak menunggu layar, tanpa tearing. Nonaktif: bisa terjadi tearing
 menu.FPS counter	Penghitung FPS
 menu.Texture filtering	Filter tekstur
 menu.As the game	Seperti game
@@ -2578,8 +2578,8 @@ menu.Stretch	Regangkan
 menu.On a screen that is not 16:9	Di layar yang bukan 16:9
 menu.Frame rate	Frame rate
 menu.30 fps (original)	30 fps (asli)
-menu.120 fps (experimental)	120 fps (eksperimental)
-menu.120: a 120 Hz screen, or VSync Smooth	120: layar 120 Hz atau VSync Mulus
+menu.Frame generation	Pembuatan frame
+menu.Adds pictures in between, up to your screen's rate. What you see comes about one frame later	Menambah gambar sisipan hingga refresh rate layar. Gambar tampil sekitar satu frame lebih lambat
 menu.Language	Bahasa
 menu.The game's menus (not the songs or the lyrics). Applies the next time the game starts	Menu game (bukan lagu atau lirik). Berlaku saat game dibuka lagi
 menu.Pause in background	Jeda di latar belakang

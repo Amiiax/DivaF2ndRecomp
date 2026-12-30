@@ -88,6 +88,11 @@ static int screen_hz(void)
     return GetMonitorInfoW(MonitorFromWindow(s_game, MONITOR_DEFAULTTOPRIMARY), &mi) &&
            EnumDisplaySettingsW(mi.szDevice, ENUM_CURRENT_SETTINGS, &dm) ? (int)dm.dmDisplayFrequency : 0;
 }
+static bool can_make_pictures(void)      /* frame generation: Direct3D 12 only */
+{
+    const char* e = getenv("DIVA_RENDERER");
+    return !e || strcmp(e, "vulkan");
+}
 static bool game_fullscreen(void) { return (GetWindowLongPtrW(s_game, GWL_STYLE) & WS_POPUP) != 0; }
 
 static const bool kPhone = false;

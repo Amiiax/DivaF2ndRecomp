@@ -2560,7 +2560,7 @@ menu.Render resolution	Renderelési felbontás
 menu.720p (original)	720p (eredeti)
 menu.Sharper image and interface	Élesebb kép és menük
 menu.Smooth	Sima
-menu.Smooth: 120 fps on any screen, no tearing. Off: may tear	Sima: 120 fps bármilyen képernyőn, képtörés nélkül. Ki: törhet a kép
+menu.Smooth: does not wait for the screen, no tearing. Off: may tear	Folyamatos: nem vár a képernyőre, nincs képtörés. Ki: képtörés előfordulhat
 menu.FPS counter	FPS-számláló
 menu.Texture filtering	Textúraszűrés
 menu.As the game	Mint a játékban
@@ -2579,8 +2579,8 @@ menu.Stretch	Nyújtás
 menu.On a screen that is not 16:9	Nem 16:9-es képernyőn
 menu.Frame rate	Képkockaszám
 menu.30 fps (original)	30 fps (eredeti)
-menu.120 fps (experimental)	120 fps (kísérleti)
-menu.120: a 120 Hz screen, or VSync Smooth	120: 120 Hz-es képernyő vagy VSync Sima
+menu.Frame generation	Képkocka-generálás
+menu.Adds pictures in between, up to your screen's rate. What you see comes about one frame later	Köztes képeket ad hozzá a képernyő frissítési rátájáig. A kép nagyjából egy képkockát késik
 menu.Language	Nyelv
 menu.The game's menus (not the songs or the lyrics). Applies the next time the game starts	A játék menüi (a dalok és szövegük nem). A következő indításkor lép életbe
 menu.Pause in background	Szünet a háttérben

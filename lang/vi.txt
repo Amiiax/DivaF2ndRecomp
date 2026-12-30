@@ -2560,7 +2560,7 @@ menu.Render resolution	Độ phân giải dựng hình
 menu.720p (original)	720p (gốc)
 menu.Sharper image and interface	Hình và menu nét hơn
 menu.Smooth	Mượt
-menu.Smooth: 120 fps on any screen, no tearing. Off: may tear	Mượt: 120 fps trên mọi màn hình, không xé hình. Tắt: có thể bị xé hình
+menu.Smooth: does not wait for the screen, no tearing. Off: may tear	Mượt: không chờ màn hình, không xé hình. Tắt: có thể xé hình
 menu.FPS counter	Bộ đếm FPS
 menu.Texture filtering	Lọc texture
 menu.As the game	Như trong game
@@ -2579,8 +2579,8 @@ menu.Stretch	Kéo giãn
 menu.On a screen that is not 16:9	Trên màn hình không phải 16:9
 menu.Frame rate	Tốc độ khung hình
 menu.30 fps (original)	30 fps (gốc)
-menu.120 fps (experimental)	120 fps (thử nghiệm)
-menu.120: a 120 Hz screen, or VSync Smooth	120: màn hình 120 Hz hoặc VSync Mượt
+menu.Frame generation	Tạo khung hình
+menu.Adds pictures in between, up to your screen's rate. What you see comes about one frame later	Thêm hình xen giữa, tới tần số quét của màn hình. Hình hiện chậm khoảng một khung hình
 menu.Language	Ngôn ngữ
 menu.The game's menus (not the songs or the lyrics). Applies the next time the game starts	Menu của game (không gồm bài hát và lời). Có hiệu lực từ lần mở sau
 menu.Pause in background	Tạm dừng khi chạy nền

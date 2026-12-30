@@ -2560,7 +2560,7 @@ menu.Render resolution	描画解像度
 menu.720p (original)	720p (オリジナル)
 menu.Sharper image and interface	映像とメニューがくっきりします
 menu.Smooth	なめらか
-menu.Smooth: 120 fps on any screen, no tearing. Off: may tear	なめらか：どの画面でも120 fps、ちらつきなし。オフ：画面がずれることがあります
+menu.Smooth: does not wait for the screen, no tearing. Off: may tear	スムーズ：画面を待たず、ティアリングなし。オフ：ティアリングの可能性あり
 menu.FPS counter	FPS表示
 menu.Texture filtering	テクスチャフィルタ
 menu.As the game	ゲームのまま
@@ -2579,8 +2579,8 @@ menu.Stretch	引き伸ばす
 menu.On a screen that is not 16:9	16:9でない画面での表示
 menu.Frame rate	フレームレート
 menu.30 fps (original)	30 fps (オリジナル)
-menu.120 fps (experimental)	120 fps (試験的)
-menu.120: a 120 Hz screen, or VSync Smooth	120：120 Hzの画面、またはVSync「なめらか」
+menu.Frame generation	フレーム生成
+menu.Adds pictures in between, up to your screen's rate. What you see comes about one frame later	画面のリフレッシュレートまで中間フレームを追加します。表示は約1フレーム遅れます
 menu.Language	言語
 menu.The game's menus (not the songs or the lyrics). Applies the next time the game starts	ゲームのメニュー(曲と歌詞は除く)。次回の起動時に反映されます
 menu.Pause in background	非アクティブ時に一時停止

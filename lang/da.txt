@@ -2551,7 +2551,7 @@ menu.Render resolution	Renderingsopløsning
 menu.720p (original)	720p (original)
 menu.Sharper image and interface	Skarpere billede og menuer
 menu.Smooth	Jævn
-menu.Smooth: 120 fps on any screen, no tearing. Off: may tear	Jævn: 120 fps på alle skærme uden flænger. Fra: billedet kan flænge
+menu.Smooth: does not wait for the screen, no tearing. Off: may tear	Flydende: venter ikke på skærmen, ingen tearing. Fra: tearing kan opstå
 menu.FPS counter	FPS-tæller
 menu.Texture filtering	Teksturfiltrering
 menu.As the game	Som spillet
@@ -2570,8 +2570,8 @@ menu.Stretch	Stræk
 menu.On a screen that is not 16:9	På en skærm, der ikke er 16:9
 menu.Frame rate	Billedhastighed
 menu.30 fps (original)	30 fps (original)
-menu.120 fps (experimental)	120 fps (eksperimentel)
-menu.120: a 120 Hz screen, or VSync Smooth	120: en 120 Hz-skærm eller VSync Jævn
+menu.Frame generation	Billedgenerering
+menu.Adds pictures in between, up to your screen's rate. What you see comes about one frame later	Tilføjer billeder ind imellem, op til skærmens frekvens. Billedet kommer ca. ét billede senere
 menu.Language	Sprog
 menu.The game's menus (not the songs or the lyrics). Applies the next time the game starts	Spillets menuer (ikke sange og sangtekster). Gælder, næste gang spillet startes
 menu.Pause in background	Pause i baggrunden

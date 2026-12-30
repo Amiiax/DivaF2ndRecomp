@@ -2559,7 +2559,7 @@ menu.Render resolution	Renderresolutie
 menu.720p (original)	720p (origineel)
 menu.Sharper image and interface	Scherper beeld en scherpere menu's
 menu.Smooth	Vloeiend
-menu.Smooth: 120 fps on any screen, no tearing. Off: may tear	Vloeiend: 120 fps op elk scherm, zonder tearing. Uit: tearing mogelijk
+menu.Smooth: does not wait for the screen, no tearing. Off: may tear	Vloeiend: wacht niet op het scherm, geen tearing. Uit: tearing mogelijk
 menu.FPS counter	FPS-teller
 menu.Texture filtering	Textuurfiltering
 menu.As the game	Zoals het spel
@@ -2578,8 +2578,8 @@ menu.Stretch	Uitrekken
 menu.On a screen that is not 16:9	Op een scherm dat niet 16:9 is
 menu.Frame rate	Beeldsnelheid
 menu.30 fps (original)	30 fps (origineel)
-menu.120 fps (experimental)	120 fps (experimenteel)
-menu.120: a 120 Hz screen, or VSync Smooth	120: een scherm van 120 Hz, of VSync Vloeiend
+menu.Frame generation	Framegeneratie
+menu.Adds pictures in between, up to your screen's rate. What you see comes about one frame later	Voegt tussenbeelden toe, tot de verversingssnelheid van je scherm. Het beeld komt ongeveer één frame later
 menu.Language	Taal
 menu.The game's menus (not the songs or the lyrics). Applies the next time the game starts	De menu's van het spel (niet de nummers of songteksten). Vanaf de volgende start
 menu.Pause in background	Pauze op de achtergrond

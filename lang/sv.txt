@@ -2551,7 +2551,7 @@ menu.Render resolution	Renderingsupplösning
 menu.720p (original)	720p (original)
 menu.Sharper image and interface	Skarpare bild och menyer
 menu.Smooth	Mjuk
-menu.Smooth: 120 fps on any screen, no tearing. Off: may tear	Mjuk: 120 fps på alla skärmar utan bildrivning. Av: bilden kan rivas
+menu.Smooth: does not wait for the screen, no tearing. Off: may tear	Mjuk: väntar inte på skärmen, ingen tearing. Av: tearing kan uppstå
 menu.FPS counter	FPS-räknare
 menu.Texture filtering	Texturfiltrering
 menu.As the game	Som spelet
@@ -2570,8 +2570,8 @@ menu.Stretch	Sträck ut
 menu.On a screen that is not 16:9	På en skärm som inte är 16:9
 menu.Frame rate	Bildfrekvens
 menu.30 fps (original)	30 fps (original)
-menu.120 fps (experimental)	120 fps (experimentellt)
-menu.120: a 120 Hz screen, or VSync Smooth	120: en 120 Hz-skärm eller VSync Mjuk
+menu.Frame generation	Bildgenerering
+menu.Adds pictures in between, up to your screen's rate. What you see comes about one frame later	Lägger till bilder emellan, upp till skärmens frekvens. Bilden kommer ungefär en bildruta senare
 menu.Language	Språk
 menu.The game's menus (not the songs or the lyrics). Applies the next time the game starts	Spelets menyer (inte låtar eller låttexter). Gäller nästa gång spelet startas
 menu.Pause in background	Pausa i bakgrunden

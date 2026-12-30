@@ -58,7 +58,7 @@ and compiled into a native Windows program, with the PS3 system libraries reimpl
 
 - Online features (PSN) are not available: the services are gone. Edits are shared [as files](#sharing-edits) instead.
 - At 60 fps a few short effects may still run faster than at 30 fps; press <kbd>F8</kbd> when you see one (see the FAQ).
-- 120 fps is experimental: some menu decorations run faster than they should (see the FAQ).
+- Frame generation (off by default) can blur the edges of very fast moves, and shows the game about one frame later (see the FAQ).
 
 <br>
 
@@ -189,7 +189,7 @@ ones marked **RESTART**, which apply the next time the game starts.
 | Tab | Settings |
 | --- | --- |
 | △ Display | Display mode (windowed / fullscreen), window size, render resolution (720p to 4K), VSync (Off / On / Smooth), FPS counter, texture filtering (up to 16x anisotropic), HD textures (coming soon), button icons (Auto / PlayStation / Xbox: Xbox icons on the notes, the prompts and the texts), aspect ratio (16:9 or stretch) |
-| ○ Game | Language (30 of them, RESTART. The menus, help pages, dialogs, Edit Mode, DIVA Room, tutorial blackboard, buttons, screen titles and most names of modules, items and skins are translated; the grades, the labels of the result screen and the pictures of the help pages stay in English. This menu follows the language too. Songs, lyrics and character names stay as they are), frame rate (60 fps / 30 fps / 120 fps experimental), pause in background, skip the start-up logos (RESTART), live audience (always cheers, or only while you move the right stick as in the original), your birthday (celebrated in the DIVA Room), unlock everything (songs, modules, items, skins, DIVA Room, Art Gallery; load your save first, press twice; your saves are copied to `gamedata\backups\before_unlock_...` before), open the screenshots, photos or save backups folder, restore a save backup (RESTART; the saves it replaces are kept in `gamedata\backups\before_restore_...`) |
+| ○ Game | Language (30 of them, RESTART. The menus, help pages, dialogs, Edit Mode, DIVA Room, tutorial blackboard, buttons, screen titles and most names of modules, items and skins are translated; the grades, the labels of the result screen and the pictures of the help pages stay in English. This menu follows the language too. Songs, lyrics and character names stay as they are), frame rate (60 fps / 30 fps), frame generation (off, or up to your screen's refresh rate; see the FAQ), pause in background, skip the start-up logos (RESTART), live audience (always cheers, or only while you move the right stick as in the original), your birthday (celebrated in the DIVA Room), unlock everything (songs, modules, items, skins, DIVA Room, Art Gallery; load your save first, press twice; your saves are copied to `gamedata\backups\before_unlock_...` before), open the screenshots, photos or save backups folder, restore a save backup (RESTART; the saves it replaces are kept in `gamedata\backups\before_restore_...`) |
 | × Audio | Master volume, mute when the window is in the background |
 | □ Controls | Controller vibration, keyboard key of each PS3 button (press Cross, then the new key), reset to defaults |
 | ◇ Mods | Each mod on or off (RESTART), open the `mods` folder |
@@ -339,9 +339,15 @@ sharpness of the game's own textures, made for 720p.
 <summary><b>Can it run above 60 fps?</b></summary>
 <br>
 
-As an experiment: choose **120 fps (experimental)** for the frame rate (options menu, Game tab, or
-RecompLauncher); it applies at once. Songs, characters and menus keep their speed, but some menu decorations run
-faster than they should, and the end credits play at 60 fps. On a 120 Hz (or faster) screen any VSync setting works. On a slower screen (60, 85, 100 Hz...) pick **VSync: Smooth**: the game runs at 120 and the screen shows its newest frame at each refresh, without tearing (VSync Off works too, but may tear). With VSync On the game stays at 60 fps there.
+The game itself runs at 60 fps at most, but it can look smoother on a faster screen: turn on **Frame generation**
+(options menu, Game tab); it applies at once. Pictures are made between the game's own, one for each refresh of your
+screen (**Auto**), or 120, 144 or 240 a second where the screen goes higher. Songs, characters and menus keep their speed.
+
+- What you see comes about one frame later than without it (around 25 ms on a 100 Hz screen). If your timing feels off, redo the game's calibration, or turn it off.
+- The edges of very fast moves can be a little blurred, and lights that flash are blended.
+- It asks more of the graphics card. When the card cannot keep up, fewer pictures are made.
+- On a 60 Hz screen at 60 fps there is nothing to add. It needs Direct3D 12: the Linux and Android versions do not have it.
+- It has its own timing, so the VSync setting does nothing while it is on.
 </details>
 
 <details>
@@ -374,6 +380,7 @@ the time, the next 4 frames and a memory diff go to the `f8` folder. Send `f8/ma
 
 - Built on **[ps3recomp](https://github.com/sp00nznet/ps3recomp)** by Ned Heller (sp00nznet) and its contributors: the PPU/SPU lifters and the PS3 runtime. This project carries its local changes as [patches-ps3recomp.diff](patches-ps3recomp.diff).
 - **[RPCS3](https://github.com/RPCS3/rpcs3)** is used to decrypt the game executable and the firmware, and its source was the reference for many system library behaviours. The 60 fps patch follows the RPCS3 patch by Brolijah.
+- Frame generation follows the idea and the plan of Age of Calamity Recomp and SPR Recomp (eliasm4r / Elie-0066), themselves after Inhale, Longshot and Hookshot. Its code and shaders were written for this project.
 - **[FFmpeg](https://ffmpeg.org)** decodes the game's movies (LGPL build, loaded at run time).
 - **[SDL2](https://libsdl.org)** reads PlayStation and other non-XInput controllers (zlib license, loaded at run time).
 

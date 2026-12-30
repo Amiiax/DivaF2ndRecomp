@@ -2560,7 +2560,7 @@ menu.Render resolution	算繪解析度
 menu.720p (original)	720p (原版)
 menu.Sharper image and interface	畫面和介面更清晰
 menu.Smooth	流暢
-menu.Smooth: 120 fps on any screen, no tearing. Off: may tear	流暢：任何螢幕皆為120 fps，無撕裂。關：可能有撕裂
+menu.Smooth: does not wait for the screen, no tearing. Off: may tear	流暢：不等待螢幕，無畫面撕裂。關閉：可能撕裂
 menu.FPS counter	FPS計數器
 menu.Texture filtering	材質過濾
 menu.As the game	同遊戲
@@ -2579,8 +2579,8 @@ menu.Stretch	延展
 menu.On a screen that is not 16:9	用於非16:9的螢幕
 menu.Frame rate	影格率
 menu.30 fps (original)	30 fps (原版)
-menu.120 fps (experimental)	120 fps (實驗性)
-menu.120: a 120 Hz screen, or VSync Smooth	120：120 Hz螢幕，或VSync「流暢」
+menu.Frame generation	影格生成
+menu.Adds pictures in between, up to your screen's rate. What you see comes about one frame later	加入中間影格，最高可達螢幕更新率。畫面會延遲約一個影格
 menu.Language	語言
 menu.The game's menus (not the songs or the lyrics). Applies the next time the game starts	遊戲選單(不含歌曲和歌詞)。下次啟動遊戲時套用
 menu.Pause in background	在背景時暫停

@@ -60,13 +60,21 @@
     },
     {
       "id": "frame_rate", "label": "Frame rate", "group": "Display",
-      "help": "60 fps is a patch of the game. 30 fps is the console's own rate. 120 fps is experimental: some menu decorations run fast.",
+      "help": "60 fps is a patch of the game. 30 fps is the console's own rate.",
       "choices": [
         { "label": "60 fps", "set": { "Options/Fps": "60" } },
-        { "label": "30 fps", "set": { "Options/Fps": "30" } },
-        { "label": "120 fps (experimental)", "set": { "Options/Fps": "120" } }
+        { "label": "30 fps", "set": { "Options/Fps": "30" } }
       ],
       "defaults": { "Options/Fps": "60" }
+    },
+    {
+      "id": "frame_generation", "label": "Frame generation", "group": "Display",
+      "help": "Adds pictures between the game's own, up to your screen's refresh rate. What you see comes about one frame later.",
+      "choices": [
+        { "label": "Off", "set": { "Options/FrameGeneration": "0" } },
+        { "label": "Auto", "set": { "Options/FrameGeneration": "1" } }
+      ],
+      "defaults": { "Options/FrameGeneration": "0" }
     },
     {
       "id": "vsync", "label": "VSync", "group": "Display",

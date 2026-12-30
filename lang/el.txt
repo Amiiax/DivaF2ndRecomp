@@ -2560,7 +2560,7 @@ menu.Render resolution	Ανάλυση απόδοσης
 menu.720p (original)	720p (αρχική)
 menu.Sharper image and interface	Πιο καθαρή εικόνα και μενού
 menu.Smooth	Ομαλό
-menu.Smooth: 120 fps on any screen, no tearing. Off: may tear	Ομαλό: 120 fps σε κάθε οθόνη, χωρίς σκισίματα. Όχι: η εικόνα μπορεί να σκίζεται
+menu.Smooth: does not wait for the screen, no tearing. Off: may tear	Ομαλό: δεν περιμένει την οθόνη, χωρίς σκίσιμο εικόνας. Όχι: πιθανό σκίσιμο
 menu.FPS counter	Μετρητής FPS
 menu.Texture filtering	Φιλτράρισμα υφών
 menu.As the game	Όπως στο παιχνίδι
@@ -2579,8 +2579,8 @@ menu.Stretch	Τέντωμα
 menu.On a screen that is not 16:9	Σε οθόνη που δεν είναι 16:9
 menu.Frame rate	Καρέ ανά δευτερόλεπτο
 menu.30 fps (original)	30 fps (αρχικό)
-menu.120 fps (experimental)	120 fps (πειραματικό)
-menu.120: a 120 Hz screen, or VSync Smooth	120: οθόνη 120 Hz ή VSync Ομαλό
+menu.Frame generation	Δημιουργία καρέ
+menu.Adds pictures in between, up to your screen's rate. What you see comes about one frame later	Προσθέτει ενδιάμεσα καρέ, έως τη συχνότητα της οθόνης. Η εικόνα έρχεται περίπου ένα καρέ αργότερα
 menu.Language	Γλώσσα
 menu.The game's menus (not the songs or the lyrics). Applies the next time the game starts	Τα μενού του παιχνιδιού (όχι τραγούδια ή στίχοι). Ισχύει από την επόμενη εκκίνηση
 menu.Pause in background	Παύση στο παρασκήνιο

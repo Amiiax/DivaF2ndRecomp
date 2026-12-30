@@ -2923,7 +2923,7 @@ menu.Render resolution	Renderauflösung
 menu.720p (original)	720p (Original)
 menu.Sharper image and interface	Schärferes Bild und Menü
 menu.Smooth	Flüssig
-menu.Smooth: 120 fps on any screen, no tearing. Off: may tear	Flüssig: 120 fps auf jedem Bildschirm, kein Tearing. Aus: Tearing möglich
+menu.Smooth: does not wait for the screen, no tearing. Off: may tear	Flüssig: wartet nicht auf den Bildschirm, kein Tearing. Aus: Tearing möglich
 menu.FPS counter	FPS-Anzeige
 menu.Texture filtering	Texturfilterung
 menu.As the game	Wie im Spiel
@@ -2942,8 +2942,8 @@ menu.Stretch	Strecken
 menu.On a screen that is not 16:9	Auf einem Bildschirm, der nicht 16:9 ist
 menu.Frame rate	Bildrate
 menu.30 fps (original)	30 fps (Original)
-menu.120 fps (experimental)	120 fps (experimentell)
-menu.120: a 120 Hz screen, or VSync Smooth	120: 120-Hz-Bildschirm oder VSync Flüssig
+menu.Frame generation	Frame-Generierung
+menu.Adds pictures in between, up to your screen's rate. What you see comes about one frame later	Fügt Zwischenbilder ein, bis zur Bildwiederholrate des Bildschirms. Das Bild kommt etwa einen Frame später
 menu.Language	Sprache
 menu.The game's menus (not the songs or the lyrics). Applies the next time the game starts	Die Menüs (nicht die Lieder und Texte). Ab dem nächsten Start
 menu.Pause in background	Pause im Hintergrund

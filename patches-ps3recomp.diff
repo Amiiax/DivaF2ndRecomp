@@ -8159,10 +8159,10 @@ index c2c760e8..a9aec1d0 100644
  
 diff --git a/libs/video/rsx_framegen.h b/libs/video/rsx_framegen.h
 new file mode 100644
-index 00000000..2c3158a7
+index 00000000..8a91cf64
 --- /dev/null
 +++ b/libs/video/rsx_framegen.h
-@@ -0,0 +1,263 @@
+@@ -0,0 +1,293 @@
 +/*
 + * Frame generation: pictures made between the game's own, one for each refresh
 + * of the screen. What the renderers share: the times and the shaders (HLSL,
@@ -8237,6 +8237,36 @@ index 00000000..2c3158a7
 +    if (l->align < -0.25 * screen->period) l->align += screen->period;
 +    if (l->align > screen->period)         l->align -= screen->period;
 +    return least + l->align;
++}
++
++/* When the graphics card cannot make them all: fewer pictures, a step at a time, down to
++ * the game's own frames alone. Every so often one step back up, less and less often
++ * as long as that fails. */
++typedef struct { int less, worse, calm, patience, trying; } fg_load;
++
++/* The time between two pictures: what was asked for (0: each refresh), or more. */
++static inline double fg_load_every(const fg_load* l, double asked, double refresh, double game_period)
++{
++    const double each = asked > refresh ? asked : refresh, all = each * (l->less + 1);
++    return each >= game_period ? each : all < game_period ? all : game_period;
++}
++
++/* A second went by: `late` of the `shown` pictures missed their refresh, `wanted` were due.
++ * 1 = the pace changed. */
++static inline int fg_load_second(fg_load* l, int shown, int late, double wanted, double game_rate)
++{
++    if (l->patience < 5) l->patience = 5;
++    l->worse = late * 4 > shown && wanted > game_rate * 1.01;    /* one in forty is what fg_lag settles for */
++    if (l->worse) {
++        if (l->trying) l->patience = l->patience * 2 > 160 ? 160 : l->patience * 2;
++        l->less++; l->calm = l->trying = 0;
++        return 1;
++    }
++    l->calm++;
++    if (l->trying && l->calm >= 5) l->trying = 0;       /* it holds */
++    if (!l->less || l->calm < l->patience) return 0;
++    l->less--; l->calm = 0; l->trying = 1;
++    return 1;
 +}
 +
 +/* ---- shaders -------------------------------------------------------------- */
@@ -8428,10 +8458,10 @@ index 00000000..2c3158a7
 +#endif /* RSX_FRAMEGEN_H */
 diff --git a/libs/video/rsx_framegen_d3d12.c b/libs/video/rsx_framegen_d3d12.c
 new file mode 100644
-index 00000000..73d35271
+index 00000000..7f28acb5
 --- /dev/null
 +++ b/libs/video/rsx_framegen_d3d12.c
-@@ -0,0 +1,607 @@
+@@ -0,0 +1,562 @@
 +/*
 + * Frame generation, the Direct3D 12 half: see rsx_framegen.h.
 + *
@@ -8634,53 +8664,6 @@ index 00000000..73d35271
 +    pass(cl, 1, BLEND, (Tex*[4]){ &fg.frame[p->a], &fg.frame[p->b], &p->field[1][0], &p->cut }, out, t, 0.0f);
 +}
 +
-+#if 1 /* FG_RECORD: temporary */
-+/* RSX_FRAMEGEN_RECORD=<file>: when <file>.go appears, the next n frames ("n" in it) of the game go to <file> (w, h, n, then times and RGBA rows). */
-+static void record_frame(Tex* t, double at, UINT64 after)
-+{
-+    static const char* path; static int init, n, left; static unsigned char* mem; static double times[600];
-+    static ID3D12Resource* rb; static ID3D12CommandAllocator* a; static ID3D12GraphicsCommandList* l; static ID3D12Fence* f; static UINT64 fv;
-+    if (!init) { init = 1; path = getenv("RSX_FRAMEGEN_RECORD"); }
-+    if (!path) return;
-+    const UINT pitch = (t->w * 4 + 255) & ~255u;
-+    if (!left) {
-+        char go[600]; snprintf(go, sizeof go, "%s.go", path);
-+        FILE* g = fopen(go, "r"); if (!g) return;
-+        if (fscanf(g, "%d", &n) != 1) n = 60;
-+        fclose(g); remove(go);
-+        if (n > 600) n = 600;
-+        mem = malloc((size_t)t->w * t->h * 4 * n); if (!mem) return;
-+        memset(mem, 0, (size_t)t->w * t->h * 4 * n);
-+        if (!rb) {
-+            D3D12_HEAP_PROPERTIES hp = { D3D12_HEAP_TYPE_READBACK }; D3D12_RESOURCE_DESC d = { 0 };
-+            d.Dimension = D3D12_RESOURCE_DIMENSION_BUFFER; d.Width = (UINT64)pitch * t->h; d.Height = d.DepthOrArraySize = d.MipLevels = 1;
-+            d.SampleDesc.Count = 1; d.Layout = D3D12_TEXTURE_LAYOUT_ROW_MAJOR;
-+            CALL(fg.dev, CreateCommittedResource, &hp, D3D12_HEAP_FLAG_NONE, &d, D3D12_RESOURCE_STATE_COPY_DEST, NULL, &IID_ID3D12Resource, (void**)&rb);
-+            CALL(fg.dev, CreateCommandAllocator, D3D12_COMMAND_LIST_TYPE_DIRECT, &IID_ID3D12CommandAllocator, (void**)&a);
-+            CALL(fg.dev, CreateCommandList, 0, D3D12_COMMAND_LIST_TYPE_DIRECT, a, NULL, &IID_ID3D12GraphicsCommandList, (void**)&l); CALL(l, Close);
-+            CALL(fg.dev, CreateFence, 0, D3D12_FENCE_FLAG_NONE, &IID_ID3D12Fence, (void**)&f);
-+        }
-+        left = n;
-+    }
-+    (void)after;
-+    begin(l, a, 0);
-+    D3D12_TEXTURE_COPY_LOCATION dl = { rb, D3D12_TEXTURE_COPY_TYPE_PLACED_FOOTPRINT }, sl = { t->res, D3D12_TEXTURE_COPY_TYPE_SUBRESOURCE_INDEX };
-+    dl.PlacedFootprint.Footprint.Format = DXGI_FORMAT_R8G8B8A8_UNORM; dl.PlacedFootprint.Footprint.Width = t->w; dl.PlacedFootprint.Footprint.Height = t->h;
-+    dl.PlacedFootprint.Footprint.Depth = 1; dl.PlacedFootprint.Footprint.RowPitch = pitch;
-+    CALL(l, CopyTextureRegion, &dl, 0, 0, 0, &sl, NULL);
-+    wait_fence(f, submit(l, fg.game, f, &fv));
-+    void* m; CALL(rb, Map, 0, NULL, &m);
-+    const int i = n - left; times[i] = at;
-+    for (UINT y = 0; y < t->h; y++) memcpy(mem + ((size_t)i * t->h + y) * t->w * 4, (char*)m + (size_t)y * pitch, t->w * 4);
-+    CALL(rb, Unmap, 0, NULL);
-+    if (--left) return;
-+    FILE* o = fopen(path, "wb");
-+    const int head[3] = { (int)t->w, (int)t->h, n };
-+    fwrite(head, 4, 3, o); fwrite(times, 8, n, o); fwrite(mem, (size_t)t->w * t->h * 4, n, o); fclose(o); free(mem);
-+    printf("[framegen] recorded %d frames\n", n);
-+}
-+#endif
-+
 +/* ---- set-up --------------------------------------------------------------- */
 +
 +static int init_device(ID3D12Device* dev)
@@ -8853,6 +8836,7 @@ index 00000000..73d35271
 +    SetThreadPriority(GetCurrentThread(), THREAD_PRIORITY_HIGHEST);
 +    double shown_for = 0.0;             /* the refresh of the last picture */
 +    fg_lag lag = { 0 };                 /* how far behind the game */
++    fg_load load = { 0 };               /* what the graphics card can take */
 +    double since = now_ms();
 +    int shown = 0, made = 0, late = 0, empty = 0;
 +    double due_rate = 0.0;
@@ -8867,8 +8851,8 @@ index 00000000..73d35271
 +        double v = scr.at + P * ceil((now_ms() + 0.3 + P * 0.5 - scr.at) / P);
 +        if (v < shown_for + P * 0.5) v += P;
 +        const int rate = g_rsx_framegen;                    /* 120, 144...: a picture that often only */
-+        if (rate > 1 && 1000.0 / rate > P * 1.05) {
-+            const double want = 1000.0 / rate;
++        const double want = fg_load_every(&load, rate > 1 ? 1000.0 / rate : 0.0, P, game_period);
++        if (want > P * 1.05) {
 +            if (due_rate < v - 4.0 * want || due_rate > v + 4.0 * want) due_rate = v;
 +            while (v < due_rate - P * 0.5) v += P;
 +        }
@@ -8888,7 +8872,7 @@ index 00000000..73d35271
 +
 +        double t = p->a < 0 ? 1.0 : (g - p->from) / (p->to - p->from);
 +        if (p->a >= 0 && t <= 0.0) { sleep_until(at); shown_for = v; continue; }    /* its time has not come */
-+        if ((1.0 - t) * (p->to - p->from) < P * 0.125) t = 1.0;                     /* the game's own frame, as it is */
++        if ((1.0 - t) * (p->to - p->from) < P * 0.125 || want >= game_period * 0.99) t = 1.0;   /* the game's own frame, as it is */
 +        if (p->serial == shown_serial && shown_t >= 1.0) {                                /* the game is late: nothing new to show */
 +            if (g < p->to + game_period) fg_lag_seen(&lag, 1, game_period);
 +            empty++; sleep_until(at); shown_for = v; continue;
@@ -8927,7 +8911,7 @@ index 00000000..73d35271
 +        sleep_until(at);
 +        CALL(fg.chain, Present, 0, 0);      /* the newest at the refresh, never torn */
 +        shown_for = v; shown_serial = p->serial; shown_t = t;
-+        if (rate > 1) due_rate += 1000.0 / rate;
++        due_rate += want;
 +        shown++;
 +
 +        const double el = now_ms() - since;
@@ -8938,6 +8922,8 @@ index 00000000..73d35271
 +            if (log || secs++ == 5)
 +                printf("[framegen] %.1f pictures shown a second, %.1f made; screen %.2f Hz, game %.2f; %.1f ms behind the game; %d late, %d refreshes without a new one\n",
 +                       shown * 1000.0 / el, made * 1000.0 / el, 1000.0 / P, 1000.0 / game_period, delay, late, empty);
++            if (fg_load_second(&load, shown, late, 1000.0 / want, 1000.0 / game_period))
++                printf("[framegen] the graphics card is %s: a picture every %.1f ms\n", load.worse ? "too busy" : "less busy", fg_load_every(&load, rate > 1 ? 1000.0 / rate : 0.0, P, game_period));
 +            since = now_ms(); shown = made = late = empty = 0;
 +        }
 +    }
@@ -9022,7 +9008,6 @@ index 00000000..73d35271
 +    CALL(fg.copy, ResourceBarrier, 1, &b);
 +    fg.copy_at[c] = submit(fg.copy, fg.game, fg.drawn, &fg.n_drawn);
 +
-+    record_frame(&fg.frame[frame], at, 0);
 +    Pair* p = &fg.pair[slot];
 +    wait_fence(fg.found, p->ready);
 +    p->a = gap ? -1 : fg.last; p->b = frame; p->from = fg.last_at; p->to = at;

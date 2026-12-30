@@ -2551,7 +2551,7 @@ menu.Render resolution	Resolució de renderitzat
 menu.720p (original)	720p (original)
 menu.Sharper image and interface	Imatge i menús més nítids
 menu.Smooth	Fluid
-menu.Smooth: 120 fps on any screen, no tearing. Off: may tear	Fluid: 120 fps en qualsevol pantalla, sense talls. No: la imatge es pot tallar
+menu.Smooth: does not wait for the screen, no tearing. Off: may tear	Fluid: no espera la pantalla, sense talls a la imatge. No: pot haver-hi talls
 menu.FPS counter	Comptador d'FPS
 menu.Texture filtering	Filtratge de textures
 menu.As the game	Com el joc
@@ -2570,8 +2570,8 @@ menu.Stretch	Estira
 menu.On a screen that is not 16:9	En una pantalla que no és 16:9
 menu.Frame rate	Fotogrames
 menu.30 fps (original)	30 fps (original)
-menu.120 fps (experimental)	120 fps (experimental)
-menu.120: a 120 Hz screen, or VSync Smooth	120: una pantalla de 120 Hz o VSync Fluid
+menu.Frame generation	Generació de fotogrames
+menu.Adds pictures in between, up to your screen's rate. What you see comes about one frame later	Afegeix imatges intermèdies fins a la freqüència de la pantalla. La imatge arriba amb un fotograma de retard, aproximadament
 menu.Language	Idioma
 menu.The game's menus (not the songs or the lyrics). Applies the next time the game starts	Els menús del joc (no les cançons ni les lletres). S'aplica el proper cop que obris el joc
 menu.Pause in background	Pausa en segon pla

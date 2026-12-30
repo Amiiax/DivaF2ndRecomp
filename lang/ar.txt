@@ -2927,7 +2927,7 @@ menu.Render resolution	دقة العرض
 menu.720p (original)	720p (الأصلية)
 menu.Sharper image and interface	صورة وواجهة أوضح
 menu.Smooth	سلس
-menu.Smooth: 120 fps on any screen, no tearing. Off: may tear	سلس: 120 إطارًا على أي شاشة بلا تمزق. إيقاف: قد تتمزق الصورة
+menu.Smooth: does not wait for the screen, no tearing. Off: may tear	سلس: لا ينتظر الشاشة، بلا تمزق. إيقاف: قد تتمزق الصورة
 menu.FPS counter	عداد FPS
 menu.Texture filtering	تنقية الأنسجة
 menu.As the game	كما في اللعبة
@@ -2946,8 +2946,8 @@ menu.Stretch	تمديد
 menu.On a screen that is not 16:9	على شاشة ليست 16:9
 menu.Frame rate	معدل الإطارات
 menu.30 fps (original)	30 fps (الأصلي)
-menu.120 fps (experimental)	120 fps (تجريبي)
-menu.120: a 120 Hz screen, or VSync Smooth	120: شاشة 120 هرتز أو VSync سلس
+menu.Frame generation	توليد الإطارات
+menu.Adds pictures in between, up to your screen's rate. What you see comes about one frame later	يضيف صورًا بينية حتى معدل تحديث شاشتك. تصل الصورة متأخرة بنحو إطار واحد
 menu.Language	اللغة
 menu.The game's menus (not the songs or the lyrics). Applies the next time the game starts	قوائم اللعبة (لا الأغاني ولا كلماتها). يُطبّق عند التشغيل التالي للعبة
 menu.Pause in background	إيقاف مؤقت في الخلفية

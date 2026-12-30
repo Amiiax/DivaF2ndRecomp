@@ -2560,7 +2560,7 @@ menu.Render resolution	Piirtotarkkuus
 menu.720p (original)	720p (alkuperäinen)
 menu.Sharper image and interface	Terävämpi kuva ja valikot
 menu.Smooth	Sulava
-menu.Smooth: 120 fps on any screen, no tearing. Off: may tear	Sulava: 120 fps kaikilla näytöillä, ei repeilyä. Pois: kuva voi repeillä
+menu.Smooth: does not wait for the screen, no tearing. Off: may tear	Sulava: ei odota näyttöä, ei kuvan repeilyä. Pois: kuva voi repeillä
 menu.FPS counter	FPS-laskuri
 menu.Texture filtering	Tekstuurien suodatus
 menu.As the game	Kuten pelissä
@@ -2579,8 +2579,8 @@ menu.Stretch	Venytä
 menu.On a screen that is not 16:9	Näytöllä, joka ei ole 16:9
 menu.Frame rate	Kuvataajuus
 menu.30 fps (original)	30 fps (alkuperäinen)
-menu.120 fps (experimental)	120 fps (kokeellinen)
-menu.120: a 120 Hz screen, or VSync Smooth	120: 120 Hz:n näyttö tai VSync Sulava
+menu.Frame generation	Kuvien generointi
+menu.Adds pictures in between, up to your screen's rate. What you see comes about one frame later	Lisää välikuvia näytön virkistystaajuuteen asti. Kuva tulee noin yhden ruudun myöhemmin
 menu.Language	Kieli
 menu.The game's menus (not the songs or the lyrics). Applies the next time the game starts	Pelin valikot (ei kappaleita eikä sanoituksia). Tulee voimaan, kun peli käynnistetään uudelleen
 menu.Pause in background	Tauko taustalla

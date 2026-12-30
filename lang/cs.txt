@@ -2560,7 +2560,7 @@ menu.Render resolution	Rozlišení vykreslování
 menu.720p (original)	720p (původní)
 menu.Sharper image and interface	Ostřejší obraz i menu
 menu.Smooth	Plynule
-menu.Smooth: 120 fps on any screen, no tearing. Off: may tear	Plynule: 120 fps na každém monitoru, bez trhání. Vyp: obraz se může trhat
+menu.Smooth: does not wait for the screen, no tearing. Off: may tear	Plynule: nečeká na obrazovku, bez trhání obrazu. Vyp.: obraz se může trhat
 menu.FPS counter	Počítadlo FPS
 menu.Texture filtering	Filtrování textur
 menu.As the game	Jako ve hře
@@ -2579,8 +2579,8 @@ menu.Stretch	Roztáhnout
 menu.On a screen that is not 16:9	Na monitoru, který není 16:9
 menu.Frame rate	Snímková frekvence
 menu.30 fps (original)	30 fps (původní)
-menu.120 fps (experimental)	120 fps (experimentální)
-menu.120: a 120 Hz screen, or VSync Smooth	120: monitor 120 Hz nebo VSync Plynule
+menu.Frame generation	Generování snímků
+menu.Adds pictures in between, up to your screen's rate. What you see comes about one frame later	Přidává mezisnímky až do obnovovací frekvence obrazovky. Obraz se zpozdí asi o jeden snímek
 menu.Language	Jazyk
 menu.The game's menus (not the songs or the lyrics). Applies the next time the game starts	Menu hry (ne skladby ani jejich texty). Projeví se po příštím spuštění
 menu.Pause in background	Pauza na pozadí

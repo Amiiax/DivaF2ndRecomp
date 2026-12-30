@@ -51,6 +51,12 @@ Pango (https://pango.org), licensed under the GNU LGPL. None of their code is in
 RPCS3 (https://github.com/RPCS3/rpcs3, GPL-2.0) is used as an external tool to decrypt
 the game executable and firmware modules. None of its code is included here.
 
+## Age of Calamity Recomp and SPR Recomp
+
+Frame generation follows the idea and the plan of these projects (eliasm4r / Elie-0066,
+GPL-3.0-or-later), themselves after Inhale, Longshot and Hookshot. Their source was read;
+none of their code is included here.
+
 ## Real-ESRGAN
 
 The optional HD texture tool (tools/hd_textures.py) enlarges textures with

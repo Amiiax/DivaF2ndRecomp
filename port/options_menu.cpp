@@ -494,8 +494,8 @@ static void build_model(void)
             copies.push_back(d);
         }
     }
-    /* the rates below the screen's: at its own, Automatic is the same */
-    std::vector<std::wstring> gens{ L"Off", L"Automatic" };
+    /* the rates below the screen's: at its own, Auto is the same */
+    std::vector<std::wstring> gens{ L"Off", L"Auto" };
     s_framegen = s_opt.framegen ? 1 : 0;
     const int hz = screen_hz();
     for (int i = 0; i < 3 && kGenRates[i] + 2 < hz; i++) {
@@ -522,7 +522,7 @@ static void build_model(void)
     s_tabs.push_back({ L"Game", 1, {
         { L"Frame rate", R_CHOICE, &s_opt.fps60, { L"30 fps (original)", L"60 fps" }, 0, 0, nullptr, false, ID_RATE },
         { L"Frame generation", R_CHOICE, &s_framegen, gens, 0, 0,
-          L"Makes pictures between the game's own, up to your screen's refresh rate. What you see comes about one frame later", false, ID_FRAMEGEN },
+          L"Adds pictures in between, up to your screen's rate. What you see comes about one frame later", false, ID_FRAMEGEN },
         { L"Language", R_CHOICE, &s_opt.language, lang_names(), 0, 0,
           L"The game's menus (not the songs or the lyrics). Applies the next time the game starts", false, ID_LANG, true },
         { L"Pause in background", R_CHOICE, &s_opt.pause_bg, { L"Off", L"On" }, 0, 0, L"Pause while another window has the focus", false, ID_PAUSE },
@@ -571,6 +571,8 @@ static void build_model(void)
     mods.rows.push_back({ L"Open the Edits folder", R_ACTION, nullptr, {}, 0, 0,
                           L"Put .divaedit files there to get them in Edit Mode; yours are in \"my edits\"", false, ID_EDITSDIR });
     s_tabs.push_back(mods);
+    if (!can_make_pictures())
+        std::erase_if(s_tabs[1].rows, [](const Row& r) { return r.id == ID_FRAMEGEN; });
 #ifdef __ANDROID__                       /* no window, no folder to open; the background always pauses */
     for (Tab& t : s_tabs)
         std::erase_if(t.rows, [](const Row& r) {

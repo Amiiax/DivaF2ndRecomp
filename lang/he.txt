@@ -2927,7 +2927,7 @@ menu.Render resolution	רזולוציית רינדור
 menu.720p (original)	720p (מקורי)
 menu.Sharper image and interface	תמונה וממשק חדים יותר
 menu.Smooth	חלק
-menu.Smooth: 120 fps on any screen, no tearing. Off: may tear	חלק: 120 fps בכל מסך, בלי קריעות. כבוי: ייתכנו קריעות
+menu.Smooth: does not wait for the screen, no tearing. Off: may tear	חלק: לא ממתין למסך, ללא קריעת תמונה. כבוי: ייתכנו קריעות
 menu.FPS counter	מונה FPS
 menu.Texture filtering	סינון טקסטורות
 menu.As the game	כמו במשחק
@@ -2946,8 +2946,8 @@ menu.Stretch	מתיחה
 menu.On a screen that is not 16:9	במסך שאינו 16:9
 menu.Frame rate	קצב פריימים
 menu.30 fps (original)	30 fps (מקורי)
-menu.120 fps (experimental)	120 fps (ניסיוני)
-menu.120: a 120 Hz screen, or VSync Smooth	120: מסך 120 Hz או VSync חלק
+menu.Frame generation	יצירת פריימים
+menu.Adds pictures in between, up to your screen's rate. What you see comes about one frame later	מוסיף תמונות ביניים עד לקצב הרענון של המסך. התמונה מגיעה באיחור של כפריים אחד
 menu.Language	שפה
 menu.The game's menus (not the songs or the lyrics). Applies the next time the game starts	תפריטי המשחק (לא השירים ולא המילים). יחול בהפעלה הבאה
 menu.Pause in background	השהיה ברקע

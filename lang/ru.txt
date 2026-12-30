@@ -2559,7 +2559,7 @@ menu.Render resolution	Разрешение рендера
 menu.720p (original)	720p (оригинал)
 menu.Sharper image and interface	Более чёткая картинка и меню
 menu.Smooth	Плавно
-menu.Smooth: 120 fps on any screen, no tearing. Off: may tear	Плавно: 120 к/с на любом экране, без разрывов. Выкл.: возможны разрывы
+menu.Smooth: does not wait for the screen, no tearing. Off: may tear	Плавно: не ждёт экран, без разрывов. Выкл.: возможны разрывы
 menu.FPS counter	Счётчик FPS
 menu.Texture filtering	Фильтрация текстур
 menu.As the game	Как в игре
@@ -2578,8 +2578,8 @@ menu.Stretch	Растянуть
 menu.On a screen that is not 16:9	На экране не 16:9
 menu.Frame rate	Частота кадров
 menu.30 fps (original)	30 к/с (оригинал)
-menu.120 fps (experimental)	120 к/с (эксперимент)
-menu.120: a 120 Hz screen, or VSync Smooth	120: экран 120 Гц или VSync «Плавно»
+menu.Frame generation	Генерация кадров
+menu.Adds pictures in between, up to your screen's rate. What you see comes about one frame later	Добавляет промежуточные кадры до частоты экрана. Изображение отстаёт примерно на один кадр
 menu.Language	Язык
 menu.The game's menus (not the songs or the lyrics). Applies the next time the game starts	Меню игры (не песни и не тексты песен). Вступит в силу при следующем запуске
 menu.Pause in background	Пауза в фоне

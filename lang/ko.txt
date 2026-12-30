@@ -2561,7 +2561,7 @@ menu.Render resolution	렌더링 해상도
 menu.720p (original)	720p (원본)
 menu.Sharper image and interface	화면과 메뉴가 더 선명해집니다
 menu.Smooth	부드럽게
-menu.Smooth: 120 fps on any screen, no tearing. Off: may tear	부드럽게: 어떤 모니터든 120 fps, 화면 찢김 없음. 끄기: 화면이 찢길 수 있음
+menu.Smooth: does not wait for the screen, no tearing. Off: may tear	부드럽게: 화면을 기다리지 않음, 티어링 없음. 끔: 티어링이 생길 수 있음
 menu.FPS counter	FPS 표시
 menu.Texture filtering	텍스처 필터링
 menu.As the game	게임 기본값
@@ -2580,8 +2580,8 @@ menu.Stretch	늘리기
 menu.On a screen that is not 16:9	16:9가 아닌 모니터용
 menu.Frame rate	프레임 속도
 menu.30 fps (original)	30 fps (원본)
-menu.120 fps (experimental)	120 fps (실험적)
-menu.120: a 120 Hz screen, or VSync Smooth	120: 120 Hz 모니터 또는 VSync 부드럽게
+menu.Frame generation	프레임 생성
+menu.Adds pictures in between, up to your screen's rate. What you see comes about one frame later	화면 주사율까지 중간 프레임을 추가합니다. 화면이 약 1프레임 늦게 표시됩니다
 menu.Language	언어
 menu.The game's menus (not the songs or the lyrics). Applies the next time the game starts	게임 메뉴 (곡과 가사 제외). 다음 실행부터 적용됩니다
 menu.Pause in background	비활성 시 일시 정지

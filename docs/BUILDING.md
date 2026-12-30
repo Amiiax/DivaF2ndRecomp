@@ -218,6 +218,8 @@ All are environment variables read by the port or the runtime:
 | `PS3_FULLSCREEN=1` | Start in borderless fullscreen |
 | `PS3_WINDOW_SIZE=<W>x<H>` | Client size of the window (the image is scaled to it) |
 | `D3D12_VSYNC=0` | Present without waiting for the vblank |
+| `RSX_FRAMEGEN_LOG=1` | Frame generation: pictures shown, made and late, every second |
+| `RSX_FRAMEGEN_HZ=240` | Frame generation: act as if the screen had this refresh rate |
 | `DIVA_RENDERER=vulkan` | The Vulkan renderer, in a build that has it (above) |
 | `PS3RECOMP_VK_PERF=1` | Vulkan: time, draws, passes and GPU waits per frame, every 120 frames |
 | `PS3_TITLE_STATS=1` | Frame rate, draw count and size in the title bar |

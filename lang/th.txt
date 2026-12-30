@@ -2927,7 +2927,7 @@ menu.Render resolution	ความละเอียดภาพ
 menu.720p (original)	720p (ต้นฉบับ)
 menu.Sharper image and interface	ภาพและเมนูคมชัดขึ้น
 menu.Smooth	ลื่นไหล
-menu.Smooth: 120 fps on any screen, no tearing. Off: may tear	ลื่นไหล: 120 fps ทุกจอ ภาพไม่ฉีก ปิด: ภาพอาจฉีก
+menu.Smooth: does not wait for the screen, no tearing. Off: may tear	ลื่นไหล: ไม่รอหน้าจอ ภาพไม่ฉีก ปิด: ภาพอาจฉีก
 menu.FPS counter	ตัวนับ FPS
 menu.Texture filtering	การกรองเท็กซ์เจอร์
 menu.As the game	ตามเกม
@@ -2946,8 +2946,8 @@ menu.Stretch	ยืดภาพ
 menu.On a screen that is not 16:9	บนจอที่ไม่ใช่ 16:9
 menu.Frame rate	เฟรมเรต
 menu.30 fps (original)	30 fps (ต้นฉบับ)
-menu.120 fps (experimental)	120 fps (ทดลอง)
-menu.120: a 120 Hz screen, or VSync Smooth	120: จอ 120 Hz หรือ VSync ลื่นไหล
+menu.Frame generation	การสร้างเฟรม
+menu.Adds pictures in between, up to your screen's rate. What you see comes about one frame later	เพิ่มภาพคั่นกลางจนถึงอัตรารีเฟรชของหน้าจอ ภาพจะช้าลงราวหนึ่งเฟรม
 menu.Language	ภาษา
 menu.The game's menus (not the songs or the lyrics). Applies the next time the game starts	เมนูของเกม (ไม่รวมเพลงและเนื้อเพลง) มีผลเมื่อเปิดเกมครั้งถัดไป
 menu.Pause in background	หยุดเมื่ออยู่เบื้องหลัง

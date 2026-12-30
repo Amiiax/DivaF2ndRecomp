@@ -78,6 +78,7 @@ static UINT key_place(int vk)
 static bool game_area(int* w, int* h) { return rsx_vulkan_window_state(w, h) && *w > 0 && *h > 0; }
 static bool game_fullscreen(void) { int w, h; return rsx_vulkan_window_state(&w, &h) == 2; }
 static int screen_hz(void) { return g_rsx_screen_hz; }
+static bool can_make_pictures(void) { return false; }     /* frame generation: Direct3D 12 only */
 #ifdef __ANDROID__
 static const bool kPhone = true;
 static bool game_focused(void) { int w, h; return game_area(&w, &h); }   /* the game is what the screen shows */
