@@ -594,6 +594,22 @@ std::vector<uint8_t> expand_board(const uint8_t* words, int bw, int bh)
     return out;
 }
 
+/* The one of the .bin files used last, unpacked: buttons.bin is 62 MB and serves some thirty files in a row. */
+const unsigned char* s_unpacked_of;
+std::vector<uint8_t> s_unpacked;
+bool unpack(const unsigned char* bin, unsigned size)
+{
+    if (s_unpacked_of == bin) return true;
+    s_unpacked_of = nullptr;
+    int n = 0;
+    char* u = stbi_zlib_decode_malloc((const char*)bin + 8, (int)size - 8, &n);
+    if (!u) return false;
+    s_unpacked.assign(u, u + n); free(u);
+    if (s_unpacked.size() != be(&bin[4], 4)) return false;
+    s_unpacked_of = bin;
+    return true;
+}
+
 /* Pictures of words: the tutorials' blackboard (lang/tutorial.bin, see
  * tools/make_tutorial.py: letters only), the buttons and screen titles
  * (lang/buttons.bin, see tools/make_buttons.py). Names start with the language:
@@ -601,12 +617,8 @@ std::vector<uint8_t> expand_board(const uint8_t* words, int bw, int bh)
 bool translate_pictures(std::vector<uint8_t>& farc, const unsigned char* bin, unsigned size, const std::string& prefix, bool letters = false)
 {
     std::vector<FarcFile> files;
-    if (size < 8 || memcmp(bin, "TBFR", 4) || !farc_read(farc, files)) return false;
-    int n = 0;
-    char* u = stbi_zlib_decode_malloc((const char*)bin + 8, (int)size - 8, &n);
-    if (!u) return false;
-    const std::vector<uint8_t> b(u, u + n); free(u);
-    if (b.size() != be(&bin[4], 4)) return false;
+    if (size < 8 || memcmp(bin, "TBFR", 4) || !farc_read(farc, files) || !unpack(bin, size)) return false;
+    const std::vector<uint8_t>& b = s_unpacked;
     int done = 0;
     for (size_t p = 0; p + 52 <= b.size();) {
         const std::string name((const char*)&b[p], strnlen((const char*)&b[p], 32));
@@ -936,6 +948,7 @@ extern "C" void diva_mods_init(const char* root, const char* rom)
                 all = all && built[i];
             }
             if (p.f) fclose(p.f);
+            s_unpacked_of = nullptr; s_unpacked = {};
             if (all) if (FILE* f = fopen(sigf.c_str(), "wb")) { fputs(key, f); fclose(f); }
         }
         for (size_t i = 0; i < nfiles; i++)
