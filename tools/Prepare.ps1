@@ -164,7 +164,6 @@ $env:DIVA_KEEP_LAUNCHER = '1'    # build.cmd: leave the running DivaF2nd.exe alo
 $ErrorActionPreference = 'Continue'
 foreach ($try in 1, 2) {
     $last = -1.0
-    $began = $null
     $locked = $false
     & cmd.exe /c "chcp 65001 >nul & `"$Root\build.cmd`" Release" 2>&1 | ForEach-Object {
         $line = "$_"
@@ -172,12 +171,10 @@ foreach ($try in 1, 2) {
         if ($line -match 'permission denied|access is denied|being used by another process') { $locked = $true }
         if ($line -match '^\[(\d+)/(\d+)\]') {
             $f = [int]$Matches[1] / [double][int]$Matches[2]
-            if (-not $began) { $began = Get-Date; $first = $f }
             if ($f - $last -ge 0.01) {
                 $last = $f
-                $left = ''
-                $spent = ((Get-Date) - $began).TotalMinutes
-                if ($spent -gt 1 -and $f - $first -gt 0.03) { $left = ', about {0:0} min left' -f [math]::Max(1, $spent * (1 - $f) / ($f - $first)) }
+                # No time left: five files are most of the work, and they end last.
+                $left = if ($f -gt 0.7 -and $f -lt 1 -and [int]$Matches[2] -gt 100) { '; the last ones take several minutes' } else { '' }
                 Progress (0.5 + 0.49 * $f) ("Compiling the game ({0} of {1} files{2})" -f $Matches[1], $Matches[2], $left)
             }
         }
