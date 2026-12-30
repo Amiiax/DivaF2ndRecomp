@@ -112,7 +112,7 @@ rerun it after a failure. [docs/BUILDING.md](docs/BUILDING.md) explains each ste
   and 3.3 GB on a 16-thread CPU); `BUILD_JOBS` overrides it.
 - **Tools**: none to install. The setup downloads its own (LLVM-MinGW clang, CMake, Ninja, Git, 7-Zip, Python)
   into the folder, about 300 MB; no Visual Studio, no admin rights. Delete `toolchain\` to remove them.
-- **Disk space**: about 5 GB for the extracted game, 1.3 GB for the build.
+- **Disk space**: 15 GB free for the first setup (the extracted game, the copy it installs at its first start, the tools and the build), 5 GB more for an encrypted disc image. Not on a FAT32 disk or a network folder.
 - **Game**: a dump of BLUS-31431 (`.iso`), or its extracted folder (the one holding `PS3_GAME`).
   An encrypted `.iso` (a Redump dump, for one) also needs its disc key: add `-Key <the .dkey file>`.
 
@@ -128,7 +128,7 @@ The settings of the options menu and the keyboard layout are on the game's page.
 - **Windows only.** The setup step uses Windows build tools; it was not tried through Proton.
 - Under RecompLauncher, settings, keys, saves, the shader cache and `logs\run.log` go in the launcher's
   data folder (`recompdata`) instead of the repository root. Run by hand, nothing changes.
-- The first setup takes about 10 minutes (downloads, then a 3-minute build on a recent CPU) and about 8 GB of disk. A new release builds again, reusing the game files
+- The first setup takes about 10 minutes (downloads, then a 3-minute build on a recent CPU) and about 13 GB of disk. A new release builds again, reusing the game files
   and the lifted code, so your copy is not asked for again.
 
 <br>

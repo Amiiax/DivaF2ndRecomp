@@ -13,6 +13,8 @@ set /p TOOLPATH=<"%ROOT%toolchain\path.txt"
 set PATH=%TOOLPATH%;%ROOT%ext\python;%PATH%
 rem Python's UTF-8 mode for the generators CMake runs (see tools\Setup.ps1).
 set PYTHONUTF8=1
+rem Settings of other development tools on this PC, which clang, CMake and Python obey.
+for %%v in (PYTHONHOME PYTHONPATH CFLAGS CXXFLAGS CPPFLAGS LDFLAGS CPATH C_INCLUDE_PATH CPLUS_INCLUDE_PATH LIBRARY_PATH RCFLAGS CMAKE_GENERATOR CMAKE_TOOLCHAIN_FILE CMAKE_PREFIX_PATH CMAKE_BUILD_TYPE CMAKE_BUILD_PARALLEL_LEVEL DESTDIR NINJA_STATUS) do set "%%v="
 rem DIVA_VULKAN=1: also build the Vulkan renderer (DIVA_RENDERER=vulkan picks it at
 rem run time), in a folder of its own. Needs tools\Get-Vulkan.ps1 once.
 set BUILD=%ROOT%port\build

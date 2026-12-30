@@ -30,6 +30,8 @@ try { (Get-Process -Id $PID).PriorityClass = 'BelowNormal' } catch { }
 # (cp932...) and the lift died on the first '—' in a comment. Inherited by
 # every Python the tools start themselves.
 $env:PYTHONUTF8 = '1'
+# Settings of other development tools on this PC, which ours would obey.
+'PYTHONHOME', 'PYTHONPATH', 'PYTHONSTARTUP', 'GIT_DIR', 'GIT_WORK_TREE', 'GIT_INDEX_FILE' | ForEach-Object { Remove-Item "Env:$_" -ErrorAction SilentlyContinue }
 $Root = Split-Path $PSScriptRoot -Parent
 # PowerShell reads [ ] in a path as a wildcard: nothing below would find its files.
 if ($Root -match '[\[\]]') { Write-Host 'ERROR: the folder of the program has [ or ] in its name, which the setup cannot read: rename it, or move it to one such as C:\DivaF2ndRecomp, and start again' -ForegroundColor Red; exit 1 }
@@ -67,22 +69,22 @@ $FwListUrl       = 'http://fus01.ps3.update.playstation.net/update/ps3/list/us/p
 # and deleting toolchain\ removes them. LLVM-MinGW is clang with the MinGW-w64 headers and
 # libraries (Direct3D 12 included), so Visual Studio is not needed. Path: what goes on PATH.
 $Toolchain = @(
-    @{ Name = '7-Zip 26.06 (unpacker)'; Folder = '7zr'; Kind = 'single'; Path = '7zr'; MB = 1
+    @{ Name = '7-Zip 26.06 (unpacker)'; Folder = '7zr'; Exe = '7zr.exe'; Kind = 'single'; Path = '7zr'; MB = 1
        Url = 'https://github.com/ip7z/7zip/releases/download/26.06/7zr.exe'
        Sha256 = 'e80db2dad715a6c5adabe292d31ed54e11f4e9b99ca349827b50573b175891bc' },
-    @{ Name = '7-Zip 26.06'; Folder = '7zip'; Kind = '7z'; Path = '7zip'; MB = 2
+    @{ Name = '7-Zip 26.06'; Folder = '7zip'; Exe = '7z.exe'; Kind = '7z'; Path = '7zip'; MB = 2
        Url = 'https://github.com/ip7z/7zip/releases/download/26.06/7z2606-x64.exe'
        Sha256 = '9b697f65ecc2d9b0152f5ee96d72dde522a7827690349d9307935dacf40f42ec' },
-    @{ Name = 'Git 2.56.1 (MinGit)'; Folder = 'git'; Kind = 'zip'; Path = 'git\cmd'; MB = 40
+    @{ Name = 'Git 2.56.1 (MinGit)'; Folder = 'git'; Exe = 'git.exe'; Kind = 'zip'; Path = 'git\cmd'; MB = 40
        Url = 'https://github.com/git-for-windows/git/releases/download/v2.56.1.windows.1/MinGit-2.56.1-64-bit.zip'
        Sha256 = '4a92850b6e917da4fd010669b614b55dccf5b0ec333a534cc4be4700dfefdafd' },
-    @{ Name = 'CMake 4.4.3'; Folder = 'cmake'; Kind = 'zip'; Path = 'cmake\cmake-4.4.3-windows-x86_64\bin'; MB = 50
+    @{ Name = 'CMake 4.4.3'; Folder = 'cmake'; Exe = 'cmake.exe'; Kind = 'zip'; Path = 'cmake\cmake-4.4.3-windows-x86_64\bin'; MB = 50
        Url = 'https://github.com/Kitware/CMake/releases/download/v4.4.3/cmake-4.4.3-windows-x86_64.zip'
        Sha256 = '4d52ebab7193a698651639ed80d8d04fd903358843572cf44c7fd234cb7c26ab' },
-    @{ Name = 'Ninja 1.13.2'; Folder = 'ninja'; Kind = 'zip'; Path = 'ninja'; MB = 1
+    @{ Name = 'Ninja 1.13.2'; Folder = 'ninja'; Exe = 'ninja.exe'; Kind = 'zip'; Path = 'ninja'; MB = 1
        Url = 'https://github.com/ninja-build/ninja/releases/download/v1.13.2/ninja-win.zip'
        Sha256 = '07fc8261b42b20e71d1720b39068c2e14ffcee6396b76fb7a795fb460b78dc65' },
-    @{ Name = 'LLVM-MinGW 20261117 (clang 23)'; Folder = 'llvm-mingw'; Kind = 'zip'; Path = 'llvm-mingw\llvm-mingw-20261117-ucrt-x86_64\bin'; MB = 190
+    @{ Name = 'LLVM-MinGW 20261117 (clang 23)'; Folder = 'llvm-mingw'; Exe = 'clang.exe'; Kind = 'zip'; Path = 'llvm-mingw\llvm-mingw-20261117-ucrt-x86_64\bin'; MB = 190
        Url = 'https://github.com/mstorsjo/llvm-mingw/releases/download/20261117/llvm-mingw-20261117-ucrt-x86_64.zip'
        Sha256 = '4d002e330a0f703625aa5ccbc37e96f8f824413e163bfc7336774aabd2c3a412' }
 )
@@ -99,10 +101,16 @@ function Step($text) { Write-Host "`n== $text" -ForegroundColor Cyan }
 function Skip($text) { Write-Host "   already done: $text" -ForegroundColor DarkGray }
 function Fail($text) { Write-Host "ERROR: $text" -ForegroundColor Red; exit 1 }
 
+# Windows did not start a program: what it says, and what to do about it.
+function Get-RefusedText([string] $Exe, [Exception] $Why) {
+    while ($Why.InnerException) { $Why = $Why.InnerException }
+    "Windows did not let $(Split-Path $Exe -Leaf) start ($($Why.Message.Trim())). An antivirus or Smart App Control (Windows Security, App & browser control) may be blocking it: allow this folder there, and start again"
+}
+
 # Run a native program; stop on a non-zero exit code.
 function Invoke-Native {
     param([string] $Exe, [string[]] $Arguments)
-    & $Exe @Arguments
+    try { & $Exe @Arguments } catch { Fail (Get-RefusedText $Exe $_.Exception) }
     if ($LASTEXITCODE -ne 0) { Fail "$(Split-Path $Exe -Leaf) $($Arguments -join ' ') exited with $LASTEXITCODE" }
 }
 function Invoke-Py { param([string[]] $Arguments) Invoke-Native $Py $Arguments }
@@ -182,7 +190,8 @@ function Invoke-Rpcs3 {
     # On its very first run RPCS3 writes no log when this folder is missing: with an
     # EBOOT.elf from an earlier setup, that run is --installfw and the wait never ended.
     New-Item -ItemType Directory -Force (Split-Path $log) | Out-Null
-    $p = Start-Process -FilePath $Rpcs3 -ArgumentList $Switch, "`"$Path`"" -PassThru -WindowStyle Hidden
+    try { $p = Start-Process -FilePath $Rpcs3 -ArgumentList $Switch, "`"$Path`"" -PassThru -WindowStyle Hidden }
+    catch { Fail (Get-RefusedText $Rpcs3 $_.Exception) }
     $deadline = (Get-Date).AddMinutes(15)
     while (-not $p.HasExited) {
         if ($Switch -eq '--installfw') {
@@ -210,11 +219,30 @@ function Invoke-Rpcs3 {
     }
 }
 
-# curl.exe ships with Windows 10 and 11: resumes and retries, and is much faster than Invoke-WebRequest.
+# curl.exe ships with Windows 10 and 11: resumes and retries, and is much faster than
+# Invoke-WebRequest. When it cannot, Windows' own downloader (BITS): it goes through the
+# proxy set in Windows, which curl does not know.
 function Invoke-Curl {
     param([string] $Url, [string] $Part, [string] $Name)
-    & "$env:SystemRoot\System32\curl.exe" -fsSL --connect-timeout 30 --speed-limit 1000 --speed-time 60 --retry 3 --retry-all-errors -C - -o $Part $Url
-    if ($LASTEXITCODE -ne 0) { Remove-Item $Part -ErrorAction SilentlyContinue; Fail "downloading $Name failed (curl exit code $LASTEXITCODE): check the internet connection and rerun" }
+    $code = 0
+    foreach ($pause in 0, 10, 30) {
+        if ($pause) { Write-Host "   the download stopped (curl exit code $code), trying again in $pause s"; Start-Sleep -Seconds $pause }
+        try {
+            & "$env:SystemRoot\System32\curl.exe" -fsSL --connect-timeout 30 --speed-limit 1000 --speed-time 60 --retry 3 --retry-all-errors -C - -o $Part $Url
+            $code = $LASTEXITCODE
+        } catch { $code = -1 }
+        if ($code -eq 0) { return }
+        if ($code -in 22, 33, 36) { Remove-Item $Part -ErrorAction SilentlyContinue }   # refused, or cannot go on from there
+        if ($code -in -1, 5, 35, 51, 58, 60, 77, 91) { break }                         # the same each time: a proxy, a certificate
+    }
+    Remove-Item $Part -ErrorAction SilentlyContinue
+    Write-Host "   curl cannot (exit code $code): trying Windows' own downloader"
+    try { Start-BitsTransfer -Source $Url -Destination $Part -ErrorAction Stop }
+    catch {
+        Remove-Item $Part -ErrorAction SilentlyContinue
+        $hint = if ($code -in 35, 51, 60, 77, 91) { "check the date of this PC, and an antivirus that inspects connections" } else { 'check the internet connection' }
+        Fail "downloading $Name failed (curl exit code $code; $($_.Exception.Message.Trim())): $hint, and start again"
+    }
 }
 
 function Get-Download {
@@ -245,13 +273,35 @@ foreach ($t in [IO.Path]::GetTempPath(), "$env:LOCALAPPDATA\Temp") {
     }
 }
 
+# Where it goes. What is there already needs no room.
+if ($Root.StartsWith('\\')) { Fail 'the folder of the program is on the network: unpack the zip on a disk of this PC, such as C:\DivaF2ndRecomp, and start again' }
+if ($Root.Length -gt 100) { Fail "the folder of the program has too long a path ($($Root.Length) letters, 100 at most): move it to one such as C:\DivaF2ndRecomp, and start again" }
+$drive = New-Object IO.DriveInfo ([IO.Path]::GetPathRoot($Root))
+if ($Iso -and -not (Test-Path "$Usrdir\EBOOT.BIN") -and (Test-Path -LiteralPath $Iso -PathType Leaf)) {
+    # A dump cut short: the disc says its own size, in sectors of 2048 bytes.
+    $fs = [IO.File]::OpenRead($Iso)
+    try { $b = New-Object byte[] 88; $fs.Position = 32768; [void]$fs.Read($b, 0, 88); $has = $fs.Length } finally { $fs.Dispose() }
+    $full = [long][BitConverter]::ToUInt32($b, 80) * 2048
+    if ([Text.Encoding]::ASCII.GetString($b, 1, 5) -eq 'CD001' -and $has -lt $full) {
+        Fail ('ISO not complete ({0:N1} GB of {1:N1} GB): copy it, or dump the disc, again' -f ($has / 1GB), ($full / 1GB))
+    }
+}
+if ($drive.DriveFormat -like 'FAT*') { Fail "the disk $($drive.Name) is in FAT32, which cannot hold files as large as the game's: unpack the zip on another disk, and start again" }
+$need = 0
+if (-not (Test-Path "$Usrdir\EBOOT.BIN") -or (Test-Path "$Root\game.incomplete")) { $need += 9 + $(if ($Key) { 5 }) }   # the disc, and what the game installs from it at its first start
+if (-not (Test-Path $Rpcs3)) { $need += 2 }
+if (-not (Test-Path "$ToolDir\path.txt")) { $need += 2 }
+if (-not (Test-Path "$Root\port\build\MyGameRecomp.exe")) { $need += 2 }
+$free = [math]::Floor($drive.AvailableFreeSpace / 1GB)
+if ($free -lt $need) { Fail "not enough room on $($drive.Name): $need GB are needed, $free GB are free. Make room, or move this folder to another disk, and start again" }
+
 # ---------------------------------------------------------------------------
 Step '1/10 Build tools (private copy in toolchain\)'
 $downloads = "$Root\downloads"
 Add-Type -AssemblyName System.IO.Compression.FileSystem
 foreach ($t in $Toolchain) {
     $folder = "$ToolDir\$($t.Folder)"
-    if ((Test-Path "$folder\.ready") -and (Get-Content "$folder\.ready" -Raw).Trim() -eq $t.Sha256) { Skip $t.Name; continue }
+    if ((Test-Path "$folder\.ready") -and (Get-Content "$folder\.ready" -Raw).Trim() -eq $t.Sha256 -and (Test-Path "$ToolDir\$($t.Path)\$($t.Exe)")) { Skip $t.Name; continue }
     New-Item -ItemType Directory -Force $downloads | Out-Null
     $file = "$downloads\$(Split-Path $t.Url -Leaf)"
     if (-not ((Test-Path $file) -and (Get-FileHash $file -Algorithm SHA256).Hash -ieq $t.Sha256)) {
@@ -277,13 +327,28 @@ if (Test-Path $downloads) { Remove-Item -Recurse -Force $downloads -ErrorAction 
 $toolPath = ($Toolchain | ForEach-Object { "$ToolDir\$($_.Path)" }) -join ';'
 [IO.File]::WriteAllText("$ToolDir\path.txt", $toolPath + "`r`n")   # UTF-8 without a mark, as build.cmd reads it
 $env:Path = "$toolPath;$env:Path"
+# They start: an antivirus can take one away, or stop it, long after the download.
+foreach ($t in $Toolchain) {
+    $exe = "$ToolDir\$($t.Path)\$($t.Exe)"
+    if (-not (Test-Path $exe)) { Fail "$($t.Exe) is gone from $ToolDir\$($t.Path): an antivirus may have removed it. Allow this folder there, and start again" }
+    try { & $exe $(if ($t.Exe -like '7z*') { 'i' } else { '--version' }) | Out-Null } catch { Fail (Get-RefusedText $exe $_.Exception) }
+}
 
 # ---------------------------------------------------------------------------
 Step '2/10 ps3recomp (pinned commit + the port''s runtime patches)'
 $sdk = "$Root\ext\ps3recomp"
 $patch = "$Root\patches-ps3recomp.diff"
+# A download cut short leaves a .git without a commit in it.
+if ((Test-Path "$sdk\.git") -and -not (Get-ChildItem "$sdk\.git\packed-refs", "$sdk\.git\refs\heads" -Recurse -File -ErrorAction SilentlyContinue)) { Remove-Item -Recurse -Force $sdk }
+Remove-Item "$sdk\.git\index.lock" -ErrorAction SilentlyContinue      # left by a git stopped half-way
 if (-not (Test-Path "$sdk\.git")) {
-    Invoke-Native git @('clone', $Ps3recompUrl, $sdk)
+    foreach ($tls in 'openssl', 'schannel', 'schannel') {      # git's own certificates, then those of Windows
+        & git -c "http.sslBackend=$tls" clone $Ps3recompUrl $sdk
+        if ($LASTEXITCODE -eq 0) { break }
+        Write-Host '   the download stopped, trying again in 10 s'
+        Start-Sleep -Seconds 10
+    }
+    if (-not (Test-Path "$sdk\.git")) { Fail "downloading ps3recomp failed: check the internet connection (GitHub), and start again" }
 }
 cmd /c "git -C `"$sdk`" apply --reverse --check --ignore-whitespace `"$patch`" >nul 2>nul"
 $patched = $LASTEXITCODE -eq 0
@@ -414,7 +479,10 @@ if (-not (Test-Path $Libsre)) {
     if (-not (Test-Path $sprx)) {
         $pup = "$Root\ext\PS3UPDAT.PUP"
         if (-not (Test-Path $pup)) {
-            $list = (Invoke-WebRequest -UseBasicParsing $FwListUrl).Content
+            $listFile = "$Root\ext\ps3-updatelist.txt"
+            Invoke-Curl $FwListUrl $listFile "Sony's list of system updates"
+            $list = Get-Content $listFile -Raw
+            Remove-Item $listFile
             if ($list -notmatch 'CDN=(http[^;]+/PS3UPDAT\.PUP)') { Fail "no PS3UPDAT.PUP link in $FwListUrl" }
             Get-Download $Matches[1] $pup
         }

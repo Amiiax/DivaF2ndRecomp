@@ -298,8 +298,8 @@ static void place(HWND h, int x, int y, int w, int hgt, int show)
     ShowWindow(h, show ? SW_SHOWNA : SW_HIDE);
 }
 
-/* Lays the window out top to bottom; the steps and the log take room only when shown. */
-static void layout(void)
+/* Lays the window out top to bottom, the log log_h high (0: not shown); its height. */
+static int arrange(int steps, int log_h)
 {
     const int x = MARGIN_X, box = W - 170;
     int y = 14;
@@ -325,30 +325,49 @@ static void layout(void)
     place(s_dlc_check, x + 2, y, W, 18, 1);                        y += 18 + 8;
     place(s_tools_check, x + 2, y, W, 18, 1);                      y += 18 + 6;
     place(s_shortcut, x, y, W, 20, 1);                             y += 20 + 8;
-    if (s_steps_shown) y += 4;
+    if (steps) y += 4;
     for (int i = 0; i < NSTEPS; i++) {
         int col = i % 2, row = i / 2, cx = x + col * 260;
-        place(s_marks[i], cx, y + row * 20, 16, 18, s_steps_shown);
-        place(s_names[i], cx + 18, y + row * 20, 230, 18, s_steps_shown);
+        place(s_marks[i], cx, y + row * 20, 16, 18, steps);
+        place(s_names[i], cx + 18, y + row * 20, 230, 18, steps);
     }
-    if (s_steps_shown) y += ((NSTEPS + 1) / 2) * 20 + 4;
+    if (steps) y += ((NSTEPS + 1) / 2) * 20 + 4;
     y += 8;
     place(s_bar, x, y, W, 16, 1);                                  y += 16 + 4;
     place(s_status, x, y, W, 34, 1);                               y += 34 + 4;
-    place(s_log, x, y, W, 200, s_log_shown);
-    if (s_log_shown) y += 200 + 4;
+    place(s_log, x, y, W, log_h, log_h > 0);
+    if (log_h) y += log_h + 4;
     y += 12;
     int bw = 96, bh = 28;
     place(s_details, x, y, bw, bh, 1);
     place(s_report, x + bw + 8, y, 130, bh, GetPropW(s_report, L"show") != NULL);
     place(s_close, x + W - bw, y, bw, bh, 1);
     place(s_go, x + W - 2 * bw - 8, y, bw, bh, 1);
-    y += bh + 14;
+    return y + bh + 14;
+}
 
-    RECT r = { 0, 0, W + 2 * MARGIN_X, y };
-    DWORD style = (DWORD)GetWindowLongPtrW(s_win, GWL_STYLE);
-    AdjustWindowRect(&r, style, FALSE);
-    SetWindowPos(s_win, NULL, 0, 0, r.right - r.left, r.bottom - r.top, SWP_NOMOVE | SWP_NOZORDER | SWP_NOACTIVATE);
+/* The steps and the log take room only when shown. On a small screen the log is
+ * lower, then takes the place of the steps, so that the buttons stay on it. */
+static void layout(void)
+{
+    RECT r = { 0, 0, W + 2 * MARGIN_X, 0 }, at, screen;
+    AdjustWindowRect(&r, (DWORD)GetWindowLongPtrW(s_win, GWL_STYLE), FALSE);
+    MONITORINFO mi = { sizeof mi };
+    GetMonitorInfoW(MonitorFromWindow(s_win, MONITOR_DEFAULTTONEAREST), &mi);
+    screen = mi.rcWork;
+    const int room = screen.bottom - screen.top - (r.bottom - r.top);
+    int log_h = s_log_shown ? 200 : 0, y = arrange(s_steps_shown, log_h);
+    if (y > room && log_h) {
+        log_h = log_h - (y - room) > 80 ? log_h - (y - room) : 80;
+        y = arrange(s_steps_shown, log_h);
+        if (y > room) y = arrange(0, log_h);
+    }
+    GetWindowRect(s_win, &at);
+    const int h = y + r.bottom - r.top;
+    int top = at.top;
+    if (top + h > screen.bottom) top = screen.bottom - h;
+    if (top < screen.top) top = screen.top;
+    SetWindowPos(s_win, NULL, at.left, top, r.right - r.left, h, SWP_NOZORDER | SWP_NOACTIVATE);
     InvalidateRect(s_win, NULL, TRUE);
 }
 
@@ -731,7 +750,7 @@ static void create_controls(void)
     s_sub = label(L"PC version: native recompilation", s_font, TEAL);
     s_intro = label(L"This setup builds the PC version of the game on this computer from your own copy: the US disc "
                     L"BLUS-31431, dumped from your PS3. Nothing of the game is downloaded. The first build takes about an "
-                    L"hour and 8 GB; later builds reuse what is done.", s_font, (COLORREF)-1);
+                    L"hour and 15 GB; later builds reuse what is done.", s_font, (COLORREF)-1);
     s_game_label = label(L"Disc image (.iso) or extracted folder", s_bold, (COLORREF)-1);
     s_game = make(L"EDIT", L"", WS_TABSTOP | WS_BORDER | ES_AUTOHSCROLL, ID_GAME, s_font);
     s_game_file = button(L"Browse...", ID_GAME_FILE, BS_PUSHBUTTON);

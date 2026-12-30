@@ -27,7 +27,7 @@
   "prepare": {
     "program": ["DivaF2nd.exe"],
     "args": ["--prepare", "--game={input:game}", "--dkey={input:dkey}"],
-    "label": "Builds the game from your disc on this PC: about 8 GB, and about 10 minutes",
+    "label": "Builds the game from your disc on this PC: about 15 GB, and about 10 minutes",
     "done": ["{install}/port/build/prepare.done"],
     "keeps_copy": true
   },
