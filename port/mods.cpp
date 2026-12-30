@@ -964,15 +964,27 @@ extern "C" void diva_mods_init(const char* root, const char* rom)
 #endif
     if (mods.empty() && chosen.empty()) return;
 
+    std::vector<std::string> rom_dirs;
+    for (const auto& [n, folder] : os_list(rom)) if (folder) rom_dirs.push_back(lower(n) + "/");
     for (const std::string& m : mods) {
         std::vector<ModFile> files;
         scan(dir + SEP + m, "", files);
         for (ModFile& f : files) {
+            const size_t r = lower("/" + f.rel).rfind("/rom/");   /* a mod that holds the rom folder itself */
+            if (r != std::string::npos) f.rel.erase(0, r + 4);
+        }
+        /* All of it in one more folder (an archive unpacked into a folder of its own name): what that one holds.
+         * Several folders the game does not have are left alone: they may be variants to choose from. */
+        for (size_t n; !files.empty() && (n = files[0].rel.find('/') + 1) != 0; ) {
+            const std::string one = lower(files[0].rel.substr(0, n));
+            if (std::count(rom_dirs.begin(), rom_dirs.end(), one) ||
+                !std::all_of(files.begin(), files.end(), [&](const ModFile& f) { return lower(f.rel.substr(0, n)) == one; })) break;
+            for (ModFile& f : files) f.rel.erase(0, n);
+        }
+        for (ModFile& f : files) {
             FILE* in = fopen(f.host.c_str(), "rb");     /* one bad file must not cost the others */
             if (!in) { printf("[mods] cannot read %s: skipped\n", f.host.c_str()); continue; }
             fclose(in);
-            const size_t r = lower("/" + f.rel).rfind("/rom/");   /* a mod that holds the rom folder itself */
-            if (r != std::string::npos) f.rel.erase(0, r + 4);
             chosen[lower(f.rel)] = f;
         }
         printf("[mods] %s: %zu file(s)\n", m.c_str(), files.size());
