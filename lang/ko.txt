@@ -2649,6 +2649,8 @@ menu.Open the DLC folder	DLC 폴더 열기
 menu.Put your DLC packages (.pkg) there: installed the next time the game starts	DLC 패키지(.pkg)를 여기에 넣으면 다음 실행 때 설치됩니다
 menu.Open the Edits folder	에디트 폴더 열기
 menu.Put .divaedit files there to get them in Edit Mode; yours are in "my edits"	Edit Mode용 .divaedit 파일을 여기에 넣으세요. 내 에디트는 "my edits"에 있습니다
+menu.Open the music folder	음악 폴더 열기
+menu.Put your .mp3 files there to use them in Edit Mode	Edit Mode에서 쓸 .mp3 파일을 여기에 넣으세요
 menu.LOAD AN EDIT	에디트 불러오기
 menu.SAVE THE EDIT	에디트 저장
 menu.DELETE AN EDIT	에디트 삭제

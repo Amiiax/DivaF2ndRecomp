@@ -2647,6 +2647,8 @@ menu.Open the DLC folder	Avaa DLC-kansio
 menu.Put your DLC packages (.pkg) there: installed the next time the game starts	Laita DLC-paketit (.pkg) sinne: ne asennetaan seuraavassa käynnistyksessä
 menu.Open the Edits folder	Avaa Edit-kansio
 menu.Put .divaedit files there to get them in Edit Mode; yours are in "my edits"	Laita .divaedit-tiedostot sinne Edit Modea varten; omasi ovat kansiossa "my edits"
+menu.Open the music folder	Avaa musiikkikansio
+menu.Put your .mp3 files there to use them in Edit Mode	Laita omat .mp3-tiedostosi sinne Edit Modea varten
 menu.LOAD AN EDIT	LATAA EDIT
 menu.SAVE THE EDIT	TALLENNA EDIT
 menu.DELETE AN EDIT	POISTA EDIT

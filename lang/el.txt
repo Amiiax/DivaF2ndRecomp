@@ -2648,6 +2648,8 @@ menu.Open the DLC folder	Φάκελος DLC
 menu.Put your DLC packages (.pkg) there: installed the next time the game starts	Βάλε εδώ τα πακέτα DLC (.pkg): εγκαθίστανται στην επόμενη εκκίνηση
 menu.Open the Edits folder	Φάκελος Edit
 menu.Put .divaedit files there to get them in Edit Mode; yours are in "my edits"	Βάλε εδώ αρχεία .divaedit για το Edit Mode· τα δικά σου είναι στο "my edits"
+menu.Open the music folder	Φάκελος μουσικής
+menu.Put your .mp3 files there to use them in Edit Mode	Βάλε εδώ τα δικά σου .mp3 για το Edit Mode
 menu.LOAD AN EDIT	ΦΟΡΤΩΣΗ EDIT
 menu.SAVE THE EDIT	ΑΠΟΘΗΚΕΥΣΗ EDIT
 menu.DELETE AN EDIT	ΔΙΑΓΡΑΦΗ EDIT

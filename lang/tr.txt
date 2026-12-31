@@ -2639,6 +2639,8 @@ menu.Open the DLC folder	DLC klasörünü aç
 menu.Put your DLC packages (.pkg) there: installed the next time the game starts	DLC paketlerini (.pkg) buraya koy: bir sonraki açılışta kurulur
 menu.Open the Edits folder	Edit klasörünü aç
 menu.Put .divaedit files there to get them in Edit Mode; yours are in "my edits"	Edit Mode için .divaedit dosyalarını buraya koy; seninkiler "my edits" içinde
+menu.Open the music folder	Müzik klasörünü aç
+menu.Put your .mp3 files there to use them in Edit Mode	Edit Mode'da kullanmak için .mp3 dosyalarını buraya koy
 menu.LOAD AN EDIT	EDIT YÜKLE
 menu.SAVE THE EDIT	EDİTİ KAYDET
 menu.DELETE AN EDIT	EDIT SİL

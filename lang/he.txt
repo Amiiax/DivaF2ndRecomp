@@ -3013,6 +3013,8 @@ menu.Open the DLC folder	פתיחת תיקיית ה-DLC
 menu.Put your DLC packages (.pkg) there: installed the next time the game starts	שימו שם חבילות DLC (.pkg): הן יותקנו בהפעלה הבאה
 menu.Open the Edits folder	פתיחת תיקיית ה-Edit
 menu.Put .divaedit files there to get them in Edit Mode; yours are in "my edits"	שימו שם קובצי .divaedit כדי לקבל אותם במצב Edit; שלכם ב-"my edits"
+menu.Open the music folder	פתיחת תיקיית המוזיקה
+menu.Put your .mp3 files there to use them in Edit Mode	שימו שם את קובצי ה-.mp3 שלכם כדי להשתמש בהם במצב Edit
 menu.LOAD AN EDIT	טעינת EDIT
 menu.SAVE THE EDIT	שמירת ה-EDIT
 menu.DELETE AN EDIT	מחיקת EDIT

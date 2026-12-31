@@ -2647,6 +2647,8 @@ menu.Open the DLC folder	Mở thư mục DLC
 menu.Put your DLC packages (.pkg) there: installed the next time the game starts	Đặt gói DLC (.pkg) vào đây: sẽ được cài ở lần mở sau
 menu.Open the Edits folder	Mở thư mục Edit
 menu.Put .divaedit files there to get them in Edit Mode; yours are in "my edits"	Đặt file .divaedit vào đây cho Edit Mode; của bạn nằm trong "my edits"
+menu.Open the music folder	Mở thư mục nhạc
+menu.Put your .mp3 files there to use them in Edit Mode	Đặt file .mp3 của bạn vào đây để dùng trong Edit Mode
 menu.LOAD AN EDIT	TẢI EDIT
 menu.SAVE THE EDIT	LƯU EDIT
 menu.DELETE AN EDIT	XÓA EDIT

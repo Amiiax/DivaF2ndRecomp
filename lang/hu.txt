@@ -2647,6 +2647,8 @@ menu.Open the DLC folder	DLC mappa
 menu.Put your DLC packages (.pkg) there: installed the next time the game starts	Ide tedd a DLC-csomagokat (.pkg): a következő indításkor települnek
 menu.Open the Edits folder	Editek mappája
 menu.Put .divaedit files there to get them in Edit Mode; yours are in "my edits"	Ide tedd a .divaedit fájlokat az Edit Mode-hoz; a tieid: "my edits"
+menu.Open the music folder	Zenék mappája
+menu.Put your .mp3 files there to use them in Edit Mode	Ide tedd a saját .mp3 fájljaidat az Edit Mode-hoz
 menu.LOAD AN EDIT	EDIT BETÖLTÉSE
 menu.SAVE THE EDIT	EDIT MENTÉSE
 menu.DELETE AN EDIT	EDIT TÖRLÉSE

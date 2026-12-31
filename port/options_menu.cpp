@@ -226,7 +226,7 @@ void diva_unlock_all(void);     /* unlock_all.cpp */
 int  diva_unlock_state(void);
 static const wchar_t kUnlockHelp[] = L"Songs, modules, items, skins, DIVA Room, gallery. Your saves are copied first";
 enum { ID_NONE, ID_MODE, ID_SIZE, ID_VSYNC, ID_FPSC, ID_RATE, ID_FRAMEGEN, ID_PAUSE, ID_VOL, ID_MUTE, ID_RESETKEYS, ID_ANISO, ID_ASPECT,
-       ID_LOGOS, ID_BMONTH, ID_BDAY, ID_HD, ID_HDMAKE, ID_MOD, ID_MODSDIR, ID_DLCDIR, ID_EDITSDIR,
+       ID_LOGOS, ID_BMONTH, ID_BDAY, ID_HD, ID_HDMAKE, ID_MOD, ID_MODSDIR, ID_DLCDIR, ID_EDITSDIR, ID_MUSICDIR,
        ID_SHOTSDIR, ID_PHOTOSDIR, ID_BACKUPSDIR, ID_RES, ID_ICONS, ID_LANG, ID_UNLOCK, ID_PICK, ID_RESTORE };
 
 /* Mods tab: one row per folder of mods\ (mods.cpp), next to settings.ini. A
@@ -569,6 +569,8 @@ static void build_model(void)
                           L"Put your DLC packages (.pkg) there: installed the next time the game starts", false, ID_DLCDIR });
     mods.rows.push_back({ L"Open the Edits folder", R_ACTION, nullptr, {}, 0, 0,
                           L"Put .divaedit files there to get them in Edit Mode; yours are in \"my edits\"", false, ID_EDITSDIR });
+    mods.rows.push_back({ L"Open the music folder", R_ACTION, nullptr, {}, 0, 0,
+                          L"Put your .mp3 files there to use them in Edit Mode", false, ID_MUSICDIR });
     s_tabs.push_back(mods);
     if (!can_make_pictures())
         std::erase_if(s_tabs[1].rows, [](const Row& r) { return r.id == ID_FRAMEGEN; });
@@ -576,7 +578,7 @@ static void build_model(void)
     for (Tab& t : s_tabs)
         std::erase_if(t.rows, [](const Row& r) {
             static const int out[] = { ID_MODE, ID_SIZE, ID_HD, ID_HDMAKE, ID_PAUSE, ID_MUTE, ID_SHOTSDIR, ID_PHOTOSDIR, ID_BACKUPSDIR,
-                                       ID_MODSDIR, ID_DLCDIR, ID_EDITSDIR };
+                                       ID_MODSDIR, ID_DLCDIR, ID_EDITSDIR, ID_MUSICDIR };
             return std::find(std::begin(out), std::end(out), r.id) != std::end(out);
         });
 #endif
@@ -682,6 +684,8 @@ static void change(int dir)
         if (dir == 0 && r.id == ID_MODSDIR) open_folder(mods_root());
         if (dir == 0 && r.id == ID_DLCDIR) open_folder(ini_dir() + L"" SEP "dlc");
         if (dir == 0 && r.id == ID_EDITSDIR) open_folder(ini_dir() + L"" SEP "edits");
+        /* Where main.cpp reads it: the current folder, not always settings.ini's (RecompLauncher). */
+        if (dir == 0 && r.id == ID_MUSICDIR) open_folder(std::filesystem::absolute("music").wstring());
         if (dir == 0 && r.id == ID_SHOTSDIR) open_folder(ini_dir() + L"" SEP "screenshots");
         if (dir == 0 && r.id == ID_PHOTOSDIR) open_folder(ini_dir() + L"" SEP "photos");
         if (dir == 0 && r.id == ID_BACKUPSDIR) open_folder(backups_root());

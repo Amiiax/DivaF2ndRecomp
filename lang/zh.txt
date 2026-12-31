@@ -2648,6 +2648,8 @@ menu.Open the DLC folder	開啟DLC資料夾
 menu.Put your DLC packages (.pkg) there: installed the next time the game starts	請將DLC套件(.pkg)放在那裡：下次啟動遊戲時安裝
 menu.Open the Edits folder	開啟Edit資料夾
 menu.Put .divaedit files there to get them in Edit Mode; yours are in "my edits"	放入.divaedit檔即可在Edit模式使用；您自己的在"my edits"
+menu.Open the music folder	開啟音樂資料夾
+menu.Put your .mp3 files there to use them in Edit Mode	放入您的.mp3檔即可在Edit模式使用
 menu.LOAD AN EDIT	載入EDIT
 menu.SAVE THE EDIT	儲存EDIT
 menu.DELETE AN EDIT	刪除EDIT
