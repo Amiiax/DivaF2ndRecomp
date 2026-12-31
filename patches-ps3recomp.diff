@@ -1005,7 +1005,7 @@ index 6f4fd64d..c44b0ea3 100644
  }
  #endif
 diff --git a/libs/input/cellPad.c b/libs/input/cellPad.c
-index ab241cfa..2c84c287 100644
+index ab241cfa..4ba89e09 100644
 --- a/libs/input/cellPad.c
 +++ b/libs/input/cellPad.c
 @@ -13,6 +13,7 @@
@@ -1241,7 +1241,7 @@ index ab241cfa..2c84c287 100644
      u16 btns = 0;
      for (unsigned i = 0; i < sizeof map / sizeof map[0]; i++)
          if (pad_key_down(map[i].vk)) btns |= map[i].btn;
-@@ -417,6 +569,10 @@ static u8 pad_xinput_stick_to_u8(short raw, short deadzone)
+@@ -417,26 +569,30 @@ static u8 pad_xinput_stick_to_u8(short raw, short deadzone)
  #define PAD_EMPTY_RECHECK_MS 1000
  static unsigned long long s_pad_empty_until[PAD_MAX_HOST_PORTS];
  
@@ -1252,12 +1252,22 @@ index ab241cfa..2c84c287 100644
  static void pad_poll_xinput(void)
  {
      const unsigned long long now = pad_now_ms();
-@@ -431,12 +587,14 @@ static void pad_poll_xinput(void)
+     for (int i = 0; i < PAD_MAX_HOST_PORTS; i++) {
+-        if (s_pad_empty_until[i] && now < s_pad_empty_until[i]) {
+-            s_host_state[i].connected = 0;
+-            continue;
+-        }
++        if (s_pad_empty_until[i] && now < s_pad_empty_until[i]) continue;
+         XINPUT_STATE state;
+         memset(&state, 0, sizeof(state));
+ 
          DWORD result = p_xi_get_state ? p_xi_get_state((DWORD)i, &state)
                                        : ERROR_DEVICE_NOT_CONNECTED;
          if (result != ERROR_SUCCESS) {
+-            pad_host_release(&s_host_state[i]);
++            /* Not an SDL pad's port: another thread reading now would see its buttons released. */
++            if (s_host_xinput[i]) pad_host_release(&s_host_state[i]);
 +            s_host_xinput[i] = 0;
-             pad_host_release(&s_host_state[i]);
              s_pad_empty_until[i] = now + PAD_EMPTY_RECHECK_MS
                                   + (unsigned long long)i * (PAD_EMPTY_RECHECK_MS / PAD_MAX_HOST_PORTS);
              continue;
@@ -1267,7 +1277,7 @@ index ab241cfa..2c84c287 100644
  
          s_host_state[i].connected = 1;
          XINPUT_GAMEPAD* gp = &state.Gamepad;
-@@ -489,6 +647,177 @@ static void pad_poll_xinput(void)
+@@ -489,6 +645,177 @@ static void pad_poll_xinput(void)
      }
  }
  
@@ -1401,7 +1411,7 @@ index ab241cfa..2c84c287 100644
 +    }
 +    for (int i = 0; i < PAD_MAX_HOST_PORTS; i++) {
 +        pad_sdlrt_gc* gc = s_sdlrt_gc[i];
-+        if (!gc || s_host_state[i].connected) continue;   /* XInput got this port first */
++        if (!gc || s_host_xinput[i]) continue;   /* XInput got this port first */
 +        if (s_rumble[i].sent_ms && now - s_rumble[i].sent_ms >= PAD_RUMBLE_RENEW_MS) pad_rumble_send(i);
 +        PadHostState* hs = &s_host_state[i];
 +        hs->connected = 1;
@@ -1445,7 +1455,7 @@ index ab241cfa..2c84c287 100644
  static void pad_init_backend(void)
  {
      /* XInput needs no explicit init, only the run-time load of the DLL */
-@@ -508,6 +837,18 @@ static void pad_shutdown_backend(void)
+@@ -508,6 +835,18 @@ static void pad_shutdown_backend(void)
  
  #if PAD_BACKEND_SDL2
  
@@ -1464,7 +1474,7 @@ index ab241cfa..2c84c287 100644
  static u8 pad_sdl_axis_to_u8(int raw)
  {
      /* SDL axis: -32768..32767 -> 0..255 with center at 128 */
-@@ -527,7 +868,7 @@ static u8 pad_sdl_trigger_to_u8(int raw)
+@@ -527,7 +866,7 @@ static u8 pad_sdl_trigger_to_u8(int raw)
  }
  
  /* Send port i's rumble state to its controller, with a fresh duration. */
@@ -1473,7 +1483,7 @@ index ab241cfa..2c84c287 100644
  {
      SDL_GameController* gc = s_sdl_controllers[i];
      if (!gc) return;
-@@ -660,10 +1001,13 @@ static void pad_poll_sdl2(void)
+@@ -660,10 +999,13 @@ static void pad_poll_sdl2(void)
  
          /* Keep a rumble the title set going (see PAD_RUMBLE_HOLD_MS). */
          if (s_rumble[i].sent_ms && pad_now_ms() - s_rumble[i].sent_ms >= PAD_RUMBLE_RENEW_MS)
@@ -1488,7 +1498,7 @@ index ab241cfa..2c84c287 100644
          if (SDL_GameControllerGetButton(gc, SDL_CONTROLLER_BUTTON_LEFTSTICK))     btns |= CELL_PAD_CTRL_L3;
          if (SDL_GameControllerGetButton(gc, SDL_CONTROLLER_BUTTON_RIGHTSTICK))    btns |= CELL_PAD_CTRL_R3;
          if (SDL_GameControllerGetButton(gc, SDL_CONTROLLER_BUTTON_START))         btns |= CELL_PAD_CTRL_START;
-@@ -777,6 +1121,35 @@ static void pad_shutdown_backend(void)
+@@ -777,6 +1119,35 @@ static void pad_shutdown_backend(void)
   * including one sampling for button-press edges. */
  #define PAD_POLL_INTERVAL_MS 4
  
@@ -1524,7 +1534,7 @@ index ab241cfa..2c84c287 100644
  static unsigned long long pad_now_ms(void)
  {
  #ifdef _WIN32
-@@ -789,7 +1162,57 @@ static unsigned long long pad_now_ms(void)
+@@ -789,7 +1160,57 @@ static unsigned long long pad_now_ms(void)
  #endif
  }
  
@@ -1582,7 +1592,7 @@ index ab241cfa..2c84c287 100644
  {
      static unsigned long long s_last_ms = 0;
      unsigned long long now = pad_now_ms();
-@@ -803,14 +1226,37 @@ static void pad_poll_backend(void)
+@@ -803,14 +1224,37 @@ static void pad_poll_backend(void)
  
  #if PAD_BACKEND_XINPUT
      pad_poll_xinput();
@@ -1621,7 +1631,7 @@ index ab241cfa..2c84c287 100644
  /* ---------------------------------------------------------------------------
   * API implementations
   * -----------------------------------------------------------------------*/
-@@ -834,6 +1280,7 @@ s32 cellPadInit(u32 max_connect)
+@@ -834,6 +1278,7 @@ s32 cellPadInit(u32 max_connect)
      memset(s_port_setting, 0, sizeof(s_port_setting));
      for (int i = 0; i < PAD_MAX_HOST_PORTS; i++)
          pad_host_release(&s_host_state[i]);
@@ -1629,7 +1639,7 @@ index ab241cfa..2c84c287 100644
  
      pad_lock();
      pad_init_backend();
-@@ -941,9 +1388,9 @@ s32 cellPadGetData(u32 port_no, CellPadData* data_guest)
+@@ -941,9 +1386,9 @@ s32 cellPadGetData(u32 port_no, CellPadData* data_guest)
          /* Delay past init, then a single clean pulse every ~180 calls (press 15, release 165). */
          if (_pc > delay) {
              long ph = (_pc - delay) % 180;
@@ -1642,7 +1652,7 @@ index ab241cfa..2c84c287 100644
          }
      }
  skip_inject: ;
-@@ -951,11 +1398,23 @@ skip_inject: ;
+@@ -951,11 +1396,23 @@ skip_inject: ;
      if (port_no >= PAD_MAX_HOST_PORTS || (!s_host_state[port_no].connected && port_no != 0)) {
          goto emit;   /* data stays zeroed -> len=0 */
      }
@@ -1669,7 +1679,7 @@ index ab241cfa..2c84c287 100644
      u32 setting = s_port_setting[port_no];
  
      /* Determine data length based on port settings */
-@@ -1065,6 +1524,7 @@ skip_inject: ;
+@@ -1065,6 +1522,7 @@ skip_inject: ;
       *
       *   echo 0x0008 > pad.txt    # START
       *   echo 0x4000 > pad.txt    # CROSS
@@ -1677,7 +1687,7 @@ index ab241cfa..2c84c287 100644
       *   echo 0x0040 4 > pad.txt  # DOWN for 4 reports (menus auto-repeat a
       *                            # long hold; the default is 40)
       */
-@@ -1092,7 +1552,14 @@ skip_inject: ;
+@@ -1092,7 +1550,14 @@ skip_inject: ;
            if (held_n > 0) {
                if (data->len > 0) held_n--;
                data->button[CELL_PAD_BTN_OFFSET_DIGITAL1] |= (u16)(held_mask & 0xFF);
@@ -1693,7 +1703,7 @@ index ab241cfa..2c84c287 100644
        } }
  
      /* Analog sticks */
-@@ -1499,27 +1966,14 @@ s32 cellPadSetActDirect(u32 port_no, CellPadActParam* param)
+@@ -1499,27 +1964,14 @@ s32 cellPadSetActDirect(u32 port_no, CellPadActParam* param)
      if (port_no >= PAD_MAX_HOST_PORTS)
          return CELL_OK;
  
