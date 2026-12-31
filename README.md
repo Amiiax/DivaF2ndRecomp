@@ -180,7 +180,7 @@ Saves are in `gamedata\dev_hdd0\home\00000001\savedata`. Each start, if they cha
 
 ## Options menu (F1)
 
-Press <kbd>F1</kbd> in the game: the menu slides in from the right, in the style of the song selection,
+Press <kbd>F1</kbd> in the game, or **Select** on a controller (in Edit Mode, **Select + Start**): the menu slides in from the right, in the style of the song selection,
 and the game keeps running (so volume changes are heard at once). It works with a controller (d-pad or left stick, **Cross** to
 change, **Circle** to close, **L1 / R1** for the tabs), the keyboard (arrows, <kbd>Enter</kbd>,
 <kbd>Esc</kbd>, <kbd>PgUp</kbd> / <kbd>PgDn</kbd>) or the mouse. Changes apply at once and are saved, except the
@@ -239,7 +239,7 @@ in Edit Mode, in the **MP3** tab of the song list, under their file name.
 When the game asks for a text (the name of a playlist, the title of an Edit, its comments...), type it on the keyboard,
 or pick the letters with the controller: **Start** or <kbd>Enter</kbd> confirms, **Circle** or <kbd>Esc</kbd> cancels.
 
-In Edit Mode, Select on the controller is the game's own help: open the port's menu with <kbd>F1</kbd> on the keyboard.
+In Edit Mode, Select on the controller is the game's own help: open the port's menu with **Select + Start**, or <kbd>F1</kbd> on the keyboard.
 
 ## Your photos
 

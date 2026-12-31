@@ -6,8 +6,8 @@
  * the song selection's: slanted bars on the right, the chosen one standing
  * out, sliding in from the right. Controller (d-pad / left stick, Cross,
  * Circle, L1/R1), keyboard and mouse all work; Select opens and closes it
- * from a controller (the game never sees Select). The game keeps running while the menu is open (so a
- * change is seen and heard at once) and reads a released pad.
+ * from a controller (the game never sees Select, but in Edit mode: Select +
+ * Start there). The game keeps running while the menu is open (so a change is seen and heard at once) and reads a released pad.
  *
  * Settings live in settings.ini (launcher/options.c), keys in keys.ini
  * (PAD_KEYMAP_FILE, read by cellPad). The same window is where the player writes
@@ -1481,7 +1481,7 @@ static bool menu_msg(UINT msg, WPARAM wp, LPARAM lp)
     return false;
 }
 
-static bool s_select_held;   /* Select's last state while the menu is closed */
+static unsigned s_closed_btn;   /* the buttons held at the last look while the menu is closed */
 
 static void pad_input(double t)
 {
@@ -1515,6 +1515,7 @@ static void pad_input(double t)
     if (act & B_CROSS) change(0);
     if (act & B_L1) select_tab(s_tab - 1);
     if (act & B_R1) select_tab(s_tab + 1);
+    if (b & B_SELECT) act &= ~B_START;   /* Select + Start: Select opened the menu, Start must not close it */
     if (act & (B_CIRCLE | B_START | B_SELECT))
         close_menu(act & B_CIRCLE ? "controller circle" : act & B_START ? "controller start" : "controller select");
 }
@@ -1558,7 +1559,7 @@ static DWORD WINAPI menu_thread(LPVOID)
             }
         } else if (s_release_wait) {
             const unsigned held = cellPad_menu_buttons() | (enter_held() ? B_START : 0u);
-            if (!held) { s_release_wait = false; g_pad_suppress = 0; s_select_held = false; }
+            if (!held) { s_release_wait = false; g_pad_suppress = 0; s_closed_btn = 0; }
             else if (held & B_SELECT) {   /* Select ignored: buttons still held since the last close */
                 static double s_last_log = -1e9;
                 if (t - s_last_log > 2000) {
@@ -1568,10 +1569,11 @@ static DWORD WINAPI menu_thread(LPVOID)
                 }
             }
         } else {
-            /* Select opens the menu from a controller (cellPad hides it from the game). */
-            const bool sel = (cellPad_menu_buttons() & B_SELECT) != 0;
-            if (sel && !s_select_held && g_pad_menu_buttons) { printf("[options] Select pressed: opening\n"); fflush(stdout); open_menu(); }
-            s_select_held = sel;
+            /* Select opens the menu from a controller (cellPad hides it from the game); Select + Start does in Edit mode too. */
+            const unsigned btn = cellPad_menu_buttons(), now = btn & ~s_closed_btn;
+            const bool both = (btn & B_SELECT) && (btn & B_START) && (now & (B_SELECT | B_START));
+            if (both || ((now & B_SELECT) && g_pad_menu_buttons)) { printf("[options] %s pressed: opening\n", both ? "Select + Start" : "Select"); fflush(stdout); open_menu(); }
+            s_closed_btn = btn;
         }
 
         /* Paused only with the window in the background (option). The menu
@@ -1661,7 +1663,7 @@ extern "C" void diva_options_menu_init(void)
     printf("[options] F1 menu ready, settings: %ls\n", s_ini);
 }
 
-/* Edit mode has its own use for Select (help): there, only F1 opens the menu. */
+/* Edit mode has its own use for Select (help): there, F1 or Select + Start opens the menu. */
 extern "C" void diva_options_select_to_game(int to_game)
 {
     if (s_menu_ready) g_pad_menu_buttons = to_game ? 0 : B_SELECT;
