@@ -2954,6 +2954,8 @@ menu.Pause in background	השהיה ברקע
 menu.Pause while another window has the focus	השהיה כשחלון אחר פעיל
 menu.Skip start-up logos	דילוג על לוגואים
 menu.SEGA and Crypton logos (the opening movie: press Start). Applies the next time the game starts	הלוגואים של SEGA ו-Crypton (סרטון הפתיחה: Start). יחול בהפעלה הבאה
+menu.Music video opacity	אטימות הסרטון
+menu.While you play a song: lower it to see the notes better (0: black background)	בזמן שמשחקים שיר: הנמיכו כדי לראות טוב יותר את התווים (0: רקע שחור)
 menu.Live audience	קהל בהופעות
 menu.Follows you	מגיב אליכם
 menu.Always cheers	תמיד מריע

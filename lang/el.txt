@@ -2587,6 +2587,8 @@ menu.Pause in background	Παύση στο παρασκήνιο
 menu.Pause while another window has the focus	Παύση όταν χρησιμοποιείς άλλο παράθυρο
 menu.Skip start-up logos	Χωρίς λογότυπα έναρξης
 menu.SEGA and Crypton logos (the opening movie: press Start). Applies the next time the game starts	Λογότυπα SEGA και Crypton (βίντεο έναρξης: πάτα Start). Ισχύει από την επόμενη εκκίνηση
+menu.Music video opacity	Αδιαφάνεια κλιπ
+menu.While you play a song: lower it to see the notes better (0: black background)	Όσο παίζεις τραγούδι: χαμήλωσέ την για να βλέπεις καλύτερα τις νότες (0: μαύρο φόντο)
 menu.Live audience	Κοινό συναυλιών
 menu.Follows you	Σε ακολουθεί
 menu.Always cheers	Πάντα κουνιέται

@@ -2578,6 +2578,8 @@ menu.Pause in background	Pausa en segon pla
 menu.Pause while another window has the focus	Pausa si una altra finestra és activa
 menu.Skip start-up logos	Omet els logotips inicials
 menu.SEGA and Crypton logos (the opening movie: press Start). Applies the next time the game starts	SEGA i Crypton (vídeo d'obertura: prem Start). S'aplica el proper cop que obris el joc
+menu.Music video opacity	Opacitat del vídeo
+menu.While you play a song: lower it to see the notes better (0: black background)	Mentre jugues una cançó: abaixa-la per veure millor les notes (0: fons negre)
 menu.Live audience	Públic dels concerts
 menu.Follows you	Et segueix
 menu.Always cheers	Sempre anima

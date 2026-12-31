@@ -2950,6 +2950,8 @@ menu.Pause in background	Pause im Hintergrund
 menu.Pause while another window has the focus	Pause, wenn ein anderes Fenster aktiv ist
 menu.Skip start-up logos	Start-Logos überspringen
 menu.SEGA and Crypton logos (the opening movie: press Start). Applies the next time the game starts	SEGA- und Crypton-Logos (Intro-Video: Start). Ab dem nächsten Start
+menu.Music video opacity	Deckkraft des Videos
+menu.While you play a song: lower it to see the notes better (0: black background)	Während du einen Song spielst: niedriger = Noten besser zu sehen (0: schwarzer Hintergrund)
 menu.Live audience	Live-Publikum
 menu.Follows you	Folgt dir
 menu.Always cheers	Jubelt immer

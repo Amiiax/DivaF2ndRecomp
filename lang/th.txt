@@ -2954,6 +2954,8 @@ menu.Pause in background	หยุดเมื่ออยู่เบื้อ�
 menu.Pause while another window has the focus	หยุดเกมเมื่อใช้หน้าต่างอื่น
 menu.Skip start-up logos	ข้ามโลโก้ตอนเริ่ม
 menu.SEGA and Crypton logos (the opening movie: press Start). Applies the next time the game starts	โลโก้ SEGA และ Crypton (หนังเปิดเกม: กด Start) มีผลเมื่อเปิดเกมครั้งถัดไป
+menu.Music video opacity	ความทึบของวิดีโอ
+menu.While you play a song: lower it to see the notes better (0: black background)	ขณะเล่นเพลง: ลดลงเพื่อให้เห็นโน้ตชัดขึ้น (0: พื้นหลังดำ)
 menu.Live audience	ผู้ชมในไลฟ์
 menu.Follows you	ตามคุณ
 menu.Always cheers	เชียร์ตลอด

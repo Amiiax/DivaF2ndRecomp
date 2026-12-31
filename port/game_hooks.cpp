@@ -723,6 +723,7 @@ static bool task_name_slow(const char* n)
 }
 static bool task_name_minigame(const char* n);
 static bool s_minigame_active = false;
+static bool s_song_plays = false;                           /* a song, not the screens before and after it */
 extern "C" void diva_options_select_to_game(int to_game);   /* options_menu.cpp */
 extern bool g_edit_open;                                    /* edit_share.cpp */
 static bool diva_room_running(void)
@@ -736,7 +737,7 @@ static bool diva_room_running(void)
     if (!ok(mgr)) return false;
     const uint32_t head = rd(mgr + 4);
     if (!ok(head)) return false;
-    bool slow = false, mini = false, edit = false, editor = false;
+    bool slow = false, mini = false, edit = false, editor = false, song = false, screen = false;
     static std::vector<uint32_t> seen; std::vector<uint32_t> now;
     uint32_t node = rd(head);
     for (int i = 0; i < 1024 && ok(node) && node != head; i++, node = rd(node)) {
@@ -748,6 +749,8 @@ static bool diva_room_running(void)
         /* "EDIT HOME", "EDIT_MAIN"..., and Edit mode's own song list */
         if (!strncmp(name, "EDIT", 4) || !strcmp(name, "SELECT SONG DATA")) edit = true;
         if (!strcmp(name, "EDIT_MAIN")) editor = true;
+        if (!strcmp(name, "PVGAME")) song = true;
+        if (!strcmp(name, "SEL_START") || !strcmp(name, "STAGE_RESULT")) screen = true;
         if (trace) {
             now.push_back(task);
             bool known = false; for (uint32_t t : seen) if (t == task) { known = true; break; }
@@ -762,6 +765,7 @@ static bool diva_room_running(void)
         seen.swap(now);
     }
     s_minigame_active = mini;
+    s_song_plays = song && !screen;
     diva_options_select_to_game(edit);
     g_edit_open = editor;
     return slow;
@@ -1431,6 +1435,53 @@ void func_0029BC24(ppu_context* ctx)
         else { uint32_t p = rd(node + 4); while (p != head && node == rd(p + 8)) { node = p; p = rd(p + 4); } node = p; }
     }
     fprintf(stderr, "\n");
+}
+
+/* Music video opacity (options menu): a black veil between the video and the
+ * notes. The game has one, its screen mask (task MASK_SCREEN): func_002DA100
+ * (r3 = the mask) makes the 2D object "black" (AET_CMN_ALL_MAIN), gives it the
+ * opacity +0x60 every frame and frees it at 0; +0x5C is the object, +0x50 a
+ * fade in progress (-1: none). Called once more a frame, on a mask of our own,
+ * whose object is made at depth 1 (+0x28 of its arguments) instead of 25: the
+ * video's 2D effects are at 0, the lyrics and the notes from 4 up.
+ * Only while notes are played: the targets are made with the song's HUD, "pv_mark"
+ * instead of them for Watch Video (s_song_plays, diva_room_running). */
+extern "C" volatile int g_diva_clip_opacity = 100;
+static bool s_veil_making, s_hud_notes;
+void func_002A74CC_lifted(ppu_context* ctx);
+void func_002A74CC(ppu_context* ctx)
+{
+    const uint32_t args = (uint32_t)ctx->gpr[3], name = vm_read32(args + 4);
+    if (s_veil_making) vm_write32(args + 0x28, 1);
+    else if (name >= 0x10000u && name < 0xC0000000u) {
+        const char* n = (const char*)vm_base + name;
+        if (!strncmp(n, "target_", 7)) s_hud_notes = true;
+        else if (!strcmp(n, "pv_mark")) s_hud_notes = false;
+    }
+    func_002A74CC_lifted(ctx);
+}
+void func_002DA100(ppu_context* ctx);
+void func_002DA7D8_lifted(ppu_context* ctx);
+void func_002DA7D8(ppu_context* ctx)
+{
+    static uint32_t veil = 0;                                   /* the 2D object, 0: none */
+    func_002DA7D8_lifted(ctx);
+    const float alpha = s_song_plays && s_hud_notes ? (float)(100 - g_diva_clip_opacity) / 100.0f : 0.0f;
+    if (alpha <= 0 && !veil) return;
+    ppu_context saved = *ctx;
+    ctx->gpr[1] -= 0x100;                                       /* our mask, on the guest stack */
+    const uint32_t mask = (uint32_t)ctx->gpr[1] + 0x80;
+    for (uint32_t i = 0; i < 0x70; i += 4) vm_write32(mask + i, 0);
+    uint32_t bits; memcpy(&bits, &alpha, 4);
+    vm_write32(mask + 0x50, 0xFFFFFFFFu);
+    vm_write32(mask + 0x5C, veil);
+    vm_write32(mask + 0x60, bits);
+    ctx->gpr[3] = mask; ctx->lr = 0;
+    s_veil_making = true;
+    func_002DA100(ctx);
+    s_veil_making = false;
+    veil = vm_read32(mask + 0x5C);
+    *ctx = saved;
 }
 
 /* 2D (AET) object time step (0x29C368, r3 = object: +0x14 loop start, +0x18

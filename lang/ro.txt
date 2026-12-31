@@ -2578,6 +2578,8 @@ menu.Pause in background	Pauză în fundal
 menu.Pause while another window has the focus	Pauză când folosești altă fereastră
 menu.Skip start-up logos	Sari peste logouri
 menu.SEGA and Crypton logos (the opening movie: press Start). Applies the next time the game starts	Logourile SEGA și Crypton (clipul de început: apasă Start). Se aplică la următoarea pornire
+menu.Music video opacity	Opacitatea clipului
+menu.While you play a song: lower it to see the notes better (0: black background)	Cât joci o melodie: scade-o ca să vezi mai bine notele (0: fundal negru)
 menu.Live audience	Publicul concertelor
 menu.Follows you	Te urmează
 menu.Always cheers	Mereu animat

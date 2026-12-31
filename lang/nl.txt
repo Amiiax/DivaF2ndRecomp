@@ -2586,6 +2586,8 @@ menu.Pause in background	Pauze op de achtergrond
 menu.Pause while another window has the focus	Pauzeert zolang een ander venster actief is
 menu.Skip start-up logos	Logo's overslaan
 menu.SEGA and Crypton logos (the opening movie: press Start). Applies the next time the game starts	Logo's van SEGA en Crypton (openingsfilm: druk op Start). Vanaf de volgende start
+menu.Music video opacity	Dekking van de video
+menu.While you play a song: lower it to see the notes better (0: black background)	Tijdens een nummer: zet lager om de noten beter te zien (0: zwarte achtergrond)
 menu.Live audience	Livepubliek
 menu.Follows you	Volgt jou
 menu.Always cheers	Juicht altijd

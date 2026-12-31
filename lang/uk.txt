@@ -2587,6 +2587,8 @@ menu.Pause in background	Пауза у фоні
 menu.Pause while another window has the focus	Пауза, коли активне інше вікно
 menu.Skip start-up logos	Пропустити логотипи
 menu.SEGA and Crypton logos (the opening movie: press Start). Applies the next time the game starts	Логотипи SEGA і Crypton (вступний ролик: натисніть Start). Діє з наступного запуску
+menu.Music video opacity	Непрозорість кліпу
+menu.While you play a song: lower it to see the notes better (0: black background)	Під час пісні: зменште, щоб краще бачити ноти (0: чорне тло)
 menu.Live audience	Публіка на концерті
 menu.Follows you	За вами
 menu.Always cheers	Махає завжди

@@ -2587,6 +2587,8 @@ menu.Pause in background	在背景时暂停
 menu.Pause while another window has the focus	使用其他窗口时暂停
 menu.Skip start-up logos	略过启动标志
 menu.SEGA and Crypton logos (the opening movie: press Start). Applies the next time the game starts	SEGA和Crypton的标志(开场动画请按Start)。下次启动游戏时应用
+menu.Music video opacity	视频不透明度
+menu.While you play a song: lower it to see the notes better (0: black background)	游玩歌曲时：调低可让音符更清楚（0：黑色背景）
 menu.Live audience	演唱会观众
 menu.Follows you	跟随操作
 menu.Always cheers	持续欢呼

@@ -2586,6 +2586,8 @@ menu.Pause in background	Jeda di latar belakang
 menu.Pause while another window has the focus	Jeda saat jendela lain aktif
 menu.Skip start-up logos	Lewati logo pembuka
 menu.SEGA and Crypton logos (the opening movie: press Start). Applies the next time the game starts	Logo SEGA dan Crypton (video pembuka: tekan Start). Berlaku saat game dibuka lagi
+menu.Music video opacity	Opasitas video
+menu.While you play a song: lower it to see the notes better (0: black background)	Saat memainkan lagu: turunkan agar not lebih jelas (0: latar hitam)
 menu.Live audience	Penonton konser
 menu.Follows you	Mengikutimu
 menu.Always cheers	Selalu bersorak

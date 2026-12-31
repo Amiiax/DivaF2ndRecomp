@@ -2578,6 +2578,8 @@ menu.Pause in background	Arka planda duraklat
 menu.Pause while another window has the focus	Başka bir pencere öndeyken duraklatır
 menu.Skip start-up logos	Açılış logolarını atla
 menu.SEGA and Crypton logos (the opening movie: press Start). Applies the next time the game starts	SEGA ve Crypton logoları (açılış videosu: Start'a bas). Bir sonraki açılışta geçerli olur
+menu.Music video opacity	Klip opaklığı
+menu.While you play a song: lower it to see the notes better (0: black background)	Şarkı çalarken: notaları daha iyi görmek için azalt (0: siyah arka plan)
 menu.Live audience	Konser seyircisi
 menu.Follows you	Sana uyar
 menu.Always cheers	Hep coşkulu

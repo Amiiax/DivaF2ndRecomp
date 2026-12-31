@@ -2587,6 +2587,8 @@ menu.Pause in background	非アクティブ時に一時停止
 menu.Pause while another window has the focus	ほかのウィンドウを使用中は一時停止します
 menu.Skip start-up logos	起動時のロゴを省略
 menu.SEGA and Crypton logos (the opening movie: press Start). Applies the next time the game starts	SEGAとCryptonのロゴ(オープニングはStartで省略)。次回の起動時に反映されます
+menu.Music video opacity	PVの不透明度
+menu.While you play a song: lower it to see the notes better (0: black background)	曲のプレイ中：下げるとターゲットが見やすくなります（0：背景が真っ黒）
 menu.Live audience	ライブの観客
 menu.Follows you	操作に合わせる
 menu.Always cheers	いつも盛り上がる

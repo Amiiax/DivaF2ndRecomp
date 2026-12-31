@@ -2578,6 +2578,8 @@ menu.Pause in background	Pause i bakgrunnen
 menu.Pause while another window has the focus	Pause når et annet vindu er aktivt
 menu.Skip start-up logos	Hopp over startlogoer
 menu.SEGA and Crypton logos (the opening movie: press Start). Applies the next time the game starts	SEGA og Crypton (introfilmen: trykk Start). Gjelder neste gang spillet startes
+menu.Music video opacity	Videoens synlighet
+menu.While you play a song: lower it to see the notes better (0: black background)	Mens du spiller en sang: skru ned for å se notene bedre (0: svart bakgrunn)
 menu.Live audience	Konsertpublikum
 menu.Follows you	Følger deg
 menu.Always cheers	Jubler alltid

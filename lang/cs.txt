@@ -2587,6 +2587,8 @@ menu.Pause in background	Pauza na pozadí
 menu.Pause while another window has the focus	Pauza, když je aktivní jiné okno
 menu.Skip start-up logos	Přeskočit úvodní loga
 menu.SEGA and Crypton logos (the opening movie: press Start). Applies the next time the game starts	Loga SEGA a Crypton (úvodní video: stiskněte Start). Projeví se po příštím spuštění
+menu.Music video opacity	Krytí klipu
+menu.While you play a song: lower it to see the notes better (0: black background)	Během hraní skladby: snižte ho, ať lépe vidíte noty (0: černé pozadí)
 menu.Live audience	Publikum na koncertě
 menu.Follows you	Podle vás
 menu.Always cheers	Mává pořád

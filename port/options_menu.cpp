@@ -527,6 +527,7 @@ static void build_model(void)
           L"The game's menus (not the songs or the lyrics). Applies the next time the game starts", false, ID_LANG, true },
         { L"Pause in background", R_CHOICE, &s_opt.pause_bg, { L"Off", L"On" }, 0, 0, L"Pause while another window has the focus", false, ID_PAUSE },
         { L"Skip start-up logos", R_CHOICE, &s_opt.skip_logos, { L"Off", L"On" }, 0, 0, L"SEGA and Crypton logos (the opening movie: press Start). Applies the next time the game starts", false, ID_LOGOS, true },
+        { L"Music video opacity", R_CHOICE, &s_opt.clip_opacity, {}, 10, 0, L"While you play a song: lower it to see the notes better (0: black background)", false, ID_NONE },
         { L"Live audience", R_CHOICE, &s_opt.live_cheer, { L"Follows you", L"Always cheers" }, 0, 0,
           L"Live shows: the audience only waves while you move the right stick (original), or always", false, ID_NONE },
         { L"Birthday month", R_CHOICE, &s_opt.bday_month, { L"Not set", L"January", L"February", L"March", L"April", L"May", L"June",

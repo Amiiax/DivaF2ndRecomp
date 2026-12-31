@@ -2954,6 +2954,8 @@ menu.Pause in background	बैकग्राउंड में पॉज़
 menu.Pause while another window has the focus	दूसरी विंडो इस्तेमाल करते समय पॉज़
 menu.Skip start-up logos	शुरुआती लोगो छोड़ें
 menu.SEGA and Crypton logos (the opening movie: press Start). Applies the next time the game starts	SEGA और Crypton के लोगो (शुरुआती मूवी: Start दबाएँ)। अगली बार गेम शुरू होने पर लागू
+menu.Music video opacity	वीडियो की अपारदर्शिता
+menu.While you play a song: lower it to see the notes better (0: black background)	गाना खेलते समय: नोट साफ़ देखने के लिए घटाएँ (0: काला बैकग्राउंड)
 menu.Live audience	लाइव के दर्शक
 menu.Follows you	आपके साथ
 menu.Always cheers	हमेशा जोश में

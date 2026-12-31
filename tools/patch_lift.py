@@ -40,6 +40,8 @@ HOOKS = [
     "func_00181528",  # Edit mode's camera under the stick, at 30 Hz
     "func_00440630",  # star notes: the flick's speed, over 1/30 s
     "func_004425A8",  # judges a note: DIVA_TEST_AUTOPLAY plays it
+    "func_002A74CC",  # 2D (AET) object creation: the depth of the clip's veil
+    "func_002DA7D8",  # screen mask Ctrl: the clip's veil (options menu)
     "func_00119280",  # DIVA Room touch mode: the hand's step, scaled to the rate
 ]
 

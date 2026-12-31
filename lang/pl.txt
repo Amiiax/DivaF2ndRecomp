@@ -2587,6 +2587,8 @@ menu.Pause in background	Pauza w tle
 menu.Pause while another window has the focus	Pauza, gdy aktywne jest inne okno
 menu.Skip start-up logos	Pomiń logo na starcie
 menu.SEGA and Crypton logos (the opening movie: press Start). Applies the next time the game starts	Logo SEGA i Crypton (intro: naciśnij Start). Po następnym uruchomieniu
+menu.Music video opacity	Krycie teledysku
+menu.While you play a song: lower it to see the notes better (0: black background)	Podczas grania piosenki: zmniejsz, aby lepiej widzieć nuty (0: czarne tło)
 menu.Live audience	Publiczność koncertu
 menu.Follows you	Naśladuje cię
 menu.Always cheers	Zawsze macha

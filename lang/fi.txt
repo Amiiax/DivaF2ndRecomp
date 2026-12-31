@@ -2587,6 +2587,8 @@ menu.Pause in background	Tauko taustalla
 menu.Pause while another window has the focus	Tauko, kun toinen ikkuna on aktiivinen
 menu.Skip start-up logos	Ohita aloituslogot
 menu.SEGA and Crypton logos (the opening movie: press Start). Applies the next time the game starts	SEGA ja Crypton (alkuvideo: paina Start). Voimaan seuraavassa käynnistyksessä
+menu.Music video opacity	Videon näkyvyys
+menu.While you play a song: lower it to see the notes better (0: black background)	Kappaletta pelatessa: laske, niin näet nuotit paremmin (0: musta tausta)
 menu.Live audience	Konserttiyleisö
 menu.Follows you	Seuraa sinua
 menu.Always cheers	Hurraa aina

@@ -22,6 +22,7 @@ typedef struct DivaOptions {
     int aniso;          /* texture filtering: 0 as the game asks, 1..4 = 2x/4x/8x/16x anisotropic */
     int stretch;        /* 0: keep 16:9 (black bars), 1: stretch to the window */
     int skip_logos;     /* skip the SEGA / Crypton logos at start-up */
+    int clip_opacity;   /* the music video behind the notes, 0..100 (100: as the game) */
     int live_cheer;     /* live shows: the audience cheers without the right stick */
     int vibration;      /* controller vibration strength, 0..100 */
     int bday_month;     /* player's birthday: 0 = left to the game, else 1..12 */

@@ -14,6 +14,7 @@ extern volatile int g_audio_mute_background;
 extern volatile int g_pad_rumble_scale;                    /* cellPad.c */
 extern volatile int g_diva_skip_logos;                     /* game_hooks.cpp */
 extern volatile int g_diva_live_cheer;
+extern volatile int g_diva_clip_opacity;
 extern volatile int g_diva_birthday;
 void diva_button_icons_set(int mode);                      /* button_icons.cpp */
 }
@@ -33,6 +34,7 @@ void settings_apply()
     g_rsx_stretch = g_opt.stretch;
     g_diva_skip_logos = g_opt.skip_logos;
     g_diva_live_cheer = g_opt.live_cheer;
+    g_diva_clip_opacity = g_opt.clip_opacity;
     g_pad_rumble_scale = g_opt.vibration;
     g_diva_birthday = g_opt.bday_month ? g_opt.bday_month * 100 + g_opt.bday_day + 1 : 0;
     diva_button_icons_set(g_opt.button_icons);
