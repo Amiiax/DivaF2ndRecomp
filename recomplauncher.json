@@ -163,7 +163,7 @@
     { "id": "shaders", "label": "Clear Shader Cache", "help": "Shaders the game has compiled, so songs don't stutter. Clear it only if the picture looks wrong after an update: the next start then takes about half a minute to compile them again.", "clear": "cache/shadercache" }
   ],
   "exit_codes": {
-    "2": "The game isn't built yet. Press Set Up Again on the game's page.",
+    "2": "The game, or its update, isn't built yet. Press Set Up Again on the game's page.",
     "3": "The game files from your disc are missing. Press Set Up Again on the game's page and pick your BLUS-31431 copy.",
     "4": "The game couldn't be started. Press Set Up Again on the game's page."
   },
