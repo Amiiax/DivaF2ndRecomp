@@ -111,6 +111,16 @@ static void install_dlc(const wchar_t *root, const wchar_t *base)
     }
 }
 
+/* The version in an executable's properties (app.rc), 0: none. */
+static ULONGLONG file_version(const wchar_t *path)
+{
+    static BYTE buf[8192];
+    VS_FIXEDFILEINFO *v;
+    UINT n;
+    if (!GetFileVersionInfoW(path, 0, sizeof buf, buf) || !VerQueryValueW(buf, L"\\", (void **)&v, &n)) return 0;
+    return (ULONGLONG)v->dwFileVersionMS << 32 | v->dwFileVersionLS;
+}
+
 int WINAPI wWinMain(HINSTANCE inst, HINSTANCE prev, PWSTR args, int show)
 {
     (void)inst; (void)prev; (void)show;
@@ -145,6 +155,12 @@ int WINAPI wWinMain(HINSTANCE inst, HINSTANCE prev, PWSTR args, int show)
 
     if (GetFileAttributesW(exe) == INVALID_FILE_ATTRIBUTES)
         return fail(EXIT_NOT_BUILT, L"The port is not built (run build.cmd):", exe);
+    /* A new release replaces this launcher but not the game, which is built on this PC. */
+    wchar_t self[MAX_PATH];
+    GetModuleFileNameW(NULL, self, MAX_PATH);
+    if (file_version(exe) != file_version(self))
+        return fail(EXIT_NOT_BUILT, L"The update is not built yet: open DivaF2nd Setup.exe and press Install (or run "
+                                    L"tools\\Setup.ps1, then build.cmd). Your saves and settings are kept.", exe);
     if (GetFileAttributesW(elf) == INVALID_FILE_ATTRIBUTES)
         return fail(EXIT_NO_GAME, L"Game files not found (run tools\\Setup.ps1):", elf);
 
