@@ -55,6 +55,8 @@ static wchar_t s_dlc_done[MAX_PATH];   /* the DLC folder installed last (setup.i
 static unsigned long long s_release;    /* release_mark() of the release installed last (setup.ini), 0: not known */
 static HANDLE s_proc;
 static DWORD s_pid;
+static int s_update;    /* --update: opened by DivaF2nd.exe, which starts the game once it is built */
+static int s_renew;     /* the game is here, built from another release: an update, not an installation */
 static int s_built, s_stopping, s_current = -1, s_steps_shown, s_log_shown;
 
 /* ------------------------------------------------------------ small helpers */
@@ -259,7 +261,7 @@ static int dlc_ok(wchar_t *text)
     int n = diva_count_pkgs(d, 4);
     if (!n) { wcscpy(text, L"no DLC package (.pkg) in this folder"); return 0; }
     swprintf(text, 256, L"%d package(s) found%ls", n,
-             !_wcsicmp(d, s_dlc_done) ? L", installed" : L", installed when you press Install");
+             !_wcsicmp(d, s_dlc_done) ? L", installed" : L", not installed yet");
     return 1;
 }
 
@@ -287,7 +289,7 @@ static void refresh(void)
          ready ? L"build tools ready (toolchain folder)"
                : L"build tools: downloaded into the toolchain folder (about 300 MB), nothing is installed on Windows");
     int play = s_built && !dlc_pending();
-    SetWindowTextW(s_go, play ? L"Play" : L"Install");
+    SetWindowTextW(s_go, play ? L"Play" : s_renew ? L"Update" : L"Install");
     EnableWindow(s_go, play || ((s_built || (g && k != 0)) && d != 0));
 }
 
@@ -673,11 +675,12 @@ static void on_exit(DWORD code)
         }
     } else {
         if (s_current >= 0 && s_current < NSTEPS) { SetWindowTextW(s_marks[s_current], L"\u2717"); set_color(s_marks[s_current], BAD_C); }
-        say(L"The setup stopped. The details below say why; press Install to pick up where it stopped.", BAD_C);
+        say(L"The setup stopped. The details below say why; press the button to pick up where it stopped.", BAD_C);
         show_report(1);
         show_log(1);
     }
     refresh();
+    if (s_built && s_update) DestroyWindow(s_win);
 }
 
 /* DivaF2nd-report.zip on the desktop: the setup's log, the game's logs and
@@ -859,18 +862,25 @@ static void opening(void)
 {
     load_paths();
     const int built = root_file(L"port\\build\\prepare.done") && root_file(L"port\\build\\MyGameRecomp.exe");
-    s_built = built && s_release == release_mark();
+    s_built = !s_update && built && s_release == release_mark();
+    s_renew = !s_built && have_copy() && root_file(L"port\\build\\MyGameRecomp.exe");
     show_report(built);    /* the game's own logs go in the report too */
     if (s_built) {
         SendMessageW(s_bar, PBM_SETPOS, 1000, 0);
         say(L"The game is installed.", TEXT_C);
-    } else if (built) say(L"Press Install to finish the update. Your saves and settings are kept.", TEXT_C);
+    } else if (s_renew) {
+        SetWindowTextW(s_intro, L"This version of the PC port has to be built on this computer. It is made from the game files already "
+                                L"in this folder: your disc is not needed again. It takes about 10 minutes.");
+        SendMessageW(s_shortcut, BM_SETCHECK, BST_UNCHECKED, 0);    /* chosen at the installation */
+        say(L"Press Update to finish the update. Your saves and settings are kept.", TEXT_C);
+    }
     refresh();
 }
 
 int WINAPI wWinMain(HINSTANCE inst, HINSTANCE prev, PWSTR args, int show)
 {
-    (void)prev; (void)args;
+    (void)prev;
+    s_update = args && wcsstr(args, L"--update") != NULL;
     s_inst = inst;
     INITCOMMONCONTROLSEX icc = { sizeof icc, ICC_PROGRESS_CLASS | ICC_STANDARD_CLASSES };
     InitCommonControlsEx(&icc);
@@ -923,5 +933,5 @@ int WINAPI wWinMain(HINSTANCE inst, HINSTANCE prev, PWSTR args, int show)
         TranslateMessage(&m);
         DispatchMessageW(&m);
     }
-    return 0;
+    return s_update && !s_built;
 }
