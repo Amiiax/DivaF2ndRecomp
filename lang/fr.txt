@@ -4804,16 +4804,98 @@ button.ROOM	CHAMBRE
 button.Jukebox	Juke-box
 button.Alarm rings at the time set.	Sonne à l'heure réglée.
 button.Alarm rings after set amount of time passes.	Sonne une fois le temps écoulé.
-dlc.Rin & Len & Cats	Rin, Len et des chats
-dlc.Miku & Luka (Heart)	Miku et Luka (cœur)
-dlc.Miku (Honeycomb)	Miku (nid d'abeille)
-dlc.All Stars (Stationery)	All Stars (papeterie)
-dlc.Summer Memories (Pink)	Souvenirs d'été (rose)
-dlc.Rin & Len (Green Field)	Rin et Len (pré vert)
-dlc.Blue Moon	Lune bleue
-dlc.Rin & Len (Buddies)	Rin et Len (complices)
-dlc.Butterfly & Blossom (SLV)	Papillon et fleur (argent)
-dlc.Chinese Debut	Débuts en Chine
+# DLC modules and skins, by their id (dlc*_gm_*_tbl.farc): a package may hold another language's names.
+dlc.module.95.name	Akita Neru (original)
+dlc.module.96.name	Yowane Haku (original)
+dlc.module.97.name	Kasane Teto (original)
+dlc.module.187.name	Mikudayo
+dlc.module.189.name	Hoodie lapin
+dlc.module.190.name	Parka alpaga R
+dlc.module.191.name	Parka alpaga L
+dlc.module.192.name	Hoodie chat
+dlc.module.193.name	Salopette poisson
+dlc.module.194.name	Tenue mouton
+dlc.module.195.name	Tenue de club scolaire
+dlc.module.196.name	Violet gothique
+dlc.module.197.name	Nostalgie
+dlc.module.198.name	Miku (maillot)
+dlc.module.199.name	Rin (maillot)
+dlc.module.200.name	Len (maillot)
+dlc.module.201.name	Luka (maillot P)
+dlc.module.202.name	Kaito (maillot V)
+dlc.module.203.name	Kaito (maillot V alt.)
+dlc.module.204.name	Meiko (maillot)
+dlc.module.205.name	Éclatante
+dlc.module.206.name	Type 2020
+dlc.module.207.name	Poudreuse
+dlc.module.208.name	Hatsune Miku (mignonne)
+dlc.module.209.name	Yellow
+dlc.module.210.name	Hatsune Miku (Noël)
+dlc.module.211.name	Tyrolienne
+dlc.module.212.name	Ange
+dlc.module.213.name	Rolling Girl
+dlc.module.214.name	Débuts en Chine
+dlc.module.215.name	Ha2ne Miku
+dlc.module.216.name	Aile d'Ange
+dlc.module.217.name	Miku (maillot, bronzage)
+dlc.module.218.name	Americana
+dlc.module.219.name	P-Style CG
+dlc.module.220.name	Kagamine Rin (mignonne)
+dlc.module.221.name	Kagamine Rin (Noël)
+dlc.module.222.name	Étoile noire
+dlc.module.223.name	Rin (maillot, bronzage)
+dlc.module.224.name	Kagamine Len (Noël)
+dlc.module.225.name	Lune bleue
+dlc.module.226.name	Len (maillot, bronzage)
+dlc.module.227.name	Megurine Luka (Noël)
+dlc.module.228.name	Macaron féerique
+dlc.module.229.name	Nagisa Replica
+dlc.module.230.name	Nagisa Replica alt.
+dlc.module.231.name	Luka (maillot P, bronzage)
+dlc.module.232.name	Megurine Luka (conflit)
+dlc.module.233.name	Kaito (Noël)
+dlc.module.234.name	Classique
+dlc.module.235.name	Campus
+dlc.module.236.name	Kaito (maillot V, bronzage)
+dlc.module.237.name	Kaito (maillot V alt., bronzage)
+dlc.module.238.name	Meiko (Noël)
+dlc.module.239.name	Pudding gourmand
+dlc.module.240.name	Tenue de Lin Xiao-Mei
+dlc.module.241.name	Meiko (maillot, bronzage)
+dlc.module.242.name	M.S.J
+dlc.module.244.name	Akita Neru (maillot)
+dlc.module.245.name	Yowane Haku (maillot)
+dlc.module.246.name	Sakine Meiko (maillot)
+dlc.module.247.name	Kasane Teto (maillot)
+dlc.module.248.name	Snow Miku 2015
+dlc.cstm_skin.18.name	Souvenirs d'été (vert)
+dlc.cstm_skin.19.name	Souvenirs d'été (rose)
+dlc.cstm_skin.21.name	Chaton à clochettes (damier)
+dlc.cstm_skin.22.name	Chaton à clochettes (concept)
+dlc.cstm_skin.24.name	Miku et Luka dans une boîte
+dlc.cstm_skin.25.name	Rin, Len et des chats
+dlc.cstm_skin.27.name	Miku (lierre noir)
+dlc.cstm_skin.28.name	Rin (orange)
+dlc.cstm_skin.29.name	Espiègle (rêve nocturne)
+dlc.cstm_skin.31.name	Rin et Len (pré vert)
+dlc.cstm_skin.32.name	Général (métallique)
+dlc.cstm_skin.35.name	Miku et Luka (cœur)
+dlc.cstm_skin.37.name	Feuille écarlate
+dlc.cstm_skin.38.name	Kaito (fleurs)
+dlc.cstm_skin.40.name	Meiko (fleurs)
+dlc.cstm_skin.43.name	Requiem (roses bleues)
+dlc.cstm_skin.45.name	Noël rouge (couture)
+dlc.cstm_skin.46.name	Sakine Meiko (dentelle et pop)
+dlc.cstm_skin.48.name	Miku (nid d'abeille)
+dlc.cstm_skin.49.name	All Stars (papeterie)
+dlc.cstm_skin.50.name	Étoile noire
+dlc.cstm_skin.51.name	Lune bleue
+dlc.cstm_skin.52.name	Rin et Len (complices)
+dlc.cstm_skin.53.name	Papillon et fleur (or)
+dlc.cstm_skin.54.name	Papillon et fleur (argent)
+dlc.cstm_skin.55.name	Papillon et fleur (multicolore)
+dlc.cstm_skin.56.name	Kaito (gothique et neige)
+dlc.cstm_skin.57.name	Génie (intelligence)
 button.PRESS START BUTTON	APPUYEZ SUR START
 button.LOAD GAME	CHARGER LA PARTIE
 button.NEW GAME	NOUVELLE PARTIE

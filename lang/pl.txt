@@ -4259,16 +4259,98 @@ button.ROOM	POKÓJ
 button.Jukebox	Jukebox
 button.Alarm rings at the time set.	Dzwoni o ustawionej godzinie.
 button.Alarm rings after set amount of time passes.	Dzwoni, gdy czas minie.
-dlc.Rin & Len & Cats	Rin, Len i koty
-dlc.Miku & Luka (Heart)	Miku i Luka (serce)
-dlc.Miku (Honeycomb)	Miku (plaster miodu)
-dlc.All Stars (Stationery)	All Stars (papeteria)
-dlc.Summer Memories (Pink)	Letnie wspomnienia (róż)
-dlc.Rin & Len (Green Field)	Rin i Len (zielona łąka)
-dlc.Blue Moon	Błękitny księżyc
-dlc.Rin & Len (Buddies)	Rin i Len (kumple)
-dlc.Butterfly & Blossom (SLV)	Motyl i kwiat (srebro)
-dlc.Chinese Debut	Debiut w Chinach
+# DLC modules and skins, by their id (dlc*_gm_*_tbl.farc): a package may hold another language's names.
+dlc.module.95.name	Akita Neru Original
+dlc.module.96.name	Yowane Haku Original
+dlc.module.97.name	Kasane Teto Original
+dlc.module.187.name	Mikudayo
+dlc.module.189.name	Bluza króliczek
+dlc.module.190.name	Parka alpaka R
+dlc.module.191.name	Parka alpaka L
+dlc.module.192.name	Bluza kotek
+dlc.module.193.name	Ogrodniczki rybka
+dlc.module.194.name	Strój owieczki
+dlc.module.195.name	Dziewczyna z klubu
+dlc.module.196.name	Gotycki fiolet
+dlc.module.197.name	Nostalgia
+dlc.module.198.name	Hatsune Miku: strój plażowy
+dlc.module.199.name	Kagamine Rin: strój plażowy
+dlc.module.200.name	Kagamine Len: strój plażowy
+dlc.module.201.name	Luka: strój plażowy P
+dlc.module.202.name	Kaito: strój plażowy V
+dlc.module.203.name	Kaito: strój plażowy V alt.
+dlc.module.204.name	Meiko: strój plażowy
+dlc.module.205.name	Lśniąca
+dlc.module.206.name	Type 2020
+dlc.module.207.name	Śnieżny puch
+dlc.module.208.name	Hatsune Miku: urocza
+dlc.module.209.name	Yellow
+dlc.module.210.name	Hatsune Miku: święta
+dlc.module.211.name	Tyrolka
+dlc.module.212.name	Anioł
+dlc.module.213.name	Rolling Girl
+dlc.module.214.name	Debiut w Chinach
+dlc.module.215.name	Ha2ne Miku
+dlc.module.216.name	Aile d'Ange
+dlc.module.217.name	Hatsune Miku: opalenizna
+dlc.module.218.name	Americana
+dlc.module.219.name	P-Style CG
+dlc.module.220.name	Kagamine Rin: urocza
+dlc.module.221.name	Kagamine Rin: święta
+dlc.module.222.name	Czarna gwiazda
+dlc.module.223.name	Kagamine Rin: opalenizna
+dlc.module.224.name	Kagamine Len: święta
+dlc.module.225.name	Błękitny księżyc
+dlc.module.226.name	Kagamine Len: opalenizna
+dlc.module.227.name	Megurine Luka: święta
+dlc.module.228.name	Makaronik wróżki
+dlc.module.229.name	Nagisa Replica
+dlc.module.230.name	Nagisa Replica alt.
+dlc.module.231.name	Luka: opalenizna P
+dlc.module.232.name	Megurine Luka: konflikt
+dlc.module.233.name	Kaito: święta
+dlc.module.234.name	Klasyka
+dlc.module.235.name	Kampus
+dlc.module.236.name	Kaito: opalenizna V
+dlc.module.237.name	Kaito: opalenizna V alt.
+dlc.module.238.name	Meiko: święta
+dlc.module.239.name	Słodki pudding
+dlc.module.240.name	Strój Lin Xiao-Mei
+dlc.module.241.name	Meiko: opalenizna
+dlc.module.242.name	M.S.J
+dlc.module.244.name	Akita Neru: strój plażowy
+dlc.module.245.name	Yowane Haku: strój plażowy
+dlc.module.246.name	Sakine Meiko: strój plażowy
+dlc.module.247.name	Kasane Teto: strój plażowy
+dlc.module.248.name	Snow Miku 2015
+dlc.cstm_skin.18.name	Letnie wspomnienia (zieleń)
+dlc.cstm_skin.19.name	Letnie wspomnienia (róż)
+dlc.cstm_skin.21.name	Kocia pelerynka (kratka)
+dlc.cstm_skin.22.name	Kocia pelerynka (koncept)
+dlc.cstm_skin.24.name	Miku i Luka w pudełku
+dlc.cstm_skin.25.name	Rin, Len i koty
+dlc.cstm_skin.27.name	Miku (czarny bluszcz)
+dlc.cstm_skin.28.name	Rin (pomarańcz)
+dlc.cstm_skin.29.name	Psotnik (nocny sen)
+dlc.cstm_skin.31.name	Rin i Len (zielona łąka)
+dlc.cstm_skin.32.name	Generał (metalik)
+dlc.cstm_skin.35.name	Miku i Luka (serce)
+dlc.cstm_skin.37.name	Szkarłatny liść
+dlc.cstm_skin.38.name	Kaito (kwiaty)
+dlc.cstm_skin.40.name	Meiko (kwiaty)
+dlc.cstm_skin.43.name	Requiem (niebieskie róże)
+dlc.cstm_skin.45.name	Czerwone święta (szycie)
+dlc.cstm_skin.46.name	Sakine Meiko (koronka i pop)
+dlc.cstm_skin.48.name	Miku (plaster miodu)
+dlc.cstm_skin.49.name	All Stars (papeteria)
+dlc.cstm_skin.50.name	Czarna gwiazda
+dlc.cstm_skin.51.name	Błękitny księżyc
+dlc.cstm_skin.52.name	Rin i Len (kumple)
+dlc.cstm_skin.53.name	Motyl i kwiat (złoto)
+dlc.cstm_skin.54.name	Motyl i kwiat (srebro)
+dlc.cstm_skin.55.name	Motyl i kwiat (kolory)
+dlc.cstm_skin.56.name	Kaito (gotyk i śnieg)
+dlc.cstm_skin.57.name	Geniusz (inteligencja)
 button.PRESS START BUTTON	NACIŚNIJ START
 button.LOAD GAME	WCZYTAJ GRĘ
 button.NEW GAME	NOWA GRA

@@ -4247,16 +4247,98 @@ button.ROOM	ROM
 button.Jukebox	Jukeboks
 button.Alarm rings at the time set.	Ringer til valgt tid.
 button.Alarm rings after set amount of time passes.	Ringer når tiden er ute.
-dlc.Rin & Len & Cats	Rin, Len og katter
-dlc.Miku & Luka (Heart)	Miku & Luka (hjerte)
-dlc.Miku (Honeycomb)	Miku (bikake)
-dlc.All Stars (Stationery)	All Stars (skrivesaker)
-dlc.Summer Memories (Pink)	Sommerminner (rosa)
-dlc.Rin & Len (Green Field)	Rin & Len (grønn eng)
-dlc.Blue Moon	Blå måne
-dlc.Rin & Len (Buddies)	Rin & Len (kompiser)
-dlc.Butterfly & Blossom (SLV)	Sommerfugl & blomst (sølv)
-dlc.Chinese Debut	Debut i Kina
+# DLC modules and skins, by their id (dlc*_gm_*_tbl.farc): a package may hold another language's names.
+dlc.module.95.name	Akita Neru Original
+dlc.module.96.name	Yowane Haku Original
+dlc.module.97.name	Kasane Teto Original
+dlc.module.187.name	Mikudayo
+dlc.module.189.name	Kaninhettegenser
+dlc.module.190.name	Alpakkaparkas R
+dlc.module.191.name	Alpakkaparkas L
+dlc.module.192.name	Kattehettegenser
+dlc.module.193.name	Fiskeoverall
+dlc.module.194.name	Sauedrakt
+dlc.module.195.name	Skoleklubbjente
+dlc.module.196.name	Gotisk lilla
+dlc.module.197.name	Nostalgi
+dlc.module.198.name	Miku: badetøy
+dlc.module.199.name	Rin: badetøy
+dlc.module.200.name	Len: badetøy
+dlc.module.201.name	Luka: badetøy P
+dlc.module.202.name	Kaito: badetøy V
+dlc.module.203.name	Kaito: badetøy V alt.
+dlc.module.204.name	Meiko: badetøy
+dlc.module.205.name	Skinnende
+dlc.module.206.name	Type 2020
+dlc.module.207.name	Puddersnø
+dlc.module.208.name	Hatsune Miku: søt
+dlc.module.209.name	Yellow
+dlc.module.210.name	Hatsune Miku: jul
+dlc.module.211.name	Tyrol
+dlc.module.212.name	Engel
+dlc.module.213.name	Rolling Girl
+dlc.module.214.name	Debut i Kina
+dlc.module.215.name	Ha2ne Miku
+dlc.module.216.name	Aile d'Ange
+dlc.module.217.name	Miku: badetøy, solbrun
+dlc.module.218.name	Americana
+dlc.module.219.name	P-Style CG
+dlc.module.220.name	Kagamine Rin: søt
+dlc.module.221.name	Kagamine Rin: jul
+dlc.module.222.name	Svart stjerne
+dlc.module.223.name	Rin: badetøy, solbrun
+dlc.module.224.name	Kagamine Len: jul
+dlc.module.225.name	Blå måne
+dlc.module.226.name	Len: badetøy, solbrun
+dlc.module.227.name	Megurine Luka: jul
+dlc.module.228.name	Fe-makron
+dlc.module.229.name	Nagisa Replica
+dlc.module.230.name	Nagisa Replica alt.
+dlc.module.231.name	Luka: badetøy P, solbrun
+dlc.module.232.name	Megurine Luka: konflikt
+dlc.module.233.name	Kaito: jul
+dlc.module.234.name	Klassisk
+dlc.module.235.name	Campus
+dlc.module.236.name	Kaito: badetøy V, solbrun
+dlc.module.237.name	Kaito: badetøy V alt., solbrun
+dlc.module.238.name	Meiko: jul
+dlc.module.239.name	Søt pudding
+dlc.module.240.name	Lin Xiao-Meis kostyme
+dlc.module.241.name	Meiko: badetøy, solbrun
+dlc.module.242.name	M.S.J
+dlc.module.244.name	Akita Neru: badetøy
+dlc.module.245.name	Yowane Haku: badetøy
+dlc.module.246.name	Sakine Meiko: badetøy
+dlc.module.247.name	Kasane Teto: badetøy
+dlc.module.248.name	Snow Miku 2015
+dlc.cstm_skin.18.name	Sommerminner (grønn)
+dlc.cstm_skin.19.name	Sommerminner (rosa)
+dlc.cstm_skin.21.name	Kattekappe (ruter)
+dlc.cstm_skin.22.name	Kattekappe (konsept)
+dlc.cstm_skin.24.name	Miku & Luka i en eske
+dlc.cstm_skin.25.name	Rin, Len og katter
+dlc.cstm_skin.27.name	Miku (svart eføy)
+dlc.cstm_skin.28.name	Rin (oransje)
+dlc.cstm_skin.29.name	Skøyer (nattdrøm)
+dlc.cstm_skin.31.name	Rin & Len (grønn eng)
+dlc.cstm_skin.32.name	General (metallisk)
+dlc.cstm_skin.35.name	Miku & Luka (hjerte)
+dlc.cstm_skin.37.name	Karmosinrødt løv
+dlc.cstm_skin.38.name	Kaito (blomster)
+dlc.cstm_skin.40.name	Meiko (blomster)
+dlc.cstm_skin.43.name	Requiem (blå roser)
+dlc.cstm_skin.45.name	Rød jul (sømmer)
+dlc.cstm_skin.46.name	Sakine Meiko (blonder og pop)
+dlc.cstm_skin.48.name	Miku (bikake)
+dlc.cstm_skin.49.name	All Stars (skrivesaker)
+dlc.cstm_skin.50.name	Svart stjerne
+dlc.cstm_skin.51.name	Blå måne
+dlc.cstm_skin.52.name	Rin & Len (kompiser)
+dlc.cstm_skin.53.name	Sommerfugl & blomst (gull)
+dlc.cstm_skin.54.name	Sommerfugl & blomst (sølv)
+dlc.cstm_skin.55.name	Sommerfugl & blomst (fargerik)
+dlc.cstm_skin.56.name	Kaito (gotisk og snø)
+dlc.cstm_skin.57.name	Geni (intelligens)
 button.PRESS START BUTTON	TRYKK PÅ START
 button.LOAD GAME	LAST INN SPILL
 button.NEW GAME	NYTT SPILL

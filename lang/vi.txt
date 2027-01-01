@@ -4259,16 +4259,98 @@ button.ROOM	PHÒNG
 button.Jukebox	Máy hát
 button.Alarm rings at the time set.	Reo vào giờ đã đặt.
 button.Alarm rings after set amount of time passes.	Reo khi hết thời gian đã đặt.
-dlc.Rin & Len & Cats	Rin, Len và những chú mèo
-dlc.Miku & Luka (Heart)	Miku & Luka (trái tim)
-dlc.Miku (Honeycomb)	Miku (tổ ong)
-dlc.All Stars (Stationery)	All Stars (văn phòng phẩm)
-dlc.Summer Memories (Pink)	Ký ức mùa hè (hồng)
-dlc.Rin & Len (Green Field)	Rin & Len (đồng cỏ xanh)
-dlc.Blue Moon	Trăng xanh
-dlc.Rin & Len (Buddies)	Rin & Len (bạn thân)
-dlc.Butterfly & Blossom (SLV)	Bướm và hoa (bạc)
-dlc.Chinese Debut	Ra mắt ở Trung Quốc
+# DLC modules and skins, by their id (dlc*_gm_*_tbl.farc): a package may hold another language's names.
+dlc.module.95.name	Akita Neru Original
+dlc.module.96.name	Yowane Haku Original
+dlc.module.97.name	Kasane Teto Original
+dlc.module.187.name	Mikudayo
+dlc.module.189.name	Hoodie tai thỏ
+dlc.module.190.name	Parka lạc đà Alpaca R
+dlc.module.191.name	Parka lạc đà Alpaca L
+dlc.module.192.name	Hoodie tai mèo
+dlc.module.193.name	Quần yếm cá
+dlc.module.194.name	Bộ đồ cừu
+dlc.module.195.name	Nữ sinh câu lạc bộ
+dlc.module.196.name	Tím gothic
+dlc.module.197.name	Hoài niệm
+dlc.module.198.name	Miku: đồ bơi
+dlc.module.199.name	Rin: đồ bơi
+dlc.module.200.name	Len: đồ bơi
+dlc.module.201.name	Luka: đồ bơi P
+dlc.module.202.name	Kaito: đồ bơi V
+dlc.module.203.name	Kaito: đồ bơi V alt.
+dlc.module.204.name	Meiko: đồ bơi
+dlc.module.205.name	Lấp lánh
+dlc.module.206.name	Type 2020
+dlc.module.207.name	Tuyết mịn
+dlc.module.208.name	Hatsune Miku: dễ thương
+dlc.module.209.name	Yellow
+dlc.module.210.name	Hatsune Miku: Giáng sinh
+dlc.module.211.name	Tyrol
+dlc.module.212.name	Thiên thần
+dlc.module.213.name	Rolling Girl
+dlc.module.214.name	Ra mắt ở Trung Quốc
+dlc.module.215.name	Ha2ne Miku
+dlc.module.216.name	Aile d'Ange
+dlc.module.217.name	Miku: đồ bơi, da rám nắng
+dlc.module.218.name	Americana
+dlc.module.219.name	P-Style CG
+dlc.module.220.name	Kagamine Rin: dễ thương
+dlc.module.221.name	Kagamine Rin: Giáng sinh
+dlc.module.222.name	Sao đen
+dlc.module.223.name	Rin: đồ bơi, da rám nắng
+dlc.module.224.name	Kagamine Len: Giáng sinh
+dlc.module.225.name	Trăng xanh
+dlc.module.226.name	Len: đồ bơi, da rám nắng
+dlc.module.227.name	Megurine Luka: Giáng sinh
+dlc.module.228.name	Macaron tiên
+dlc.module.229.name	Nagisa Replica
+dlc.module.230.name	Nagisa Replica alt.
+dlc.module.231.name	Luka: đồ bơi P, da rám nắng
+dlc.module.232.name	Megurine Luka: xung đột
+dlc.module.233.name	Kaito: Giáng sinh
+dlc.module.234.name	Cổ điển
+dlc.module.235.name	Giảng đường
+dlc.module.236.name	Kaito: đồ bơi V, da rám nắng
+dlc.module.237.name	Kaito: đồ bơi V alt., da rám nắng
+dlc.module.238.name	Meiko: Giáng sinh
+dlc.module.239.name	Pudding ngọt ngào
+dlc.module.240.name	Trang phục Lin Xiao-Mei
+dlc.module.241.name	Meiko: đồ bơi, da rám nắng
+dlc.module.242.name	M.S.J
+dlc.module.244.name	Akita Neru: đồ bơi
+dlc.module.245.name	Yowane Haku: đồ bơi
+dlc.module.246.name	Sakine Meiko: đồ bơi
+dlc.module.247.name	Kasane Teto: đồ bơi
+dlc.module.248.name	Snow Miku 2015
+dlc.cstm_skin.18.name	Ký ức mùa hè (xanh lá)
+dlc.cstm_skin.19.name	Ký ức mùa hè (hồng)
+dlc.cstm_skin.21.name	Áo choàng mèo (ca rô)
+dlc.cstm_skin.22.name	Áo choàng mèo (phác thảo)
+dlc.cstm_skin.24.name	Miku & Luka trong hộp
+dlc.cstm_skin.25.name	Rin, Len và những chú mèo
+dlc.cstm_skin.27.name	Miku (thường xuân đen)
+dlc.cstm_skin.28.name	Rin (cam)
+dlc.cstm_skin.29.name	Kẻ tinh quái (mộng đêm)
+dlc.cstm_skin.31.name	Rin & Len (đồng cỏ xanh)
+dlc.cstm_skin.32.name	Tướng quân (kim loại)
+dlc.cstm_skin.35.name	Miku & Luka (trái tim)
+dlc.cstm_skin.37.name	Lá đỏ thẫm
+dlc.cstm_skin.38.name	Kaito (hoa)
+dlc.cstm_skin.40.name	Meiko (hoa)
+dlc.cstm_skin.43.name	Requiem (hồng xanh)
+dlc.cstm_skin.45.name	Giáng sinh đỏ (đường may)
+dlc.cstm_skin.46.name	Sakine Meiko (ren và pop)
+dlc.cstm_skin.48.name	Miku (tổ ong)
+dlc.cstm_skin.49.name	All Stars (văn phòng phẩm)
+dlc.cstm_skin.50.name	Sao đen
+dlc.cstm_skin.51.name	Trăng xanh
+dlc.cstm_skin.52.name	Rin & Len (bạn thân)
+dlc.cstm_skin.53.name	Bướm và hoa (vàng)
+dlc.cstm_skin.54.name	Bướm và hoa (bạc)
+dlc.cstm_skin.55.name	Bướm và hoa (sắc màu)
+dlc.cstm_skin.56.name	Kaito (gothic và tuyết)
+dlc.cstm_skin.57.name	Thiên tài (trí tuệ)
 button.PRESS START BUTTON	NHẤN START
 button.LOAD GAME	CHƠI TIẾP
 button.NEW GAME	CHƠI MỚI

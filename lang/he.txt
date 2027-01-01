@@ -4299,16 +4299,98 @@ button.ROOM	חדר
 button.Jukebox	תיבת נגינה
 button.Alarm rings at the time set.	השעון מצלצל בשעה שנקבעה.
 button.Alarm rings after set amount of time passes.	השעון מצלצל אחרי הזמן שנקבע.
-dlc.Rin & Len & Cats	Rin, Len וחתולים
-dlc.Miku & Luka (Heart)	Miku ו-Luka (לב)
-dlc.Miku (Honeycomb)	Miku (חלת דבש)
-dlc.All Stars (Stationery)	כל הכוכבים (מכשירי כתיבה)
-dlc.Summer Memories (Pink)	זיכרונות קיץ (ורוד)
-dlc.Rin & Len (Green Field)	Rin ו-Len (שדה ירוק)
-dlc.Blue Moon	ירח כחול
-dlc.Rin & Len (Buddies)	Rin ו-Len (חברים)
-dlc.Butterfly & Blossom (SLV)	פרפר ופרח (כסף)
-dlc.Chinese Debut	בכורה סינית
+# DLC modules and skins, by their id (dlc*_gm_*_tbl.farc): a package may hold another language's names.
+dlc.module.95.name	Akita Neru Original
+dlc.module.96.name	Yowane Haku Original
+dlc.module.97.name	Kasane Teto Original
+dlc.module.187.name	Mikudayo
+dlc.module.189.name	קפוצ'ון ארנבת
+dlc.module.190.name	פארקה אלפקה R
+dlc.module.191.name	פארקה אלפקה L
+dlc.module.192.name	קפוצ'ון חתולה
+dlc.module.193.name	סרבל דג
+dlc.module.194.name	תלבושת כבשה
+dlc.module.195.name	נערת החוג
+dlc.module.196.name	סגול גותי
+dlc.module.197.name	נוסטלגיה
+dlc.module.198.name	Miku בבגד ים
+dlc.module.199.name	Rin בבגד ים
+dlc.module.200.name	Len בבגד ים
+dlc.module.201.name	Luka בבגד ים P
+dlc.module.202.name	Kaito בבגד ים V
+dlc.module.203.name	Kaito בבגד ים V (2)
+dlc.module.204.name	Meiko בבגד ים
+dlc.module.205.name	זוהרת
+dlc.module.206.name	Type 2020
+dlc.module.207.name	שלג רך
+dlc.module.208.name	Hatsune Miku חמודה
+dlc.module.209.name	Yellow
+dlc.module.210.name	Hatsune Miku בחג המולד
+dlc.module.211.name	טירול
+dlc.module.212.name	מלאך
+dlc.module.213.name	Rolling Girl
+dlc.module.214.name	בכורה סינית
+dlc.module.215.name	Ha2ne Miku
+dlc.module.216.name	Aile d'Ange
+dlc.module.217.name	Miku בבגד ים (שיזוף)
+dlc.module.218.name	אמריקנה
+dlc.module.219.name	P-Style CG
+dlc.module.220.name	Kagamine Rin חמודה
+dlc.module.221.name	Kagamine Rin בחג המולד
+dlc.module.222.name	כוכב שחור
+dlc.module.223.name	Rin בבגד ים (שיזוף)
+dlc.module.224.name	Kagamine Len בחג המולד
+dlc.module.225.name	ירח כחול
+dlc.module.226.name	Len בבגד ים (שיזוף)
+dlc.module.227.name	Megurine Luka בחג המולד
+dlc.module.228.name	מקרון פיות
+dlc.module.229.name	Nagisa Replica
+dlc.module.230.name	Nagisa Replica (2)
+dlc.module.231.name	Luka בבגד ים P (שיזוף)
+dlc.module.232.name	Megurine Luka בקונפליקט
+dlc.module.233.name	Kaito בחג המולד
+dlc.module.234.name	קלאסי
+dlc.module.235.name	קמפוס
+dlc.module.236.name	Kaito בבגד ים V (שיזוף)
+dlc.module.237.name	Kaito בבגד ים V (2) (שיזוף)
+dlc.module.238.name	Meiko בחג המולד
+dlc.module.239.name	פודינג מתוק
+dlc.module.240.name	התלבושת של Lin Xiao-Mei
+dlc.module.241.name	Meiko בבגד ים (שיזוף)
+dlc.module.242.name	M.S.J
+dlc.module.244.name	Akita Neru בבגד ים
+dlc.module.245.name	Yowane Haku בבגד ים
+dlc.module.246.name	Sakine Meiko בבגד ים
+dlc.module.247.name	Kasane Teto בבגד ים
+dlc.module.248.name	Snow Miku 2015
+dlc.cstm_skin.18.name	זיכרונות קיץ (ירוק)
+dlc.cstm_skin.19.name	זיכרונות קיץ (ורוד)
+dlc.cstm_skin.21.name	גלימת חתלתול (משבצות)
+dlc.cstm_skin.22.name	גלימת חתלתול (קונספט)
+dlc.cstm_skin.24.name	Miku ו-Luka בקופסה
+dlc.cstm_skin.25.name	Rin, Len וחתולים
+dlc.cstm_skin.27.name	Miku (קיסוס שחור)
+dlc.cstm_skin.28.name	Rin (כתום)
+dlc.cstm_skin.29.name	תעלולן (חלום לילה)
+dlc.cstm_skin.31.name	Rin ו-Len (שדה ירוק)
+dlc.cstm_skin.32.name	גנרל (מתכתי)
+dlc.cstm_skin.35.name	Miku ו-Luka (לב)
+dlc.cstm_skin.37.name	עלה ארגמן
+dlc.cstm_skin.38.name	Kaito (פרחים)
+dlc.cstm_skin.40.name	Meiko (פרחים)
+dlc.cstm_skin.43.name	Requiem (ורדים כחולים)
+dlc.cstm_skin.45.name	נואל אדום (תפרים)
+dlc.cstm_skin.46.name	Sakine Meiko (תחרה ופופ)
+dlc.cstm_skin.48.name	Miku (חלת דבש)
+dlc.cstm_skin.49.name	כל הכוכבים (מכשירי כתיבה)
+dlc.cstm_skin.50.name	כוכב שחור
+dlc.cstm_skin.51.name	ירח כחול
+dlc.cstm_skin.52.name	Rin ו-Len (חברים)
+dlc.cstm_skin.53.name	פרפר ופרח (זהב)
+dlc.cstm_skin.54.name	פרפר ופרח (כסף)
+dlc.cstm_skin.55.name	פרפר ופרח (צבעוני)
+dlc.cstm_skin.56.name	Kaito (גותי ושלג)
+dlc.cstm_skin.57.name	גאון (אינטליגנציה)
 button.PRESS START BUTTON	לחצו START
 button.LOAD GAME	טעינת משחק
 button.NEW GAME	משחק חדש

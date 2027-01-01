@@ -4243,16 +4243,98 @@ button.ROOM	CASA
 button.Jukebox	Gramola
 button.Alarm rings at the time set.	Sona a l'hora fixada.
 button.Alarm rings after set amount of time passes.	Sona quan s'acaba el temps.
-dlc.Rin & Len & Cats	Rin, Len i gats
-dlc.Miku & Luka (Heart)	Miku i Luka (cor)
-dlc.Miku (Honeycomb)	Miku (bresca)
-dlc.All Stars (Stationery)	All Stars (papereria)
-dlc.Summer Memories (Pink)	Records d'estiu (rosa)
-dlc.Rin & Len (Green Field)	Rin i Len (prat verd)
-dlc.Blue Moon	Lluna blava
-dlc.Rin & Len (Buddies)	Rin i Len (companys)
-dlc.Butterfly & Blossom (SLV)	Papallona i flor (plata)
-dlc.Chinese Debut	Debut a la Xina
+# DLC modules and skins, by their id (dlc*_gm_*_tbl.farc): a package may hold another language's names.
+dlc.module.95.name	Akita Neru Original
+dlc.module.96.name	Yowane Haku Original
+dlc.module.97.name	Kasane Teto Original
+dlc.module.187.name	Mikudayo
+dlc.module.189.name	Dessuadora de conillet
+dlc.module.190.name	Parca d'alpaca R
+dlc.module.191.name	Parca d'alpaca L
+dlc.module.192.name	Dessuadora de gatet
+dlc.module.193.name	Granota de peix
+dlc.module.194.name	Conjunt d'ovelleta
+dlc.module.195.name	Noia del club escolar
+dlc.module.196.name	Porpra gòtic
+dlc.module.197.name	Nostàlgia
+dlc.module.198.name	Hatsune Miku: banyador
+dlc.module.199.name	Kagamine Rin: banyador
+dlc.module.200.name	Kagamine Len: banyador
+dlc.module.201.name	Luka: banyador P
+dlc.module.202.name	Kaito: banyador V
+dlc.module.203.name	Kaito: banyador V alt.
+dlc.module.204.name	Meiko: banyador
+dlc.module.205.name	Resplendent
+dlc.module.206.name	Type 2020
+dlc.module.207.name	Neu pols
+dlc.module.208.name	Hatsune Miku: bufona
+dlc.module.209.name	Yellow
+dlc.module.210.name	Hatsune Miku: Nadal
+dlc.module.211.name	Tirolesa
+dlc.module.212.name	Àngel
+dlc.module.213.name	Rolling Girl
+dlc.module.214.name	Debut a la Xina
+dlc.module.215.name	Ha2ne Miku
+dlc.module.216.name	Aile d'Ange
+dlc.module.217.name	Hatsune Miku: banyador, bronzejat
+dlc.module.218.name	Americana
+dlc.module.219.name	P-Style CG
+dlc.module.220.name	Kagamine Rin: bufona
+dlc.module.221.name	Kagamine Rin: Nadal
+dlc.module.222.name	Estrella negra
+dlc.module.223.name	Kagamine Rin: banyador, bronzejat
+dlc.module.224.name	Kagamine Len: Nadal
+dlc.module.225.name	Lluna blava
+dlc.module.226.name	Kagamine Len: banyador, bronzejat
+dlc.module.227.name	Megurine Luka: Nadal
+dlc.module.228.name	Macaron de fada
+dlc.module.229.name	Nagisa Replica
+dlc.module.230.name	Nagisa Replica alt.
+dlc.module.231.name	Luka: banyador P, bronzejat
+dlc.module.232.name	Megurine Luka: conflicte
+dlc.module.233.name	Kaito: Nadal
+dlc.module.234.name	Clàssic
+dlc.module.235.name	Campus
+dlc.module.236.name	Kaito: banyador V, bronzejat
+dlc.module.237.name	Kaito: banyador V alt., bronzejat
+dlc.module.238.name	Meiko: Nadal
+dlc.module.239.name	Púding dolç
+dlc.module.240.name	Vestit de Lin Xiao-Mei
+dlc.module.241.name	Meiko: banyador, bronzejat
+dlc.module.242.name	M.S.J
+dlc.module.244.name	Akita Neru: banyador
+dlc.module.245.name	Yowane Haku: banyador
+dlc.module.246.name	Sakine Meiko: banyador
+dlc.module.247.name	Kasane Teto: banyador
+dlc.module.248.name	Snow Miku 2015
+dlc.cstm_skin.18.name	Records d'estiu (verd)
+dlc.cstm_skin.19.name	Records d'estiu (rosa)
+dlc.cstm_skin.21.name	Capa de gatet (quadres)
+dlc.cstm_skin.22.name	Capa de gatet (concepte)
+dlc.cstm_skin.24.name	Miku i Luka en una caixa
+dlc.cstm_skin.25.name	Rin, Len i gats
+dlc.cstm_skin.27.name	Miku (heura negra)
+dlc.cstm_skin.28.name	Rin (taronja)
+dlc.cstm_skin.29.name	Murri (somni nocturn)
+dlc.cstm_skin.31.name	Rin i Len (prat verd)
+dlc.cstm_skin.32.name	General (metàl·lic)
+dlc.cstm_skin.35.name	Miku i Luka (cor)
+dlc.cstm_skin.37.name	Fulla carmesina
+dlc.cstm_skin.38.name	Kaito (flors)
+dlc.cstm_skin.40.name	Meiko (flors)
+dlc.cstm_skin.43.name	Requiem (roses blaves)
+dlc.cstm_skin.45.name	Nadal vermell (costura)
+dlc.cstm_skin.46.name	Sakine Meiko (punta i pop)
+dlc.cstm_skin.48.name	Miku (bresca)
+dlc.cstm_skin.49.name	All Stars (papereria)
+dlc.cstm_skin.50.name	Estrella negra
+dlc.cstm_skin.51.name	Lluna blava
+dlc.cstm_skin.52.name	Rin i Len (companys)
+dlc.cstm_skin.53.name	Papallona i flor (or)
+dlc.cstm_skin.54.name	Papallona i flor (plata)
+dlc.cstm_skin.55.name	Papallona i flor (multicolor)
+dlc.cstm_skin.56.name	Kaito (gòtic i neu)
+dlc.cstm_skin.57.name	Geni (intel·ligència)
 button.PRESS START BUTTON	PREM START
 button.LOAD GAME	CARREGA PARTIDA
 button.NEW GAME	PARTIDA NOVA

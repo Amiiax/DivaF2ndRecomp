@@ -4259,16 +4259,98 @@ button.ROOM	SZOBA
 button.Jukebox	Zenegép
 button.Alarm rings at the time set.	A beállított időben csörög.
 button.Alarm rings after set amount of time passes.	Csörög, ha lejárt az idő.
-dlc.Rin & Len & Cats	Rin, Len és a macskák
-dlc.Miku & Luka (Heart)	Miku és Luka (szív)
-dlc.Miku (Honeycomb)	Miku (lép)
-dlc.All Stars (Stationery)	All Stars (írószerek)
-dlc.Summer Memories (Pink)	Nyári emlékek (rózsaszín)
-dlc.Rin & Len (Green Field)	Rin és Len (zöld mező)
-dlc.Blue Moon	Kék hold
-dlc.Rin & Len (Buddies)	Rin és Len (pajtások)
-dlc.Butterfly & Blossom (SLV)	Pillangó és virág (ezüst)
-dlc.Chinese Debut	Debütálás Kínában
+# DLC modules and skins, by their id (dlc*_gm_*_tbl.farc): a package may hold another language's names.
+dlc.module.95.name	Akita Neru Original
+dlc.module.96.name	Yowane Haku Original
+dlc.module.97.name	Kasane Teto Original
+dlc.module.187.name	Mikudayo
+dlc.module.189.name	Nyuszis kapucnis
+dlc.module.190.name	Alpakás parka R
+dlc.module.191.name	Alpakás parka L
+dlc.module.192.name	Cicás kapucnis
+dlc.module.193.name	Halas kantáros
+dlc.module.194.name	Bárányos szett
+dlc.module.195.name	Iskolai szakkörös lány
+dlc.module.196.name	Gótikus lila
+dlc.module.197.name	Nosztalgia
+dlc.module.198.name	Hatsune Miku: fürdőruha
+dlc.module.199.name	Kagamine Rin: fürdőruha
+dlc.module.200.name	Kagamine Len: fürdőruha
+dlc.module.201.name	Luka: fürdőruha P
+dlc.module.202.name	Kaito: fürdőruha V
+dlc.module.203.name	Kaito: fürdőruha V alt.
+dlc.module.204.name	Meiko: fürdőruha
+dlc.module.205.name	Ragyogó
+dlc.module.206.name	Type 2020
+dlc.module.207.name	Porhó
+dlc.module.208.name	Hatsune Miku: cuki
+dlc.module.209.name	Yellow
+dlc.module.210.name	Hatsune Miku: karácsony
+dlc.module.211.name	Tiroli
+dlc.module.212.name	Angyal
+dlc.module.213.name	Rolling Girl
+dlc.module.214.name	Debütálás Kínában
+dlc.module.215.name	Ha2ne Miku
+dlc.module.216.name	Aile d'Ange
+dlc.module.217.name	Hatsune Miku: barnulás
+dlc.module.218.name	Americana
+dlc.module.219.name	P-Style CG
+dlc.module.220.name	Kagamine Rin: cuki
+dlc.module.221.name	Kagamine Rin: karácsony
+dlc.module.222.name	Fekete csillag
+dlc.module.223.name	Kagamine Rin: barnulás
+dlc.module.224.name	Kagamine Len: karácsony
+dlc.module.225.name	Kék hold
+dlc.module.226.name	Kagamine Len: barnulás
+dlc.module.227.name	Megurine Luka: karácsony
+dlc.module.228.name	Tündérmacaron
+dlc.module.229.name	Nagisa Replica
+dlc.module.230.name	Nagisa Replica alt.
+dlc.module.231.name	Luka: barnulás P
+dlc.module.232.name	Megurine Luka: konfliktus
+dlc.module.233.name	Kaito: karácsony
+dlc.module.234.name	Klasszikus
+dlc.module.235.name	Kampusz
+dlc.module.236.name	Kaito: barnulás V
+dlc.module.237.name	Kaito: barnulás V alt.
+dlc.module.238.name	Meiko: karácsony
+dlc.module.239.name	Édes puding
+dlc.module.240.name	Lin Xiao-Mei jelmeze
+dlc.module.241.name	Meiko: barnulás
+dlc.module.242.name	M.S.J
+dlc.module.244.name	Akita Neru: fürdőruha
+dlc.module.245.name	Yowane Haku: fürdőruha
+dlc.module.246.name	Sakine Meiko: fürdőruha
+dlc.module.247.name	Kasane Teto: fürdőruha
+dlc.module.248.name	Snow Miku 2015
+dlc.cstm_skin.18.name	Nyári emlékek (zöld)
+dlc.cstm_skin.19.name	Nyári emlékek (rózsaszín)
+dlc.cstm_skin.21.name	Cicás köpeny (kockás)
+dlc.cstm_skin.22.name	Cicás köpeny (koncepció)
+dlc.cstm_skin.24.name	Miku és Luka a dobozban
+dlc.cstm_skin.25.name	Rin, Len és a macskák
+dlc.cstm_skin.27.name	Miku (fekete borostyán)
+dlc.cstm_skin.28.name	Rin (narancs)
+dlc.cstm_skin.29.name	Szélhámos (éji álom)
+dlc.cstm_skin.31.name	Rin és Len (zöld mező)
+dlc.cstm_skin.32.name	Tábornok (fémes)
+dlc.cstm_skin.35.name	Miku és Luka (szív)
+dlc.cstm_skin.37.name	Bíborvörös levél
+dlc.cstm_skin.38.name	Kaito (virágok)
+dlc.cstm_skin.40.name	Meiko (virágok)
+dlc.cstm_skin.43.name	Requiem (kék rózsák)
+dlc.cstm_skin.45.name	Vörös karácsony (varrás)
+dlc.cstm_skin.46.name	Sakine Meiko (csipke és pop)
+dlc.cstm_skin.48.name	Miku (lép)
+dlc.cstm_skin.49.name	All Stars (írószerek)
+dlc.cstm_skin.50.name	Fekete csillag
+dlc.cstm_skin.51.name	Kék hold
+dlc.cstm_skin.52.name	Rin és Len (pajtások)
+dlc.cstm_skin.53.name	Pillangó és virág (arany)
+dlc.cstm_skin.54.name	Pillangó és virág (ezüst)
+dlc.cstm_skin.55.name	Pillangó és virág (színes)
+dlc.cstm_skin.56.name	Kaito (gótika és hó)
+dlc.cstm_skin.57.name	Zseni (intelligencia)
 button.PRESS START BUTTON	NYOMD MEG A STARTOT
 button.LOAD GAME	BETÖLTÉS
 button.NEW GAME	ÚJ JÁTÉK

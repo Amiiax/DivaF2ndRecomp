@@ -4268,16 +4268,98 @@ button.ROOM	В ДОМЕ
 button.Jukebox	Джукбокс
 button.Alarm rings at the time set.	Звонит в заданное время.
 button.Alarm rings after set amount of time passes.	Звонит, когда время истечёт.
-dlc.Rin & Len & Cats	Рин, Лен и коты
-dlc.Miku & Luka (Heart)	Мику и Лука (сердце)
-dlc.Miku (Honeycomb)	Мику (соты)
-dlc.All Stars (Stationery)	All Stars (канцелярия)
-dlc.Summer Memories (Pink)	Летние воспоминания (розовый)
-dlc.Rin & Len (Green Field)	Рин и Лен (зелёный луг)
-dlc.Blue Moon	Голубая луна
-dlc.Rin & Len (Buddies)	Рин и Лен (друзья)
-dlc.Butterfly & Blossom (SLV)	Бабочка и цветок (серебро)
-dlc.Chinese Debut	Дебют в Китае
+# DLC modules and skins, by their id (dlc*_gm_*_tbl.farc): a package may hold another language's names.
+dlc.module.95.name	Akita Neru Original
+dlc.module.96.name	Yowane Haku Original
+dlc.module.97.name	Kasane Teto Original
+dlc.module.187.name	Микудайо
+dlc.module.189.name	Худи с ушками зайки
+dlc.module.190.name	Парка-альпака R
+dlc.module.191.name	Парка-альпака L
+dlc.module.192.name	Худи с кошачьими ушками
+dlc.module.193.name	Рыбный комбинезон
+dlc.module.194.name	Костюм овечки
+dlc.module.195.name	Девушка из клуба
+dlc.module.196.name	Готический пурпур
+dlc.module.197.name	Ностальгия
+dlc.module.198.name	Hatsune Miku: купальник
+dlc.module.199.name	Kagamine Rin: купальник
+dlc.module.200.name	Kagamine Len: купальник
+dlc.module.201.name	Luka: купальник P
+dlc.module.202.name	Kaito: купальник V
+dlc.module.203.name	Kaito: купальник V alt.
+dlc.module.204.name	Meiko: купальник
+dlc.module.205.name	Сияние
+dlc.module.206.name	Type 2020
+dlc.module.207.name	Снежная пудра
+dlc.module.208.name	Hatsune Miku: милашка
+dlc.module.209.name	Yellow
+dlc.module.210.name	Hatsune Miku: Рождество
+dlc.module.211.name	Тироль
+dlc.module.212.name	Ангел
+dlc.module.213.name	Rolling Girl
+dlc.module.214.name	Дебют в Китае
+dlc.module.215.name	Ha2ne Miku
+dlc.module.216.name	Aile d'Ange
+dlc.module.217.name	Hatsune Miku: купальник, загар
+dlc.module.218.name	Американа
+dlc.module.219.name	P-Style CG
+dlc.module.220.name	Kagamine Rin: милашка
+dlc.module.221.name	Kagamine Rin: Рождество
+dlc.module.222.name	Чёрная звезда
+dlc.module.223.name	Kagamine Rin: купальник, загар
+dlc.module.224.name	Kagamine Len: Рождество
+dlc.module.225.name	Голубая луна
+dlc.module.226.name	Kagamine Len: купальник, загар
+dlc.module.227.name	Megurine Luka: Рождество
+dlc.module.228.name	Сказочный макарон
+dlc.module.229.name	Nagisa Replica
+dlc.module.230.name	Nagisa Replica alt.
+dlc.module.231.name	Luka: купальник P, загар
+dlc.module.232.name	Megurine Luka: конфликт
+dlc.module.233.name	Kaito: Рождество
+dlc.module.234.name	Классика
+dlc.module.235.name	Кампус
+dlc.module.236.name	Kaito: купальник V, загар
+dlc.module.237.name	Kaito: купальник V alt., загар
+dlc.module.238.name	Meiko: Рождество
+dlc.module.239.name	Сладкий пудинг
+dlc.module.240.name	Костюм Линь Сяомэй
+dlc.module.241.name	Meiko: купальник, загар
+dlc.module.242.name	M.S.J
+dlc.module.244.name	Akita Neru: купальник
+dlc.module.245.name	Yowane Haku: купальник
+dlc.module.246.name	Sakine Meiko: купальник
+dlc.module.247.name	Kasane Teto: купальник
+dlc.module.248.name	Snow Miku 2015
+dlc.cstm_skin.18.name	Летние воспоминания (зелёный)
+dlc.cstm_skin.19.name	Летние воспоминания (розовый)
+dlc.cstm_skin.21.name	Кошачья накидка (клетка)
+dlc.cstm_skin.22.name	Кошачья накидка (концепт)
+dlc.cstm_skin.24.name	Мику и Лука в коробке
+dlc.cstm_skin.25.name	Рин, Лен и коты
+dlc.cstm_skin.27.name	Мику (чёрный плющ)
+dlc.cstm_skin.28.name	Рин (оранжевый)
+dlc.cstm_skin.29.name	Плут (ночная грёза)
+dlc.cstm_skin.31.name	Рин и Лен (зелёный луг)
+dlc.cstm_skin.32.name	Генерал (металлик)
+dlc.cstm_skin.35.name	Мику и Лука (сердце)
+dlc.cstm_skin.37.name	Багряный лист
+dlc.cstm_skin.38.name	Кайто (цветы)
+dlc.cstm_skin.40.name	Мейко (цветы)
+dlc.cstm_skin.43.name	Requiem (синие розы)
+dlc.cstm_skin.45.name	Красное Рождество (шитьё)
+dlc.cstm_skin.46.name	Сакинэ Мейко (кружево и поп)
+dlc.cstm_skin.48.name	Мику (соты)
+dlc.cstm_skin.49.name	All Stars (канцелярия)
+dlc.cstm_skin.50.name	Чёрная звезда
+dlc.cstm_skin.51.name	Голубая луна
+dlc.cstm_skin.52.name	Рин и Лен (друзья)
+dlc.cstm_skin.53.name	Бабочка и цветок (золото)
+dlc.cstm_skin.54.name	Бабочка и цветок (серебро)
+dlc.cstm_skin.55.name	Бабочка и цветок (разноцветный)
+dlc.cstm_skin.56.name	Кайто (готика и снег)
+dlc.cstm_skin.57.name	Гений (интеллект)
 button.PRESS START BUTTON	НАЖМИТЕ START
 button.LOAD GAME	ПРОДОЛЖИТЬ
 button.NEW GAME	НОВАЯ ИГРА

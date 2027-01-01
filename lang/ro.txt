@@ -4245,16 +4245,98 @@ button.ROOM	CAMERĂ
 button.Jukebox	Tonomat
 button.Alarm rings at the time set.	Sună la ora setată.
 button.Alarm rings after set amount of time passes.	Sună când expiră timpul.
-dlc.Rin & Len & Cats	Rin, Len și pisici
-dlc.Miku & Luka (Heart)	Miku și Luka (inimă)
-dlc.Miku (Honeycomb)	Miku (fagure)
-dlc.All Stars (Stationery)	All Stars (papetărie)
-dlc.Summer Memories (Pink)	Amintiri de vară (roz)
-dlc.Rin & Len (Green Field)	Rin și Len (câmp verde)
-dlc.Blue Moon	Luna albastră
-dlc.Rin & Len (Buddies)	Rin și Len (prieteni)
-dlc.Butterfly & Blossom (SLV)	Fluture și floare (argint)
-dlc.Chinese Debut	Debut în China
+# DLC modules and skins, by their id (dlc*_gm_*_tbl.farc): a package may hold another language's names.
+dlc.module.95.name	Akita Neru Original
+dlc.module.96.name	Yowane Haku Original
+dlc.module.97.name	Kasane Teto Original
+dlc.module.187.name	Mikudayo
+dlc.module.189.name	Hanorac de iepuraș
+dlc.module.190.name	Parka de alpaca R
+dlc.module.191.name	Parka de alpaca L
+dlc.module.192.name	Hanorac de pisicuță
+dlc.module.193.name	Salopetă pește
+dlc.module.194.name	Ținută de oiță
+dlc.module.195.name	Fata de la clubul școlar
+dlc.module.196.name	Violet gotic
+dlc.module.197.name	Nostalgie
+dlc.module.198.name	Miku: costum de baie
+dlc.module.199.name	Rin: costum de baie
+dlc.module.200.name	Len: costum de baie
+dlc.module.201.name	Luka: costum de baie P
+dlc.module.202.name	Kaito: costum de baie V
+dlc.module.203.name	Kaito: costum de baie V alt.
+dlc.module.204.name	Meiko: costum de baie
+dlc.module.205.name	Strălucire
+dlc.module.206.name	Type 2020
+dlc.module.207.name	Zăpadă pufoasă
+dlc.module.208.name	Hatsune Miku: drăgălașă
+dlc.module.209.name	Yellow
+dlc.module.210.name	Hatsune Miku: Crăciun
+dlc.module.211.name	Tiroleză
+dlc.module.212.name	Înger
+dlc.module.213.name	Rolling Girl
+dlc.module.214.name	Debut în China
+dlc.module.215.name	Ha2ne Miku
+dlc.module.216.name	Aile d'Ange
+dlc.module.217.name	Miku: costum de baie, bronz
+dlc.module.218.name	Americana
+dlc.module.219.name	P-Style CG
+dlc.module.220.name	Kagamine Rin: drăgălașă
+dlc.module.221.name	Kagamine Rin: Crăciun
+dlc.module.222.name	Steaua neagră
+dlc.module.223.name	Rin: costum de baie, bronz
+dlc.module.224.name	Kagamine Len: Crăciun
+dlc.module.225.name	Luna albastră
+dlc.module.226.name	Len: costum de baie, bronz
+dlc.module.227.name	Megurine Luka: Crăciun
+dlc.module.228.name	Macaron de zână
+dlc.module.229.name	Nagisa Replica
+dlc.module.230.name	Nagisa Replica alt.
+dlc.module.231.name	Luka: costum de baie P, bronz
+dlc.module.232.name	Megurine Luka: conflict
+dlc.module.233.name	Kaito: Crăciun
+dlc.module.234.name	Clasic
+dlc.module.235.name	Campus
+dlc.module.236.name	Kaito: costum de baie V, bronz
+dlc.module.237.name	Kaito: costum de baie V alt., bronz
+dlc.module.238.name	Meiko: Crăciun
+dlc.module.239.name	Budincă dulce
+dlc.module.240.name	Costumul lui Lin Xiao-Mei
+dlc.module.241.name	Meiko: costum de baie, bronz
+dlc.module.242.name	M.S.J
+dlc.module.244.name	Akita Neru: costum de baie
+dlc.module.245.name	Yowane Haku: costum de baie
+dlc.module.246.name	Sakine Meiko: costum de baie
+dlc.module.247.name	Kasane Teto: costum de baie
+dlc.module.248.name	Snow Miku 2015
+dlc.cstm_skin.18.name	Amintiri de vară (verde)
+dlc.cstm_skin.19.name	Amintiri de vară (roz)
+dlc.cstm_skin.21.name	Pelerină de pisicuță (carouri)
+dlc.cstm_skin.22.name	Pelerină de pisicuță (concept)
+dlc.cstm_skin.24.name	Miku și Luka în cutie
+dlc.cstm_skin.25.name	Rin, Len și pisici
+dlc.cstm_skin.27.name	Miku (iederă neagră)
+dlc.cstm_skin.28.name	Rin (portocaliu)
+dlc.cstm_skin.29.name	Șmecher (vis nocturn)
+dlc.cstm_skin.31.name	Rin și Len (câmp verde)
+dlc.cstm_skin.32.name	General (metalic)
+dlc.cstm_skin.35.name	Miku și Luka (inimă)
+dlc.cstm_skin.37.name	Frunză stacojie
+dlc.cstm_skin.38.name	Kaito (flori)
+dlc.cstm_skin.40.name	Meiko (flori)
+dlc.cstm_skin.43.name	Requiem (trandafiri albaștri)
+dlc.cstm_skin.45.name	Crăciun roșu (cusături)
+dlc.cstm_skin.46.name	Sakine Meiko (dantelă și pop)
+dlc.cstm_skin.48.name	Miku (fagure)
+dlc.cstm_skin.49.name	All Stars (papetărie)
+dlc.cstm_skin.50.name	Steaua neagră
+dlc.cstm_skin.51.name	Luna albastră
+dlc.cstm_skin.52.name	Rin și Len (prieteni)
+dlc.cstm_skin.53.name	Fluture și floare (auriu)
+dlc.cstm_skin.54.name	Fluture și floare (argint)
+dlc.cstm_skin.55.name	Fluture și floare (multicolor)
+dlc.cstm_skin.56.name	Kaito (gotic și zăpadă)
+dlc.cstm_skin.57.name	Geniu (inteligență)
 button.PRESS START BUTTON	APASĂ START
 button.LOAD GAME	ÎNCARCĂ JOCUL
 button.NEW GAME	JOC NOU

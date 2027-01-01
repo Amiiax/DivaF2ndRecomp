@@ -4259,16 +4259,98 @@ button.ROOM	ΔΩΜΑ
 button.Jukebox	Τζουκμπόξ
 button.Alarm rings at the time set.	Χτυπάει την ώρα που ορίζεις.
 button.Alarm rings after set amount of time passes.	Χτυπάει όταν τελειώσει ο χρόνος.
-dlc.Rin & Len & Cats	Rin, Len και γάτες
-dlc.Miku & Luka (Heart)	Miku και Luka (καρδιά)
-dlc.Miku (Honeycomb)	Miku (κηρήθρα)
-dlc.All Stars (Stationery)	All Stars (γραφική ύλη)
-dlc.Summer Memories (Pink)	Καλοκαιρινές αναμνήσεις (ροζ)
-dlc.Rin & Len (Green Field)	Rin και Len (πράσινο λιβάδι)
-dlc.Blue Moon	Μπλε φεγγάρι
-dlc.Rin & Len (Buddies)	Rin και Len (φιλαράκια)
-dlc.Butterfly & Blossom (SLV)	Πεταλούδα και άνθος (ασημί)
-dlc.Chinese Debut	Ντεμπούτο στην Κίνα
+# DLC modules and skins, by their id (dlc*_gm_*_tbl.farc): a package may hold another language's names.
+dlc.module.95.name	Akita Neru Original
+dlc.module.96.name	Yowane Haku Original
+dlc.module.97.name	Kasane Teto Original
+dlc.module.187.name	Mikudayo
+dlc.module.189.name	Φούτερ κουνελάκι
+dlc.module.190.name	Πάρκα αλπακά R
+dlc.module.191.name	Πάρκα αλπακά L
+dlc.module.192.name	Φούτερ γατούλα
+dlc.module.193.name	Σαλοπέτα ψαράκι
+dlc.module.194.name	Στολή προβατάκι
+dlc.module.195.name	Κορίτσι της λέσχης
+dlc.module.196.name	Γοτθικό μοβ
+dlc.module.197.name	Νοσταλγία
+dlc.module.198.name	Hatsune Miku: μαγιό
+dlc.module.199.name	Kagamine Rin: μαγιό
+dlc.module.200.name	Kagamine Len: μαγιό
+dlc.module.201.name	Luka: μαγιό P
+dlc.module.202.name	Kaito: μαγιό V
+dlc.module.203.name	Kaito: μαγιό V alt.
+dlc.module.204.name	Meiko: μαγιό
+dlc.module.205.name	Λαμπερή
+dlc.module.206.name	Type 2020
+dlc.module.207.name	Φρέσκο χιόνι
+dlc.module.208.name	Hatsune Miku: γλυκούλα
+dlc.module.209.name	Yellow
+dlc.module.210.name	Hatsune Miku: Χριστούγεννα
+dlc.module.211.name	Τιρολέζα
+dlc.module.212.name	Άγγελος
+dlc.module.213.name	Rolling Girl
+dlc.module.214.name	Ντεμπούτο στην Κίνα
+dlc.module.215.name	Ha2ne Miku
+dlc.module.216.name	Aile d'Ange
+dlc.module.217.name	Hatsune Miku: μαγιό, μαύρισμα
+dlc.module.218.name	Americana
+dlc.module.219.name	P-Style CG
+dlc.module.220.name	Kagamine Rin: γλυκούλα
+dlc.module.221.name	Kagamine Rin: Χριστούγεννα
+dlc.module.222.name	Μαύρο αστέρι
+dlc.module.223.name	Kagamine Rin: μαγιό, μαύρισμα
+dlc.module.224.name	Kagamine Len: Χριστούγεννα
+dlc.module.225.name	Μπλε φεγγάρι
+dlc.module.226.name	Kagamine Len: μαγιό, μαύρισμα
+dlc.module.227.name	Megurine Luka: Χριστούγεννα
+dlc.module.228.name	Νεραϊδένιο μακαρόν
+dlc.module.229.name	Nagisa Replica
+dlc.module.230.name	Nagisa Replica alt.
+dlc.module.231.name	Luka: μαγιό P, μαύρισμα
+dlc.module.232.name	Megurine Luka: σύγκρουση
+dlc.module.233.name	Kaito: Χριστούγεννα
+dlc.module.234.name	Κλασικό
+dlc.module.235.name	Πανεπιστήμιο
+dlc.module.236.name	Kaito: μαγιό V, μαύρισμα
+dlc.module.237.name	Kaito: μαγιό V alt., μαύρισμα
+dlc.module.238.name	Meiko: Χριστούγεννα
+dlc.module.239.name	Γλυκιά πουτίγκα
+dlc.module.240.name	Στολή Lin Xiao-Mei
+dlc.module.241.name	Meiko: μαγιό, μαύρισμα
+dlc.module.242.name	M.S.J
+dlc.module.244.name	Akita Neru: μαγιό
+dlc.module.245.name	Yowane Haku: μαγιό
+dlc.module.246.name	Sakine Meiko: μαγιό
+dlc.module.247.name	Kasane Teto: μαγιό
+dlc.module.248.name	Snow Miku 2015
+dlc.cstm_skin.18.name	Καλοκαιρινές αναμνήσεις (πράσινο)
+dlc.cstm_skin.19.name	Καλοκαιρινές αναμνήσεις (ροζ)
+dlc.cstm_skin.21.name	Γατίσια κάπα (καρό)
+dlc.cstm_skin.22.name	Γατίσια κάπα (προσχέδιο)
+dlc.cstm_skin.24.name	Miku και Luka στο κουτί
+dlc.cstm_skin.25.name	Rin, Len και γάτες
+dlc.cstm_skin.27.name	Miku (μαύρος κισσός)
+dlc.cstm_skin.28.name	Rin (πορτοκαλί)
+dlc.cstm_skin.29.name	Κατεργάρης (νυχτερινό όνειρο)
+dlc.cstm_skin.31.name	Rin και Len (πράσινο λιβάδι)
+dlc.cstm_skin.32.name	Στρατηγός (μεταλλικό)
+dlc.cstm_skin.35.name	Miku και Luka (καρδιά)
+dlc.cstm_skin.37.name	Πορφυρό φύλλο
+dlc.cstm_skin.38.name	Kaito (λουλούδια)
+dlc.cstm_skin.40.name	Meiko (λουλούδια)
+dlc.cstm_skin.43.name	Requiem (μπλε ρόδα)
+dlc.cstm_skin.45.name	Κόκκινα Χριστούγεννα (ραφές)
+dlc.cstm_skin.46.name	Sakine Meiko (δαντέλα και ποπ)
+dlc.cstm_skin.48.name	Miku (κηρήθρα)
+dlc.cstm_skin.49.name	All Stars (γραφική ύλη)
+dlc.cstm_skin.50.name	Μαύρο αστέρι
+dlc.cstm_skin.51.name	Μπλε φεγγάρι
+dlc.cstm_skin.52.name	Rin και Len (φιλαράκια)
+dlc.cstm_skin.53.name	Πεταλούδα και άνθος (χρυσό)
+dlc.cstm_skin.54.name	Πεταλούδα και άνθος (ασημί)
+dlc.cstm_skin.55.name	Πεταλούδα και άνθος (πολύχρωμο)
+dlc.cstm_skin.56.name	Kaito (γοτθικό και χιόνι)
+dlc.cstm_skin.57.name	Ιδιοφυΐα (ευφυΐα)
 button.PRESS START BUTTON	ΠΑΤΑ START
 button.LOAD GAME	ΦΟΡΤΩΣΗ
 button.NEW GAME	ΝΕΟ ΠΑΙΧΝΙΔΙ

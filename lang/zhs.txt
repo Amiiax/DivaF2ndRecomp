@@ -3,7 +3,7 @@
 # A string that is not here stays in English. Song names, lyrics and character names are left to the game.
 # "name": as listed in the F1 menu. "menu.<English>": the F1 menu itself. "button.<English>": the pictures of tools/make_buttons.py.
 name	简体中文
-letters	专业丛东丝丢两丧为丽举义乌乐书买亚产亲仅仪们优伞传伤侧倾关兴军冻减凤击刘则刚创删别剑剧办动势华单卧卫厅厉压厌厢发变叠叹吓吗启呐员呜响哟喷喽团园围图圆圣场块坚坠堇墙壶处备复够头夹奋奖妆宁实宫宽宾对寻导尘岁币帅师帐带帮庆应废开异张弹强归录忆忧怀总恶恼惊愤懒戏战执扩扬扰护报拥拨择挚挡挥损换捣摄摆摇撑斩时显晕暂术杂极枪枫柜柠标树样桥检樱欢毕毡汉汤洁浇测涡渐滚满滤滩灵灿炽烂烦烧烫热爱牵猎玛环现电畅疯盘码确离种积窝竖竞笔笼签简篮篱类紧红约级纪纯纵纸纹线练组细织终绍经结绕绘给络绝统继续绯绵绿缎编缘缩罗职胀胜胶脑脸腾舱艳艺节苍苏荞荧获萤萨蓝蔷袜裤见观觅视览觉计认讨让议记讲讶许论设访评识诈词译试诚话诞该详语误诱说请读谁调谎谢谱贝败质购贴贵资赌赏赛赞赢跃跄蹑蹦车轨转轮软轴轻载较辅辑输边达过运还这进远连迟适选遗释针钓钞钟钢钮钱钹铁铃铛铜银销锁锅错锤键镇镖镜长门闪闭问闲间闹闺阅队阳阴阶际隐难雏雾页顶项顺须预领颈频颗题颜风飘飞饭饮饰饶饼馆马驱骄验骗鱼鲑鲜鲨鲷鳍鸟鸡鸣鹤鹰齐齿龙
+letters	专业丛东丝丢两丧为丽举义乌乐书买亚产亲仅仪们优伞传伤侧倾关兴军冻减凤击刘则刚创删别剑剧办动势华单卧卫厅厉压厌厢发变叠叹吓吗启呐员呜响哟喷喽团园围图圆圣场块坚坠堇墙壶处备复够头夹奋奖妆宁实宫宽宾对寻导尔尘岁币帅师帐带帮庆应废开异张弹强归录忆忧怀总恶恼惊愤懒戏战执扩扬扰护报拥拨择挚挡挥损换捣摄摆摇撑斩时显晕暂术杂极枪枫柜柠标树样桥检樱欢毕毡汉汤洁浇测涡渐滚满滤滩灵灿炽烂烦烧烫热爱牵猎玛环现电畅疯盘码确离种积窝竖竞笔笼签简篮篱类紧红约级纪纯纵纷纸纹线练组细织终绍经结绕绘给络绝统继续绯绵绿缎编缘缝缤缩罗职胀胜胶脑脸腾舱艳艺节苍苏荞荧获萤萨蓝蔷袜裤见观觅视览觉计认讨让议记讲讶许论设访评识诈词译试诚话诞该详语误诱说请读谁调谎谢谱贝败质购贴贵资赌赏赛赞赢跃跄蹑蹦车轨转轮软轴轻载较辅辑输边达过运还这进远连迟适选遗释针钓钞钟钢钮钱钹铁铃铛铜银销锁锅错锤键镇镖镜长门闪闭问闲间闹闺阅队阳阴阶际隐难雏雾页顶项顺须预领颈频颗题颜风飘飞饭饮饰饶饼馆马驱驼骄验骗鱼鲑鲜鲨鲷鳍鸟鸡鸣鹤鹰齐齿龙
 100000	游玩节奏游戏。
 100001	到角色的房间玩。
 100002	购买模组和道具。
@@ -4315,16 +4315,98 @@ button.ROOM	房间
 button.Jukebox	点唱机
 button.Alarm rings at the time set.	到设定的时间就会响。
 button.Alarm rings after set amount of time passes.	经过设定的时间后就会响。
-dlc.Rin & Len & Cats	铃、连与猫
-dlc.Miku & Luka (Heart)	初音与流歌（爱心）
-dlc.Miku (Honeycomb)	初音（蜂巢）
-dlc.All Stars (Stationery)	全明星（文具）
-dlc.Summer Memories (Pink)	夏日回忆（粉红）
-dlc.Rin & Len (Green Field)	铃与连（草原）
-dlc.Blue Moon	蓝月
-dlc.Rin & Len (Buddies)	铃与连（好伙伴）
-dlc.Butterfly & Blossom (SLV)	蝶与花（银）
-dlc.Chinese Debut	中国风初登场
+# DLC modules and skins, by their id (dlc*_gm_*_tbl.farc): a package may hold another language's names.
+dlc.module.95.name	亚北Neru 原版
+dlc.module.96.name	弱音Haku 原版
+dlc.module.97.name	重音Teto 原版
+dlc.module.187.name	Mikudayo
+dlc.module.189.name	兔耳连帽衫
+dlc.module.190.name	羊驼连帽衫 R
+dlc.module.191.name	羊驼连帽衫 L
+dlc.module.192.name	猫耳连帽衫
+dlc.module.193.name	鱼鱼背带裤
+dlc.module.194.name	绵羊装
+dlc.module.195.name	社团少女
+dlc.module.196.name	哥特紫
+dlc.module.197.name	怀旧
+dlc.module.198.name	初音未来 泳装
+dlc.module.199.name	镜音铃 泳装
+dlc.module.200.name	镜音连 泳装
+dlc.module.201.name	流歌 泳装 P
+dlc.module.202.name	KAITO 泳装 V
+dlc.module.203.name	KAITO 泳装 V AS
+dlc.module.204.name	MEIKO 泳装
+dlc.module.205.name	闪耀
+dlc.module.206.name	TYPE2020
+dlc.module.207.name	粉雪
+dlc.module.208.name	初音未来 可爱
+dlc.module.209.name	Yellow
+dlc.module.210.name	初音未来 圣诞
+dlc.module.211.name	蒂罗尔
+dlc.module.212.name	天使
+dlc.module.213.name	回转少女
+dlc.module.214.name	熊猫旗袍
+dlc.module.215.name	Ha2ne Miku
+dlc.module.216.name	Aile d'Ange
+dlc.module.217.name	初音未来 泳装 日晒
+dlc.module.218.name	美式风情
+dlc.module.219.name	P-Style CG
+dlc.module.220.name	镜音铃 可爱
+dlc.module.221.name	镜音铃 圣诞
+dlc.module.222.name	黑星
+dlc.module.223.name	镜音铃 泳装 日晒
+dlc.module.224.name	镜音连 圣诞
+dlc.module.225.name	蓝月
+dlc.module.226.name	镜音连 泳装 日晒
+dlc.module.227.name	巡音流歌 圣诞
+dlc.module.228.name	妖精马卡龙
+dlc.module.229.name	渚 Replica
+dlc.module.230.name	渚 Replica AS
+dlc.module.231.name	流歌 泳装 P 日晒
+dlc.module.232.name	巡音流歌 冲突
+dlc.module.233.name	KAITO 圣诞
+dlc.module.234.name	经典
+dlc.module.235.name	校园
+dlc.module.236.name	KAITO 泳装 V 日晒
+dlc.module.237.name	KAITO 泳装 V AS 日晒
+dlc.module.238.name	MEIKO 圣诞
+dlc.module.239.name	甜蜜布丁
+dlc.module.240.name	Lin Xiao-Mei 服装
+dlc.module.241.name	MEIKO 泳装 日晒
+dlc.module.242.name	M.S.J
+dlc.module.244.name	亚北Neru 泳装
+dlc.module.245.name	弱音Haku 泳装
+dlc.module.246.name	咲音MEIKO 泳装
+dlc.module.247.name	重音Teto 泳装
+dlc.module.248.name	雪初音 2015
+dlc.cstm_skin.18.name	夏日回忆（绿）
+dlc.cstm_skin.19.name	夏日回忆（粉红）
+dlc.cstm_skin.21.name	猫猫披肩（格纹）
+dlc.cstm_skin.22.name	猫猫披肩（概念图）
+dlc.cstm_skin.24.name	箱中的初音与流歌
+dlc.cstm_skin.25.name	铃、连与猫
+dlc.cstm_skin.27.name	初音（黑色藤蔓）
+dlc.cstm_skin.28.name	铃（橙）
+dlc.cstm_skin.29.name	欺诈者（夜之梦）
+dlc.cstm_skin.31.name	铃与连（草原）
+dlc.cstm_skin.32.name	将军（金属）
+dlc.cstm_skin.35.name	初音与流歌（爱心）
+dlc.cstm_skin.37.name	红叶
+dlc.cstm_skin.38.name	KAITO（花）
+dlc.cstm_skin.40.name	MEIKO（花）
+dlc.cstm_skin.43.name	镇魂歌（蓝玫瑰）
+dlc.cstm_skin.45.name	赤红圣诞（缝线）
+dlc.cstm_skin.46.name	咲音MEIKO（蕾丝与波普）
+dlc.cstm_skin.48.name	初音（蜂巢）
+dlc.cstm_skin.49.name	全明星（文具）
+dlc.cstm_skin.50.name	黑星
+dlc.cstm_skin.51.name	蓝月
+dlc.cstm_skin.52.name	铃与连（好伙伴）
+dlc.cstm_skin.53.name	蝶与花（金）
+dlc.cstm_skin.54.name	蝶与花（银）
+dlc.cstm_skin.55.name	蝶与花（缤纷）
+dlc.cstm_skin.56.name	KAITO（哥特与雪）
+dlc.cstm_skin.57.name	天才（智慧）
 button.PRESS START BUTTON	请按START
 button.LOAD GAME	读取进度
 button.NEW GAME	新游戏

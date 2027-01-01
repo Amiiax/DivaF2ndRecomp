@@ -4310,16 +4310,98 @@ button.ROOM	STANZA
 button.Jukebox	Jukebox
 button.Alarm rings at the time set.	Suona all'ora impostata.
 button.Alarm rings after set amount of time passes.	Suona allo scadere del tempo.
-dlc.Rin & Len & Cats	Rin, Len e i gatti
-dlc.Miku & Luka (Heart)	Miku e Luka (cuore)
-dlc.Miku (Honeycomb)	Miku (nido d'ape)
-dlc.All Stars (Stationery)	Tutti (cancelleria)
-dlc.Summer Memories (Pink)	Ricordi d'estate (rosa)
-dlc.Rin & Len (Green Field)	Rin e Len (prato verde)
-dlc.Blue Moon	Luna blu
-dlc.Rin & Len (Buddies)	Rin e Len (amiconi)
-dlc.Butterfly & Blossom (SLV)	Farfalla e fiore (argento)
-dlc.Chinese Debut	Debutto in Cina
+# DLC modules and skins, by their id (dlc*_gm_*_tbl.farc): a package may hold another language's names.
+dlc.module.95.name	Akita Neru Original
+dlc.module.96.name	Yowane Haku Original
+dlc.module.97.name	Kasane Teto Original
+dlc.module.187.name	Mikudayo
+dlc.module.189.name	Felpa da coniglietto
+dlc.module.190.name	Parka alpaca R
+dlc.module.191.name	Parka alpaca L
+dlc.module.192.name	Felpa da gattina
+dlc.module.193.name	Salopette pesciolino
+dlc.module.194.name	Tenuta da pecorella
+dlc.module.195.name	Ragazza del club
+dlc.module.196.name	Viola gotico
+dlc.module.197.name	Nostalgia
+dlc.module.198.name	Miku in costume
+dlc.module.199.name	Rin in costume
+dlc.module.200.name	Len in costume
+dlc.module.201.name	Luka in costume P
+dlc.module.202.name	Kaito in costume V
+dlc.module.203.name	Kaito in costume V Alt.
+dlc.module.204.name	Meiko in costume
+dlc.module.205.name	Splendente
+dlc.module.206.name	Type 2020
+dlc.module.207.name	Neve fresca
+dlc.module.208.name	Hatsune Miku carina
+dlc.module.209.name	Yellow
+dlc.module.210.name	Hatsune Miku di Natale
+dlc.module.211.name	Tirolese
+dlc.module.212.name	Angelo
+dlc.module.213.name	Rolling Girl
+dlc.module.214.name	Debutto in Cina
+dlc.module.215.name	Ha2ne Miku
+dlc.module.216.name	Aile d'Ange
+dlc.module.217.name	Miku in costume (al sole)
+dlc.module.218.name	Americana
+dlc.module.219.name	P-Style CG
+dlc.module.220.name	Kagamine Rin carina
+dlc.module.221.name	Kagamine Rin di Natale
+dlc.module.222.name	Stella nera
+dlc.module.223.name	Rin in costume (al sole)
+dlc.module.224.name	Kagamine Len di Natale
+dlc.module.225.name	Luna blu
+dlc.module.226.name	Len in costume (al sole)
+dlc.module.227.name	Megurine Luka di Natale
+dlc.module.228.name	Macaron fatato
+dlc.module.229.name	Nagisa Replica
+dlc.module.230.name	Nagisa Replica Alt.
+dlc.module.231.name	Luka in costume P (al sole)
+dlc.module.232.name	Megurine Luka in conflitto
+dlc.module.233.name	Kaito di Natale
+dlc.module.234.name	Classico
+dlc.module.235.name	Campus
+dlc.module.236.name	Kaito in costume V (al sole)
+dlc.module.237.name	Kaito in costume V Alt. (al sole)
+dlc.module.238.name	Meiko di Natale
+dlc.module.239.name	Dolce budino
+dlc.module.240.name	Costume di Lin Xiao-Mei
+dlc.module.241.name	Meiko in costume (al sole)
+dlc.module.242.name	M.S.J
+dlc.module.244.name	Akita Neru in costume
+dlc.module.245.name	Yowane Haku in costume
+dlc.module.246.name	Sakine Meiko in costume
+dlc.module.247.name	Kasane Teto in costume
+dlc.module.248.name	Miku nevosa 2015
+dlc.cstm_skin.18.name	Ricordi d'estate (verde)
+dlc.cstm_skin.19.name	Ricordi d'estate (rosa)
+dlc.cstm_skin.21.name	Mantella da gattina (scacchi)
+dlc.cstm_skin.22.name	Mantella da gattina (concept)
+dlc.cstm_skin.24.name	Miku e Luka nella scatola
+dlc.cstm_skin.25.name	Rin, Len e i gatti
+dlc.cstm_skin.27.name	Miku (edera nera)
+dlc.cstm_skin.28.name	Rin (arancione)
+dlc.cstm_skin.29.name	Illusionista (sogno notturno)
+dlc.cstm_skin.31.name	Rin e Len (prato verde)
+dlc.cstm_skin.32.name	Generale (metallico)
+dlc.cstm_skin.35.name	Miku e Luka (cuore)
+dlc.cstm_skin.37.name	Foglia cremisi
+dlc.cstm_skin.38.name	Kaito (fiori)
+dlc.cstm_skin.40.name	Meiko (fiori)
+dlc.cstm_skin.43.name	Requiem (rose blu)
+dlc.cstm_skin.45.name	Rosso Natale (cucito)
+dlc.cstm_skin.46.name	Sakine Meiko (pizzo e pop)
+dlc.cstm_skin.48.name	Miku (nido d'ape)
+dlc.cstm_skin.49.name	Tutti (cancelleria)
+dlc.cstm_skin.50.name	Stella nera
+dlc.cstm_skin.51.name	Luna blu
+dlc.cstm_skin.52.name	Rin e Len (amiconi)
+dlc.cstm_skin.53.name	Farfalla e fiore (oro)
+dlc.cstm_skin.54.name	Farfalla e fiore (argento)
+dlc.cstm_skin.55.name	Farfalla e fiore (multicolore)
+dlc.cstm_skin.56.name	Kaito (gotico e neve)
+dlc.cstm_skin.57.name	Genio (intelligenza)
 button.PRESS START BUTTON	PREMI START
 button.LOAD GAME	CARICA PARTITA
 button.NEW GAME	NUOVA PARTITA

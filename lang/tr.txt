@@ -4248,16 +4248,98 @@ button.ROOM	ODA
 button.Jukebox	Jukebox
 button.Alarm rings at the time set.	Ayarlanan saatte çalar.
 button.Alarm rings after set amount of time passes.	Süre dolunca çalar.
-dlc.Rin & Len & Cats	Rin, Len ve Kediler
-dlc.Miku & Luka (Heart)	Miku ve Luka (Kalp)
-dlc.Miku (Honeycomb)	Miku (Petek)
-dlc.All Stars (Stationery)	All Stars (Kırtasiye)
-dlc.Summer Memories (Pink)	Yaz Anıları (Pembe)
-dlc.Rin & Len (Green Field)	Rin ve Len (Yeşil Çayır)
-dlc.Blue Moon	Mavi Ay
-dlc.Rin & Len (Buddies)	Rin ve Len (Kankalar)
-dlc.Butterfly & Blossom (SLV)	Kelebek ve Çiçek (Gümüş)
-dlc.Chinese Debut	Çin'de İlk Sahne
+# DLC modules and skins, by their id (dlc*_gm_*_tbl.farc): a package may hold another language's names.
+dlc.module.95.name	Akita Neru Original
+dlc.module.96.name	Yowane Haku Original
+dlc.module.97.name	Kasane Teto Original
+dlc.module.187.name	Mikudayo
+dlc.module.189.name	Tavşan Kulaklı Kapüşonlu
+dlc.module.190.name	Alpaka Parka R
+dlc.module.191.name	Alpaka Parka L
+dlc.module.192.name	Kedi Kulaklı Kapüşonlu
+dlc.module.193.name	Balıklı Tulum
+dlc.module.194.name	Kuzucuk Kıyafeti
+dlc.module.195.name	Okul Kulübü Kızı
+dlc.module.196.name	Gotik Mor
+dlc.module.197.name	Nostalji
+dlc.module.198.name	Miku: Mayo
+dlc.module.199.name	Rin: Mayo
+dlc.module.200.name	Len: Mayo
+dlc.module.201.name	Luka: Mayo P
+dlc.module.202.name	Kaito: Mayo V
+dlc.module.203.name	Kaito: Mayo V alt.
+dlc.module.204.name	Meiko: Mayo
+dlc.module.205.name	Işıltılı
+dlc.module.206.name	Type 2020
+dlc.module.207.name	Toz Kar
+dlc.module.208.name	Hatsune Miku: Sevimli
+dlc.module.209.name	Yellow
+dlc.module.210.name	Hatsune Miku: Noel
+dlc.module.211.name	Tirol
+dlc.module.212.name	Melek
+dlc.module.213.name	Rolling Girl
+dlc.module.214.name	Çin'de İlk Sahne
+dlc.module.215.name	Ha2ne Miku
+dlc.module.216.name	Aile d'Ange
+dlc.module.217.name	Miku: Mayo, Bronz Ten
+dlc.module.218.name	Americana
+dlc.module.219.name	P-Style CG
+dlc.module.220.name	Kagamine Rin: Sevimli
+dlc.module.221.name	Kagamine Rin: Noel
+dlc.module.222.name	Kara Yıldız
+dlc.module.223.name	Rin: Mayo, Bronz Ten
+dlc.module.224.name	Kagamine Len: Noel
+dlc.module.225.name	Mavi Ay
+dlc.module.226.name	Len: Mayo, Bronz Ten
+dlc.module.227.name	Megurine Luka: Noel
+dlc.module.228.name	Peri Makaronu
+dlc.module.229.name	Nagisa Replica
+dlc.module.230.name	Nagisa Replica alt.
+dlc.module.231.name	Luka: Mayo P, Bronz Ten
+dlc.module.232.name	Megurine Luka: Çatışma
+dlc.module.233.name	Kaito: Noel
+dlc.module.234.name	Klasik
+dlc.module.235.name	Kampüs
+dlc.module.236.name	Kaito: Mayo V, Bronz Ten
+dlc.module.237.name	Kaito: Mayo V alt., Bronz Ten
+dlc.module.238.name	Meiko: Noel
+dlc.module.239.name	Tatlı Puding
+dlc.module.240.name	Lin Xiao-Mei Kostümü
+dlc.module.241.name	Meiko: Mayo, Bronz Ten
+dlc.module.242.name	M.S.J
+dlc.module.244.name	Akita Neru: Mayo
+dlc.module.245.name	Yowane Haku: Mayo
+dlc.module.246.name	Sakine Meiko: Mayo
+dlc.module.247.name	Kasane Teto: Mayo
+dlc.module.248.name	Snow Miku 2015
+dlc.cstm_skin.18.name	Yaz Anıları (Yeşil)
+dlc.cstm_skin.19.name	Yaz Anıları (Pembe)
+dlc.cstm_skin.21.name	Kedicik Pelerini (Kareli)
+dlc.cstm_skin.22.name	Kedicik Pelerini (Konsept)
+dlc.cstm_skin.24.name	Kutuda Miku ve Luka
+dlc.cstm_skin.25.name	Rin, Len ve Kediler
+dlc.cstm_skin.27.name	Miku (Kara Sarmaşık)
+dlc.cstm_skin.28.name	Rin (Turuncu)
+dlc.cstm_skin.29.name	Hilebaz (Gece Rüyası)
+dlc.cstm_skin.31.name	Rin ve Len (Yeşil Çayır)
+dlc.cstm_skin.32.name	General (Metalik)
+dlc.cstm_skin.35.name	Miku ve Luka (Kalp)
+dlc.cstm_skin.37.name	Kızıl Yaprak
+dlc.cstm_skin.38.name	Kaito (Çiçekler)
+dlc.cstm_skin.40.name	Meiko (Çiçekler)
+dlc.cstm_skin.43.name	Requiem (Mavi Güller)
+dlc.cstm_skin.45.name	Kırmızı Noel (Dikiş)
+dlc.cstm_skin.46.name	Sakine Meiko (Dantel ve Pop)
+dlc.cstm_skin.48.name	Miku (Petek)
+dlc.cstm_skin.49.name	All Stars (Kırtasiye)
+dlc.cstm_skin.50.name	Kara Yıldız
+dlc.cstm_skin.51.name	Mavi Ay
+dlc.cstm_skin.52.name	Rin ve Len (Kankalar)
+dlc.cstm_skin.53.name	Kelebek ve Çiçek (Altın)
+dlc.cstm_skin.54.name	Kelebek ve Çiçek (Gümüş)
+dlc.cstm_skin.55.name	Kelebek ve Çiçek (Renkli)
+dlc.cstm_skin.56.name	Kaito (Gotik ve Kar)
+dlc.cstm_skin.57.name	Dâhi (Zekâ)
 button.PRESS START BUTTON	START'A BAS
 button.LOAD GAME	OYUNU YÜKLE
 button.NEW GAME	YENİ OYUN

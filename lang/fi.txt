@@ -4259,16 +4259,98 @@ button.ROOM	HUONE
 button.Jukebox	Jukeboksi
 button.Alarm rings at the time set.	Soi asetettuun aikaan.
 button.Alarm rings after set amount of time passes.	Soi, kun aika on kulunut.
-dlc.Rin & Len & Cats	Rin, Len ja kissat
-dlc.Miku & Luka (Heart)	Miku ja Luka (sydän)
-dlc.Miku (Honeycomb)	Miku (hunajakenno)
-dlc.All Stars (Stationery)	All Stars (paperitarvikkeet)
-dlc.Summer Memories (Pink)	Kesämuistot (pinkki)
-dlc.Rin & Len (Green Field)	Rin ja Len (vihreä niitty)
-dlc.Blue Moon	Sininen kuu
-dlc.Rin & Len (Buddies)	Rin ja Len (kaverukset)
-dlc.Butterfly & Blossom (SLV)	Perhonen ja kukka (hopea)
-dlc.Chinese Debut	Debyytti Kiinassa
+# DLC modules and skins, by their id (dlc*_gm_*_tbl.farc): a package may hold another language's names.
+dlc.module.95.name	Akita Neru Original
+dlc.module.96.name	Yowane Haku Original
+dlc.module.97.name	Kasane Teto Original
+dlc.module.187.name	Mikudayo
+dlc.module.189.name	Pupuhuppari
+dlc.module.190.name	Alpakkaparka R
+dlc.module.191.name	Alpakkaparka L
+dlc.module.192.name	Kissahuppari
+dlc.module.193.name	Kalahaalari
+dlc.module.194.name	Lammasasu
+dlc.module.195.name	Koulukerholainen
+dlc.module.196.name	Goottivioletti
+dlc.module.197.name	Nostalgia
+dlc.module.198.name	Miku: uima-asu
+dlc.module.199.name	Rin: uima-asu
+dlc.module.200.name	Len: uima-asu
+dlc.module.201.name	Luka: uima-asu P
+dlc.module.202.name	Kaito: uima-asu V
+dlc.module.203.name	Kaito: uima-asu V alt.
+dlc.module.204.name	Meiko: uima-asu
+dlc.module.205.name	Hohtava
+dlc.module.206.name	Type 2020
+dlc.module.207.name	Puuterilumi
+dlc.module.208.name	Hatsune Miku: söpö
+dlc.module.209.name	Yellow
+dlc.module.210.name	Hatsune Miku: joulu
+dlc.module.211.name	Tiroli
+dlc.module.212.name	Enkeli
+dlc.module.213.name	Rolling Girl
+dlc.module.214.name	Debyytti Kiinassa
+dlc.module.215.name	Ha2ne Miku
+dlc.module.216.name	Aile d'Ange
+dlc.module.217.name	Miku: uima-asu, rusketus
+dlc.module.218.name	Americana
+dlc.module.219.name	P-Style CG
+dlc.module.220.name	Kagamine Rin: söpö
+dlc.module.221.name	Kagamine Rin: joulu
+dlc.module.222.name	Musta tähti
+dlc.module.223.name	Rin: uima-asu, rusketus
+dlc.module.224.name	Kagamine Len: joulu
+dlc.module.225.name	Sininen kuu
+dlc.module.226.name	Len: uima-asu, rusketus
+dlc.module.227.name	Megurine Luka: joulu
+dlc.module.228.name	Keijumacaron
+dlc.module.229.name	Nagisa Replica
+dlc.module.230.name	Nagisa Replica alt.
+dlc.module.231.name	Luka: uima-asu P, rusketus
+dlc.module.232.name	Megurine Luka: ristiriita
+dlc.module.233.name	Kaito: joulu
+dlc.module.234.name	Klassinen
+dlc.module.235.name	Kampus
+dlc.module.236.name	Kaito: uima-asu V, rusketus
+dlc.module.237.name	Kaito: uima-asu V alt., rusketus
+dlc.module.238.name	Meiko: joulu
+dlc.module.239.name	Makea vanukas
+dlc.module.240.name	Lin Xiao-Mein asu
+dlc.module.241.name	Meiko: uima-asu, rusketus
+dlc.module.242.name	M.S.J
+dlc.module.244.name	Akita Neru: uima-asu
+dlc.module.245.name	Yowane Haku: uima-asu
+dlc.module.246.name	Sakine Meiko: uima-asu
+dlc.module.247.name	Kasane Teto: uima-asu
+dlc.module.248.name	Snow Miku 2015
+dlc.cstm_skin.18.name	Kesämuistot (vihreä)
+dlc.cstm_skin.19.name	Kesämuistot (pinkki)
+dlc.cstm_skin.21.name	Kissaviitta (ruudut)
+dlc.cstm_skin.22.name	Kissaviitta (konsepti)
+dlc.cstm_skin.24.name	Miku ja Luka laatikossa
+dlc.cstm_skin.25.name	Rin, Len ja kissat
+dlc.cstm_skin.27.name	Miku (musta muratti)
+dlc.cstm_skin.28.name	Rin (oranssi)
+dlc.cstm_skin.29.name	Veijari (yön uni)
+dlc.cstm_skin.31.name	Rin ja Len (vihreä niitty)
+dlc.cstm_skin.32.name	Kenraali (metalli)
+dlc.cstm_skin.35.name	Miku ja Luka (sydän)
+dlc.cstm_skin.37.name	Karmiininpunainen lehti
+dlc.cstm_skin.38.name	Kaito (kukat)
+dlc.cstm_skin.40.name	Meiko (kukat)
+dlc.cstm_skin.43.name	Requiem (siniset ruusut)
+dlc.cstm_skin.45.name	Punainen joulu (ompeleet)
+dlc.cstm_skin.46.name	Sakine Meiko (pitsi ja pop)
+dlc.cstm_skin.48.name	Miku (hunajakenno)
+dlc.cstm_skin.49.name	All Stars (paperitarvikkeet)
+dlc.cstm_skin.50.name	Musta tähti
+dlc.cstm_skin.51.name	Sininen kuu
+dlc.cstm_skin.52.name	Rin ja Len (kaverukset)
+dlc.cstm_skin.53.name	Perhonen ja kukka (kulta)
+dlc.cstm_skin.54.name	Perhonen ja kukka (hopea)
+dlc.cstm_skin.55.name	Perhonen ja kukka (värikäs)
+dlc.cstm_skin.56.name	Kaito (gootti ja lumi)
+dlc.cstm_skin.57.name	Nero (älykkyys)
 button.PRESS START BUTTON	PAINA START
 button.LOAD GAME	LATAA PELI
 button.NEW GAME	UUSI PELI

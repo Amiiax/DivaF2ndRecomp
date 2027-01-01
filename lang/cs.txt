@@ -4259,16 +4259,98 @@ button.ROOM	POKOJ
 button.Jukebox	Jukebox
 button.Alarm rings at the time set.	Zazvoní v nastavený čas.
 button.Alarm rings after set amount of time passes.	Zazvoní, až čas vyprší.
-dlc.Rin & Len & Cats	Rin, Len a kočky
-dlc.Miku & Luka (Heart)	Miku a Luka (srdce)
-dlc.Miku (Honeycomb)	Miku (medová plástev)
-dlc.All Stars (Stationery)	All Stars (papírnictví)
-dlc.Summer Memories (Pink)	Letní vzpomínky (růžová)
-dlc.Rin & Len (Green Field)	Rin a Len (zelená louka)
-dlc.Blue Moon	Modrý měsíc
-dlc.Rin & Len (Buddies)	Rin a Len (parťáci)
-dlc.Butterfly & Blossom (SLV)	Motýl a květ (stříbrná)
-dlc.Chinese Debut	Debut v Číně
+# DLC modules and skins, by their id (dlc*_gm_*_tbl.farc): a package may hold another language's names.
+dlc.module.95.name	Akita Neru Original
+dlc.module.96.name	Yowane Haku Original
+dlc.module.97.name	Kasane Teto Original
+dlc.module.187.name	Mikudayo
+dlc.module.189.name	Králičí mikina
+dlc.module.190.name	Alpačí parka R
+dlc.module.191.name	Alpačí parka L
+dlc.module.192.name	Kočičí mikina
+dlc.module.193.name	Rybí lacláče
+dlc.module.194.name	Ovečkový obleček
+dlc.module.195.name	Dívka ze školního klubu
+dlc.module.196.name	Gotická fialová
+dlc.module.197.name	Nostalgie
+dlc.module.198.name	Miku: plavky
+dlc.module.199.name	Rin: plavky
+dlc.module.200.name	Len: plavky
+dlc.module.201.name	Luka: plavky P
+dlc.module.202.name	Kaito: plavky V
+dlc.module.203.name	Kaito: plavky V alt.
+dlc.module.204.name	Meiko: plavky
+dlc.module.205.name	Zářivá
+dlc.module.206.name	Type 2020
+dlc.module.207.name	Prašan
+dlc.module.208.name	Hatsune Miku: roztomilá
+dlc.module.209.name	Yellow
+dlc.module.210.name	Hatsune Miku: Vánoce
+dlc.module.211.name	Tyrolačka
+dlc.module.212.name	Anděl
+dlc.module.213.name	Rolling Girl
+dlc.module.214.name	Debut v Číně
+dlc.module.215.name	Ha2ne Miku
+dlc.module.216.name	Aile d'Ange
+dlc.module.217.name	Miku: plavky, opálení
+dlc.module.218.name	Americana
+dlc.module.219.name	P-Style CG
+dlc.module.220.name	Kagamine Rin: roztomilá
+dlc.module.221.name	Kagamine Rin: Vánoce
+dlc.module.222.name	Černá hvězda
+dlc.module.223.name	Rin: plavky, opálení
+dlc.module.224.name	Kagamine Len: Vánoce
+dlc.module.225.name	Modrý měsíc
+dlc.module.226.name	Len: plavky, opálení
+dlc.module.227.name	Megurine Luka: Vánoce
+dlc.module.228.name	Vílí makronka
+dlc.module.229.name	Nagisa Replica
+dlc.module.230.name	Nagisa Replica alt.
+dlc.module.231.name	Luka: plavky P, opálení
+dlc.module.232.name	Megurine Luka: konflikt
+dlc.module.233.name	Kaito: Vánoce
+dlc.module.234.name	Klasika
+dlc.module.235.name	Kampus
+dlc.module.236.name	Kaito: plavky V, opálení
+dlc.module.237.name	Kaito: plavky V alt., opálení
+dlc.module.238.name	Meiko: Vánoce
+dlc.module.239.name	Sladký pudink
+dlc.module.240.name	Kostým Lin Xiao-Mei
+dlc.module.241.name	Meiko: plavky, opálení
+dlc.module.242.name	M.S.J
+dlc.module.244.name	Akita Neru: plavky
+dlc.module.245.name	Yowane Haku: plavky
+dlc.module.246.name	Sakine Meiko: plavky
+dlc.module.247.name	Kasane Teto: plavky
+dlc.module.248.name	Snow Miku 2015
+dlc.cstm_skin.18.name	Letní vzpomínky (zelená)
+dlc.cstm_skin.19.name	Letní vzpomínky (růžová)
+dlc.cstm_skin.21.name	Kočičí pláštěnka (kostky)
+dlc.cstm_skin.22.name	Kočičí pláštěnka (koncept)
+dlc.cstm_skin.24.name	Miku a Luka v krabici
+dlc.cstm_skin.25.name	Rin, Len a kočky
+dlc.cstm_skin.27.name	Miku (černý břečťan)
+dlc.cstm_skin.28.name	Rin (oranžová)
+dlc.cstm_skin.29.name	Šibal (noční sen)
+dlc.cstm_skin.31.name	Rin a Len (zelená louka)
+dlc.cstm_skin.32.name	Generál (metalíza)
+dlc.cstm_skin.35.name	Miku a Luka (srdce)
+dlc.cstm_skin.37.name	Karmínový list
+dlc.cstm_skin.38.name	Kaito (květiny)
+dlc.cstm_skin.40.name	Meiko (květiny)
+dlc.cstm_skin.43.name	Requiem (modré růže)
+dlc.cstm_skin.45.name	Rudé Vánoce (šití)
+dlc.cstm_skin.46.name	Sakine Meiko (krajka a pop)
+dlc.cstm_skin.48.name	Miku (medová plástev)
+dlc.cstm_skin.49.name	All Stars (papírnictví)
+dlc.cstm_skin.50.name	Černá hvězda
+dlc.cstm_skin.51.name	Modrý měsíc
+dlc.cstm_skin.52.name	Rin a Len (parťáci)
+dlc.cstm_skin.53.name	Motýl a květ (zlatá)
+dlc.cstm_skin.54.name	Motýl a květ (stříbrná)
+dlc.cstm_skin.55.name	Motýl a květ (barevná)
+dlc.cstm_skin.56.name	Kaito (gotika a sníh)
+dlc.cstm_skin.57.name	Génius (inteligence)
 button.PRESS START BUTTON	STISKNĚTE START
 button.LOAD GAME	NAČÍST HRU
 button.NEW GAME	NOVÁ HRA

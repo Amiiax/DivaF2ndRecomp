@@ -3,7 +3,7 @@
 # A string that is not here stays in English. Song names, lyrics and character names are left to the game.
 # "name": as listed in the F1 menu. "menu.<English>": the F1 menu itself. "button.<English>": the pictures of tools/make_buttons.py.
 name	繁體中文
-letters	噁掰搧糰豔蹦鏢雞餵鬍鱉麵
+letters	噁掰搧曬糰豔蹦鏢雞餵鬍鱉麵
 100000	遊玩節奏遊戲。
 100001	到角色的房間玩。
 100002	購買模組和道具。
@@ -4245,16 +4245,98 @@ button.ROOM	房間
 button.Jukebox	點唱機
 button.Alarm rings at the time set.	到設定的時間就會響。
 button.Alarm rings after set amount of time passes.	經過設定的時間後就會響。
-dlc.Rin & Len & Cats	鈴、連與貓
-dlc.Miku & Luka (Heart)	初音與流歌（愛心）
-dlc.Miku (Honeycomb)	初音（蜂巢）
-dlc.All Stars (Stationery)	全明星（文具）
-dlc.Summer Memories (Pink)	夏日回憶（粉紅）
-dlc.Rin & Len (Green Field)	鈴與連（草原）
-dlc.Blue Moon	藍月
-dlc.Rin & Len (Buddies)	鈴與連（好夥伴）
-dlc.Butterfly & Blossom (SLV)	蝶與花（銀）
-dlc.Chinese Debut	中國風初登場
+# DLC modules and skins, by their id (dlc*_gm_*_tbl.farc): a package may hold another language's names.
+dlc.module.95.name	亞北Neru Original
+dlc.module.96.name	弱音Haku Original
+dlc.module.97.name	重音Teto Original
+dlc.module.187.name	Mikudayo
+dlc.module.189.name	兔耳連帽衫
+dlc.module.190.name	羊駝連帽衫 R
+dlc.module.191.name	羊駝連帽衫 L
+dlc.module.192.name	貓耳連帽衫
+dlc.module.193.name	魚魚吊帶褲
+dlc.module.194.name	綿羊裝
+dlc.module.195.name	社團少女
+dlc.module.196.name	哥德紫
+dlc.module.197.name	懷舊
+dlc.module.198.name	初音未來 泳裝
+dlc.module.199.name	鏡音鈴 泳裝
+dlc.module.200.name	鏡音連 泳裝
+dlc.module.201.name	流歌 泳裝 P
+dlc.module.202.name	KAITO 泳裝 V
+dlc.module.203.name	KAITO 泳裝 V AS
+dlc.module.204.name	MEIKO 泳裝
+dlc.module.205.name	閃耀
+dlc.module.206.name	TYPE2020
+dlc.module.207.name	粉雪
+dlc.module.208.name	初音未來 可愛
+dlc.module.209.name	Yellow
+dlc.module.210.name	初音未來 聖誕
+dlc.module.211.name	提洛爾
+dlc.module.212.name	天使
+dlc.module.213.name	回轉少女
+dlc.module.214.name	熊貓旗袍
+dlc.module.215.name	Ha2ne Miku
+dlc.module.216.name	Aile d'Ange
+dlc.module.217.name	初音未來 泳裝 日曬
+dlc.module.218.name	美式風情
+dlc.module.219.name	P-Style CG
+dlc.module.220.name	鏡音鈴 可愛
+dlc.module.221.name	鏡音鈴 聖誕
+dlc.module.222.name	黑星
+dlc.module.223.name	鏡音鈴 泳裝 日曬
+dlc.module.224.name	鏡音連 聖誕
+dlc.module.225.name	藍月
+dlc.module.226.name	鏡音連 泳裝 日曬
+dlc.module.227.name	巡音流歌 聖誕
+dlc.module.228.name	妖精馬卡龍
+dlc.module.229.name	渚 Replica
+dlc.module.230.name	渚 Replica AS
+dlc.module.231.name	流歌 泳裝 P 日曬
+dlc.module.232.name	巡音流歌 衝突
+dlc.module.233.name	KAITO 聖誕
+dlc.module.234.name	經典
+dlc.module.235.name	校園
+dlc.module.236.name	KAITO 泳裝 V 日曬
+dlc.module.237.name	KAITO 泳裝 V AS 日曬
+dlc.module.238.name	MEIKO 聖誕
+dlc.module.239.name	甜蜜布丁
+dlc.module.240.name	Lin Xiao-Mei 服裝
+dlc.module.241.name	MEIKO 泳裝 日曬
+dlc.module.242.name	M.S.J
+dlc.module.244.name	亞北Neru 泳裝
+dlc.module.245.name	弱音Haku 泳裝
+dlc.module.246.name	咲音MEIKO 泳裝
+dlc.module.247.name	重音Teto 泳裝
+dlc.module.248.name	雪MIKU 2015
+dlc.cstm_skin.18.name	夏日回憶（綠）
+dlc.cstm_skin.19.name	夏日回憶（粉紅）
+dlc.cstm_skin.21.name	貓咪披肩（格紋）
+dlc.cstm_skin.22.name	貓咪披肩（概念圖）
+dlc.cstm_skin.24.name	箱中的初音與流歌
+dlc.cstm_skin.25.name	鈴、連與貓
+dlc.cstm_skin.27.name	初音（黑色藤蔓）
+dlc.cstm_skin.28.name	鈴（橘）
+dlc.cstm_skin.29.name	Tricker（夜之夢）
+dlc.cstm_skin.31.name	鈴與連（草原）
+dlc.cstm_skin.32.name	General（金屬）
+dlc.cstm_skin.35.name	初音與流歌（愛心）
+dlc.cstm_skin.37.name	紅葉
+dlc.cstm_skin.38.name	KAITO（花）
+dlc.cstm_skin.40.name	MEIKO（花）
+dlc.cstm_skin.43.name	安魂曲（藍玫瑰）
+dlc.cstm_skin.45.name	Noel Rouge（縫線）
+dlc.cstm_skin.46.name	咲音MEIKO（蕾絲與普普）
+dlc.cstm_skin.48.name	初音（蜂巢）
+dlc.cstm_skin.49.name	全明星（文具）
+dlc.cstm_skin.50.name	黑星
+dlc.cstm_skin.51.name	藍月
+dlc.cstm_skin.52.name	鈴與連（好夥伴）
+dlc.cstm_skin.53.name	蝶與花（金）
+dlc.cstm_skin.54.name	蝶與花（銀）
+dlc.cstm_skin.55.name	蝶與花（繽紛）
+dlc.cstm_skin.56.name	KAITO（哥德與雪）
+dlc.cstm_skin.57.name	Genius（智慧）
 button.PRESS START BUTTON	請按START
 button.LOAD GAME	讀取進度
 button.NEW GAME	新遊戲

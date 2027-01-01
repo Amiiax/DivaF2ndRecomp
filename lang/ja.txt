@@ -4314,16 +4314,98 @@ button.ROOM	ルーム
 button.Jukebox	ジュークボックス
 button.Alarm rings at the time set.	設定した時刻に鳴ります。
 button.Alarm rings after set amount of time passes.	設定した時間がたつと鳴ります。
-dlc.Rin & Len & Cats	リン＆レンとねこ
-dlc.Miku & Luka (Heart)	ミク＆ルカ（ハート）
-dlc.Miku (Honeycomb)	ミク（ハニカム）
-dlc.All Stars (Stationery)	オールスター（文房具）
-dlc.Summer Memories (Pink)	サマーメモリー（桃）
-dlc.Rin & Len (Green Field)	リン＆レン（草原）
-dlc.Blue Moon	ブルームーン
-dlc.Rin & Len (Buddies)	リン＆レン（なかよし）
-dlc.Butterfly & Blossom (SLV)	蝶と花（銀）
-dlc.Chinese Debut	チャイナデビュー
+# DLC modules and skins, by their id (dlc*_gm_*_tbl.farc): a package may hold another language's names.
+dlc.module.95.name	亞北ネル オリジナル
+dlc.module.96.name	弱音ハク オリジナル
+dlc.module.97.name	重音テト オリジナル
+dlc.module.187.name	ミクダヨー
+dlc.module.189.name	うさみみパーカー
+dlc.module.190.name	アルパーカー R
+dlc.module.191.name	アルパーカー L
+dlc.module.192.name	ねこみみパーカー
+dlc.module.193.name	おサカナつなぎ
+dlc.module.194.name	ひつじさんウェア
+dlc.module.195.name	部活少女
+dlc.module.196.name	ゴシック・パープル
+dlc.module.197.name	ノスタルジー
+dlc.module.198.name	初音ミク 水着
+dlc.module.199.name	鏡音リン 水着
+dlc.module.200.name	鏡音レン 水着
+dlc.module.201.name	ルカ 水着 P
+dlc.module.202.name	カイト 水着 V
+dlc.module.203.name	カイト 水着 V AS
+dlc.module.204.name	メイコ 水着
+dlc.module.205.name	シャイニー
+dlc.module.206.name	TYPE2020
+dlc.module.207.name	パウダー
+dlc.module.208.name	初音ミク キュート
+dlc.module.209.name	イエロー
+dlc.module.210.name	初音ミク クリスマス
+dlc.module.211.name	チロル
+dlc.module.212.name	エンジェル
+dlc.module.213.name	回転少女
+dlc.module.214.name	チャイナデビュー
+dlc.module.215.name	はちゅねミク
+dlc.module.216.name	エールダンジュ
+dlc.module.217.name	初音ミク 水着 日焼け
+dlc.module.218.name	アメリカーナ
+dlc.module.219.name	P-Style CG
+dlc.module.220.name	鏡音リン キュート
+dlc.module.221.name	鏡音リン クリスマス
+dlc.module.222.name	ブラックスター
+dlc.module.223.name	鏡音リン 水着 日焼け
+dlc.module.224.name	鏡音レン クリスマス
+dlc.module.225.name	ブルームーン
+dlc.module.226.name	鏡音レン 水着 日焼け
+dlc.module.227.name	巡音ルカ クリスマス
+dlc.module.228.name	フェアリーマカロン
+dlc.module.229.name	ナギサ・レプカ
+dlc.module.230.name	ナギサ・レプカ AS
+dlc.module.231.name	ルカ 水着 P 日焼け
+dlc.module.232.name	巡音ルカ コンフリクト
+dlc.module.233.name	カイト クリスマス
+dlc.module.234.name	クラシック
+dlc.module.235.name	キャンパス
+dlc.module.236.name	カイト 水着 V 日焼け
+dlc.module.237.name	カイト 水着 V AS 日焼け
+dlc.module.238.name	メイコ クリスマス
+dlc.module.239.name	スイートプリン
+dlc.module.240.name	リン・シャオメイの衣装
+dlc.module.241.name	メイコ 水着 日焼け
+dlc.module.242.name	M.S.J
+dlc.module.244.name	亞北ネル 水着
+dlc.module.245.name	弱音ハク 水着
+dlc.module.246.name	咲音メイコ 水着
+dlc.module.247.name	重音テト 水着
+dlc.module.248.name	雪ミク 2015
+dlc.cstm_skin.18.name	サマーメモリー（緑）
+dlc.cstm_skin.19.name	サマーメモリー（桃）
+dlc.cstm_skin.21.name	ねこねこケープ（チェック）
+dlc.cstm_skin.22.name	ねこねこケープ（コンセプト）
+dlc.cstm_skin.24.name	はこいりミク＆ルカ
+dlc.cstm_skin.25.name	リン＆レンとねこ
+dlc.cstm_skin.27.name	ミク（黒いツタ）
+dlc.cstm_skin.28.name	リン（オレンジ）
+dlc.cstm_skin.29.name	トリッカー（ナイトドリーム）
+dlc.cstm_skin.31.name	リン＆レン（草原）
+dlc.cstm_skin.32.name	ジェネラル（メタリック）
+dlc.cstm_skin.35.name	ミク＆ルカ（ハート）
+dlc.cstm_skin.37.name	紅葉
+dlc.cstm_skin.38.name	カイト（花）
+dlc.cstm_skin.40.name	メイコ（花）
+dlc.cstm_skin.43.name	レクイエム（青いバラ）
+dlc.cstm_skin.45.name	ノエル・ルージュ（ステッチ）
+dlc.cstm_skin.46.name	咲音メイコ（レース＆ポップ）
+dlc.cstm_skin.48.name	ミク（ハニカム）
+dlc.cstm_skin.49.name	オールスター（文房具）
+dlc.cstm_skin.50.name	ブラックスター
+dlc.cstm_skin.51.name	ブルームーン
+dlc.cstm_skin.52.name	リン＆レン（なかよし）
+dlc.cstm_skin.53.name	蝶と花（金）
+dlc.cstm_skin.54.name	蝶と花（銀）
+dlc.cstm_skin.55.name	蝶と花（カラフル）
+dlc.cstm_skin.56.name	カイト（ゴシック＆スノー）
+dlc.cstm_skin.57.name	ジーニアス（インテリジェンス）
 button.PRESS START BUTTON	STARTボタンを押してね
 button.LOAD GAME	つづきから
 button.NEW GAME	はじめから

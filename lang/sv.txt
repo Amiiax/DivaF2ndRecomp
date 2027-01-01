@@ -4244,16 +4244,98 @@ button.ROOM	RUM
 button.Jukebox	Jukebox
 button.Alarm rings at the time set.	Ringer på inställd tid.
 button.Alarm rings after set amount of time passes.	Ringer när tiden är ute.
-dlc.Rin & Len & Cats	Rin, Len och katter
-dlc.Miku & Luka (Heart)	Miku & Luka (hjärta)
-dlc.Miku (Honeycomb)	Miku (vaxkaka)
-dlc.All Stars (Stationery)	All Stars (pappersvaror)
-dlc.Summer Memories (Pink)	Sommarminnen (rosa)
-dlc.Rin & Len (Green Field)	Rin & Len (grön äng)
-dlc.Blue Moon	Blå måne
-dlc.Rin & Len (Buddies)	Rin & Len (kompisar)
-dlc.Butterfly & Blossom (SLV)	Fjäril & blomma (silver)
-dlc.Chinese Debut	Debut i Kina
+# DLC modules and skins, by their id (dlc*_gm_*_tbl.farc): a package may hold another language's names.
+dlc.module.95.name	Akita Neru Original
+dlc.module.96.name	Yowane Haku Original
+dlc.module.97.name	Kasane Teto Original
+dlc.module.187.name	Mikudayo
+dlc.module.189.name	Kaninhuvtröja
+dlc.module.190.name	Alpackaparkas R
+dlc.module.191.name	Alpackaparkas L
+dlc.module.192.name	Kattöronhuvtröja
+dlc.module.193.name	Fiskoverall
+dlc.module.194.name	Fårdräkt
+dlc.module.195.name	Skolklubbstjej
+dlc.module.196.name	Gotisk lila
+dlc.module.197.name	Nostalgi
+dlc.module.198.name	Miku: badkläder
+dlc.module.199.name	Rin: badkläder
+dlc.module.200.name	Len: badkläder
+dlc.module.201.name	Luka: badkläder P
+dlc.module.202.name	Kaito: badkläder V
+dlc.module.203.name	Kaito: badkläder V alt.
+dlc.module.204.name	Meiko: badkläder
+dlc.module.205.name	Skimrande
+dlc.module.206.name	Type 2020
+dlc.module.207.name	Pudersnö
+dlc.module.208.name	Hatsune Miku: gullig
+dlc.module.209.name	Yellow
+dlc.module.210.name	Hatsune Miku: jul
+dlc.module.211.name	Tyrolen
+dlc.module.212.name	Ängel
+dlc.module.213.name	Rolling Girl
+dlc.module.214.name	Debut i Kina
+dlc.module.215.name	Ha2ne Miku
+dlc.module.216.name	Aile d'Ange
+dlc.module.217.name	Miku: badkläder, solbränd
+dlc.module.218.name	Americana
+dlc.module.219.name	P-Style CG
+dlc.module.220.name	Kagamine Rin: gullig
+dlc.module.221.name	Kagamine Rin: jul
+dlc.module.222.name	Svart stjärna
+dlc.module.223.name	Rin: badkläder, solbränd
+dlc.module.224.name	Kagamine Len: jul
+dlc.module.225.name	Blå måne
+dlc.module.226.name	Len: badkläder, solbränd
+dlc.module.227.name	Megurine Luka: jul
+dlc.module.228.name	Fe-macaron
+dlc.module.229.name	Nagisa Replica
+dlc.module.230.name	Nagisa Replica alt.
+dlc.module.231.name	Luka: badkläder P, solbränd
+dlc.module.232.name	Megurine Luka: konflikt
+dlc.module.233.name	Kaito: jul
+dlc.module.234.name	Klassisk
+dlc.module.235.name	Campus
+dlc.module.236.name	Kaito: badkläder V, solbränd
+dlc.module.237.name	Kaito: badkläder V alt., solbränd
+dlc.module.238.name	Meiko: jul
+dlc.module.239.name	Söt pudding
+dlc.module.240.name	Lin Xiao-Meis dräkt
+dlc.module.241.name	Meiko: badkläder, solbränd
+dlc.module.242.name	M.S.J
+dlc.module.244.name	Akita Neru: badkläder
+dlc.module.245.name	Yowane Haku: badkläder
+dlc.module.246.name	Sakine Meiko: badkläder
+dlc.module.247.name	Kasane Teto: badkläder
+dlc.module.248.name	Snow Miku 2015
+dlc.cstm_skin.18.name	Sommarminnen (grön)
+dlc.cstm_skin.19.name	Sommarminnen (rosa)
+dlc.cstm_skin.21.name	Kattcape (rutor)
+dlc.cstm_skin.22.name	Kattcape (koncept)
+dlc.cstm_skin.24.name	Miku & Luka i en låda
+dlc.cstm_skin.25.name	Rin, Len och katter
+dlc.cstm_skin.27.name	Miku (svart murgröna)
+dlc.cstm_skin.28.name	Rin (orange)
+dlc.cstm_skin.29.name	Lurifax (nattdröm)
+dlc.cstm_skin.31.name	Rin & Len (grön äng)
+dlc.cstm_skin.32.name	General (metallic)
+dlc.cstm_skin.35.name	Miku & Luka (hjärta)
+dlc.cstm_skin.37.name	Karmosinrött löv
+dlc.cstm_skin.38.name	Kaito (blommor)
+dlc.cstm_skin.40.name	Meiko (blommor)
+dlc.cstm_skin.43.name	Requiem (blå rosor)
+dlc.cstm_skin.45.name	Röd jul (sömmar)
+dlc.cstm_skin.46.name	Sakine Meiko (spets och pop)
+dlc.cstm_skin.48.name	Miku (vaxkaka)
+dlc.cstm_skin.49.name	All Stars (pappersvaror)
+dlc.cstm_skin.50.name	Svart stjärna
+dlc.cstm_skin.51.name	Blå måne
+dlc.cstm_skin.52.name	Rin & Len (kompisar)
+dlc.cstm_skin.53.name	Fjäril & blomma (guld)
+dlc.cstm_skin.54.name	Fjäril & blomma (silver)
+dlc.cstm_skin.55.name	Fjäril & blomma (färgglad)
+dlc.cstm_skin.56.name	Kaito (gotiskt och snö)
+dlc.cstm_skin.57.name	Geni (intelligens)
 button.PRESS START BUTTON	TRYCK PÅ START
 button.LOAD GAME	LADDA SPEL
 button.NEW GAME	NYTT SPEL

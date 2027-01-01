@@ -512,7 +512,8 @@ bool translate_names(std::vector<uint8_t>& farc, const char* txt, size_t len)
 
 std::string lang_line(const char* txt, size_t len, const char* key);
 
-/* The names in a DLC's own table (each starts again at 0): "dlc.<English name>". */
+/* The names in a DLC's own table (each starts again at 0), by the id the game knows
+ * the module or skin by, so whatever language the package is in: "dlc.module.<id>.name". */
 bool translate_dlc(std::vector<uint8_t>& farc, const char* txt, size_t len)
 {
     std::vector<FarcFile> files;
@@ -522,7 +523,12 @@ bool translate_dlc(std::vector<uint8_t>& farc, const char* txt, size_t len)
     for (size_t a = 0; (a = text.find(".name=", a)) != std::string::npos;) {
         a += 6;
         const size_t n = std::min(text.find_first_of("\r\n", a), text.size()) - a;
-        const std::string t = lang_line(txt, len, ("dlc." + text.substr(a, n)).c_str());
+        const size_t line = text.rfind('\n', a) + 1;              /* "module.0.name=", its id: "module.0.id=" */
+        const std::string entry = text.substr(line, a - 6 - line);
+        const size_t id = ("\n" + text).find("\n" + entry + ".id=");   /* may be the first line */
+        if (id == std::string::npos) continue;
+        const size_t v = id + entry.size() + 4;
+        const std::string t = lang_line(txt, len, ("dlc." + entry.substr(0, entry.find('.')) + "." + text.substr(v, text.find_first_of("\r\n", v) - v) + ".name").c_str());
         if (t.empty()) continue;
         text.replace(a, n, t);
         done = true;

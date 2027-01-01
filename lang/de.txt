@@ -4297,16 +4297,98 @@ button.ROOM	ZIMMER
 button.Jukebox	Jukebox
 button.Alarm rings at the time set.	Klingelt zur eingestellten Zeit.
 button.Alarm rings after set amount of time passes.	Klingelt, wenn die Zeit abgelaufen ist.
-dlc.Rin & Len & Cats	Rin, Len und Katzen
-dlc.Miku & Luka (Heart)	Miku & Luka (Herz)
-dlc.Miku (Honeycomb)	Miku (Honigwabe)
-dlc.All Stars (Stationery)	Alle (Schreibwaren)
-dlc.Summer Memories (Pink)	Sommererinnerungen (Rosa)
-dlc.Rin & Len (Green Field)	Rin & Len (Grüne Wiese)
-dlc.Blue Moon	Blauer Mond
-dlc.Rin & Len (Buddies)	Rin & Len (Kumpel)
-dlc.Butterfly & Blossom (SLV)	Falter & Blüte (Silber)
-dlc.Chinese Debut	China-Debüt
+# DLC modules and skins, by their id (dlc*_gm_*_tbl.farc): a package may hold another language's names.
+dlc.module.95.name	Akita Neru Original
+dlc.module.96.name	Yowane Haku Original
+dlc.module.97.name	Kasane Teto Original
+dlc.module.187.name	Mikudayo
+dlc.module.189.name	Hasenohren-Hoodie
+dlc.module.190.name	Alpaka-Parka R
+dlc.module.191.name	Alpaka-Parka L
+dlc.module.192.name	Katzenohren-Hoodie
+dlc.module.193.name	Fisch-Latzhose
+dlc.module.194.name	Schäfchen-Outfit
+dlc.module.195.name	Schul-AG-Mädchen
+dlc.module.196.name	Gothic-Lila
+dlc.module.197.name	Nostalgie
+dlc.module.198.name	Miku (Badeanzug)
+dlc.module.199.name	Rin (Badeanzug)
+dlc.module.200.name	Len (Badeanzug)
+dlc.module.201.name	Luka (Badeanzug P)
+dlc.module.202.name	Kaito (Badeanzug V)
+dlc.module.203.name	Kaito (Badeanzug V alt.)
+dlc.module.204.name	Meiko (Badeanzug)
+dlc.module.205.name	Glänzend
+dlc.module.206.name	Type 2020
+dlc.module.207.name	Pulverschnee
+dlc.module.208.name	Hatsune Miku (Süß)
+dlc.module.209.name	Yellow
+dlc.module.210.name	Hatsune Miku (Weihnachten)
+dlc.module.211.name	Tirol
+dlc.module.212.name	Engel
+dlc.module.213.name	Rolling Girl
+dlc.module.214.name	China-Debüt
+dlc.module.215.name	Ha2ne Miku
+dlc.module.216.name	Aile d'Ange
+dlc.module.217.name	Miku (Badeanzug, Bräune)
+dlc.module.218.name	Americana
+dlc.module.219.name	P-Style CG
+dlc.module.220.name	Kagamine Rin (Süß)
+dlc.module.221.name	Kagamine Rin (Weihnachten)
+dlc.module.222.name	Schwarzer Stern
+dlc.module.223.name	Rin (Badeanzug, Bräune)
+dlc.module.224.name	Kagamine Len (Weihnachten)
+dlc.module.225.name	Blauer Mond
+dlc.module.226.name	Len (Badeanzug, Bräune)
+dlc.module.227.name	Megurine Luka (Weihnachten)
+dlc.module.228.name	Feen-Macaron
+dlc.module.229.name	Nagisa Replica
+dlc.module.230.name	Nagisa Replica alt.
+dlc.module.231.name	Luka (Badeanzug P, Bräune)
+dlc.module.232.name	Megurine Luka (Konflikt)
+dlc.module.233.name	Kaito (Weihnachten)
+dlc.module.234.name	Klassisch
+dlc.module.235.name	Campus
+dlc.module.236.name	Kaito (Badeanzug V, Bräune)
+dlc.module.237.name	Kaito (Badeanzug V alt., Bräune)
+dlc.module.238.name	Meiko (Weihnachten)
+dlc.module.239.name	Süßer Pudding
+dlc.module.240.name	Lin Xiao-Meis Kostüm
+dlc.module.241.name	Meiko (Badeanzug, Bräune)
+dlc.module.242.name	M.S.J
+dlc.module.244.name	Akita Neru (Badeanzug)
+dlc.module.245.name	Yowane Haku (Badeanzug)
+dlc.module.246.name	Sakine Meiko (Badeanzug)
+dlc.module.247.name	Kasane Teto (Badeanzug)
+dlc.module.248.name	Schnee-Miku 2015
+dlc.cstm_skin.18.name	Sommererinnerungen (Grün)
+dlc.cstm_skin.19.name	Sommererinnerungen (Rosa)
+dlc.cstm_skin.21.name	Kätzchencape (Karos)
+dlc.cstm_skin.22.name	Kätzchencape (Konzept)
+dlc.cstm_skin.24.name	Miku & Luka in der Kiste
+dlc.cstm_skin.25.name	Rin, Len und Katzen
+dlc.cstm_skin.27.name	Miku (Schwarzer Efeu)
+dlc.cstm_skin.28.name	Rin (Orange)
+dlc.cstm_skin.29.name	Trickster (Nachttraum)
+dlc.cstm_skin.31.name	Rin & Len (Grüne Wiese)
+dlc.cstm_skin.32.name	General (Metallic)
+dlc.cstm_skin.35.name	Miku & Luka (Herz)
+dlc.cstm_skin.37.name	Purpurrotes Laub
+dlc.cstm_skin.38.name	Kaito (Blumen)
+dlc.cstm_skin.40.name	Meiko (Blumen)
+dlc.cstm_skin.43.name	Requiem (blaue Rosen)
+dlc.cstm_skin.45.name	Noel Rouge (Nähkunst)
+dlc.cstm_skin.46.name	Sakine Meiko (Spitze & Pop)
+dlc.cstm_skin.48.name	Miku (Honigwabe)
+dlc.cstm_skin.49.name	Alle (Schreibwaren)
+dlc.cstm_skin.50.name	Schwarzer Stern
+dlc.cstm_skin.51.name	Blauer Mond
+dlc.cstm_skin.52.name	Rin & Len (Kumpel)
+dlc.cstm_skin.53.name	Falter & Blüte (Gold)
+dlc.cstm_skin.54.name	Falter & Blüte (Silber)
+dlc.cstm_skin.55.name	Falter & Blüte (Bunt)
+dlc.cstm_skin.56.name	Kaito (Gothic & Schnee)
+dlc.cstm_skin.57.name	Genie (Intelligenz)
 button.PRESS START BUTTON	START DRÜCKEN
 button.LOAD GAME	SPIEL LADEN
 button.NEW GAME	NEUES SPIEL

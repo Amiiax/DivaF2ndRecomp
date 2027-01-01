@@ -3,7 +3,7 @@
 # Song names, lyrics and character names are left to the game.
 # "name": as listed in the F1 menu. "menu.<English>": the F1 menu itself. "button.<English>": the pictures of tools/make_buttons.py.
 name	한국어
-letters	가각간갈감갑값갓갔강같개객갤갯갱갸걀거걱건걷걸검것게겠겨격결경곁계고곡곤골곰곳공과관광괜괴굉교구국군굳굴굽궁궈권궤귀규균그극근글금급긋기긴길김깃깊까깐깜깝깡깨꺄꺼껏께꼬꼭꼼꽂꽃꽉꾸꾼꿀꿈꿉꿍꿔꿨뀌뀝끄끈끌끔끕끝끼낀낌나낚난날낡남납났낮낯내낸낼냅냈냉냥너널넘넛넣네넥녀녁년념녕노녹놀놈농높놓뇌누눈눌눠뉴느는늘능늦늬니닉닌님닝다닥닦단닫달닭답당닿대댄더덕던덜덧덩덮데델도독돌돔동돼됐되된될됨됩두둑둔둘둠둡둥뒤뒷듀듈드득든듣들듬듭등디딕딘딥딧딩따딱땀땅때땡떠떡떤떨떴떼또똑똥뚱뛰뜨뜩뜬뜸뜻띄띠라락란랄람랍랏랐랑래랙랜랭량러럭런럴럼럽렇레렉렌렐렛려력련렬렷렸령례로록론롤롭롯롱료룡루룩룸룹류륨륭르른를름릅리릭린릴림립릿링마막만많말맑맙맛망맞맡매맨머먹먼멀멈멋멍메멘멜멤멧멩며면명몇모목몫몬몰몸못무문물뭉뭐뭔뭘므미믹민믿밀밍밑바박밖반받발밝밤밥방배백밴버번벌범법벗벚베벤벨벼벽변별병보복볶본볼봇봉봐봤부북분불붉붓붕붙뷔브블비빈빌빗빙빛빠빡빨빼뺐뻐뼈뼉뽀뽐뽑뿅뿌뿐뿔뿡쁜쁨삐사삭산살삼삽상새색샘생샤서석선설섬섯성세섹센셀셈셉셋셔션셨셰소속손솔솜송쇼수숙순숟술숨숭숯숲쉬쉽슈스슬슴습승시식신실싫심십싯싱싶싸쌀쌍쌓써썩썰썹썼쓰쓸씁씨씩씬아악안앉않알앗았앙앞애액앨앰앵야약얀얍양어억언얻얼엄없었엉에엘엠엣여역연열염엽였영옅옆예옐옛오옥온올옮옵옷옹와완왔왕왜외왼요용우운울움웁웃워원월웠웨위윈윙유육으은을음응의이익인일임입잇있잊잎자작잔잖잘잠잡장재잭잼저적전절점접정제젠젤져졌조족존졸좀종좋좌죄죠주준줄줌중줘줬쥐즈즉즐지직진질짐집징짜짝짧짱째쩐쪄쪽찌찍차착찬찮찰참찹찻찼창찾채책챌처척천철첫청체첼쳐초총촬최추축춘출춤춥충춰취츄츠측치칙친칠침칩칫칭카칵칼캉캐캔캣캬커컨컬컴컵케켓켜켤코콕콘콜콤콩쿠쿡쿨퀴퀸큐크큰클큼큽키킥킨킹타탁탄탑탔탕태택탠탤탬탭터턱턴털텀테텐텔템텝토톤톱통투튀튜튤트특튼틀티틱팀팁팅파판팔팝팟팡패팩팬팻퍼펄펌펑페펙펜펠펫펴편펼평폐포폭폰폴표푸푹풀품풍퓨프플픔피픽핀필핑하학한할함합항해핼햄햇했행향허헌험헛헤헬현혔형호혹혼홀홉홍화확환활황회획횡효후훌훗훨휘휩휴흉흐흑흔흘흥희흰히힌힐힘
+letters	가각간갈감갑값갓갔강같개객갤갯갱갸걀거걱건걷걸검것게겠겨격결경곁계고곡곤골곰곳공과관광괜괴굉교구국군굳굴굽궁궈권궤귀규균그극근글금급긋기긴길김깃깊까깐깜깝깡깨꺄꺼껏께꼬꼭꼼꽂꽃꽉꾸꾼꿀꿈꿉꿍꿔꿨뀌뀝끄끈끌끔끕끝끼낀낌나낚난날낡남납났낮낯내낸낼냅냈냉냥너널넘넛넣네넥녀녁년념녕노녹놀놈농높놓뇌누눈눌눠뉴느는늘능늦늬니닉닌님닝다닥닦단닫달닭담답당닿대댄더덕던덜덧덩덮데델도독돌돔동돼됐되된될됨됩두둑둔둘둠둡둥뒤뒷듀듈드득든듣들듬듭등디딕딘딥딧딩따딱땀땅때땡떠떡떤떨떴떼또똑똥뚱뛰뜨뜩뜬뜸뜻띄띠라락란랄람랍랏랐랑래랙랜랭량러럭런럴럼럽렇레렉렌렐렛려력련렬렷렸령례로록론롤롭롯롱료룡루룩룸룹류륨륭르른를름릅리릭린릴림립릿링마막만많말맑맙맛망맞맡매맨머먹먼멀멈멋멍메멘멜멤멧멩며면명몇모목몫몬몰몸못무문물뭉뭐뭔뭘므미믹민믿밀밍밑바박밖반받발밝밤밥방배백밴버번벌범법벗벚베벤벨벼벽변별병보복볶본볼봇봉봐봤부북분불붉붓붕붙뷔브블비빈빌빗빙빛빠빡빨빵빼뺐뻐뼈뼉뽀뽐뽑뿅뿌뿐뿔뿡쁜쁨삐사삭산살삼삽상새색샘생샤서석선설섬섯성세섹센셀셈셉셋셔션셨셰소속손솔솜송쇼수숙순숟술숨숭숯숲쉬쉽슈스슬슴습승시식신실싫심십싯싱싶싸쌀쌍쌓써썩썰썹썼쓰쓸씁씨씩씬아악안앉않알앗았앙앞애액앨앰앵야약얀얍양어억언얻얼엄없었엉에엔엘엠엣여역연열염엽였영옅옆예옐옛오옥온올옮옵옷옹와완왔왕왜외왼요용우운울움웁웃워원월웠웨위윈윙유육으은을음응의이익인일임입잇있잊잎자작잔잖잘잠잡장재잭잼쟁저적전절점접정제젠젤져졌조족존졸좀종좋좌죄죠주준줄줌중줘줬쥐즈즉즐지직진질짐집징짜짝짧짱째쩐쪄쪽찌찍차착찬찮찰참찹찻찼창찾채책챌처척천철첫청체첼쳐초총촬최추축춘출춤춥충춰취츄츠측치칙친칠침칩칫칭카칵칼캉캐캔캠캣캬커컨컬컴컵케켓켜켤코콕콘콜콤콩쿠쿡쿨퀴퀸큐크큰클큼큽키킥킨킹타탁탄탈탑탔탕태택탠탤탬탭터턱턴털텀테텐텔템텝토톤톱통투튀튜튤트특튼틀티틱팀팁팅파판팔팝팟팡패팩팬팻퍼펄펌펑페펙펜펠펫펴편펼평폐포폭폰폴표푸푹풀품풍퓨프플픔피픽핀필핑하학한할함합항해핼햄햇했행향허헌험헛헤헬현혔형호혹혼홀홉홍화확환활황회획횡효후훌훗훨휘휩휴흉흐흑흔흘흥희흰히힌힐힘
 100000	리듬 게임을 플레이합니다.
 100001	캐릭터의 방에 놀러 갑니다.
 100002	모듈과 아이템을 구입합니다.
@@ -4317,16 +4317,98 @@ button.ROOM	룸
 button.Jukebox	주크박스
 button.Alarm rings at the time set.	설정한 시각에 울려요.
 button.Alarm rings after set amount of time passes.	설정한 시간이 지나면 울려요.
-dlc.Rin & Len & Cats	린, 렌과 고양이
-dlc.Miku & Luka (Heart)	미쿠와 루카(하트)
-dlc.Miku (Honeycomb)	미쿠(벌집)
-dlc.All Stars (Stationery)	올스타(문구)
-dlc.Summer Memories (Pink)	서머 메모리(핑크)
-dlc.Rin & Len (Green Field)	린과 렌(초원)
-dlc.Blue Moon	블루 문
-dlc.Rin & Len (Buddies)	린과 렌(단짝)
-dlc.Butterfly & Blossom (SLV)	나비와 꽃(은색)
-dlc.Chinese Debut	차이나 데뷔
+# DLC modules and skins, by their id (dlc*_gm_*_tbl.farc): a package may hold another language's names.
+dlc.module.95.name	아키타 네루 오리지널
+dlc.module.96.name	요와네 하쿠 오리지널
+dlc.module.97.name	카사네 테토 오리지널
+dlc.module.187.name	미쿠다요
+dlc.module.189.name	토끼 귀 후드
+dlc.module.190.name	알파카 파카 R
+dlc.module.191.name	알파카 파카 L
+dlc.module.192.name	고양이 귀 후드
+dlc.module.193.name	물고기 멜빵바지
+dlc.module.194.name	양털 웨어
+dlc.module.195.name	동아리 소녀
+dlc.module.196.name	고딕 퍼플
+dlc.module.197.name	노스탤지어
+dlc.module.198.name	하츠네 미쿠 수영복
+dlc.module.199.name	카가미네 린 수영복
+dlc.module.200.name	카가미네 렌 수영복
+dlc.module.201.name	루카 수영복 P
+dlc.module.202.name	카이토 수영복 V
+dlc.module.203.name	카이토 수영복 V AS
+dlc.module.204.name	메이코 수영복
+dlc.module.205.name	샤이니
+dlc.module.206.name	TYPE 2020
+dlc.module.207.name	파우더
+dlc.module.208.name	하츠네 미쿠 큐트
+dlc.module.209.name	옐로
+dlc.module.210.name	하츠네 미쿠 크리스마스
+dlc.module.211.name	티롤
+dlc.module.212.name	엔젤
+dlc.module.213.name	롤링 걸
+dlc.module.214.name	차이나 데뷔
+dlc.module.215.name	하츄네 미쿠
+dlc.module.216.name	엘 당주
+dlc.module.217.name	하츠네 미쿠 수영복 태닝
+dlc.module.218.name	아메리카나
+dlc.module.219.name	P-Style CG
+dlc.module.220.name	카가미네 린 큐트
+dlc.module.221.name	카가미네 린 크리스마스
+dlc.module.222.name	블랙 스타
+dlc.module.223.name	카가미네 린 수영복 태닝
+dlc.module.224.name	카가미네 렌 크리스마스
+dlc.module.225.name	블루 문
+dlc.module.226.name	카가미네 렌 수영복 태닝
+dlc.module.227.name	메구리네 루카 크리스마스
+dlc.module.228.name	페어리 마카롱
+dlc.module.229.name	나기사 레플리카
+dlc.module.230.name	나기사 레플리카 AS
+dlc.module.231.name	루카 수영복 P 태닝
+dlc.module.232.name	메구리네 루카 컨플릭트
+dlc.module.233.name	카이토 크리스마스
+dlc.module.234.name	클래식
+dlc.module.235.name	캠퍼스
+dlc.module.236.name	카이토 수영복 V 태닝
+dlc.module.237.name	카이토 수영복 V AS 태닝
+dlc.module.238.name	메이코 크리스마스
+dlc.module.239.name	달콤한 푸딩
+dlc.module.240.name	린 샤오메이 의상
+dlc.module.241.name	메이코 수영복 태닝
+dlc.module.242.name	M.S.J
+dlc.module.244.name	아키타 네루 수영복
+dlc.module.245.name	요와네 하쿠 수영복
+dlc.module.246.name	사키네 메이코 수영복
+dlc.module.247.name	카사네 테토 수영복
+dlc.module.248.name	유키 미쿠 2015
+dlc.cstm_skin.18.name	서머 메모리(초록)
+dlc.cstm_skin.19.name	서머 메모리(핑크)
+dlc.cstm_skin.21.name	고양이 케이프(체크)
+dlc.cstm_skin.22.name	고양이 케이프(콘셉트)
+dlc.cstm_skin.24.name	상자 속 미쿠와 루카
+dlc.cstm_skin.25.name	린, 렌과 고양이
+dlc.cstm_skin.27.name	미쿠(검은 담쟁이)
+dlc.cstm_skin.28.name	린(오렌지)
+dlc.cstm_skin.29.name	트릭스터(나이트 드림)
+dlc.cstm_skin.31.name	린과 렌(초원)
+dlc.cstm_skin.32.name	제너럴(메탈릭)
+dlc.cstm_skin.35.name	미쿠와 루카(하트)
+dlc.cstm_skin.37.name	단풍
+dlc.cstm_skin.38.name	카이토(꽃)
+dlc.cstm_skin.40.name	메이코(꽃)
+dlc.cstm_skin.43.name	레퀴엠(푸른 장미)
+dlc.cstm_skin.45.name	노엘 루주(스티치)
+dlc.cstm_skin.46.name	사키네 메이코(레이스와 팝)
+dlc.cstm_skin.48.name	미쿠(벌집)
+dlc.cstm_skin.49.name	올스타(문구)
+dlc.cstm_skin.50.name	블랙 스타
+dlc.cstm_skin.51.name	블루 문
+dlc.cstm_skin.52.name	린과 렌(단짝)
+dlc.cstm_skin.53.name	나비와 꽃(금색)
+dlc.cstm_skin.54.name	나비와 꽃(은색)
+dlc.cstm_skin.55.name	나비와 꽃(컬러풀)
+dlc.cstm_skin.56.name	카이토(고딕과 눈)
+dlc.cstm_skin.57.name	지니어스(인텔리전스)
 button.PRESS START BUTTON	START 버튼을 누르세요
 button.LOAD GAME	이어하기
 button.NEW GAME	새 게임

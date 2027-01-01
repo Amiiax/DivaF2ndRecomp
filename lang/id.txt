@@ -4253,16 +4253,98 @@ button.ROOM	KAMAR
 button.Jukebox	Jukebox
 button.Alarm rings at the time set.	Berbunyi pada jam yang diatur.
 button.Alarm rings after set amount of time passes.	Berbunyi setelah waktunya habis.
-dlc.Rin & Len & Cats	Rin, Len & Kucing
-dlc.Miku & Luka (Heart)	Miku & Luka (Hati)
-dlc.Miku (Honeycomb)	Miku (Sarang Madu)
-dlc.All Stars (Stationery)	All Stars (Alat Tulis)
-dlc.Summer Memories (Pink)	Kenangan Musim Panas (Pink)
-dlc.Rin & Len (Green Field)	Rin & Len (Padang Hijau)
-dlc.Blue Moon	Bulan Biru
-dlc.Rin & Len (Buddies)	Rin & Len (Sahabat)
-dlc.Butterfly & Blossom (SLV)	Kupu-kupu & Bunga (Perak)
-dlc.Chinese Debut	Debut di Tiongkok
+# DLC modules and skins, by their id (dlc*_gm_*_tbl.farc): a package may hold another language's names.
+dlc.module.95.name	Akita Neru Original
+dlc.module.96.name	Yowane Haku Original
+dlc.module.97.name	Kasane Teto Original
+dlc.module.187.name	Mikudayo
+dlc.module.189.name	Hoodie Kelinci
+dlc.module.190.name	Parka Alpaka R
+dlc.module.191.name	Parka Alpaka L
+dlc.module.192.name	Hoodie Kucing
+dlc.module.193.name	Overall Ikan
+dlc.module.194.name	Baju Domba
+dlc.module.195.name	Gadis Klub Sekolah
+dlc.module.196.name	Ungu Gotik
+dlc.module.197.name	Nostalgia
+dlc.module.198.name	Hatsune Miku: Baju Renang
+dlc.module.199.name	Kagamine Rin: Baju Renang
+dlc.module.200.name	Kagamine Len: Baju Renang
+dlc.module.201.name	Luka: Baju Renang P
+dlc.module.202.name	Kaito: Baju Renang V
+dlc.module.203.name	Kaito: Baju Renang V alt.
+dlc.module.204.name	Meiko: Baju Renang
+dlc.module.205.name	Berkilau
+dlc.module.206.name	Type 2020
+dlc.module.207.name	Salju Lembut
+dlc.module.208.name	Hatsune Miku: Imut
+dlc.module.209.name	Yellow
+dlc.module.210.name	Hatsune Miku: Natal
+dlc.module.211.name	Tirol
+dlc.module.212.name	Malaikat
+dlc.module.213.name	Rolling Girl
+dlc.module.214.name	Debut di Tiongkok
+dlc.module.215.name	Ha2ne Miku
+dlc.module.216.name	Aile d'Ange
+dlc.module.217.name	Hatsune Miku: Kulit Tan
+dlc.module.218.name	Americana
+dlc.module.219.name	P-Style CG
+dlc.module.220.name	Kagamine Rin: Imut
+dlc.module.221.name	Kagamine Rin: Natal
+dlc.module.222.name	Bintang Hitam
+dlc.module.223.name	Kagamine Rin: Kulit Tan
+dlc.module.224.name	Kagamine Len: Natal
+dlc.module.225.name	Bulan Biru
+dlc.module.226.name	Kagamine Len: Kulit Tan
+dlc.module.227.name	Megurine Luka: Natal
+dlc.module.228.name	Macaron Peri
+dlc.module.229.name	Nagisa Replica
+dlc.module.230.name	Nagisa Replica alt.
+dlc.module.231.name	Luka: Kulit Tan P
+dlc.module.232.name	Megurine Luka: Konflik
+dlc.module.233.name	Kaito: Natal
+dlc.module.234.name	Klasik
+dlc.module.235.name	Kampus
+dlc.module.236.name	Kaito: Kulit Tan V
+dlc.module.237.name	Kaito: Kulit Tan V alt.
+dlc.module.238.name	Meiko: Natal
+dlc.module.239.name	Puding Manis
+dlc.module.240.name	Kostum Lin Xiao-Mei
+dlc.module.241.name	Meiko: Kulit Tan
+dlc.module.242.name	M.S.J
+dlc.module.244.name	Akita Neru: Baju Renang
+dlc.module.245.name	Yowane Haku: Baju Renang
+dlc.module.246.name	Sakine Meiko: Baju Renang
+dlc.module.247.name	Kasane Teto: Baju Renang
+dlc.module.248.name	Snow Miku 2015
+dlc.cstm_skin.18.name	Kenangan Musim Panas (Hijau)
+dlc.cstm_skin.19.name	Kenangan Musim Panas (Pink)
+dlc.cstm_skin.21.name	Jubah Kucing (Kotak-Kotak)
+dlc.cstm_skin.22.name	Jubah Kucing (Konsep)
+dlc.cstm_skin.24.name	Miku & Luka dalam Kotak
+dlc.cstm_skin.25.name	Rin, Len & Kucing
+dlc.cstm_skin.27.name	Miku (Ivy Hitam)
+dlc.cstm_skin.28.name	Rin (Oranye)
+dlc.cstm_skin.29.name	Si Jail (Mimpi Malam)
+dlc.cstm_skin.31.name	Rin & Len (Padang Hijau)
+dlc.cstm_skin.32.name	Jenderal (Metalik)
+dlc.cstm_skin.35.name	Miku & Luka (Hati)
+dlc.cstm_skin.37.name	Daun Merah Tua
+dlc.cstm_skin.38.name	Kaito (Bunga)
+dlc.cstm_skin.40.name	Meiko (Bunga)
+dlc.cstm_skin.43.name	Requiem (Mawar Biru)
+dlc.cstm_skin.45.name	Natal Merah (Jahitan)
+dlc.cstm_skin.46.name	Sakine Meiko (Renda & Pop)
+dlc.cstm_skin.48.name	Miku (Sarang Madu)
+dlc.cstm_skin.49.name	All Stars (Alat Tulis)
+dlc.cstm_skin.50.name	Bintang Hitam
+dlc.cstm_skin.51.name	Bulan Biru
+dlc.cstm_skin.52.name	Rin & Len (Sahabat)
+dlc.cstm_skin.53.name	Kupu-kupu & Bunga (Emas)
+dlc.cstm_skin.54.name	Kupu-kupu & Bunga (Perak)
+dlc.cstm_skin.55.name	Kupu-kupu & Bunga (Warna-Warni)
+dlc.cstm_skin.56.name	Kaito (Gotik & Salju)
+dlc.cstm_skin.57.name	Genius (Kecerdasan)
 button.PRESS START BUTTON	TEKAN START
 button.LOAD GAME	MUAT GAME
 button.NEW GAME	GAME BARU

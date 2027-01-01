@@ -4269,16 +4269,98 @@ button.ROOM	У ДОМІ
 button.Jukebox	Джукбокс
 button.Alarm rings at the time set.	Дзвонить у заданий час.
 button.Alarm rings after set amount of time passes.	Дзвонить, коли час сплине.
-dlc.Rin & Len & Cats	Рін, Лен і коти
-dlc.Miku & Luka (Heart)	Міку і Лука (серце)
-dlc.Miku (Honeycomb)	Міку (стільники)
-dlc.All Stars (Stationery)	All Stars (канцелярія)
-dlc.Summer Memories (Pink)	Літні спогади (рожевий)
-dlc.Rin & Len (Green Field)	Рін і Лен (зелена галявина)
-dlc.Blue Moon	Блакитний місяць
-dlc.Rin & Len (Buddies)	Рін і Лен (друзі)
-dlc.Butterfly & Blossom (SLV)	Метелик і квітка (срібло)
-dlc.Chinese Debut	Дебют у Китаї
+# DLC modules and skins, by their id (dlc*_gm_*_tbl.farc): a package may hold another language's names.
+dlc.module.95.name	Akita Neru Original
+dlc.module.96.name	Yowane Haku Original
+dlc.module.97.name	Kasane Teto Original
+dlc.module.187.name	Мікудайо
+dlc.module.189.name	Худі з вушками зайчика
+dlc.module.190.name	Парка-альпака R
+dlc.module.191.name	Парка-альпака L
+dlc.module.192.name	Худі з котячими вушками
+dlc.module.193.name	Рибний комбінезон
+dlc.module.194.name	Костюм овечки
+dlc.module.195.name	Дівчина з клубу
+dlc.module.196.name	Готичний пурпур
+dlc.module.197.name	Ностальгія
+dlc.module.198.name	Miku: купальник
+dlc.module.199.name	Rin: купальник
+dlc.module.200.name	Len: купальник
+dlc.module.201.name	Luka: купальник P
+dlc.module.202.name	Kaito: купальник V
+dlc.module.203.name	Kaito: купальник V alt.
+dlc.module.204.name	Meiko: купальник
+dlc.module.205.name	Сяйво
+dlc.module.206.name	Type 2020
+dlc.module.207.name	Сніговий пух
+dlc.module.208.name	Hatsune Miku: милашка
+dlc.module.209.name	Yellow
+dlc.module.210.name	Hatsune Miku: Різдво
+dlc.module.211.name	Тіроль
+dlc.module.212.name	Янгол
+dlc.module.213.name	Rolling Girl
+dlc.module.214.name	Дебют у Китаї
+dlc.module.215.name	Ha2ne Miku
+dlc.module.216.name	Aile d'Ange
+dlc.module.217.name	Miku: купальник, засмага
+dlc.module.218.name	Американа
+dlc.module.219.name	P-Style CG
+dlc.module.220.name	Kagamine Rin: милашка
+dlc.module.221.name	Kagamine Rin: Різдво
+dlc.module.222.name	Чорна зірка
+dlc.module.223.name	Rin: купальник, засмага
+dlc.module.224.name	Kagamine Len: Різдво
+dlc.module.225.name	Блакитний місяць
+dlc.module.226.name	Len: купальник, засмага
+dlc.module.227.name	Megurine Luka: Різдво
+dlc.module.228.name	Казковий макарон
+dlc.module.229.name	Nagisa Replica
+dlc.module.230.name	Nagisa Replica alt.
+dlc.module.231.name	Luka: купальник P, засмага
+dlc.module.232.name	Megurine Luka: конфлікт
+dlc.module.233.name	Kaito: Різдво
+dlc.module.234.name	Класика
+dlc.module.235.name	Кампус
+dlc.module.236.name	Kaito: купальник V, засмага
+dlc.module.237.name	Kaito: купальник V alt., засмага
+dlc.module.238.name	Meiko: Різдво
+dlc.module.239.name	Солодкий пудинг
+dlc.module.240.name	Костюм Лінь Сяомей
+dlc.module.241.name	Meiko: купальник, засмага
+dlc.module.242.name	M.S.J
+dlc.module.244.name	Akita Neru: купальник
+dlc.module.245.name	Yowane Haku: купальник
+dlc.module.246.name	Sakine Meiko: купальник
+dlc.module.247.name	Kasane Teto: купальник
+dlc.module.248.name	Snow Miku 2015
+dlc.cstm_skin.18.name	Літні спогади (зелений)
+dlc.cstm_skin.19.name	Літні спогади (рожевий)
+dlc.cstm_skin.21.name	Котяча накидка (клітинка)
+dlc.cstm_skin.22.name	Котяча накидка (концепт)
+dlc.cstm_skin.24.name	Міку і Лука в коробці
+dlc.cstm_skin.25.name	Рін, Лен і коти
+dlc.cstm_skin.27.name	Міку (чорний плющ)
+dlc.cstm_skin.28.name	Рін (помаранчевий)
+dlc.cstm_skin.29.name	Крутій (нічна мрія)
+dlc.cstm_skin.31.name	Рін і Лен (зелена галявина)
+dlc.cstm_skin.32.name	Генерал (металік)
+dlc.cstm_skin.35.name	Міку і Лука (серце)
+dlc.cstm_skin.37.name	Багряний листок
+dlc.cstm_skin.38.name	Кайто (квіти)
+dlc.cstm_skin.40.name	Мейко (квіти)
+dlc.cstm_skin.43.name	Requiem (сині троянди)
+dlc.cstm_skin.45.name	Червоне Різдво (шиття)
+dlc.cstm_skin.46.name	Сакіне Мейко (мереживо і поп)
+dlc.cstm_skin.48.name	Міку (стільники)
+dlc.cstm_skin.49.name	All Stars (канцелярія)
+dlc.cstm_skin.50.name	Чорна зірка
+dlc.cstm_skin.51.name	Блакитний місяць
+dlc.cstm_skin.52.name	Рін і Лен (друзі)
+dlc.cstm_skin.53.name	Метелик і квітка (золото)
+dlc.cstm_skin.54.name	Метелик і квітка (срібло)
+dlc.cstm_skin.55.name	Метелик і квітка (різнобарвний)
+dlc.cstm_skin.56.name	Кайто (готика і сніг)
+dlc.cstm_skin.57.name	Геній (інтелект)
 button.PRESS START BUTTON	НАТИСНІТЬ START
 button.LOAD GAME	ПРОДОВЖИТИ
 button.NEW GAME	НОВА ГРА

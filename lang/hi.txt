@@ -4299,16 +4299,98 @@ button.ROOM	कमरा
 button.Jukebox	ज्यूकबॉक्स
 button.Alarm rings at the time set.	तय समय पर अलार्म बजेगा।
 button.Alarm rings after set amount of time passes.	तय अवधि बीतने पर अलार्म बजेगा।
-dlc.Rin & Len & Cats	Rin, Len और बिल्लियाँ
-dlc.Miku & Luka (Heart)	Miku और Luka (दिल)
-dlc.Miku (Honeycomb)	Miku (मधुमक्खी छत्ता)
-dlc.All Stars (Stationery)	ऑल स्टार्स (स्टेशनरी)
-dlc.Summer Memories (Pink)	गर्मियों की यादें (गुलाबी)
-dlc.Rin & Len (Green Field)	Rin और Len (हरा मैदान)
-dlc.Blue Moon	नीला चाँद
-dlc.Rin & Len (Buddies)	Rin और Len (साथी)
-dlc.Butterfly & Blossom (SLV)	तितली और फूल (चाँदी)
-dlc.Chinese Debut	चीनी डेब्यू
+# DLC modules and skins, by their id (dlc*_gm_*_tbl.farc): a package may hold another language's names.
+dlc.module.95.name	Akita Neru Original
+dlc.module.96.name	Yowane Haku Original
+dlc.module.97.name	Kasane Teto Original
+dlc.module.187.name	Mikudayo
+dlc.module.189.name	खरगोश हुडी
+dlc.module.190.name	अल्पाका पार्का R
+dlc.module.191.name	अल्पाका पार्का L
+dlc.module.192.name	बिल्ली हुडी
+dlc.module.193.name	मछली डंगरी
+dlc.module.194.name	भेड़ वाली ड्रेस
+dlc.module.195.name	स्कूल क्लब गर्ल
+dlc.module.196.name	गॉथिक पर्पल
+dlc.module.197.name	पुरानी यादें
+dlc.module.198.name	Miku स्विमसूट
+dlc.module.199.name	Rin स्विमसूट
+dlc.module.200.name	Len स्विमसूट
+dlc.module.201.name	Luka स्विमसूट P
+dlc.module.202.name	Kaito स्विमसूट V
+dlc.module.203.name	Kaito स्विमसूट V (2)
+dlc.module.204.name	Meiko स्विमसूट
+dlc.module.205.name	चमकीली
+dlc.module.206.name	Type 2020
+dlc.module.207.name	पाउडर स्नो
+dlc.module.208.name	Hatsune Miku क्यूट
+dlc.module.209.name	Yellow
+dlc.module.210.name	Hatsune Miku क्रिसमस
+dlc.module.211.name	टायरॉल
+dlc.module.212.name	फ़रिश्ता
+dlc.module.213.name	Rolling Girl
+dlc.module.214.name	चीनी डेब्यू
+dlc.module.215.name	Ha2ne Miku
+dlc.module.216.name	Aile d'Ange
+dlc.module.217.name	Miku स्विमसूट (टैन)
+dlc.module.218.name	अमेरिकाना
+dlc.module.219.name	P-Style CG
+dlc.module.220.name	Kagamine Rin क्यूट
+dlc.module.221.name	Kagamine Rin क्रिसमस
+dlc.module.222.name	काला तारा
+dlc.module.223.name	Rin स्विमसूट (टैन)
+dlc.module.224.name	Kagamine Len क्रिसमस
+dlc.module.225.name	नीला चाँद
+dlc.module.226.name	Len स्विमसूट (टैन)
+dlc.module.227.name	Megurine Luka क्रिसमस
+dlc.module.228.name	परी मैकरॉन
+dlc.module.229.name	Nagisa Replica
+dlc.module.230.name	Nagisa Replica (2)
+dlc.module.231.name	Luka स्विमसूट P (टैन)
+dlc.module.232.name	Megurine Luka टकराव
+dlc.module.233.name	Kaito क्रिसमस
+dlc.module.234.name	क्लासिक
+dlc.module.235.name	कैंपस
+dlc.module.236.name	Kaito स्विमसूट V (टैन)
+dlc.module.237.name	Kaito स्विमसूट V (2) (टैन)
+dlc.module.238.name	Meiko क्रिसमस
+dlc.module.239.name	मीठी पुडिंग
+dlc.module.240.name	Lin Xiao-Mei की पोशाक
+dlc.module.241.name	Meiko स्विमसूट (टैन)
+dlc.module.242.name	M.S.J
+dlc.module.244.name	Akita Neru स्विमसूट
+dlc.module.245.name	Yowane Haku स्विमसूट
+dlc.module.246.name	Sakine Meiko स्विमसूट
+dlc.module.247.name	Kasane Teto स्विमसूट
+dlc.module.248.name	Snow Miku 2015
+dlc.cstm_skin.18.name	गर्मियों की यादें (हरा)
+dlc.cstm_skin.19.name	गर्मियों की यादें (गुलाबी)
+dlc.cstm_skin.21.name	बिल्ली वाला केप (चेक)
+dlc.cstm_skin.22.name	बिल्ली वाला केप (कॉन्सेप्ट)
+dlc.cstm_skin.24.name	डिब्बे में Miku और Luka
+dlc.cstm_skin.25.name	Rin, Len और बिल्लियाँ
+dlc.cstm_skin.27.name	Miku (काली आइवी)
+dlc.cstm_skin.28.name	Rin (नारंगी)
+dlc.cstm_skin.29.name	चालबाज़ (रात का सपना)
+dlc.cstm_skin.31.name	Rin और Len (हरा मैदान)
+dlc.cstm_skin.32.name	जनरल (मेटैलिक)
+dlc.cstm_skin.35.name	Miku और Luka (दिल)
+dlc.cstm_skin.37.name	लाल पत्ता
+dlc.cstm_skin.38.name	Kaito (फूल)
+dlc.cstm_skin.40.name	Meiko (फूल)
+dlc.cstm_skin.43.name	Requiem (नीले गुलाब)
+dlc.cstm_skin.45.name	लाल नोएल (सिलाई)
+dlc.cstm_skin.46.name	Sakine Meiko (लेस और पॉप)
+dlc.cstm_skin.48.name	Miku (मधुमक्खी छत्ता)
+dlc.cstm_skin.49.name	ऑल स्टार्स (स्टेशनरी)
+dlc.cstm_skin.50.name	काला तारा
+dlc.cstm_skin.51.name	नीला चाँद
+dlc.cstm_skin.52.name	Rin और Len (साथी)
+dlc.cstm_skin.53.name	तितली और फूल (सोना)
+dlc.cstm_skin.54.name	तितली और फूल (चाँदी)
+dlc.cstm_skin.55.name	तितली और फूल (रंगीन)
+dlc.cstm_skin.56.name	Kaito (गॉथिक और बर्फ़)
+dlc.cstm_skin.57.name	जीनियस (बुद्धिमत्ता)
 button.PRESS START BUTTON	START बटन दबाएँ
 button.LOAD GAME	गेम लोड करें
 button.NEW GAME	नया गेम

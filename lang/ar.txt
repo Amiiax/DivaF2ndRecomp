@@ -4299,16 +4299,98 @@ button.ROOM	الغرفة
 button.Jukebox	صندوق الموسيقى
 button.Alarm rings at the time set.	يرن المنبه في الوقت المحدد.
 button.Alarm rings after set amount of time passes.	يرن المنبه بعد انقضاء المدة المحددة.
-dlc.Rin & Len & Cats	Rin وLen والقطط
-dlc.Miku & Luka (Heart)	Miku وLuka (قلب)
-dlc.Miku (Honeycomb)	Miku (قرص العسل)
-dlc.All Stars (Stationery)	كل النجوم (قرطاسية)
-dlc.Summer Memories (Pink)	ذكريات الصيف (وردي)
-dlc.Rin & Len (Green Field)	Rin وLen (حقل أخضر)
-dlc.Blue Moon	قمر أزرق
-dlc.Rin & Len (Buddies)	Rin وLen (رفيقان)
-dlc.Butterfly & Blossom (SLV)	فراشة وزهرة (فضي)
-dlc.Chinese Debut	الظهور الصيني
+# DLC modules and skins, by their id (dlc*_gm_*_tbl.farc): a package may hold another language's names.
+dlc.module.95.name	Akita Neru Original
+dlc.module.96.name	Yowane Haku Original
+dlc.module.97.name	Kasane Teto Original
+dlc.module.187.name	Mikudayo
+dlc.module.189.name	هودي الأرنب
+dlc.module.190.name	باركا الألبكة R
+dlc.module.191.name	باركا الألبكة L
+dlc.module.192.name	هودي القطة
+dlc.module.193.name	أفرول السمكة
+dlc.module.194.name	زي الخروف
+dlc.module.195.name	فتاة النادي المدرسي
+dlc.module.196.name	بنفسجي قوطي
+dlc.module.197.name	حنين
+dlc.module.198.name	Miku بملابس البحر
+dlc.module.199.name	Rin بملابس البحر
+dlc.module.200.name	Len بملابس البحر
+dlc.module.201.name	Luka بملابس البحر P
+dlc.module.202.name	Kaito بملابس البحر V
+dlc.module.203.name	Kaito بملابس البحر V (2)
+dlc.module.204.name	Meiko بملابس البحر
+dlc.module.205.name	متألقة
+dlc.module.206.name	Type 2020
+dlc.module.207.name	ثلج ناعم
+dlc.module.208.name	Hatsune Miku اللطيفة
+dlc.module.209.name	Yellow
+dlc.module.210.name	Hatsune Miku في الكريسماس
+dlc.module.211.name	تيرول
+dlc.module.212.name	ملاك
+dlc.module.213.name	Rolling Girl
+dlc.module.214.name	الظهور الصيني
+dlc.module.215.name	Ha2ne Miku
+dlc.module.216.name	Aile d'Ange
+dlc.module.217.name	Miku بملابس البحر (سمرة)
+dlc.module.218.name	أمريكانا
+dlc.module.219.name	P-Style CG
+dlc.module.220.name	Kagamine Rin اللطيفة
+dlc.module.221.name	Kagamine Rin في الكريسماس
+dlc.module.222.name	نجمة سوداء
+dlc.module.223.name	Rin بملابس البحر (سمرة)
+dlc.module.224.name	Kagamine Len في الكريسماس
+dlc.module.225.name	قمر أزرق
+dlc.module.226.name	Len بملابس البحر (سمرة)
+dlc.module.227.name	Megurine Luka في الكريسماس
+dlc.module.228.name	ماكرون الجنيات
+dlc.module.229.name	Nagisa Replica
+dlc.module.230.name	Nagisa Replica (2)
+dlc.module.231.name	Luka بملابس البحر P (سمرة)
+dlc.module.232.name	Megurine Luka في صراع
+dlc.module.233.name	Kaito في الكريسماس
+dlc.module.234.name	كلاسيكي
+dlc.module.235.name	الحرم الجامعي
+dlc.module.236.name	Kaito بملابس البحر V (سمرة)
+dlc.module.237.name	Kaito بملابس البحر V (2) (سمرة)
+dlc.module.238.name	Meiko في الكريسماس
+dlc.module.239.name	بودينغ حلو
+dlc.module.240.name	زي Lin Xiao-Mei
+dlc.module.241.name	Meiko بملابس البحر (سمرة)
+dlc.module.242.name	M.S.J
+dlc.module.244.name	Akita Neru بملابس البحر
+dlc.module.245.name	Yowane Haku بملابس البحر
+dlc.module.246.name	Sakine Meiko بملابس البحر
+dlc.module.247.name	Kasane Teto بملابس البحر
+dlc.module.248.name	Snow Miku 2015
+dlc.cstm_skin.18.name	ذكريات الصيف (أخضر)
+dlc.cstm_skin.19.name	ذكريات الصيف (وردي)
+dlc.cstm_skin.21.name	عباءة القطة (مربعات)
+dlc.cstm_skin.22.name	عباءة القطة (تصميم أولي)
+dlc.cstm_skin.24.name	Miku وLuka في صندوق
+dlc.cstm_skin.25.name	Rin وLen والقطط
+dlc.cstm_skin.27.name	Miku (لبلاب أسود)
+dlc.cstm_skin.28.name	Rin (برتقالي)
+dlc.cstm_skin.29.name	محتال (حلم الليل)
+dlc.cstm_skin.31.name	Rin وLen (حقل أخضر)
+dlc.cstm_skin.32.name	جنرال (معدني)
+dlc.cstm_skin.35.name	Miku وLuka (قلب)
+dlc.cstm_skin.37.name	ورقة قرمزية
+dlc.cstm_skin.38.name	Kaito (زهور)
+dlc.cstm_skin.40.name	Meiko (زهور)
+dlc.cstm_skin.43.name	Requiem (ورود زرقاء)
+dlc.cstm_skin.45.name	نويل أحمر (خياطة)
+dlc.cstm_skin.46.name	Sakine Meiko (دانتيل وبوب)
+dlc.cstm_skin.48.name	Miku (قرص العسل)
+dlc.cstm_skin.49.name	كل النجوم (قرطاسية)
+dlc.cstm_skin.50.name	نجمة سوداء
+dlc.cstm_skin.51.name	قمر أزرق
+dlc.cstm_skin.52.name	Rin وLen (رفيقان)
+dlc.cstm_skin.53.name	فراشة وزهرة (ذهبي)
+dlc.cstm_skin.54.name	فراشة وزهرة (فضي)
+dlc.cstm_skin.55.name	فراشة وزهرة (ملون)
+dlc.cstm_skin.56.name	Kaito (قوطي وثلج)
+dlc.cstm_skin.57.name	عبقري (ذكاء)
 button.PRESS START BUTTON	اضغط زر START
 button.LOAD GAME	تحميل لعبة
 button.NEW GAME	لعبة جديدة

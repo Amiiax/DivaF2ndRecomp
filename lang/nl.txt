@@ -4249,16 +4249,98 @@ button.ROOM	KAMER
 button.Jukebox	Jukebox
 button.Alarm rings at the time set.	Gaat af op de ingestelde tijd.
 button.Alarm rings after set amount of time passes.	Gaat af als de tijd om is.
-dlc.Rin & Len & Cats	Rin, Len en katten
-dlc.Miku & Luka (Heart)	Miku & Luka (hart)
-dlc.Miku (Honeycomb)	Miku (honingraat)
-dlc.All Stars (Stationery)	All Stars (schrijfwaren)
-dlc.Summer Memories (Pink)	Zomerherinneringen (roze)
-dlc.Rin & Len (Green Field)	Rin & Len (groene weide)
-dlc.Blue Moon	Blauwe maan
-dlc.Rin & Len (Buddies)	Rin & Len (maatjes)
-dlc.Butterfly & Blossom (SLV)	Vlinder & bloesem (zilver)
-dlc.Chinese Debut	Debuut in China
+# DLC modules and skins, by their id (dlc*_gm_*_tbl.farc): a package may hold another language's names.
+dlc.module.95.name	Akita Neru Original
+dlc.module.96.name	Yowane Haku Original
+dlc.module.97.name	Kasane Teto Original
+dlc.module.187.name	Mikudayo
+dlc.module.189.name	Konijnenhoodie
+dlc.module.190.name	Alpacaparka R
+dlc.module.191.name	Alpacaparka L
+dlc.module.192.name	Kattenhoodie
+dlc.module.193.name	Vistuinbroek
+dlc.module.194.name	Schapenpakje
+dlc.module.195.name	Schoolclubmeisje
+dlc.module.196.name	Gothic paars
+dlc.module.197.name	Nostalgie
+dlc.module.198.name	Hatsune Miku: badkleding
+dlc.module.199.name	Kagamine Rin: badkleding
+dlc.module.200.name	Kagamine Len: badkleding
+dlc.module.201.name	Luka: badkleding P
+dlc.module.202.name	Kaito: badkleding V
+dlc.module.203.name	Kaito: badkleding V alt.
+dlc.module.204.name	Meiko: badkleding
+dlc.module.205.name	Stralend
+dlc.module.206.name	Type 2020
+dlc.module.207.name	Poedersneeuw
+dlc.module.208.name	Hatsune Miku: schattig
+dlc.module.209.name	Yellow
+dlc.module.210.name	Hatsune Miku: kerst
+dlc.module.211.name	Tirol
+dlc.module.212.name	Engel
+dlc.module.213.name	Rolling Girl
+dlc.module.214.name	Debuut in China
+dlc.module.215.name	Ha2ne Miku
+dlc.module.216.name	Aile d'Ange
+dlc.module.217.name	Hatsune Miku: gebruind
+dlc.module.218.name	Americana
+dlc.module.219.name	P-Style CG
+dlc.module.220.name	Kagamine Rin: schattig
+dlc.module.221.name	Kagamine Rin: kerst
+dlc.module.222.name	Zwarte ster
+dlc.module.223.name	Kagamine Rin: gebruind
+dlc.module.224.name	Kagamine Len: kerst
+dlc.module.225.name	Blauwe maan
+dlc.module.226.name	Kagamine Len: gebruind
+dlc.module.227.name	Megurine Luka: kerst
+dlc.module.228.name	Feeënmacaron
+dlc.module.229.name	Nagisa Replica
+dlc.module.230.name	Nagisa Replica alt.
+dlc.module.231.name	Luka: gebruind P
+dlc.module.232.name	Megurine Luka: conflict
+dlc.module.233.name	Kaito: kerst
+dlc.module.234.name	Klassiek
+dlc.module.235.name	Campus
+dlc.module.236.name	Kaito: gebruind V
+dlc.module.237.name	Kaito: gebruind V alt.
+dlc.module.238.name	Meiko: kerst
+dlc.module.239.name	Zoete pudding
+dlc.module.240.name	Kostuum van Lin Xiao-Mei
+dlc.module.241.name	Meiko: gebruind
+dlc.module.242.name	M.S.J
+dlc.module.244.name	Akita Neru: badkleding
+dlc.module.245.name	Yowane Haku: badkleding
+dlc.module.246.name	Sakine Meiko: badkleding
+dlc.module.247.name	Kasane Teto: badkleding
+dlc.module.248.name	Snow Miku 2015
+dlc.cstm_skin.18.name	Zomerherinneringen (groen)
+dlc.cstm_skin.19.name	Zomerherinneringen (roze)
+dlc.cstm_skin.21.name	Kattencape (ruiten)
+dlc.cstm_skin.22.name	Kattencape (concept)
+dlc.cstm_skin.24.name	Miku & Luka in een doos
+dlc.cstm_skin.25.name	Rin, Len en katten
+dlc.cstm_skin.27.name	Miku (zwarte klimop)
+dlc.cstm_skin.28.name	Rin (oranje)
+dlc.cstm_skin.29.name	Bedrieger (nachtdroom)
+dlc.cstm_skin.31.name	Rin & Len (groene weide)
+dlc.cstm_skin.32.name	Generaal (metallic)
+dlc.cstm_skin.35.name	Miku & Luka (hart)
+dlc.cstm_skin.37.name	Karmijnrood blad
+dlc.cstm_skin.38.name	Kaito (bloemen)
+dlc.cstm_skin.40.name	Meiko (bloemen)
+dlc.cstm_skin.43.name	Requiem (blauwe rozen)
+dlc.cstm_skin.45.name	Rode kerst (stiksels)
+dlc.cstm_skin.46.name	Sakine Meiko (kant en pop)
+dlc.cstm_skin.48.name	Miku (honingraat)
+dlc.cstm_skin.49.name	All Stars (schrijfwaren)
+dlc.cstm_skin.50.name	Zwarte ster
+dlc.cstm_skin.51.name	Blauwe maan
+dlc.cstm_skin.52.name	Rin & Len (maatjes)
+dlc.cstm_skin.53.name	Vlinder & bloesem (goud)
+dlc.cstm_skin.54.name	Vlinder & bloesem (zilver)
+dlc.cstm_skin.55.name	Vlinder & bloesem (kleurrijk)
+dlc.cstm_skin.56.name	Kaito (gothic en sneeuw)
+dlc.cstm_skin.57.name	Genie (intelligentie)
 button.PRESS START BUTTON	DRUK OP START
 button.LOAD GAME	SPEL LADEN
 button.NEW GAME	NIEUW SPEL
