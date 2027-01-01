@@ -85,7 +85,7 @@ logs to attach to an issue.
 ### Updating
 
 1. Close the game, then extract the new release zip **over the old folder** (replace the files).
-2. Start `DivaF2nd Setup.exe` and press **Install**: it builds the new version from the game files it already has, so
+2. Start the game (`DivaF2nd.exe`), or `DivaF2nd Setup.exe`, and press **Update**: it builds the new version from the game files it already has, so
    the disc image is not needed again.
 
 Your saves, settings, DLC, mods, Edits and photos stay. In a terminal: run `tools\Setup.ps1` (without `-Iso`), then `build.cmd`.

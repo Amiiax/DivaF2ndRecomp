@@ -121,6 +121,24 @@ static ULONGLONG file_version(const wchar_t *path)
     return (ULONGLONG)v->dwFileVersionMS << 32 | v->dwFileVersionLS;
 }
 
+/* The setup window, for a game that is not built or not up to date: 0 once the game is built, 1 when the
+ * player closed it, -1 when it could not be opened. */
+static int run_setup(const wchar_t *root)
+{
+    wchar_t setup[MAX_PATH], cmd[MAX_PATH + 16];
+    swprintf(setup, MAX_PATH, L"%ls\\DivaF2nd Setup.exe", root);
+    swprintf(cmd, MAX_PATH + 16, L"\"%ls\" --update", setup);
+    STARTUPINFOW si = { sizeof si };
+    PROCESS_INFORMATION pi;
+    if (!CreateProcessW(setup, cmd, NULL, NULL, FALSE, 0, NULL, root, &si, &pi)) return -1;
+    DWORD code = 1;
+    WaitForSingleObject(pi.hProcess, INFINITE);
+    GetExitCodeProcess(pi.hProcess, &code);
+    CloseHandle(pi.hThread);
+    CloseHandle(pi.hProcess);
+    return code != 0;
+}
+
 int WINAPI wWinMain(HINSTANCE inst, HINSTANCE prev, PWSTR args, int show)
 {
     (void)inst; (void)prev; (void)show;
@@ -153,13 +171,16 @@ int WINAPI wWinMain(HINSTANCE inst, HINSTANCE prev, PWSTR args, int show)
         swprintf(err, MAX_PATH, L"%ls\\run.err", root);
     }
 
-    if (GetFileAttributesW(exe) == INVALID_FILE_ATTRIBUTES)
-        return fail(EXIT_NOT_BUILT, L"The port is not built (run build.cmd):", exe);
-    /* A new release replaces this launcher but not the game, which is built on this PC. */
+    /* Never built, or a new release, which replaces this launcher but not the game built on
+     * this PC. RecompLauncher builds it itself, except in a folder the player set up by hand. */
     wchar_t self[MAX_PATH];
     GetModuleFileNameW(NULL, self, MAX_PATH);
+    if ((file_version(exe) != file_version(self) || GetFileAttributesW(elf) == INVALID_FILE_ATTRIBUTES)
+        && run_setup(root) == 1) return 0;
+    if (GetFileAttributesW(exe) == INVALID_FILE_ATTRIBUTES)
+        return fail(EXIT_NOT_BUILT, L"The port is not built (run build.cmd):", exe);
     if (file_version(exe) != file_version(self))
-        return fail(EXIT_NOT_BUILT, L"The update is not built yet: open DivaF2nd Setup.exe and press Install (or run "
+        return fail(EXIT_NOT_BUILT, L"The update is not built yet: open DivaF2nd Setup.exe and press Update (or run "
                                     L"tools\\Setup.ps1, then build.cmd). Your saves and settings are kept.", exe);
     if (GetFileAttributesW(elf) == INVALID_FILE_ATTRIBUTES)
         return fail(EXIT_NO_GAME, L"Game files not found (run tools\\Setup.ps1):", elf);

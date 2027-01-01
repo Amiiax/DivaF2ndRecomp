@@ -123,6 +123,11 @@ runs `tools\Prepare.ps1` without a window: `Setup.ps1`, then `build.cmd`, with `
 lines. It writes `port\build\prepare.done` (a hash of the port's sources) when the build
 is finished, and exits at once with "Already built" when that hash still matches.
 
+RecompLauncher skips that step in a folder the player set up by hand (Skip Easy Setup). So when
+the game is not built, or the version of `DivaF2nd.exe` is not that of `MyGameRecomp.exe`
+(both from `app.rc`),
+`DivaF2nd.exe` opens `DivaF2nd Setup.exe --update`, then starts the game once it is built.
+
 When RecompLauncher starts the game it sets `RECOMPLAUNCHER_DATA`; `DivaF2nd.exe` then keeps
 `settings.ini`, `keys.ini`, the saves (`PS3_GAMEDATA_ROOT`), the shader cache
 (`RSX_SHADER_CACHE`) and `logs\run.log` in that folder, and waits for the game to exit.
